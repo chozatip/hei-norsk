@@ -1,0 +1,486 @@
+{
+ "id": "A1-M08-L04",
+ "level": "A1",
+ "module": 8,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Zeitangaben: i, på, om, før, etter",
+ "objectives": [
+  "Die wichtigsten Zeitpräpositionen unterscheiden",
+  "Zeiträume mit fra … til und i … ausdrücken",
+  "«før» und «etter» benutzen"
+ ],
+ "prerequisites": [
+  "A1-M08-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-tidsprep",
+   "title": "Welche Präposition?",
+   "explanation": [
+    "klokka + Uhrzeit: klokka tre (um drei).",
+    "på + Wochentag (einmalig): på mandag. om + Tageszeit/Jahreszeit (regelmäßig): om morgenen, om vinteren.",
+    "i + Monat, Jahreszeit (dieses Jahr), Feiertag: i mai, i sommer, i jula (an Weihnachten).",
+    "om + Zeitraum in der Zukunft: om en time (in einer Stunde), om to dager.",
+    "i + Dauer: Jeg har bodd her i tre år. (seit/für drei Jahre) – for … siden = vor: for to år siden (vor zwei Jahren).",
+    "før (vor), etter (nach), fra … til (von … bis): før middag, etter jobb, fra ni til fire."
+   ],
+   "table": {
+    "head": [
+     "Präposition",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "klokka",
+      "klokka åtte",
+      "um acht"
+     ],
+     [
+      "på",
+      "på fredag",
+      "am Freitag"
+     ],
+     [
+      "om",
+      "om kvelden",
+      "abends"
+     ],
+     [
+      "i",
+      "i juni",
+      "im Juni"
+     ],
+     [
+      "om",
+      "om ti minutter",
+      "in zehn Minuten"
+     ],
+     [
+      "for … siden",
+      "for en uke siden",
+      "vor einer Woche"
+     ],
+     [
+      "før / etter",
+      "før jobb / etter jobb",
+      "vor / nach der Arbeit"
+     ],
+     [
+      "fra … til",
+      "fra ni til fire",
+      "von neun bis vier"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg kommer om fem minutter.",
+     "de": "Ich komme in fünf Minuten."
+    },
+    {
+     "no": "Jeg flyttet hit for to år siden.",
+     "de": "Ich bin vor zwei Jahren hierher gezogen."
+    },
+    {
+     "no": "Butikken er åpen fra ni til åtte.",
+     "de": "Der Laden hat von neun bis acht geöffnet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "i fem minutter (für «in fünf Minuten»)",
+     "right": "om fem minutter",
+     "why": "Zukunft: om + Zeitraum."
+    },
+    {
+     "wrong": "før to år",
+     "right": "for to år siden",
+     "why": "«vor zwei Jahren» = for to år siden."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "før",
+   "translation": "vor (zeitlich); bevor",
+   "partOfSpeech": "preposition",
+   "example": "Jeg trener før jobb.",
+   "exampleTranslation": "Ich trainiere vor der Arbeit."
+  },
+  {
+   "word": "etter",
+   "translation": "nach",
+   "partOfSpeech": "preposition",
+   "example": "Etter middag går vi tur.",
+   "exampleTranslation": "Nach dem Essen gehen wir spazieren."
+  },
+  {
+   "word": "fra",
+   "translation": "von, aus",
+   "partOfSpeech": "preposition",
+   "example": "Jeg jobber fra ni til fire.",
+   "exampleTranslation": "Ich arbeite von neun bis vier."
+  },
+  {
+   "word": "til",
+   "translation": "bis; zu",
+   "partOfSpeech": "preposition",
+   "example": "Butikken er åpen til ti.",
+   "exampleTranslation": "Der Laden hat bis zehn geöffnet."
+  },
+  {
+   "word": "siden",
+   "translation": "her (vor … : for … siden)",
+   "partOfSpeech": "adverb",
+   "example": "Jeg kom for en uke siden.",
+   "exampleTranslation": "Ich bin vor einer Woche gekommen."
+  },
+  {
+   "word": "snart",
+   "translation": "bald, gleich",
+   "partOfSpeech": "adverb",
+   "example": "Bussen kommer snart.",
+   "exampleTranslation": "Der Bus kommt gleich."
+  },
+  {
+   "word": "nå",
+   "translation": "jetzt",
+   "partOfSpeech": "adverb",
+   "example": "Jeg må gå nå.",
+   "exampleTranslation": "Ich muss jetzt gehen."
+  },
+  {
+   "word": "åpen",
+   "translation": "geöffnet, offen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "åpent",
+    "plural": "åpne"
+   },
+   "example": "Er butikken åpen på søndag?",
+   "exampleTranslation": "Hat der Laden am Sonntag geöffnet?"
+  },
+  {
+   "word": "flytte",
+   "translation": "umziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flytter",
+    "preteritum": "flyttet",
+    "perfektum": "har flyttet"
+   },
+   "example": "Vi flyttet hit for et år siden.",
+   "exampleTranslation": "Wir sind vor einem Jahr hierher gezogen."
+  },
+  {
+   "word": "åpne",
+   "translation": "öffnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "åpner",
+    "preteritum": "åpnet",
+    "perfektum": "har åpnet"
+   },
+   "example": "Butikken åpner klokka ni.",
+   "exampleTranslation": "Der Laden öffnet um neun."
+  },
+  {
+   "word": "stenge",
+   "translation": "schließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stenger",
+    "preteritum": "stengte",
+    "perfektum": "har stengt"
+   },
+   "example": "Banken stenger klokka tre.",
+   "exampleTranslation": "Die Bank schließt um drei."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Møtet begynner om ti minutter.",
+   "de": "Das Treffen beginnt in zehn Minuten."
+  },
+  {
+   "no": "Jeg kom til Norge for tre år siden.",
+   "de": "Ich bin vor drei Jahren nach Norwegen gekommen."
+  },
+  {
+   "no": "Etter jobb trener jeg.",
+   "de": "Nach der Arbeit trainiere ich."
+  },
+  {
+   "no": "Legekontoret er åpent fra åtte til fire.",
+   "de": "Die Arztpraxis hat von acht bis vier geöffnet."
+  },
+  {
+   "no": "I jula besøker vi familien.",
+   "de": "An Weihnachten besuchen wir die Familie."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Åpningstider",
+   "situation": "Ein Kunde ruft beim Friseur an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Frisør"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Når er dere åpne på lørdag?",
+     "translation": "Hallo! Wann habt ihr am Samstag geöffnet?"
+    },
+    {
+     "speaker": "B",
+     "text": "På lørdag er vi åpne fra ti til tre.",
+     "translation": "Am Samstag haben wir von zehn bis drei geöffnet."
+    },
+    {
+     "speaker": "A",
+     "text": "Har dere en ledig time før lunsj?",
+     "translation": "Habt ihr vor dem Mittag einen freien Termin?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, klokka halv tolv.",
+     "translation": "Ja, um halb zwölf."
+    },
+    {
+     "speaker": "A",
+     "text": "Supert. Og jeg kan komme om en halv time i dag også?",
+     "translation": "Super. Und kann ich heute auch in einer halben Stunde kommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Beklager, i dag stenger vi om tjue minutter.",
+     "translation": "Tut mir leid, heute schließen wir in zwanzig Minuten."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M08-L04-E01",
+   "type": "choose_preposition",
+   "sentence": "Bussen kommer ___ fem minutter.",
+   "sentenceTranslation": "Der Bus kommt in fünf Minuten.",
+   "options": [
+    "om",
+    "i",
+    "på"
+   ],
+   "answer": "om",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg har ferie ___ juli.",
+   "sentenceTranslation": "Ich habe im Juli Urlaub.",
+   "options": [
+    "i",
+    "på",
+    "om"
+   ],
+   "answer": "i",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E03",
+   "type": "choose_preposition",
+   "sentence": "Vi ses ___ fredag.",
+   "sentenceTranslation": "Wir sehen uns am Freitag.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E04",
+   "type": "choose_preposition",
+   "sentence": "Jeg trener ___ jobb, klokka seks om morgenen.",
+   "sentenceTranslation": "Ich trainiere vor der Arbeit, um sechs Uhr morgens.",
+   "options": [
+    "før",
+    "etter",
+    "fra"
+   ],
+   "answer": "før",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E05",
+   "type": "choose_preposition",
+   "sentence": "Jeg flyttet hit ___ to år siden.",
+   "sentenceTranslation": "Ich bin vor zwei Jahren hierher gezogen.",
+   "options": [
+    "for",
+    "før",
+    "i"
+   ],
+   "answer": "for",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E06",
+   "type": "choose_preposition",
+   "sentence": "Banken er åpen ___ ni til tre.",
+   "sentenceTranslation": "Die Bank hat von neun bis drei geöffnet.",
+   "options": [
+    "fra",
+    "på",
+    "om"
+   ],
+   "answer": "fra",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E07",
+   "type": "translate_to_no",
+   "question": "Ich komme in zehn Minuten.",
+   "accepted": [
+    "Jeg kommer om ti minutter."
+   ],
+   "rule": "A1-tidsprep",
+   "hints": [
+    {
+     "match": "i ti minutter",
+     "kind": "word",
+     "explanation": "Zukunft: om + Zeitraum."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L04-E08",
+   "type": "translate_to_no",
+   "question": "Ich bin vor einem Jahr nach Norwegen gekommen.",
+   "accepted": [
+    "Jeg kom til Norge for et år siden.",
+    "For et år siden kom jeg til Norge."
+   ],
+   "rule": "A1-tidsprep",
+   "hints": [
+    {
+     "match": "før et år",
+     "kind": "word",
+     "explanation": "vor = for … siden."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L04-E09",
+   "type": "translate_to_no",
+   "question": "Nach der Arbeit kaufe ich ein.",
+   "accepted": [
+    "Etter jobb handler jeg.",
+    "Jeg handler etter jobb."
+   ],
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E10",
+   "type": "fix_error",
+   "question": "Vi spiser i fem minutter. (= in fünf Minuten)",
+   "accepted": [
+    "Vi spiser om fem minutter.",
+    "Vi spiser om fem minutter. (= in fünf Minuten)"
+   ],
+   "errorKind": "word",
+   "explanation": "Zukunft: om + Zeitraum.",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E11",
+   "type": "fix_error",
+   "question": "Jeg jobber på morgenen.",
+   "accepted": [
+    "Jeg jobber om morgenen."
+   ],
+   "errorKind": "word",
+   "explanation": "Tageszeiten regelmäßig: om morgenen.",
+   "rule": "A1-tidsprep"
+  },
+  {
+   "id": "A1-M08-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Wann hat der Friseur am Samstag geöffnet?",
+   "audio": "På lørdag er vi åpne fra ti til tre.",
+   "options": [
+    "10–15 Uhr",
+    "9–15 Uhr",
+    "10–13 Uhr"
+   ],
+   "answer": "10–15 Uhr"
+  },
+  {
+   "id": "A1-M08-L04-E13",
+   "type": "listen_choice",
+   "prompt": "Wann schließt der Friseur heute?",
+   "audio": "Beklager, i dag stenger vi om tjue minutter.",
+   "options": [
+    "In zwanzig Minuten",
+    "Um zwanzig Uhr",
+    "Vor zwanzig Minuten"
+   ],
+   "answer": "In zwanzig Minuten"
+  },
+  {
+   "id": "A1-M08-L04-E14",
+   "type": "dictation",
+   "audio": "Møtet begynner om ti minutter.",
+   "explanation": "Das Treffen beginnt in zehn Minuten."
+  },
+  {
+   "id": "A1-M08-L04-E15",
+   "type": "dictation",
+   "audio": "Jeg kom til Norge for tre år siden.",
+   "explanation": "Ich bin vor drei Jahren nach Norwegen gekommen."
+  },
+  {
+   "id": "A1-M08-L04-E16",
+   "type": "open_question",
+   "task": "Erzähle: Seit wann lernst du Norwegisch, wann hast du Kurs und was machst du vor und nach dem Lernen? (4–5 Sätze)",
+   "useWords": [
+    "for … siden",
+    "på mandag",
+    "om kvelden",
+    "fra … til",
+    "før",
+    "etter",
+    "om"
+   ],
+   "sample": [
+    "Jeg begynte å lære norsk for et halvt år siden.",
+    "Jeg har kurs på tirsdag og torsdag.",
+    "Kurset er fra seks til åtte om kvelden.",
+    "Før kurset spiser jeg middag.",
+    "Etter kurset går jeg hjem."
+   ],
+   "criteria": [
+    "Richtige Präposition: på (Wochentag), om (Tageszeit, Zukunft), i (Monat).",
+    "«vor … » mit for … siden.",
+    "V2 nach Zeitangabe am Satzanfang."
+   ]
+  },
+  {
+   "id": "A1-M08-L04-E17",
+   "type": "speak_record",
+   "text": "Jeg kommer om fem minutter.",
+   "translation": "Ich komme in fünf Minuten."
+  }
+ ]
+}

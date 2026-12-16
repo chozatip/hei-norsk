@@ -1,0 +1,463 @@
+{
+ "id": "A1-M10-L03",
+ "level": "A1",
+ "module": 10,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Wo ist das? Präpositionen des Ortes",
+ "objectives": [
+  "Lage mit Präpositionen beschreiben",
+  "Fragen und antworten: Hvor er …?"
+ ],
+ "prerequisites": [
+  "A1-M10-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-stedsprep",
+   "title": "på, i, under, over …",
+   "explanation": [
+    "på = auf (Oberfläche): på bordet · i = in (innen): i skapet · under = unter · over = über (ohne Berührung).",
+    "ved = an, bei · ved siden av = neben · foran = vor · bak = hinter · mellom = zwischen.",
+    "Nach Präpositionen steht meist die bestimmte Form: på bordet, under senga."
+   ],
+   "table": {
+    "head": [
+     "Präposition",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "på",
+      "på bordet",
+      "auf dem Tisch"
+     ],
+     [
+      "i",
+      "i skapet",
+      "im Schrank"
+     ],
+     [
+      "under",
+      "under senga",
+      "unter dem Bett"
+     ],
+     [
+      "over",
+      "over sofaen",
+      "über dem Sofa"
+     ],
+     [
+      "ved siden av",
+      "ved siden av døra",
+      "neben der Tür"
+     ],
+     [
+      "foran",
+      "foran huset",
+      "vor dem Haus"
+     ],
+     [
+      "bak",
+      "bak skapet",
+      "hinter dem Schrank"
+     ],
+     [
+      "mellom",
+      "mellom vinduene",
+      "zwischen den Fenstern"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Katten ligger under senga.",
+     "de": "Die Katze liegt unter dem Bett."
+    },
+    {
+     "no": "Bildet henger over sofaen.",
+     "de": "Das Bild hängt über dem Sofa."
+    },
+    {
+     "no": "Bilen står foran huset.",
+     "de": "Das Auto steht vor dem Haus."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "på skapet (für «im Schrank»)",
+     "right": "i skapet",
+     "why": "innen: i."
+    },
+    {
+     "wrong": "ved siden",
+     "right": "ved siden av",
+     "why": "neben = ved siden av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "under",
+   "translation": "unter",
+   "partOfSpeech": "preposition",
+   "example": "Skoene er under senga.",
+   "exampleTranslation": "Die Schuhe sind unter dem Bett."
+  },
+  {
+   "word": "over",
+   "translation": "über",
+   "partOfSpeech": "preposition",
+   "example": "Lampa henger over bordet.",
+   "exampleTranslation": "Die Lampe hängt über dem Tisch."
+  },
+  {
+   "word": "ved siden av",
+   "translation": "neben",
+   "partOfSpeech": "preposition",
+   "example": "Stolen står ved siden av sofaen.",
+   "exampleTranslation": "Der Stuhl steht neben dem Sofa."
+  },
+  {
+   "word": "foran",
+   "translation": "vor (örtlich)",
+   "partOfSpeech": "preposition",
+   "example": "Bilen står foran huset.",
+   "exampleTranslation": "Das Auto steht vor dem Haus."
+  },
+  {
+   "word": "bak",
+   "translation": "hinter",
+   "partOfSpeech": "preposition",
+   "example": "Hagen er bak huset.",
+   "exampleTranslation": "Der Garten ist hinter dem Haus."
+  },
+  {
+   "word": "mellom",
+   "translation": "zwischen",
+   "partOfSpeech": "preposition",
+   "example": "Bordet står mellom sofaen og vinduet.",
+   "exampleTranslation": "Der Tisch steht zwischen Sofa und Fenster."
+  },
+  {
+   "word": "ved",
+   "translation": "an, bei",
+   "partOfSpeech": "preposition",
+   "example": "Vi sitter ved vinduet.",
+   "exampleTranslation": "Wir sitzen am Fenster."
+  },
+  {
+   "word": "bilde",
+   "gender": "et",
+   "translation": "Bild",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bildet",
+    "indefPl": "bilder",
+    "defPl": "bildene"
+   },
+   "example": "Bildet henger på veggen.",
+   "exampleTranslation": "Das Bild hängt an der Wand."
+  },
+  {
+   "word": "vegg",
+   "gender": "en",
+   "translation": "Wand",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "veggen",
+    "indefPl": "vegger",
+    "defPl": "veggene"
+   },
+   "example": "Veggene er hvite.",
+   "exampleTranslation": "Die Wände sind weiß."
+  },
+  {
+   "word": "gulv",
+   "gender": "et",
+   "translation": "Fußboden",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gulvet",
+    "indefPl": "gulv",
+    "defPl": "gulvene"
+   },
+   "example": "Teppet ligger på gulvet.",
+   "exampleTranslation": "Der Teppich liegt auf dem Boden."
+  },
+  {
+   "word": "tak",
+   "gender": "et",
+   "translation": "Decke; Dach",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "taket",
+    "indefPl": "tak",
+    "defPl": "takene"
+   },
+   "example": "Lampa henger i taket.",
+   "exampleTranslation": "Die Lampe hängt an der Decke."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor er nøklene? – De ligger på bordet.",
+   "de": "Wo sind die Schlüssel? – Sie liegen auf dem Tisch."
+  },
+  {
+   "no": "Katten sover under senga.",
+   "de": "Die Katze schläft unter dem Bett."
+  },
+  {
+   "no": "Bildet henger over sofaen.",
+   "de": "Das Bild hängt über dem Sofa."
+  },
+  {
+   "no": "Skapet står mellom døra og vinduet.",
+   "de": "Der Schrank steht zwischen Tür und Fenster."
+  },
+  {
+   "no": "Hagen er bak huset.",
+   "de": "Der Garten ist hinter dem Haus."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er katten?",
+   "situation": "Ein Kind sucht die Katze.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lea",
+    "B": "Mamma"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Mamma, hvor er Pus?",
+     "translation": "Mama, wo ist Pus?"
+    },
+    {
+     "speaker": "B",
+     "text": "Er hun ikke under senga?",
+     "translation": "Ist sie nicht unter dem Bett?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei. Og ikke på sofaen heller.",
+     "translation": "Nein. Und auch nicht auf dem Sofa."
+    },
+    {
+     "speaker": "B",
+     "text": "Se bak gardinen, ved vinduet!",
+     "translation": "Schau hinter dem Vorhang, am Fenster!"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja! Hun sitter mellom gardinen og vinduet!",
+     "translation": "Ja! Sie sitzt zwischen Vorhang und Fenster!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M10-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Katten ligger ___ senga.",
+   "sentenceTranslation": "Die Katze liegt unter dem Bett.",
+   "options": [
+    "under",
+    "over",
+    "på"
+   ],
+   "answer": "under",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Klærne henger ___ skapet.",
+   "sentenceTranslation": "Die Kleider hängen im Schrank.",
+   "options": [
+    "i",
+    "på",
+    "under"
+   ],
+   "answer": "i",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E03",
+   "type": "choose_preposition",
+   "sentence": "Lampa henger ___ bordet.",
+   "sentenceTranslation": "Die Lampe hängt über dem Tisch.",
+   "options": [
+    "over",
+    "på",
+    "foran"
+   ],
+   "answer": "over",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E04",
+   "type": "choose_preposition",
+   "sentence": "Bilen står ___ huset.",
+   "sentenceTranslation": "Das Auto steht vor dem Haus.",
+   "options": [
+    "foran",
+    "bak",
+    "mellom"
+   ],
+   "answer": "foran",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E05",
+   "type": "choose_preposition",
+   "sentence": "Stolen står ved siden ___ sofaen.",
+   "sentenceTranslation": "Der Stuhl steht neben dem Sofa.",
+   "options": [
+    "av",
+    "på",
+    "til"
+   ],
+   "answer": "av",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E06",
+   "type": "choose_preposition",
+   "sentence": "Bordet står ___ sofaen og vinduet.",
+   "sentenceTranslation": "Der Tisch steht zwischen Sofa und Fenster.",
+   "options": [
+    "mellom",
+    "ved",
+    "over"
+   ],
+   "answer": "mellom",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E07",
+   "type": "translate_to_no",
+   "question": "Die Schlüssel liegen auf dem Tisch.",
+   "accepted": [
+    "Nøklene ligger på bordet."
+   ],
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E08",
+   "type": "translate_to_no",
+   "question": "Der Garten ist hinter dem Haus.",
+   "accepted": [
+    "Hagen er bak huset."
+   ],
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E09",
+   "type": "translate_to_no",
+   "question": "Das Bild hängt an der Wand.",
+   "accepted": [
+    "Bildet henger på veggen."
+   ],
+   "rule": "A1-stedsprep",
+   "hints": [
+    {
+     "match": "i veggen",
+     "kind": "word",
+     "explanation": "an der Wand = på veggen."
+    }
+   ]
+  },
+  {
+   "id": "A1-M10-L03-E10",
+   "type": "fix_error",
+   "question": "Skoene er under seng.",
+   "accepted": [
+    "Skoene er under senga."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach der Präposition: bestimmte Form.",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E11",
+   "type": "fix_error",
+   "question": "Stolen står ved siden sofaen.",
+   "accepted": [
+    "Stolen står ved siden av sofaen."
+   ],
+   "errorKind": "word",
+   "explanation": "neben = ved siden av.",
+   "rule": "A1-stedsprep"
+  },
+  {
+   "id": "A1-M10-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wo ist die Katze?",
+   "audio": "Hun sitter mellom gardinen og vinduet!",
+   "options": [
+    "Zwischen Vorhang und Fenster",
+    "Unter dem Bett",
+    "Auf dem Sofa"
+   ],
+   "answer": "Zwischen Vorhang und Fenster"
+  },
+  {
+   "id": "A1-M10-L03-E13",
+   "type": "dictation",
+   "audio": "Katten sover under senga.",
+   "explanation": "Die Katze schläft unter dem Bett."
+  },
+  {
+   "id": "A1-M10-L03-E14",
+   "type": "dictation",
+   "audio": "Bildet henger over sofaen.",
+   "explanation": "Das Bild hängt über dem Sofa."
+  },
+  {
+   "id": "A1-M10-L03-E15",
+   "type": "describe_situation",
+   "task": "Beschreibe dein Wohnzimmer: Wo steht was? (5 Sätze mit verschiedenen Präpositionen)",
+   "useWords": [
+    "på",
+    "i",
+    "under",
+    "over",
+    "ved siden av",
+    "foran",
+    "mellom",
+    "står",
+    "ligger",
+    "henger"
+   ],
+   "sample": [
+    "Sofaen står ved vinduet.",
+    "Foran sofaen står et lite bord.",
+    "Over sofaen henger et bilde.",
+    "Teppet ligger på gulvet.",
+    "Hylla står mellom døra og vinduet."
+   ],
+   "criteria": [
+    "Präpositionen passend (på, i, under …).",
+    "Nach Präposition bestimmte Form.",
+    "Verb står/ligger/henger passt."
+   ]
+  },
+  {
+   "id": "A1-M10-L03-E16",
+   "type": "speak_record",
+   "text": "Se bak gardinen, ved vinduet!",
+   "translation": "Schau hinter dem Vorhang, am Fenster!"
+  }
+ ]
+}

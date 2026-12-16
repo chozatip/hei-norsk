@@ -1,0 +1,521 @@
+{
+ "id": "A1-M09-L03",
+ "level": "A1",
+ "module": 9,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Größe, Form und Material",
+ "objectives": [
+  "Gegenstände genau beschreiben",
+  "liten / lita / lite / små benutzen",
+  "Mehrere Adjektive kombinieren"
+ ],
+ "prerequisites": [
+  "A1-M09-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-liten",
+   "title": "Das unregelmäßige «liten»",
+   "explanation": [
+    "«liten» (klein) hat vier Formen: en liten bil, ei lita bok (auch: en liten bok), et lite hus, små hus.",
+    "Im Plural heißt es «små» – ein ganz anderes Wort."
+   ],
+   "table": {
+    "head": [
+     "en",
+     "ei",
+     "et",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "liten",
+      "lita",
+      "lite",
+      "små"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har en liten leilighet.",
+     "de": "Wir haben eine kleine Wohnung."
+    },
+    {
+     "no": "Det er et lite problem.",
+     "de": "Das ist ein kleines Problem."
+    },
+    {
+     "no": "Barna er små.",
+     "de": "Die Kinder sind klein."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et liten hus",
+     "right": "et lite hus",
+     "why": "et-Wort: lite."
+    },
+    {
+     "wrong": "litene barn",
+     "right": "små barn",
+     "why": "Plural: små."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-beskrive-ting",
+   "title": "Form, Material, Zustand",
+   "explanation": [
+    "Form: rund (rund), firkantet (eckig), lang, kort, bred (breit), smal (schmal).",
+    "Material oft mit «av»: et bord av tre (ein Tisch aus Holz), en ring av gull.",
+    "Mehrere Adjektive bekommen alle dieselbe Endung: et stort, rundt bord."
+   ],
+   "examples": [
+    {
+     "no": "Bordet er rundt og laget av tre.",
+     "de": "Der Tisch ist rund und aus Holz."
+    },
+    {
+     "no": "Jeg leter etter en liten, svart veske.",
+     "de": "Ich suche eine kleine, schwarze Tasche."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "liten",
+   "translation": "klein",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lite",
+    "plural": "små",
+    "fem": "lita",
+    "definite": "lille"
+   },
+   "example": "Vi har en liten hund.",
+   "exampleTranslation": "Wir haben einen kleinen Hund."
+  },
+  {
+   "word": "rund",
+   "translation": "rund",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rundt",
+    "plural": "runde"
+   },
+   "example": "Bordet er rundt.",
+   "exampleTranslation": "Der Tisch ist rund."
+  },
+  {
+   "word": "tung",
+   "translation": "schwer",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tungt",
+    "plural": "tunge"
+   },
+   "example": "Kofferten er tung.",
+   "exampleTranslation": "Der Koffer ist schwer."
+  },
+  {
+   "word": "bred",
+   "translation": "breit",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bredt",
+    "plural": "brede"
+   },
+   "example": "Senga er bred.",
+   "exampleTranslation": "Das Bett ist breit."
+  },
+  {
+   "word": "smal",
+   "translation": "schmal",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "smalt",
+    "plural": "smale"
+   },
+   "example": "Gata er smal.",
+   "exampleTranslation": "Die Straße ist schmal."
+  },
+  {
+   "word": "myk",
+   "translation": "weich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mykt",
+    "plural": "myke"
+   },
+   "example": "Puta er myk.",
+   "exampleTranslation": "Das Kissen ist weich."
+  },
+  {
+   "word": "hard",
+   "translation": "hart",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hardt",
+    "plural": "harde"
+   },
+   "example": "Stolen er hard.",
+   "exampleTranslation": "Der Stuhl ist hart."
+  },
+  {
+   "word": "gammel",
+   "translation": "alt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gammelt",
+    "plural": "gamle"
+   },
+   "example": "Huset er gammelt.",
+   "exampleTranslation": "Das Haus ist alt."
+  },
+  {
+   "word": "tre",
+   "gender": "et",
+   "translation": "Holz",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Bordet er av tre.",
+   "exampleTranslation": "Der Tisch ist aus Holz.",
+   "note": "et tre = auch «Baum» (Plural trær)."
+  },
+  {
+   "word": "plast",
+   "gender": "en",
+   "translation": "Plastik",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Koppen er av plast.",
+   "exampleTranslation": "Der Becher ist aus Plastik."
+  },
+  {
+   "word": "koffert",
+   "gender": "en",
+   "translation": "Koffer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kofferten",
+    "indefPl": "kofferter",
+    "defPl": "koffertene"
+   },
+   "example": "Kofferten min er blå.",
+   "exampleTranslation": "Mein Koffer ist blau."
+  },
+  {
+   "word": "seng",
+   "gender": "ei",
+   "translation": "Bett",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "senga",
+    "indefPl": "senger",
+    "defPl": "sengene",
+    "defSgAlt": "sengen"
+   },
+   "example": "Senga er stor.",
+   "exampleTranslation": "Das Bett ist groß."
+  },
+  {
+   "word": "ting",
+   "gender": "en",
+   "translation": "Ding, Sache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tingen",
+    "indefPl": "ting",
+    "defPl": "tingene"
+   },
+   "example": "Jeg har mange ting.",
+   "exampleTranslation": "Ich habe viele Sachen."
+  },
+  {
+   "word": "lete etter",
+   "translation": "suchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leter etter",
+    "preteritum": "lette etter",
+    "perfektum": "har lett etter"
+   },
+   "example": "Jeg leter etter nøkkelen.",
+   "exampleTranslation": "Ich suche den Schlüssel."
+  },
+  {
+   "word": "miste",
+   "translation": "verlieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mister",
+    "preteritum": "mistet",
+    "perfektum": "har mistet"
+   },
+   "example": "Jeg har mistet kofferten min.",
+   "exampleTranslation": "Ich habe meinen Koffer verloren."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi har en liten, gammel bil.",
+   "de": "Wir haben ein kleines, altes Auto."
+  },
+  {
+   "no": "Det er et lite problem.",
+   "de": "Das ist ein kleines Problem."
+  },
+  {
+   "no": "Barna er små.",
+   "de": "Die Kinder sind klein."
+  },
+  {
+   "no": "Bordet er rundt og laget av tre.",
+   "de": "Der Tisch ist rund und aus Holz."
+  },
+  {
+   "no": "Kofferten er stor og tung.",
+   "de": "Der Koffer ist groß und schwer."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hittegods",
+   "situation": "Ein Reisender sucht seinen Koffer am Flughafen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Reisende",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei. Jeg har mistet kofferten min.",
+     "translation": "Hallo. Ich habe meinen Koffer verloren."
+    },
+    {
+     "speaker": "B",
+     "text": "Hvordan ser den ut?",
+     "translation": "Wie sieht er aus?"
+    },
+    {
+     "speaker": "A",
+     "text": "Den er stor og svart, med et lite, rødt merke.",
+     "translation": "Er ist groß und schwarz, mit einem kleinen, roten Anhänger."
+    },
+    {
+     "speaker": "B",
+     "text": "Er den av plast?",
+     "translation": "Ist er aus Plastik?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, og den er ganske tung.",
+     "translation": "Ja, und er ist ziemlich schwer."
+    },
+    {
+     "speaker": "B",
+     "text": "Et øyeblikk … Er det denne?",
+     "translation": "Einen Moment … Ist es dieser?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M09-L03-E01",
+   "type": "choose_word",
+   "sentence": "Vi har et ___ hus.",
+   "sentenceTranslation": "Wir haben ein kleines Haus.",
+   "options": [
+    "lite",
+    "liten",
+    "små"
+   ],
+   "answer": "lite",
+   "rule": "A1-liten"
+  },
+  {
+   "id": "A1-M09-L03-E02",
+   "type": "choose_word",
+   "sentence": "Barna er ___.",
+   "sentenceTranslation": "Die Kinder sind klein.",
+   "options": [
+    "små",
+    "lite",
+    "litene"
+   ],
+   "answer": "små",
+   "rule": "A1-liten"
+  },
+  {
+   "id": "A1-M09-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det er en ___ hund.",
+   "sentenceTranslation": "Das ist ein kleiner Hund.",
+   "options": [
+    "liten",
+    "lite",
+    "små"
+   ],
+   "answer": "liten",
+   "rule": "A1-liten"
+  },
+  {
+   "id": "A1-M09-L03-E04",
+   "type": "choose_word",
+   "sentence": "Bordet er ___.",
+   "sentenceTranslation": "Der Tisch ist rund.",
+   "options": [
+    "rundt",
+    "rund",
+    "runde"
+   ],
+   "answer": "rundt",
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E05",
+   "type": "adjective_agreement",
+   "question": "et (gammel) hus",
+   "questionNote": "Richtige Form",
+   "accepted": [
+    "et gammelt hus",
+    "gammelt"
+   ],
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E06",
+   "type": "adjective_agreement",
+   "question": "(gammel) bøker",
+   "questionNote": "Plural",
+   "accepted": [
+    "gamle bøker",
+    "gamle"
+   ],
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E07",
+   "type": "translate_to_no",
+   "question": "Das ist ein kleines Problem.",
+   "accepted": [
+    "Det er et lite problem."
+   ],
+   "rule": "A1-liten",
+   "hints": [
+    {
+     "match": "et liten",
+     "kind": "form",
+     "explanation": "et-Wort: lite."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L03-E08",
+   "type": "translate_to_no",
+   "question": "Der Koffer ist groß und schwer.",
+   "accepted": [
+    "Kofferten er stor og tung."
+   ],
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E09",
+   "type": "translate_to_no",
+   "question": "Der Tisch ist aus Holz.",
+   "accepted": [
+    "Bordet er av tre.",
+    "Bordet er laget av tre."
+   ],
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E10",
+   "type": "fix_error",
+   "question": "Vi har to liten barn.",
+   "accepted": [
+    "Vi har to små barn."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural von liten: små.",
+   "rule": "A1-liten"
+  },
+  {
+   "id": "A1-M09-L03-E11",
+   "type": "fix_error",
+   "question": "Huset er gammel.",
+   "accepted": [
+    "Huset er gammelt."
+   ],
+   "errorKind": "form",
+   "explanation": "et-Wort: gammelt.",
+   "rule": "A1-beskrive-ting"
+  },
+  {
+   "id": "A1-M09-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wie sieht der Koffer aus?",
+   "audio": "Den er stor og svart, med et lite, rødt merke.",
+   "options": [
+    "Groß, schwarz, kleiner roter Anhänger",
+    "Klein, rot",
+    "Groß, blau, ohne Anhänger"
+   ],
+   "answer": "Groß, schwarz, kleiner roter Anhänger"
+  },
+  {
+   "id": "A1-M09-L03-E13",
+   "type": "dictation",
+   "audio": "Det er et lite problem.",
+   "explanation": "Das ist ein kleines Problem."
+  },
+  {
+   "id": "A1-M09-L03-E14",
+   "type": "dictation",
+   "audio": "Kofferten er stor og tung.",
+   "explanation": "Der Koffer ist groß und schwer."
+  },
+  {
+   "id": "A1-M09-L03-E15",
+   "type": "describe_situation",
+   "task": "Du hast etwas verloren (Tasche, Schlüssel, Jacke …). Beschreibe es genau für das Fundbüro (4 Sätze).",
+   "useWords": [
+    "Jeg har mistet …",
+    "Den/Det er …",
+    "liten / lite",
+    "av",
+    "farge",
+    "gammel"
+   ],
+   "sample": [
+    "Jeg har mistet veska mi.",
+    "Den er lita og brun.",
+    "Den er av skinn og ganske gammel.",
+    "I veska er det en svart lommebok."
+   ],
+   "criteria": [
+    "Adjektive passen zum Geschlecht.",
+    "liten / lita / lite / små richtig.",
+    "Material mit «av»."
+   ]
+  },
+  {
+   "id": "A1-M09-L03-E16",
+   "type": "speak_record",
+   "text": "Jeg har mistet kofferten min.",
+   "translation": "Ich habe meinen Koffer verloren."
+  }
+ ]
+}

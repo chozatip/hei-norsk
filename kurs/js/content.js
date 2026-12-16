@@ -49,7 +49,7 @@ export function formsList(v) {
   const f = v.forms || {};
   if (v.partOfSpeech === 'noun') return [['unbestimmt Sg.', display(v)], ['bestimmt Sg.', f.defSg], ['unbestimmt Pl.', f.indefPl], ['bestimmt Pl.', f.defPl]].filter(x => x[1]);
   if (v.partOfSpeech === 'verb') return [['Infinitiv', 'å ' + v.word], ['Presens', f.presens], ['Preteritum', f.preteritum], ['Presens perfektum', f.perfektum]].filter(x => x[1]);
-  if (v.partOfSpeech === 'adjective') return [['m./f.', v.word], ['Neutrum', f.neuter], ['Plural/bestimmt', f.plural], ['Komparativ', f.comparative], ['Superlativ', f.superlative]].filter(x => x[1]);
+  if (v.partOfSpeech === 'adjective') return [[f.fem ? 'm.' : 'm./f.', v.word], ['f.', f.fem], ['Neutrum', f.neuter], [f.definite ? 'Plural' : 'Plural/bestimmt', f.plural], ['bestimmt', f.definite], ['Komparativ', f.comparative], ['Superlativ', f.superlative]].filter(x => x[1]);
   return [];
 }
 // Text, der als eine Aufnahme für die Formen abgespielt wird

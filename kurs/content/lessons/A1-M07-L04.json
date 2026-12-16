@@ -1,0 +1,479 @@
+{
+ "id": "A1-M07-L04",
+ "level": "A1",
+ "module": 7,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Objektformen: meg, deg, ham …",
+ "objectives": [
+  "Die Objektformen der Pronomen kennen",
+  "Pronomen nach Verben und Präpositionen benutzen"
+ ],
+ "prerequisites": [
+  "A1-M07-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-objekt",
+   "title": "mich, dich, ihn …",
+   "explanation": [
+    "Nach Verben und Präpositionen stehen Objektformen: Hun ser meg. (Sie sieht mich.) Kom til meg! (Komm zu mir!)",
+    "Norwegisch unterscheidet nicht zwischen «mir» und «mich»: beides heißt «meg».",
+    "Aussprache: meg [mæi], deg [dæi], seg [sæi].",
+    "«ham» und «han» sind als Objektform beide korrekt: Jeg ser ham / han."
+   ],
+   "table": {
+    "head": [
+     "Subjekt",
+     "Objekt",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "meg",
+      "mich / mir"
+     ],
+     [
+      "du",
+      "deg",
+      "dich / dir"
+     ],
+     [
+      "han",
+      "ham / han",
+      "ihn / ihm"
+     ],
+     [
+      "hun",
+      "henne",
+      "sie / ihr"
+     ],
+     [
+      "den / det",
+      "den / det",
+      "ihn, sie, es"
+     ],
+     [
+      "vi",
+      "oss",
+      "uns"
+     ],
+     [
+      "dere",
+      "dere",
+      "euch"
+     ],
+     [
+      "de",
+      "dem",
+      "sie / ihnen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kan du hjelpe meg?",
+     "de": "Kannst du mir helfen?"
+    },
+    {
+     "no": "Jeg ringer deg i kveld.",
+     "de": "Ich rufe dich heute Abend an."
+    },
+    {
+     "no": "Vi besøker dem på søndag.",
+     "de": "Wir besuchen sie am Sonntag."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun ser jeg.",
+     "right": "Hun ser meg.",
+     "why": "Nach dem Verb: Objektform meg."
+    },
+    {
+     "wrong": "med de",
+     "right": "med dem",
+     "why": "Nach Präpositionen: dem."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hjelpe",
+   "translation": "helfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hjelper",
+    "preteritum": "hjalp",
+    "perfektum": "har hjulpet"
+   },
+   "example": "Kan du hjelpe meg?",
+   "exampleTranslation": "Kannst du mir helfen?"
+  },
+  {
+   "word": "ringe",
+   "translation": "anrufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ringer",
+    "preteritum": "ringte",
+    "perfektum": "har ringt"
+   },
+   "example": "Jeg ringer deg i morgen.",
+   "exampleTranslation": "Ich rufe dich morgen an."
+  },
+  {
+   "word": "besøke",
+   "translation": "besuchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "besøker",
+    "preteritum": "besøkte",
+    "perfektum": "har besøkt"
+   },
+   "example": "Vi besøker dem i helga.",
+   "exampleTranslation": "Wir besuchen sie am Wochenende."
+  },
+  {
+   "word": "kjenne",
+   "translation": "kennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner",
+    "preteritum": "kjente",
+    "perfektum": "har kjent"
+   },
+   "example": "Kjenner du henne?",
+   "exampleTranslation": "Kennst du sie?"
+  },
+  {
+   "word": "elske",
+   "translation": "lieben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "elsker",
+    "preteritum": "elsket",
+    "perfektum": "har elsket"
+   },
+   "example": "Jeg elsker deg.",
+   "exampleTranslation": "Ich liebe dich."
+  },
+  {
+   "word": "savne",
+   "translation": "vermissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "savner",
+    "preteritum": "savnet",
+    "perfektum": "har savnet"
+   },
+   "example": "Jeg savner dere!",
+   "exampleTranslation": "Ich vermisse euch!"
+  },
+  {
+   "word": "vente",
+   "translation": "warten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "venter",
+    "preteritum": "ventet",
+    "perfektum": "har ventet"
+   },
+   "example": "Vent på meg!",
+   "exampleTranslation": "Warte auf mich!"
+  },
+  {
+   "word": "meg",
+   "translation": "mich, mir",
+   "partOfSpeech": "pronoun",
+   "example": "Hjelp meg!",
+   "exampleTranslation": "Hilf mir!"
+  },
+  {
+   "word": "deg",
+   "translation": "dich, dir",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg ser deg.",
+   "exampleTranslation": "Ich sehe dich."
+  },
+  {
+   "word": "henne",
+   "translation": "sie, ihr (Objekt)",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg kjenner henne.",
+   "exampleTranslation": "Ich kenne sie."
+  },
+  {
+   "word": "oss",
+   "translation": "uns",
+   "partOfSpeech": "pronoun",
+   "example": "Kom til oss!",
+   "exampleTranslation": "Komm zu uns!"
+  },
+  {
+   "word": "dem",
+   "translation": "sie, ihnen (Plural, Objekt)",
+   "partOfSpeech": "pronoun",
+   "example": "Vi ringer dem.",
+   "exampleTranslation": "Wir rufen sie an."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kan du hjelpe meg?",
+   "de": "Kannst du mir helfen?"
+  },
+  {
+   "no": "Jeg elsker deg.",
+   "de": "Ich liebe dich."
+  },
+  {
+   "no": "Kjenner du henne?",
+   "de": "Kennst du sie?"
+  },
+  {
+   "no": "Vi besøker dem på søndag.",
+   "de": "Wir besuchen sie am Sonntag."
+  },
+  {
+   "no": "Vent på oss!",
+   "de": "Warte auf uns!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På telefonen",
+   "situation": "Lena ruft ihren Bruder an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lena",
+    "B": "Marius"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, Marius! Har du tid til å hjelpe meg på lørdag?",
+     "translation": "Hallo, Marius! Hast du Zeit, mir am Samstag zu helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, hva skal vi gjøre?",
+     "translation": "Ja, was machen wir?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg flytter. Kan du og Tina hjelpe oss?",
+     "translation": "Ich ziehe um. Könnt ihr, du und Tina, uns helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Klart det. Jeg ringer henne i kveld.",
+     "translation": "Klar. Ich rufe sie heute Abend an."
+    },
+    {
+     "speaker": "A",
+     "text": "Tusen takk! Jeg savner dere!",
+     "translation": "Tausend Dank! Ich vermisse euch!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M07-L04-E01",
+   "type": "choose_word",
+   "sentence": "Kan du hjelpe ___?",
+   "sentenceTranslation": "Kannst du mir helfen?",
+   "options": [
+    "meg",
+    "jeg",
+    "min"
+   ],
+   "answer": "meg",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ringer ___ i morgen.",
+   "sentenceTranslation": "Ich rufe dich morgen an.",
+   "options": [
+    "deg",
+    "du",
+    "din"
+   ],
+   "answer": "deg",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E03",
+   "type": "choose_word",
+   "sentence": "Det er Kari. Kjenner du ___?",
+   "sentenceTranslation": "Das ist Kari. Kennst du sie?",
+   "options": [
+    "henne",
+    "hun",
+    "hennes"
+   ],
+   "answer": "henne",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E04",
+   "type": "choose_word",
+   "sentence": "Barna er hjemme. Vi besøker ___.",
+   "sentenceTranslation": "Die Kinder sind zu Hause. Wir besuchen sie.",
+   "options": [
+    "dem",
+    "de",
+    "deres"
+   ],
+   "answer": "dem",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E05",
+   "type": "choose_word",
+   "sentence": "Vent på ___!",
+   "sentenceTranslation": "Wartet auf uns!",
+   "options": [
+    "oss",
+    "vi",
+    "vår"
+   ],
+   "answer": "oss",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E06",
+   "type": "translate_to_no",
+   "question": "Ich liebe dich.",
+   "accepted": [
+    "Jeg elsker deg."
+   ],
+   "rule": "A1-objekt",
+   "hints": [
+    {
+     "match": "elsker du",
+     "kind": "form",
+     "explanation": "Objektform: deg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M07-L04-E07",
+   "type": "translate_to_no",
+   "question": "Kennst du ihn?",
+   "accepted": [
+    "Kjenner du ham?",
+    "Kjenner du han?"
+   ],
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E08",
+   "type": "translate_to_no",
+   "question": "Wir vermissen euch.",
+   "accepted": [
+    "Vi savner dere."
+   ],
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E09",
+   "type": "fix_error",
+   "question": "Hun hjelper jeg.",
+   "accepted": [
+    "Hun hjelper meg."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach dem Verb: meg.",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E10",
+   "type": "fix_error",
+   "question": "Vi spiser middag med de.",
+   "accepted": [
+    "Vi spiser middag med dem."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Präposition: dem.",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E11",
+   "type": "build_sentence",
+   "question": "Kannst du uns helfen?",
+   "tokens": [
+    "Kan",
+    "du",
+    "hjelpe",
+    "oss?"
+   ],
+   "distractors": [
+    "vi",
+    "hjelper"
+   ],
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M07-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Warum ruft Lena an?",
+   "audio": "Jeg flytter. Kan du og Tina hjelpe oss?",
+   "options": [
+    "Sie zieht um.",
+    "Sie hat Geburtstag.",
+    "Sie ist krank."
+   ],
+   "answer": "Sie zieht um."
+  },
+  {
+   "id": "A1-M07-L04-E13",
+   "type": "dictation",
+   "audio": "Kan du hjelpe meg?",
+   "explanation": "Kannst du mir helfen?"
+  },
+  {
+   "id": "A1-M07-L04-E14",
+   "type": "dictation",
+   "audio": "Vi besøker dem på søndag.",
+   "explanation": "Wir besuchen sie am Sonntag."
+  },
+  {
+   "id": "A1-M07-L04-E15",
+   "type": "write_message",
+   "task": "Schreibe eine Nachricht an Freunde: Du lädst sie ein und bittest um Hilfe (mindestens 3 Objektpronomen).",
+   "useWords": [
+    "meg",
+    "deg",
+    "oss",
+    "dere",
+    "dem",
+    "hjelpe",
+    "besøke",
+    "ringe"
+   ],
+   "sample": "Hei Tom og Lisa! Kan dere hjelpe meg på lørdag? Jeg maler stua. Etterpå inviterer jeg dere på pizza. Ring meg i kveld!",
+   "criteria": [
+    "Objektformen nach Verb/Präposition (meg, dere, oss).",
+    "Keine Subjektform nach dem Verb.",
+    "V2 in jedem Satz."
+   ],
+   "minWords": 15
+  },
+  {
+   "id": "A1-M07-L04-E16",
+   "type": "speak_record",
+   "text": "Jeg savner dere!",
+   "translation": "Ich vermisse euch!"
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "A1-M10-L01",
+ "level": "A1",
+ "module": 10,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Die Wohnung und ihre Zimmer",
+ "objectives": [
+  "Zimmer und Teile der Wohnung benennen",
+  "Sagen, wo man wohnt und wie die Wohnung ist",
+  "Wohnungsanzeigen verstehen"
+ ],
+ "prerequisites": [
+  "A1-M09-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-bolig",
+   "title": "Wohnen auf Norwegisch",
+   "explanation": [
+    "Wohnformen: en leilighet (Wohnung), et hus / en enebolig (Einfamilienhaus), et rekkehus (Reihenhaus), en hybel (Zimmer für Studenten).",
+    "«wohnen in» = bo i: Jeg bor i en leilighet. «im 2. Stock» = i andre etasje.",
+    "In Anzeigen: 3-roms = 3 Zimmer (inkl. Wohnzimmer), soverom = Schlafzimmer, husleie = Miete.",
+    "Ein Zimmer betreten: inn på kjøkkenet, inn i stua. Im Zimmer: på kjøkkenet, på badet, på soverommet, i stua."
+   ],
+   "examples": [
+    {
+     "no": "Vi bor i en treroms leilighet.",
+     "de": "Wir wohnen in einer Dreizimmerwohnung."
+    },
+    {
+     "no": "Jeg er på kjøkkenet.",
+     "de": "Ich bin in der Küche."
+    },
+    {
+     "no": "Barna leker i stua.",
+     "de": "Die Kinder spielen im Wohnzimmer."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "i kjøkkenet",
+     "right": "på kjøkkenet",
+     "why": "Bei Küche, Bad, Schlafzimmer meist «på»."
+    },
+    {
+     "wrong": "Jeg bor på en leilighet.",
+     "right": "Jeg bor i en leilighet.",
+     "why": "wohnen IN einer Wohnung: i."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stue",
+   "gender": "ei",
+   "translation": "Wohnzimmer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stua",
+    "indefPl": "stuer",
+    "defPl": "stuene",
+    "defSgAlt": "stuen"
+   },
+   "example": "Stua er stor og lys.",
+   "exampleTranslation": "Das Wohnzimmer ist groß und hell."
+  },
+  {
+   "word": "kjøkken",
+   "gender": "et",
+   "translation": "Küche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøkkenet",
+    "indefPl": "kjøkken",
+    "defPl": "kjøkkenene"
+   },
+   "example": "Kjøkkenet er nytt.",
+   "exampleTranslation": "Die Küche ist neu."
+  },
+  {
+   "word": "bad",
+   "gender": "et",
+   "translation": "Bad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "badet",
+    "indefPl": "bad",
+    "defPl": "badene"
+   },
+   "example": "Badet er lite.",
+   "exampleTranslation": "Das Bad ist klein."
+  },
+  {
+   "word": "soverom",
+   "gender": "et",
+   "translation": "Schlafzimmer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "soverommet",
+    "indefPl": "soverom",
+    "defPl": "soverommene"
+   },
+   "example": "Leiligheten har to soverom.",
+   "exampleTranslation": "Die Wohnung hat zwei Schlafzimmer."
+  },
+  {
+   "word": "gang",
+   "gender": "en",
+   "translation": "Flur",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gangen",
+    "indefPl": "ganger",
+    "defPl": "gangene"
+   },
+   "example": "Skoene står i gangen.",
+   "exampleTranslation": "Die Schuhe stehen im Flur."
+  },
+  {
+   "word": "balkong",
+   "gender": "en",
+   "translation": "Balkon",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "balkongen",
+    "indefPl": "balkonger",
+    "defPl": "balkongene"
+   },
+   "example": "Vi spiser frokost på balkongen.",
+   "exampleTranslation": "Wir frühstücken auf dem Balkon."
+  },
+  {
+   "word": "kjeller",
+   "gender": "en",
+   "translation": "Keller",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjelleren",
+    "indefPl": "kjellere",
+    "defPl": "kjellerne"
+   },
+   "example": "Syklene står i kjelleren.",
+   "exampleTranslation": "Die Fahrräder stehen im Keller."
+  },
+  {
+   "word": "rekkehus",
+   "gender": "et",
+   "translation": "Reihenhaus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rekkehuset",
+    "indefPl": "rekkehus",
+    "defPl": "rekkehusene"
+   },
+   "example": "De bor i et rekkehus.",
+   "exampleTranslation": "Sie wohnen in einem Reihenhaus."
+  },
+  {
+   "word": "hybel",
+   "gender": "en",
+   "translation": "Studentenzimmer, möbliertes Zimmer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hybelen",
+    "indefPl": "hybler",
+    "defPl": "hyblene"
+   },
+   "example": "Studenten leier en hybel.",
+   "exampleTranslation": "Der Student mietet ein Zimmer."
+  },
+  {
+   "word": "husleie",
+   "gender": "ei",
+   "translation": "Miete",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Husleia er tolv tusen kroner.",
+   "exampleTranslation": "Die Miete beträgt zwölftausend Kronen."
+  },
+  {
+   "word": "leie",
+   "translation": "mieten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leier",
+    "preteritum": "leide",
+    "perfektum": "har leid"
+   },
+   "example": "Vi leier en leilighet.",
+   "exampleTranslation": "Wir mieten eine Wohnung."
+  },
+  {
+   "word": "eie",
+   "translation": "besitzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "eier",
+    "preteritum": "eide",
+    "perfektum": "har eid"
+   },
+   "example": "De eier huset.",
+   "exampleTranslation": "Ihnen gehört das Haus."
+  },
+  {
+   "word": "bo",
+   "translation": "wohnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bor",
+    "preteritum": "bodde",
+    "perfektum": "har bodd"
+   },
+   "example": "Hvor bor du?",
+   "exampleTranslation": "Wo wohnst du?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg bor i en leilighet i tredje etasje.",
+   "de": "Ich wohne in einer Wohnung im dritten Stock."
+  },
+  {
+   "no": "Leiligheten har stue, kjøkken, bad og to soverom.",
+   "de": "Die Wohnung hat Wohnzimmer, Küche, Bad und zwei Schlafzimmer."
+  },
+  {
+   "no": "Mor lager mat på kjøkkenet.",
+   "de": "Mutter kocht in der Küche."
+  },
+  {
+   "no": "Husleia er ganske høy.",
+   "de": "Die Miete ist ziemlich hoch."
+  },
+  {
+   "no": "Vi leier, vi eier ikke.",
+   "de": "Wir mieten, wir besitzen nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Visning",
+   "situation": "Besichtigung einer Mietwohnung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Utleier",
+    "B": "Sofie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Velkommen! Her er gangen, og der er stua.",
+     "translation": "Willkommen! Hier ist der Flur, und dort ist das Wohnzimmer."
+    },
+    {
+     "speaker": "B",
+     "text": "Så lys! Hvor mange soverom er det?",
+     "translation": "So hell! Wie viele Schlafzimmer gibt es?"
+    },
+    {
+     "speaker": "A",
+     "text": "To soverom, og badet er nytt.",
+     "translation": "Zwei Schlafzimmer, und das Bad ist neu."
+    },
+    {
+     "speaker": "B",
+     "text": "Har leiligheten balkong?",
+     "translation": "Hat die Wohnung einen Balkon?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, en liten balkong mot sør.",
+     "translation": "Ja, einen kleinen Balkon nach Süden."
+    },
+    {
+     "speaker": "B",
+     "text": "Og hva er husleia?",
+     "translation": "Und wie hoch ist die Miete?"
+    },
+    {
+     "speaker": "A",
+     "text": "Elleve tusen kroner i måneden.",
+     "translation": "Elftausend Kronen im Monat."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M10-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg lager middag ___ kjøkkenet.",
+   "sentenceTranslation": "Ich koche in der Küche.",
+   "options": [
+    "på",
+    "i",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E02",
+   "type": "choose_word",
+   "sentence": "Vi bor ___ et rekkehus.",
+   "sentenceTranslation": "Wir wohnen in einem Reihenhaus.",
+   "options": [
+    "i",
+    "på",
+    "til"
+   ],
+   "answer": "i",
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E03",
+   "type": "choose_word",
+   "sentence": "Man schläft im ___.",
+   "sentenceTranslation": "Man schläft im Schlafzimmer.",
+   "options": [
+    "soverommet",
+    "kjøkkenet",
+    "badet"
+   ],
+   "answer": "soverommet",
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E04",
+   "type": "choose_word",
+   "sentence": "Syklene står i ___.",
+   "sentenceTranslation": "Die Fahrräder stehen im Keller.",
+   "options": [
+    "kjelleren",
+    "stua",
+    "senga"
+   ],
+   "answer": "kjelleren",
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E05",
+   "type": "translate_to_no",
+   "question": "Ich wohne in einer Wohnung.",
+   "accepted": [
+    "Jeg bor i en leilighet."
+   ],
+   "rule": "A1-bolig",
+   "hints": [
+    {
+     "match": "bor på en leilighet",
+     "kind": "word",
+     "explanation": "bo i."
+    }
+   ]
+  },
+  {
+   "id": "A1-M10-L01-E06",
+   "type": "translate_to_no",
+   "question": "Die Wohnung hat zwei Schlafzimmer.",
+   "accepted": [
+    "Leiligheten har to soverom."
+   ],
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E07",
+   "type": "translate_to_no",
+   "question": "Wie hoch ist die Miete?",
+   "accepted": [
+    "Hva er husleia?",
+    "Hvor mye er husleia?",
+    "Hva er husleien?",
+    "Hvor høy er husleia?"
+   ],
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E08",
+   "type": "fix_error",
+   "question": "Han er i badet.",
+   "accepted": [
+    "Han er på badet."
+   ],
+   "errorKind": "word",
+   "explanation": "Bad, Küche, Schlafzimmer: på.",
+   "rule": "A1-bolig"
+  },
+  {
+   "id": "A1-M10-L01-E09",
+   "type": "listen_choice",
+   "prompt": "Wie hoch ist die Miete?",
+   "audio": "Elleve tusen kroner i måneden.",
+   "options": [
+    "11 000 Kronen im Monat",
+    "12 000 Kronen im Monat",
+    "11 000 Kronen im Jahr"
+   ],
+   "answer": "11 000 Kronen im Monat"
+  },
+  {
+   "id": "A1-M10-L01-E10",
+   "type": "listen_choice",
+   "prompt": "Was ist neu?",
+   "audio": "To soverom, og badet er nytt.",
+   "options": [
+    "Das Bad",
+    "Die Küche",
+    "Der Balkon"
+   ],
+   "answer": "Das Bad"
+  },
+  {
+   "id": "A1-M10-L01-E11",
+   "type": "dictation",
+   "audio": "Leiligheten har stue, kjøkken og bad.",
+   "explanation": "Die Wohnung hat Wohnzimmer, Küche und Bad."
+  },
+  {
+   "id": "A1-M10-L01-E12",
+   "type": "dictation",
+   "audio": "Vi leier en leilighet.",
+   "explanation": "Wir mieten eine Wohnung."
+  },
+  {
+   "id": "A1-M10-L01-E13",
+   "type": "reading",
+   "title": "Annonse: Leilighet til leie",
+   "text": [
+    {
+     "no": "Fin treroms leilighet i Bergen sentrum.",
+     "de": "Schöne Dreizimmerwohnung im Zentrum von Bergen."
+    },
+    {
+     "no": "Leiligheten ligger i fjerde etasje og har heis.",
+     "de": "Die Wohnung liegt im vierten Stock und hat einen Aufzug."
+    },
+    {
+     "no": "Den har stor stue, nytt kjøkken, bad og to soverom.",
+     "de": "Sie hat ein großes Wohnzimmer, eine neue Küche, ein Bad und zwei Schlafzimmer."
+    },
+    {
+     "no": "Balkong mot vest. Ingen dyr.",
+     "de": "Balkon nach Westen. Keine Haustiere."
+    },
+    {
+     "no": "Husleie: 14 000 kroner i måneden.",
+     "de": "Miete: 14 000 Kronen im Monat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "In welchem Stock liegt die Wohnung?",
+     "options": [
+      "Im vierten",
+      "Im zweiten",
+      "Im Erdgeschoss"
+     ],
+     "answer": "Im vierten"
+    },
+    {
+     "q": "Wie viele Schlafzimmer hat sie?",
+     "options": [
+      "Zwei",
+      "Drei",
+      "Eins"
+     ],
+     "answer": "Zwei"
+    },
+    {
+     "q": "Darf man einen Hund haben?",
+     "options": [
+      "Nein",
+      "Ja",
+      "Nur kleine Hunde"
+     ],
+     "answer": "Nein"
+    }
+   ]
+  },
+  {
+   "id": "A1-M10-L01-E14",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Wohnung oder dein Haus (5 Sätze): Wo, wie groß, welche Zimmer, was gefällt dir?",
+   "useWords": [
+    "Jeg bor i …",
+    "i … etasje",
+    "stue",
+    "kjøkken",
+    "soverom",
+    "bad",
+    "balkong",
+    "stor",
+    "lys"
+   ],
+   "sample": [
+    "Jeg bor i en leilighet i Leipzig.",
+    "Den ligger i andre etasje.",
+    "Den har stue, kjøkken, bad og ett soverom.",
+    "Stua er stor og lys.",
+    "Jeg liker balkongen best."
+   ],
+   "criteria": [
+    "bo i + Wohnform, på kjøkkenet/badet.",
+    "Adjektiv passt zum Substantiv.",
+    "V2 in jedem Satz."
+   ]
+  },
+  {
+   "id": "A1-M10-L01-E15",
+   "type": "speak_record",
+   "text": "Hvor mange soverom er det?",
+   "translation": "Wie viele Schlafzimmer gibt es?"
+  }
+ ]
+}

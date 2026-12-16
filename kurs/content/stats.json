@@ -1,48 +1,53 @@
 {
- "generatedAt": "2026-12-16T21:22:45.632Z",
- "lessons": 33,
- "uniqueWords": 346,
- "handExercises": 570,
- "exerciseTypesUsed": 24,
+ "generatedAt": "2026-12-16T21:33:46.448Z",
+ "lessons": 49,
+ "uniqueWords": 511,
+ "handExercises": 825,
+ "exerciseTypesUsed": 25,
  "byType": {
-  "listen_choice": 62,
-  "choose_word": 83,
+  "listen_choice": 86,
+  "choose_word": 143,
   "listen_input": 21,
-  "speak_record": 42,
-  "open_question": 13,
+  "speak_record": 58,
+  "open_question": 16,
   "word_input": 27,
-  "fix_error": 47,
+  "fix_error": 75,
   "choose_translation": 5,
-  "dictation": 61,
-  "translate_to_de": 21,
-  "translate_to_no": 81,
-  "build_sentence": 25,
-  "dialogue_continue": 9,
+  "dictation": 90,
+  "translate_to_de": 22,
+  "translate_to_no": 133,
+  "build_sentence": 29,
+  "dialogue_continue": 10,
   "dialogue_build": 1,
-  "write_message": 6,
-  "describe_situation": 7,
-  "choose_preposition": 3,
-  "gap_fill": 5,
-  "reading": 4,
+  "write_message": 8,
+  "describe_situation": 18,
+  "choose_preposition": 15,
+  "gap_fill": 7,
+  "reading": 5,
   "verb_conjugation": 6,
   "noun_form": 25,
   "retell": 1,
   "make_question": 10,
-  "make_negation": 5
+  "make_negation": 5,
+  "adjective_agreement": 9
  },
  "byLevel": {
   "A1": {
-   "lessons": 33,
+   "lessons": 49,
    "modules": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
    ],
-   "words": 346,
-   "exercises": 570
+   "words": 511,
+   "exercises": 825
   }
  },
  "lessonList": [
@@ -273,6 +278,118 @@
   {
    "id": "A1-M06-L06",
    "title": "Monate und Jahreszeiten",
+   "words": 12,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M07-L01",
+   "title": "Die Familie",
+   "words": 17,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M07-L02",
+   "title": "Menschen beschreiben",
+   "words": 15,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M07-L03",
+   "title": "Possessivpronomen: min, din, hans …",
+   "words": 12,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M07-L04",
+   "title": "Objektformen: meg, deg, ham …",
+   "words": 12,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M08-L01",
+   "title": "Mein Tagesablauf",
+   "words": 16,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M08-L02",
+   "title": "Reflexive Verben: seg",
+   "words": 10,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M08-L03",
+   "title": "Wie oft? Häufigkeitsadverbien",
+   "words": 11,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M08-L04",
+   "title": "Zeitangaben: i, på, om, før, etter",
+   "words": 11,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M09-L01",
+   "title": "Adjektive: stor, stort, store",
+   "words": 12,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M09-L02",
+   "title": "Farben",
+   "words": 13,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M09-L03",
+   "title": "Größe, Form und Material",
+   "words": 15,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M09-L04",
+   "title": "Adjektive im Satz: Gefühle und Meinungen",
+   "words": 14,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M10-L01",
+   "title": "Die Wohnung und ihre Zimmer",
+   "words": 13,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M10-L02",
+   "title": "Möbel und Haushaltsgegenstände",
+   "words": 15,
+   "exercises": 14,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M10-L03",
+   "title": "Wo ist das? Präpositionen des Ortes",
+   "words": 11,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M10-L04",
+   "title": "Det er … / Det står … : Was gibt es wo?",
    "words": 12,
    "exercises": 15,
    "dialogues": 1

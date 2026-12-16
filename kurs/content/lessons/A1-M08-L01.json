@@ -1,0 +1,524 @@
+{
+ "id": "A1-M08-L01",
+ "level": "A1",
+ "module": 8,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Mein Tagesablauf",
+ "objectives": [
+  "Alltägliche Handlungen benennen",
+  "Den eigenen Tag in der richtigen Reihenfolge beschreiben",
+  "først, så, etterpå, til slutt benutzen"
+ ],
+ "prerequisites": [
+  "A1-M07-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-dagen",
+   "title": "Reihenfolge im Tagesablauf",
+   "explanation": [
+    "Mit først (zuerst), så / deretter (dann), etterpå (danach) und til slutt (zum Schluss) ordnet man Handlungen.",
+    "Steht eines dieser Wörter am Satzanfang, folgt das Verb (V2): Så spiser jeg frokost.",
+    "Verben mit «på/til» + Ort: gå på jobb (zur Arbeit gehen), gå på skolen, dra hjem (nach Hause fahren)."
+   ],
+   "examples": [
+    {
+     "no": "Først står jeg opp, så dusjer jeg.",
+     "de": "Zuerst stehe ich auf, dann dusche ich."
+    },
+    {
+     "no": "Etterpå går jeg på jobb.",
+     "de": "Danach gehe ich zur Arbeit."
+    },
+    {
+     "no": "Til slutt ser jeg på TV.",
+     "de": "Zum Schluss sehe ich fern."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Så jeg spiser frokost.",
+     "right": "Så spiser jeg frokost.",
+     "why": "V2: Nach «så» am Satzanfang kommt das Verb."
+    },
+    {
+     "wrong": "gå til jobb",
+     "right": "gå på jobb",
+     "why": "Feste Wendung: på jobb."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Mahlzeiten in Norwegen",
+   "text": [
+    "Norweger essen meist vier Mahlzeiten: frokost (Frühstück), lunsj (gegen 11–12 Uhr, oft belegte Brote = matpakke), middag (die warme Hauptmahlzeit, oft schon um 16–17 Uhr) und kveldsmat (kleines Abendbrot).",
+    "«middag» ist also NICHT das deutsche Mittagessen, sondern das warme Essen am späten Nachmittag."
+   ],
+   "examples": [
+    {
+     "no": "Vi spiser middag klokka fem.",
+     "de": "Wir essen um fünf warm."
+    },
+    {
+     "no": "Jeg har med matpakke på jobb.",
+     "de": "Ich nehme belegte Brote mit zur Arbeit."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stå opp",
+   "translation": "aufstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "står opp",
+    "preteritum": "sto opp",
+    "perfektum": "har stått opp"
+   },
+   "example": "Jeg står opp klokka sju.",
+   "exampleTranslation": "Ich stehe um sieben auf."
+  },
+  {
+   "word": "dusje",
+   "translation": "duschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "dusjer",
+    "preteritum": "dusjet",
+    "perfektum": "har dusjet"
+   },
+   "example": "Jeg dusjer om morgenen.",
+   "exampleTranslation": "Ich dusche morgens."
+  },
+  {
+   "word": "spise",
+   "translation": "essen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spiser",
+    "preteritum": "spiste",
+    "perfektum": "har spist"
+   },
+   "example": "Vi spiser frokost sammen.",
+   "exampleTranslation": "Wir frühstücken zusammen."
+  },
+  {
+   "word": "gå",
+   "translation": "gehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går",
+    "preteritum": "gikk",
+    "perfektum": "har gått"
+   },
+   "example": "Jeg går på jobb klokka åtte.",
+   "exampleTranslation": "Ich gehe um acht zur Arbeit."
+  },
+  {
+   "word": "jobbe",
+   "translation": "arbeiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "jobber",
+    "preteritum": "jobbet",
+    "perfektum": "har jobbet"
+   },
+   "example": "Hun jobber til klokka fire.",
+   "exampleTranslation": "Sie arbeitet bis vier."
+  },
+  {
+   "word": "handle",
+   "translation": "einkaufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "handler",
+    "preteritum": "handlet",
+    "perfektum": "har handlet"
+   },
+   "example": "Etter jobb handler jeg.",
+   "exampleTranslation": "Nach der Arbeit kaufe ich ein."
+  },
+  {
+   "word": "lage",
+   "translation": "machen, zubereiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lager",
+    "preteritum": "laget",
+    "perfektum": "har laget"
+   },
+   "example": "Jeg lager middag.",
+   "exampleTranslation": "Ich koche das Abendessen."
+  },
+  {
+   "word": "se på",
+   "translation": "ansehen, schauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser på",
+    "preteritum": "så på",
+    "perfektum": "har sett på"
+   },
+   "example": "Vi ser på TV.",
+   "exampleTranslation": "Wir sehen fern."
+  },
+  {
+   "word": "sove",
+   "translation": "schlafen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sover",
+    "preteritum": "sov",
+    "perfektum": "har sovet"
+   },
+   "example": "Babyen sover.",
+   "exampleTranslation": "Das Baby schläft."
+  },
+  {
+   "word": "komme hjem",
+   "translation": "nach Hause kommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer hjem",
+    "preteritum": "kom hjem",
+    "perfektum": "har kommet hjem"
+   },
+   "example": "Jeg kommer hjem klokka fem.",
+   "exampleTranslation": "Ich komme um fünf nach Hause."
+  },
+  {
+   "word": "frokost",
+   "gender": "en",
+   "translation": "Frühstück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "frokosten",
+    "indefPl": "frokoster",
+    "defPl": "frokostene"
+   },
+   "example": "Frokosten er klar.",
+   "exampleTranslation": "Das Frühstück ist fertig."
+  },
+  {
+   "word": "lunsj",
+   "gender": "en",
+   "translation": "Mittagessen (leicht, mittags)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lunsjen",
+    "indefPl": "lunsjer",
+    "defPl": "lunsjene"
+   },
+   "example": "Vi spiser lunsj klokka elleve.",
+   "exampleTranslation": "Wir essen um elf zu Mittag."
+  },
+  {
+   "word": "middag",
+   "gender": "en",
+   "translation": "Hauptmahlzeit (nachmittags/abends)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "middagen",
+    "indefPl": "middager",
+    "defPl": "middagene"
+   },
+   "example": "Middagen er klokka fem.",
+   "exampleTranslation": "Das Essen ist um fünf."
+  },
+  {
+   "word": "først",
+   "translation": "zuerst",
+   "partOfSpeech": "adverb",
+   "example": "Først dusjer jeg.",
+   "exampleTranslation": "Zuerst dusche ich."
+  },
+  {
+   "word": "etterpå",
+   "translation": "danach",
+   "partOfSpeech": "adverb",
+   "example": "Etterpå drikker jeg kaffe.",
+   "exampleTranslation": "Danach trinke ich Kaffee."
+  },
+  {
+   "word": "til slutt",
+   "translation": "zum Schluss",
+   "partOfSpeech": "adverb",
+   "example": "Til slutt legger jeg meg.",
+   "exampleTranslation": "Zum Schluss gehe ich ins Bett."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg står opp klokka halv sju.",
+   "de": "Ich stehe um halb sieben auf."
+  },
+  {
+   "no": "Først dusjer jeg, så spiser jeg frokost.",
+   "de": "Zuerst dusche ich, dann frühstücke ich."
+  },
+  {
+   "no": "Jeg går på jobb klokka åtte.",
+   "de": "Ich gehe um acht zur Arbeit."
+  },
+  {
+   "no": "Etter jobb handler jeg og lager middag.",
+   "de": "Nach der Arbeit kaufe ich ein und koche."
+  },
+  {
+   "no": "Om kvelden ser jeg på TV.",
+   "de": "Abends sehe ich fern."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En vanlig dag",
+   "situation": "Eine Kollegin fragt nach Thomas’ Alltag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Eva",
+    "B": "Thomas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når står du opp om morgenen?",
+     "translation": "Wann stehst du morgens auf?"
+    },
+    {
+     "speaker": "B",
+     "text": "Klokka seks. Først løper jeg en tur, så dusjer jeg.",
+     "translation": "Um sechs. Zuerst gehe ich laufen, dann dusche ich."
+    },
+    {
+     "speaker": "A",
+     "text": "Så tidlig! Spiser du frokost hjemme?",
+     "translation": "So früh! Frühstückst du zu Hause?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg spiser på jobben. Etter jobb henter jeg barna.",
+     "translation": "Nein, ich esse bei der Arbeit. Nach der Arbeit hole ich die Kinder ab."
+    },
+    {
+     "speaker": "A",
+     "text": "Og om kvelden?",
+     "translation": "Und abends?"
+    },
+    {
+     "speaker": "B",
+     "text": "Da lager vi middag, og så leser jeg litt.",
+     "translation": "Da kochen wir, und dann lese ich ein bisschen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M08-L01-E01",
+   "type": "choose_word",
+   "sentence": "Først dusjer jeg, ___ spiser jeg frokost.",
+   "sentenceTranslation": "Zuerst dusche ich, dann frühstücke ich.",
+   "options": [
+    "så",
+    "og",
+    "til slutt"
+   ],
+   "answer": "så",
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg går ___ jobb klokka åtte.",
+   "sentenceTranslation": "Ich gehe um acht zur Arbeit.",
+   "options": [
+    "på",
+    "til",
+    "i"
+   ],
+   "answer": "på",
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E03",
+   "type": "choose_word",
+   "sentence": "Om morgenen spiser vi ___.",
+   "sentenceTranslation": "Morgens frühstücken wir.",
+   "options": [
+    "frokost",
+    "middag",
+    "kveldsmat"
+   ],
+   "answer": "frokost",
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E04",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Danach trinke ich Kaffee.",
+   "questionLang": "de",
+   "options": [
+    "Etterpå drikker jeg kaffe.",
+    "Etterpå jeg drikker kaffe.",
+    "Etterpå drikker kaffe jeg."
+   ],
+   "answer": "Etterpå drikker jeg kaffe.",
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E05",
+   "type": "translate_to_no",
+   "question": "Ich stehe um sieben Uhr auf.",
+   "accepted": [
+    "Jeg står opp klokka sju.",
+    "Jeg står opp klokka syv."
+   ],
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E06",
+   "type": "translate_to_no",
+   "question": "Zuerst dusche ich, dann frühstücke ich.",
+   "accepted": [
+    "Først dusjer jeg, så spiser jeg frokost.",
+    "Først dusjer jeg, og så spiser jeg frokost."
+   ],
+   "rule": "A1-dagen",
+   "hints": [
+    {
+     "match": "så jeg spiser",
+     "kind": "order",
+     "explanation": "V2: så spiser jeg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L01-E07",
+   "type": "translate_to_no",
+   "question": "Abends sehe ich fern.",
+   "accepted": [
+    "Om kvelden ser jeg på TV.",
+    "Jeg ser på TV om kvelden."
+   ],
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E08",
+   "type": "fix_error",
+   "question": "Etterpå jeg handler.",
+   "accepted": [
+    "Etterpå handler jeg."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «etterpå».",
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E09",
+   "type": "fix_error",
+   "question": "Vi spiser middag klokka tolv. (warmes Abendessen)",
+   "accepted": [
+    "Vi spiser middag klokka fem.",
+    "Vi spiser middag klokka fem. (warmes Abendessen)"
+   ],
+   "errorKind": "meaning",
+   "explanation": "«middag» isst man in Norwegen meist am späten Nachmittag (16–17 Uhr). Setze «fem» ein."
+  },
+  {
+   "id": "A1-M08-L01-E10",
+   "type": "build_sentence",
+   "question": "Nach der Arbeit kaufe ich ein.",
+   "tokens": [
+    "Etter",
+    "jobb",
+    "handler",
+    "jeg."
+   ],
+   "distractors": [
+    "jeg",
+    "kjøper"
+   ],
+   "rule": "A1-dagen"
+  },
+  {
+   "id": "A1-M08-L01-E11",
+   "type": "listen_choice",
+   "prompt": "Was macht Thomas zuerst am Morgen?",
+   "audio": "Klokka seks. Først løper jeg en tur, så dusjer jeg.",
+   "options": [
+    "Er geht laufen.",
+    "Er duscht.",
+    "Er frühstückt."
+   ],
+   "answer": "Er geht laufen."
+  },
+  {
+   "id": "A1-M08-L01-E12",
+   "type": "listen_choice",
+   "prompt": "Wo frühstückt Thomas?",
+   "audio": "Nei, jeg spiser på jobben.",
+   "options": [
+    "Bei der Arbeit",
+    "Zu Hause",
+    "Im Café"
+   ],
+   "answer": "Bei der Arbeit"
+  },
+  {
+   "id": "A1-M08-L01-E13",
+   "type": "dictation",
+   "audio": "Jeg står opp klokka halv sju.",
+   "explanation": "Ich stehe um halb sieben auf."
+  },
+  {
+   "id": "A1-M08-L01-E14",
+   "type": "dictation",
+   "audio": "Etterpå går jeg på jobb.",
+   "explanation": "Danach gehe ich zur Arbeit."
+  },
+  {
+   "id": "A1-M08-L01-E15",
+   "type": "describe_situation",
+   "task": "Beschreibe deinen normalen Tag in 6 Sätzen – mit Uhrzeiten und først, så, etterpå, til slutt.",
+   "useWords": [
+    "Først …",
+    "Så …",
+    "Etterpå …",
+    "Til slutt …",
+    "står opp",
+    "dusjer",
+    "spiser frokost",
+    "går på jobb",
+    "kommer hjem",
+    "lager middag"
+   ],
+   "sample": [
+    "Jeg står opp klokka sju.",
+    "Først dusjer jeg.",
+    "Så spiser jeg frokost.",
+    "Klokka åtte går jeg på jobb.",
+    "Etterpå handler jeg og lager middag.",
+    "Til slutt ser jeg på TV."
+   ],
+   "criteria": [
+    "V2 nach først/så/etterpå/til slutt.",
+    "Uhrzeiten mit «klokka».",
+    "Logische Reihenfolge."
+   ]
+  },
+  {
+   "id": "A1-M08-L01-E16",
+   "type": "speak_record",
+   "text": "Først dusjer jeg, så spiser jeg frokost.",
+   "translation": "Zuerst dusche ich, dann frühstücke ich."
+  }
+ ]
+}

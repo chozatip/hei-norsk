@@ -1,0 +1,498 @@
+{
+ "id": "A1-M07-L03",
+ "level": "A1",
+ "module": 7,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Possessivpronomen: min, din, hans …",
+ "objectives": [
+  "Possessivpronomen nach Geschlecht und Zahl wählen",
+  "Die nachgestellte Form (boka mi) benutzen",
+  "hans, hennes, deres verstehen"
+ ],
+ "prerequisites": [
+  "A1-M07-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-possessiv",
+   "title": "mein, dein, unser …",
+   "explanation": [
+    "min/din/vår richten sich nach dem Substantiv: en-Wörter min, ei-Wörter mi, et-Wörter mitt, Plural mine.",
+    "hans (sein), hennes (ihr), deres (ihr Pl./Ihr) ändern sich nie.",
+    "Am häufigsten steht das Possessiv NACH dem Substantiv in bestimmter Form: bilen min, boka mi, huset mitt, barna mine.",
+    "Vorangestellt (min bil) betont es den Besitzer: Det er MIN bil, ikke din!"
+   ],
+   "formula": "bilen min · boka mi · huset mitt · barna mine",
+   "table": {
+    "head": [
+     "",
+     "en-Wort",
+     "ei-Wort",
+     "et-Wort",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "mein",
+      "min",
+      "mi",
+      "mitt",
+      "mine"
+     ],
+     [
+      "dein",
+      "din",
+      "di",
+      "ditt",
+      "dine"
+     ],
+     [
+      "unser",
+      "vår",
+      "vår",
+      "vårt",
+      "våre"
+     ],
+     [
+      "sein / ihr",
+      "hans / hennes",
+      "hans / hennes",
+      "hans / hennes",
+      "hans / hennes"
+     ],
+     [
+      "ihr (Pl.)",
+      "deres",
+      "deres",
+      "deres",
+      "deres"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Huset mitt er lite.",
+     "de": "Mein Haus ist klein."
+    },
+    {
+     "no": "Hvor er veska di?",
+     "de": "Wo ist deine Tasche?"
+    },
+    {
+     "no": "Bilen hans er ny.",
+     "de": "Sein Auto ist neu."
+    },
+    {
+     "no": "Barna våre går på skolen.",
+     "de": "Unsere Kinder gehen zur Schule."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "huset min",
+     "right": "huset mitt",
+     "why": "et-Wort: mitt."
+    },
+    {
+     "wrong": "min bilen",
+     "right": "bilen min / min bil",
+     "why": "Nachgestellt mit bestimmter Form, vorangestellt ohne."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "leilighet",
+   "gender": "en",
+   "translation": "Wohnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leiligheten",
+    "indefPl": "leiligheter",
+    "defPl": "leilighetene"
+   },
+   "example": "Leiligheten min er liten.",
+   "exampleTranslation": "Meine Wohnung ist klein."
+  },
+  {
+   "word": "sykkel",
+   "gender": "en",
+   "translation": "Fahrrad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykkelen",
+    "indefPl": "sykler",
+    "defPl": "syklene"
+   },
+   "example": "Sykkelen min er gammel.",
+   "exampleTranslation": "Mein Fahrrad ist alt."
+  },
+  {
+   "word": "jakke",
+   "gender": "ei",
+   "translation": "Jacke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jakka",
+    "indefPl": "jakker",
+    "defPl": "jakkene",
+    "defSgAlt": "jakken"
+   },
+   "example": "Hvor er jakka mi?",
+   "exampleTranslation": "Wo ist meine Jacke?"
+  },
+  {
+   "word": "navn",
+   "gender": "et",
+   "translation": "Name",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "navnet",
+    "indefPl": "navn",
+    "defPl": "navnene"
+   },
+   "example": "Hva er navnet ditt?",
+   "exampleTranslation": "Wie ist dein Name?"
+  },
+  {
+   "word": "bursdagsgave",
+   "gender": "en",
+   "translation": "Geburtstagsgeschenk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bursdagsgaven",
+    "indefPl": "bursdagsgaver",
+    "defPl": "bursdagsgavene"
+   },
+   "example": "Det er bursdagsgaven din.",
+   "exampleTranslation": "Das ist dein Geburtstagsgeschenk."
+  },
+  {
+   "word": "min",
+   "translation": "mein (en-Wort)",
+   "partOfSpeech": "pronoun",
+   "display": "min / mi / mitt / mine",
+   "example": "Sykkelen min er rød.",
+   "exampleTranslation": "Mein Fahrrad ist rot."
+  },
+  {
+   "word": "din",
+   "translation": "dein (en-Wort)",
+   "partOfSpeech": "pronoun",
+   "display": "din / di / ditt / dine",
+   "example": "Er det jakka di?",
+   "exampleTranslation": "Ist das deine Jacke?"
+  },
+  {
+   "word": "hans",
+   "translation": "sein",
+   "partOfSpeech": "pronoun",
+   "example": "Bilen hans er ny.",
+   "exampleTranslation": "Sein Auto ist neu."
+  },
+  {
+   "word": "hennes",
+   "translation": "ihr (von ihr)",
+   "partOfSpeech": "pronoun",
+   "example": "Leiligheten hennes er stor.",
+   "exampleTranslation": "Ihre Wohnung ist groß."
+  },
+  {
+   "word": "vår",
+   "translation": "unser",
+   "partOfSpeech": "pronoun",
+   "display": "vår / vårt / våre",
+   "example": "Huset vårt er gult.",
+   "exampleTranslation": "Unser Haus ist gelb."
+  },
+  {
+   "word": "deres",
+   "translation": "euer; ihr (Plural)",
+   "partOfSpeech": "pronoun",
+   "example": "Barna deres er søte.",
+   "exampleTranslation": "Ihre Kinder sind süß."
+  },
+  {
+   "word": "tilhøre",
+   "translation": "gehören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tilhører",
+    "preteritum": "tilhørte",
+    "perfektum": "har tilhørt"
+   },
+   "example": "Hvem tilhører denne jakka?",
+   "exampleTranslation": "Wem gehört diese Jacke?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva er navnet ditt?",
+   "de": "Wie ist dein Name?"
+  },
+  {
+   "no": "Hvor er jakka mi?",
+   "de": "Wo ist meine Jacke?"
+  },
+  {
+   "no": "Huset vårt er gult.",
+   "de": "Unser Haus ist gelb."
+  },
+  {
+   "no": "Bilen hennes er ny.",
+   "de": "Ihr Auto ist neu."
+  },
+  {
+   "no": "Er det din sykkel eller min?",
+   "de": "Ist das dein Fahrrad oder meins?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Rot i gangen",
+   "situation": "Morgens im Flur: Wem gehört was?",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mor",
+    "B": "Jonas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jonas, er det skoene dine?",
+     "translation": "Jonas, sind das deine Schuhe?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, det er skoene til Emma.",
+     "translation": "Nein, das sind Emmas Schuhe."
+    },
+    {
+     "speaker": "A",
+     "text": "Og jakka? Er det jakka di?",
+     "translation": "Und die Jacke? Ist das deine Jacke?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, den er min. Og der er sekken min!",
+     "translation": "Ja, die gehört mir. Und da ist mein Rucksack!"
+    },
+    {
+     "speaker": "A",
+     "text": "Bra. Nå må dere rydde gangen!",
+     "translation": "Gut. Jetzt müsst ihr den Flur aufräumen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M07-L03-E01",
+   "type": "choose_word",
+   "sentence": "Huset ___ er gammelt.",
+   "sentenceTranslation": "Mein Haus ist alt.",
+   "options": [
+    "mitt",
+    "min",
+    "mi"
+   ],
+   "answer": "mitt",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hvor er boka ___?",
+   "sentenceTranslation": "Wo ist dein Buch?",
+   "options": [
+    "di",
+    "din",
+    "ditt"
+   ],
+   "answer": "di",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E03",
+   "type": "choose_word",
+   "sentence": "Barna ___ er syv og ni.",
+   "sentenceTranslation": "Unsere Kinder sind sieben und neun.",
+   "options": [
+    "våre",
+    "vår",
+    "vårt"
+   ],
+   "answer": "våre",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det er Per. Bilen ___ er rød.",
+   "sentenceTranslation": "Das ist Per. Sein Auto ist rot.",
+   "options": [
+    "hans",
+    "hennes",
+    "sin"
+   ],
+   "answer": "hans",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det er Lise. Jakka ___ er blå.",
+   "sentenceTranslation": "Das ist Lise. Ihre Jacke ist blau.",
+   "options": [
+    "hennes",
+    "hans",
+    "deres"
+   ],
+   "answer": "hennes",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E06",
+   "type": "gap_fill",
+   "sentence": "Leiligheten ___ er stor. (mein)",
+   "sentenceTranslation": "Meine Wohnung ist groß.",
+   "accepted": [
+    "min"
+   ],
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E07",
+   "type": "gap_fill",
+   "sentence": "Navnet ___ er Anna. (mein)",
+   "sentenceTranslation": "Mein Name ist Anna.",
+   "accepted": [
+    "mitt"
+   ],
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E08",
+   "type": "translate_to_no",
+   "question": "Wo ist meine Jacke?",
+   "accepted": [
+    "Hvor er jakka mi?",
+    "Hvor er jakken min?"
+   ],
+   "rule": "A1-possessiv",
+   "hints": [
+    {
+     "match": "min jakka",
+     "kind": "form",
+     "explanation": "Nachgestellt: jakka mi."
+    }
+   ]
+  },
+  {
+   "id": "A1-M07-L03-E09",
+   "type": "translate_to_no",
+   "question": "Unser Haus ist gelb.",
+   "accepted": [
+    "Huset vårt er gult."
+   ],
+   "rule": "A1-possessiv",
+   "hints": [
+    {
+     "match": "huset vår ",
+     "kind": "form",
+     "explanation": "et-Wort: vårt."
+    }
+   ]
+  },
+  {
+   "id": "A1-M07-L03-E10",
+   "type": "translate_to_no",
+   "question": "Wie ist dein Name?",
+   "accepted": [
+    "Hva er navnet ditt?"
+   ],
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E11",
+   "type": "fix_error",
+   "question": "Sykkelen mitt er ny.",
+   "accepted": [
+    "Sykkelen min er ny."
+   ],
+   "errorKind": "form",
+   "explanation": "«sykkel» ist ein en-Wort: min.",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E12",
+   "type": "fix_error",
+   "question": "Min huset er lite.",
+   "accepted": [
+    "Huset mitt er lite.",
+    "Mitt hus er lite."
+   ],
+   "errorKind": "form",
+   "explanation": "Nachgestellt mit bestimmter Form: huset mitt.",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M07-L03-E13",
+   "type": "listen_choice",
+   "prompt": "Wem gehören die Schuhe?",
+   "audio": "Nei, det er skoene til Emma.",
+   "options": [
+    "Emma",
+    "Jonas",
+    "Der Mutter"
+   ],
+   "answer": "Emma"
+  },
+  {
+   "id": "A1-M07-L03-E14",
+   "type": "dictation",
+   "audio": "Hvor er jakka mi?",
+   "explanation": "Wo ist meine Jacke?"
+  },
+  {
+   "id": "A1-M07-L03-E15",
+   "type": "dictation",
+   "audio": "Huset vårt er gult.",
+   "explanation": "Unser Haus ist gelb."
+  },
+  {
+   "id": "A1-M07-L03-E16",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Sachen und die deiner Familie (4 Sätze mit verschiedenen Possessivpronomen).",
+   "useWords": [
+    "… min / mi / mitt / mine",
+    "hans",
+    "hennes",
+    "vår"
+   ],
+   "sample": [
+    "Leiligheten min er i sentrum.",
+    "Sykkelen min er gammel.",
+    "Bilen hennes er ny.",
+    "Barna våre heter Ida og Ben."
+   ],
+   "criteria": [
+    "min/mi/mitt/mine passt zum Substantiv.",
+    "Nachgestellt: Substantiv in bestimmter Form.",
+    "hans/hennes für dritte Personen."
+   ]
+  },
+  {
+   "id": "A1-M07-L03-E17",
+   "type": "speak_record",
+   "text": "Ja, den er min. Og der er sekken min!",
+   "translation": "Ja, die gehört mir. Und da ist mein Rucksack!"
+  }
+ ]
+}

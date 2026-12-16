@@ -1,0 +1,561 @@
+{
+ "id": "A1-M09-L01",
+ "level": "A1",
+ "module": 9,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Adjektive: stor, stort, store",
+ "objectives": [
+  "Adjektive an Geschlecht und Zahl anpassen",
+  "Adjektive vor dem Substantiv und nach «er» benutzen"
+ ],
+ "prerequisites": [
+  "A1-M08-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-adj-samsvar",
+   "title": "Die drei Formen",
+   "explanation": [
+    "Das Adjektiv richtet sich nach dem Substantiv – in der unbestimmten Form gilt:",
+    "en- und ei-Wörter: Grundform (en stor bil, ei stor dør). et-Wörter: + t (et stort hus). Plural: + e (store biler, store hus).",
+    "Das gilt auch nach «er»: Bilen er stor. Huset er stort. Bilene er store.",
+    "Nach «det er» steht oft die t-Form: Det er kaldt. Det er fint."
+   ],
+   "formula": "en stor bil · et stort hus · store biler",
+   "table": {
+    "head": [
+     "",
+     "en/ei",
+     "et",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "groß",
+      "stor",
+      "stort",
+      "store"
+     ],
+     [
+      "neu",
+      "ny",
+      "nytt",
+      "nye"
+     ],
+     [
+      "schön",
+      "fin",
+      "fint",
+      "fine"
+     ],
+     [
+      "billig",
+      "billig",
+      "billig",
+      "billige"
+     ],
+     [
+      "teuer",
+      "dyr",
+      "dyrt",
+      "dyre"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har en stor hage.",
+     "de": "Wir haben einen großen Garten."
+    },
+    {
+     "no": "Huset er stort.",
+     "de": "Das Haus ist groß."
+    },
+    {
+     "no": "Bøkene er nye.",
+     "de": "Die Bücher sind neu."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et stor hus",
+     "right": "et stort hus",
+     "why": "et-Wort: Adjektiv + t."
+    },
+    {
+     "wrong": "Bilene er stor.",
+     "right": "Bilene er store.",
+     "why": "Plural: + e."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-adj-unntak",
+   "title": "Ausnahmen bei -t",
+   "explanation": [
+    "Adjektive auf -ig und -sk bekommen kein -t: et billig hus, et norsk ord.",
+    "Endet das Adjektiv auf Vokal, wird oft -tt angehängt: ny → nytt, blå → blått.",
+    "Endet es auf -t, ändert sich nichts: et kort brev, et søtt barn (søt → søtt)."
+   ],
+   "examples": [
+    {
+     "no": "et norsk ord",
+     "de": "ein norwegisches Wort"
+    },
+    {
+     "no": "et nytt år",
+     "de": "ein neues Jahr"
+    },
+    {
+     "no": "Godt nytt år!",
+     "de": "Frohes neues Jahr!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et norskt ord",
+     "right": "et norsk ord",
+     "why": "Adjektive auf -sk: kein -t."
+    },
+    {
+     "wrong": "et nyt år",
+     "right": "et nytt år",
+     "why": "Nach Vokal: -tt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stor",
+   "translation": "groß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stort",
+    "plural": "store"
+   },
+   "example": "Vi har en stor hage.",
+   "exampleTranslation": "Wir haben einen großen Garten."
+  },
+  {
+   "word": "ny",
+   "translation": "neu",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nytt",
+    "plural": "nye"
+   },
+   "example": "Jeg har en ny telefon.",
+   "exampleTranslation": "Ich habe ein neues Handy."
+  },
+  {
+   "word": "fin",
+   "translation": "schön, fein",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fint",
+    "plural": "fine"
+   },
+   "example": "Det er et fint hus.",
+   "exampleTranslation": "Das ist ein schönes Haus."
+  },
+  {
+   "word": "dyr",
+   "translation": "teuer",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dyrt",
+    "plural": "dyre"
+   },
+   "example": "Norge er et dyrt land.",
+   "exampleTranslation": "Norwegen ist ein teures Land."
+  },
+  {
+   "word": "billig",
+   "translation": "billig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "billig",
+    "plural": "billige"
+   },
+   "example": "Bussen er billig.",
+   "exampleTranslation": "Der Bus ist billig."
+  },
+  {
+   "word": "norsk",
+   "translation": "norwegisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "norsk",
+    "plural": "norske"
+   },
+   "example": "Det er et norsk ord.",
+   "exampleTranslation": "Das ist ein norwegisches Wort."
+  },
+  {
+   "word": "god",
+   "translation": "gut",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "godt",
+    "plural": "gode"
+   },
+   "example": "Det er et godt eple.",
+   "exampleTranslation": "Das ist ein guter Apfel."
+  },
+  {
+   "word": "dårlig",
+   "translation": "schlecht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dårlig",
+    "plural": "dårlige"
+   },
+   "example": "Været er dårlig.",
+   "exampleTranslation": "Das Wetter ist schlecht."
+  },
+  {
+   "word": "lett",
+   "translation": "leicht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lett",
+    "plural": "lette"
+   },
+   "example": "Oppgaven er lett.",
+   "exampleTranslation": "Die Aufgabe ist leicht."
+  },
+  {
+   "word": "vanskelig",
+   "translation": "schwierig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vanskelig",
+    "plural": "vanskelige"
+   },
+   "example": "Norsk er ikke vanskelig.",
+   "exampleTranslation": "Norwegisch ist nicht schwierig."
+  },
+  {
+   "word": "interessant",
+   "translation": "interessant",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "interessant",
+    "plural": "interessante"
+   },
+   "example": "Det er en interessant bok.",
+   "exampleTranslation": "Das ist ein interessantes Buch."
+  },
+  {
+   "word": "vær",
+   "gender": "et",
+   "translation": "Wetter",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Været er fint i dag.",
+   "exampleTranslation": "Das Wetter ist heute schön."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har en ny jobb.",
+   "de": "Ich habe eine neue Arbeit."
+  },
+  {
+   "no": "Det er et stort og fint hus.",
+   "de": "Das ist ein großes und schönes Haus."
+  },
+  {
+   "no": "Bilene er dyre i Norge.",
+   "de": "Autos sind in Norwegen teuer."
+  },
+  {
+   "no": "Det er et norsk ord.",
+   "de": "Das ist ein norwegisches Wort."
+  },
+  {
+   "no": "Godt nytt år!",
+   "de": "Frohes neues Jahr!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Den nye leiligheten",
+   "situation": "Nina zeigt ihrer Mutter die neue Wohnung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mor",
+    "B": "Nina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Så fin leilighet! Er den ny?",
+     "translation": "Was für eine schöne Wohnung! Ist sie neu?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, huset er helt nytt.",
+     "translation": "Ja, das Haus ist ganz neu."
+    },
+    {
+     "speaker": "A",
+     "text": "Og stua er stor. Er den dyr?",
+     "translation": "Und das Wohnzimmer ist groß. Ist sie teuer?"
+    },
+    {
+     "speaker": "B",
+     "text": "Litt dyr, men kjøkkenet er moderne og vinduene er store.",
+     "translation": "Etwas teuer, aber die Küche ist modern und die Fenster sind groß."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er et godt kjøp!",
+     "translation": "Das ist ein guter Kauf!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M09-L01-E01",
+   "type": "choose_word",
+   "sentence": "Vi har et ___ hus.",
+   "sentenceTranslation": "Wir haben ein großes Haus.",
+   "options": [
+    "stort",
+    "stor",
+    "store"
+   ],
+   "answer": "stort",
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E02",
+   "type": "choose_word",
+   "sentence": "Bilene er ___.",
+   "sentenceTranslation": "Die Autos sind neu.",
+   "options": [
+    "nye",
+    "ny",
+    "nytt"
+   ],
+   "answer": "nye",
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det er et ___ ord.",
+   "sentenceTranslation": "Das ist ein norwegisches Wort.",
+   "options": [
+    "norsk",
+    "norskt",
+    "norske"
+   ],
+   "answer": "norsk",
+   "rule": "A1-adj-unntak",
+   "explanation": "Adjektive auf -sk bekommen kein -t."
+  },
+  {
+   "id": "A1-M09-L01-E04",
+   "type": "choose_word",
+   "sentence": "Godt ___ år!",
+   "sentenceTranslation": "Frohes neues Jahr!",
+   "options": [
+    "nytt",
+    "nyt",
+    "ny"
+   ],
+   "answer": "nytt",
+   "rule": "A1-adj-unntak"
+  },
+  {
+   "id": "A1-M09-L01-E05",
+   "type": "choose_word",
+   "sentence": "Oppgavene er ___.",
+   "sentenceTranslation": "Die Aufgaben sind schwierig.",
+   "options": [
+    "vanskelige",
+    "vanskelig",
+    "vanskeligt"
+   ],
+   "answer": "vanskelige",
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E06",
+   "type": "adjective_agreement",
+   "question": "et (dyr) hotell",
+   "questionNote": "Setze das Adjektiv in die richtige Form.",
+   "accepted": [
+    "et dyrt hotell",
+    "dyrt"
+   ],
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E07",
+   "type": "adjective_agreement",
+   "question": "to (fin) dager",
+   "questionNote": "Setze das Adjektiv in die richtige Form.",
+   "accepted": [
+    "to fine dager",
+    "fine"
+   ],
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E08",
+   "type": "adjective_agreement",
+   "question": "en (billig) jakke",
+   "questionNote": "Setze das Adjektiv in die richtige Form.",
+   "accepted": [
+    "en billig jakke",
+    "billig"
+   ],
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E09",
+   "type": "adjective_agreement",
+   "question": "et (god) spørsmål",
+   "questionNote": "Setze das Adjektiv in die richtige Form.",
+   "accepted": [
+    "et godt spørsmål",
+    "godt"
+   ],
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E10",
+   "type": "translate_to_no",
+   "question": "Das ist ein gutes Buch.",
+   "accepted": [
+    "Det er ei god bok.",
+    "Det er en god bok."
+   ],
+   "rule": "A1-adj-samsvar",
+   "hints": [
+    {
+     "match": "godt bok",
+     "kind": "form",
+     "explanation": "«bok» ist ein ei-Wort: god bok."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L01-E11",
+   "type": "translate_to_no",
+   "question": "Das Haus ist groß.",
+   "accepted": [
+    "Huset er stort."
+   ],
+   "rule": "A1-adj-samsvar",
+   "hints": [
+    {
+     "match": "huset er stor",
+     "kind": "form",
+     "explanation": "et-Wort: stort."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L01-E12",
+   "type": "translate_to_no",
+   "question": "Die Fenster sind groß.",
+   "accepted": [
+    "Vinduene er store."
+   ],
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E13",
+   "type": "fix_error",
+   "question": "Det er et norskt ord.",
+   "accepted": [
+    "Det er et norsk ord."
+   ],
+   "errorKind": "form",
+   "explanation": "Adjektive auf -sk: kein -t.",
+   "rule": "A1-adj-unntak"
+  },
+  {
+   "id": "A1-M09-L01-E14",
+   "type": "fix_error",
+   "question": "Barna er glad.",
+   "accepted": [
+    "Barna er glade."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural: + e.",
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M09-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Wie ist die Wohnung?",
+   "audio": "Litt dyr, men kjøkkenet er moderne og vinduene er store.",
+   "options": [
+    "Etwas teuer, mit großen Fenstern",
+    "Billig und klein",
+    "Alt und dunkel"
+   ],
+   "answer": "Etwas teuer, mit großen Fenstern"
+  },
+  {
+   "id": "A1-M09-L01-E16",
+   "type": "dictation",
+   "audio": "Det er et stort og fint hus.",
+   "explanation": "Das ist ein großes und schönes Haus."
+  },
+  {
+   "id": "A1-M09-L01-E17",
+   "type": "dictation",
+   "audio": "Bilene er dyre i Norge.",
+   "explanation": "Autos sind in Norwegen teuer."
+  },
+  {
+   "id": "A1-M09-L01-E18",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Wohnung oder dein Haus mit mindestens 5 Adjektiven.",
+   "useWords": [
+    "stor",
+    "liten",
+    "ny",
+    "gammel",
+    "fin",
+    "lys",
+    "mørk",
+    "billig",
+    "dyr"
+   ],
+   "sample": [
+    "Jeg bor i en liten leilighet.",
+    "Leiligheten er ny og lys.",
+    "Kjøkkenet er lite, men fint.",
+    "Vinduene er store.",
+    "Husleia er ikke billig."
+   ],
+   "criteria": [
+    "et-Wort: Adjektiv + t.",
+    "Plural: Adjektiv + e.",
+    "-ig/-sk ohne t."
+   ]
+  },
+  {
+   "id": "A1-M09-L01-E19",
+   "type": "speak_record",
+   "text": "Så fin leilighet! Er den ny?",
+   "translation": "Was für eine schöne Wohnung! Ist sie neu?"
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "id": "A1-M07-L01",
+ "level": "A1",
+ "module": 7,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Die Familie",
+ "objectives": [
+  "Familienmitglieder benennen",
+  "Die norwegischen Wörter für Großeltern verstehen",
+  "Über die eigene Familie sprechen"
+ ],
+ "prerequisites": [
+  "A1-M06-L06"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-familie",
+   "title": "Familienwörter",
+   "explanation": [
+    "Eltern: foreldre (Plural), Geschwister: søsken. Beide Wörter sind praktisch nur im Plural üblich.",
+    "Großeltern unterscheidet man nach Seite: mormor (Mutter der Mutter), morfar, farmor (Mutter des Vaters), farfar. Allgemein: besteforeldre, bestemor, bestefar.",
+    "Ebenso: tante, onkel, fetter (Cousin), kusine (Cousine), nevø (Neffe), niese (Nichte).",
+    "Über die eigene Familie sagt man oft: mora mi / mor, faren min / far."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "mormor",
+      "Oma (mütterlicherseits)"
+     ],
+     [
+      "farfar",
+      "Opa (väterlicherseits)"
+     ],
+     [
+      "foreldre",
+      "Eltern"
+     ],
+     [
+      "søsken",
+      "Geschwister"
+     ],
+     [
+      "sønn",
+      "Sohn"
+     ],
+     [
+      "datter",
+      "Tochter"
+     ],
+     [
+      "barnebarn",
+      "Enkelkind"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Mormor bor i Tromsø.",
+     "de": "Meine Oma (mütterlicherseits) wohnt in Tromsø."
+    },
+    {
+     "no": "Foreldrene mine er pensjonister.",
+     "de": "Meine Eltern sind Rentner."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "min mor",
+     "right": "mora mi / min mor",
+     "why": "Beides ist möglich, aber nachgestellt (mora mi) ist im Alltag häufiger."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "familie",
+   "gender": "en",
+   "translation": "Familie",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "familien",
+    "indefPl": "familier",
+    "defPl": "familiene"
+   },
+   "example": "Familien min er stor.",
+   "exampleTranslation": "Meine Familie ist groß."
+  },
+  {
+   "word": "foreldre",
+   "gender": "en",
+   "translation": "Eltern",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Foreldrene mine bor i Berlin.",
+   "exampleTranslation": "Meine Eltern wohnen in Berlin.",
+   "note": "Nur Plural: foreldre, foreldrene."
+  },
+  {
+   "word": "sønn",
+   "gender": "en",
+   "translation": "Sohn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sønnen",
+    "indefPl": "sønner",
+    "defPl": "sønnene"
+   },
+   "example": "Sønnen vår heter Isak.",
+   "exampleTranslation": "Unser Sohn heißt Isak."
+  },
+  {
+   "word": "bestemor",
+   "gender": "ei",
+   "translation": "Großmutter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bestemora",
+    "indefPl": "bestemødre",
+    "defPl": "bestemødrene",
+    "defSgAlt": "bestemoren"
+   },
+   "example": "Bestemor er åtti år.",
+   "exampleTranslation": "Oma ist achtzig."
+  },
+  {
+   "word": "bestefar",
+   "gender": "en",
+   "translation": "Großvater",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bestefaren",
+    "indefPl": "bestefedre",
+    "defPl": "bestefedrene"
+   },
+   "example": "Bestefar fisker hver dag.",
+   "exampleTranslation": "Opa angelt jeden Tag."
+  },
+  {
+   "word": "mormor",
+   "gender": "ei",
+   "translation": "Großmutter (Mutter der Mutter)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mormora",
+    "indefPl": "mormødre",
+    "defPl": "mormødrene",
+    "defSgAlt": "mormoren"
+   },
+   "example": "Mormor bor i Tromsø.",
+   "exampleTranslation": "Oma wohnt in Tromsø."
+  },
+  {
+   "word": "farfar",
+   "gender": "en",
+   "translation": "Großvater (Vater des Vaters)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "farfaren",
+    "indefPl": "farfedre",
+    "defPl": "farfedrene"
+   },
+   "example": "Farfar kommer fra Bergen.",
+   "exampleTranslation": "Opa kommt aus Bergen."
+  },
+  {
+   "word": "tante",
+   "gender": "ei",
+   "translation": "Tante",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tanta",
+    "indefPl": "tanter",
+    "defPl": "tantene",
+    "defSgAlt": "tanten"
+   },
+   "example": "Tanta mi er lege.",
+   "exampleTranslation": "Meine Tante ist Ärztin."
+  },
+  {
+   "word": "onkel",
+   "gender": "en",
+   "translation": "Onkel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "onkelen",
+    "indefPl": "onkler",
+    "defPl": "onklene"
+   },
+   "example": "Onkelen min bor i USA.",
+   "exampleTranslation": "Mein Onkel wohnt in den USA."
+  },
+  {
+   "word": "fetter",
+   "gender": "en",
+   "translation": "Cousin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fetteren",
+    "indefPl": "fettere",
+    "defPl": "fetterne"
+   },
+   "example": "Fetteren min er tolv.",
+   "exampleTranslation": "Mein Cousin ist zwölf."
+  },
+  {
+   "word": "kusine",
+   "gender": "ei",
+   "translation": "Cousine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kusina",
+    "indefPl": "kusiner",
+    "defPl": "kusinene",
+    "defSgAlt": "kusinen"
+   },
+   "example": "Kusina mi studerer i Oslo.",
+   "exampleTranslation": "Meine Cousine studiert in Oslo."
+  },
+  {
+   "word": "ektemann",
+   "gender": "en",
+   "translation": "Ehemann",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ektemannen",
+    "indefPl": "ektemenn",
+    "defPl": "ektemennene"
+   },
+   "example": "Ektemannen hennes er svensk.",
+   "exampleTranslation": "Ihr Mann ist Schwede.",
+   "note": "Im Alltag meist: mannen min."
+  },
+  {
+   "word": "kone",
+   "gender": "ei",
+   "translation": "Ehefrau",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kona",
+    "indefPl": "koner",
+    "defPl": "konene",
+    "defSgAlt": "konen"
+   },
+   "example": "Kona mi heter Liv.",
+   "exampleTranslation": "Meine Frau heißt Liv."
+  },
+  {
+   "word": "barnebarn",
+   "gender": "et",
+   "translation": "Enkelkind",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barnebarnet",
+    "indefPl": "barnebarn",
+    "defPl": "barnebarna"
+   },
+   "example": "De har fem barnebarn.",
+   "exampleTranslation": "Sie haben fünf Enkelkinder."
+  },
+  {
+   "word": "gift",
+   "translation": "verheiratet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gift",
+    "plural": "gifte"
+   },
+   "example": "Er du gift?",
+   "exampleTranslation": "Bist du verheiratet?"
+  },
+  {
+   "word": "skilt",
+   "translation": "geschieden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skilt",
+    "plural": "skilte"
+   },
+   "example": "Foreldrene mine er skilt.",
+   "exampleTranslation": "Meine Eltern sind geschieden."
+  },
+  {
+   "word": "samboer",
+   "gender": "en",
+   "translation": "Lebenspartner(in) (unverheiratet zusammenlebend)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "samboeren",
+    "indefPl": "samboere",
+    "defPl": "samboerne"
+   },
+   "example": "Samboeren min heter Tor.",
+   "exampleTranslation": "Mein Lebensgefährte heißt Tor."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har en stor familie.",
+   "de": "Ich habe eine große Familie."
+  },
+  {
+   "no": "Har du søsken? – Ja, en bror.",
+   "de": "Hast du Geschwister? – Ja, einen Bruder."
+  },
+  {
+   "no": "Foreldrene mine er skilt.",
+   "de": "Meine Eltern sind geschieden."
+  },
+  {
+   "no": "Mormor og morfar bor på landet.",
+   "de": "Oma und Opa wohnen auf dem Land."
+  },
+  {
+   "no": "Vi har to barn: en sønn og ei datter.",
+   "de": "Wir haben zwei Kinder: einen Sohn und eine Tochter."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Familien til Maria",
+   "situation": "Maria zeigt ihrer Kollegin Fotos.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hege",
+    "B": "Maria"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er det familien din?",
+     "translation": "Ist das deine Familie?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja. Det er mannen min, Stefan, og barna våre.",
+     "translation": "Ja. Das ist mein Mann Stefan und unsere Kinder."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvor gamle er barna?",
+     "translation": "Wie alt sind die Kinder?"
+    },
+    {
+     "speaker": "B",
+     "text": "Sønnen er ni, og dattera er seks.",
+     "translation": "Der Sohn ist neun und die Tochter ist sechs."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvem er den eldre damen?",
+     "translation": "Und wer ist die ältere Dame?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er mormor. Hun er nittien!",
+     "translation": "Das ist meine Oma. Sie ist einundneunzig!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M07-L01-E01",
+   "type": "choose_word",
+   "sentence": "Moren til moren min er ___.",
+   "sentenceTranslation": "Die Mutter meiner Mutter ist meine Oma.",
+   "options": [
+    "mormor",
+    "farmor",
+    "tante"
+   ],
+   "answer": "mormor",
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E02",
+   "type": "choose_word",
+   "sentence": "Faren til faren min er ___.",
+   "sentenceTranslation": "Der Vater meines Vaters ist mein Opa.",
+   "options": [
+    "farfar",
+    "morfar",
+    "onkel"
+   ],
+   "answer": "farfar",
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E03",
+   "type": "choose_word",
+   "sentence": "Søsteren til moren min er ___ mi.",
+   "sentenceTranslation": "Die Schwester meiner Mutter ist meine Tante.",
+   "options": [
+    "tanta",
+    "kusina",
+    "niesa"
+   ],
+   "answer": "tanta",
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E04",
+   "type": "choose_word",
+   "sentence": "Sønnen til onkelen min er ___ min.",
+   "sentenceTranslation": "Der Sohn meines Onkels ist mein Cousin.",
+   "options": [
+    "fetteren",
+    "broren",
+    "nevøen"
+   ],
+   "answer": "fetteren",
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E05",
+   "type": "translate_to_no",
+   "question": "Meine Eltern wohnen in Hamburg.",
+   "accepted": [
+    "Foreldrene mine bor i Hamburg."
+   ],
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E06",
+   "type": "translate_to_no",
+   "question": "Hast du Geschwister?",
+   "accepted": [
+    "Har du søsken?"
+   ],
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E07",
+   "type": "translate_to_no",
+   "question": "Wir haben einen Sohn und eine Tochter.",
+   "accepted": [
+    "Vi har en sønn og ei datter.",
+    "Vi har en sønn og en datter."
+   ],
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E08",
+   "type": "translate_to_de",
+   "question": "Mormor og morfar bor på landet.",
+   "accepted": [
+    "Oma und Opa wohnen auf dem Land.",
+    "Meine Großeltern wohnen auf dem Land."
+   ],
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg har to søskener.",
+   "accepted": [
+    "Jeg har to søsken."
+   ],
+   "errorKind": "form",
+   "explanation": "«søsken» hat im Plural keine Endung.",
+   "rule": "A1-familie"
+  },
+  {
+   "id": "A1-M07-L01-E10",
+   "type": "listen_choice",
+   "prompt": "Wie alt ist Marias Tochter?",
+   "audio": "Sønnen er ni, og dattera er seks.",
+   "options": [
+    "Sechs",
+    "Neun",
+    "Sieben"
+   ],
+   "answer": "Sechs"
+  },
+  {
+   "id": "A1-M07-L01-E11",
+   "type": "listen_choice",
+   "prompt": "Wer ist die ältere Dame?",
+   "audio": "Det er mormor. Hun er nittien!",
+   "options": [
+    "Marias Oma",
+    "Marias Mutter",
+    "Marias Tante"
+   ],
+   "answer": "Marias Oma"
+  },
+  {
+   "id": "A1-M07-L01-E12",
+   "type": "dictation",
+   "audio": "Foreldrene mine er skilt.",
+   "explanation": "Meine Eltern sind geschieden."
+  },
+  {
+   "id": "A1-M07-L01-E13",
+   "type": "dictation",
+   "audio": "Vi har to barn.",
+   "explanation": "Wir haben zwei Kinder."
+  },
+  {
+   "id": "A1-M07-L01-E14",
+   "type": "describe_situation",
+   "task": "Stell deine Familie vor (5 Sätze): Wer gehört dazu, wie alt sind sie, wo wohnen sie?",
+   "useWords": [
+    "Familien min er …",
+    "foreldre",
+    "søsken",
+    "mormor",
+    "bor i",
+    "er … år"
+   ],
+   "sample": [
+    "Familien min er ikke så stor.",
+    "Foreldrene mine bor i Köln.",
+    "Jeg har ei søster. Hun er trettito.",
+    "Mormor er åttifem år.",
+    "Jeg er gift og har en sønn."
+   ],
+   "criteria": [
+    "Familienwörter richtig (foreldre, søsken, mormor …).",
+    "Alter mit «er … år».",
+    "V2 in jedem Satz."
+   ]
+  },
+  {
+   "id": "A1-M07-L01-E15",
+   "type": "speak_record",
+   "text": "Det er mannen min og barna våre.",
+   "translation": "Das sind mein Mann und unsere Kinder."
+  }
+ ]
+}

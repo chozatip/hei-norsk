@@ -1,0 +1,508 @@
+{
+ "id": "A1-M09-L02",
+ "level": "A1",
+ "module": 9,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Farben",
+ "objectives": [
+  "Die Farben kennen",
+  "Farben an das Substantiv anpassen",
+  "Nach der Farbe fragen"
+ ],
+ "prerequisites": [
+  "A1-M09-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-farger",
+   "title": "Farben als Adjektive",
+   "explanation": [
+    "Frage: Hvilken farge har bilen? (Welche Farbe hat das Auto?) – Den er rød.",
+    "Farben verhalten sich wie andere Adjektive: en rød bil, et rødt hus, røde biler.",
+    "Besonders: blå, grå: et blått hus, grå biler (Plural ohne -e). rosa, lilla, oransje ändern sich nie.",
+    "«lys-» und «mørk-» vorn: lyseblå (hellblau), mørkegrønn (dunkelgrün)."
+   ],
+   "table": {
+    "head": [
+     "",
+     "en/ei",
+     "et",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "rot",
+      "rød",
+      "rødt",
+      "røde"
+     ],
+     [
+      "grün",
+      "grønn",
+      "grønt",
+      "grønne"
+     ],
+     [
+      "gelb",
+      "gul",
+      "gult",
+      "gule"
+     ],
+     [
+      "blau",
+      "blå",
+      "blått",
+      "blå"
+     ],
+     [
+      "grau",
+      "grå",
+      "grått",
+      "grå"
+     ],
+     [
+      "schwarz",
+      "svart",
+      "svart",
+      "svarte"
+     ],
+     [
+      "weiß",
+      "hvit",
+      "hvitt",
+      "hvite"
+     ],
+     [
+      "rosa",
+      "rosa",
+      "rosa",
+      "rosa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Huset vårt er rødt.",
+     "de": "Unser Haus ist rot."
+    },
+    {
+     "no": "Hun har en grønn jakke.",
+     "de": "Sie hat eine grüne Jacke."
+    },
+    {
+     "no": "Himmelen er blå.",
+     "de": "Der Himmel ist blau."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et rød hus",
+     "right": "et rødt hus",
+     "why": "et-Wort: rødt."
+    },
+    {
+     "wrong": "grønne (für et grønn hus)",
+     "right": "et grønt hus",
+     "why": "Doppel-n fällt vor -t weg: grønt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "farge",
+   "gender": "en",
+   "translation": "Farbe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fargen",
+    "indefPl": "farger",
+    "defPl": "fargene"
+   },
+   "example": "Hvilken farge liker du?",
+   "exampleTranslation": "Welche Farbe magst du?"
+  },
+  {
+   "word": "rød",
+   "translation": "rot",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rødt",
+    "plural": "røde"
+   },
+   "example": "Mange hus i Norge er røde.",
+   "exampleTranslation": "Viele Häuser in Norwegen sind rot."
+  },
+  {
+   "word": "grønn",
+   "translation": "grün",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "grønt",
+    "plural": "grønne"
+   },
+   "example": "Gresset er grønt.",
+   "exampleTranslation": "Das Gras ist grün."
+  },
+  {
+   "word": "gul",
+   "translation": "gelb",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gult",
+    "plural": "gule"
+   },
+   "example": "Hun har en gul kjole.",
+   "exampleTranslation": "Sie hat ein gelbes Kleid."
+  },
+  {
+   "word": "grå",
+   "translation": "grau",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "grått",
+    "plural": "grå"
+   },
+   "example": "Himmelen er grå i dag.",
+   "exampleTranslation": "Der Himmel ist heute grau."
+  },
+  {
+   "word": "svart",
+   "translation": "schwarz",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "svart",
+    "plural": "svarte"
+   },
+   "example": "Katten er svart.",
+   "exampleTranslation": "Die Katze ist schwarz."
+  },
+  {
+   "word": "hvit",
+   "translation": "weiß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hvitt",
+    "plural": "hvite"
+   },
+   "example": "Snøen er hvit.",
+   "exampleTranslation": "Der Schnee ist weiß."
+  },
+  {
+   "word": "rosa",
+   "translation": "rosa",
+   "partOfSpeech": "adjective",
+   "example": "Hun har en rosa sykkel.",
+   "exampleTranslation": "Sie hat ein rosa Fahrrad."
+  },
+  {
+   "word": "oransje",
+   "translation": "orange",
+   "partOfSpeech": "adjective",
+   "example": "Appelsinen er oransje.",
+   "exampleTranslation": "Die Orange ist orange."
+  },
+  {
+   "word": "kjole",
+   "gender": "en",
+   "translation": "Kleid",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjolen",
+    "indefPl": "kjoler",
+    "defPl": "kjolene"
+   },
+   "example": "Kjolen er rød.",
+   "exampleTranslation": "Das Kleid ist rot."
+  },
+  {
+   "word": "genser",
+   "gender": "en",
+   "translation": "Pullover",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "genseren",
+    "indefPl": "gensere",
+    "defPl": "genserne"
+   },
+   "example": "Jeg har en blå genser.",
+   "exampleTranslation": "Ich habe einen blauen Pullover."
+  },
+  {
+   "word": "himmel",
+   "gender": "en",
+   "translation": "Himmel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "himmelen",
+    "indefPl": "himler",
+    "defPl": "himlene"
+   },
+   "example": "Himmelen er blå.",
+   "exampleTranslation": "Der Himmel ist blau."
+  },
+  {
+   "word": "gress",
+   "gender": "et",
+   "translation": "Gras",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Gresset er grønt.",
+   "exampleTranslation": "Das Gras ist grün."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken farge har bilen din? – Den er svart.",
+   "de": "Welche Farbe hat dein Auto? – Es ist schwarz."
+  },
+  {
+   "no": "Jeg har en blå genser og et hvitt skjerf.",
+   "de": "Ich habe einen blauen Pullover und einen weißen Schal."
+  },
+  {
+   "no": "Mange hus i Norge er røde eller gule.",
+   "de": "Viele Häuser in Norwegen sind rot oder gelb."
+  },
+  {
+   "no": "Hun liker grønne farger.",
+   "de": "Sie mag grüne Farben."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I klesbutikken",
+   "situation": "Elin sucht einen Pullover.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Selger",
+    "B": "Elin"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kan jeg hjelpe deg?",
+     "translation": "Kann ich dir helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg ser etter en genser.",
+     "translation": "Ja, ich suche einen Pullover."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvilken farge liker du?",
+     "translation": "Welche Farbe magst du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Blå eller grønn. Ikke svart.",
+     "translation": "Blau oder grün. Nicht schwarz."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva med denne? Den er mørkeblå.",
+     "translation": "Wie wäre es mit diesem? Er ist dunkelblau."
+    },
+    {
+     "speaker": "B",
+     "text": "Den er fin! Har dere den i medium?",
+     "translation": "Der ist schön! Habt ihr ihn in Medium?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M09-L02-E01",
+   "type": "choose_word",
+   "sentence": "Huset vårt er ___.",
+   "sentenceTranslation": "Unser Haus ist rot.",
+   "options": [
+    "rødt",
+    "rød",
+    "røde"
+   ],
+   "answer": "rødt",
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg har en ___ jakke.",
+   "sentenceTranslation": "Ich habe eine grüne Jacke.",
+   "options": [
+    "grønn",
+    "grønt",
+    "grønne"
+   ],
+   "answer": "grønn",
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E03",
+   "type": "choose_word",
+   "sentence": "Bilene er ___.",
+   "sentenceTranslation": "Die Autos sind grau.",
+   "options": [
+    "grå",
+    "gråe",
+    "grått"
+   ],
+   "answer": "grå",
+   "rule": "A1-farger",
+   "explanation": "blå und grå bleiben im Plural gleich."
+  },
+  {
+   "id": "A1-M09-L02-E04",
+   "type": "choose_word",
+   "sentence": "Snøen er ___.",
+   "sentenceTranslation": "Der Schnee ist weiß.",
+   "options": [
+    "hvit",
+    "hvitt",
+    "hvite"
+   ],
+   "answer": "hvit",
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E05",
+   "type": "adjective_agreement",
+   "question": "et (blå) hus",
+   "questionNote": "Setze die Farbe in die richtige Form.",
+   "accepted": [
+    "et blått hus",
+    "blått"
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E06",
+   "type": "adjective_agreement",
+   "question": "(svart) sko",
+   "questionNote": "Plural",
+   "accepted": [
+    "svarte sko",
+    "svarte"
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E07",
+   "type": "adjective_agreement",
+   "question": "et (gul) eple",
+   "questionNote": "Setze die Farbe in die richtige Form.",
+   "accepted": [
+    "et gult eple",
+    "gult"
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E08",
+   "type": "translate_to_no",
+   "question": "Welche Farbe hat dein Auto?",
+   "accepted": [
+    "Hvilken farge har bilen din?",
+    "Hvilken farge er bilen din?"
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E09",
+   "type": "translate_to_no",
+   "question": "Die Katze ist schwarz und weiß.",
+   "accepted": [
+    "Katten er svart og hvit."
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E10",
+   "type": "translate_to_no",
+   "question": "Ich habe einen gelben Pullover.",
+   "accepted": [
+    "Jeg har en gul genser."
+   ],
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E11",
+   "type": "fix_error",
+   "question": "Han har et grønn skjerf.",
+   "accepted": [
+    "Han har et grønt skjerf."
+   ],
+   "errorKind": "form",
+   "explanation": "et-Wort: grønt (ein n fällt weg).",
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M09-L02-E12",
+   "type": "listen_choice",
+   "prompt": "Welche Farben mag Elin?",
+   "audio": "Blå eller grønn. Ikke svart.",
+   "options": [
+    "Blau oder grün",
+    "Schwarz",
+    "Rot oder gelb"
+   ],
+   "answer": "Blau oder grün"
+  },
+  {
+   "id": "A1-M09-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Welche Farbe hört du?",
+   "audio": "oransje",
+   "options": [
+    "Orange",
+    "Rosa",
+    "Grau"
+   ],
+   "answer": "Orange"
+  },
+  {
+   "id": "A1-M09-L02-E14",
+   "type": "dictation",
+   "audio": "Mange hus i Norge er røde.",
+   "explanation": "Viele Häuser in Norwegen sind rot."
+  },
+  {
+   "id": "A1-M09-L02-E15",
+   "type": "describe_situation",
+   "task": "Was trägst du heute? Beschreibe deine Kleidung mit Farben (3–4 Sätze).",
+   "useWords": [
+    "Jeg har på meg …",
+    "en genser",
+    "en jakke",
+    "et skjerf",
+    "sko",
+    "bukse"
+   ],
+   "sample": [
+    "I dag har jeg på meg en blå genser.",
+    "Buksa er svart.",
+    "Skoene mine er hvite.",
+    "Jakka er grønn."
+   ],
+   "criteria": [
+    "Farbe passt zum Substantiv (et blått skjerf, hvite sko).",
+    "blå/grå im Plural ohne -e.",
+    "Sätze mit Verb an zweiter Stelle."
+   ]
+  },
+  {
+   "id": "A1-M09-L02-E16",
+   "type": "speak_record",
+   "text": "Hvilken farge har bilen din?",
+   "translation": "Welche Farbe hat dein Auto?"
+  }
+ ]
+}
