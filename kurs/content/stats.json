@@ -1,0 +1,202 @@
+{
+ "generatedAt": "2026-12-16T20:58:00.346Z",
+ "lessons": 22,
+ "uniqueWords": 248,
+ "handExercises": 381,
+ "exerciseTypesUsed": 24,
+ "byType": {
+  "listen_choice": 47,
+  "choose_word": 58,
+  "listen_input": 8,
+  "speak_record": 31,
+  "open_question": 7,
+  "word_input": 11,
+  "fix_error": 28,
+  "choose_translation": 2,
+  "dictation": 44,
+  "translate_to_de": 20,
+  "translate_to_no": 51,
+  "build_sentence": 23,
+  "dialogue_continue": 8,
+  "dialogue_build": 1,
+  "write_message": 5,
+  "describe_situation": 3,
+  "choose_preposition": 3,
+  "gap_fill": 4,
+  "reading": 3,
+  "verb_conjugation": 6,
+  "noun_form": 2,
+  "retell": 1,
+  "make_question": 10,
+  "make_negation": 5
+ },
+ "byLevel": {
+  "A1": {
+   "lessons": 22,
+   "modules": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "words": 248,
+   "exercises": 381
+  }
+ },
+ "lessonList": [
+  {
+   "id": "A1-M01-L01",
+   "title": "Das norwegische Alphabet",
+   "words": 0,
+   "exercises": 15,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L02",
+   "title": "Die Buchstaben Æ, Ø und Å",
+   "words": 12,
+   "exercises": 16,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L03",
+   "title": "Vokale: lang und kurz",
+   "words": 12,
+   "exercises": 16,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L04",
+   "title": "Diphthonge: ei, øy, au",
+   "words": 11,
+   "exercises": 14,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L05",
+   "title": "kj, skj, sj, ng und andere Verbindungen",
+   "words": 13,
+   "exercises": 16,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L06",
+   "title": "Stumme Buchstaben",
+   "words": 11,
+   "exercises": 15,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M01-L07",
+   "title": "Betonung und Sprachmelodie",
+   "words": 10,
+   "exercises": 13,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M02-L01",
+   "title": "Begrüßen",
+   "words": 14,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M02-L02",
+   "title": "Sich verabschieden",
+   "words": 14,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M02-L03",
+   "title": "Danken und sich entschuldigen",
+   "words": 14,
+   "exercises": 16,
+   "dialogues": 2
+  },
+  {
+   "id": "A1-M02-L04",
+   "title": "Höflich bitten und nachfragen",
+   "words": 14,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M02-L05",
+   "title": "Kennenlernen",
+   "words": 14,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M03-L01",
+   "title": "Personalpronomen",
+   "words": 13,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M03-L02",
+   "title": "Das Verb «å være» (sein)",
+   "words": 12,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M03-L03",
+   "title": "Das Verb «å ha» (haben)",
+   "words": 12,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M03-L04",
+   "title": "Das Präsens",
+   "words": 13,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M03-L05",
+   "title": "Einfache Aussagesätze",
+   "words": 12,
+   "exercises": 18,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M04-L01",
+   "title": "Satzglieder: Wer, was, wo, wann?",
+   "words": 10,
+   "exercises": 17,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M04-L02",
+   "title": "Die V2-Regel",
+   "words": 10,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M04-L03",
+   "title": "Verneinung mit «ikke»",
+   "words": 11,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M04-L04",
+   "title": "Ja/Nein-Fragen",
+   "words": 10,
+   "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M04-L05",
+   "title": "Fragewörter",
+   "words": 14,
+   "exercises": 23,
+   "dialogues": 1
+  }
+ ]
+}

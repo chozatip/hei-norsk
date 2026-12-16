@@ -1,0 +1,587 @@
+{
+ "id": "A1-M04-L02",
+ "level": "A1",
+ "module": 4,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Die V2-Regel",
+ "objectives": [
+  "Die V2-Regel verstehen: Das Verb steht an zweiter Stelle",
+  "Sätze mit einer Zeit- oder Ortsangabe am Anfang bilden (Inversion)",
+  "Typische Fehler wie «I dag jeg jobber» vermeiden"
+ ],
+ "prerequisites": [
+  "A1-M04-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-v2",
+   "title": "Die V2-Regel",
+   "explanation": [
+    "Im norwegischen Hauptsatz (Aussagesatz) steht das konjugierte Verb immer an der zweiten Stelle (Position 2) – genau wie im Deutschen.",
+    "Wenn etwas anderes als das Subjekt am Anfang steht (z. B. «i dag», «nå», «i Bergen»), rückt das Subjekt hinter das Verb. Das nennt man Inversion.",
+    "Gute Nachricht für Deutschsprachige: Diese Regel funktioniert wie im Deutschen. «Heute arbeite ich» – «I dag jobber jeg»."
+   ],
+   "formula": "Position 1 (ein Satzglied) + VERB + Subjekt + Rest",
+   "table": {
+    "head": [
+     "Position 1",
+     "Verb (2)",
+     "Subjekt",
+     "Rest"
+    ],
+    "rows": [
+     [
+      "Jeg",
+      "jobber",
+      "–",
+      "i dag."
+     ],
+     [
+      "I dag",
+      "jobber",
+      "jeg.",
+      ""
+     ],
+     [
+      "Nå",
+      "bor",
+      "vi",
+      "i Bergen."
+     ],
+     [
+      "I Bergen",
+      "regner",
+      "det",
+      "mye."
+     ],
+     [
+      "Om morgenen",
+      "drikker",
+      "hun",
+      "kaffe."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg jobber i dag.",
+     "de": "Ich arbeite heute."
+    },
+    {
+     "no": "I dag jobber jeg.",
+     "de": "Heute arbeite ich."
+    },
+    {
+     "no": "Nå bor vi i Bergen.",
+     "de": "Jetzt wohnen wir in Bergen."
+    },
+    {
+     "no": "I Bergen regner det mye.",
+     "de": "In Bergen regnet es viel."
+    },
+    {
+     "no": "Om morgenen drikker hun kaffe.",
+     "de": "Morgens trinkt sie Kaffee."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I dag jeg jobber.",
+     "right": "I dag jobber jeg.",
+     "why": "«I dag» besetzt Position 1. Das Verb muss an Position 2 stehen, also direkt nach «i dag». Das Subjekt «jeg» folgt nach dem Verb. (Im Englischen wäre «Today I work» richtig – im Norwegischen nicht.)"
+    },
+    {
+     "wrong": "Nå vi bor i Bergen.",
+     "right": "Nå bor vi i Bergen.",
+     "why": "Nach «nå» an Position 1 kommt sofort das Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "om morgenen",
+   "translation": "morgens",
+   "partOfSpeech": "adverb",
+   "example": "Om morgenen drikker hun kaffe.",
+   "exampleTranslation": "Morgens trinkt sie Kaffee."
+  },
+  {
+   "word": "om kvelden",
+   "translation": "abends",
+   "partOfSpeech": "adverb",
+   "example": "Om kvelden ser vi på TV.",
+   "exampleTranslation": "Abends sehen wir fern."
+  },
+  {
+   "word": "i helga",
+   "translation": "am Wochenende",
+   "partOfSpeech": "adverb",
+   "example": "I helga går vi på tur.",
+   "exampleTranslation": "Am Wochenende machen wir einen Ausflug."
+  },
+  {
+   "word": "først",
+   "translation": "zuerst",
+   "partOfSpeech": "adverb",
+   "example": "Først spiser vi frokost.",
+   "exampleTranslation": "Zuerst frühstücken wir."
+  },
+  {
+   "word": "så",
+   "translation": "dann, danach",
+   "partOfSpeech": "adverb",
+   "example": "Så går jeg på jobb.",
+   "exampleTranslation": "Dann gehe ich zur Arbeit."
+  },
+  {
+   "word": "etterpå",
+   "translation": "danach, hinterher",
+   "partOfSpeech": "adverb",
+   "example": "Etterpå drikker vi kaffe.",
+   "exampleTranslation": "Danach trinken wir Kaffee."
+  },
+  {
+   "word": "dessverre",
+   "translation": "leider",
+   "partOfSpeech": "adverb",
+   "example": "Dessverre har jeg ikke tid.",
+   "exampleTranslation": "Leider habe ich keine Zeit."
+  },
+  {
+   "word": "kanskje",
+   "translation": "vielleicht",
+   "partOfSpeech": "adverb",
+   "example": "Kanskje kommer hun i morgen.",
+   "exampleTranslation": "Vielleicht kommt sie morgen."
+  },
+  {
+   "word": "trene",
+   "translation": "trainieren, Sport machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trener",
+    "preteritum": "trente",
+    "perfektum": "har trent"
+   },
+   "example": "Om kvelden trener jeg.",
+   "exampleTranslation": "Abends mache ich Sport."
+  },
+  {
+   "word": "fjell",
+   "gender": "et",
+   "translation": "Berg, Gebirge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjellet",
+    "indefPl": "fjell",
+    "defPl": "fjellene"
+   },
+   "example": "I helga går vi på fjellet.",
+   "exampleTranslation": "Am Wochenende gehen wir in die Berge."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I dag jobber jeg.",
+   "de": "Heute arbeite ich."
+  },
+  {
+   "no": "Nå bor vi i Bergen.",
+   "de": "Jetzt wohnen wir in Bergen."
+  },
+  {
+   "no": "Om kvelden ser vi på TV.",
+   "de": "Abends sehen wir fern."
+  },
+  {
+   "no": "Først spiser vi frokost. Så går jeg på jobb.",
+   "de": "Zuerst frühstücken wir. Dann gehe ich zur Arbeit."
+  },
+  {
+   "no": "Dessverre har jeg ikke tid.",
+   "de": "Leider habe ich keine Zeit."
+  },
+  {
+   "no": "Kanskje kommer hun i morgen.",
+   "de": "Vielleicht kommt sie morgen."
+  },
+  {
+   "no": "I helga går vi på fjellet.",
+   "de": "Am Wochenende gehen wir in die Berge."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva gjør du i helga?",
+   "situation": "Kari und Ole sprechen über das Wochenende.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kari",
+    "B": "Ole"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva gjør du i helga?",
+     "translation": "Was machst du am Wochenende?"
+    },
+    {
+     "speaker": "B",
+     "text": "På lørdag jobber jeg, dessverre.",
+     "translation": "Am Samstag arbeite ich leider."
+    },
+    {
+     "speaker": "A",
+     "text": "Og på søndag?",
+     "translation": "Und am Sonntag?"
+    },
+    {
+     "speaker": "B",
+     "text": "På søndag går jeg på fjellet. Kanskje blir du med?",
+     "translation": "Am Sonntag gehe ich in die Berge. Kommst du vielleicht mit?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, gjerne! Først trener jeg, så kommer jeg.",
+     "translation": "Ja, gern! Zuerst mache ich Sport, dann komme ich."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M04-L02-E01",
+   "type": "build_sentence",
+   "question": "Heute arbeite ich.",
+   "tokens": [
+    "I",
+    "dag",
+    "jobber",
+    "jeg."
+   ],
+   "distractors": [],
+   "rule": "A1-v2",
+   "hints": [
+    {
+     "match": "i dag jeg jobber",
+     "kind": "order",
+     "explanation": "Nach «i dag» kommt sofort das Verb: I dag jobber jeg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E02",
+   "type": "build_sentence",
+   "question": "Jetzt wohnen wir in Bergen.",
+   "tokens": [
+    "Nå",
+    "bor",
+    "vi",
+    "i",
+    "Bergen."
+   ],
+   "distractors": [],
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M04-L02-E03",
+   "type": "build_sentence",
+   "question": "Abends sehen wir fern.",
+   "tokens": [
+    "Om",
+    "kvelden",
+    "ser",
+    "vi",
+    "på",
+    "TV."
+   ],
+   "distractors": [],
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M04-L02-E04",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Morgens trinkt sie Kaffee.",
+   "questionLang": "de",
+   "options": [
+    "Om morgenen drikker hun kaffe.",
+    "Om morgenen hun drikker kaffe.",
+    "Om morgenen kaffe drikker hun."
+   ],
+   "answer": "Om morgenen drikker hun kaffe.",
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M04-L02-E05",
+   "type": "choose_word",
+   "sentence": "Dessverre ___ jeg ikke tid.",
+   "sentenceTranslation": "Leider habe ich keine Zeit.",
+   "options": [
+    "har",
+    "jeg har",
+    "å ha"
+   ],
+   "answer": "har",
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M04-L02-E06",
+   "type": "make_question",
+   "prompt": "Beginne den Satz mit der Zeitangabe",
+   "question": "Jeg trener om kvelden.",
+   "questionNote": "Beginne mit: Om kvelden …",
+   "accepted": [
+    "Om kvelden trener jeg."
+   ],
+   "rule": "A1-v2",
+   "hints": [
+    {
+     "match": "om kvelden jeg trener",
+     "kind": "order",
+     "explanation": "V2: Om kvelden trener jeg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E07",
+   "type": "make_question",
+   "prompt": "Beginne den Satz mit der Zeitangabe",
+   "question": "Vi går på fjellet i helga.",
+   "questionNote": "Beginne mit: I helga …",
+   "accepted": [
+    "I helga går vi på fjellet."
+   ],
+   "rule": "A1-v2",
+   "hints": [
+    {
+     "match": "i helga vi går",
+     "kind": "order",
+     "explanation": "V2: I helga går vi på fjellet."
+    }
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E08",
+   "type": "make_question",
+   "prompt": "Beginne den Satz mit «Kanskje»",
+   "question": "Hun kommer i morgen.",
+   "questionNote": "Beginne mit: Kanskje …",
+   "accepted": [
+    "Kanskje kommer hun i morgen.",
+    "Kanskje hun kommer i morgen."
+   ],
+   "rule": "A1-v2",
+   "explanation": "Nach «kanskje» sind beide Stellungen korrekt: «Kanskje kommer hun» (V2) und «Kanskje hun kommer» – «kanskje» ist hier eine Ausnahme."
+  },
+  {
+   "id": "A1-M04-L02-E09",
+   "type": "fix_error",
+   "question": "I dag jeg jobber.",
+   "accepted": [
+    "I dag jobber jeg."
+   ],
+   "rule": "A1-v2",
+   "errorKind": "order"
+  },
+  {
+   "id": "A1-M04-L02-E10",
+   "type": "fix_error",
+   "question": "Nå vi bor i Bergen.",
+   "accepted": [
+    "Nå bor vi i Bergen."
+   ],
+   "rule": "A1-v2",
+   "errorKind": "order"
+  },
+  {
+   "id": "A1-M04-L02-E11",
+   "type": "fix_error",
+   "question": "Først vi spiser frokost.",
+   "accepted": [
+    "Først spiser vi frokost."
+   ],
+   "rule": "A1-v2",
+   "errorKind": "order"
+  },
+  {
+   "id": "A1-M04-L02-E12",
+   "type": "translate_to_no",
+   "question": "Heute arbeite ich in Oslo.",
+   "accepted": [
+    "I dag jobber jeg i Oslo."
+   ],
+   "rule": "A1-v2",
+   "hints": [
+    {
+     "match": "i dag jeg jobber",
+     "kind": "order",
+     "explanation": "V2: Nach «i dag» folgt das Verb."
+    }
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E13",
+   "type": "translate_to_no",
+   "question": "Leider habe ich keine Zeit.",
+   "accepted": [
+    "Dessverre har jeg ikke tid."
+   ],
+   "rule": "A1-v2",
+   "hints": [
+    {
+     "match": "dessverre jeg har",
+     "kind": "order",
+     "explanation": "V2: Dessverre har jeg …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E14",
+   "type": "translate_to_no",
+   "question": "Am Wochenende gehen wir in die Berge.",
+   "accepted": [
+    "I helga går vi på fjellet.",
+    "I helgen går vi på fjellet.",
+    "I helga går vi i fjellet."
+   ],
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M04-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Was macht Ole am Samstag?",
+   "audio": "På lørdag jobber jeg, dessverre.",
+   "options": [
+    "Er arbeitet.",
+    "Er geht in die Berge.",
+    "Er macht Sport."
+   ],
+   "answer": "Er arbeitet."
+  },
+  {
+   "id": "A1-M04-L02-E16",
+   "type": "dictation",
+   "audio": "Om kvelden ser vi på TV.",
+   "explanation": "Abends sehen wir fern."
+  },
+  {
+   "id": "A1-M04-L02-E17",
+   "type": "dictation",
+   "audio": "Først spiser vi frokost. Så går jeg på jobb.",
+   "explanation": "Zuerst frühstücken wir. Dann gehe ich zur Arbeit."
+  },
+  {
+   "id": "A1-M04-L02-E18",
+   "type": "write_message",
+   "task": "Beschreibe deinen Morgen in 4 Sätzen. Beginne jeden Satz mit einem anderen Wort: Først …, Så …, Etterpå …, Om kvelden …",
+   "minWords": 16,
+   "useWords": [
+    "Først",
+    "Så",
+    "Etterpå",
+    "Om kvelden",
+    "spiser",
+    "drikker",
+    "går",
+    "trener"
+   ],
+   "sample": "Først drikker jeg kaffe. Så spiser jeg frokost. Etterpå går jeg på jobb. Om kvelden trener jeg.",
+   "criteria": [
+    "In jedem Satz steht das Verb an zweiter Stelle.",
+    "Das Subjekt steht nach dem Verb, wenn der Satz mit Først/Så/Etterpå/Om kvelden beginnt."
+   ]
+  },
+  {
+   "id": "A1-M04-L02-E19",
+   "type": "speak_record",
+   "text": "I dag jobber jeg, men i morgen går jeg på fjellet.",
+   "translation": "Heute arbeite ich, aber morgen gehe ich in die Berge."
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "helg",
+   "title": "Pläne fürs Wochenende",
+   "situation": "Ole fragt dich nach deinen Plänen. Achte auf die V2-Regel.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "npc": "Hei! Hva gjør du i helga?",
+     "tr": "Hallo! Was machst du am Wochenende?",
+     "options": [
+      {
+       "text": "I helga går jeg på fjellet.",
+       "tr": "Am Wochenende gehe ich in die Berge.",
+       "next": "n2"
+      },
+      {
+       "text": "I helga jeg går på fjellet.",
+       "tr": "(falsch)",
+       "feedback": "V2-Regel: Nach «I helga» kommt das Verb: I helga går jeg …"
+      },
+      {
+       "text": "Dessverre jobber jeg.",
+       "tr": "Leider arbeite ich.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2": {
+     "npc": "Så fint! Kan jeg bli med?",
+     "tr": "Wie schön! Kann ich mitkommen?",
+     "options": [
+      {
+       "text": "Ja, gjerne! På søndag går vi.",
+       "tr": "Ja, gern! Am Sonntag gehen wir.",
+       "next": "end"
+      },
+      {
+       "text": "Ja, gjerne! På søndag vi går.",
+       "tr": "(falsch)",
+       "feedback": "Nach «På søndag» steht das Verb: På søndag går vi."
+      }
+     ]
+    },
+    "n2b": {
+     "npc": "Å nei! Og på søndag?",
+     "tr": "Oh nein! Und am Sonntag?",
+     "options": [
+      {
+       "text": "På søndag har jeg tid.",
+       "tr": "Am Sonntag habe ich Zeit.",
+       "next": "n3"
+      },
+      {
+       "text": "På søndag jeg har tid.",
+       "tr": "(falsch)",
+       "feedback": "V2: På søndag har jeg tid."
+      }
+     ]
+    },
+    "n3": {
+     "npc": "Bra! Da går vi på tur på søndag.",
+     "tr": "Gut! Dann machen wir am Sonntag einen Ausflug.",
+     "options": [
+      {
+       "text": "Ja, gjerne! Vi ses!",
+       "tr": "Ja, gern! Bis dann!",
+       "next": "end"
+      }
+     ]
+    },
+    "end": {
+     "npc": "Supert! Ha det!",
+     "tr": "Super! Tschüss!",
+     "end": "Gespräch beendet. Du hast die V2-Regel angewendet."
+    }
+   }
+  }
+ ]
+}

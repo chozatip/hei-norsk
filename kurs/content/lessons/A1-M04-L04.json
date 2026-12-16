@@ -1,0 +1,77 @@
+{
+ "id": "A1-M04-L04", "level": "A1", "module": 4, "lesson": 4, "kind": "regular",
+ "title": "Ja/Nein-Fragen",
+ "objectives": ["Ja/Nein-Fragen mit dem Verb an erster Stelle bilden", "Mit «ja», «nei» und «jo» antworten", "Kurzantworten wie «Ja, det gjør jeg» verstehen"],
+ "prerequisites": ["A1-M04-L03"],
+ "theory": [
+  {"type": "rule", "id": "A1-jafrage", "title": "Das Verb kommt zuerst",
+   "explanation": ["Eine Ja/Nein-Frage beginnt mit dem konjugierten Verb – genau wie im Deutschen.", "Danach folgen Subjekt und Rest: Snakker du norsk? (Sprichst du Norwegisch?)", "Ein Hilfswort wie «tun» gibt es nicht: Man stellt einfach das Verb nach vorn."],
+   "formula": "Verb + Subjekt + Rest + ?",
+   "table": {"head": ["Aussage", "Frage"], "rows": [["Du snakker norsk.", "Snakker du norsk?"], ["Han er lærer.", "Er han lærer?"], ["Dere har tid.", "Har dere tid?"], ["Hun bor i Bergen.", "Bor hun i Bergen?"]]},
+   "examples": [{"no": "Snakker du norsk?", "de": "Sprichst du Norwegisch?"}, {"no": "Er du sulten?", "de": "Hast du Hunger?"}, {"no": "Har du barn?", "de": "Hast du Kinder?"}, {"no": "Bor dere i Oslo?", "de": "Wohnt ihr in Oslo?"}],
+   "mistakes": [{"wrong": "Du snakker norsk?", "right": "Snakker du norsk?", "why": "In der Frage steht das Verb vorn. Nur in sehr lockerer Sprache hört man die Aussage mit Fragemelodie."}, {"wrong": "Gjør du snakker norsk?", "right": "Snakker du norsk?", "why": "Norwegisch braucht kein Hilfsverb wie das englische «do»."}]},
+  {"type": "rule", "id": "A1-jo", "title": "ja – nei – jo",
+   "explanation": ["Auf eine positive Frage antwortet man mit «ja» oder «nei».", "Auf eine verneinte Frage («… ikke …?») antwortet man mit «jo», wenn man widerspricht – wie das deutsche «doch».", "Kurzantworten wiederholen das Verb: «Ja, det er jeg.» / «Nei, det gjør jeg ikke.» Bei normalen Verben ersetzt «gjør» das Verb."],
+   "table": {"head": ["Frage", "Ja", "Nein"], "rows": [["Er du trøtt?", "Ja, det er jeg.", "Nei, det er jeg ikke."], ["Har du tid?", "Ja, det har jeg.", "Nei, det har jeg ikke."], ["Snakker du tysk?", "Ja, det gjør jeg.", "Nei, det gjør jeg ikke."], ["Snakker du ikke tysk?", "Jo, det gjør jeg.", "Nei, det gjør jeg ikke."]]},
+   "examples": [{"no": "Kommer du ikke i dag? – Jo, jeg kommer.", "de": "Kommst du heute nicht? – Doch, ich komme."}, {"no": "Er du fra Tyskland? – Ja, det er jeg.", "de": "Bist du aus Deutschland? – Ja, bin ich."}, {"no": "Liker du kaffe? – Nei, det gjør jeg ikke.", "de": "Magst du Kaffee? – Nein, mag ich nicht."}],
+   "mistakes": [{"wrong": "Har du ikke tid? – Ja, jeg har tid.", "right": "Har du ikke tid? – Jo, jeg har tid.", "why": "Widerspruch auf eine verneinte Frage: «jo» (doch)."}, {"wrong": "Snakker du tysk? – Ja, det snakker jeg.", "right": "Snakker du tysk? – Ja, det gjør jeg.", "why": "In der Kurzantwort steht bei normalen Verben «gjør». Nur «er» und «har» werden wiederholt."}]}
+ ],
+ "vocabulary": [
+  {"word": "ja", "translation": "ja", "partOfSpeech": "interjection", "example": "Ja, det er jeg.", "exampleTranslation": "Ja, bin ich."},
+  {"word": "nei", "translation": "nein", "partOfSpeech": "interjection", "example": "Nei, takk.", "exampleTranslation": "Nein, danke."},
+  {"word": "jo", "translation": "doch (Antwort auf eine verneinte Frage)", "partOfSpeech": "interjection", "example": "Jo, det gjør jeg.", "exampleTranslation": "Doch, tue ich."},
+  {"word": "gjøre", "translation": "tun, machen", "partOfSpeech": "verb", "forms": {"presens": "gjør", "preteritum": "gjorde", "perfektum": "har gjort"}, "example": "Hva gjør du?", "exampleTranslation": "Was machst du?"},
+  {"word": "sulten", "translation": "hungrig", "partOfSpeech": "adjective", "forms": {"neuter": "sultent", "plural": "sultne"}, "example": "Er du sulten?", "exampleTranslation": "Hast du Hunger?"},
+  {"word": "tørst", "translation": "durstig", "partOfSpeech": "adjective", "forms": {"neuter": "tørst", "plural": "tørste"}, "example": "Jeg er tørst.", "exampleTranslation": "Ich habe Durst."},
+  {"word": "trøtt", "translation": "müde", "partOfSpeech": "adjective", "forms": {"neuter": "trøtt", "plural": "trøtte"}, "example": "Er du trøtt?", "exampleTranslation": "Bist du müde?"},
+  {"word": "barn", "gender": "et", "translation": "Kind", "partOfSpeech": "noun", "forms": {"defSg": "barnet", "indefPl": "barn", "defPl": "barna"}, "example": "Har du barn?", "exampleTranslation": "Hast du Kinder?"},
+  {"word": "gift", "translation": "verheiratet", "partOfSpeech": "adjective", "forms": {"neuter": "gift", "plural": "gift"}, "example": "Er du gift?", "exampleTranslation": "Bist du verheiratet?"},
+  {"word": "kanskje", "translation": "vielleicht", "partOfSpeech": "adverb", "example": "Kanskje i morgen.", "exampleTranslation": "Vielleicht morgen."}
+ ],
+ "examples": [
+  {"no": "Snakker du norsk?", "de": "Sprichst du Norwegisch?"},
+  {"no": "Ja, det gjør jeg.", "de": "Ja, tue ich."},
+  {"no": "Er du gift?", "de": "Bist du verheiratet?"},
+  {"no": "Nei, det er jeg ikke.", "de": "Nein, bin ich nicht."},
+  {"no": "Har du ikke barn?", "de": "Hast du keine Kinder?"},
+  {"no": "Jo, jeg har to barn.", "de": "Doch, ich habe zwei Kinder."},
+  {"no": "Liker du ikke kaffe?", "de": "Magst du keinen Kaffee?"},
+  {"no": "Jo, men ikke om kvelden.", "de": "Doch, aber nicht abends."}
+ ],
+ "dialogues": [
+  {"title": "I pausen", "situation": "Zwei Kollegen in der Kaffeepause.", "speakers": ["A", "B"], "names": {"A": "Lise", "B": "Jonas"},
+   "lines": [
+    {"speaker": "A", "text": "Er du sulten?", "translation": "Hast du Hunger?"},
+    {"speaker": "B", "text": "Nei, det er jeg ikke. Men jeg er tørst.", "translation": "Nein. Aber ich habe Durst."},
+    {"speaker": "A", "text": "Drikker du ikke kaffe?", "translation": "Trinkst du keinen Kaffee?"},
+    {"speaker": "B", "text": "Jo, det gjør jeg. En kopp, takk.", "translation": "Doch. Eine Tasse, bitte."},
+    {"speaker": "A", "text": "Har du barn, Jonas?", "translation": "Hast du Kinder, Jonas?"},
+    {"speaker": "B", "text": "Ja, jeg har en datter. Er du gift?", "translation": "Ja, ich habe eine Tochter. Bist du verheiratet?"},
+    {"speaker": "A", "text": "Nei, men jeg har en kjæreste.", "translation": "Nein, aber ich habe einen Freund."}
+   ]}
+ ],
+ "exercises": [
+  {"id": "A1-M04-L04-E01", "type": "make_question", "prompt": "Mach eine Ja/Nein-Frage daraus", "question": "Du snakker norsk.", "accepted": ["Snakker du norsk?"], "rule": "A1-jafrage", "hints": [{"match": "du snakker norsk", "kind": "order", "explanation": "In der Frage steht das Verb zuerst: Snakker du norsk?"}]},
+  {"id": "A1-M04-L04-E02", "type": "make_question", "prompt": "Mach eine Ja/Nein-Frage daraus", "question": "Han er lærer.", "accepted": ["Er han lærer?"], "rule": "A1-jafrage", "hints": [{"match": "han er lærer", "kind": "order", "explanation": "Verb vorn: Er han lærer?"}]},
+  {"id": "A1-M04-L04-E03", "type": "make_question", "prompt": "Mach eine Ja/Nein-Frage daraus", "question": "Dere bor i Bergen.", "accepted": ["Bor dere i Bergen?"], "rule": "A1-jafrage"},
+  {"id": "A1-M04-L04-E04", "type": "make_question", "prompt": "Mach eine Ja/Nein-Frage daraus", "question": "Hun har ikke tid.", "accepted": ["Har hun ikke tid?"], "rule": "A1-jafrage", "hints": [{"match": "har ikke hun", "kind": "order", "explanation": "«ikke» steht nach dem Subjekt: Har hun ikke tid?"}]},
+  {"id": "A1-M04-L04-E05", "type": "build_sentence", "question": "Hast du Kinder?", "tokens": ["Har", "du", "barn?"], "distractors": ["gjør", "er"], "rule": "A1-jafrage"},
+  {"id": "A1-M04-L04-E06", "type": "build_sentence", "question": "Doch, tue ich.", "tokens": ["Jo,", "det", "gjør", "jeg."], "distractors": ["ja,", "er"], "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E07", "type": "choose_word", "sentence": "Snakker du ikke norsk? – ___, litt.", "sentenceTranslation": "Sprichst du kein Norwegisch? – Doch, ein bisschen.", "options": ["Jo", "Ja", "Nei"], "answer": "Jo", "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E08", "type": "choose_word", "sentence": "Liker du fisk? – Ja, det ___ jeg.", "sentenceTranslation": "Magst du Fisch? – Ja, mag ich.", "options": ["gjør", "er", "liker"], "answer": "gjør", "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E09", "type": "choose_word", "sentence": "Er du trøtt? – Nei, det ___ jeg ikke.", "sentenceTranslation": "Bist du müde? – Nein, bin ich nicht.", "options": ["er", "gjør", "har"], "answer": "er", "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E10", "type": "translate_to_no", "question": "Bist du verheiratet?", "accepted": ["Er du gift?"], "rule": "A1-jafrage"},
+  {"id": "A1-M04-L04-E11", "type": "translate_to_no", "question": "Hast du Hunger?", "accepted": ["Er du sulten?"], "rule": "A1-jafrage", "hints": [{"match": "har du sult", "kind": "word", "explanation": "Hunger «hat» man auf Norwegisch nicht, man «ist» hungrig: Er du sulten?"}]},
+  {"id": "A1-M04-L04-E12", "type": "translate_to_no", "question": "Wohnt ihr in Oslo?", "accepted": ["Bor dere i Oslo?"], "rule": "A1-jafrage"},
+  {"id": "A1-M04-L04-E13", "type": "fix_error", "question": "Du har barn?", "accepted": ["Har du barn?"], "rule": "A1-jafrage", "errorKind": "order", "explanation": "In der Ja/Nein-Frage steht das Verb an erster Stelle."},
+  {"id": "A1-M04-L04-E14", "type": "fix_error", "question": "Kommer du ikke? – Ja, jeg kommer.", "accepted": ["Kommer du ikke? – Jo, jeg kommer.", "Kommer du ikke? Jo, jeg kommer."], "rule": "A1-jo", "errorKind": "word", "explanation": "Widerspruch auf eine verneinte Frage: «jo»."},
+  {"id": "A1-M04-L04-E15", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Drikker du ikke kaffe?", "translation": "Trinkst du keinen Kaffee?"}], "options": ["Jo, det gjør jeg.", "Ja, det er jeg.", "Jo, det er kaffe."], "answer": "Jo, det gjør jeg.", "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E16", "type": "translate_to_de", "question": "Har du ikke tid? – Jo, litt.", "accepted": ["Hast du keine Zeit? – Doch, ein bisschen.", "Hast du keine Zeit? Doch, ein bisschen.", "Hast du keine Zeit? – Doch, etwas."], "rule": "A1-jo"},
+  {"id": "A1-M04-L04-E17", "type": "listen_choice", "prompt": "Was antwortet Jonas auf die Frage nach Kaffee?", "audio": "Jo, det gjør jeg. En kopp, takk.", "options": ["Er trinkt Kaffee.", "Er trinkt nie Kaffee.", "Er möchte Tee."], "answer": "Er trinkt Kaffee."},
+  {"id": "A1-M04-L04-E18", "type": "listen_choice", "prompt": "Ist das eine Frage oder eine Aussage?", "audio": "Bor hun i Bergen?", "options": ["Frage", "Aussage"], "answer": "Frage", "explanation": "Das Verb «bor» steht vorn: Das ist eine Frage."},
+  {"id": "A1-M04-L04-E19", "type": "dictation", "audio": "Snakker du norsk?", "explanation": "Sprichst du Norwegisch?"},
+  {"id": "A1-M04-L04-E20", "type": "dictation", "audio": "Nei, det er jeg ikke.", "explanation": "Nein, bin ich nicht."},
+  {"id": "A1-M04-L04-E21", "type": "open_question", "task": "Schreibe 4 Ja/Nein-Fragen an eine neue Kollegin und beantworte sie selbst kurz.", "useWords": ["Er du …?", "Har du …?", "Snakker du …?", "Ja, det … jeg.", "Nei, det … jeg ikke.", "Jo, …"], "sample": ["Er du fra Norge? – Nei, det er jeg ikke.", "Har du barn? – Ja, det har jeg.", "Snakker du tysk? – Ja, det gjør jeg.", "Liker du ikke kaffe? – Jo, det gjør jeg."], "criteria": ["Das Verb steht in jeder Frage vorn.", "In Kurzantworten: «er»/«har» wiederholen, sonst «gjør».", "Auf eine verneinte Frage mit Widerspruch: «jo»."]},
+  {"id": "A1-M04-L04-E22", "type": "speak_record", "text": "Drikker du ikke kaffe? – Jo, det gjør jeg.", "translation": "Trinkst du keinen Kaffee? – Doch, tue ich."}
+ ]
+}

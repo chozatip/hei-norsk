@@ -1,0 +1,51 @@
+{
+ "id": "A1-M01-L07", "level": "A1", "module": 1, "lesson": 7, "kind": "phonetics",
+ "title": "Betonung und Sprachmelodie",
+ "objectives": ["Wissen, welche Silbe betont wird", "Betonte Silben in Fremdwörtern erkennen", "Die norwegische Sprachmelodie (Tonem 1 und 2) kennenlernen"],
+ "prerequisites": ["A1-M01-L06"],
+ "theory": [
+  {"type": "rule", "id": "A1-betonung", "title": "Welche Silbe ist betont?",
+   "explanation": ["Norwegische Wörter werden meistens auf der ersten Silbe betont: JEN-te, NOR-ge, SNAK-ke.", "Viele Fremdwörter werden – wie im Deutschen – hinten betont: res-tau-RANG, uni-ver-si-TET, te-le-FON, stu-DENT, bu-TIKK.", "Vorsilben wie be- und for- sind unbetont: be-TA-le (bezahlen), for-STÅ (verstehen)."],
+   "table": {"head": ["Wort", "Betonung", "Deutsch"], "rows": [["jente", "JEN-te", "Mädchen"], ["familie", "fa-MI-li-e", "Familie"], ["butikk", "bu-TIKK", "Laden"], ["telefon", "te-le-FON", "Telefon"], ["forstå", "for-STÅ", "verstehen"]]},
+   "examples": [{"no": "Butikken er stengt.", "de": "Der Laden ist geschlossen."}, {"no": "Jeg forstår ikke.", "de": "Ich verstehe nicht."}],
+   "mistakes": [{"wrong": "BU-tikk", "right": "bu-TIKK", "why": "Das Fremdwort «butikk» wird auf der letzten Silbe betont."}]},
+  {"type": "rule", "id": "A1-tonem", "title": "Die Sprachmelodie: Tonem 1 und Tonem 2",
+   "explanation": ["Norwegisch klingt «singend», weil Wörter mit zwei Silben eine von zwei Melodien haben. Tonem 1: eine einfache Melodie (wie «bønder» – Bauern). Tonem 2: die Stimme geht nach der ersten Silbe herunter und wieder hoch (wie «bønner» – Bohnen).", "Für den Anfang reicht es, die Wörter oft anzuhören und nachzusprechen. Hinweis: Die synthetische Stimme dieser App gibt die Töne nur annähernd wieder.", "Aussagesätze enden im Ostnorwegischen oft mit steigender Stimme – das klingt für deutsche Ohren wie eine Frage, ist aber keine."],
+   "examples": [{"no": "bønder", "de": "Bauern (Tonem 1)"}, {"no": "bønner", "de": "Bohnen (Tonem 2)"}, {"no": "Jeg bor i Oslo.", "de": "Ich wohne in Oslo. (Aussage, endet oft steigend)"}]}
+ ],
+ "vocabulary": [
+  {"word": "butikk", "gender": "en", "translation": "Laden, Geschäft", "partOfSpeech": "noun", "forms": {"defSg": "butikken", "indefPl": "butikker", "defPl": "butikkene"}, "example": "Butikken er stengt.", "exampleTranslation": "Der Laden ist geschlossen."},
+  {"word": "restaurant", "gender": "en", "translation": "Restaurant", "partOfSpeech": "noun", "forms": {"defSg": "restauranten", "indefPl": "restauranter", "defPl": "restaurantene"}, "example": "Restauranten er god.", "exampleTranslation": "Das Restaurant ist gut."},
+  {"word": "telefon", "gender": "en", "translation": "Telefon", "partOfSpeech": "noun", "forms": {"defSg": "telefonen", "indefPl": "telefoner", "defPl": "telefonene"}, "example": "Hvor er telefonen min?", "exampleTranslation": "Wo ist mein Telefon?"},
+  {"word": "student", "gender": "en", "translation": "Student", "partOfSpeech": "noun", "forms": {"defSg": "studenten", "indefPl": "studenter", "defPl": "studentene"}, "example": "Anna er student.", "exampleTranslation": "Anna ist Studentin.", "note": "Berufe stehen ohne Artikel: Hun er student."},
+  {"word": "universitet", "gender": "et", "translation": "Universität", "partOfSpeech": "noun", "forms": {"defSg": "universitetet", "indefPl": "universiteter", "defPl": "universitetene"}, "example": "Universitetet ligger i Oslo.", "exampleTranslation": "Die Universität liegt in Oslo."},
+  {"word": "familie", "gender": "en", "translation": "Familie", "partOfSpeech": "noun", "forms": {"defSg": "familien", "indefPl": "familier", "defPl": "familiene"}, "example": "Familien bor i Bergen.", "exampleTranslation": "Die Familie wohnt in Bergen."},
+  {"word": "snakke", "translation": "sprechen, reden", "partOfSpeech": "verb", "forms": {"presens": "snakker", "preteritum": "snakket", "perfektum": "har snakket"}, "example": "Snakker du norsk?", "exampleTranslation": "Sprichst du Norwegisch?"},
+  {"word": "forstå", "translation": "verstehen", "partOfSpeech": "verb", "forms": {"presens": "forstår", "preteritum": "forsto", "perfektum": "har forstått"}, "example": "Jeg forstår ikke.", "exampleTranslation": "Ich verstehe nicht."},
+  {"word": "betale", "translation": "bezahlen", "partOfSpeech": "verb", "forms": {"presens": "betaler", "preteritum": "betalte", "perfektum": "har betalt"}, "example": "Jeg betaler med kort.", "exampleTranslation": "Ich zahle mit Karte."},
+  {"word": "ikke", "translation": "nicht", "partOfSpeech": "adverb", "example": "Jeg forstår ikke.", "exampleTranslation": "Ich verstehe nicht."}
+ ],
+ "examples": [
+  {"no": "Snakker du norsk?", "de": "Sprichst du Norwegisch?"},
+  {"no": "Jeg forstår ikke.", "de": "Ich verstehe nicht."},
+  {"no": "Butikken er stengt.", "de": "Der Laden ist geschlossen."},
+  {"no": "Anna er student.", "de": "Anna ist Studentin."},
+  {"no": "Jeg betaler med kort.", "de": "Ich zahle mit Karte."},
+  {"no": "Familien bor i Bergen.", "de": "Die Familie wohnt in Bergen."}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L07-E01", "type": "choose_word", "prompt": "Welche Silbe ist betont?", "question": "butikk", "questionLang": "no", "options": ["bu", "tikk"], "keepOrder": true, "answer": "tikk", "rule": "A1-betonung"},
+  {"id": "A1-M01-L07-E02", "type": "choose_word", "prompt": "Welche Silbe ist betont?", "question": "jente", "questionLang": "no", "options": ["jen", "te"], "keepOrder": true, "answer": "jen", "rule": "A1-betonung"},
+  {"id": "A1-M01-L07-E03", "type": "choose_word", "prompt": "Welche Silbe ist betont?", "question": "telefon", "questionLang": "no", "options": ["te", "le", "fon"], "keepOrder": true, "answer": "fon", "rule": "A1-betonung"},
+  {"id": "A1-M01-L07-E04", "type": "choose_word", "prompt": "Welche Silbe ist betont?", "question": "forstå", "questionLang": "no", "options": ["for", "stå"], "keepOrder": true, "answer": "stå", "rule": "A1-betonung", "explanation": "Die Vorsilbe for- ist unbetont."},
+  {"id": "A1-M01-L07-E05", "type": "choose_word", "prompt": "Welche Silbe ist betont?", "question": "familie", "questionLang": "no", "options": ["fa", "mi", "li", "e"], "keepOrder": true, "answer": "mi", "rule": "A1-betonung"},
+  {"id": "A1-M01-L07-E06", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "student", "options": ["student", "studere", "stue"], "answer": "student"},
+  {"id": "A1-M01-L07-E07", "type": "translate_to_no", "question": "Ich verstehe nicht.", "accepted": ["Jeg forstår ikke."], "explanation": "«ikke» steht nach dem Verb."},
+  {"id": "A1-M01-L07-E08", "type": "translate_to_no", "question": "Sprichst du Norwegisch?", "accepted": ["Snakker du norsk?"]},
+  {"id": "A1-M01-L07-E09", "type": "translate_to_de", "question": "Butikken er stengt.", "accepted": ["Der Laden ist geschlossen.", "Das Geschäft ist geschlossen.", "Der Laden ist zu."]},
+  {"id": "A1-M01-L07-E10", "type": "dictation", "audio": "Snakker du norsk?", "explanation": "Sprichst du Norwegisch?"},
+  {"id": "A1-M01-L07-E11", "type": "dictation", "audio": "Jeg betaler med kort.", "explanation": "Ich zahle mit Karte."},
+  {"id": "A1-M01-L07-E12", "type": "speak_record", "text": "Jeg forstår ikke. Snakker du tysk?", "translation": "Ich verstehe nicht. Sprichst du Deutsch?"},
+  {"id": "A1-M01-L07-E13", "type": "speak_record", "text": "Universitetet ligger i Oslo.", "translation": "Die Universität liegt in Oslo."}
+ ]
+}

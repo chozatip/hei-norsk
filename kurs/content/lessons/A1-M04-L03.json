@@ -1,0 +1,69 @@
+{
+ "id": "A1-M04-L03", "level": "A1", "module": 4, "lesson": 3, "kind": "regular",
+ "title": "Verneinung mit «ikke»",
+ "objectives": ["Sätze mit «ikke» verneinen", "Die Stellung von «ikke» nach dem Verb – auch bei Inversion", "«ikke» und «ingen» / «ikke noe» unterscheiden"],
+ "prerequisites": ["A1-M04-L02"],
+ "theory": [
+  {"type": "rule", "id": "A1-ikke", "title": "Wo steht «ikke»?",
+   "explanation": ["«ikke» (nicht) steht im Hauptsatz direkt nach dem konjugierten Verb.", "Bei Inversion (z. B. «I dag …») steht «ikke» nach dem Subjekt: Verb – Subjekt – ikke.", "Auch «også», «alltid» (immer), «aldri» (nie) und «ofte» (oft) stehen an dieser Stelle."],
+   "formula": "Subjekt + Verb + ikke + Rest   ·   Position 1 + Verb + Subjekt + ikke + Rest",
+   "table": {"head": ["Position 1", "Verb", "Subjekt", "ikke", "Rest"], "rows": [["Jeg", "jobber", "–", "ikke", "i dag."], ["I dag", "jobber", "jeg", "ikke.", ""], ["Hun", "drikker", "–", "aldri", "kaffe."]]},
+   "examples": [{"no": "Jeg jobber ikke i dag.", "de": "Ich arbeite heute nicht."}, {"no": "I dag jobber jeg ikke.", "de": "Heute arbeite ich nicht."}, {"no": "Hun drikker aldri kaffe.", "de": "Sie trinkt nie Kaffee."}, {"no": "Vi har ikke bil.", "de": "Wir haben kein Auto."}],
+   "mistakes": [{"wrong": "Jeg ikke jobber i dag.", "right": "Jeg jobber ikke i dag.", "why": "«ikke» steht nach dem Verb, nicht davor."}, {"wrong": "I dag ikke jobber jeg.", "right": "I dag jobber jeg ikke.", "why": "Bei Inversion: Verb – Subjekt – ikke."}]},
+  {"type": "rule", "id": "A1-kein", "title": "«kein» auf Norwegisch",
+   "explanation": ["Das deutsche «kein» übersetzt man meistens mit «ikke» + Substantiv ohne Artikel: Jeg har ikke bil. (Ich habe kein Auto.)", "Oder mit «ikke noe / ikke noen»: Jeg har ikke noen søsken. (Ich habe keine Geschwister.) «ingen» ist etwas förmlicher: Jeg har ingen penger."],
+   "examples": [{"no": "Jeg har ikke tid.", "de": "Ich habe keine Zeit."}, {"no": "Vi har ikke noen hund.", "de": "Wir haben keinen Hund."}, {"no": "Det er ingen problem.", "de": "Das ist kein Problem."}],
+   "mistakes": [{"wrong": "Jeg har ikke en tid.", "right": "Jeg har ikke tid.", "why": "Nach «ikke» steht das Substantiv hier ohne Artikel."}]}
+ ],
+ "vocabulary": [
+  {"word": "aldri", "translation": "nie", "partOfSpeech": "adverb", "example": "Hun drikker aldri kaffe.", "exampleTranslation": "Sie trinkt nie Kaffee."},
+  {"word": "alltid", "translation": "immer", "partOfSpeech": "adverb", "example": "Han er alltid glad.", "exampleTranslation": "Er ist immer froh."},
+  {"word": "ingen", "translation": "kein, keine, niemand", "partOfSpeech": "pronoun", "example": "Jeg har ingen penger.", "exampleTranslation": "Ich habe kein Geld."},
+  {"word": "ikke noe", "translation": "nichts; kein (bei et-Wörtern und Unzählbarem)", "partOfSpeech": "pronoun", "example": "Jeg forstår ikke noe.", "exampleTranslation": "Ich verstehe nichts."},
+  {"word": "ikke noen", "translation": "kein (bei en-/ei-Wörtern und Plural); niemand", "partOfSpeech": "pronoun", "example": "Vi har ikke noen hund.", "exampleTranslation": "Wir haben keinen Hund."},
+  {"word": "søsken", "translation": "Geschwister", "partOfSpeech": "noun", "noForms": true, "example": "Har du søsken?", "exampleTranslation": "Hast du Geschwister?", "note": "et søsken, søsknene. Meist im Plural."},
+  {"word": "røyke", "translation": "rauchen", "partOfSpeech": "verb", "forms": {"presens": "røyker", "preteritum": "røykte", "perfektum": "har røykt"}, "example": "Jeg røyker ikke.", "exampleTranslation": "Ich rauche nicht."},
+  {"word": "kjøtt", "gender": "et", "translation": "Fleisch", "partOfSpeech": "noun", "noForms": true, "drill": false, "example": "Hun spiser ikke kjøtt.", "exampleTranslation": "Sie isst kein Fleisch.", "note": "Bestimmt: kjøttet. Kein Plural."},
+  {"word": "fisk", "gender": "en", "translation": "Fisch", "partOfSpeech": "noun", "forms": {"defSg": "fisken", "indefPl": "fisker", "defPl": "fiskene"}, "example": "Vi spiser fisk på fredag.", "exampleTranslation": "Am Freitag essen wir Fisch."},
+  {"word": "stengt", "translation": "geschlossen", "partOfSpeech": "adjective", "forms": {"neuter": "stengt", "plural": "stengte"}, "example": "Butikken er ikke stengt.", "exampleTranslation": "Der Laden ist nicht geschlossen."},
+  {"word": "åpen", "translation": "offen, geöffnet", "partOfSpeech": "adjective", "forms": {"neuter": "åpent", "plural": "åpne"}, "example": "Er butikken åpen?", "exampleTranslation": "Ist der Laden geöffnet?"}
+ ],
+ "examples": [
+  {"no": "Jeg jobber ikke i dag.", "de": "Ich arbeite heute nicht."},
+  {"no": "I dag jobber jeg ikke.", "de": "Heute arbeite ich nicht."},
+  {"no": "Hun spiser ikke kjøtt.", "de": "Sie isst kein Fleisch."},
+  {"no": "Jeg røyker ikke.", "de": "Ich rauche nicht."},
+  {"no": "Han drikker aldri kaffe.", "de": "Er trinkt nie Kaffee."},
+  {"no": "Jeg har ikke tid i dag.", "de": "Ich habe heute keine Zeit."},
+  {"no": "Butikken er ikke åpen.", "de": "Der Laden ist nicht geöffnet."}
+ ],
+ "dialogues": [
+  {"title": "Middag hos Kari", "situation": "Kari lädt Ole zum Essen ein.", "speakers": ["A", "B"], "names": {"A": "Kari", "B": "Ole"},
+   "lines": [
+    {"speaker": "A", "text": "Kommer du på middag i kveld? Vi spiser fisk.", "translation": "Kommst du heute Abend zum Essen? Wir essen Fisch."},
+    {"speaker": "B", "text": "Ja, gjerne! Jeg spiser ikke kjøtt, men jeg liker fisk.", "translation": "Ja, gern! Ich esse kein Fleisch, aber ich mag Fisch."},
+    {"speaker": "A", "text": "Så bra. Drikker du vin?", "translation": "Wie gut. Trinkst du Wein?"},
+    {"speaker": "B", "text": "Nei, takk. Jeg drikker aldri alkohol.", "translation": "Nein, danke. Ich trinke nie Alkohol."},
+    {"speaker": "A", "text": "Ikke noe problem. Vi har vann og saft.", "translation": "Kein Problem. Wir haben Wasser und Saft."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M04-L03-E01", "type": "make_negation", "question": "Jeg jobber i dag.", "accepted": ["Jeg jobber ikke i dag."], "rule": "A1-ikke", "hints": [{"match": "jeg ikke jobber", "kind": "order", "explanation": "«ikke» steht nach dem Verb: Jeg jobber ikke i dag."}]},
+  {"id": "A1-M04-L03-E02", "type": "make_negation", "question": "Hun spiser kjøtt.", "accepted": ["Hun spiser ikke kjøtt."], "rule": "A1-ikke", "hints": [{"match": "hun ikke spiser", "kind": "order", "explanation": "«ikke» nach dem Verb."}]},
+  {"id": "A1-M04-L03-E03", "type": "make_negation", "question": "I dag regner det.", "accepted": ["I dag regner det ikke."], "rule": "A1-ikke", "hints": [{"match": "i dag ikke regner", "kind": "order", "explanation": "Bei Inversion: Verb – Subjekt – ikke: I dag regner det ikke."}, {"match": "i dag regner ikke det", "kind": "order", "explanation": "Bei Inversion steht «ikke» nach dem Subjekt «det»."}]},
+  {"id": "A1-M04-L03-E04", "type": "make_negation", "question": "Butikken er åpen.", "accepted": ["Butikken er ikke åpen."], "rule": "A1-ikke"},
+  {"id": "A1-M04-L03-E05", "type": "make_negation", "question": "Vi har bil.", "accepted": ["Vi har ikke bil.", "Vi har ikke noen bil.", "Vi har ingen bil."], "rule": "A1-kein"},
+  {"id": "A1-M04-L03-E06", "type": "choose_word", "prompt": "Welcher Satz ist richtig?", "question": "Heute arbeite ich nicht.", "questionLang": "de", "options": ["I dag jobber jeg ikke.", "I dag jobber ikke jeg.", "I dag ikke jobber jeg."], "answer": "I dag jobber jeg ikke.", "rule": "A1-ikke"},
+  {"id": "A1-M04-L03-E07", "type": "choose_word", "sentence": "Hun drikker ___ kaffe. Hun liker det ikke.", "sentenceTranslation": "Sie trinkt nie Kaffee. Sie mag ihn nicht.", "options": ["aldri", "alltid", "ofte"], "answer": "aldri"},
+  {"id": "A1-M04-L03-E08", "type": "translate_to_no", "question": "Ich rauche nicht.", "accepted": ["Jeg røyker ikke."], "rule": "A1-ikke"},
+  {"id": "A1-M04-L03-E09", "type": "translate_to_no", "question": "Ich habe heute keine Zeit.", "accepted": ["Jeg har ikke tid i dag.", "I dag har jeg ikke tid.", "Jeg har ingen tid i dag."], "rule": "A1-kein", "hints": [{"match": "ikke en tid", "kind": "grammar", "explanation": "Ohne Artikel: Jeg har ikke tid."}]},
+  {"id": "A1-M04-L03-E10", "type": "translate_to_no", "question": "Er ist immer froh.", "accepted": ["Han er alltid glad."], "rule": "A1-ikke", "hints": [{"match": "han alltid er", "kind": "order", "explanation": "«alltid» steht wie «ikke» nach dem Verb."}]},
+  {"id": "A1-M04-L03-E11", "type": "fix_error", "question": "Jeg ikke forstår det.", "accepted": ["Jeg forstår det ikke.", "Jeg forstår ikke det."], "rule": "A1-ikke", "errorKind": "order", "explanation": "«ikke» steht nach dem Verb. Bei einem kurzen Pronomen wie «det» steht «ikke» meist dahinter: Jeg forstår det ikke."},
+  {"id": "A1-M04-L03-E12", "type": "fix_error", "question": "I dag ikke jobber jeg.", "accepted": ["I dag jobber jeg ikke."], "rule": "A1-ikke", "errorKind": "order"},
+  {"id": "A1-M04-L03-E13", "type": "translate_to_de", "question": "Vi har ikke noen hund.", "accepted": ["Wir haben keinen Hund."], "rule": "A1-kein"},
+  {"id": "A1-M04-L03-E14", "type": "listen_choice", "prompt": "Was isst Ole nicht?", "audio": "Ja, gjerne! Jeg spiser ikke kjøtt, men jeg liker fisk.", "options": ["Fleisch", "Fisch", "Brot"], "answer": "Fleisch"},
+  {"id": "A1-M04-L03-E15", "type": "dictation", "audio": "I dag jobber jeg ikke.", "explanation": "Heute arbeite ich nicht."},
+  {"id": "A1-M04-L03-E16", "type": "dictation", "audio": "Butikken er ikke åpen.", "explanation": "Der Laden ist nicht geöffnet."},
+  {"id": "A1-M04-L03-E17", "type": "open_question", "task": "Was machst du nie oder nicht? Schreibe 3 Sätze mit «ikke» oder «aldri».", "useWords": ["røyker ikke", "spiser ikke", "drikker aldri", "har ikke", "i dag … ikke"], "sample": ["Jeg røyker ikke.", "Jeg drikker aldri cola.", "I dag har jeg ikke tid."], "criteria": ["«ikke»/«aldri» steht nach dem Verb.", "Bei Inversion steht «ikke» nach dem Subjekt.", "«kein» + Substantiv: ohne Artikel (ikke tid, ikke bil)."]},
+  {"id": "A1-M04-L03-E18", "type": "speak_record", "text": "Jeg spiser ikke kjøtt, men jeg liker fisk.", "translation": "Ich esse kein Fleisch, aber ich mag Fisch."}
+ ]
+}

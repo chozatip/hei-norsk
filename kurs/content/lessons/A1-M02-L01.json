@@ -1,0 +1,64 @@
+{
+ "id": "A1-M02-L01", "level": "A1", "module": 2, "lesson": 1, "kind": "regular",
+ "title": "Begrüßen",
+ "objectives": ["Zu jeder Tageszeit grüßen", "Fragen, wie es jemandem geht", "Auf «Hvordan har du det?» antworten"],
+ "prerequisites": ["A1-M01-L07"],
+ "theory": [
+  {"type": "rule", "id": "A1-hilsen", "title": "Grüßen im Alltag",
+   "explanation": ["«Hei» passt fast immer – bei Freunden, im Laden, bei der Arbeit. «God morgen», «god dag» und «god kveld» sind etwas förmlicher. «God dag» hört man vor allem bei offiziellen Anlässen.", "Nach dem Gruß fragt man oft: «Hvordan har du det?» (wörtlich: Wie hast du es?) oder lockerer: «Hvordan går det?» (Wie läuft's?)."],
+   "table": {"head": ["Gruß", "wann", "Deutsch"], "rows": [["Hei! / Hallo!", "immer", "Hallo!"], ["God morgen!", "bis ca. 10 Uhr", "Guten Morgen!"], ["God dag!", "förmlich, tagsüber", "Guten Tag!"], ["God kveld!", "abends", "Guten Abend!"]]},
+   "examples": [{"no": "Hei! Hvordan har du det?", "de": "Hallo! Wie geht es dir?"}, {"no": "Bare bra, takk. Og du?", "de": "Gut, danke. Und dir?"}, {"no": "Hvordan går det?", "de": "Wie läuft's?"}],
+   "mistakes": [{"wrong": "Hvordan går du?", "right": "Hvordan går det?", "why": "Die feste Wendung heißt «Hvordan går det?» – wörtlich «Wie geht es?». «Hvordan går du?» hieße «Wie gehst du (zu Fuß)?»."}, {"wrong": "Hvordan er du?", "right": "Hvordan har du det?", "why": "Nach dem Befinden fragt man mit «ha det» (es haben)."}]}
+ ],
+ "vocabulary": [
+  {"word": "hallo", "translation": "hallo", "partOfSpeech": "interjection", "example": "Hallo, er det Kari?", "exampleTranslation": "Hallo, ist da Kari?", "note": "Oft am Telefon."},
+  {"word": "God morgen!", "translation": "Guten Morgen!", "partOfSpeech": "phrase", "example": "God morgen, Ole!", "exampleTranslation": "Guten Morgen, Ole!", "note": "Gesprochen [gu mårn]."},
+  {"word": "God dag!", "translation": "Guten Tag!", "partOfSpeech": "phrase", "example": "God dag, og velkommen!", "exampleTranslation": "Guten Tag und willkommen!"},
+  {"word": "God kveld!", "translation": "Guten Abend!", "partOfSpeech": "phrase", "example": "God kveld, alle sammen!", "exampleTranslation": "Guten Abend, alle zusammen!"},
+  {"word": "Hvordan har du det?", "translation": "Wie geht es dir?", "partOfSpeech": "phrase", "example": "Hei, Kari! Hvordan har du det?", "exampleTranslation": "Hallo, Kari! Wie geht es dir?"},
+  {"word": "Hvordan går det?", "translation": "Wie läuft's?", "partOfSpeech": "phrase", "example": "Hei! Hvordan går det?", "exampleTranslation": "Hallo! Wie läuft's?"},
+  {"word": "bra", "translation": "gut", "partOfSpeech": "adverb", "example": "Det går bra.", "exampleTranslation": "Es geht gut."},
+  {"word": "Bare bra, takk.", "translation": "Gut, danke.", "partOfSpeech": "phrase", "example": "Bare bra, takk. Og du?", "exampleTranslation": "Gut, danke. Und dir?", "note": "Wörtlich: «Nur gut, danke»."},
+  {"word": "Og du?", "translation": "Und du? / Und dir?", "partOfSpeech": "phrase", "example": "Jeg har det fint. Og du?", "exampleTranslation": "Mir geht es gut. Und dir?"},
+  {"word": "Ikke så verst.", "translation": "Nicht schlecht.", "partOfSpeech": "phrase", "example": "Hvordan går det? – Ikke så verst.", "exampleTranslation": "Wie läuft's? – Nicht schlecht."},
+  {"word": "sliten", "translation": "müde, erschöpft", "partOfSpeech": "adjective", "forms": {"neuter": "slitent", "plural": "slitne"}, "example": "Jeg er litt sliten i dag.", "exampleTranslation": "Ich bin heute ein bisschen müde."},
+  {"word": "morgen", "gender": "en", "translation": "Morgen", "partOfSpeech": "noun", "forms": {"defSg": "morgenen", "indefPl": "morgener", "defPl": "morgenene"}, "example": "Om morgenen drikker jeg kaffe.", "exampleTranslation": "Morgens trinke ich Kaffee."},
+  {"word": "dag", "gender": "en", "translation": "Tag", "partOfSpeech": "noun", "forms": {"defSg": "dagen", "indefPl": "dager", "defPl": "dagene"}, "example": "Ha en fin dag!", "exampleTranslation": "Hab einen schönen Tag!"},
+  {"word": "kveld", "gender": "en", "translation": "Abend", "partOfSpeech": "noun", "forms": {"defSg": "kvelden", "indefPl": "kvelder", "defPl": "kveldene"}, "example": "I kveld er jeg hjemme.", "exampleTranslation": "Heute Abend bin ich zu Hause."}
+ ],
+ "examples": [
+  {"no": "God morgen, Ole!", "de": "Guten Morgen, Ole!"},
+  {"no": "Hei! Hvordan har du det?", "de": "Hallo! Wie geht es dir?"},
+  {"no": "Bare bra, takk. Og du?", "de": "Gut, danke. Und dir?"},
+  {"no": "Jeg har det fint.", "de": "Mir geht es gut."},
+  {"no": "Hvordan går det? – Ikke så verst.", "de": "Wie läuft's? – Nicht schlecht."},
+  {"no": "Jeg er litt sliten i dag.", "de": "Ich bin heute ein bisschen müde."},
+  {"no": "God kveld, alle sammen!", "de": "Guten Abend, alle zusammen!"}
+ ],
+ "dialogues": [
+  {"title": "På jobben", "situation": "Am Morgen bei der Arbeit treffen sich Kari und Ole.", "speakers": ["A", "B"], "names": {"A": "Kari", "B": "Ole"},
+   "lines": [
+    {"speaker": "A", "text": "God morgen, Ole!", "translation": "Guten Morgen, Ole!"},
+    {"speaker": "B", "text": "Hei, Kari! Hvordan har du det?", "translation": "Hallo, Kari! Wie geht es dir?"},
+    {"speaker": "A", "text": "Bare bra, takk. Og du?", "translation": "Gut, danke. Und dir?"},
+    {"speaker": "B", "text": "Ikke så verst, men jeg er litt sliten i dag.", "translation": "Nicht schlecht, aber ich bin heute ein bisschen müde."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M02-L01-E01", "type": "choose_word", "prompt": "Welcher Gruß passt?", "question": "Es ist 7 Uhr morgens.", "questionLang": "de", "options": ["God morgen!", "God kveld!", "God natt!"], "answer": "God morgen!", "rule": "A1-hilsen"},
+  {"id": "A1-M02-L01-E02", "type": "choose_word", "prompt": "Welcher Gruß passt?", "question": "Es ist 20 Uhr, du kommst zu einer Feier.", "questionLang": "de", "options": ["God kveld!", "God morgen!", "Ha det!"], "answer": "God kveld!", "rule": "A1-hilsen"},
+  {"id": "A1-M02-L01-E03", "type": "choose_word", "sentence": "Hvordan ___ du det?", "sentenceTranslation": "Wie geht es dir?", "options": ["har", "er", "går"], "answer": "har", "rule": "A1-hilsen", "explanation": "Feste Wendung: Hvordan har du det?"},
+  {"id": "A1-M02-L01-E04", "type": "choose_word", "sentence": "Hvordan går ___?", "sentenceTranslation": "Wie läuft's?", "options": ["det", "du", "jeg"], "answer": "det", "rule": "A1-hilsen"},
+  {"id": "A1-M02-L01-E05", "type": "build_sentence", "question": "Gut, danke. Und dir?", "tokens": ["Bare", "bra,", "takk.", "Og", "du?"], "distractors": ["er", "har"], "explanation": "Bare bra, takk. Og du?"},
+  {"id": "A1-M02-L01-E06", "type": "translate_to_no", "question": "Wie geht es dir?", "accepted": ["Hvordan har du det?", "Hvordan går det?"], "rule": "A1-hilsen", "hints": [{"match": "hvordan er du", "kind": "word", "explanation": "Nach dem Befinden fragt man mit «ha det»: Hvordan har du det?"}, {"match": "hvordan går du", "kind": "word", "explanation": "Es heißt «Hvordan går det?» – mit «det»."}]},
+  {"id": "A1-M02-L01-E07", "type": "translate_to_no", "question": "Guten Abend!", "accepted": ["God kveld!"]},
+  {"id": "A1-M02-L01-E08", "type": "translate_to_de", "question": "Jeg er litt sliten i dag.", "accepted": ["Ich bin heute ein bisschen müde.", "Ich bin heute etwas müde.", "Ich bin ein bisschen müde heute.", "Ich bin heute ein wenig müde."]},
+  {"id": "A1-M02-L01-E09", "type": "fix_error", "question": "Hvordan går du?", "accepted": ["Hvordan går det?", "Hvordan har du det?"], "rule": "A1-hilsen", "errorKind": "word", "explanation": "Die feste Wendung lautet «Hvordan går det?»."},
+  {"id": "A1-M02-L01-E10", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Hei! Hvordan har du det?", "translation": "Hallo! Wie geht es dir?"}], "options": ["Bare bra, takk. Og du?", "Jeg heter Ole.", "God natt!"], "answer": "Bare bra, takk. Og du?"},
+  {"id": "A1-M02-L01-E11", "type": "listen_choice", "prompt": "Wie geht es der Person?", "audio": "Ikke så verst, men jeg er litt sliten.", "options": ["Nicht schlecht, aber sie ist etwas müde.", "Sehr gut.", "Schlecht, sie ist krank."], "answer": "Nicht schlecht, aber sie ist etwas müde."},
+  {"id": "A1-M02-L01-E12", "type": "dictation", "audio": "God morgen, Ole!", "explanation": "Guten Morgen, Ole!"},
+  {"id": "A1-M02-L01-E13", "type": "dictation", "audio": "Hvordan går det?", "explanation": "Wie läuft's?"},
+  {"id": "A1-M02-L01-E14", "type": "dialogue_build", "task": "Schreibe einen kurzen Dialog (4 Zeilen): Du triffst morgens eine Kollegin. Ihr grüßt euch und fragt, wie es geht.", "useWords": ["God morgen!", "Hvordan har du det?", "Bare bra, takk.", "Og du?", "sliten"], "sample": ["A: God morgen, Kari!", "B: Hei! Hvordan har du det?", "A: Bare bra, takk. Og du?", "B: Ikke så verst, men jeg er litt sliten."], "criteria": ["Beide grüßen passend zur Tageszeit.", "Eine Person fragt nach dem Befinden.", "Die andere antwortet und fragt zurück (Og du?)."]},
+  {"id": "A1-M02-L01-E15", "type": "speak_record", "text": "Hei! Hvordan har du det?", "translation": "Hallo! Wie geht es dir?"},
+  {"id": "A1-M02-L01-E16", "type": "speak_record", "text": "Bare bra, takk. Og du?", "translation": "Gut, danke. Und dir?"}
+ ]
+}

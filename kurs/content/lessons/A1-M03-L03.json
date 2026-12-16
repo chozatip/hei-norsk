@@ -1,0 +1,585 @@
+{
+ "id": "A1-M03-L03",
+ "level": "A1",
+ "module": 3,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Das Verb «å ha» (haben)",
+ "objectives": [
+  "«å ha» in allen Personen benutzen",
+  "Über Besitz, Familie und Zeit sprechen",
+  "Feste Wendungen mit «ha» kennen"
+ ],
+ "prerequisites": [
+  "A1-M03-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-ha",
+   "title": "å ha – har für alle",
+   "explanation": [
+    "«haben» heißt im Präsens für alle Personen «har».",
+    "Viele feste Wendungen benutzen «ha»: «ha det bra» (es gut haben), «ha tid» (Zeit haben), «ha lyst på» (Lust haben auf)."
+   ],
+   "formula": "Subjekt + har + Objekt",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präsens",
+     "Präteritum",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "å ha",
+      "har",
+      "hadde",
+      "har hatt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har en bil.",
+     "de": "Ich habe ein Auto."
+    },
+    {
+     "no": "Har du tid i dag?",
+     "de": "Hast du heute Zeit?"
+    },
+    {
+     "no": "Vi har to barn.",
+     "de": "Wir haben zwei Kinder."
+    },
+    {
+     "no": "Hun har en bror og en søster.",
+     "de": "Sie hat einen Bruder und eine Schwester."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun haver en katt.",
+     "right": "Hun har en katt.",
+     "why": "Die Präsensform ist immer «har»."
+    },
+    {
+     "wrong": "Jeg har 30 år.",
+     "right": "Jeg er 30 år.",
+     "why": "Das Alter steht mit «være»: Jeg er 30 år (gammel)."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-gender",
+   "title": "en – ei – et: das Geschlecht der Substantive",
+   "explanation": [
+    "Jedes Substantiv hat ein Geschlecht: männlich (en), weiblich (ei) oder sächlich (et). Der Artikel heißt dann «en», «ei» oder «et» (ein/eine).",
+    "Im Bokmål darf man weibliche Wörter auch mit «en» benutzen: ei jente / en jente – beides ist richtig.",
+    "Das Geschlecht stimmt oft nicht mit dem Deutschen überein (das Haus = et hus, aber der Apfel = et eple). Lerne jedes Wort mit Artikel."
+   ],
+   "table": {
+    "head": [
+     "männlich",
+     "weiblich",
+     "sächlich"
+    ],
+    "rows": [
+     [
+      "en bil",
+      "ei jente",
+      "et hus"
+     ],
+     [
+      "en mann",
+      "ei bok",
+      "et barn"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har en bil.",
+     "de": "Ich habe ein Auto."
+    },
+    {
+     "no": "Hun har ei datter.",
+     "de": "Sie hat eine Tochter."
+    },
+    {
+     "no": "Vi har et hus.",
+     "de": "Wir haben ein Haus."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en hus",
+     "right": "et hus",
+     "why": "«hus» ist sächlich: et hus."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-definite",
+   "title": "Der bestimmte Artikel hängt hinten am Wort",
+   "explanation": [
+    "Auf Norwegisch gibt es kein eigenes Wort für «der/die/das». Die Endung kommt an das Substantiv: bil → bilen (das Auto).",
+    "en-Wörter: -en · ei-Wörter: -a (oder -en) · et-Wörter: -et."
+   ],
+   "formula": "en bil → bilen · ei jente → jenta / jenten · et hus → huset",
+   "table": {
+    "head": [
+     "unbestimmt",
+     "bestimmt",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "en bil",
+      "bilen",
+      "das Auto"
+     ],
+     [
+      "ei jente",
+      "jenta / jenten",
+      "das Mädchen"
+     ],
+     [
+      "et hus",
+      "huset",
+      "das Haus"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Bilen er ny.",
+     "de": "Das Auto ist neu."
+    },
+    {
+     "no": "Huset er stort.",
+     "de": "Das Haus ist groß."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "den bil",
+     "right": "bilen",
+     "why": "Der bestimmte Artikel ist eine Endung: bilen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ha",
+   "translation": "haben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "har",
+    "preteritum": "hadde",
+    "perfektum": "har hatt"
+   },
+   "example": "Jeg har en bil.",
+   "exampleTranslation": "Ich habe ein Auto."
+  },
+  {
+   "word": "tid",
+   "gender": "ei",
+   "translation": "Zeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tida",
+    "defSgAlt": "tiden",
+    "indefPl": "tider",
+    "defPl": "tidene"
+   },
+   "example": "Har du tid i dag?",
+   "exampleTranslation": "Hast du heute Zeit?"
+  },
+  {
+   "word": "bror",
+   "gender": "en",
+   "translation": "Bruder",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "broren",
+    "indefPl": "brødre",
+    "defPl": "brødrene"
+   },
+   "example": "Broren min heter Lars.",
+   "exampleTranslation": "Mein Bruder heißt Lars.",
+   "note": "Unregelmäßiger Plural: brødre."
+  },
+  {
+   "word": "søster",
+   "gender": "ei",
+   "translation": "Schwester",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søstera",
+    "defSgAlt": "søsteren",
+    "indefPl": "søstre",
+    "defPl": "søstrene"
+   },
+   "example": "Jeg har en søster.",
+   "exampleTranslation": "Ich habe eine Schwester."
+  },
+  {
+   "word": "katt",
+   "gender": "en",
+   "translation": "Katze",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "katten",
+    "indefPl": "katter",
+    "defPl": "kattene"
+   },
+   "example": "Vi har en katt.",
+   "exampleTranslation": "Wir haben eine Katze."
+  },
+  {
+   "word": "hund",
+   "gender": "en",
+   "translation": "Hund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hunden",
+    "indefPl": "hunder",
+    "defPl": "hundene"
+   },
+   "example": "Hunden heter Bamse.",
+   "exampleTranslation": "Der Hund heißt Bamse."
+  },
+  {
+   "word": "leilighet",
+   "gender": "en",
+   "translation": "Wohnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leiligheten",
+    "indefPl": "leiligheter",
+    "defPl": "leilighetene"
+   },
+   "example": "De har en fin leilighet.",
+   "exampleTranslation": "Sie haben eine schöne Wohnung."
+  },
+  {
+   "word": "sykkel",
+   "gender": "en",
+   "translation": "Fahrrad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykkelen",
+    "indefPl": "sykler",
+    "defPl": "syklene"
+   },
+   "example": "Har du en sykkel?",
+   "exampleTranslation": "Hast du ein Fahrrad?",
+   "note": "Plural: sykler (das e fällt weg)."
+  },
+  {
+   "word": "nøkkel",
+   "gender": "en",
+   "translation": "Schlüssel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nøkkelen",
+    "indefPl": "nøkler",
+    "defPl": "nøklene"
+   },
+   "example": "Hvem har nøkkelen?",
+   "exampleTranslation": "Wer hat den Schlüssel?"
+  },
+  {
+   "word": "penger",
+   "translation": "Geld",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "example": "Jeg har ikke penger.",
+   "exampleTranslation": "Ich habe kein Geld.",
+   "note": "Nur Plural: penger, bestimmt: pengene."
+  },
+  {
+   "word": "to",
+   "translation": "zwei",
+   "partOfSpeech": "numeral",
+   "example": "Vi har to barn.",
+   "exampleTranslation": "Wir haben zwei Kinder."
+  },
+  {
+   "word": "ha lyst på",
+   "translation": "Lust haben auf",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har lyst på kaffe.",
+   "exampleTranslation": "Ich habe Lust auf Kaffee."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har en bil.",
+   "de": "Ich habe ein Auto."
+  },
+  {
+   "no": "Har du tid i dag?",
+   "de": "Hast du heute Zeit?"
+  },
+  {
+   "no": "Vi har to barn.",
+   "de": "Wir haben zwei Kinder."
+  },
+  {
+   "no": "Hun har en bror og en søster.",
+   "de": "Sie hat einen Bruder und eine Schwester."
+  },
+  {
+   "no": "Hvem har nøkkelen?",
+   "de": "Wer hat den Schlüssel?"
+  },
+  {
+   "no": "Jeg har ikke penger.",
+   "de": "Ich habe kein Geld."
+  },
+  {
+   "no": "Jeg har lyst på kaffe.",
+   "de": "Ich habe Lust auf Kaffee."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Har du tid?",
+   "situation": "Ole fragt Anna, ob sie Zeit hat.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ole",
+    "B": "Anna"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, Anna! Har du tid i dag?",
+     "translation": "Hallo, Anna! Hast du heute Zeit?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, litt. Hvorfor det?",
+     "translation": "Ja, ein bisschen. Warum?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg har lyst på kaffe. Har du lyst også?",
+     "translation": "Ich habe Lust auf Kaffee. Hast du auch Lust?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, gjerne! Men jeg har ikke penger.",
+     "translation": "Ja, gern! Aber ich habe kein Geld."
+    },
+    {
+     "speaker": "A",
+     "text": "Det går bra. Jeg har penger.",
+     "translation": "Das macht nichts. Ich habe Geld."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M03-L03-E01",
+   "type": "verb_conjugation",
+   "question": "hun + å ha",
+   "questionLang": "de",
+   "questionNote": "Präsens: hun ___",
+   "accepted": [
+    "har",
+    "hun har"
+   ],
+   "rule": "A1-ha"
+  },
+  {
+   "id": "A1-M03-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi ___ to barn.",
+   "sentenceTranslation": "Wir haben zwei Kinder.",
+   "options": [
+    "har",
+    "er",
+    "hadde"
+   ],
+   "answer": "har",
+   "rule": "A1-ha"
+  },
+  {
+   "id": "A1-M03-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ 30 år.",
+   "sentenceTranslation": "Ich bin 30 Jahre alt.",
+   "options": [
+    "er",
+    "har"
+   ],
+   "answer": "er",
+   "rule": "A1-ha",
+   "explanation": "Alter mit «være»: Jeg er 30 år."
+  },
+  {
+   "id": "A1-M03-L03-E04",
+   "type": "build_sentence",
+   "question": "Hast du heute Zeit?",
+   "tokens": [
+    "Har",
+    "du",
+    "tid",
+    "i",
+    "dag?"
+   ],
+   "distractors": [
+    "er",
+    "på"
+   ]
+  },
+  {
+   "id": "A1-M03-L03-E05",
+   "type": "build_sentence",
+   "question": "Ich habe Lust auf Kaffee.",
+   "tokens": [
+    "Jeg",
+    "har",
+    "lyst",
+    "på",
+    "kaffe."
+   ],
+   "distractors": [
+    "er",
+    "i"
+   ]
+  },
+  {
+   "id": "A1-M03-L03-E06",
+   "type": "translate_to_no",
+   "question": "Wir haben eine Katze.",
+   "accepted": [
+    "Vi har en katt."
+   ],
+   "rule": "A1-ha"
+  },
+  {
+   "id": "A1-M03-L03-E07",
+   "type": "translate_to_no",
+   "question": "Sie hat einen Bruder und eine Schwester.",
+   "accepted": [
+    "Hun har en bror og en søster.",
+    "Hun har en bror og ei søster."
+   ],
+   "rule": "A1-ha"
+  },
+  {
+   "id": "A1-M03-L03-E08",
+   "type": "translate_to_no",
+   "question": "Wer hat den Schlüssel?",
+   "accepted": [
+    "Hvem har nøkkelen?"
+   ],
+   "explanation": "Bestimmte Form: nøkkelen (der Schlüssel)."
+  },
+  {
+   "id": "A1-M03-L03-E09",
+   "type": "translate_to_de",
+   "question": "De har en fin leilighet.",
+   "accepted": [
+    "Sie haben eine schöne Wohnung.",
+    "Sie haben eine nette Wohnung."
+   ]
+  },
+  {
+   "id": "A1-M03-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg har 25 år.",
+   "accepted": [
+    "Jeg er 25 år.",
+    "Jeg er 25 år gammel."
+   ],
+   "rule": "A1-ha",
+   "errorKind": "word"
+  },
+  {
+   "id": "A1-M03-L03-E11",
+   "type": "noun_form",
+   "question": "en bror",
+   "questionNote": "Unbestimmter Plural (Brüder)",
+   "accepted": [
+    "brødre"
+   ],
+   "explanation": "Unregelmäßig: en bror – brødre."
+  },
+  {
+   "id": "A1-M03-L03-E12",
+   "type": "noun_form",
+   "question": "en sykkel",
+   "questionNote": "Unbestimmter Plural (Fahrräder)",
+   "accepted": [
+    "sykler"
+   ],
+   "explanation": "Das unbetonte e fällt weg: sykkel → sykler."
+  },
+  {
+   "id": "A1-M03-L03-E13",
+   "type": "listen_choice",
+   "prompt": "Was hat Anna nicht?",
+   "audio": "Ja, gjerne! Men jeg har ikke penger.",
+   "options": [
+    "Geld",
+    "Zeit",
+    "Lust"
+   ],
+   "answer": "Geld"
+  },
+  {
+   "id": "A1-M03-L03-E14",
+   "type": "dictation",
+   "audio": "Har du tid i dag?",
+   "explanation": "Hast du heute Zeit?"
+  },
+  {
+   "id": "A1-M03-L03-E15",
+   "type": "dictation",
+   "audio": "Vi har en katt og en hund.",
+   "explanation": "Wir haben eine Katze und einen Hund."
+  },
+  {
+   "id": "A1-M03-L03-E16",
+   "type": "open_question",
+   "task": "Beantworte auf Norwegisch: Har du søsken? Har du et dyr? Har du en bil eller en sykkel? (søsken = Geschwister, et dyr = ein Tier)",
+   "useWords": [
+    "Jeg har …",
+    "Jeg har ikke …",
+    "en bror",
+    "en søster",
+    "en katt",
+    "en hund",
+    "en sykkel"
+   ],
+   "sample": [
+    "Jeg har en bror og en søster.",
+    "Jeg har ikke noe dyr.",
+    "Jeg har en sykkel, men jeg har ikke bil."
+   ],
+   "criteria": [
+    "Ich benutze «har» in jedem Satz.",
+    "Bei der Verneinung steht «ikke» nach «har».",
+    "Die Substantive haben den richtigen Artikel (en/ei/et). Tipp: «Jeg har ikke bil» – nach «ikke» oft ohne Artikel."
+   ]
+  },
+  {
+   "id": "A1-M03-L03-E17",
+   "type": "speak_record",
+   "text": "Jeg har lyst på kaffe. Har du tid?",
+   "translation": "Ich habe Lust auf Kaffee. Hast du Zeit?"
+  }
+ ]
+}

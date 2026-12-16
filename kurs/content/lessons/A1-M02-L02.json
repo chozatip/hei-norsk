@@ -1,0 +1,69 @@
+{
+ "id": "A1-M02-L02", "level": "A1", "module": 2, "lesson": 2, "kind": "regular",
+ "title": "Sich verabschieden",
+ "objectives": ["Sich im Alltag verabschieden", "Gute Wünsche für den Tag, den Abend und das Wochenende aussprechen", "Sich für morgen verabreden"],
+ "prerequisites": ["A1-M02-L01"],
+ "theory": [
+  {"type": "rule", "id": "A1-ha-det", "title": "Ha det! und gute Wünsche",
+   "explanation": ["Der häufigste Abschied ist «Ha det!» (Tschüss!) oder «Ha det bra!» (Mach's gut!). Wörtlich: «Hab es (gut)!».", "Gute Wünsche bildet man mit «Ha en fin …!» (Hab einen schönen …!) oder kurz mit «God …!»: God helg! (Schönes Wochenende!), God natt! (Gute Nacht!).", "Wenn man sich wiedersieht: «Vi ses!» (Wir sehen uns!) oder «Snakkes!» (Wir hören uns!)."],
+   "formula": "Ha en fin + dag / kveld / helg!",
+   "examples": [{"no": "Ha det bra!", "de": "Mach's gut!"}, {"no": "Ha en fin dag!", "de": "Hab einen schönen Tag!"}, {"no": "Vi ses i morgen!", "de": "Wir sehen uns morgen!"}, {"no": "God helg!", "de": "Schönes Wochenende!"}],
+   "mistakes": [{"wrong": "Ha det godt!", "right": "Ha det bra!", "why": "Die feste Wendung heißt «Ha det bra!». «Ha det godt» gibt es auch, klingt aber eher wie «Lass es dir gut gehen» und ist seltener."}, {"wrong": "Vi ser!", "right": "Vi ses!", "why": "«Vi ses» bedeutet «wir sehen uns» – mit der Endung -s."}]},
+  {"type": "rule", "id": "A1-i-morgen", "title": "morgen und i morgen",
+   "explanation": ["«en morgen» ist der Morgen (die Tageszeit). «i morgen» heißt «morgen» (der nächste Tag).", "Ebenso: «i dag» – heute, «i kveld» – heute Abend, «i natt» – heute Nacht."],
+   "table": {"head": ["Norwegisch", "Deutsch"], "rows": [["i dag", "heute"], ["i morgen", "morgen"], ["i kveld", "heute Abend"], ["i natt", "heute Nacht"]]},
+   "examples": [{"no": "Vi ses i morgen.", "de": "Wir sehen uns morgen."}, {"no": "Hva gjør du i kveld?", "de": "Was machst du heute Abend?"}],
+   "mistakes": [{"wrong": "Vi ses morgen.", "right": "Vi ses i morgen.", "why": "Für den nächsten Tag braucht man «i»: i morgen."}]}
+ ],
+ "vocabulary": [
+  {"word": "Ha det!", "translation": "Tschüss!", "partOfSpeech": "phrase", "example": "Ha det, Kari!", "exampleTranslation": "Tschüss, Kari!"},
+  {"word": "Ha det bra!", "translation": "Mach's gut!", "partOfSpeech": "phrase", "example": "Takk for i dag, og ha det bra!", "exampleTranslation": "Danke für heute und mach's gut!"},
+  {"word": "Vi ses!", "translation": "Wir sehen uns!", "partOfSpeech": "phrase", "example": "Vi ses i morgen!", "exampleTranslation": "Wir sehen uns morgen!"},
+  {"word": "Snakkes!", "translation": "Wir hören uns! / Bis bald!", "partOfSpeech": "phrase", "example": "Ha det! Snakkes!", "exampleTranslation": "Tschüss! Bis bald!"},
+  {"word": "God natt!", "translation": "Gute Nacht!", "partOfSpeech": "phrase", "example": "God natt og sov godt!", "exampleTranslation": "Gute Nacht und schlaf gut!"},
+  {"word": "Ha en fin dag!", "translation": "Hab einen schönen Tag!", "partOfSpeech": "phrase", "example": "Takk! Ha en fin dag!", "exampleTranslation": "Danke! Hab einen schönen Tag!"},
+  {"word": "God helg!", "translation": "Schönes Wochenende!", "partOfSpeech": "phrase", "example": "God helg! – Takk, i like måte!", "exampleTranslation": "Schönes Wochenende! – Danke, gleichfalls!"},
+  {"word": "Takk for i dag!", "translation": "Danke für heute!", "partOfSpeech": "phrase", "example": "Takk for i dag, alle sammen!", "exampleTranslation": "Danke für heute, alle zusammen!"},
+  {"word": "I like måte!", "translation": "Gleichfalls!", "partOfSpeech": "phrase", "example": "Ha en fin kveld! – I like måte!", "exampleTranslation": "Schönen Abend! – Gleichfalls!"},
+  {"word": "i morgen", "translation": "morgen", "partOfSpeech": "adverb", "example": "Vi ses i morgen.", "exampleTranslation": "Wir sehen uns morgen."},
+  {"word": "i dag", "translation": "heute", "partOfSpeech": "adverb", "example": "Hva gjør du i dag?", "exampleTranslation": "Was machst du heute?"},
+  {"word": "natt", "gender": "ei", "translation": "Nacht", "partOfSpeech": "noun", "forms": {"defSg": "natta", "defSgAlt": "natten", "indefPl": "netter", "defPl": "nettene"}, "example": "Natta er lys om sommeren.", "exampleTranslation": "Die Nacht ist im Sommer hell.", "note": "Unregelmäßiger Plural: netter."},
+  {"word": "helg", "gender": "ei", "translation": "Wochenende", "partOfSpeech": "noun", "forms": {"defSg": "helga", "defSgAlt": "helgen", "indefPl": "helger", "defPl": "helgene"}, "example": "I helga er jeg på hytta.", "exampleTranslation": "Am Wochenende bin ich in der Hütte."},
+  {"word": "snart", "translation": "bald", "partOfSpeech": "adverb", "example": "Vi ses snart!", "exampleTranslation": "Bis bald!"}
+ ],
+ "examples": [
+  {"no": "Ha det bra!", "de": "Mach's gut!"},
+  {"no": "Vi ses i morgen!", "de": "Wir sehen uns morgen!"},
+  {"no": "Ha en fin dag!", "de": "Hab einen schönen Tag!"},
+  {"no": "God helg! – I like måte!", "de": "Schönes Wochenende! – Gleichfalls!"},
+  {"no": "Takk for i dag, alle sammen!", "de": "Danke für heute, alle zusammen!"},
+  {"no": "God natt og sov godt!", "de": "Gute Nacht und schlaf gut!"},
+  {"no": "Vi ses snart!", "de": "Bis bald!"}
+ ],
+ "dialogues": [
+  {"title": "Fredag ettermiddag", "situation": "Freitagnachmittag: Kari und Ole verlassen das Büro.", "speakers": ["A", "B"], "names": {"A": "Kari", "B": "Ole"},
+   "lines": [
+    {"speaker": "A", "text": "Takk for i dag, Ole!", "translation": "Danke für heute, Ole!"},
+    {"speaker": "B", "text": "Takk i like måte! God helg!", "translation": "Ebenfalls danke! Schönes Wochenende!"},
+    {"speaker": "A", "text": "God helg! Vi ses på mandag.", "translation": "Schönes Wochenende! Wir sehen uns am Montag."},
+    {"speaker": "B", "text": "Ha det bra!", "translation": "Mach's gut!"}]}
+ ],
+ "exercises": [
+  {"id": "A1-M02-L02-E01", "type": "choose_word", "prompt": "Was sagst du?", "question": "Es ist Freitag, du verabschiedest dich von Kollegen.", "questionLang": "de", "options": ["God helg!", "God morgen!", "Hyggelig å hilse på deg!"], "answer": "God helg!", "rule": "A1-ha-det"},
+  {"id": "A1-M02-L02-E02", "type": "choose_word", "prompt": "Was sagst du?", "question": "Du gehst schlafen.", "questionLang": "de", "options": ["God natt!", "God dag!", "Ha en fin dag!"], "answer": "God natt!", "rule": "A1-ha-det"},
+  {"id": "A1-M02-L02-E03", "type": "choose_word", "sentence": "Vi ses ___ morgen!", "sentenceTranslation": "Wir sehen uns morgen!", "options": ["i", "på", "fra"], "answer": "i", "rule": "A1-i-morgen"},
+  {"id": "A1-M02-L02-E04", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Ha en fin kveld!", "translation": "Hab einen schönen Abend!"}], "options": ["I like måte!", "God morgen!", "Jeg heter Ole."], "answer": "I like måte!", "explanation": "«I like måte» – gleichfalls."},
+  {"id": "A1-M02-L02-E05", "type": "build_sentence", "question": "Wir sehen uns morgen!", "tokens": ["Vi", "ses", "i", "morgen!"], "distractors": ["ser", "på"], "rule": "A1-i-morgen"},
+  {"id": "A1-M02-L02-E06", "type": "translate_to_no", "question": "Mach's gut!", "accepted": ["Ha det bra!"], "rule": "A1-ha-det"},
+  {"id": "A1-M02-L02-E07", "type": "translate_to_no", "question": "Hab einen schönen Tag!", "accepted": ["Ha en fin dag!", "Ha en god dag!", "Ha en flott dag!"], "rule": "A1-ha-det"},
+  {"id": "A1-M02-L02-E08", "type": "translate_to_no", "question": "heute", "accepted": ["i dag"], "rule": "A1-i-morgen"},
+  {"id": "A1-M02-L02-E09", "type": "translate_to_de", "question": "Takk for i dag!", "accepted": ["Danke für heute!", "Vielen Dank für heute!"]},
+  {"id": "A1-M02-L02-E10", "type": "fix_error", "question": "Vi ses morgen!", "accepted": ["Vi ses i morgen!"], "rule": "A1-i-morgen", "errorKind": "grammar", "explanation": "Für den nächsten Tag: i morgen."},
+  {"id": "A1-M02-L02-E11", "type": "fix_error", "question": "Vi ser i morgen!", "accepted": ["Vi ses i morgen!"], "rule": "A1-ha-det", "errorKind": "form", "explanation": "«uns sehen» = «ses» (mit -s)."},
+  {"id": "A1-M02-L02-E12", "type": "listen_choice", "prompt": "Wann sehen sich die beiden wieder?", "audio": "God helg! Vi ses på mandag.", "options": ["Am Montag", "Morgen", "Heute Abend"], "answer": "Am Montag", "explanation": "på mandag – am Montag."},
+  {"id": "A1-M02-L02-E13", "type": "dictation", "audio": "Ha det bra!", "explanation": "Mach's gut!"},
+  {"id": "A1-M02-L02-E14", "type": "dictation", "audio": "Vi ses snart!", "explanation": "Bis bald!"},
+  {"id": "A1-M02-L02-E15", "type": "write_message", "task": "Schreibe eine kurze Nachricht an eine Freundin: Du musst jetzt gehen, wünschst ihr einen schönen Abend und schreibst, dass ihr euch morgen seht.", "useWords": ["Nå går jeg.", "Ha en fin kveld!", "Vi ses i morgen!", "Ha det!"], "minWords": 8, "sample": "Hei! Nå går jeg hjem. Ha en fin kveld! Vi ses i morgen. Ha det!", "criteria": ["Ich verabschiede mich (Ha det / Ha det bra).", "Ich wünsche einen schönen Abend (Ha en fin kveld!).", "Ich schreibe «i morgen» mit «i»."]},
+  {"id": "A1-M02-L02-E16", "type": "speak_record", "text": "Takk for i dag! Ha en fin helg!", "translation": "Danke für heute! Schönes Wochenende!"}
+ ]
+}

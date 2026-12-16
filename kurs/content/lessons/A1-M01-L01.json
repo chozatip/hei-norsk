@@ -1,0 +1,51 @@
+{
+ "id": "A1-M01-L01", "level": "A1", "module": 1, "lesson": 1, "kind": "phonetics", "autoDrills": false,
+ "title": "Das norwegische Alphabet",
+ "objectives": ["Die 29 Buchstaben des norwegischen Alphabets kennen", "Die norwegischen Buchstabennamen verstehen und sprechen", "Den eigenen Namen buchstabieren"],
+ "prerequisites": [],
+ "theory": [
+  {"type": "text", "title": "29 Buchstaben", "text": ["Das norwegische Alphabet hat 29 Buchstaben: die 26 Buchstaben, die du aus dem Deutschen kennst, und am Ende drei eigene: Æ, Ø und Å.", "Ä, Ö, Ü und ß gibt es nicht. C, Q, W, X und Z kommen fast nur in Fremdwörtern und Namen vor.", "Im Wörterbuch stehen Æ, Ø und Å ganz am Ende – nach Z."]},
+  {"type": "sounds", "title": "Die Buchstabennamen", "text": "Tippe auf einen Buchstaben, um seinen Namen zu hören. Achtung bei den Namen, die anders klingen als im Deutschen: H, K, O, Q, R, U und Y.",
+   "items": [
+    {"no": "A", "say": "A", "de": "«a» – wie im Deutschen"}, {"no": "B", "say": "B", "de": "«be»"}, {"no": "C", "say": "C", "de": "«se» – mit stimmlosem s"},
+    {"no": "D", "say": "D", "de": "«de»"}, {"no": "E", "say": "E", "de": "«e»"}, {"no": "F", "say": "F", "de": "«eff»"},
+    {"no": "G", "say": "G", "de": "«ge»"}, {"no": "H", "say": "H", "de": "«hå» – klingt wie «ho»"}, {"no": "I", "say": "I", "de": "«i»"},
+    {"no": "J", "say": "J", "de": "«je»"}, {"no": "K", "say": "K", "de": "«kå» – klingt wie «ko»"}, {"no": "L", "say": "L", "de": "«ell»"},
+    {"no": "M", "say": "M", "de": "«emm»"}, {"no": "N", "say": "N", "de": "«enn»"}, {"no": "O", "say": "O", "de": "«o» – klingt fast wie deutsches «u»"},
+    {"no": "P", "say": "P", "de": "«pe»"}, {"no": "Q", "say": "Q", "de": "«ku» – mit norwegischem u (zwischen ü und u)"}, {"no": "R", "say": "R", "de": "«ærr» – das r wird mit der Zungenspitze gerollt"},
+    {"no": "S", "say": "S", "de": "«ess»"}, {"no": "T", "say": "T", "de": "«te»"}, {"no": "U", "say": "U", "de": "«u» – ähnlich wie ein deutsches ü mit runden Lippen"},
+    {"no": "V", "say": "V", "de": "«ve» – wie deutsches w"}, {"no": "W", "say": "W", "de": "«dobbelt-ve» (Doppel-V)"}, {"no": "X", "say": "X", "de": "«eks»"},
+    {"no": "Y", "say": "Y", "de": "«y» – wie deutsches ü"}, {"no": "Z", "say": "Z", "de": "«sett» – mit stimmlosem s"},
+    {"no": "Æ", "say": "Æ", "de": "«æ» – wie ä in «Bär»"}, {"no": "Ø", "say": "Ø", "de": "«ø» – wie ö in «schön»"}, {"no": "Å", "say": "Å", "de": "«å» – wie o in «Boot»"}]},
+  {"type": "rule", "id": "A1-buchstabieren", "title": "Buchstabieren: Hvordan staver du det?",
+   "explanation": ["Wenn jemand deinen Namen nicht versteht, wird er fragen: «Hvordan staver du det?» – Wie buchstabierst du das?", "Du antwortest mit den norwegischen Buchstabennamen. Besonders oft verwechselt werden H («hå»), K («kå»), O («o» wie u), U und Y."],
+   "formula": "Hvordan staver du det?  →  A – N – N – A.",
+   "examples": [{"no": "Hvordan staver du det?", "de": "Wie buchstabierst du das?"}, {"no": "A, N, N, A.", "de": "A – N – N – A (Anna)"}, {"no": "H, A, N, S.", "de": "H – A – N – S (Hans)"}],
+   "mistakes": [{"wrong": "H = «ha»", "right": "H = «hå»", "why": "Der Name des Buchstabens H klingt auf Norwegisch wie «ho»."}, {"wrong": "O = «o» wie in «Ofen»", "right": "O = «u»", "why": "Der norwegische Buchstabe O wird meist wie ein deutsches u gesprochen."}]}
+ ],
+ "vocabulary": [],
+ "examples": [
+  {"no": "Hvordan staver du det?", "de": "Wie buchstabierst du das?"},
+  {"no": "A, N, N, A.", "de": "A – N – N – A"},
+  {"no": "K, A, R, I.", "de": "K – A – R – I (Kari)"},
+  {"no": "O, S, L, O.", "de": "O – S – L – O (Oslo)"},
+  {"no": "Æ, Ø, Å.", "de": "Die drei letzten Buchstaben des Alphabets"}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L01-E01", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "H", "options": ["H", "A", "O", "K"], "answer": "H", "explanation": "H heißt auf Norwegisch «hå»."},
+  {"id": "A1-M01-L01-E02", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "K", "options": ["K", "Q", "H", "Å"], "answer": "K", "explanation": "K heißt «kå»."},
+  {"id": "A1-M01-L01-E03", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "O", "options": ["O", "U", "Å", "Ø"], "answer": "O", "explanation": "O wird wie ein deutsches u gesprochen."},
+  {"id": "A1-M01-L01-E04", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "Y", "options": ["Y", "I", "U", "J"], "answer": "Y", "explanation": "Y klingt wie ein deutsches ü."},
+  {"id": "A1-M01-L01-E05", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "Å", "options": ["Å", "O", "A", "Æ"], "answer": "Å", "explanation": "Å klingt wie o in «Boot»."},
+  {"id": "A1-M01-L01-E06", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "Æ", "options": ["Æ", "E", "A", "Ø"], "answer": "Æ", "explanation": "Æ klingt wie ä in «Bär»."},
+  {"id": "A1-M01-L01-E07", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "Ø", "options": ["Ø", "Y", "U", "O"], "answer": "Ø", "explanation": "Ø klingt wie ö in «schön»."},
+  {"id": "A1-M01-L01-E08", "type": "listen_choice", "prompt": "Welchen Buchstaben hörst du?", "audio": "R", "options": ["R", "Æ", "E", "A"], "answer": "R", "explanation": "R heißt «ærr»."},
+  {"id": "A1-M01-L01-E09", "type": "choose_word", "prompt": "Was steht ganz am Ende des norwegischen Alphabets?", "question": "… X, Y, Z, ?", "questionLang": "de", "options": ["Æ, Ø, Å", "Å, Ø, Æ", "Ä, Ö, Ü", "Ø, Æ, Å"], "answer": "Æ, Ø, Å", "explanation": "Die Reihenfolge ist Æ – Ø – Å."},
+  {"id": "A1-M01-L01-E10", "type": "listen_input", "prompt": "Hör zu: Welcher Name wird buchstabiert?", "audio": "K, A, R, I.", "accepted": ["Kari"], "explanation": "K («kå») – A – R («ærr») – I: Kari."},
+  {"id": "A1-M01-L01-E11", "type": "listen_input", "prompt": "Hör zu: Welche Stadt wird buchstabiert?", "audio": "O, S, L, O.", "accepted": ["Oslo"], "explanation": "O wird wie u gesprochen: O – S – L – O."},
+  {"id": "A1-M01-L01-E12", "type": "listen_input", "prompt": "Hör zu: Welcher Name wird buchstabiert?", "audio": "H, A, N, S.", "accepted": ["Hans"], "explanation": "H heißt «hå»: H – A – N – S."},
+  {"id": "A1-M01-L01-E13", "type": "speak_record", "text": "Hvordan staver du det?", "translation": "Wie buchstabierst du das?"},
+  {"id": "A1-M01-L01-E14", "type": "speak_record", "text": "Æ, Ø, Å.", "translation": "Die drei Sonderbuchstaben"},
+  {"id": "A1-M01-L01-E15", "type": "open_question", "task": "Buchstabiere deinen Vornamen auf Norwegisch. Schreibe die Buchstabennamen auf, so wie du sie sprichst (z. B. «hå – a – enn – ess»), und sprich sie laut.", "sample": "A, N, N, A.", "criteria": ["Ich habe H als «hå» und K als «kå» gesprochen.", "Ich habe O wie u und U mit runden Lippen gesprochen.", "Ich habe R als «ærr» gesprochen."]}
+ ]
+}

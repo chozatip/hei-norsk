@@ -1,0 +1,61 @@
+{
+ "id": "A1-M01-L03", "level": "A1", "module": 1, "lesson": 3, "kind": "phonetics",
+ "title": "Vokale: lang und kurz",
+ "objectives": ["Lange und kurze Vokale hören und unterscheiden", "Die Schreibregel kennen: Doppelkonsonant = kurzer Vokal", "Die norwegischen Vokale o, u, y richtig aussprechen"],
+ "prerequisites": ["A1-M01-L02"],
+ "theory": [
+  {"type": "rule", "id": "A1-vokallaenge", "title": "Lang oder kurz?",
+   "explanation": ["Ein Vokal ist meist lang, wenn nach ihm nur ein Konsonant folgt oder wenn er am Wortende steht.", "Er ist kurz, wenn zwei (gleiche) Konsonanten folgen. Die Länge unterscheidet Wörter – wie im Deutschen «Staat» und «Stadt»."],
+   "formula": "Vokal + 1 Konsonant → lang (tak)   ·   Vokal + Doppelkonsonant → kurz (takk)",
+   "table": {"head": ["lang", "kurz"], "rows": [["tak – Dach", "takk – danke"], ["hat – Hass", "hatt – Hut"], ["vin – Wein", "vinn! – gewinne!"], ["ful – hässlich", "full – voll"]]},
+   "examples": [{"no": "Takk!", "de": "Danke!"}, {"no": "Taket er nytt.", "de": "Das Dach ist neu."}, {"no": "Glasset er fullt.", "de": "Das Glas ist voll."}],
+   "mistakes": [{"wrong": "tak (für «danke»)", "right": "takk", "why": "Mit einem k heißt das Wort «Dach». «Danke» braucht den kurzen Vokal: takk."}]},
+  {"type": "sounds", "title": "Vokale, die anders klingen als im Deutschen",
+   "items": [
+    {"no": "o", "say": "bok", "de": "Meist wie deutsches u: bok [buk], sol [sul]. Manchmal wie o: «godt», «komme».", "examples": ["bok", "sol", "god"]},
+    {"no": "u", "say": "hus", "de": "Zwischen ü und u, mit stark gerundeten Lippen: du, hus, ut.", "examples": ["du", "hus", "ut"]},
+    {"no": "y", "say": "by", "de": "Wie deutsches ü: by (Stadt), ny (neu).", "examples": ["by", "ny", "syv"]},
+    {"no": "e", "say": "jente", "de": "Am Wortende schwach wie in «bitte»: jente, være.", "examples": ["jente", "være"]}]}
+ ],
+ "vocabulary": [
+  {"word": "takk", "translation": "danke", "partOfSpeech": "interjection", "example": "Tusen takk!", "exampleTranslation": "Tausend Dank!", "drill": true},
+  {"word": "tak", "gender": "et", "translation": "Dach; Decke", "partOfSpeech": "noun", "forms": {"defSg": "taket", "indefPl": "tak", "defPl": "takene"}, "example": "Taket er nytt.", "exampleTranslation": "Das Dach ist neu."},
+  {"word": "hatt", "gender": "en", "translation": "Hut", "partOfSpeech": "noun", "forms": {"defSg": "hatten", "indefPl": "hatter", "defPl": "hattene"}, "example": "Hatten er fin.", "exampleTranslation": "Der Hut ist schön."},
+  {"word": "bok", "gender": "ei", "translation": "Buch", "partOfSpeech": "noun", "forms": {"defSg": "boka", "defSgAlt": "boken", "indefPl": "bøker", "defPl": "bøkene"}, "example": "Boka er ny.", "exampleTranslation": "Das Buch ist neu.", "note": "Unregelmäßiger Plural mit ø: bøker."},
+  {"word": "hus", "gender": "et", "translation": "Haus", "partOfSpeech": "noun", "forms": {"defSg": "huset", "indefPl": "hus", "defPl": "husene"}, "example": "Huset er stort.", "exampleTranslation": "Das Haus ist groß."},
+  {"word": "by", "gender": "en", "translation": "Stadt", "partOfSpeech": "noun", "forms": {"defSg": "byen", "indefPl": "byer", "defPl": "byene"}, "example": "Bergen er en fin by.", "exampleTranslation": "Bergen ist eine schöne Stadt."},
+  {"word": "sol", "gender": "ei", "translation": "Sonne", "partOfSpeech": "noun", "forms": {"defSg": "sola", "defSgAlt": "solen", "indefPl": "soler", "defPl": "solene"}, "example": "Sola skinner.", "exampleTranslation": "Die Sonne scheint."},
+  {"word": "jente", "gender": "ei", "translation": "Mädchen", "partOfSpeech": "noun", "forms": {"defSg": "jenta", "defSgAlt": "jenten", "indefPl": "jenter", "defPl": "jentene"}, "example": "Jenta heter Kari.", "exampleTranslation": "Das Mädchen heißt Kari."},
+  {"word": "ny", "translation": "neu", "partOfSpeech": "adjective", "forms": {"neuter": "nytt", "plural": "nye"}, "example": "Boka er ny.", "exampleTranslation": "Das Buch ist neu."},
+  {"word": "fin", "translation": "schön, fein", "partOfSpeech": "adjective", "forms": {"neuter": "fint", "plural": "fine"}, "example": "Det er fint i dag.", "exampleTranslation": "Es ist schön heute."},
+  {"word": "full", "translation": "voll", "partOfSpeech": "adjective", "forms": {"neuter": "fullt", "plural": "fulle"}, "example": "Glasset er fullt.", "exampleTranslation": "Das Glas ist voll."},
+  {"word": "ut", "translation": "hinaus, raus", "partOfSpeech": "adverb", "example": "Jeg går ut.", "exampleTranslation": "Ich gehe raus."}
+ ],
+ "examples": [
+  {"no": "Tusen takk!", "de": "Tausend Dank!"},
+  {"no": "Takk for maten.", "de": "Danke für das Essen."},
+  {"no": "Boka er ny.", "de": "Das Buch ist neu."},
+  {"no": "Sola skinner.", "de": "Die Sonne scheint."},
+  {"no": "Bergen er en fin by.", "de": "Bergen ist eine schöne Stadt."},
+  {"no": "Jeg går ut.", "de": "Ich gehe raus."},
+  {"no": "Huset er stort.", "de": "Das Haus ist groß."}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L03-E01", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "takk", "options": ["takk", "tak"], "answer": "takk", "rule": "A1-vokallaenge", "explanation": "Kurzer Vokal: takk (danke)."},
+  {"id": "A1-M01-L03-E02", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "tak", "options": ["tak", "takk"], "answer": "tak", "rule": "A1-vokallaenge", "explanation": "Langer Vokal: tak (Dach)."},
+  {"id": "A1-M01-L03-E03", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "hatt", "options": ["hatt", "hat"], "answer": "hatt", "rule": "A1-vokallaenge", "explanation": "Kurzer Vokal: hatt (Hut)."},
+  {"id": "A1-M01-L03-E04", "type": "listen_choice", "prompt": "Ist der Vokal lang oder kurz?", "audio": "sol", "options": ["lang", "kurz"], "keepOrder": true, "answer": "lang", "rule": "A1-vokallaenge", "explanation": "sol: nur ein Konsonant nach dem Vokal → lang."},
+  {"id": "A1-M01-L03-E05", "type": "listen_choice", "prompt": "Ist der Vokal lang oder kurz?", "audio": "full", "options": ["lang", "kurz"], "keepOrder": true, "answer": "kurz", "rule": "A1-vokallaenge", "explanation": "full: Doppelkonsonant → kurz."},
+  {"id": "A1-M01-L03-E06", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "bok", "options": ["bok", "buk", "båk"], "answer": "bok", "explanation": "Das o in «bok» klingt wie ein deutsches u."},
+  {"id": "A1-M01-L03-E07", "type": "choose_word", "sentence": "Tusen ___!", "sentenceTranslation": "Tausend Dank!", "options": ["takk", "tak"], "answer": "takk", "rule": "A1-vokallaenge", "explanation": "«tak» wäre «Dach». Danke = takk."},
+  {"id": "A1-M01-L03-E08", "type": "word_input", "question": "Buch (mit Artikel)", "accepted": ["ei bok", "en bok"], "explanation": "ei bok (feminin). Auch «en bok» ist korrekt."},
+  {"id": "A1-M01-L03-E09", "type": "word_input", "question": "Stadt (mit Artikel)", "accepted": ["en by"], "explanation": "en by – y spricht man wie deutsches ü."},
+  {"id": "A1-M01-L03-E10", "type": "translate_to_de", "question": "Takk for maten.", "accepted": ["Danke für das Essen.", "Danke fürs Essen.", "Danke für das Essen"], "explanation": "Feste Wendung nach dem Essen. «maten» = das Essen."},
+  {"id": "A1-M01-L03-E11", "type": "translate_to_no", "question": "Das Buch ist neu.", "accepted": ["Boka er ny.", "Boken er ny."], "explanation": "boka/boken = das Buch."},
+  {"id": "A1-M01-L03-E12", "type": "dictation", "audio": "Sola skinner.", "explanation": "Die Sonne scheint."},
+  {"id": "A1-M01-L03-E13", "type": "dictation", "audio": "Jeg går ut.", "explanation": "Ich gehe raus."},
+  {"id": "A1-M01-L03-E14", "type": "dictation", "audio": "Bergen er en fin by.", "explanation": "Bergen ist eine schöne Stadt."},
+  {"id": "A1-M01-L03-E15", "type": "speak_record", "text": "Tusen takk!", "translation": "Tausend Dank!"},
+  {"id": "A1-M01-L03-E16", "type": "speak_record", "text": "Huset er stort.", "translation": "Das Haus ist groß."}
+ ]
+}

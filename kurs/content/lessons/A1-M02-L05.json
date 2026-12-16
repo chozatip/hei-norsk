@@ -1,0 +1,108 @@
+{
+ "id": "A1-M02-L05", "level": "A1", "module": 2, "lesson": 5, "kind": "regular",
+ "title": "Kennenlernen",
+ "objectives": ["Jemanden begrüßen und nach dem Namen fragen", "Den eigenen Namen nennen", "Sagen, woher man kommt und wo man wohnt"],
+ "prerequisites": ["A1-M02-L01"],
+ "theory": [
+  {"type": "rule", "id": "A1-hete", "title": "Nach dem Namen fragen: Hva heter du?",
+   "explanation": ["Mit dem Verb «å hete» (heißen) fragst du nach dem Namen und nennst deinen eigenen.", "Die Präsensform «heter» ist für alle Personen gleich: jeg heter, du heter, hun heter."],
+   "formula": "Hva + heter + du?   →   Jeg + heter + Name.",
+   "examples": [{"no": "Hva heter du?", "de": "Wie heißt du?"}, {"no": "Jeg heter Erik.", "de": "Ich heiße Erik."}, {"no": "Hun heter Anna.", "de": "Sie heißt Anna."}],
+   "mistakes": [
+    {"wrong": "Jeg er heter Anna.", "right": "Jeg heter Anna.", "why": "«er» (bin) und «heter» (heiße) sind zwei Verben. Im Satz steht nur eines: Jeg heter Anna. Oder: Jeg er Anna."},
+    {"wrong": "Hva du heter?", "right": "Hva heter du?", "why": "In der Frage steht das Verb direkt nach dem Fragewort – genau wie im Deutschen: Wie heißt du?"}]},
+  {"type": "rule", "id": "A1-komme-fra", "title": "Herkunft und Wohnort: fra und i",
+   "explanation": ["«Hvor» heißt «wo». «Hvor kommer du fra?» heißt wörtlich «Wo kommst du von?» – das kleine Wort «fra» steht am Satzende.", "Beim Wohnort steht «i» (in) vor Städten und Ländern: Jeg bor i Berlin."],
+   "formula": "Jeg kommer fra + Land/Stadt.   Jeg bor i + Stadt/Land.",
+   "table": {"head": ["Frage", "Antwort"], "rows": [["Hvor kommer du fra?", "Jeg kommer fra Tyskland."], ["Hvor bor du?", "Jeg bor i Oslo."]]},
+   "examples": [{"no": "Hvor kommer du fra?", "de": "Woher kommst du?"}, {"no": "Jeg kommer fra Tyskland.", "de": "Ich komme aus Deutschland."}, {"no": "Hvor bor du?", "de": "Wo wohnst du?"}, {"no": "Jeg bor i Bergen.", "de": "Ich wohne in Bergen."}],
+   "mistakes": [
+    {"wrong": "Jeg kommer av Tyskland.", "right": "Jeg kommer fra Tyskland.", "why": "Die Herkunft wird immer mit «fra» angegeben."},
+    {"wrong": "Jeg bor på Berlin.", "right": "Jeg bor i Berlin.", "why": "Vor Städten und Ländern steht «i». «på» brauchst du später für Inseln und manche Orte."}]}
+ ],
+ "vocabulary": [
+  {"word": "hva", "translation": "was", "partOfSpeech": "question", "example": "Hva heter du?", "exampleTranslation": "Wie heißt du?", "note": "Das h in «hv» wird nicht gesprochen: [va]."},
+  {"word": "hete", "translation": "heißen", "partOfSpeech": "verb", "forms": {"presens": "heter", "preteritum": "het", "perfektum": "har hett"}, "example": "Jeg heter Anna.", "exampleTranslation": "Ich heiße Anna."},
+  {"word": "jeg", "translation": "ich", "partOfSpeech": "pronoun", "example": "Jeg heter Erik.", "exampleTranslation": "Ich heiße Erik.", "note": "Gesprochen etwa [jæi]."},
+  {"word": "du", "translation": "du", "partOfSpeech": "pronoun", "example": "Hvor bor du?", "exampleTranslation": "Wo wohnst du?", "note": "In Norwegen duzt man fast alle – auch Fremde und Vorgesetzte."},
+  {"word": "og", "translation": "und", "partOfSpeech": "conjunction", "example": "Jeg heter Anna. Og du?", "exampleTranslation": "Ich heiße Anna. Und du?", "note": "Gesprochen [å]."},
+  {"word": "hvor", "translation": "wo", "partOfSpeech": "question", "example": "Hvor bor du?", "exampleTranslation": "Wo wohnst du?"},
+  {"word": "komme", "translation": "kommen", "partOfSpeech": "verb", "forms": {"presens": "kommer", "preteritum": "kom", "perfektum": "har kommet"}, "example": "Jeg kommer fra Tyskland.", "exampleTranslation": "Ich komme aus Deutschland."},
+  {"word": "fra", "translation": "aus, von", "partOfSpeech": "preposition", "example": "Erik kommer fra Norge.", "exampleTranslation": "Erik kommt aus Norwegen."},
+  {"word": "bo", "translation": "wohnen", "partOfSpeech": "verb", "forms": {"presens": "bor", "preteritum": "bodde", "perfektum": "har bodd"}, "example": "Jeg bor i Hamburg.", "exampleTranslation": "Ich wohne in Hamburg."},
+  {"word": "i", "translation": "in", "partOfSpeech": "preposition", "example": "Erik bor i Oslo.", "exampleTranslation": "Erik wohnt in Oslo."},
+  {"word": "men", "translation": "aber", "partOfSpeech": "conjunction", "example": "Jeg kommer fra Tyskland, men jeg bor i Oslo.", "exampleTranslation": "Ich komme aus Deutschland, aber ich wohne in Oslo."},
+  {"word": "Tyskland", "translation": "Deutschland", "partOfSpeech": "noun", "noForms": true, "example": "Jeg kommer fra Tyskland.", "exampleTranslation": "Ich komme aus Deutschland."},
+  {"word": "Norge", "translation": "Norwegen", "partOfSpeech": "noun", "noForms": true, "example": "Erik bor i Norge.", "exampleTranslation": "Erik wohnt in Norwegen."},
+  {"word": "Hyggelig å hilse på deg!", "translation": "Freut mich, dich kennenzulernen!", "partOfSpeech": "phrase", "example": "Hei, Erik! Hyggelig å hilse på deg!", "exampleTranslation": "Hallo, Erik! Freut mich, dich kennenzulernen!", "note": "Antwort darauf: «I like måte!» – Ganz meinerseits!"}
+ ],
+ "examples": [
+  {"no": "Hei! Jeg heter Anna.", "de": "Hallo! Ich heiße Anna."},
+  {"no": "Hva heter du?", "de": "Wie heißt du?"},
+  {"no": "Jeg heter Erik. Og du?", "de": "Ich heiße Erik. Und du?"},
+  {"no": "Hvor kommer du fra?", "de": "Woher kommst du?"},
+  {"no": "Jeg kommer fra Tyskland.", "de": "Ich komme aus Deutschland."},
+  {"no": "Hvor bor du?", "de": "Wo wohnst du?"},
+  {"no": "Jeg bor i Bergen.", "de": "Ich wohne in Bergen."},
+  {"no": "Hyggelig å hilse på deg!", "de": "Freut mich, dich kennenzulernen!"}
+ ],
+ "dialogues": [
+  {"title": "Første møte", "situation": "Erste Begegnung: Erik und Anna lernen sich kennen.", "speakers": ["A", "B"], "names": {"A": "Erik", "B": "Anna"},
+   "lines": [
+    {"speaker": "A", "text": "Hei! Hva heter du?", "translation": "Hallo! Wie heißt du?"},
+    {"speaker": "B", "text": "Jeg heter Anna. Og du?", "translation": "Ich heiße Anna. Und du?"},
+    {"speaker": "A", "text": "Jeg heter Erik.", "translation": "Ich heiße Erik."},
+    {"speaker": "B", "text": "Hyggelig å hilse på deg, Erik! Hvor kommer du fra?", "translation": "Freut mich, Erik! Woher kommst du?"},
+    {"speaker": "A", "text": "Jeg kommer fra Norge. Jeg bor i Bergen. Og du?", "translation": "Ich komme aus Norwegen. Ich wohne in Bergen. Und du?"},
+    {"speaker": "B", "text": "Jeg kommer fra Tyskland, men jeg bor i Oslo.", "translation": "Ich komme aus Deutschland, aber ich wohne in Oslo."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M02-L05-E01", "type": "build_sentence", "question": "Ich heiße Anna.", "tokens": ["Jeg", "heter", "Anna"], "distractors": ["du", "er", "hei"], "rule": "A1-hete", "explanation": "Jeg (ich) + heter (heiße) + Name."},
+  {"id": "A1-M02-L05-E02", "type": "choose_word", "sentence": "Hva ___ du?", "sentenceTranslation": "Wie heißt du?", "options": ["heter", "er", "bor", "kommer"], "answer": "heter", "rule": "A1-hete", "explanation": "Nach dem Namen fragt man mit «å hete»: Hva heter du?"},
+  {"id": "A1-M02-L05-E03", "type": "translate_to_no", "question": "Wie heißt du?", "accepted": ["Hva heter du?"], "rule": "A1-hete", "explanation": "Fragewort + Verb + du: Hva heter du?"},
+  {"id": "A1-M02-L05-E04", "type": "translate_to_no", "question": "Ich heiße Erik.", "accepted": ["Jeg heter Erik.", "Navnet mitt er Erik."], "rule": "A1-hete", "explanation": "Am häufigsten: Jeg heter Erik. Möglich ist auch «Navnet mitt er Erik» (Mein Name ist Erik)."},
+  {"id": "A1-M02-L05-E05", "type": "choose_preposition", "sentence": "Jeg kommer ___ Tyskland.", "sentenceTranslation": "Ich komme aus Deutschland.", "options": ["fra", "i", "på", "og"], "answer": "fra", "rule": "A1-komme-fra", "explanation": "Herkunft: komme fra."},
+  {"id": "A1-M02-L05-E06", "type": "choose_preposition", "sentence": "Jeg bor ___ Berlin.", "sentenceTranslation": "Ich wohne in Berlin.", "options": ["i", "fra", "på"], "answer": "i", "rule": "A1-komme-fra", "explanation": "Wohnort in einer Stadt: bo i."},
+  {"id": "A1-M02-L05-E07", "type": "translate_to_de", "question": "Hvor bor du?", "accepted": ["Wo wohnst du?", "Wo lebst du?"], "explanation": "hvor = wo, bo = wohnen."},
+  {"id": "A1-M02-L05-E08", "type": "translate_to_de", "question": "Jeg kommer fra Norge.", "accepted": ["Ich komme aus Norwegen.", "Ich stamme aus Norwegen."], "explanation": "komme fra = kommen aus; Norge = Norwegen."},
+  {"id": "A1-M02-L05-E09", "type": "fix_error", "question": "Hva du heter?", "accepted": ["Hva heter du?"], "rule": "A1-hete", "errorKind": "order", "explanation": "In der Frage steht das Verb direkt nach dem Fragewort: Hva heter du?"},
+  {"id": "A1-M02-L05-E10", "type": "fix_error", "question": "Jeg er heter Anna.", "accepted": ["Jeg heter Anna.", "Jeg er Anna."], "rule": "A1-hete", "errorKind": "grammar", "explanation": "Nur ein Verb: «Jeg heter Anna» oder «Jeg er Anna»."},
+  {"id": "A1-M02-L05-E11", "type": "gap_fill", "sentence": "Hyggelig å ___ på deg!", "sentenceTranslation": "Freut mich, dich kennenzulernen!", "accepted": ["hilse"], "say": "Hyggelig å hilse på deg!", "explanation": "Die feste Wendung lautet: Hyggelig å hilse på deg!"},
+  {"id": "A1-M02-L05-E12", "type": "translate_to_no", "question": "Ich wohne in Hamburg.", "accepted": ["Jeg bor i Hamburg."], "rule": "A1-komme-fra", "hints": [{"match": "på hamburg", "kind": "word", "explanation": "Vor Städten steht «i»: Jeg bor i Hamburg."}]},
+  {"id": "A1-M02-L05-E13", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Hei! Hva heter du?", "translation": "Hallo! Wie heißt du?"}], "options": ["Jeg heter Anna. Og du?", "Jeg kommer fra Anna.", "Hvor bor du?"], "answer": "Jeg heter Anna. Og du?", "explanation": "Auf «Hva heter du?» antwortet man mit dem Namen."},
+  {"id": "A1-M02-L05-E14", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Hvor kommer du fra?", "translation": "Woher kommst du?"}], "options": ["Jeg kommer fra Tyskland.", "Jeg heter Tyskland.", "Jeg bor fra Tyskland."], "answer": "Jeg kommer fra Tyskland.", "rule": "A1-komme-fra"},
+  {"id": "A1-M02-L05-E15", "type": "listen_choice", "prompt": "Was bedeutet der Satz?", "audio": "Hvor kommer du fra?", "options": ["Woher kommst du?", "Wo wohnst du?", "Wie heißt du?"], "answer": "Woher kommst du?"},
+  {"id": "A1-M02-L05-E16", "type": "listen_choice", "prompt": "Was bedeutet der Satz?", "audio": "Jeg bor i Oslo.", "options": ["Ich wohne in Oslo.", "Ich komme aus Oslo.", "Ich heiße Oslo."], "answer": "Ich wohne in Oslo."},
+  {"id": "A1-M02-L05-E17", "type": "dictation", "audio": "Jeg heter Erik.", "explanation": "Ich heiße Erik."},
+  {"id": "A1-M02-L05-E18", "type": "dictation", "audio": "Hvor bor du?", "explanation": "Wo wohnst du? – Das h in «hvor» hört man nicht, geschrieben wird es trotzdem."},
+  {"id": "A1-M02-L05-E19", "type": "listen_input", "prompt": "Hör zu: In welcher Stadt wohnt Kari? Schreibe nur den Ort.", "audio": "Hei! Jeg heter Kari, og jeg bor i Tromsø.", "accepted": ["Tromsø", "i Tromsø"], "explanation": "Hei! Jeg heter Kari, og jeg bor i Tromsø. – Hallo! Ich heiße Kari und ich wohne in Tromsø."},
+  {"id": "A1-M02-L05-E20", "type": "reading", "title": "Lukas",
+   "text": [{"no": "Hei! Jeg heter Lukas.", "de": "Hallo! Ich heiße Lukas."}, {"no": "Jeg kommer fra Tyskland.", "de": "Ich komme aus Deutschland."}, {"no": "Nå bor jeg i Trondheim.", "de": "Jetzt wohne ich in Trondheim."}, {"no": "Hva heter du, og hvor bor du?", "de": "Wie heißt du, und wo wohnst du?"}],
+   "questions": [{"q": "Woher kommt Lukas?", "options": ["Aus Deutschland", "Aus Norwegen", "Aus Trondheim"], "answer": "Aus Deutschland"}, {"q": "Wo wohnt Lukas jetzt?", "options": ["In Trondheim", "In Berlin", "In Oslo"], "answer": "In Trondheim"}]},
+  {"id": "A1-M02-L05-E21", "type": "write_message", "task": "Stell dich in einer kurzen Nachricht vor: Name, Herkunft, Wohnort.", "useWords": ["Hei!", "Jeg heter …", "Jeg kommer fra …", "Jeg bor i …", "Hyggelig å hilse på deg!"], "minWords": 12,
+   "sample": "Hei! Jeg heter Maria. Jeg kommer fra Tyskland, og jeg bor i München. Hyggelig å hilse på deg!",
+   "criteria": ["Ich nenne meinen Namen (Jeg heter …).", "Ich sage, woher ich komme (Jeg kommer fra …).", "Ich sage, wo ich wohne (Jeg bor i …).", "In jedem Satz steht das Verb an zweiter Stelle."]},
+  {"id": "A1-M02-L05-E22", "type": "speak_record", "text": "Hei! Hva heter du?", "translation": "Hallo! Wie heißt du?"},
+  {"id": "A1-M02-L05-E23", "type": "speak_record", "text": "Jeg kommer fra Tyskland, men jeg bor i Oslo.", "translation": "Ich komme aus Deutschland, aber ich wohne in Oslo."}
+ ],
+ "scenarios": [
+  {"id": "fest", "title": "Auf einer Feier", "situation": "Auf einer Feier in Oslo spricht dich Ingrid an. Wähle passende Antworten.", "start": "n1",
+   "nodes": {
+    "n1": {"npc": "Hei! Jeg heter Ingrid. Hva heter du?", "tr": "Hallo! Ich heiße Ingrid. Wie heißt du?", "options": [
+      {"text": "Hei! Jeg heter Alex.", "tr": "Hallo! Ich heiße Alex.", "next": "n2"},
+      {"text": "Jeg kommer fra Tyskland.", "tr": "Ich komme aus Deutschland.", "feedback": "Ingrid hat nach deinem Namen gefragt: «Hva heter du?»"},
+      {"text": "Hyggelig å hilse på deg, Ingrid! Jeg heter Alex.", "tr": "Freut mich, Ingrid! Ich heiße Alex.", "next": "n2"}]},
+    "n2": {"npc": "Hyggelig! Hvor kommer du fra?", "tr": "Schön! Woher kommst du?", "options": [
+      {"text": "Jeg kommer fra Tyskland.", "tr": "Ich komme aus Deutschland.", "next": "n3"},
+      {"text": "Jeg kommer fra Østerrike.", "tr": "Ich komme aus Österreich.", "next": "n3"},
+      {"text": "Jeg bor fra Tyskland.", "tr": "(falsch)", "feedback": "«bo» heißt wohnen. Die Herkunft: Jeg kommer fra …"}]},
+    "n3": {"npc": "Og hvor bor du nå?", "tr": "Und wo wohnst du jetzt?", "options": [
+      {"text": "Jeg bor i Oslo.", "tr": "Ich wohne in Oslo.", "next": "n4"},
+      {"text": "Nå bor jeg i Bergen.", "tr": "Jetzt wohne ich in Bergen.", "next": "n4b"},
+      {"text": "Jeg bor på Oslo.", "tr": "(falsch)", "feedback": "Vor Städten steht «i»: Jeg bor i Oslo."}]},
+    "n4": {"npc": "Så fint! Jeg bor også i Oslo.", "tr": "Wie schön! Ich wohne auch in Oslo.", "options": [{"text": "Hyggelig å hilse på deg, Ingrid!", "tr": "Freut mich, dich kennenzulernen, Ingrid!", "next": "end"}]},
+    "n4b": {"npc": "Bergen? Så fint! Jeg kommer fra Bergen.", "tr": "Bergen? Wie schön! Ich komme aus Bergen.", "options": [{"text": "Hyggelig å hilse på deg, Ingrid!", "tr": "Freut mich, dich kennenzulernen, Ingrid!", "next": "end"}]},
+    "end": {"npc": "I like måte!", "tr": "Ganz meinerseits!", "end": "Gespräch beendet. Neu gelernt: «I like måte» – Ganz meinerseits / Gleichfalls."}
+   }}
+ ]
+}

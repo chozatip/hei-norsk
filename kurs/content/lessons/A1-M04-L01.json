@@ -1,0 +1,53 @@
+{
+ "id": "A1-M04-L01", "level": "A1", "module": 4, "lesson": 1, "kind": "regular",
+ "title": "Satzglieder: Wer, was, wo, wann?",
+ "objectives": ["Subjekt, Verb und Objekt im Satz erkennen", "Orts- und Zeitangaben richtig ans Satzende stellen", "Die Reihenfolge «Ort vor Zeit» anwenden"],
+ "prerequisites": ["A1-M03-L05"],
+ "theory": [
+  {"type": "rule", "id": "A1-satzglieder", "title": "Subjekt und Prädikat",
+   "explanation": ["Jeder norwegische Hauptsatz braucht ein Subjekt (wer/was?) und ein konjugiertes Verb (das Prädikat). Auch bei Wetter und Zeit steht ein Subjekt: «Det regner.» (Es regnet.)", "Nach dem Verb folgen Objekt, Ort und Zeit. Anders als im Deutschen steht im Norwegischen normalerweise der Ort vor der Zeit."],
+   "formula": "Subjekt + Verb + Objekt + Ort + Zeit",
+   "table": {"head": ["Subjekt", "Verb", "Objekt", "Ort", "Zeit"], "rows": [["Jeg", "jobber", "–", "i Oslo", "i dag."], ["Vi", "spiser", "middag", "hjemme", "i kveld."], ["Kari", "leser", "avisa", "på kafé", "hver morgen."]]},
+   "examples": [{"no": "Jeg jobber i Oslo i dag.", "de": "Ich arbeite heute in Oslo."}, {"no": "Vi spiser middag hjemme i kveld.", "de": "Wir essen heute Abend zu Hause."}, {"no": "Det regner.", "de": "Es regnet."}],
+   "mistakes": [{"wrong": "Jeg jobber i dag i Oslo.", "right": "Jeg jobber i Oslo i dag.", "why": "Im Deutschen sagt man «heute in Oslo», im Norwegischen steht normalerweise der Ort vor der Zeit."}, {"wrong": "Regner.", "right": "Det regner.", "why": "Ein Satz braucht immer ein Subjekt – bei Wetter «det»."}]}
+ ],
+ "vocabulary": [
+  {"word": "regne", "translation": "regnen", "partOfSpeech": "verb", "forms": {"presens": "regner", "preteritum": "regnet", "perfektum": "har regnet"}, "example": "Det regner i Bergen.", "exampleTranslation": "Es regnet in Bergen."},
+  {"word": "i kveld", "translation": "heute Abend", "partOfSpeech": "adverb", "example": "Vi spiser hjemme i kveld.", "exampleTranslation": "Wir essen heute Abend zu Hause."},
+  {"word": "hver", "translation": "jeder, jede", "partOfSpeech": "determiner", "example": "Hun leser avisa hver morgen.", "exampleTranslation": "Sie liest jeden Morgen die Zeitung.", "note": "Neutrum: hvert (hvert år – jedes Jahr)."},
+  {"word": "kafé", "gender": "en", "translation": "Café", "partOfSpeech": "noun", "forms": {"defSg": "kafeen", "indefPl": "kafeer", "defPl": "kafeene"}, "example": "Vi møtes på en kafé.", "exampleTranslation": "Wir treffen uns in einem Café."},
+  {"word": "uke", "gender": "ei", "translation": "Woche", "partOfSpeech": "noun", "forms": {"defSg": "uka", "defSgAlt": "uken", "indefPl": "uker", "defPl": "ukene"}, "example": "Jeg er i Bergen denne uka.", "exampleTranslation": "Ich bin diese Woche in Bergen."},
+  {"word": "møte", "translation": "treffen", "partOfSpeech": "verb", "forms": {"presens": "møter", "preteritum": "møtte", "perfektum": "har møtt"}, "example": "Jeg møter Kari i morgen.", "exampleTranslation": "Ich treffe Kari morgen."},
+  {"word": "ofte", "translation": "oft", "partOfSpeech": "adverb", "example": "Vi går ofte på kino.", "exampleTranslation": "Wir gehen oft ins Kino."},
+  {"word": "på søndag", "translation": "am Sonntag", "partOfSpeech": "phrase", "example": "Vi går tur på søndag.", "exampleTranslation": "Wir gehen am Sonntag spazieren."},
+  {"word": "på butikken", "translation": "im Laden", "partOfSpeech": "phrase", "example": "Hun er på butikken.", "exampleTranslation": "Sie ist im Laden."},
+  {"word": "sentrum", "translation": "Stadtzentrum", "partOfSpeech": "noun", "noForms": true, "example": "Jeg jobber i sentrum.", "exampleTranslation": "Ich arbeite im Zentrum.", "note": "Ohne Artikel: i sentrum."}
+ ],
+ "examples": [
+  {"no": "Jeg jobber i Oslo i dag.", "de": "Ich arbeite heute in Oslo."},
+  {"no": "Vi spiser middag hjemme i kveld.", "de": "Wir essen heute Abend zu Hause."},
+  {"no": "Kari leser avisa på kafé hver morgen.", "de": "Kari liest jeden Morgen im Café die Zeitung."},
+  {"no": "Det regner i Bergen.", "de": "Es regnet in Bergen."},
+  {"no": "Jeg møter Kari i sentrum i morgen.", "de": "Ich treffe Kari morgen im Zentrum."},
+  {"no": "Vi går tur på søndag.", "de": "Wir gehen am Sonntag spazieren."}
+ ],
+ "exercises": [
+  {"id": "A1-M04-L01-E01", "type": "build_sentence", "question": "Ich arbeite heute in Oslo.", "tokens": ["Jeg", "jobber", "i", "Oslo", "i", "dag."], "distractors": [], "accepted": ["Jeg jobber i dag i Oslo."], "rule": "A1-satzglieder", "explanation": "Normal: Ort vor Zeit – Jeg jobber i Oslo i dag. (Die umgekehrte Reihenfolge wird hier auch akzeptiert, klingt aber weniger natürlich.)"},
+  {"id": "A1-M04-L01-E02", "type": "build_sentence", "question": "Wir essen heute Abend zu Hause.", "tokens": ["Vi", "spiser", "hjemme", "i", "kveld."], "distractors": ["hjem"], "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E03", "type": "build_sentence", "question": "Es regnet in Bergen.", "tokens": ["Det", "regner", "i", "Bergen."], "distractors": ["Den", "er"], "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E04", "type": "choose_word", "prompt": "Welcher Satz ist am natürlichsten?", "question": "Ich treffe Kari morgen im Zentrum.", "questionLang": "de", "options": ["Jeg møter Kari i sentrum i morgen.", "Jeg møter i morgen Kari i sentrum.", "Jeg Kari møter i sentrum i morgen."], "answer": "Jeg møter Kari i sentrum i morgen.", "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E05", "type": "choose_word", "prompt": "Was ist das Subjekt?", "question": "Barna spiser frokost på skolen.", "questionLang": "no", "options": ["Barna", "spiser", "frokost", "på skolen"], "keepOrder": true, "answer": "Barna", "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E06", "type": "choose_word", "prompt": "Was ist das Verb (Prädikat)?", "question": "Hun leser avisa hver morgen.", "questionLang": "no", "options": ["Hun", "leser", "avisa", "hver morgen"], "keepOrder": true, "answer": "leser", "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E07", "type": "translate_to_no", "question": "Ich arbeite heute in Oslo.", "accepted": ["Jeg jobber i Oslo i dag.", "Jeg jobber i dag i Oslo.", "I dag jobber jeg i Oslo."], "rule": "A1-satzglieder"},
+  {"id": "A1-M04-L01-E08", "type": "translate_to_no", "question": "Wir gehen oft ins Kino.", "accepted": ["Vi går ofte på kino."], "rule": "A1-satzglieder", "explanation": "«ofte» steht wie «ikke» und «også» direkt nach dem Verb."},
+  {"id": "A1-M04-L01-E09", "type": "translate_to_no", "question": "Es regnet heute.", "accepted": ["Det regner i dag.", "I dag regner det."], "rule": "A1-satzglieder", "hints": [{"match": "regner i dag", "kind": "grammar", "explanation": "Es fehlt das Subjekt: Det regner i dag."}]},
+  {"id": "A1-M04-L01-E10", "type": "fix_error", "question": "Regner i Bergen.", "accepted": ["Det regner i Bergen."], "rule": "A1-satzglieder", "errorKind": "grammar", "explanation": "Jeder Satz braucht ein Subjekt."},
+  {"id": "A1-M04-L01-E11", "type": "fix_error", "question": "Vi går på søndag tur.", "accepted": ["Vi går tur på søndag."], "rule": "A1-satzglieder", "errorKind": "order"},
+  {"id": "A1-M04-L01-E12", "type": "translate_to_de", "question": "Kari leser avisa på kafé hver morgen.", "accepted": ["Kari liest jeden Morgen im Café die Zeitung.", "Kari liest jeden Morgen die Zeitung im Café.", "Kari liest die Zeitung jeden Morgen im Café."]},
+  {"id": "A1-M04-L01-E13", "type": "listen_choice", "prompt": "Wann trifft die Person Kari?", "audio": "Jeg møter Kari i sentrum i morgen.", "options": ["Morgen", "Heute", "Am Sonntag"], "answer": "Morgen"},
+  {"id": "A1-M04-L01-E14", "type": "dictation", "audio": "Vi spiser middag hjemme i kveld.", "explanation": "Wir essen heute Abend zu Hause."},
+  {"id": "A1-M04-L01-E15", "type": "dictation", "audio": "Det regner i Bergen.", "explanation": "Es regnet in Bergen."},
+  {"id": "A1-M04-L01-E16", "type": "describe_situation", "task": "Was machst du diese Woche? Schreibe 3 Sätze mit Ort und Zeit (z. B. Ich arbeite am Montag im Büro).", "useWords": ["jobber", "møter", "spiser", "på kontoret", "hjemme", "i sentrum", "i morgen", "i kveld", "på søndag"], "sample": ["Jeg jobber på kontoret i morgen.", "Jeg møter Kari i sentrum i kveld.", "Vi går tur på søndag."], "criteria": ["Jeder Satz hat Subjekt und Verb.", "Der Ort steht vor der Zeit.", "Zeitangaben: i dag, i morgen, i kveld, på søndag."]},
+  {"id": "A1-M04-L01-E17", "type": "speak_record", "text": "Jeg møter Kari i sentrum i morgen.", "translation": "Ich treffe Kari morgen im Zentrum."}
+ ]
+}

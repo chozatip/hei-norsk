@@ -1,0 +1,58 @@
+{
+ "id": "A1-M01-L02", "level": "A1", "module": 1, "lesson": 2, "kind": "phonetics",
+ "title": "Die Buchstaben Æ, Ø und Å",
+ "objectives": ["Æ, Ø und Å sicher aussprechen", "Sie von a, o und e unterscheiden", "Erste Wörter mit Æ, Ø und Å lesen und schreiben"],
+ "prerequisites": ["A1-M01-L01"],
+ "theory": [
+  {"type": "sounds", "title": "Drei eigene Buchstaben", "text": "Diese drei Buchstaben sind eigene Laute. Sie dürfen beim Schreiben nicht durch ae, oe oder aa ersetzt werden – die App zählt das als Fehler. Unter jedem Eingabefeld findest du die Tasten Æ Ø Å.",
+   "items": [
+    {"no": "æ", "say": "Æ", "de": "Wie ä in «Bär», «Käse». Vor r klingt es offener, fast wie a.", "examples": ["være", "lære", "bær"]},
+    {"no": "ø", "say": "Ø", "de": "Wie ö in «schön» (lang) oder «können» (kurz).", "examples": ["øl", "brød", "kø", "øye"]},
+    {"no": "å", "say": "Å", "de": "Wie o in «Boot» (lang) oder «Sonne» (kurz).", "examples": ["år", "gå", "på", "hår"]}]},
+  {"type": "rule", "id": "A1-aeoeaa", "title": "Æ, Ø, Å sind keine Umlaute",
+   "explanation": ["Æ, Ø und Å sind eigene Buchstaben. Sie verändern die Bedeutung eines Wortes: «har» heißt «hat», «hår» heißt «Haar».", "Wenn dir die Tasten fehlen: Auf dem iPhone die Tastatur «Norwegisch» hinzufügen oder die Tasten Æ Ø Å unter dem Eingabefeld benutzen."],
+   "table": {"head": ["mit Sonderbuchstabe", "ohne", "Unterschied"], "rows": [["hår (Haar)", "har (hat)", "å / a"], ["gå (gehen)", "ga (gab)", "å / a"], ["brød (Brot)", "bred (breit)", "ø / e"], ["lære (lernen)", "lure (überlisten)", "æ / u"]]},
+   "examples": [{"no": "Jeg lærer norsk.", "de": "Ich lerne Norwegisch."}, {"no": "Godt nytt år!", "de": "Frohes neues Jahr!"}],
+   "mistakes": [{"wrong": "laere", "right": "lære", "why": "ae ist kein Ersatz für æ."}, {"wrong": "broed", "right": "brød", "why": "oe ist kein Ersatz für ø."}, {"wrong": "aar", "right": "år", "why": "aa war die alte Schreibweise (vor 1917). Heute schreibt man å."}]}
+ ],
+ "vocabulary": [
+  {"word": "år", "gender": "et", "translation": "Jahr", "partOfSpeech": "noun", "forms": {"defSg": "året", "indefPl": "år", "defPl": "årene"}, "example": "Godt nytt år!", "exampleTranslation": "Frohes neues Jahr!"},
+  {"word": "brød", "gender": "et", "translation": "Brot", "partOfSpeech": "noun", "forms": {"defSg": "brødet", "indefPl": "brød", "defPl": "brødene"}, "example": "Brødet er godt.", "exampleTranslation": "Das Brot ist gut."},
+  {"word": "hår", "gender": "et", "translation": "Haar", "partOfSpeech": "noun", "forms": {"defSg": "håret", "indefPl": "hår", "defPl": "hårene"}, "example": "Håret er langt.", "exampleTranslation": "Das Haar ist lang."},
+  {"word": "øye", "gender": "et", "translation": "Auge", "partOfSpeech": "noun", "forms": {"defSg": "øyet", "indefPl": "øyne", "defPl": "øynene"}, "example": "Hun har blå øyne.", "exampleTranslation": "Sie hat blaue Augen.", "note": "Unregelmäßiger Plural: øyne."},
+  {"word": "øl", "gender": "en", "translation": "Bier", "partOfSpeech": "noun", "forms": {"defSg": "ølen", "indefPl": "øl", "defPl": "ølene"}, "example": "En øl, takk.", "exampleTranslation": "Ein Bier, bitte.", "note": "Als Getränk an sich auch «et øl / ølet»."},
+  {"word": "bær", "gender": "et", "translation": "Beere", "partOfSpeech": "noun", "forms": {"defSg": "bæret", "indefPl": "bær", "defPl": "bærene"}, "example": "Bærene er søte.", "exampleTranslation": "Die Beeren sind süß."},
+  {"word": "være", "translation": "sein", "partOfSpeech": "verb", "forms": {"presens": "er", "preteritum": "var", "perfektum": "har vært"}, "example": "Jeg er glad.", "exampleTranslation": "Ich bin froh."},
+  {"word": "lære", "translation": "lernen", "partOfSpeech": "verb", "forms": {"presens": "lærer", "preteritum": "lærte", "perfektum": "har lært"}, "example": "Jeg lærer norsk.", "exampleTranslation": "Ich lerne Norwegisch."},
+  {"word": "gå", "translation": "gehen", "partOfSpeech": "verb", "forms": {"presens": "går", "preteritum": "gikk", "perfektum": "har gått"}, "example": "Nå går jeg.", "exampleTranslation": "Jetzt gehe ich."},
+  {"word": "nå", "translation": "jetzt", "partOfSpeech": "adverb", "example": "Hvor bor du nå?", "exampleTranslation": "Wo wohnst du jetzt?"},
+  {"word": "på", "translation": "auf", "partOfSpeech": "preposition", "example": "Brødet er på bordet.", "exampleTranslation": "Das Brot ist auf dem Tisch."},
+  {"word": "blå", "translation": "blau", "partOfSpeech": "adjective", "forms": {"neuter": "blått", "plural": "blå"}, "example": "Himmelen er blå.", "exampleTranslation": "Der Himmel ist blau."}
+ ],
+ "examples": [
+  {"no": "Jeg lærer norsk.", "de": "Ich lerne Norwegisch."},
+  {"no": "Nå går jeg.", "de": "Jetzt gehe ich."},
+  {"no": "Brødet er på bordet.", "de": "Das Brot ist auf dem Tisch."},
+  {"no": "Godt nytt år!", "de": "Frohes neues Jahr!"},
+  {"no": "Hun har blå øyne.", "de": "Sie hat blaue Augen."},
+  {"no": "En øl, takk.", "de": "Ein Bier, bitte."}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L02-E01", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "hår", "options": ["hår", "har", "hær"], "answer": "hår", "explanation": "hår (Haar) – mit å wie in «Boot»."},
+  {"id": "A1-M01-L02-E02", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "brød", "options": ["brød", "bred", "brud"], "answer": "brød", "explanation": "brød (Brot) – mit ø wie in «schön»."},
+  {"id": "A1-M01-L02-E03", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "lære", "options": ["lære", "lure", "lese"], "answer": "lære", "explanation": "lære (lernen) – mit æ wie in «Bär»."},
+  {"id": "A1-M01-L02-E04", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "øl", "options": ["øl", "ål", "ul"], "answer": "øl", "explanation": "øl (Bier). «ål» heißt Aal."},
+  {"id": "A1-M01-L02-E05", "type": "word_input", "question": "Jahr", "accepted": ["år", "et år"], "rule": "A1-aeoeaa", "explanation": "et år – das Jahr."},
+  {"id": "A1-M01-L02-E06", "type": "word_input", "question": "Brot", "accepted": ["brød", "et brød"], "rule": "A1-aeoeaa"},
+  {"id": "A1-M01-L02-E07", "type": "word_input", "question": "lernen (Infinitiv mit å)", "accepted": ["å lære"], "rule": "A1-aeoeaa", "explanation": "Infinitive stehen mit «å»: å lære."},
+  {"id": "A1-M01-L02-E08", "type": "fix_error", "question": "Jeg laerer norsk.", "accepted": ["Jeg lærer norsk."], "rule": "A1-aeoeaa", "errorKind": "letters", "explanation": "ae ist kein Ersatz für æ: lærer."},
+  {"id": "A1-M01-L02-E09", "type": "choose_word", "sentence": "Hun har blå ___.", "sentenceTranslation": "Sie hat blaue Augen.", "options": ["øyne", "øyer", "øye"], "answer": "øyne", "explanation": "Der Plural von «et øye» ist unregelmäßig: øyne."},
+  {"id": "A1-M01-L02-E10", "type": "choose_translation", "question": "Nå går jeg.", "options": ["Jetzt gehe ich.", "Jetzt lerne ich.", "Ich gehe auf."], "answer": "Jetzt gehe ich."},
+  {"id": "A1-M01-L02-E11", "type": "dictation", "audio": "Jeg lærer norsk.", "explanation": "Ich lerne Norwegisch."},
+  {"id": "A1-M01-L02-E12", "type": "dictation", "audio": "Godt nytt år!", "explanation": "Frohes neues Jahr! – «godt» spricht man [gått]."},
+  {"id": "A1-M01-L02-E13", "type": "dictation", "audio": "Brødet er på bordet.", "explanation": "Das Brot ist auf dem Tisch."},
+  {"id": "A1-M01-L02-E14", "type": "translate_to_de", "question": "Jeg lærer norsk.", "accepted": ["Ich lerne Norwegisch."]},
+  {"id": "A1-M01-L02-E15", "type": "speak_record", "text": "Jeg lærer norsk.", "translation": "Ich lerne Norwegisch."},
+  {"id": "A1-M01-L02-E16", "type": "speak_record", "text": "Hun har blå øyne.", "translation": "Sie hat blaue Augen."}
+ ]
+}
