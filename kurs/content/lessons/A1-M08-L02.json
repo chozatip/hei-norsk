@@ -1,0 +1,489 @@
+{
+ "id": "A1-M08-L02",
+ "level": "A1",
+ "module": 8,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Reflexive Verben: seg",
+ "objectives": [
+  "Reflexivpronomen meg, deg, seg, oss, dere, seg benutzen",
+  "Häufige reflexive Verben kennen",
+  "Unterschiede zum Deutschen bemerken"
+ ],
+ "prerequisites": [
+  "A1-M08-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-refleksiv",
+   "title": "Sich waschen – å vaske seg",
+   "explanation": [
+    "Reflexive Verben haben ein Pronomen, das sich auf das Subjekt bezieht: Jeg vasker meg. (Ich wasche mich.)",
+    "In der 3. Person (han, hun, de) heißt es immer «seg»: Hun vasker seg. De vasker seg.",
+    "Manche Verben sind nur im Norwegischen reflexiv: legge seg (ins Bett gehen), sette seg (sich setzen), glede seg til (sich freuen auf), kose seg (es sich gemütlich machen).",
+    "Andere sind im Deutschen reflexiv, im Norwegischen nicht: sich erinnern = huske."
+   ],
+   "table": {
+    "head": [
+     "Subjekt",
+     "Reflexiv",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "meg",
+      "Jeg legger meg."
+     ],
+     [
+      "du",
+      "deg",
+      "Du legger deg."
+     ],
+     [
+      "han/hun/den/det",
+      "seg",
+      "Hun legger seg."
+     ],
+     [
+      "vi",
+      "oss",
+      "Vi legger oss."
+     ],
+     [
+      "dere",
+      "dere",
+      "Dere legger dere."
+     ],
+     [
+      "de",
+      "seg",
+      "De legger seg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg legger meg klokka elleve.",
+     "de": "Ich gehe um elf ins Bett."
+    },
+    {
+     "no": "Barna kler på seg.",
+     "de": "Die Kinder ziehen sich an."
+    },
+    {
+     "no": "Vi gleder oss til ferien!",
+     "de": "Wir freuen uns auf die Ferien!"
+    },
+    {
+     "no": "Sett deg!",
+     "de": "Setz dich!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "De vasker dem.",
+     "right": "De vasker seg.",
+     "why": "Reflexiv in der 3. Person Plural: seg. «dem» wären andere Personen."
+    },
+    {
+     "wrong": "Jeg husker meg.",
+     "right": "Jeg husker.",
+     "why": "«huske» (sich erinnern) ist nicht reflexiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vaske seg",
+   "translation": "sich waschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vasker seg",
+    "preteritum": "vasket seg",
+    "perfektum": "har vasket seg"
+   },
+   "example": "Gutten vasker seg.",
+   "exampleTranslation": "Der Junge wäscht sich."
+  },
+  {
+   "word": "kle på seg",
+   "translation": "sich anziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kler på seg",
+    "preteritum": "kledde på seg",
+    "perfektum": "har kledd på seg"
+   },
+   "example": "Hun kler på seg.",
+   "exampleTranslation": "Sie zieht sich an."
+  },
+  {
+   "word": "legge seg",
+   "translation": "ins Bett gehen, sich hinlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger seg",
+    "preteritum": "la seg",
+    "perfektum": "har lagt seg"
+   },
+   "example": "Jeg legger meg tidlig.",
+   "exampleTranslation": "Ich gehe früh ins Bett."
+  },
+  {
+   "word": "sette seg",
+   "translation": "sich setzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "setter seg",
+    "preteritum": "satte seg",
+    "perfektum": "har satt seg"
+   },
+   "example": "Sett deg her!",
+   "exampleTranslation": "Setz dich hierher!"
+  },
+  {
+   "word": "glede seg",
+   "translation": "sich freuen (auf: til)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gleder seg",
+    "preteritum": "gledet seg",
+    "perfektum": "har gledet seg"
+   },
+   "example": "Vi gleder oss til sommeren.",
+   "exampleTranslation": "Wir freuen uns auf den Sommer."
+  },
+  {
+   "word": "kose seg",
+   "translation": "es sich gemütlich machen, genießen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "koser seg",
+    "preteritum": "koste seg",
+    "perfektum": "har kost seg"
+   },
+   "example": "Kos deg!",
+   "exampleTranslation": "Lass es dir gut gehen!"
+  },
+  {
+   "word": "barbere seg",
+   "translation": "sich rasieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "barberer seg",
+    "preteritum": "barberte seg",
+    "perfektum": "har barbert seg"
+   },
+   "example": "Han barberer seg hver dag.",
+   "exampleTranslation": "Er rasiert sich jeden Tag."
+  },
+  {
+   "word": "skynde seg",
+   "translation": "sich beeilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skynder seg",
+    "preteritum": "skyndte seg",
+    "perfektum": "har skyndt seg"
+   },
+   "example": "Skynd deg!",
+   "exampleTranslation": "Beeil dich!"
+  },
+  {
+   "word": "huske",
+   "translation": "sich erinnern, nicht vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "husker",
+    "preteritum": "husket",
+    "perfektum": "har husket"
+   },
+   "example": "Husker du meg?",
+   "exampleTranslation": "Erinnerst du dich an mich?"
+  },
+  {
+   "word": "føle seg",
+   "translation": "sich fühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føler seg",
+    "preteritum": "følte seg",
+    "perfektum": "har følt seg"
+   },
+   "example": "Jeg føler meg bra.",
+   "exampleTranslation": "Ich fühle mich gut."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vasker meg og kler på meg.",
+   "de": "Ich wasche mich und ziehe mich an."
+  },
+  {
+   "no": "Skynd deg! Bussen går snart.",
+   "de": "Beeil dich! Der Bus fährt gleich."
+  },
+  {
+   "no": "Vi gleder oss til helga.",
+   "de": "Wir freuen uns aufs Wochenende."
+  },
+  {
+   "no": "Barna legger seg klokka åtte.",
+   "de": "Die Kinder gehen um acht ins Bett."
+  },
+  {
+   "no": "Kos dere!",
+   "de": "Viel Spaß! / Macht es euch schön!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Morgenstress",
+   "situation": "Ein Vater weckt seine Kinder.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pappa",
+    "B": "Ella"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "God morgen! Dere må stå opp og kle på dere.",
+     "translation": "Guten Morgen! Ihr müsst aufstehen und euch anziehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Å nei, jeg er så trøtt.",
+     "translation": "Oh nein, ich bin so müde."
+    },
+    {
+     "speaker": "A",
+     "text": "Du la deg for sent i går. Skynd deg nå!",
+     "translation": "Du bist gestern zu spät ins Bett gegangen. Beeil dich jetzt!"
+    },
+    {
+     "speaker": "B",
+     "text": "Ok, ok. Jeg vasker meg først.",
+     "translation": "Okay, okay. Ich wasche mich zuerst."
+    },
+    {
+     "speaker": "A",
+     "text": "Bra. Og i dag er det fredag – gleder du deg til helga?",
+     "translation": "Gut. Und heute ist Freitag – freust du dich aufs Wochenende?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, veldig!",
+     "translation": "Ja, sehr!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M08-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg legger ___ klokka elleve.",
+   "sentenceTranslation": "Ich gehe um elf ins Bett.",
+   "options": [
+    "meg",
+    "seg",
+    "deg"
+   ],
+   "answer": "meg",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hun kler på ___.",
+   "sentenceTranslation": "Sie zieht sich an.",
+   "options": [
+    "seg",
+    "henne",
+    "hun"
+   ],
+   "answer": "seg",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi gleder ___ til ferien.",
+   "sentenceTranslation": "Wir freuen uns auf die Ferien.",
+   "options": [
+    "oss",
+    "seg",
+    "vi"
+   ],
+   "answer": "oss",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E04",
+   "type": "choose_word",
+   "sentence": "Barna vasker ___.",
+   "sentenceTranslation": "Die Kinder waschen sich.",
+   "options": [
+    "seg",
+    "dem",
+    "de"
+   ],
+   "answer": "seg",
+   "rule": "A1-refleksiv",
+   "explanation": "3. Person Plural reflexiv: seg."
+  },
+  {
+   "id": "A1-M08-L02-E05",
+   "type": "choose_word",
+   "sentence": "Skynd ___!",
+   "sentenceTranslation": "Beeil dich!",
+   "options": [
+    "deg",
+    "du",
+    "meg"
+   ],
+   "answer": "deg",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E06",
+   "type": "translate_to_no",
+   "question": "Setz dich!",
+   "accepted": [
+    "Sett deg!"
+   ],
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E07",
+   "type": "translate_to_no",
+   "question": "Ich freue mich auf den Sommer.",
+   "accepted": [
+    "Jeg gleder meg til sommeren."
+   ],
+   "rule": "A1-refleksiv",
+   "hints": [
+    {
+     "match": "gleder meg på",
+     "kind": "word",
+     "explanation": "sich freuen auf = glede seg til."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L02-E08",
+   "type": "translate_to_no",
+   "question": "Er rasiert sich jeden Tag.",
+   "accepted": [
+    "Han barberer seg hver dag."
+   ],
+   "rule": "A1-refleksiv",
+   "hints": [
+    {
+     "match": "barberer ham",
+     "kind": "form",
+     "explanation": "Reflexiv: seg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L02-E09",
+   "type": "translate_to_no",
+   "question": "Erinnerst du dich an mich?",
+   "accepted": [
+    "Husker du meg?"
+   ],
+   "rule": "A1-refleksiv",
+   "hints": [
+    {
+     "match": "husker du deg",
+     "kind": "form",
+     "explanation": "«huske» ist nicht reflexiv."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L02-E10",
+   "type": "fix_error",
+   "question": "De legger dem klokka ti.",
+   "accepted": [
+    "De legger seg klokka ti."
+   ],
+   "errorKind": "form",
+   "explanation": "Reflexiv 3. Person: seg.",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg gleder meg på helga.",
+   "accepted": [
+    "Jeg gleder meg til helga."
+   ],
+   "errorKind": "word",
+   "explanation": "glede seg TIL noe.",
+   "rule": "A1-refleksiv"
+  },
+  {
+   "id": "A1-M08-L02-E12",
+   "type": "listen_choice",
+   "prompt": "Warum ist Ella müde?",
+   "audio": "Du la deg for sent i går.",
+   "options": [
+    "Sie ist gestern zu spät ins Bett gegangen.",
+    "Sie ist krank.",
+    "Sie hat schlecht geträumt."
+   ],
+   "answer": "Sie ist gestern zu spät ins Bett gegangen."
+  },
+  {
+   "id": "A1-M08-L02-E13",
+   "type": "dictation",
+   "audio": "Skynd deg! Bussen går snart.",
+   "explanation": "Beeil dich! Der Bus fährt gleich."
+  },
+  {
+   "id": "A1-M08-L02-E14",
+   "type": "dictation",
+   "audio": "Vi gleder oss til helga.",
+   "explanation": "Wir freuen uns aufs Wochenende."
+  },
+  {
+   "id": "A1-M08-L02-E15",
+   "type": "describe_situation",
+   "task": "Was machst du morgens und abends? 4 Sätze mit reflexiven Verben.",
+   "useWords": [
+    "vasker meg",
+    "kler på meg",
+    "barberer meg",
+    "legger meg",
+    "skynder meg",
+    "koser meg"
+   ],
+   "sample": [
+    "Om morgenen vasker jeg meg og kler på meg.",
+    "Ofte må jeg skynde meg.",
+    "Om kvelden koser jeg meg med en bok.",
+    "Jeg legger meg klokka elleve."
+   ],
+   "criteria": [
+    "Reflexivpronomen passt zum Subjekt (jeg – meg).",
+    "V2 nach Zeitangaben.",
+    "glede seg TIL."
+   ]
+  },
+  {
+   "id": "A1-M08-L02-E16",
+   "type": "speak_record",
+   "text": "Jeg vasker meg og kler på meg.",
+   "translation": "Ich wasche mich und ziehe mich an."
+  }
+ ]
+}

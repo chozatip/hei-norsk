@@ -1,0 +1,493 @@
+{
+ "id": "A1-M09-L04",
+ "level": "A1",
+ "module": 9,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Adjektive im Satz: Gefühle und Meinungen",
+ "objectives": [
+  "Gefühle mit Adjektiven ausdrücken",
+  "Meinungen sagen: Jeg synes …",
+  "Adjektive mit «veldig, ganske, litt, for» verstärken"
+ ],
+ "prerequisites": [
+  "A1-M09-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-synes",
+   "title": "Meinungen: Jeg synes at …",
+   "explanation": [
+    "«å synes» (finden, meinen) für persönliche Meinungen: Jeg synes filmen er bra.",
+    "«å tro» heißt glauben/vermuten: Jeg tror det regner i morgen.",
+    "Verstärker stehen vor dem Adjektiv: veldig (sehr), ganske (ziemlich), litt (ein bisschen), for (zu), ikke så (nicht so)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg synes norsk er gøy.",
+     "de": "Ich finde Norwegisch macht Spaß."
+    },
+    {
+     "no": "Filmen var veldig bra.",
+     "de": "Der Film war sehr gut."
+    },
+    {
+     "no": "Det er for dyrt.",
+     "de": "Das ist zu teuer."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg tenker filmen er bra.",
+     "right": "Jeg synes filmen er bra.",
+     "why": "Meinung = synes. «tenke» = nachdenken."
+    },
+    {
+     "wrong": "veldig mye bra",
+     "right": "veldig bra",
+     "why": "«sehr gut» = veldig bra."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-folelser",
+   "title": "Wie fühlst du dich?",
+   "explanation": [
+    "Hvordan har du det? / Hvordan føler du deg? – Jeg er glad / lei meg / sint / redd / sliten.",
+    "«lei meg» (traurig) ist eine feste Wendung: Jeg er lei meg. Han er lei seg.",
+    "Gefühle mit Plural: Vi er glade. Barna er redde."
+   ],
+   "examples": [
+    {
+     "no": "Hun er lei seg i dag.",
+     "de": "Sie ist heute traurig."
+    },
+    {
+     "no": "Jeg er redd for hunder.",
+     "de": "Ich habe Angst vor Hunden."
+    },
+    {
+     "no": "Vi er så glade!",
+     "de": "Wir sind so froh!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er lei.",
+     "right": "Jeg er lei meg.",
+     "why": "traurig = lei meg (mit Pronomen)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "synes",
+   "translation": "finden, meinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "synes",
+    "preteritum": "syntes",
+    "perfektum": "har synes"
+   },
+   "example": "Hva synes du?",
+   "exampleTranslation": "Was meinst du?"
+  },
+  {
+   "word": "tro",
+   "translation": "glauben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tror",
+    "preteritum": "trodde",
+    "perfektum": "har trodd"
+   },
+   "example": "Jeg tror det blir sol.",
+   "exampleTranslation": "Ich glaube, es wird sonnig."
+  },
+  {
+   "word": "glad",
+   "translation": "froh",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "glad",
+    "plural": "glade"
+   },
+   "example": "Jeg er glad i dag.",
+   "exampleTranslation": "Ich bin heute froh."
+  },
+  {
+   "word": "sint",
+   "translation": "wütend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sint",
+    "plural": "sinte"
+   },
+   "example": "Hvorfor er du sint?",
+   "exampleTranslation": "Warum bist du wütend?"
+  },
+  {
+   "word": "redd",
+   "translation": "ängstlich (redd for = Angst vor)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "redd",
+    "plural": "redde"
+   },
+   "example": "Jeg er redd for edderkopper.",
+   "exampleTranslation": "Ich habe Angst vor Spinnen."
+  },
+  {
+   "word": "sliten",
+   "translation": "erschöpft, müde",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "slitent",
+    "plural": "slitne"
+   },
+   "example": "Jeg er så sliten.",
+   "exampleTranslation": "Ich bin so erschöpft."
+  },
+  {
+   "word": "fornøyd",
+   "translation": "zufrieden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fornøyd",
+    "plural": "fornøyde"
+   },
+   "example": "Vi er fornøyde med hotellet.",
+   "exampleTranslation": "Wir sind mit dem Hotel zufrieden."
+  },
+  {
+   "word": "kjedelig",
+   "translation": "langweilig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjedelig",
+    "plural": "kjedelige"
+   },
+   "example": "Filmen er kjedelig.",
+   "exampleTranslation": "Der Film ist langweilig."
+  },
+  {
+   "word": "spennende",
+   "translation": "spannend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "spennende",
+    "plural": "spennende"
+   },
+   "example": "Boka er spennende.",
+   "exampleTranslation": "Das Buch ist spannend."
+  },
+  {
+   "word": "lei meg",
+   "translation": "traurig (jeg er lei meg)",
+   "partOfSpeech": "phrase",
+   "example": "Hun er lei seg.",
+   "exampleTranslation": "Sie ist traurig."
+  },
+  {
+   "word": "gøy",
+   "translation": "lustig, macht Spaß",
+   "partOfSpeech": "adjective",
+   "example": "Det er gøy å lære norsk.",
+   "exampleTranslation": "Es macht Spaß, Norwegisch zu lernen."
+  },
+  {
+   "word": "veldig",
+   "translation": "sehr",
+   "partOfSpeech": "adverb",
+   "example": "Det er veldig kaldt.",
+   "exampleTranslation": "Es ist sehr kalt."
+  },
+  {
+   "word": "ganske",
+   "translation": "ziemlich",
+   "partOfSpeech": "adverb",
+   "example": "Det er ganske dyrt.",
+   "exampleTranslation": "Das ist ziemlich teuer."
+  },
+  {
+   "word": "for",
+   "translation": "zu (zu viel)",
+   "partOfSpeech": "adverb",
+   "example": "Det er for varmt.",
+   "exampleTranslation": "Es ist zu warm."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva synes du om filmen?",
+   "de": "Was hältst du von dem Film?"
+  },
+  {
+   "no": "Jeg synes den er veldig spennende.",
+   "de": "Ich finde ihn sehr spannend."
+  },
+  {
+   "no": "Hun er lei seg fordi katten er syk.",
+   "de": "Sie ist traurig, weil die Katze krank ist."
+  },
+  {
+   "no": "Jeg er redd for hunder.",
+   "de": "Ich habe Angst vor Hunden."
+  },
+  {
+   "no": "Skoene er for små.",
+   "de": "Die Schuhe sind zu klein."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter kinoen",
+   "situation": "Zwei Freundinnen kommen aus dem Kino.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mia",
+    "B": "Julie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva synes du om filmen?",
+     "translation": "Was hältst du von dem Film?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg synes den var litt kjedelig. Og du?",
+     "translation": "Ich fand ihn ein bisschen langweilig. Und du?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, jeg synes den var spennende! Men den var for lang.",
+     "translation": "Nein, ich fand ihn spannend! Aber er war zu lang."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og jeg er så sliten nå.",
+     "translation": "Ja, und ich bin jetzt so müde."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg tror vi trenger en kopp te.",
+     "translation": "Ich glaube, wir brauchen eine Tasse Tee."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M09-L04-E01",
+   "type": "choose_word",
+   "sentence": "Jeg ___ filmen er bra.",
+   "sentenceTranslation": "Ich finde, der Film ist gut.",
+   "options": [
+    "synes",
+    "tenker",
+    "ser"
+   ],
+   "answer": "synes",
+   "rule": "A1-synes"
+  },
+  {
+   "id": "A1-M09-L04-E02",
+   "type": "choose_word",
+   "sentence": "Barna er ___ i dag.",
+   "sentenceTranslation": "Die Kinder sind heute froh.",
+   "options": [
+    "glade",
+    "glad",
+    "gladt"
+   ],
+   "answer": "glade",
+   "rule": "A1-folelser"
+  },
+  {
+   "id": "A1-M09-L04-E03",
+   "type": "choose_word",
+   "sentence": "Hun er lei ___ i dag.",
+   "sentenceTranslation": "Sie ist heute traurig.",
+   "options": [
+    "seg",
+    "henne",
+    "meg"
+   ],
+   "answer": "seg",
+   "rule": "A1-folelser"
+  },
+  {
+   "id": "A1-M09-L04-E04",
+   "type": "choose_word",
+   "sentence": "Skoene er ___ små. Jeg trenger størrelse 42.",
+   "sentenceTranslation": "Die Schuhe sind zu klein. Ich brauche Größe 42.",
+   "options": [
+    "for",
+    "veldig",
+    "ganske"
+   ],
+   "answer": "for",
+   "rule": "A1-synes"
+  },
+  {
+   "id": "A1-M09-L04-E05",
+   "type": "translate_to_no",
+   "question": "Was meinst du?",
+   "accepted": [
+    "Hva synes du?"
+   ],
+   "rule": "A1-synes",
+   "hints": [
+    {
+     "match": "hva tenker du",
+     "kind": "word",
+     "explanation": "Meinung: synes."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L04-E06",
+   "type": "translate_to_no",
+   "question": "Ich habe Angst vor Hunden.",
+   "accepted": [
+    "Jeg er redd for hunder."
+   ],
+   "rule": "A1-folelser",
+   "hints": [
+    {
+     "match": "jeg har angst",
+     "kind": "word",
+     "explanation": "Angst haben vor = være redd for."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L04-E07",
+   "type": "translate_to_no",
+   "question": "Das ist zu teuer.",
+   "accepted": [
+    "Det er for dyrt."
+   ],
+   "rule": "A1-synes"
+  },
+  {
+   "id": "A1-M09-L04-E08",
+   "type": "translate_to_no",
+   "question": "Ich bin traurig.",
+   "accepted": [
+    "Jeg er lei meg."
+   ],
+   "rule": "A1-folelser",
+   "hints": [
+    {
+     "match": "jeg er lei.",
+     "kind": "form",
+     "explanation": "Mit Pronomen: lei meg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M09-L04-E09",
+   "type": "fix_error",
+   "question": "Jeg tenker norsk er lett.",
+   "accepted": [
+    "Jeg synes norsk er lett."
+   ],
+   "errorKind": "word",
+   "explanation": "Meinung: synes.",
+   "rule": "A1-synes"
+  },
+  {
+   "id": "A1-M09-L04-E10",
+   "type": "fix_error",
+   "question": "Vi er veldig glad.",
+   "accepted": [
+    "Vi er veldig glade."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural: glade.",
+   "rule": "A1-folelser"
+  },
+  {
+   "id": "A1-M09-L04-E11",
+   "type": "listen_choice",
+   "prompt": "Was fand Julie an dem Film?",
+   "audio": "Jeg synes den var litt kjedelig.",
+   "options": [
+    "Etwas langweilig",
+    "Sehr spannend",
+    "Zu kurz"
+   ],
+   "answer": "Etwas langweilig"
+  },
+  {
+   "id": "A1-M09-L04-E12",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan har du det?",
+     "translation": "Wie geht es dir?"
+    }
+   ],
+   "options": [
+    "Jeg er litt sliten, men glad.",
+    "Jeg synes filmen.",
+    "Det er for dyrt."
+   ],
+   "answer": "Jeg er litt sliten, men glad."
+  },
+  {
+   "id": "A1-M09-L04-E13",
+   "type": "dictation",
+   "audio": "Jeg synes norsk er gøy.",
+   "explanation": "Ich finde, Norwegisch macht Spaß."
+  },
+  {
+   "id": "A1-M09-L04-E14",
+   "type": "dictation",
+   "audio": "Hun er lei seg i dag.",
+   "explanation": "Sie ist heute traurig."
+  },
+  {
+   "id": "A1-M09-L04-E15",
+   "type": "open_question",
+   "task": "Was hältst du von deinem Wohnort, deiner Arbeit und vom Norwegischlernen? 4 Sätze mit «Jeg synes …».",
+   "useWords": [
+    "Jeg synes …",
+    "veldig",
+    "ganske",
+    "litt",
+    "for",
+    "spennende",
+    "kjedelig",
+    "vanskelig",
+    "gøy"
+   ],
+   "sample": [
+    "Jeg synes byen min er ganske fin.",
+    "Jeg synes jobben min er litt kjedelig.",
+    "Jeg synes norsk er vanskelig, men gøy.",
+    "Jeg tror jeg blir bedre hver dag."
+   ],
+   "criteria": [
+    "«synes» für Meinungen.",
+    "Verstärker vor dem Adjektiv.",
+    "Adjektivendung passt."
+   ]
+  },
+  {
+   "id": "A1-M09-L04-E16",
+   "type": "speak_record",
+   "text": "Jeg synes den var spennende, men for lang.",
+   "translation": "Ich fand ihn spannend, aber zu lang."
+  }
+ ]
+}

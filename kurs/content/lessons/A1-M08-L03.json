@@ -1,0 +1,415 @@
+{
+ "id": "A1-M08-L03",
+ "level": "A1",
+ "module": 8,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Wie oft? Häufigkeitsadverbien",
+ "objectives": [
+  "Häufigkeitsadverbien kennen",
+  "Ihre Stellung im Satz beherrschen",
+  "Nach der Häufigkeit fragen"
+ ],
+ "prerequisites": [
+  "A1-M08-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-frekvens",
+   "title": "alltid, ofte, aldri …",
+   "explanation": [
+    "Die Skala: alltid (immer) – vanligvis (normalerweise) – ofte (oft) – noen ganger (manchmal) – sjelden (selten) – aldri (nie).",
+    "Kurze Adverbien stehen wie «ikke» direkt nach dem Verb: Jeg spiser alltid frokost. Bei Inversion nach dem Subjekt: Om morgenen spiser jeg alltid frokost.",
+    "«noen ganger» und «vanligvis» stehen gern am Satzanfang – dann V2: Noen ganger går jeg til jobben.",
+    "Frage: Hvor ofte …? (Wie oft …?) Antwort: hver dag (jeden Tag), en gang i uka (einmal pro Woche), to ganger i måneden."
+   ],
+   "formula": "Subjekt + Verb + alltid/ofte/aldri + Rest",
+   "examples": [
+    {
+     "no": "Jeg drikker ofte kaffe.",
+     "de": "Ich trinke oft Kaffee."
+    },
+    {
+     "no": "Hun kommer aldri for sent.",
+     "de": "Sie kommt nie zu spät."
+    },
+    {
+     "no": "Hvor ofte trener du? – Tre ganger i uka.",
+     "de": "Wie oft trainierst du? – Dreimal pro Woche."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg ofte drikker kaffe.",
+     "right": "Jeg drikker ofte kaffe.",
+     "why": "Das Adverb steht nach dem Verb."
+    },
+    {
+     "wrong": "en gang per uke",
+     "right": "en gang i uka",
+     "why": "Norwegisch: i uka, i måneden, i året."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "alltid",
+   "translation": "immer",
+   "partOfSpeech": "adverb",
+   "example": "Han er alltid blid.",
+   "exampleTranslation": "Er ist immer gut gelaunt."
+  },
+  {
+   "word": "vanligvis",
+   "translation": "normalerweise",
+   "partOfSpeech": "adverb",
+   "example": "Vanligvis tar jeg bussen.",
+   "exampleTranslation": "Normalerweise nehme ich den Bus."
+  },
+  {
+   "word": "ofte",
+   "translation": "oft",
+   "partOfSpeech": "adverb",
+   "example": "Vi spiser ofte fisk.",
+   "exampleTranslation": "Wir essen oft Fisch."
+  },
+  {
+   "word": "noen ganger",
+   "translation": "manchmal",
+   "partOfSpeech": "adverb",
+   "example": "Noen ganger sykler jeg.",
+   "exampleTranslation": "Manchmal fahre ich Rad."
+  },
+  {
+   "word": "sjelden",
+   "translation": "selten",
+   "partOfSpeech": "adverb",
+   "example": "Hun ser sjelden på TV.",
+   "exampleTranslation": "Sie sieht selten fern."
+  },
+  {
+   "word": "aldri",
+   "translation": "nie",
+   "partOfSpeech": "adverb",
+   "example": "Jeg røyker aldri.",
+   "exampleTranslation": "Ich rauche nie."
+  },
+  {
+   "word": "hver",
+   "translation": "jede(r), jedes",
+   "partOfSpeech": "pronoun",
+   "display": "hver / hvert",
+   "example": "Jeg trener hver dag.",
+   "exampleTranslation": "Ich trainiere jeden Tag."
+  },
+  {
+   "word": "trene",
+   "translation": "trainieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trener",
+    "preteritum": "trente",
+    "perfektum": "har trent"
+   },
+   "example": "Jeg trener tre ganger i uka.",
+   "exampleTranslation": "Ich trainiere dreimal pro Woche."
+  },
+  {
+   "word": "sykle",
+   "translation": "Rad fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sykler",
+    "preteritum": "syklet",
+    "perfektum": "har syklet"
+   },
+   "example": "Jeg sykler til jobben.",
+   "exampleTranslation": "Ich fahre mit dem Rad zur Arbeit."
+  },
+  {
+   "word": "ta",
+   "translation": "nehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar",
+    "preteritum": "tok",
+    "perfektum": "har tatt"
+   },
+   "example": "Jeg tar bussen.",
+   "exampleTranslation": "Ich nehme den Bus."
+  },
+  {
+   "word": "blid",
+   "translation": "fröhlich, gut gelaunt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "blidt",
+    "plural": "blide"
+   },
+   "example": "Hun er alltid blid.",
+   "exampleTranslation": "Sie ist immer gut gelaunt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg drikker alltid kaffe om morgenen.",
+   "de": "Ich trinke morgens immer Kaffee."
+  },
+  {
+   "no": "Vi spiser ofte fisk.",
+   "de": "Wir essen oft Fisch."
+  },
+  {
+   "no": "Noen ganger sykler jeg til jobben.",
+   "de": "Manchmal fahre ich mit dem Rad zur Arbeit."
+  },
+  {
+   "no": "Han ser sjelden på TV.",
+   "de": "Er sieht selten fern."
+  },
+  {
+   "no": "Hvor ofte trener du? – To ganger i uka.",
+   "de": "Wie oft trainierst du? – Zweimal pro Woche."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På treningssenteret",
+   "situation": "Zwei Bekannte treffen sich im Fitnessstudio.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kim",
+    "B": "Lars"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Trener du ofte her?",
+     "translation": "Hallo! Trainierst du oft hier?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, vanligvis tre ganger i uka. Og du?",
+     "translation": "Ja, normalerweise dreimal pro Woche. Und du?"
+    },
+    {
+     "speaker": "A",
+     "text": "Bare en gang i uka. Jeg har sjelden tid.",
+     "translation": "Nur einmal pro Woche. Ich habe selten Zeit."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg løper også noen ganger, men aldri om vinteren.",
+     "translation": "Ich laufe auch manchmal, aber nie im Winter."
+    },
+    {
+     "speaker": "A",
+     "text": "Forståelig. Det er alltid så glatt!",
+     "translation": "Verständlich. Es ist immer so glatt!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M08-L03-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich trinke oft Tee.",
+   "questionLang": "de",
+   "options": [
+    "Jeg drikker ofte te.",
+    "Jeg ofte drikker te.",
+    "Ofte jeg drikker te."
+   ],
+   "answer": "Jeg drikker ofte te.",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Morgens trinke ich immer Kaffee.",
+   "questionLang": "de",
+   "options": [
+    "Om morgenen drikker jeg alltid kaffe.",
+    "Om morgenen jeg drikker alltid kaffe.",
+    "Om morgenen drikker alltid jeg kaffe."
+   ],
+   "answer": "Om morgenen drikker jeg alltid kaffe.",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg trener tre ganger i ___.",
+   "sentenceTranslation": "Ich trainiere dreimal pro Woche.",
+   "options": [
+    "uka",
+    "uke",
+    "per uke"
+   ],
+   "answer": "uka",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hun spiser ___ kjøtt. Hun er vegetarianer.",
+   "sentenceTranslation": "Sie isst nie Fleisch. Sie ist Vegetarierin.",
+   "options": [
+    "aldri",
+    "ofte",
+    "alltid"
+   ],
+   "answer": "aldri",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E05",
+   "type": "translate_to_no",
+   "question": "Ich rauche nie.",
+   "accepted": [
+    "Jeg røyker aldri."
+   ],
+   "rule": "A1-frekvens",
+   "hints": [
+    {
+     "match": "jeg aldri røyker",
+     "kind": "order",
+     "explanation": "«aldri» steht nach dem Verb."
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L03-E06",
+   "type": "translate_to_no",
+   "question": "Wie oft trainierst du?",
+   "accepted": [
+    "Hvor ofte trener du?"
+   ],
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E07",
+   "type": "translate_to_no",
+   "question": "Normalerweise nehme ich den Bus.",
+   "accepted": [
+    "Vanligvis tar jeg bussen.",
+    "Jeg tar vanligvis bussen."
+   ],
+   "rule": "A1-frekvens",
+   "hints": [
+    {
+     "match": "vanligvis jeg tar",
+     "kind": "order",
+     "explanation": "V2: Vanligvis tar jeg …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M08-L03-E08",
+   "type": "translate_to_no",
+   "question": "Wir essen oft Fisch.",
+   "accepted": [
+    "Vi spiser ofte fisk."
+   ],
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E09",
+   "type": "fix_error",
+   "question": "Han alltid kommer for sent.",
+   "accepted": [
+    "Han kommer alltid for sent."
+   ],
+   "errorKind": "order",
+   "explanation": "«alltid» nach dem Verb.",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E10",
+   "type": "fix_error",
+   "question": "Noen ganger jeg sykler.",
+   "accepted": [
+    "Noen ganger sykler jeg."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «noen ganger».",
+   "rule": "A1-frekvens"
+  },
+  {
+   "id": "A1-M08-L03-E11",
+   "type": "listen_choice",
+   "prompt": "Wie oft trainiert Lars?",
+   "audio": "Ja, vanligvis tre ganger i uka.",
+   "options": [
+    "Dreimal pro Woche",
+    "Einmal pro Woche",
+    "Jeden Tag"
+   ],
+   "answer": "Dreimal pro Woche"
+  },
+  {
+   "id": "A1-M08-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wann läuft Lars nie?",
+   "audio": "Jeg løper også noen ganger, men aldri om vinteren.",
+   "options": [
+    "Im Winter",
+    "Im Sommer",
+    "Am Wochenende"
+   ],
+   "answer": "Im Winter"
+  },
+  {
+   "id": "A1-M08-L03-E13",
+   "type": "dictation",
+   "audio": "Jeg drikker alltid kaffe om morgenen.",
+   "explanation": "Ich trinke morgens immer Kaffee."
+  },
+  {
+   "id": "A1-M08-L03-E14",
+   "type": "dictation",
+   "audio": "Hvor ofte trener du?",
+   "explanation": "Wie oft trainierst du?"
+  },
+  {
+   "id": "A1-M08-L03-E15",
+   "type": "open_question",
+   "task": "Was machst du immer, oft, manchmal, selten und nie? Schreibe 5 Sätze.",
+   "useWords": [
+    "alltid",
+    "ofte",
+    "noen ganger",
+    "sjelden",
+    "aldri",
+    "hver dag",
+    "i uka"
+   ],
+   "sample": [
+    "Jeg spiser alltid frokost.",
+    "Jeg leser ofte om kvelden.",
+    "Noen ganger går jeg på kino.",
+    "Jeg drikker sjelden alkohol.",
+    "Jeg står aldri opp før klokka seks."
+   ],
+   "criteria": [
+    "Adverb nach dem Verb.",
+    "Nach «noen ganger» am Satzanfang: V2.",
+    "Fünf verschiedene Adverbien."
+   ]
+  },
+  {
+   "id": "A1-M08-L03-E16",
+   "type": "speak_record",
+   "text": "Vanligvis trener jeg tre ganger i uka.",
+   "translation": "Normalerweise trainiere ich dreimal pro Woche."
+  }
+ ]
+}

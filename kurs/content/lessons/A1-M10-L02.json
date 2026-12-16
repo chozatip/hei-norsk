@@ -1,0 +1,470 @@
+{
+ "id": "A1-M10-L02",
+ "level": "A1",
+ "module": 10,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Möbel und Haushaltsgegenstände",
+ "objectives": [
+  "Möbel und Geräte benennen",
+  "Sagen, was man hat und braucht",
+  "Im Möbelhaus fragen"
+ ],
+ "prerequisites": [
+  "A1-M10-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-trenger",
+   "title": "Haben, brauchen, fehlen",
+   "explanation": [
+    "Jeg har … (ich habe), Jeg trenger … (ich brauche), Jeg mangler … (mir fehlt).",
+    "«noe» (etwas) und «ingen» / «ikke noen» (kein) mit Möbeln: Vi trenger ikke noen sofa.",
+    "Fragen: Har dere …? (Habt ihr …?) Hvor mye koster …? (Wie viel kostet …?)"
+   ],
+   "examples": [
+    {
+     "no": "Vi trenger en ny sofa.",
+     "de": "Wir brauchen ein neues Sofa."
+    },
+    {
+     "no": "Jeg mangler en lampe.",
+     "de": "Mir fehlt eine Lampe."
+    },
+    {
+     "no": "Har dere hyller?",
+     "de": "Habt ihr Regale?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg brauker en sofa.",
+     "right": "Jeg trenger en sofa.",
+     "why": "brauchen = trenge."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sofa",
+   "gender": "en",
+   "translation": "Sofa",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sofaen",
+    "indefPl": "sofaer",
+    "defPl": "sofaene"
+   },
+   "example": "Sofaen er grå.",
+   "exampleTranslation": "Das Sofa ist grau."
+  },
+  {
+   "word": "lampe",
+   "gender": "ei",
+   "translation": "Lampe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lampa",
+    "indefPl": "lamper",
+    "defPl": "lampene",
+    "defSgAlt": "lampen"
+   },
+   "example": "Lampa henger over bordet.",
+   "exampleTranslation": "Die Lampe hängt über dem Tisch."
+  },
+  {
+   "word": "hylle",
+   "gender": "ei",
+   "translation": "Regal",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hylla",
+    "indefPl": "hyller",
+    "defPl": "hyllene",
+    "defSgAlt": "hyllen"
+   },
+   "example": "Bøkene står i hylla.",
+   "exampleTranslation": "Die Bücher stehen im Regal."
+  },
+  {
+   "word": "skap",
+   "gender": "et",
+   "translation": "Schrank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skapet",
+    "indefPl": "skap",
+    "defPl": "skapene"
+   },
+   "example": "Klærne henger i skapet.",
+   "exampleTranslation": "Die Kleider hängen im Schrank."
+  },
+  {
+   "word": "teppe",
+   "gender": "et",
+   "translation": "Teppich; Decke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "teppet",
+    "indefPl": "tepper",
+    "defPl": "teppene"
+   },
+   "example": "Teppet er mykt.",
+   "exampleTranslation": "Der Teppich ist weich."
+  },
+  {
+   "word": "speil",
+   "gender": "et",
+   "translation": "Spiegel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "speilet",
+    "indefPl": "speil",
+    "defPl": "speilene"
+   },
+   "example": "Speilet henger på badet.",
+   "exampleTranslation": "Der Spiegel hängt im Bad."
+  },
+  {
+   "word": "kjøleskap",
+   "gender": "et",
+   "translation": "Kühlschrank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøleskapet",
+    "indefPl": "kjøleskap",
+    "defPl": "kjøleskapene"
+   },
+   "example": "Melka står i kjøleskapet.",
+   "exampleTranslation": "Die Milch steht im Kühlschrank."
+  },
+  {
+   "word": "komfyr",
+   "gender": "en",
+   "translation": "Herd",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "komfyren",
+    "indefPl": "komfyrer",
+    "defPl": "komfyrene"
+   },
+   "example": "Komfyren er gammel.",
+   "exampleTranslation": "Der Herd ist alt."
+  },
+  {
+   "word": "vaskemaskin",
+   "gender": "en",
+   "translation": "Waschmaschine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vaskemaskinen",
+    "indefPl": "vaskemaskiner",
+    "defPl": "vaskemaskinene"
+   },
+   "example": "Vaskemaskinen står på badet.",
+   "exampleTranslation": "Die Waschmaschine steht im Bad."
+  },
+  {
+   "word": "pute",
+   "gender": "ei",
+   "translation": "Kissen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "puta",
+    "indefPl": "puter",
+    "defPl": "putene",
+    "defSgAlt": "puten"
+   },
+   "example": "Puta er myk.",
+   "exampleTranslation": "Das Kissen ist weich."
+  },
+  {
+   "word": "gardin",
+   "gender": "en",
+   "translation": "Vorhang, Gardine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gardinen",
+    "indefPl": "gardiner",
+    "defPl": "gardinene"
+   },
+   "example": "Gardinene er hvite.",
+   "exampleTranslation": "Die Vorhänge sind weiß."
+  },
+  {
+   "word": "kopp",
+   "gender": "en",
+   "translation": "Tasse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "koppen",
+    "indefPl": "kopper",
+    "defPl": "koppene"
+   },
+   "example": "Koppene står i skapet.",
+   "exampleTranslation": "Die Tassen stehen im Schrank."
+  },
+  {
+   "word": "trenge",
+   "translation": "brauchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trenger",
+    "preteritum": "trengte",
+    "perfektum": "har trengt"
+   },
+   "example": "Vi trenger en ny seng.",
+   "exampleTranslation": "Wir brauchen ein neues Bett."
+  },
+  {
+   "word": "mangle",
+   "translation": "fehlen, nicht haben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mangler",
+    "preteritum": "manglet",
+    "perfektum": "har manglet"
+   },
+   "example": "Jeg mangler en stol.",
+   "exampleTranslation": "Mir fehlt ein Stuhl."
+  },
+  {
+   "word": "kjøpe",
+   "translation": "kaufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjøper",
+    "preteritum": "kjøpte",
+    "perfektum": "har kjøpt"
+   },
+   "example": "Vi kjøper en sofa.",
+   "exampleTranslation": "Wir kaufen ein Sofa."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi trenger en ny sofa til stua.",
+   "de": "Wir brauchen ein neues Sofa fürs Wohnzimmer."
+  },
+  {
+   "no": "Melka står i kjøleskapet.",
+   "de": "Die Milch steht im Kühlschrank."
+  },
+  {
+   "no": "Jeg mangler en lampe på soverommet.",
+   "de": "Mir fehlt eine Lampe im Schlafzimmer."
+  },
+  {
+   "no": "Har dere hvite gardiner?",
+   "de": "Habt ihr weiße Vorhänge?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På møbelbutikken",
+   "situation": "Ein Paar kauft Möbel.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Selger",
+    "B": "Jan"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Ser dere etter noe spesielt?",
+     "translation": "Hallo! Sucht ihr etwas Bestimmtes?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, vi trenger en sofa og ei lampe.",
+     "translation": "Ja, wir brauchen ein Sofa und eine Lampe."
+    },
+    {
+     "speaker": "A",
+     "text": "Denne sofaen er populær. Den er myk og ikke så dyr.",
+     "translation": "Dieses Sofa ist beliebt. Es ist weich und nicht so teuer."
+    },
+    {
+     "speaker": "B",
+     "text": "Hvor mye koster den?",
+     "translation": "Wie viel kostet es?"
+    },
+    {
+     "speaker": "A",
+     "text": "Seks tusen kroner. Lampene står der borte.",
+     "translation": "Sechstausend Kronen. Die Lampen stehen dort drüben."
+    },
+    {
+     "speaker": "B",
+     "text": "Fint. Kan dere levere på lørdag?",
+     "translation": "Gut. Könnt ihr am Samstag liefern?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M10-L02-E01",
+   "type": "choose_word",
+   "sentence": "Melka står i ___.",
+   "sentenceTranslation": "Die Milch steht im Kühlschrank.",
+   "options": [
+    "kjøleskapet",
+    "skapet",
+    "komfyren"
+   ],
+   "answer": "kjøleskapet"
+  },
+  {
+   "id": "A1-M10-L02-E02",
+   "type": "choose_word",
+   "sentence": "Bøkene står i ___.",
+   "sentenceTranslation": "Die Bücher stehen im Regal.",
+   "options": [
+    "hylla",
+    "senga",
+    "vasken"
+   ],
+   "answer": "hylla"
+  },
+  {
+   "id": "A1-M10-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ en ny vaskemaskin.",
+   "sentenceTranslation": "Wir brauchen eine neue Waschmaschine.",
+   "options": [
+    "trenger",
+    "mangler",
+    "har"
+   ],
+   "answer": "trenger",
+   "rule": "A1-trenger"
+  },
+  {
+   "id": "A1-M10-L02-E04",
+   "type": "translate_to_no",
+   "question": "Wir brauchen ein neues Sofa.",
+   "accepted": [
+    "Vi trenger en ny sofa."
+   ],
+   "rule": "A1-trenger"
+  },
+  {
+   "id": "A1-M10-L02-E05",
+   "type": "translate_to_no",
+   "question": "Wie viel kostet die Lampe?",
+   "accepted": [
+    "Hvor mye koster lampa?",
+    "Hvor mye koster lampen?",
+    "Hva koster lampa?"
+   ],
+   "rule": "A1-trenger"
+  },
+  {
+   "id": "A1-M10-L02-E06",
+   "type": "translate_to_no",
+   "question": "Mir fehlt ein Stuhl.",
+   "accepted": [
+    "Jeg mangler en stol."
+   ],
+   "rule": "A1-trenger"
+  },
+  {
+   "id": "A1-M10-L02-E07",
+   "type": "translate_to_no",
+   "question": "Habt ihr Regale?",
+   "accepted": [
+    "Har dere hyller?"
+   ],
+   "rule": "A1-trenger"
+  },
+  {
+   "id": "A1-M10-L02-E08",
+   "type": "fix_error",
+   "question": "Vi trenger et ny skap.",
+   "accepted": [
+    "Vi trenger et nytt skap."
+   ],
+   "errorKind": "form",
+   "explanation": "et-Wort: nytt."
+  },
+  {
+   "id": "A1-M10-L02-E09",
+   "type": "build_sentence",
+   "question": "Die Tassen stehen im Schrank.",
+   "tokens": [
+    "Koppene",
+    "står",
+    "i",
+    "skapet."
+   ],
+   "distractors": [
+    "på",
+    "ligger"
+   ]
+  },
+  {
+   "id": "A1-M10-L02-E10",
+   "type": "listen_choice",
+   "prompt": "Was braucht Jan?",
+   "audio": "Ja, vi trenger en sofa og ei lampe.",
+   "options": [
+    "Ein Sofa und eine Lampe",
+    "Ein Bett und einen Tisch",
+    "Vorhänge"
+   ],
+   "answer": "Ein Sofa und eine Lampe"
+  },
+  {
+   "id": "A1-M10-L02-E11",
+   "type": "listen_choice",
+   "prompt": "Wie viel kostet das Sofa?",
+   "audio": "Seks tusen kroner.",
+   "options": [
+    "6000 Kronen",
+    "600 Kronen",
+    "16 000 Kronen"
+   ],
+   "answer": "6000 Kronen"
+  },
+  {
+   "id": "A1-M10-L02-E12",
+   "type": "dictation",
+   "audio": "Vi trenger en ny sofa til stua.",
+   "explanation": "Wir brauchen ein neues Sofa fürs Wohnzimmer."
+  },
+  {
+   "id": "A1-M10-L02-E13",
+   "type": "write_message",
+   "task": "Du ziehst in eine leere Wohnung. Schreibe einer Freundin, was du schon hast und was du noch brauchst.",
+   "useWords": [
+    "Jeg har …",
+    "Jeg trenger …",
+    "Jeg mangler …",
+    "sofa",
+    "seng",
+    "lampe",
+    "hylle",
+    "kjøleskap"
+   ],
+   "sample": "Hei Kari! Nå bor jeg i den nye leiligheten. Jeg har en seng og et bord, men jeg trenger en sofa og noen stoler. Jeg mangler også en lampe til stua. Har du lyst til å bli med på IKEA på lørdag?",
+   "criteria": [
+    "«trenge» für brauchen.",
+    "Artikel und Adjektive passen.",
+    "Mindestens 3 Möbel genannt."
+   ],
+   "minWords": 20
+  },
+  {
+   "id": "A1-M10-L02-E14",
+   "type": "speak_record",
+   "text": "Vi trenger en sofa og ei lampe.",
+   "translation": "Wir brauchen ein Sofa und eine Lampe."
+  }
+ ]
+}

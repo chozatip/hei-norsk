@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 1707 Texte der 33 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 2695 Texte der 49 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -33,7 +33,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 
 | Niveau | Module gesamt | Module mit Lektionen | Lektionen |
 |---|---|---|---|
-| A1 | 15 | 6 | 33 |
+| A1 | 15 | 10 | 49 |
 | A2 | 24 | 0 | 0 |
 | B1 | 30 | 0 | 0 |
 | B2 | 34 | 0 | 0 |
@@ -44,7 +44,11 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - A1 M04 Satzbau: 5 (Satzglieder: Wer, was, wo, wann?, Die V2-Regel, Verneinung mit «ikke», Ja/Nein-Fragen, Fragewörter)
 - A1 M05 Substantive: 5 (Das Geschlecht: en, ei, et, Bestimmte Form im Singular, Mehrzahl: biler, hus, epler, Bestimmter Plural: bilene, husene, Unregelmäßige Substantive)
 - A1 M06 Zahlen und Zeit: 6 (Zahlen von 0 bis 20, Große Zahlen und das Alter, Die Uhrzeit, Wochentage und Tageszeiten, Ordnungszahlen und Datum, Monate und Jahreszeiten)
-- Einzigartige Wörter: 346 · von Hand geschriebene Übungen: 570 (24 Typen) · Audioaufnahmen: 1707
+- A1 M07 Familie und Menschen: 4 (Die Familie, Menschen beschreiben, Possessivpronomen: min, din, hans …, Objektformen: meg, deg, ham …)
+- A1 M08 Alltag: 4 (Mein Tagesablauf, Reflexive Verben: seg, Wie oft? Häufigkeitsadverbien, Zeitangaben: i, på, om, før, etter)
+- A1 M09 Adjektive: 4 (Adjektive: stor, stort, store, Farben, Größe, Form und Material, Adjektive im Satz: Gefühle und Meinungen)
+- A1 M10 Wohnung und Umgebung: 4 (Die Wohnung und ihre Zimmer, Möbel und Haushaltsgegenstände, Wo ist das? Präpositionen des Ortes, Det er … / Det står … : Was gibt es wo?)
+- Einzigartige Wörter: 511 · von Hand geschriebene Übungen: 825 (25 Typen) · Audioaufnahmen: 2695
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

@@ -1,0 +1,495 @@
+{
+ "id": "A1-M10-L04",
+ "level": "A1",
+ "module": 10,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Det er … / Det står … : Was gibt es wo?",
+ "objectives": [
+  "«Det er» und «Det finnes» für «es gibt» benutzen",
+  "står, ligger, henger, sitter richtig wählen"
+ ],
+ "prerequisites": [
+  "A1-M10-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-det-er",
+   "title": "«es gibt» = det er / det finnes",
+   "explanation": [
+    "«es gibt» heißt meist «det er»: Det er to soverom i leiligheten. (Es gibt zwei Schlafzimmer in der Wohnung.)",
+    "Allgemeiner oder formeller: det finnes. Det finnes mange fjorder i Norge.",
+    "In Fragen: Er det en butikk her? (Gibt es hier einen Laden?) Finnes det …?",
+    "Mit Ortsangabe vorn: V2 – I stua er det en peis. (Im Wohnzimmer gibt es einen Kamin.)"
+   ],
+   "examples": [
+    {
+     "no": "Det er en park ved siden av huset.",
+     "de": "Neben dem Haus gibt es einen Park."
+    },
+    {
+     "no": "Er det en buss til sentrum?",
+     "de": "Gibt es einen Bus ins Zentrum?"
+    },
+    {
+     "no": "I Norge finnes det mange fjorder.",
+     "de": "In Norwegen gibt es viele Fjorde."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det gir en park.",
+     "right": "Det er en park.",
+     "why": "«es gibt» ist nicht «det gir»."
+    },
+    {
+     "wrong": "I stua det er en peis.",
+     "right": "I stua er det en peis.",
+     "why": "V2: Ortsangabe – Verb – det."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-staa-ligge",
+   "title": "står, ligger, henger, sitter",
+   "explanation": [
+    "Wie im Deutschen beschreibt man die Lage genau: står (steht), ligger (liegt), henger (hängt), sitter (sitzt).",
+    "Auch mit «det»: Det står en bil foran huset. Det ligger en avis på bordet. (Da liegt eine Zeitung auf dem Tisch.)",
+    "Städte und Gebäude «liegen»: Oslo ligger i Øst-Norge. Huset ligger ved sjøen."
+   ],
+   "examples": [
+    {
+     "no": "Det henger et bilde over sofaen.",
+     "de": "Über dem Sofa hängt ein Bild."
+    },
+    {
+     "no": "Bergen ligger på Vestlandet.",
+     "de": "Bergen liegt in Westnorwegen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Boka står på bordet (flach liegend).",
+     "right": "Boka ligger på bordet.",
+     "why": "Flach liegende Dinge: ligger."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "finnes",
+   "translation": "es gibt, existieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finnes",
+    "preteritum": "fantes",
+    "perfektum": "har funnes"
+   },
+   "example": "Det finnes mange fjorder i Norge.",
+   "exampleTranslation": "In Norwegen gibt es viele Fjorde."
+  },
+  {
+   "word": "stå",
+   "translation": "stehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "står",
+    "preteritum": "sto",
+    "perfektum": "har stått"
+   },
+   "example": "Bilen står i garasjen.",
+   "exampleTranslation": "Das Auto steht in der Garage."
+  },
+  {
+   "word": "ligge",
+   "translation": "liegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ligger",
+    "preteritum": "lå",
+    "perfektum": "har ligget"
+   },
+   "example": "Avisen ligger på bordet.",
+   "exampleTranslation": "Die Zeitung liegt auf dem Tisch."
+  },
+  {
+   "word": "henge",
+   "translation": "hängen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henger",
+    "preteritum": "hang",
+    "perfektum": "har hengt"
+   },
+   "example": "Jakka henger i gangen.",
+   "exampleTranslation": "Die Jacke hängt im Flur."
+  },
+  {
+   "word": "sitte",
+   "translation": "sitzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sitter",
+    "preteritum": "satt",
+    "perfektum": "har sittet"
+   },
+   "example": "Vi sitter på sofaen.",
+   "exampleTranslation": "Wir sitzen auf dem Sofa."
+  },
+  {
+   "word": "park",
+   "gender": "en",
+   "translation": "Park",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "parken",
+    "indefPl": "parker",
+    "defPl": "parkene"
+   },
+   "example": "Det er en park i nærheten.",
+   "exampleTranslation": "In der Nähe gibt es einen Park."
+  },
+  {
+   "word": "avis",
+   "gender": "ei",
+   "translation": "Zeitung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avisa",
+    "indefPl": "aviser",
+    "defPl": "avisene",
+    "defSgAlt": "avisen"
+   },
+   "example": "Avisa ligger på bordet.",
+   "exampleTranslation": "Die Zeitung liegt auf dem Tisch."
+  },
+  {
+   "word": "peis",
+   "gender": "en",
+   "translation": "Kamin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "peisen",
+    "indefPl": "peiser",
+    "defPl": "peisene"
+   },
+   "example": "I stua er det en peis.",
+   "exampleTranslation": "Im Wohnzimmer gibt es einen Kamin."
+  },
+  {
+   "word": "garasje",
+   "gender": "en",
+   "translation": "Garage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "garasjen",
+    "indefPl": "garasjer",
+    "defPl": "garasjene"
+   },
+   "example": "Bilen står i garasjen.",
+   "exampleTranslation": "Das Auto steht in der Garage."
+  },
+  {
+   "word": "fjord",
+   "gender": "en",
+   "translation": "Fjord",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjorden",
+    "indefPl": "fjorder",
+    "defPl": "fjordene"
+   },
+   "example": "Huset ligger ved fjorden.",
+   "exampleTranslation": "Das Haus liegt am Fjord."
+  },
+  {
+   "word": "butikk",
+   "gender": "en",
+   "translation": "Laden, Geschäft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "butikken",
+    "indefPl": "butikker",
+    "defPl": "butikkene"
+   },
+   "example": "Er det en butikk her?",
+   "exampleTranslation": "Gibt es hier einen Laden?"
+  },
+  {
+   "word": "i nærheten",
+   "translation": "in der Nähe",
+   "partOfSpeech": "adverb",
+   "example": "Er det en butikk i nærheten?",
+   "exampleTranslation": "Gibt es einen Laden in der Nähe?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er en butikk i nærheten.",
+   "de": "In der Nähe gibt es einen Laden."
+  },
+  {
+   "no": "I stua er det en peis.",
+   "de": "Im Wohnzimmer gibt es einen Kamin."
+  },
+  {
+   "no": "Det ligger en avis på bordet.",
+   "de": "Auf dem Tisch liegt eine Zeitung."
+  },
+  {
+   "no": "Huset ligger ved fjorden.",
+   "de": "Das Haus liegt am Fjord."
+  },
+  {
+   "no": "Finnes det en buss til flyplassen?",
+   "de": "Gibt es einen Bus zum Flughafen?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Nytt nabolag",
+   "situation": "Ein neuer Nachbar fragt nach der Umgebung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ahmed",
+    "B": "Nabo"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg er ny her. Er det en butikk i nærheten?",
+     "translation": "Hallo, ich bin neu hier. Gibt es einen Laden in der Nähe?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det ligger en butikk bak skolen.",
+     "translation": "Ja, hinter der Schule liegt ein Laden."
+    },
+    {
+     "speaker": "A",
+     "text": "Flott. Finnes det en park her også?",
+     "translation": "Toll. Gibt es hier auch einen Park?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, ved fjorden er det en fin park med lekeplass.",
+     "translation": "Ja, am Fjord gibt es einen schönen Park mit Spielplatz."
+    },
+    {
+     "speaker": "A",
+     "text": "Og bussen til sentrum?",
+     "translation": "Und der Bus ins Zentrum?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den står foran kirka hver tiende minutt.",
+     "translation": "Der hält alle zehn Minuten vor der Kirche."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M10-L04-E01",
+   "type": "choose_word",
+   "sentence": "Det ___ en park ved siden av huset.",
+   "sentenceTranslation": "Neben dem Haus gibt es einen Park.",
+   "options": [
+    "er",
+    "gir",
+    "har"
+   ],
+   "answer": "er",
+   "rule": "A1-det-er"
+  },
+  {
+   "id": "A1-M10-L04-E02",
+   "type": "choose_word",
+   "sentence": "I stua ___ en peis.",
+   "sentenceTranslation": "Im Wohnzimmer gibt es einen Kamin.",
+   "options": [
+    "er det",
+    "det er",
+    "det gir"
+   ],
+   "answer": "er det",
+   "rule": "A1-det-er"
+  },
+  {
+   "id": "A1-M10-L04-E03",
+   "type": "choose_word",
+   "sentence": "Avisa ___ på bordet.",
+   "sentenceTranslation": "Die Zeitung liegt auf dem Tisch.",
+   "options": [
+    "ligger",
+    "står",
+    "henger"
+   ],
+   "answer": "ligger",
+   "rule": "A1-staa-ligge"
+  },
+  {
+   "id": "A1-M10-L04-E04",
+   "type": "choose_word",
+   "sentence": "Bildet ___ på veggen.",
+   "sentenceTranslation": "Das Bild hängt an der Wand.",
+   "options": [
+    "henger",
+    "ligger",
+    "sitter"
+   ],
+   "answer": "henger",
+   "rule": "A1-staa-ligge"
+  },
+  {
+   "id": "A1-M10-L04-E05",
+   "type": "choose_word",
+   "sentence": "Lampa ___ ved sofaen.",
+   "sentenceTranslation": "Die Lampe steht beim Sofa.",
+   "options": [
+    "står",
+    "ligger",
+    "henger"
+   ],
+   "answer": "står",
+   "rule": "A1-staa-ligge"
+  },
+  {
+   "id": "A1-M10-L04-E06",
+   "type": "translate_to_no",
+   "question": "Gibt es hier einen Laden?",
+   "accepted": [
+    "Er det en butikk her?",
+    "Finnes det en butikk her?"
+   ],
+   "rule": "A1-det-er",
+   "hints": [
+    {
+     "match": "gir det",
+     "kind": "word",
+     "explanation": "«es gibt» = det er / det finnes."
+    }
+   ]
+  },
+  {
+   "id": "A1-M10-L04-E07",
+   "type": "translate_to_no",
+   "question": "In Norwegen gibt es viele Fjorde.",
+   "accepted": [
+    "I Norge er det mange fjorder.",
+    "I Norge finnes det mange fjorder.",
+    "Det er mange fjorder i Norge.",
+    "Det finnes mange fjorder i Norge."
+   ],
+   "rule": "A1-det-er",
+   "hints": [
+    {
+     "match": "i norge det",
+     "kind": "order",
+     "explanation": "V2: I Norge er det …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M10-L04-E08",
+   "type": "translate_to_no",
+   "question": "Das Haus liegt am Fjord.",
+   "accepted": [
+    "Huset ligger ved fjorden."
+   ],
+   "rule": "A1-staa-ligge"
+  },
+  {
+   "id": "A1-M10-L04-E09",
+   "type": "fix_error",
+   "question": "På kjøkkenet det er et stort bord.",
+   "accepted": [
+    "På kjøkkenet er det et stort bord."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Ortsangabe – Verb – det.",
+   "rule": "A1-det-er"
+  },
+  {
+   "id": "A1-M10-L04-E10",
+   "type": "fix_error",
+   "question": "Det gir mange turister i Bergen.",
+   "accepted": [
+    "Det er mange turister i Bergen.",
+    "Det finnes mange turister i Bergen."
+   ],
+   "errorKind": "word",
+   "explanation": "«es gibt» = det er.",
+   "rule": "A1-det-er"
+  },
+  {
+   "id": "A1-M10-L04-E11",
+   "type": "listen_choice",
+   "prompt": "Wo ist der Laden?",
+   "audio": "Ja, det ligger en butikk bak skolen.",
+   "options": [
+    "Hinter der Schule",
+    "Vor der Kirche",
+    "Am Fjord"
+   ],
+   "answer": "Hinter der Schule"
+  },
+  {
+   "id": "A1-M10-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Wie oft fährt der Bus?",
+   "audio": "Den står foran kirka hver tiende minutt.",
+   "options": [
+    "Alle zehn Minuten",
+    "Jede Stunde",
+    "Zweimal am Tag"
+   ],
+   "answer": "Alle zehn Minuten"
+  },
+  {
+   "id": "A1-M10-L04-E13",
+   "type": "dictation",
+   "audio": "Det er en butikk i nærheten.",
+   "explanation": "In der Nähe gibt es einen Laden."
+  },
+  {
+   "id": "A1-M10-L04-E14",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Umgebung: Was gibt es in der Nähe deiner Wohnung? (5 Sätze mit «det er» und Ortsangaben)",
+   "useWords": [
+    "Det er …",
+    "I nærheten er det …",
+    "ligger",
+    "står",
+    "en park",
+    "en butikk",
+    "en skole",
+    "en bussholdeplass"
+   ],
+   "sample": [
+    "Jeg bor i en rolig gate.",
+    "I nærheten er det en stor park.",
+    "Det ligger en butikk ved siden av huset.",
+    "Bak huset er det en skole.",
+    "Bussen står foran butikken."
+   ],
+   "criteria": [
+    "«es gibt» = det er.",
+    "V2 nach Ortsangabe am Satzanfang.",
+    "ligger/står passend."
+   ]
+  },
+  {
+   "id": "A1-M10-L04-E15",
+   "type": "speak_record",
+   "text": "Er det en butikk i nærheten?",
+   "translation": "Gibt es einen Laden in der Nähe?"
+  }
+ ]
+}

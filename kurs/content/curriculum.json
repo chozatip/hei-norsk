@@ -189,25 +189,93 @@
      "id": "A1-M07",
      "number": 7,
      "title": "Familie und Menschen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M07-L01",
+       "title": "Die Familie"
+      },
+      {
+       "id": "A1-M07-L02",
+       "title": "Menschen beschreiben"
+      },
+      {
+       "id": "A1-M07-L03",
+       "title": "Possessivpronomen: min, din, hans …"
+      },
+      {
+       "id": "A1-M07-L04",
+       "title": "Objektformen: meg, deg, ham …"
+      }
+     ]
     },
     {
      "id": "A1-M08",
      "number": 8,
      "title": "Alltag",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M08-L01",
+       "title": "Mein Tagesablauf"
+      },
+      {
+       "id": "A1-M08-L02",
+       "title": "Reflexive Verben: seg"
+      },
+      {
+       "id": "A1-M08-L03",
+       "title": "Wie oft? Häufigkeitsadverbien"
+      },
+      {
+       "id": "A1-M08-L04",
+       "title": "Zeitangaben: i, på, om, før, etter"
+      }
+     ]
     },
     {
      "id": "A1-M09",
      "number": 9,
      "title": "Adjektive",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M09-L01",
+       "title": "Adjektive: stor, stort, store"
+      },
+      {
+       "id": "A1-M09-L02",
+       "title": "Farben"
+      },
+      {
+       "id": "A1-M09-L03",
+       "title": "Größe, Form und Material"
+      },
+      {
+       "id": "A1-M09-L04",
+       "title": "Adjektive im Satz: Gefühle und Meinungen"
+      }
+     ]
     },
     {
      "id": "A1-M10",
      "number": 10,
      "title": "Wohnung und Umgebung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M10-L01",
+       "title": "Die Wohnung und ihre Zimmer"
+      },
+      {
+       "id": "A1-M10-L02",
+       "title": "Möbel und Haushaltsgegenstände"
+      },
+      {
+       "id": "A1-M10-L03",
+       "title": "Wo ist das? Präpositionen des Ortes"
+      },
+      {
+       "id": "A1-M10-L04",
+       "title": "Det er … / Det står … : Was gibt es wo?"
+      }
+     ]
     },
     {
      "id": "A1-M11",

@@ -1,0 +1,472 @@
+{
+ "id": "A1-M07-L02",
+ "level": "A1",
+ "module": 7,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Menschen beschreiben",
+ "objectives": [
+  "Aussehen beschreiben",
+  "Charakter beschreiben",
+  "«ser … ut» benutzen"
+ ],
+ "prerequisites": [
+  "A1-M07-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-beskrive",
+   "title": "Wie sieht jemand aus?",
+   "explanation": [
+    "Frage: Hvordan ser han ut? (Wie sieht er aus?) – Antwort: Han er høy og har mørkt hår.",
+    "«å se ut» ist ein Verb mit Partikel: Hun ser glad ut. (Sie sieht froh aus.) «ut» steht am Satzende.",
+    "Haare und Augen: Hun har lyst hår og blå øyne. Bart = bart, Brille = briller.",
+    "Charakter: Han er snill og morsom. (Er ist nett und lustig.)"
+   ],
+   "examples": [
+    {
+     "no": "Hvordan ser søstera di ut?",
+     "de": "Wie sieht deine Schwester aus?"
+    },
+    {
+     "no": "Hun er lav og har langt, mørkt hår.",
+     "de": "Sie ist klein und hat lange, dunkle Haare."
+    },
+    {
+     "no": "Han ser trøtt ut.",
+     "de": "Er sieht müde aus."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han ser ut trøtt.",
+     "right": "Han ser trøtt ut.",
+     "why": "«ut» steht am Ende."
+    },
+    {
+     "wrong": "Hun har mørk hår.",
+     "right": "Hun har mørkt hår.",
+     "why": "«hår» ist ein et-Wort: mørkt hår."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hår",
+   "gender": "et",
+   "translation": "Haar, Haare",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hun har langt hår.",
+   "exampleTranslation": "Sie hat lange Haare.",
+   "note": "Unzählbar: håret."
+  },
+  {
+   "word": "høy",
+   "translation": "groß (Körpergröße), hoch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "høyt",
+    "plural": "høye"
+   },
+   "example": "Han er høy.",
+   "exampleTranslation": "Er ist groß."
+  },
+  {
+   "word": "lav",
+   "translation": "klein (Körpergröße), niedrig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lavt",
+    "plural": "lave"
+   },
+   "example": "Hun er ganske lav.",
+   "exampleTranslation": "Sie ist ziemlich klein."
+  },
+  {
+   "word": "lang",
+   "translation": "lang",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "langt",
+    "plural": "lange"
+   },
+   "example": "Hun har langt hår.",
+   "exampleTranslation": "Sie hat lange Haare."
+  },
+  {
+   "word": "kort",
+   "translation": "kurz",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kort",
+    "plural": "korte"
+   },
+   "example": "Han har kort hår.",
+   "exampleTranslation": "Er hat kurze Haare."
+  },
+  {
+   "word": "blond",
+   "translation": "blond",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "blondt",
+    "plural": "blonde"
+   },
+   "example": "Barna er blonde.",
+   "exampleTranslation": "Die Kinder sind blond."
+  },
+  {
+   "word": "blå",
+   "translation": "blau",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "blått",
+    "plural": "blå"
+   },
+   "example": "Hun har blå øyne.",
+   "exampleTranslation": "Sie hat blaue Augen."
+  },
+  {
+   "word": "brun",
+   "translation": "braun",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "brunt",
+    "plural": "brune"
+   },
+   "example": "Han har brune øyne.",
+   "exampleTranslation": "Er hat braune Augen."
+  },
+  {
+   "word": "pen",
+   "translation": "hübsch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "pent",
+    "plural": "pene"
+   },
+   "example": "Du ser pen ut i dag.",
+   "exampleTranslation": "Du siehst heute hübsch aus."
+  },
+  {
+   "word": "snill",
+   "translation": "lieb, nett",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "snilt",
+    "plural": "snille"
+   },
+   "example": "Bestemor er veldig snill.",
+   "exampleTranslation": "Oma ist sehr lieb."
+  },
+  {
+   "word": "morsom",
+   "translation": "lustig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "morsomt",
+    "plural": "morsomme"
+   },
+   "example": "Onkelen min er morsom.",
+   "exampleTranslation": "Mein Onkel ist lustig."
+  },
+  {
+   "word": "sjenert",
+   "translation": "schüchtern",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sjenert",
+    "plural": "sjenerte"
+   },
+   "example": "Gutten er litt sjenert.",
+   "exampleTranslation": "Der Junge ist etwas schüchtern."
+  },
+  {
+   "word": "ung",
+   "translation": "jung",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ungt",
+    "plural": "unge"
+   },
+   "example": "Hun er ung.",
+   "exampleTranslation": "Sie ist jung."
+  },
+  {
+   "word": "briller",
+   "gender": "en",
+   "translation": "Brille",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Han bruker briller.",
+   "exampleTranslation": "Er trägt eine Brille.",
+   "note": "Nur Plural: briller, brillene."
+  },
+  {
+   "word": "se ut",
+   "translation": "aussehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser ut",
+    "preteritum": "så ut",
+    "perfektum": "har sett ut"
+   },
+   "example": "Hvordan ser han ut?",
+   "exampleTranslation": "Wie sieht er aus?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvordan ser han ut?",
+   "de": "Wie sieht er aus?"
+  },
+  {
+   "no": "Han er høy og har kort, mørkt hår.",
+   "de": "Er ist groß und hat kurze, dunkle Haare."
+  },
+  {
+   "no": "Hun har blå øyne og bruker briller.",
+   "de": "Sie hat blaue Augen und trägt eine Brille."
+  },
+  {
+   "no": "Bestefar er snill og morsom.",
+   "de": "Opa ist lieb und lustig."
+  },
+  {
+   "no": "Du ser trøtt ut!",
+   "de": "Du siehst müde aus!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvem er det?",
+   "situation": "Auf einer Party: Wer ist Tor?",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siri",
+    "B": "Anna"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kjenner du Tor?",
+     "translation": "Kennst du Tor?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei. Hvordan ser han ut?",
+     "translation": "Nein. Wie sieht er aus?"
+    },
+    {
+     "speaker": "A",
+     "text": "Han er høy og har kort, blondt hår og skjegg.",
+     "translation": "Er ist groß und hat kurze, blonde Haare und einen Bart."
+    },
+    {
+     "speaker": "B",
+     "text": "Og briller?",
+     "translation": "Und eine Brille?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja! Der er han, ved vinduet. Han er veldig hyggelig.",
+     "translation": "Ja! Da ist er, am Fenster. Er ist sehr nett."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M07-L02-E01",
+   "type": "choose_word",
+   "sentence": "Hun har ___ hår.",
+   "sentenceTranslation": "Sie hat lange Haare.",
+   "options": [
+    "langt",
+    "lang",
+    "lange"
+   ],
+   "answer": "langt",
+   "rule": "A1-beskrive",
+   "explanation": "«hår» ist ein et-Wort: langt hår."
+  },
+  {
+   "id": "A1-M07-L02-E02",
+   "type": "choose_word",
+   "sentence": "Han har ___ øyne.",
+   "sentenceTranslation": "Er hat braune Augen.",
+   "options": [
+    "brune",
+    "brun",
+    "brunt"
+   ],
+   "answer": "brune",
+   "rule": "A1-beskrive",
+   "explanation": "Plural: brune."
+  },
+  {
+   "id": "A1-M07-L02-E03",
+   "type": "choose_word",
+   "sentence": "Du ser glad ___!",
+   "sentenceTranslation": "Du siehst froh aus!",
+   "options": [
+    "ut",
+    "på",
+    "inn"
+   ],
+   "answer": "ut",
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M07-L02-E04",
+   "type": "choose_word",
+   "sentence": "Han er ikke lav, han er ___.",
+   "sentenceTranslation": "Er ist nicht klein, er ist groß.",
+   "options": [
+    "høy",
+    "stor",
+    "lang"
+   ],
+   "answer": "høy",
+   "rule": "A1-beskrive",
+   "explanation": "Körpergröße: høy / lav."
+  },
+  {
+   "id": "A1-M07-L02-E05",
+   "type": "translate_to_no",
+   "question": "Wie sieht deine Schwester aus?",
+   "accepted": [
+    "Hvordan ser søstera di ut?",
+    "Hvordan ser søsteren din ut?"
+   ],
+   "rule": "A1-beskrive",
+   "hints": [
+    {
+     "match": "ser ut søster",
+     "kind": "order",
+     "explanation": "«ut» steht am Ende."
+    }
+   ]
+  },
+  {
+   "id": "A1-M07-L02-E06",
+   "type": "translate_to_no",
+   "question": "Er hat kurze, dunkle Haare.",
+   "accepted": [
+    "Han har kort, mørkt hår."
+   ],
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M07-L02-E07",
+   "type": "translate_to_no",
+   "question": "Sie ist nett und lustig.",
+   "accepted": [
+    "Hun er snill og morsom.",
+    "Hun er hyggelig og morsom."
+   ],
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M07-L02-E08",
+   "type": "fix_error",
+   "question": "Hun ser ut trøtt.",
+   "accepted": [
+    "Hun ser trøtt ut."
+   ],
+   "errorKind": "order",
+   "explanation": "«ut» steht am Ende.",
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M07-L02-E09",
+   "type": "fix_error",
+   "question": "Han har lang hår.",
+   "accepted": [
+    "Han har langt hår."
+   ],
+   "errorKind": "form",
+   "explanation": "«hår» ist ein et-Wort: langt hår.",
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M07-L02-E10",
+   "type": "build_sentence",
+   "question": "Er trägt eine Brille.",
+   "tokens": [
+    "Han",
+    "bruker",
+    "briller."
+   ],
+   "distractors": [
+    "har",
+    "brille"
+   ]
+  },
+  {
+   "id": "A1-M07-L02-E11",
+   "type": "listen_choice",
+   "prompt": "Wie sieht Tor aus?",
+   "audio": "Han er høy og har kort, blondt hår og skjegg.",
+   "options": [
+    "Groß, kurze blonde Haare, Bart",
+    "Klein, lange Haare",
+    "Groß, dunkle Haare, keine Brille"
+   ],
+   "answer": "Groß, kurze blonde Haare, Bart"
+  },
+  {
+   "id": "A1-M07-L02-E12",
+   "type": "dictation",
+   "audio": "Hun har blå øyne.",
+   "explanation": "Sie hat blaue Augen."
+  },
+  {
+   "id": "A1-M07-L02-E13",
+   "type": "dictation",
+   "audio": "Du ser trøtt ut.",
+   "explanation": "Du siehst müde aus."
+  },
+  {
+   "id": "A1-M07-L02-E14",
+   "type": "describe_situation",
+   "task": "Beschreibe eine Person, die du gut kennst: Aussehen und Charakter (4–5 Sätze).",
+   "useWords": [
+    "Han/Hun er …",
+    "høy",
+    "lav",
+    "har … hår",
+    "… øyne",
+    "bruker briller",
+    "snill",
+    "morsom",
+    "ser … ut"
+   ],
+   "sample": [
+    "Bestevennen min heter Jan.",
+    "Han er høy og har kort, brunt hår.",
+    "Han har blå øyne og bruker briller.",
+    "Han er snill og veldig morsom."
+   ],
+   "criteria": [
+    "Adjektiv nach et-Wort mit -t (langt hår).",
+    "Plural mit -e (blå øyne, brune øyne).",
+    "Aussehen + Charakter beschrieben."
+   ]
+  },
+  {
+   "id": "A1-M07-L02-E15",
+   "type": "speak_record",
+   "text": "Han er høy og har kort, blondt hår.",
+   "translation": "Er ist groß und hat kurze, blonde Haare."
+  }
+ ]
+}
