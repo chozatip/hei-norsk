@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hei Norsk</title>
+<meta name="claude:search" content="Schlichte Lern-App für Norwegisch (Bokmål) mit deutscher Oberfläche, im strengen Terminal-Stil mit Monospace-Schrift. Vierzig Lektionen von A1 bis B1 mit Wortlisten, norwegischen Tonaufnahmen, Dialogen und schriftlichen Übungen: Übersetzen, Diktat und Lückentexte zum Eintippen, dazu Karteikarten zum Wiederholen.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Hei Norsk">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar"><div class="brand">HEI NORSK<span class="mute hide-s"> / norwegisch, bokmål</span></div>
+    <div class="right"><button id="theme" aria-label="Farbschema wechseln">[auto]</button>
+    <svg class="flag" viewBox="0 0 22 16" role="img" aria-label="Flagge Norwegens"><rect width="22" height="16" fill="#ba0c2f"/><path d="M0 8h22M8 0v16" stroke="#fff" stroke-width="4"/><path d="M0 8h22M8 0v16" stroke="#00205b" stroke-width="2"/></svg></div></div>
+  <nav id="nav">
+    <button data-v="list">[lektionen]</button>
+    <button data-v="review">[karten<span id="due"></span>]</button>
+    <button data-v="sounds">[laute]</button>
+    <button data-v="settings">[optionen]</button>
+  </nav>
+</header>
+<main id="view"><p>laden ...</p></main>
+<script src="content.js"></script>
+<script src="content2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

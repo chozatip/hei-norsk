@@ -1,0 +1,73 @@
+:root{--bg:#ffffff;--ink:#111111;--mute:#6b6b6b;--line:#111111;--soft:#f2f2f2;--ok:#0a6b2f;--err:#b00020;--okbg:#eef7f1;--errbg:#fbeef0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c0c0c;--ink:#e6e6e6;--mute:#8f8f8f;--line:#e6e6e6;--soft:#1a1a1a;--ok:#6fd08c;--err:#ff7a7a;--okbg:#0f1f15;--errbg:#241012;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c0c0c;--ink:#e6e6e6;--mute:#8f8f8f;--line:#e6e6e6;--soft:#1a1a1a;--ok:#6fd08c;--err:#ff7a7a;--okbg:#0f1f15;--errbg:#241012;color-scheme:dark}
+html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Mono",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+#top{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 4px;position:sticky;top:0;background:var(--bg);z-index:3}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:600;letter-spacing:.5px}
+.right{display:flex;align-items:center;gap:12px}
+#theme{min-height:40px;color:var(--mute)}
+.flag{width:33px;height:24px;display:block;outline:1px solid var(--line);outline-offset:1px;flex:none}
+#nav{display:flex;flex-wrap:wrap;gap:0 10px;font-size:15px}
+#nav button{min-height:40px;color:var(--mute)}
+#nav button.on{color:var(--ink);font-weight:600}
+main{max-width:760px;margin:0 auto;padding:16px 16px calc(80px + env(safe-area-inset-bottom))}
+
+h1,h2{font-size:16px;font-weight:600;margin:28px 0 8px;text-transform:uppercase}
+h1{margin-top:4px}
+h2::before{content:"-- "}h2::after{content:" --"}
+p{margin:6px 0}
+.mute{color:var(--mute);font-weight:400}
+.ok{color:var(--ok)}.err{color:var(--err)}
+pre{margin:0;font:inherit;white-space:pre-wrap}
+
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:6px 8px 6px 0;vertical-align:top;border-bottom:1px dotted var(--mute)}
+th{font-weight:600;border-bottom:1px solid var(--line)}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--soft)}
+.hint{color:var(--mute);font-size:14px}
+@media(max-width:560px){.hide-s{display:none}}
+
+.b{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);white-space:nowrap}
+.b:hover{background:var(--soft)}
+.b.main{background:var(--ink);color:var(--bg)}
+.b.main:hover{opacity:.85}
+.p{color:var(--ink);min-width:40px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.p::before{content:"[>]"}
+.p.slow::before{content:"[>>]"}
+.p:hover{background:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+
+.box{border:1px solid var(--line);padding:12px 14px;margin:12px 0}
+.box.dash{border-style:dashed}
+.tag{font-weight:600}
+
+.dlg td:first-child{width:2.2em;font-weight:600}
+.dlg .de{color:var(--mute);font-size:14px}
+.dlg.hide-de .de{display:none}
+
+.ex .prompt{font-size:20px;line-height:1.35;margin:10px 0 14px}
+.lbl{color:var(--mute);font-size:14px}
+.inrow{display:flex;align-items:center;border:1px solid var(--line);margin:8px 0}
+.inrow span{padding:0 0 0 10px;font-weight:600}
+.inrow input{flex:1;border:0;background:transparent;padding:12px 10px;font-size:18px;outline:none}
+.inrow:focus-within{outline:2px solid var(--ink);outline-offset:1px}
+.chars .b{min-width:44px;justify-content:center;padding:0}
+.fb{margin:12px 0;padding:10px 12px;border-left:3px solid;color:var(--ink)}
+.fb.ok{border-color:var(--ok)}.fb.err{border-color:var(--err)}
+.fb.ok .tag{color:var(--ok)}.fb.err .tag{color:var(--err)}
+a.b{text-decoration:none;color:inherit}
+.fb.ok{background:var(--okbg)}
+.fb.err{background:var(--errbg)}
+.fb .ans{color:var(--ink)}
+.prog{color:var(--mute);font-size:14px}
+.gap{border-bottom:2px solid var(--ink);padding:0 .3em}
+.snd td:first-child{font-weight:600;white-space:nowrap}
+.exw span{margin-right:12px;display:inline-flex;align-items:center}
