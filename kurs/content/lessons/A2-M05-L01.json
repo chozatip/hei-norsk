@@ -1,0 +1,487 @@
+{
+ "id": "A2-M05-L01",
+ "level": "A2",
+ "module": 5,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Skal oder kommer til å?",
+ "objectives": [
+  "Pläne mit skal + Infinitiv ausdrücken",
+  "Vorhersagen mit kommer til å + Infinitiv machen",
+  "Den Unterschied zwischen Absicht und Vermutung erkennen"
+ ],
+ "prerequisites": [
+  "A2-M04-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-futur",
+   "title": "Zwei Futurformen",
+   "explanation": [
+    "skal + Infinitiv: ein Plan, eine Absicht, eine Verabredung. Der Sprecher entscheidet selbst: Jeg skal reise til Bergen i morgen. Vi skal gifte oss i juni.",
+    "kommer til å + Infinitiv: eine Vorhersage, etwas, das (wahrscheinlich) passieren wird, ohne dass jemand es plant: Det kommer til å regne. Du kommer til å like filmen.",
+    "Nach «skal» steht der Infinitiv ohne «å», nach «kommer til» mit «å».",
+    "Vergleiche: Jeg skal bli lærer (mein Plan) – Hun kommer til å bli en god lærer (meine Vermutung)."
+   ],
+   "table": {
+    "head": [
+     "Form",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "skal + Inf.",
+      "Plan, Absicht",
+      "Vi skal flytte i august."
+     ],
+     [
+      "kommer til å + Inf.",
+      "Vorhersage",
+      "Det kommer til å bli kaldt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hva skal du gjøre i helga?",
+     "de": "Was machst du am Wochenende?"
+    },
+    {
+     "no": "Dette kommer til å ta lang tid.",
+     "de": "Das wird lange dauern."
+    },
+    {
+     "no": "Jeg skal begynne på et kurs.",
+     "de": "Ich fange einen Kurs an."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg skal å reise.",
+     "right": "Jeg skal reise.",
+     "why": "Nach «skal» kein «å»."
+    },
+    {
+     "wrong": "Det kommer til regne.",
+     "right": "Det kommer til å regne.",
+     "why": "«kommer til å» + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gifte seg",
+   "translation": "heiraten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gifter seg",
+    "preteritum": "giftet seg",
+    "perfektum": "har giftet seg"
+   },
+   "example": "De skal gifte seg i juni.",
+   "exampleTranslation": "Sie heiraten im Juni."
+  },
+  {
+   "word": "ta",
+   "translation": "nehmen; dauern (ta tid)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar",
+    "preteritum": "tok",
+    "perfektum": "har tatt"
+   },
+   "example": "Det tar en time.",
+   "exampleTranslation": "Das dauert eine Stunde."
+  },
+  {
+   "word": "vare",
+   "translation": "dauern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "varer",
+    "preteritum": "varte",
+    "perfektum": "har vart"
+   },
+   "example": "Kurset varer i ti uker.",
+   "exampleTranslation": "Der Kurs dauert zehn Wochen."
+  },
+  {
+   "word": "gå bra",
+   "translation": "gut gehen, klappen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går bra",
+    "preteritum": "gikk bra",
+    "perfektum": "har gått bra"
+   },
+   "example": "Det kommer til å gå bra.",
+   "exampleTranslation": "Das wird schon gut gehen."
+  },
+  {
+   "word": "vinne",
+   "translation": "gewinnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vinner",
+    "preteritum": "vant",
+    "perfektum": "har vunnet"
+   },
+   "example": "Norge kommer til å vinne.",
+   "exampleTranslation": "Norwegen wird gewinnen."
+  },
+  {
+   "word": "sikkert",
+   "translation": "sicher, bestimmt",
+   "partOfSpeech": "adverb",
+   "example": "Du kommer sikkert til å like det.",
+   "exampleTranslation": "Es wird dir bestimmt gefallen."
+  },
+  {
+   "word": "kanskje",
+   "translation": "vielleicht",
+   "partOfSpeech": "adverb",
+   "example": "Kanskje kommer det snø.",
+   "exampleTranslation": "Vielleicht kommt Schnee."
+  },
+  {
+   "word": "neste",
+   "translation": "nächste(r)",
+   "partOfSpeech": "adjective",
+   "example": "Neste uke skal jeg til Oslo.",
+   "exampleTranslation": "Nächste Woche fahre ich nach Oslo."
+  },
+  {
+   "word": "framtid",
+   "gender": "f",
+   "translation": "Zukunft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "framtida",
+    "indefPl": "framtider",
+    "defPl": "framtidene"
+   },
+   "drill": false,
+   "example": "Hva tror du om framtida?",
+   "exampleTranslation": "Was denkst du über die Zukunft?"
+  },
+  {
+   "word": "eksamen",
+   "gender": "m",
+   "translation": "Prüfung, Examen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eksamenen",
+    "indefPl": "eksamener",
+    "defPl": "eksamenene"
+   },
+   "example": "Jeg skal ta eksamen i mai.",
+   "exampleTranslation": "Ich mache im Mai die Prüfung."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Neste år skal jeg ta norskprøven.",
+   "de": "Nächstes Jahr mache ich die Norwegischprüfung."
+  },
+  {
+   "no": "Du kommer til å klare det!",
+   "de": "Du wirst es schaffen!"
+  },
+  {
+   "no": "Det kommer til å bli mye snø i år.",
+   "de": "Dieses Jahr wird es viel Schnee geben."
+  },
+  {
+   "no": "Hva skal dere gjøre i påsken?",
+   "de": "Was macht ihr an Ostern?"
+  },
+  {
+   "no": "Møtet kommer til å vare lenge.",
+   "de": "Die Besprechung wird lange dauern."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Før eksamen",
+   "situation": "Zwei Kursteilnehmer kurz vor der Prüfung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ali",
+    "B": "Nora"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når skal du ta eksamen?",
+     "translation": "Wann machst du die Prüfung?"
+    },
+    {
+     "speaker": "B",
+     "text": "På fredag. Jeg er så nervøs!",
+     "translation": "Am Freitag. Ich bin so nervös!"
+    },
+    {
+     "speaker": "A",
+     "text": "Det kommer til å gå bra. Du har jobbet så mye.",
+     "translation": "Das wird gut gehen. Du hast so viel gearbeitet."
+    },
+    {
+     "speaker": "B",
+     "text": "Håper det. Hva skal du gjøre etter kurset?",
+     "translation": "Hoffentlich. Was machst du nach dem Kurs?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg skal søke jobb som sykepleier.",
+     "translation": "Ich bewerbe mich als Krankenpfleger."
+    },
+    {
+     "speaker": "B",
+     "text": "Du kommer sikkert til å få jobb fort!",
+     "translation": "Du wirst bestimmt schnell eine Stelle finden!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M05-L01-E01",
+   "type": "choose_word",
+   "sentence": "I morgen ___ jeg besøke mormor.",
+   "sentenceTranslation": "Morgen besuche ich Oma.",
+   "options": [
+    "skal",
+    "kommer til å"
+   ],
+   "answer": "skal",
+   "rule": "A2-futur",
+   "explanation": "Eigener Plan → skal."
+  },
+  {
+   "id": "A2-M05-L01-E02",
+   "type": "choose_word",
+   "sentence": "Se på skyene! Det ___ regne.",
+   "sentenceTranslation": "Schau die Wolken an! Es wird regnen.",
+   "options": [
+    "kommer til å",
+    "skal"
+   ],
+   "answer": "kommer til å",
+   "rule": "A2-futur",
+   "explanation": "Vorhersage → kommer til å."
+  },
+  {
+   "id": "A2-M05-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ gifte oss neste sommer.",
+   "sentenceTranslation": "Wir heiraten nächsten Sommer.",
+   "options": [
+    "skal",
+    "kommer til å"
+   ],
+   "answer": "skal",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E04",
+   "type": "choose_word",
+   "sentence": "Du ___ like denne boka.",
+   "sentenceTranslation": "Dieses Buch wird dir gefallen.",
+   "options": [
+    "kommer til å",
+    "skal"
+   ],
+   "answer": "kommer til å",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E05",
+   "type": "choose_word",
+   "sentence": "Jeg skal ___ et nytt kurs.",
+   "sentenceTranslation": "Ich fange einen neuen Kurs an.",
+   "options": [
+    "begynne på",
+    "å begynne på",
+    "begynner på"
+   ],
+   "answer": "begynne på",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E06",
+   "type": "gap_fill",
+   "sentence": "Det kommer til ___ bli kaldt i natt.",
+   "sentenceTranslation": "Heute Nacht wird es kalt.",
+   "accepted": [
+    "å"
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E07",
+   "type": "fix_error",
+   "question": "Jeg skal å ringe deg i kveld.",
+   "accepted": [
+    "Jeg skal ringe deg i kveld."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach «skal» kein «å».",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E08",
+   "type": "fix_error",
+   "question": "Det kommer til ta lang tid.",
+   "accepted": [
+    "Det kommer til å ta lang tid."
+   ],
+   "errorKind": "form",
+   "explanation": "«kommer til å» + Infinitiv.",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E09",
+   "type": "translate_to_no",
+   "question": "Was machst du am Wochenende?",
+   "accepted": [
+    "Hva skal du gjøre i helga?",
+    "Hva skal du gjøre i helgen?"
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E10",
+   "type": "translate_to_no",
+   "question": "Du wirst es schaffen!",
+   "accepted": [
+    "Du kommer til å klare det!",
+    "Du kommer til å greie det!"
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E11",
+   "type": "translate_to_no",
+   "question": "Es wird viel Schnee geben.",
+   "accepted": [
+    "Det kommer til å bli mye snø.",
+    "Det kommer til å komme mye snø."
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E12",
+   "type": "translate_to_no",
+   "question": "Nächste Woche fahre ich nach Oslo.",
+   "accepted": [
+    "Neste uke skal jeg til Oslo.",
+    "Neste uke skal jeg reise til Oslo.",
+    "Jeg skal til Oslo neste uke."
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E13",
+   "type": "translate_to_de",
+   "question": "Møtet kommer til å vare lenge.",
+   "accepted": [
+    "Die Besprechung wird lange dauern.",
+    "Das Treffen wird lange dauern."
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E14",
+   "type": "change_tense",
+   "question": "Jeg søker jobb.",
+   "questionNote": "Plan mit skal",
+   "accepted": [
+    "Jeg skal søke jobb."
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E15",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg skal ta eksamen på fredag.",
+   "questionNote": "Frage nach dem Zeitpunkt",
+   "accepted": [
+    "Når skal du ta eksamen?"
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Was hat Ali nach dem Kurs vor?",
+   "audio": "Jeg skal søke jobb som sykepleier.",
+   "options": [
+    "Sich als Krankenpfleger bewerben",
+    "Eine Prüfung machen",
+    "Verreisen"
+   ],
+   "answer": "Sich als Krankenpfleger bewerben"
+  },
+  {
+   "id": "A2-M05-L01-E17",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva skal du gjøre i sommer?",
+     "translation": "Was machst du im Sommer?"
+    }
+   ],
+   "options": [
+    "Jeg skal reise til Hellas.",
+    "Jeg kommer til reise til Hellas.",
+    "Jeg skal å reise til Hellas."
+   ],
+   "answer": "Jeg skal reise til Hellas.",
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M05-L01-E18",
+   "type": "dictation",
+   "audio": "Du kommer til å klare det!",
+   "explanation": "Du wirst es schaffen!"
+  },
+  {
+   "id": "A2-M05-L01-E19",
+   "type": "dictation",
+   "audio": "Neste år skal jeg ta norskprøven.",
+   "explanation": "Nächstes Jahr mache ich die Norwegischprüfung."
+  },
+  {
+   "id": "A2-M05-L01-E20",
+   "type": "open_question",
+   "task": "Schreibe 3 Pläne (skal) für das nächste Jahr und 2 Vorhersagen (kommer til å) über das Wetter oder dein Leben.",
+   "useWords": [
+    "skal",
+    "kommer til å",
+    "neste år",
+    "sikkert",
+    "kanskje"
+   ],
+   "sample": "Neste år skal jeg ta norskprøven. Jeg skal også flytte til en større leilighet. I sommer skal vi reise til Portugal. Det kommer sikkert til å bli varmt der. Jeg tror norsken min kommer til å bli mye bedre.",
+   "criteria": [
+    "skal ohne å, kommer til å mit å.",
+    "Plan vs. Vorhersage richtig.",
+    "V2 nach Zeitangaben."
+   ]
+  },
+  {
+   "id": "A2-M05-L01-E21",
+   "type": "speak_record",
+   "text": "Det kommer til å gå bra. Du har jobbet så mye.",
+   "translation": "Das wird gut gehen. Du hast so viel gearbeitet."
+  }
+ ]
+}

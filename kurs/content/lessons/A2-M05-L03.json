@@ -1,0 +1,491 @@
+{
+ "id": "A2-M05-L03",
+ "level": "A2",
+ "module": 5,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det blir sol: Wetter und Pläne fürs Wochenende",
+ "objectives": [
+  "«blir» als Zukunft von «er» benutzen",
+  "Eine Wettervorhersage verstehen",
+  "Pläne mit hvis-Bedingung absprechen"
+ ],
+ "prerequisites": [
+  "A2-M05-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-blir-futur",
+   "title": "blir = wird sein",
+   "explanation": [
+    "Für die Zukunft von «er» benutzt man oft «blir»: Det blir sol i morgen. Det blir fest på lørdag. Hvor mye blir det? (Was macht das?)",
+    "Vorhersage: Det blir/kommer til å bli kaldt.",
+    "«hvis» (wenn, falls) + Präsens für Bedingungen in der Zukunft: Hvis det blir fint vær, går vi på tur. Nach dem Nebensatz folgt Inversion (Verb zuerst)."
+   ],
+   "examples": [
+    {
+     "no": "Det blir regn i hele Sør-Norge.",
+     "de": "In ganz Südnorwegen gibt es Regen."
+    },
+    {
+     "no": "Hvis det regner, blir vi hjemme.",
+     "de": "Wenn es regnet, bleiben wir zu Hause."
+    },
+    {
+     "no": "Det blir 250 kroner.",
+     "de": "Das macht 250 Kronen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis det regner, vi blir hjemme.",
+     "right": "Hvis det regner, blir vi hjemme.",
+     "why": "Nach dem hvis-Satz kommt das Verb."
+    },
+    {
+     "wrong": "Hvis det skal regne …",
+     "right": "Hvis det regner …",
+     "why": "Nach hvis meist Präsens."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "regn",
+   "gender": "n",
+   "translation": "Regen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det blir regn i morgen.",
+   "exampleTranslation": "Morgen gibt es Regen."
+  },
+  {
+   "word": "sol",
+   "gender": "f",
+   "translation": "Sonne",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det blir sol og varmt.",
+   "exampleTranslation": "Es wird sonnig und warm."
+  },
+  {
+   "word": "vind",
+   "gender": "m",
+   "translation": "Wind",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det blir sterk vind på kysten.",
+   "exampleTranslation": "An der Küste gibt es starken Wind."
+  },
+  {
+   "word": "sky",
+   "gender": "m",
+   "translation": "Wolke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skyen",
+    "indefPl": "skyer",
+    "defPl": "skyene"
+   },
+   "example": "Det kommer mørke skyer.",
+   "exampleTranslation": "Es kommen dunkle Wolken."
+  },
+  {
+   "word": "værmelding",
+   "gender": "m",
+   "translation": "Wetterbericht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "værmeldingen",
+    "indefPl": "værmeldinger",
+    "defPl": "værmeldingene"
+   },
+   "example": "Har du sett værmeldingen?",
+   "exampleTranslation": "Hast du den Wetterbericht gesehen?"
+  },
+  {
+   "word": "grad",
+   "gender": "m",
+   "translation": "Grad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "graden",
+    "indefPl": "grader",
+    "defPl": "gradene"
+   },
+   "example": "Det blir tjue grader.",
+   "exampleTranslation": "Es werden zwanzig Grad."
+  },
+  {
+   "word": "overskyet",
+   "translation": "bewölkt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "overskyet",
+    "plural": "overskyede"
+   },
+   "example": "I morgen blir det overskyet.",
+   "exampleTranslation": "Morgen wird es bewölkt."
+  },
+  {
+   "word": "hvis",
+   "translation": "wenn, falls",
+   "partOfSpeech": "conjunction",
+   "example": "Hvis det blir sol, griller vi.",
+   "exampleTranslation": "Wenn die Sonne scheint, grillen wir."
+  },
+  {
+   "word": "ellers",
+   "translation": "sonst",
+   "partOfSpeech": "adverb",
+   "example": "Ta med jakke, ellers fryser du.",
+   "exampleTranslation": "Nimm eine Jacke mit, sonst frierst du."
+  },
+  {
+   "word": "grille",
+   "translation": "grillen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "griller",
+    "preteritum": "grillet",
+    "perfektum": "har grillet"
+   },
+   "example": "Vi griller i hagen.",
+   "exampleTranslation": "Wir grillen im Garten."
+  },
+  {
+   "word": "fryse",
+   "translation": "frieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fryser",
+    "preteritum": "frøs",
+    "perfektum": "har frosset"
+   },
+   "example": "Jeg fryser!",
+   "exampleTranslation": "Mir ist kalt!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "I morgen blir det sol og opptil tjue grader.",
+   "de": "Morgen gibt es Sonne und bis zu zwanzig Grad."
+  },
+  {
+   "no": "På søndag blir det overskyet med litt regn.",
+   "de": "Am Sonntag wird es bewölkt mit etwas Regen."
+  },
+  {
+   "no": "Hvis det blir fint vær, griller vi.",
+   "de": "Wenn das Wetter schön wird, grillen wir."
+  },
+  {
+   "no": "Ta med paraply, ellers blir du våt.",
+   "de": "Nimm einen Schirm mit, sonst wirst du nass."
+  },
+  {
+   "no": "Det blir fest hos Lise på lørdag.",
+   "de": "Am Samstag gibt es eine Feier bei Lise."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Planer for helga",
+   "situation": "Ein Paar plant das Wochenende.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hanne",
+    "B": "Per"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett værmeldingen? Det blir sol på lørdag!",
+     "translation": "Hast du den Wetterbericht gesehen? Am Samstag gibt es Sonne!"
+    },
+    {
+     "speaker": "B",
+     "text": "Flott! Skal vi gå på tur i Nordmarka?",
+     "translation": "Toll! Sollen wir in der Nordmarka wandern gehen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Gjerne. Og hvis det er varmt, kan vi bade etterpå.",
+     "translation": "Gern. Und wenn es warm ist, können wir danach baden."
+    },
+    {
+     "speaker": "B",
+     "text": "Og søndag?",
+     "translation": "Und Sonntag?"
+    },
+    {
+     "speaker": "A",
+     "text": "Da kommer det til å regne. Vi kan invitere foreldrene dine på middag.",
+     "translation": "Da wird es regnen. Wir können deine Eltern zum Abendessen einladen."
+    },
+    {
+     "speaker": "B",
+     "text": "God idé. Jeg ringer dem i kveld.",
+     "translation": "Gute Idee. Ich rufe sie heute Abend an."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M05-L03-E01",
+   "type": "reading",
+   "title": "Værmeldingen for helga",
+   "text": [
+    {
+     "no": "Fredag blir det overskyet i hele Sør-Norge, med regn på Vestlandet.",
+     "de": "Am Freitag wird es in ganz Südnorwegen bewölkt, mit Regen an der Westküste."
+    },
+    {
+     "no": "Lørdag kommer sola fram, og temperaturen stiger til atten grader i Oslo.",
+     "de": "Am Samstag kommt die Sonne heraus, und die Temperatur steigt in Oslo auf achtzehn Grad."
+    },
+    {
+     "no": "Søndag blir det sterk vind langs kysten, så båtfolk bør være forsiktige.",
+     "de": "Am Sonntag gibt es starken Wind entlang der Küste, deshalb sollten Bootsfahrer vorsichtig sein."
+    },
+    {
+     "no": "I Nord-Norge kommer det til å bli kaldt, med snø i fjellet.",
+     "de": "In Nordnorwegen wird es kalt, mit Schnee in den Bergen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann wird es in Oslo am schönsten?",
+     "options": [
+      "Am Samstag",
+      "Am Freitag",
+      "Am Sonntag"
+     ],
+     "answer": "Am Samstag"
+    },
+    {
+     "q": "Wo regnet es am Freitag?",
+     "options": [
+      "An der Westküste",
+      "In Oslo",
+      "In Nordnorwegen"
+     ],
+     "answer": "An der Westküste"
+    },
+    {
+     "q": "Wer soll am Sonntag vorsichtig sein?",
+     "options": [
+      "Bootsfahrer",
+      "Skifahrer",
+      "Autofahrer"
+     ],
+     "answer": "Bootsfahrer"
+    }
+   ]
+  },
+  {
+   "id": "A2-M05-L03-E02",
+   "type": "choose_word",
+   "sentence": "I morgen ___ det sol.",
+   "sentenceTranslation": "Morgen gibt es Sonne.",
+   "options": [
+    "blir",
+    "er blitt",
+    "ble"
+   ],
+   "answer": "blir",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hvis det regner, ___ vi hjemme.",
+   "sentenceTranslation": "Wenn es regnet, bleiben wir zu Hause.",
+   "options": [
+    "blir",
+    "vi blir",
+    "skal"
+   ],
+   "answer": "blir",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E04",
+   "type": "choose_word",
+   "sentence": "Ta med lue, ___ fryser du.",
+   "sentenceTranslation": "Nimm eine Mütze mit, sonst frierst du.",
+   "options": [
+    "ellers",
+    "hvis",
+    "for"
+   ],
+   "answer": "ellers",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hvor mye ___ det?",
+   "sentenceTranslation": "Was macht das?",
+   "options": [
+    "blir",
+    "er blitt",
+    "kommer"
+   ],
+   "answer": "blir",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Wenn das Wetter schön ist, grillen wir.",
+   "questionLang": "de",
+   "options": [
+    "Hvis det er fint vær, griller vi.",
+    "Hvis det er fint vær, vi griller.",
+    "Hvis er det fint vær, griller vi."
+   ],
+   "answer": "Hvis det er fint vær, griller vi.",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E07",
+   "type": "fix_error",
+   "question": "Hvis det blir sol, vi går på tur.",
+   "accepted": [
+    "Hvis det blir sol, går vi på tur."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem hvis-Satz kommt das Verb.",
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E08",
+   "type": "translate_to_no",
+   "question": "Morgen wird es bewölkt.",
+   "accepted": [
+    "I morgen blir det overskyet.",
+    "Det blir overskyet i morgen."
+   ],
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E09",
+   "type": "translate_to_no",
+   "question": "Es werden zwanzig Grad.",
+   "accepted": [
+    "Det blir tjue grader.",
+    "Det blir 20 grader."
+   ],
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E10",
+   "type": "translate_to_no",
+   "question": "Wenn es regnet, bleiben wir zu Hause.",
+   "accepted": [
+    "Hvis det regner, blir vi hjemme."
+   ],
+   "rule": "A2-blir-futur",
+   "hints": [
+    {
+     "match": "vi blir",
+     "kind": "order",
+     "explanation": "Nach dem hvis-Satz: blir vi."
+    }
+   ]
+  },
+  {
+   "id": "A2-M05-L03-E11",
+   "type": "translate_to_de",
+   "question": "Det blir fest hos Lise på lørdag.",
+   "accepted": [
+    "Am Samstag gibt es eine Feier bei Lise.",
+    "Am Samstag ist bei Lise eine Party.",
+    "Bei Lise gibt es am Samstag ein Fest."
+   ],
+   "rule": "A2-blir-futur"
+  },
+  {
+   "id": "A2-M05-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wie wird das Wetter am Samstag?",
+   "audio": "Har du sett værmeldingen? Det blir sol på lørdag!",
+   "options": [
+    "Sonnig",
+    "Regnerisch",
+    "Windig"
+   ],
+   "answer": "Sonnig"
+  },
+  {
+   "id": "A2-M05-L03-E13",
+   "type": "listen_choice",
+   "prompt": "Was planen sie für Sonntag?",
+   "audio": "Vi kan invitere foreldrene dine på middag.",
+   "options": [
+    "Die Eltern zum Essen einladen",
+    "Wandern",
+    "Baden"
+   ],
+   "answer": "Die Eltern zum Essen einladen"
+  },
+  {
+   "id": "A2-M05-L03-E14",
+   "type": "listen_input",
+   "prompt": "Wie viel Grad? Schreibe die Zahl als Wort.",
+   "audio": "Det blir atten grader.",
+   "accepted": [
+    "atten",
+    "18"
+   ]
+  },
+  {
+   "id": "A2-M05-L03-E15",
+   "type": "dictation",
+   "audio": "Hvis det blir fint vær, griller vi.",
+   "explanation": "Wenn das Wetter schön wird, grillen wir."
+  },
+  {
+   "id": "A2-M05-L03-E16",
+   "type": "dictation",
+   "audio": "På søndag blir det overskyet med litt regn.",
+   "explanation": "Am Sonntag wird es bewölkt mit etwas Regen."
+  },
+  {
+   "id": "A2-M05-L03-E17",
+   "type": "write_message",
+   "task": "Schreibe einer Freundin eine Nachricht: Wie wird das Wetter am Wochenende, und was schlägst du vor? Nenne einen Plan A (gutes Wetter) und einen Plan B (mit hvis).",
+   "useWords": [
+    "det blir",
+    "hvis",
+    "skal vi …?",
+    "ellers",
+    "kommer til å"
+   ],
+   "sample": "Hei Kari! Det blir sol på lørdag, så skal vi gå på Fløyen? Hvis det blir varmt, kan vi ta med mat og grille. På søndag kommer det til å regne. Hvis du vil, kan vi gå på kino da. Hva tror du? Hilsen Ida",
+   "criteria": [
+    "blir/kommer til å für Wetter.",
+    "Inversion nach hvis-Satz.",
+    "Vorschlag als Frage."
+   ],
+   "minWords": 35
+  },
+  {
+   "id": "A2-M05-L03-E18",
+   "type": "speak_record",
+   "text": "Hvis det blir fint vær på lørdag, går vi på tur.",
+   "translation": "Wenn das Wetter am Samstag schön wird, gehen wir wandern."
+  }
+ ]
+}

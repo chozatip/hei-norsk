@@ -1,0 +1,455 @@
+{
+ "id": "A2-M07-L02",
+ "level": "A2",
+ "module": 7,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Selv om, siden, så … at",
+ "objectives": [
+  "Gegensätze mit selv om ausdrücken",
+  "Gründe mit siden (da) angeben",
+  "Folgen mit så … at und slik at beschreiben"
+ ],
+ "prerequisites": [
+  "A2-M07-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-konsessiv",
+   "title": "selv om, siden, så … at",
+   "explanation": [
+    "selv om = obwohl, auch wenn: Vi gikk på tur selv om det regnet.",
+    "siden = da (Grund, der bekannt ist): Siden du er her, kan du hjelpe meg. (Achtung: siden bedeutet auch «seit».)",
+    "så … at = so …, dass: Det var så kaldt at vannet frøs.",
+    "slik at / så = sodass (Zweck/Folge): Snakk høyere, slik at alle hører deg.",
+    "Wie alle Nebensätze: Subjekt + Verb direkt hintereinander. Steht der Nebensatz vorn, folgt Inversion: Selv om det regnet, gikk vi på tur."
+   ],
+   "table": {
+    "head": [
+     "Subjunktion",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "selv om",
+      "obwohl",
+      "Selv om jeg er trøtt, jobber jeg."
+     ],
+     [
+      "siden",
+      "da (Grund)",
+      "Siden det er søndag, er butikken stengt."
+     ],
+     [
+      "så … at",
+      "so …, dass",
+      "Han var så sliten at han sovnet."
+     ],
+     [
+      "slik at",
+      "sodass, damit",
+      "Jeg gikk tidlig, slik at jeg rakk toget."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Selv om han er åtti, går han på ski hver vinter.",
+     "de": "Obwohl er achtzig ist, fährt er jeden Winter Ski."
+    },
+    {
+     "no": "Siden du kan kjøre, kan du hente meg?",
+     "de": "Da du fahren kannst, kannst du mich abholen?"
+    },
+    {
+     "no": "Maten var så god at vi spiste alt.",
+     "de": "Das Essen war so gut, dass wir alles aufgegessen haben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Selv om det regnet, vi gikk ut.",
+     "right": "Selv om det regnet, gikk vi ut.",
+     "why": "Inversion nach dem Nebensatz."
+    },
+    {
+     "wrong": "Det var så kaldt, vannet frøs.",
+     "right": "Det var så kaldt at vannet frøs.",
+     "why": "«så … at»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "selv om",
+   "translation": "obwohl, auch wenn",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg kommer selv om jeg er syk.",
+   "exampleTranslation": "Ich komme, obwohl ich krank bin."
+  },
+  {
+   "word": "siden",
+   "translation": "da (Grund); seit",
+   "partOfSpeech": "conjunction",
+   "example": "Siden det er sent, tar vi taxi.",
+   "exampleTranslation": "Da es spät ist, nehmen wir ein Taxi."
+  },
+  {
+   "word": "slik at",
+   "translation": "sodass, damit",
+   "partOfSpeech": "conjunction",
+   "example": "Snakk tydelig, slik at alle forstår.",
+   "exampleTranslation": "Sprich deutlich, damit alle verstehen."
+  },
+  {
+   "word": "stengt",
+   "translation": "geschlossen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stengt",
+    "plural": "stengte"
+   },
+   "example": "Butikken er stengt på søndag.",
+   "exampleTranslation": "Der Laden ist am Sonntag geschlossen."
+  },
+  {
+   "word": "tydelig",
+   "translation": "deutlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tydelig",
+    "plural": "tydelige"
+   },
+   "example": "Hun snakker veldig tydelig.",
+   "exampleTranslation": "Sie spricht sehr deutlich."
+  },
+  {
+   "word": "sovne",
+   "translation": "einschlafen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sovner",
+    "preteritum": "sovnet",
+    "perfektum": "har sovnet"
+   },
+   "example": "Jeg sovnet foran TV-en.",
+   "exampleTranslation": "Ich bin vor dem Fernseher eingeschlafen."
+  },
+  {
+   "word": "fryse",
+   "translation": "frieren, gefrieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fryser",
+    "preteritum": "frøs",
+    "perfektum": "har frosset"
+   },
+   "example": "Vannet frøs i natt.",
+   "exampleTranslation": "Das Wasser ist heute Nacht gefroren."
+  },
+  {
+   "word": "klare",
+   "translation": "schaffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klarer",
+    "preteritum": "klarte",
+    "perfektum": "har klart"
+   },
+   "example": "Jeg klarte det!",
+   "exampleTranslation": "Ich habe es geschafft!"
+  },
+  {
+   "word": "hente",
+   "translation": "abholen, holen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henter",
+    "preteritum": "hentet",
+    "perfektum": "har hentet"
+   },
+   "example": "Kan du hente meg på stasjonen?",
+   "exampleTranslation": "Kannst du mich am Bahnhof abholen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Selv om det var dårlig vær, gikk vi til toppen.",
+   "de": "Obwohl das Wetter schlecht war, sind wir zum Gipfel gegangen."
+  },
+  {
+   "no": "Siden butikken er stengt, må vi handle i morgen.",
+   "de": "Da der Laden geschlossen ist, müssen wir morgen einkaufen."
+  },
+  {
+   "no": "Jeg var så trøtt at jeg sovnet på bussen.",
+   "de": "Ich war so müde, dass ich im Bus eingeschlafen bin."
+  },
+  {
+   "no": "Vi dro tidlig, slik at vi fikk parkeringsplass.",
+   "de": "Wir sind früh losgefahren, sodass wir einen Parkplatz bekommen haben."
+  },
+  {
+   "no": "Han jobber selv om han er pensjonist.",
+   "de": "Er arbeitet, obwohl er Rentner ist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Turen til Gaustatoppen",
+   "situation": "Zwei Freunde nach einer Bergwanderung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ola",
+    "B": "Ida"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Selv om det regnet hele dagen, kom vi til toppen!",
+     "translation": "Obwohl es den ganzen Tag geregnet hat, sind wir auf den Gipfel gekommen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men jeg var så sliten at jeg nesten ga opp.",
+     "translation": "Ja, aber ich war so erschöpft, dass ich fast aufgegeben hätte."
+    },
+    {
+     "speaker": "A",
+     "text": "Du klarte det likevel. Siden du er så sporty, kan du bli med til Galdhøpiggen neste år.",
+     "translation": "Du hast es trotzdem geschafft. Da du so sportlich bist, kannst du nächstes Jahr mit auf den Galdhøpiggen."
+    },
+    {
+     "speaker": "B",
+     "text": "Bare hvis vi går tidlig, slik at vi slipper regnet.",
+     "translation": "Nur wenn wir früh gehen, damit wir dem Regen entgehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Avtale!",
+     "translation": "Abgemacht!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M07-L02-E01",
+   "type": "choose_word",
+   "sentence": "Vi gikk på tur ___ det regnet.",
+   "sentenceTranslation": "Wir sind wandern gegangen, obwohl es geregnet hat.",
+   "options": [
+    "selv om",
+    "siden",
+    "slik at"
+   ],
+   "answer": "selv om",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ det er søndag, er butikken stengt.",
+   "sentenceTranslation": "Da Sonntag ist, ist der Laden geschlossen.",
+   "options": [
+    "Siden",
+    "Selv om",
+    "Slik at"
+   ],
+   "answer": "Siden",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det var så kaldt ___ vannet frøs.",
+   "sentenceTranslation": "Es war so kalt, dass das Wasser gefror.",
+   "options": [
+    "at",
+    "som",
+    "slik"
+   ],
+   "answer": "at",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E04",
+   "type": "choose_word",
+   "sentence": "Snakk høyere, ___ alle hører deg.",
+   "sentenceTranslation": "Sprich lauter, damit dich alle hören.",
+   "options": [
+    "slik at",
+    "selv om",
+    "siden"
+   ],
+   "answer": "slik at",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Obwohl ich müde bin, arbeite ich.",
+   "questionLang": "de",
+   "options": [
+    "Selv om jeg er trøtt, jobber jeg.",
+    "Selv om jeg er trøtt, jeg jobber.",
+    "Selv om er jeg trøtt, jobber jeg."
+   ],
+   "answer": "Selv om jeg er trøtt, jobber jeg.",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E06",
+   "type": "build_sentence",
+   "question": "Ich war so müde, dass ich im Bus eingeschlafen bin.",
+   "tokens": [
+    "Jeg",
+    "var",
+    "så",
+    "trøtt",
+    "at",
+    "jeg",
+    "sovnet",
+    "på",
+    "bussen."
+   ],
+   "distractors": [
+    "som"
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E07",
+   "type": "build_sentence",
+   "question": "Da es spät ist, nehmen wir ein Taxi.",
+   "tokens": [
+    "Siden",
+    "det",
+    "er",
+    "sent,",
+    "tar",
+    "vi",
+    "taxi."
+   ],
+   "distractors": [
+    "vi"
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E08",
+   "type": "fix_error",
+   "question": "Selv om han er gammel, han går på ski.",
+   "accepted": [
+    "Selv om han er gammel, går han på ski."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach dem Nebensatz.",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E09",
+   "type": "fix_error",
+   "question": "Maten var så god, at vi spiste alt.",
+   "accepted": [
+    "Maten var så god at vi spiste alt."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Vor «at» steht im Norwegischen normalerweise kein Komma.",
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E10",
+   "type": "translate_to_no",
+   "question": "Obwohl er achtzig ist, fährt er Ski.",
+   "accepted": [
+    "Selv om han er åtti, går han på ski.",
+    "Selv om han er 80, går han på ski."
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E11",
+   "type": "translate_to_no",
+   "question": "Kannst du mich am Bahnhof abholen?",
+   "accepted": [
+    "Kan du hente meg på stasjonen?"
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E12",
+   "type": "translate_to_no",
+   "question": "Das Essen war so gut, dass wir alles gegessen haben.",
+   "accepted": [
+    "Maten var så god at vi spiste alt.",
+    "Maten var så god at vi spiste opp alt."
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E13",
+   "type": "translate_to_de",
+   "question": "Vi dro tidlig, slik at vi fikk parkeringsplass.",
+   "accepted": [
+    "Wir sind früh losgefahren, sodass wir einen Parkplatz bekommen haben.",
+    "Wir fuhren früh los, damit wir einen Parkplatz bekamen."
+   ],
+   "rule": "A2-konsessiv"
+  },
+  {
+   "id": "A2-M07-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Warum hätte Ida fast aufgegeben?",
+   "audio": "Ja, men jeg var så sliten at jeg nesten ga opp.",
+   "options": [
+    "Sie war so erschöpft.",
+    "Es hat geregnet.",
+    "Sie hatte Angst."
+   ],
+   "answer": "Sie war so erschöpft."
+  },
+  {
+   "id": "A2-M07-L02-E15",
+   "type": "dictation",
+   "audio": "Selv om det var dårlig vær, gikk vi til toppen.",
+   "explanation": "Obwohl das Wetter schlecht war, sind wir zum Gipfel gegangen."
+  },
+  {
+   "id": "A2-M07-L02-E16",
+   "type": "dictation",
+   "audio": "Siden butikken er stengt, må vi handle i morgen.",
+   "explanation": "Da der Laden geschlossen ist, müssen wir morgen einkaufen."
+  },
+  {
+   "id": "A2-M07-L02-E17",
+   "type": "open_question",
+   "task": "Schreibe 4 Sätze über dich: einen mit selv om, einen mit siden, einen mit så … at, einen mit slik at.",
+   "useWords": [
+    "selv om",
+    "siden",
+    "så … at",
+    "slik at"
+   ],
+   "sample": "Selv om jeg har bodd her i to år, synes jeg vinteren er lang. Siden jeg jobber hjemme, kan jeg gå tur i lunsjen. I går var jeg så sulten at jeg spiste tre brødskiver. Jeg står opp tidlig, slik at jeg rekker bussen.",
+   "criteria": [
+    "Subjekt + Verb im Nebensatz.",
+    "Inversion nach vorangestelltem Nebensatz.",
+    "Kein Komma vor «at»."
+   ]
+  },
+  {
+   "id": "A2-M07-L02-E18",
+   "type": "speak_record",
+   "text": "Selv om det regnet hele dagen, kom vi til toppen!",
+   "translation": "Obwohl es den ganzen Tag geregnet hat, sind wir auf den Gipfel gekommen!"
+  }
+ ]
+}

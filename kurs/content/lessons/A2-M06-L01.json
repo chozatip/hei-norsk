@@ -1,0 +1,454 @@
+{
+ "id": "A2-M06-L01",
+ "level": "A2",
+ "module": 6,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Inversion: Was steht am Satzanfang?",
+ "objectives": [
+  "Verschiedene Satzglieder an den Anfang stellen",
+  "Nach langen Satzanfängen das Verb an Position 2 setzen",
+  "Objekte zur Betonung nach vorn stellen"
+ ],
+ "prerequisites": [
+  "A2-M05-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-v2-utvidet",
+   "title": "V2 gilt immer – egal, was vorne steht",
+   "explanation": [
+    "Im norwegischen Hauptsatz steht das konjugierte Verb immer an Position 2 – wie im Deutschen.",
+    "Position 1 kann ein einzelnes Wort sein (I dag, Her, Den) oder eine lange Wortgruppe: Etter jobben i går kveld, På den gamle skolen i byen, For to år siden.",
+    "Auch ein Objekt kann zur Betonung nach vorn: Den filmen har jeg sett. Kaffe drikker jeg ikke.",
+    "Das Subjekt steht dann direkt NACH dem Verb (Inversion): I dag jobber jeg. Den filmen har jeg sett."
+   ],
+   "formula": "Position 1 (beliebig) + Verb + Subjekt + Rest",
+   "table": {
+    "head": [
+     "Position 1",
+     "Verb",
+     "Subjekt",
+     "Rest"
+    ],
+    "rows": [
+     [
+      "Jeg",
+      "spiser",
+      "–",
+      "frokost klokka sju."
+     ],
+     [
+      "Klokka sju",
+      "spiser",
+      "jeg",
+      "frokost."
+     ],
+     [
+      "Etter treningen i går",
+      "var",
+      "jeg",
+      "veldig sulten."
+     ],
+     [
+      "Den boka",
+      "har",
+      "jeg",
+      "ikke lest."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Etter middagen gikk vi en tur.",
+     "de": "Nach dem Abendessen gingen wir spazieren."
+    },
+    {
+     "no": "Om vinteren er det mørkt i Tromsø.",
+     "de": "Im Winter ist es dunkel in Tromsø."
+    },
+    {
+     "no": "Fisk liker jeg ikke.",
+     "de": "Fisch mag ich nicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Etter jobben jeg går hjem.",
+     "right": "Etter jobben går jeg hjem.",
+     "why": "Verb an Position 2."
+    },
+    {
+     "wrong": "Den filmen jeg har sett.",
+     "right": "Den filmen har jeg sett.",
+     "why": "Objekt vorn → Inversion."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "om vinteren",
+   "translation": "im Winter (allgemein)",
+   "partOfSpeech": "adverb",
+   "example": "Om vinteren går vi på ski.",
+   "exampleTranslation": "Im Winter fahren wir Ski."
+  },
+  {
+   "word": "etter jobben",
+   "translation": "nach der Arbeit",
+   "partOfSpeech": "adverb",
+   "example": "Etter jobben trener jeg.",
+   "exampleTranslation": "Nach der Arbeit trainiere ich."
+  },
+  {
+   "word": "vanligvis",
+   "translation": "normalerweise",
+   "partOfSpeech": "adverb",
+   "example": "Vanligvis står jeg opp klokka seks.",
+   "exampleTranslation": "Normalerweise stehe ich um sechs auf."
+  },
+  {
+   "word": "egentlig",
+   "translation": "eigentlich",
+   "partOfSpeech": "adverb",
+   "example": "Egentlig liker jeg ikke kaffe.",
+   "exampleTranslation": "Eigentlich mag ich keinen Kaffee."
+  },
+  {
+   "word": "heldigvis",
+   "translation": "zum Glück",
+   "partOfSpeech": "adverb",
+   "example": "Heldigvis kom bussen.",
+   "exampleTranslation": "Zum Glück kam der Bus."
+  },
+  {
+   "word": "dessverre",
+   "translation": "leider",
+   "partOfSpeech": "adverb",
+   "example": "Dessverre kan jeg ikke komme.",
+   "exampleTranslation": "Leider kann ich nicht kommen."
+  },
+  {
+   "word": "møte",
+   "gender": "n",
+   "translation": "Besprechung, Treffen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "møtet",
+    "indefPl": "møter",
+    "defPl": "møtene"
+   },
+   "example": "Etter møtet spiste vi lunsj.",
+   "exampleTranslation": "Nach der Besprechung haben wir zu Mittag gegessen."
+  },
+  {
+   "word": "kantine",
+   "gender": "m",
+   "translation": "Kantine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kantinen",
+    "indefPl": "kantiner",
+    "defPl": "kantinene",
+    "defSgAlt": "kantina"
+   },
+   "example": "I kantina er maten billig.",
+   "exampleTranslation": "In der Kantine ist das Essen billig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vanligvis tar jeg bussen, men i dag sykler jeg.",
+   "de": "Normalerweise nehme ich den Bus, aber heute fahre ich Rad."
+  },
+  {
+   "no": "Etter møtet i går ringte sjefen meg.",
+   "de": "Nach der Besprechung gestern hat mich der Chef angerufen."
+  },
+  {
+   "no": "Dessverre har vi ikke flere billetter.",
+   "de": "Leider haben wir keine Karten mehr."
+  },
+  {
+   "no": "Den jakka kjøpte jeg i Bergen.",
+   "de": "Diese Jacke habe ich in Bergen gekauft."
+  },
+  {
+   "no": "Om sommeren er det lyst hele natta.",
+   "de": "Im Sommer ist es die ganze Nacht hell."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En vanlig arbeidsdag",
+   "situation": "Ein Journalist fragt eine Busfahrerin nach ihrem Tag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Journalist",
+    "B": "Bussjåfør"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når begynner arbeidsdagen din?",
+     "translation": "Wann beginnt dein Arbeitstag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vanligvis begynner jeg klokka fem om morgenen.",
+     "translation": "Normalerweise fange ich um fünf Uhr morgens an."
+    },
+    {
+     "speaker": "A",
+     "text": "Så tidlig! Hva gjør du i pausen?",
+     "translation": "So früh! Was machst du in der Pause?"
+    },
+    {
+     "speaker": "B",
+     "text": "I pausen spiser jeg matpakke og leser avisa.",
+     "translation": "In der Pause esse ich mein Pausenbrot und lese die Zeitung."
+    },
+    {
+     "speaker": "A",
+     "text": "Og etter jobben?",
+     "translation": "Und nach der Arbeit?"
+    },
+    {
+     "speaker": "B",
+     "text": "Etter jobben henter jeg barna. Om kvelden er jeg ganske sliten.",
+     "translation": "Nach der Arbeit hole ich die Kinder ab. Abends bin ich ziemlich müde."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M06-L01-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Nach der Arbeit gehe ich nach Hause.",
+   "questionLang": "de",
+   "options": [
+    "Etter jobben går jeg hjem.",
+    "Etter jobben jeg går hjem.",
+    "Etter jobben går hjem jeg."
+   ],
+   "answer": "Etter jobben går jeg hjem.",
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Fisch mag ich nicht.",
+   "questionLang": "de",
+   "options": [
+    "Fisk liker jeg ikke.",
+    "Fisk jeg liker ikke.",
+    "Fisk liker ikke jeg."
+   ],
+   "answer": "Fisk liker jeg ikke.",
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E03",
+   "type": "build_sentence",
+   "question": "Im Winter fahren wir Ski.",
+   "tokens": [
+    "Om",
+    "vinteren",
+    "går",
+    "vi",
+    "på",
+    "ski."
+   ],
+   "distractors": [
+    "kjører"
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E04",
+   "type": "build_sentence",
+   "question": "Leider kann ich nicht kommen.",
+   "tokens": [
+    "Dessverre",
+    "kan",
+    "jeg",
+    "ikke",
+    "komme."
+   ],
+   "distractors": [
+    "å"
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E05",
+   "type": "build_sentence",
+   "question": "Nach der Besprechung gestern hat mich der Chef angerufen.",
+   "tokens": [
+    "Etter",
+    "møtet",
+    "i",
+    "går",
+    "ringte",
+    "sjefen",
+    "meg."
+   ],
+   "distractors": [
+    "har"
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E06",
+   "type": "make_question",
+   "prompt": "Schreibe den Satz um",
+   "question": "Jeg står opp klokka seks.",
+   "questionNote": "Beginne mit «Vanligvis»",
+   "accepted": [
+    "Vanligvis står jeg opp klokka seks."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E07",
+   "type": "make_question",
+   "prompt": "Schreibe den Satz um",
+   "question": "Vi spiste lunsj etter møtet.",
+   "questionNote": "Beginne mit «Etter møtet»",
+   "accepted": [
+    "Etter møtet spiste vi lunsj."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E08",
+   "type": "make_question",
+   "prompt": "Schreibe den Satz um",
+   "question": "Jeg har ikke lest den boka.",
+   "questionNote": "Beginne mit «Den boka»",
+   "accepted": [
+    "Den boka har jeg ikke lest."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E09",
+   "type": "fix_error",
+   "question": "Om sommeren det er lyst hele natta.",
+   "accepted": [
+    "Om sommeren er det lyst hele natta."
+   ],
+   "errorKind": "order",
+   "explanation": "Verb an Position 2.",
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E10",
+   "type": "fix_error",
+   "question": "Heldigvis bussen kom.",
+   "accepted": [
+    "Heldigvis kom bussen."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach «heldigvis» kommt das Verb.",
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E11",
+   "type": "translate_to_no",
+   "question": "Normalerweise nehme ich den Bus.",
+   "accepted": [
+    "Vanligvis tar jeg bussen.",
+    "Jeg tar vanligvis bussen."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E12",
+   "type": "translate_to_no",
+   "question": "Eigentlich mag ich keinen Kaffee.",
+   "accepted": [
+    "Egentlig liker jeg ikke kaffe.",
+    "Jeg liker egentlig ikke kaffe."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E13",
+   "type": "translate_to_no",
+   "question": "Im Sommer ist es die ganze Nacht hell.",
+   "accepted": [
+    "Om sommeren er det lyst hele natta.",
+    "Om sommeren er det lyst hele natten."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E14",
+   "type": "translate_to_de",
+   "question": "Den jakka kjøpte jeg i Bergen.",
+   "accepted": [
+    "Diese Jacke habe ich in Bergen gekauft.",
+    "Die Jacke habe ich in Bergen gekauft."
+   ],
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M06-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Wann beginnt die Busfahrerin normalerweise?",
+   "audio": "Vanligvis begynner jeg klokka fem om morgenen.",
+   "options": [
+    "Um fünf",
+    "Um sechs",
+    "Um sieben"
+   ],
+   "answer": "Um fünf"
+  },
+  {
+   "id": "A2-M06-L01-E16",
+   "type": "dictation",
+   "audio": "Vanligvis tar jeg bussen, men i dag sykler jeg.",
+   "explanation": "Normalerweise nehme ich den Bus, aber heute fahre ich Rad."
+  },
+  {
+   "id": "A2-M06-L01-E17",
+   "type": "dictation",
+   "audio": "Dessverre har vi ikke flere billetter.",
+   "explanation": "Leider haben wir keine Karten mehr."
+  },
+  {
+   "id": "A2-M06-L01-E18",
+   "type": "open_question",
+   "task": "Beschreibe einen normalen Arbeits- oder Schultag in 6 Sätzen. Beginne jeden Satz mit etwas anderem als dem Subjekt (Vanligvis, Klokka …, Etter …, I pausen, Om kvelden, Heldigvis …).",
+   "useWords": [
+    "Vanligvis",
+    "Klokka",
+    "Etter",
+    "I pausen",
+    "Om kvelden",
+    "Heldigvis"
+   ],
+   "sample": "Vanligvis står jeg opp klokka halv sju. Klokka sju spiser jeg frokost. Etter frokosten sykler jeg til jobben. I pausen spiser jeg i kantina. Om kvelden lager jeg middag. Heldigvis har jeg fri på fredag.",
+   "criteria": [
+    "Verb immer an Position 2.",
+    "Subjekt direkt nach dem Verb.",
+    "Abwechslungsreiche Satzanfänge."
+   ]
+  },
+  {
+   "id": "A2-M06-L01-E19",
+   "type": "speak_record",
+   "text": "Etter jobben henter jeg barna, og om kvelden er jeg ganske sliten.",
+   "translation": "Nach der Arbeit hole ich die Kinder ab, und abends bin ich ziemlich müde."
+  }
+ ]
+}

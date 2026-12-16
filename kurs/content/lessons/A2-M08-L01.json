@@ -1,0 +1,503 @@
+{
+ "id": "A2-M08-L01",
+ "level": "A2",
+ "module": 8,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Fordi und at: Gründe und Meinungen",
+ "objectives": [
+  "Gründe mit fordi angeben",
+  "Meinungen und Aussagen mit at wiedergeben",
+  "Den Unterschied zwischen fordi und for kennen"
+ ],
+ "prerequisites": [
+  "A2-M07-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-fordi",
+   "title": "fordi = weil",
+   "explanation": [
+    "«fordi» leitet einen Nebensatz ein: Subjekt + Verb direkt hintereinander. Jeg er hjemme fordi jeg er syk.",
+    "Auf die Frage «Hvorfor?» antwortet man oft nur mit dem Nebensatz: Hvorfor lærer du norsk? – Fordi jeg bor i Norge.",
+    "«for» (denn) verbindet zwei Hauptsätze und steht nie am Satzanfang. «fordi» kann auch vorn stehen: Fordi det regnet, tok vi bussen.",
+    "Mit Satzadverb (ikke, alltid …) gibt es einen Unterschied – das lernst du im nächsten Modul."
+   ],
+   "examples": [
+    {
+     "no": "Jeg tar bussen fordi bilen er på verksted.",
+     "de": "Ich nehme den Bus, weil das Auto in der Werkstatt ist."
+    },
+    {
+     "no": "Hvorfor er du sen? – Fordi toget var forsinket.",
+     "de": "Warum bist du spät? – Weil der Zug Verspätung hatte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er glad fordi har jeg fri.",
+     "right": "Jeg er glad fordi jeg har fri.",
+     "why": "Nach fordi: Subjekt + Verb."
+    },
+    {
+     "wrong": "For det regnet, tok vi bussen.",
+     "right": "Fordi det regnet, tok vi bussen.",
+     "why": "«for» steht nie am Satzanfang."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-at",
+   "title": "at = dass",
+   "explanation": [
+    "«at» leitet Aussagen, Meinungen und Gedanken ein: Jeg tror at hun kommer. Han sa at han var syk. Det er fint at du er her.",
+    "Nach Verben wie tro, synes, mene, si, vite, håpe kann «at» wegfallen: Jeg tror hun kommer.",
+    "Achtung bei der Zeit: Nach einem Verb in der Vergangenheit steht meist auch der at-Satz in der Vergangenheit: Han sa at han var sulten (Er sagte, er sei hungrig)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg håper at du får jobben.",
+     "de": "Ich hoffe, dass du die Stelle bekommst."
+    },
+    {
+     "no": "Hun sa hun var trøtt.",
+     "de": "Sie sagte, sie sei müde."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han sa at han er syk i går.",
+     "right": "Han sa at han var syk i går.",
+     "why": "Vergangenheit im at-Satz."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fordi",
+   "translation": "weil",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg lærer norsk fordi jeg bor her.",
+   "exampleTranslation": "Ich lerne Norwegisch, weil ich hier wohne."
+  },
+  {
+   "word": "at",
+   "translation": "dass",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg vet at du har rett.",
+   "exampleTranslation": "Ich weiß, dass du recht hast."
+  },
+  {
+   "word": "hvorfor",
+   "translation": "warum",
+   "partOfSpeech": "adverb",
+   "example": "Hvorfor kom du ikke?",
+   "exampleTranslation": "Warum bist du nicht gekommen?"
+  },
+  {
+   "word": "mene",
+   "translation": "meinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mener",
+    "preteritum": "mente",
+    "perfektum": "har ment"
+   },
+   "example": "Jeg mener at det er feil.",
+   "exampleTranslation": "Ich meine, dass das falsch ist."
+  },
+  {
+   "word": "håpe",
+   "translation": "hoffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "håper",
+    "preteritum": "håpet",
+    "perfektum": "har håpet"
+   },
+   "example": "Jeg håper det blir sol.",
+   "exampleTranslation": "Ich hoffe, dass es sonnig wird."
+  },
+  {
+   "word": "tro",
+   "translation": "glauben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tror",
+    "preteritum": "trodde",
+    "perfektum": "har trodd"
+   },
+   "example": "Jeg tror han er hjemme.",
+   "exampleTranslation": "Ich glaube, er ist zu Hause."
+  },
+  {
+   "word": "synes",
+   "translation": "finden (Meinung)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "synes",
+    "preteritum": "syntes",
+    "perfektum": "har syntes"
+   },
+   "example": "Jeg synes at filmen var bra.",
+   "exampleTranslation": "Ich finde, dass der Film gut war."
+  },
+  {
+   "word": "verksted",
+   "gender": "n",
+   "translation": "Werkstatt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "verkstedet",
+    "indefPl": "verksteder",
+    "defPl": "verkstedene"
+   },
+   "example": "Bilen står på verkstedet.",
+   "exampleTranslation": "Das Auto steht in der Werkstatt."
+  },
+  {
+   "word": "grunn",
+   "gender": "m",
+   "translation": "Grund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "grunnen",
+    "indefPl": "grunner",
+    "defPl": "grunnene"
+   },
+   "example": "Hva er grunnen?",
+   "exampleTranslation": "Was ist der Grund?"
+  },
+  {
+   "word": "derfor",
+   "translation": "deshalb",
+   "partOfSpeech": "adverb",
+   "example": "Derfor kom jeg for sent.",
+   "exampleTranslation": "Deshalb bin ich zu spät gekommen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg flyttet til Norge fordi jeg fikk jobb her.",
+   "de": "Ich bin nach Norwegen gezogen, weil ich hier eine Stelle bekommen habe."
+  },
+  {
+   "no": "Hun sier at hun liker vinteren.",
+   "de": "Sie sagt, dass sie den Winter mag."
+  },
+  {
+   "no": "Jeg tror ikke at det blir snø i år.",
+   "de": "Ich glaube nicht, dass es dieses Jahr Schnee gibt."
+  },
+  {
+   "no": "Fordi det var sent, tok vi taxi.",
+   "de": "Weil es spät war, nahmen wir ein Taxi."
+  },
+  {
+   "no": "Det er synd at du må gå.",
+   "de": "Schade, dass du gehen musst."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvorfor Norge?",
+   "situation": "In der Kaffeepause fragt ein Kollege.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Trond",
+    "B": "Marek"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvorfor flyttet du til Norge?",
+     "translation": "Warum bist du nach Norwegen gezogen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Fordi kona mi fikk jobb i Stavanger.",
+     "translation": "Weil meine Frau eine Stelle in Stavanger bekommen hat."
+    },
+    {
+     "speaker": "A",
+     "text": "Liker du deg her?",
+     "translation": "Gefällt es dir hier?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg synes at folk er hyggelige. Men jeg tror at vinteren er for lang.",
+     "translation": "Ja, ich finde, dass die Leute nett sind. Aber ich glaube, dass der Winter zu lang ist."
+    },
+    {
+     "speaker": "A",
+     "text": "Alle sier det! Jeg håper du blir her likevel.",
+     "translation": "Das sagen alle! Ich hoffe, du bleibst trotzdem hier."
+    },
+    {
+     "speaker": "B",
+     "text": "Det tror jeg. Barna sier at de aldri vil flytte.",
+     "translation": "Ich glaube schon. Die Kinder sagen, dass sie nie mehr umziehen wollen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M08-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er hjemme i dag ___ jeg er syk.",
+   "sentenceTranslation": "Ich bin heute zu Hause, weil ich krank bin.",
+   "options": [
+    "fordi",
+    "at",
+    "om"
+   ],
+   "answer": "fordi",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg tror ___ hun kommer.",
+   "sentenceTranslation": "Ich glaube, dass sie kommt.",
+   "options": [
+    "at",
+    "fordi",
+    "om"
+   ],
+   "answer": "at",
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ det regnet, tok vi bussen.",
+   "sentenceTranslation": "Weil es regnete, nahmen wir den Bus.",
+   "options": [
+    "Fordi",
+    "For",
+    "At"
+   ],
+   "answer": "Fordi",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ sulten.",
+   "sentenceTranslation": "Er sagte, dass er hungrig sei.",
+   "options": [
+    "var",
+    "er",
+    "har vært"
+   ],
+   "answer": "var",
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich lerne Norwegisch, weil ich hier wohne.",
+   "questionLang": "de",
+   "options": [
+    "Jeg lærer norsk fordi jeg bor her.",
+    "Jeg lærer norsk fordi bor jeg her.",
+    "Jeg lærer norsk fordi jeg her bor."
+   ],
+   "answer": "Jeg lærer norsk fordi jeg bor her.",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E06",
+   "type": "build_sentence",
+   "question": "Ich hoffe, dass du die Stelle bekommst.",
+   "tokens": [
+    "Jeg",
+    "håper",
+    "at",
+    "du",
+    "får",
+    "jobben."
+   ],
+   "distractors": [
+    "fordi"
+   ],
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E07",
+   "type": "build_sentence",
+   "question": "Weil es spät war, nahmen wir ein Taxi.",
+   "tokens": [
+    "Fordi",
+    "det",
+    "var",
+    "sent,",
+    "tok",
+    "vi",
+    "taxi."
+   ],
+   "distractors": [
+    "vi",
+    "for"
+   ],
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E08",
+   "type": "fix_error",
+   "question": "Jeg kom for sent fordi var bussen forsinket.",
+   "accepted": [
+    "Jeg kom for sent fordi bussen var forsinket."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach fordi: Subjekt + Verb.",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E09",
+   "type": "fix_error",
+   "question": "Hun sa at hun er syk i går.",
+   "accepted": [
+    "Hun sa at hun var syk i går."
+   ],
+   "errorKind": "tense",
+   "explanation": "Vergangenheit im at-Satz.",
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E10",
+   "type": "translate_to_no",
+   "question": "Warum bist du spät? – Weil der Zug Verspätung hatte.",
+   "accepted": [
+    "Hvorfor er du sen? – Fordi toget var forsinket.",
+    "Hvorfor kommer du sent? – Fordi toget var forsinket."
+   ],
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E11",
+   "type": "translate_to_no",
+   "question": "Ich finde, dass die Leute nett sind.",
+   "accepted": [
+    "Jeg synes at folk er hyggelige.",
+    "Jeg synes folk er hyggelige."
+   ],
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E12",
+   "type": "translate_to_no",
+   "question": "Er sagte, dass er krank sei.",
+   "accepted": [
+    "Han sa at han var syk.",
+    "Han sa han var syk."
+   ],
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E13",
+   "type": "translate_to_no",
+   "question": "Schade, dass du gehen musst.",
+   "accepted": [
+    "Det er synd at du må gå."
+   ],
+   "rule": "A2-at"
+  },
+  {
+   "id": "A2-M08-L01-E14",
+   "type": "translate_to_de",
+   "question": "Jeg flyttet til Norge fordi jeg fikk jobb her.",
+   "accepted": [
+    "Ich bin nach Norwegen gezogen, weil ich hier eine Stelle bekommen habe.",
+    "Ich bin nach Norwegen gezogen, weil ich hier Arbeit bekommen habe."
+   ],
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Warum ist Marek nach Norwegen gezogen?",
+   "audio": "Fordi kona mi fikk jobb i Stavanger.",
+   "options": [
+    "Seine Frau hat dort eine Stelle bekommen.",
+    "Er hat dort eine Stelle bekommen.",
+    "Er mag den Winter."
+   ],
+   "answer": "Seine Frau hat dort eine Stelle bekommen."
+  },
+  {
+   "id": "A2-M08-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Was findet Marek nicht so gut?",
+   "audio": "Men jeg tror at vinteren er for lang.",
+   "options": [
+    "Den langen Winter",
+    "Die Leute",
+    "Die Arbeit"
+   ],
+   "answer": "Den langen Winter"
+  },
+  {
+   "id": "A2-M08-L01-E17",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvorfor lærer du norsk?",
+     "translation": "Warum lernst du Norwegisch?"
+    }
+   ],
+   "options": [
+    "Fordi jeg vil jobbe i Norge.",
+    "Fordi vil jeg jobbe i Norge.",
+    "For jeg vil jobbe i Norge."
+   ],
+   "answer": "Fordi jeg vil jobbe i Norge.",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L01-E18",
+   "type": "dictation",
+   "audio": "Jeg tror ikke at det blir snø i år.",
+   "explanation": "Ich glaube nicht, dass es dieses Jahr Schnee gibt."
+  },
+  {
+   "id": "A2-M08-L01-E19",
+   "type": "dictation",
+   "audio": "Fordi det var sent, tok vi taxi.",
+   "explanation": "Weil es spät war, nahmen wir ein Taxi."
+  },
+  {
+   "id": "A2-M08-L01-E20",
+   "type": "open_question",
+   "task": "Warum lernst du Norwegisch? Was findest du gut und was schwierig? Schreibe 5 Sätze mit fordi, at, synes, tror.",
+   "useWords": [
+    "fordi",
+    "at",
+    "jeg synes at",
+    "jeg tror at",
+    "jeg håper at"
+   ],
+   "sample": "Jeg lærer norsk fordi jeg vil studere i Norge. Jeg synes at språket er vakkert. Jeg tror at uttalen er vanskelig. Jeg håper at jeg kan snakke flytende om to år. Læreren min sier at jeg gjør fremskritt.",
+   "criteria": [
+    "Subjekt + Verb nach fordi/at.",
+    "synes für Meinung, tror für Vermutung.",
+    "Zeit im at-Satz passend."
+   ]
+  },
+  {
+   "id": "A2-M08-L01-E21",
+   "type": "speak_record",
+   "text": "Jeg lærer norsk fordi jeg bor i Norge, og jeg synes at språket er fint.",
+   "translation": "Ich lerne Norwegisch, weil ich in Norwegen wohne, und ich finde die Sprache schön."
+  }
+ ]
+}

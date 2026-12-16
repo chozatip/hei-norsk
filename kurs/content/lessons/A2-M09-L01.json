@@ -1,0 +1,484 @@
+{
+ "id": "A2-M09-L01",
+ "level": "A2",
+ "module": 9,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Ikke im Nebensatz: fordi jeg ikke har tid",
+ "objectives": [
+  "Die Stellung von ikke und anderen Satzadverbien im Nebensatz beherrschen",
+  "Haupt- und Nebensatzstellung vergleichen",
+  "Häufige Fehler vermeiden"
+ ],
+ "prerequisites": [
+  "A2-M08-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-ikke-leddsetning",
+   "title": "Im Nebensatz: Subjekt – ikke – Verb",
+   "explanation": [
+    "Im Hauptsatz steht ikke NACH dem Verb: Jeg har ikke tid.",
+    "Im Nebensatz steht ikke (und alltid, aldri, ofte, også, bare, kanskje …) VOR dem konjugierten Verb: … fordi jeg ikke har tid.",
+    "Das gilt für alle Nebensätze: at, fordi, hvis, når, da, om, selv om, som, indirekte Fragen …",
+    "Merksatz: Im Nebensatz rutscht ikke direkt hinter das Subjekt."
+   ],
+   "formula": "Subjunktion + Subjekt + ikke/alltid/aldri + Verb + Rest",
+   "table": {
+    "head": [
+     "Hauptsatz",
+     "Nebensatz"
+    ],
+    "rows": [
+     [
+      "Jeg har ikke tid.",
+      "… fordi jeg ikke har tid."
+     ],
+     [
+      "Han kommer aldri for sent.",
+      "… at han aldri kommer for sent."
+     ],
+     [
+      "Hun spiser ofte fisk.",
+      "… hvis hun ofte spiser fisk."
+     ],
+     [
+      "Vi kan ikke komme.",
+      "… selv om vi ikke kan komme."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg blir hjemme fordi jeg ikke føler meg bra.",
+     "de": "Ich bleibe zu Hause, weil ich mich nicht gut fühle."
+    },
+    {
+     "no": "Hun sier at hun aldri drikker kaffe.",
+     "de": "Sie sagt, dass sie nie Kaffee trinkt."
+    },
+    {
+     "no": "Hvis du ikke kommer, blir jeg lei meg.",
+     "de": "Wenn du nicht kommst, bin ich traurig."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "… fordi jeg har ikke tid.",
+     "right": "… fordi jeg ikke har tid.",
+     "why": "Nebensatz: ikke vor das Verb."
+    },
+    {
+     "wrong": "Hvis du kommer ikke, …",
+     "right": "Hvis du ikke kommer, …",
+     "why": "Nebensatz: ikke vor das Verb."
+    },
+    {
+     "wrong": "… fordi ikke jeg har tid.",
+     "right": "… fordi jeg ikke har tid.",
+     "why": "Subjekt zuerst, dann ikke."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "føle seg",
+   "translation": "sich fühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føler seg",
+    "preteritum": "følte seg",
+    "perfektum": "har følt seg"
+   },
+   "example": "Jeg føler meg ikke bra.",
+   "exampleTranslation": "Ich fühle mich nicht gut."
+  },
+  {
+   "word": "være lei seg",
+   "translation": "traurig sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "er lei seg",
+    "preteritum": "var lei seg",
+    "perfektum": "har vært lei seg"
+   },
+   "example": "Hun er lei seg fordi katten er syk.",
+   "exampleTranslation": "Sie ist traurig, weil die Katze krank ist."
+  },
+  {
+   "word": "svare",
+   "translation": "antworten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svarer",
+    "preteritum": "svarte",
+    "perfektum": "har svart"
+   },
+   "example": "Hvorfor svarer du ikke?",
+   "exampleTranslation": "Warum antwortest du nicht?"
+  },
+  {
+   "word": "rekke",
+   "translation": "schaffen (zeitlich)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rekker",
+    "preteritum": "rakk",
+    "perfektum": "har rukket"
+   },
+   "example": "Jeg er redd for at jeg ikke rekker toget.",
+   "exampleTranslation": "Ich fürchte, dass ich den Zug nicht schaffe."
+  },
+  {
+   "word": "forklare",
+   "translation": "erklären",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forklarer",
+    "preteritum": "forklarte",
+    "perfektum": "har forklart"
+   },
+   "example": "Kan du forklare det en gang til?",
+   "exampleTranslation": "Kannst du das noch einmal erklären?"
+  },
+  {
+   "word": "skuffet",
+   "translation": "enttäuscht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skuffet",
+    "plural": "skuffede"
+   },
+   "example": "Han var skuffet fordi han ikke fikk jobben.",
+   "exampleTranslation": "Er war enttäuscht, weil er die Stelle nicht bekommen hat."
+  },
+  {
+   "word": "lenger",
+   "translation": "mehr (zeitlich: nicht mehr)",
+   "partOfSpeech": "adverb",
+   "example": "Jeg vet at han ikke bor her lenger.",
+   "exampleTranslation": "Ich weiß, dass er nicht mehr hier wohnt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg kommer ikke fordi jeg ikke har tid.",
+   "de": "Ich komme nicht, weil ich keine Zeit habe."
+  },
+  {
+   "no": "Hun sier at hun aldri har vært i Bergen.",
+   "de": "Sie sagt, dass sie nie in Bergen gewesen ist."
+  },
+  {
+   "no": "Hvis du ikke forstår, må du spørre.",
+   "de": "Wenn du nicht verstehst, musst du fragen."
+  },
+  {
+   "no": "Jeg lurer på om han ikke vil komme.",
+   "de": "Ich frage mich, ob er nicht kommen will."
+  },
+  {
+   "no": "Han var skuffet fordi han ikke fikk jobben.",
+   "de": "Er war enttäuscht, weil er die Stelle nicht bekommen hat."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Avlyst middag",
+   "situation": "Zwei Freundinnen am Telefon.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siri",
+    "B": "Hege"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg ringer fordi jeg dessverre ikke kan komme i kveld.",
+     "translation": "Hallo, ich rufe an, weil ich heute Abend leider nicht kommen kann."
+    },
+    {
+     "speaker": "B",
+     "text": "Å nei! Er noe galt?",
+     "translation": "Oh nein! Ist etwas nicht in Ordnung?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg føler meg ikke bra. Jeg tror at jeg har feber.",
+     "translation": "Ich fühle mich nicht gut. Ich glaube, dass ich Fieber habe."
+    },
+    {
+     "speaker": "B",
+     "text": "Stakkars. Det er bra at du ikke kommer hvis du er syk.",
+     "translation": "Du Arme. Es ist gut, dass du nicht kommst, wenn du krank bist."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg er lei meg fordi jeg aldri har tid til deg.",
+     "translation": "Es tut mir leid, dass ich nie Zeit für dich habe."
+    },
+    {
+     "speaker": "B",
+     "text": "Ikke tenk på det. Vi tar det neste uke!",
+     "translation": "Denk nicht daran. Wir holen es nächste Woche nach!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M09-L01-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "…, weil ich keine Zeit habe.",
+   "questionLang": "de",
+   "options": [
+    "…, fordi jeg ikke har tid.",
+    "…, fordi jeg har ikke tid.",
+    "…, fordi ikke jeg har tid."
+   ],
+   "answer": "…, fordi jeg ikke har tid.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Wenn du nicht kommst, …",
+   "questionLang": "de",
+   "options": [
+    "Hvis du ikke kommer, …",
+    "Hvis du kommer ikke, …",
+    "Hvis ikke du kommer, …"
+   ],
+   "answer": "Hvis du ikke kommer, …",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Sie sagt, dass sie nie Fleisch isst.",
+   "questionLang": "de",
+   "options": [
+    "Hun sier at hun aldri spiser kjøtt.",
+    "Hun sier at hun spiser aldri kjøtt.",
+    "Hun sier aldri at hun spiser kjøtt."
+   ],
+   "answer": "Hun sier at hun aldri spiser kjøtt.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E04",
+   "type": "build_sentence",
+   "question": "Ich bleibe zu Hause, weil ich mich nicht gut fühle.",
+   "tokens": [
+    "Jeg",
+    "blir",
+    "hjemme",
+    "fordi",
+    "jeg",
+    "ikke",
+    "føler",
+    "meg",
+    "bra."
+   ],
+   "distractors": [
+    "for"
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E05",
+   "type": "build_sentence",
+   "question": "Ich weiß, dass er nicht mehr hier wohnt.",
+   "tokens": [
+    "Jeg",
+    "vet",
+    "at",
+    "han",
+    "ikke",
+    "bor",
+    "her",
+    "lenger."
+   ],
+   "distractors": [
+    "mer"
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E06",
+   "type": "build_sentence",
+   "question": "Wenn du nicht verstehst, musst du fragen.",
+   "tokens": [
+    "Hvis",
+    "du",
+    "ikke",
+    "forstår,",
+    "må",
+    "du",
+    "spørre."
+   ],
+   "distractors": [
+    "du"
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E07",
+   "type": "fix_error",
+   "question": "Jeg er sliten fordi jeg sov ikke i natt.",
+   "accepted": [
+    "Jeg er sliten fordi jeg ikke sov i natt."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor das Verb.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E08",
+   "type": "fix_error",
+   "question": "Hun sier at hun har aldri vært syk.",
+   "accepted": [
+    "Hun sier at hun aldri har vært syk."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: aldri vor das Verb.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E09",
+   "type": "fix_error",
+   "question": "Hvis du kan ikke komme, ring meg.",
+   "accepted": [
+    "Hvis du ikke kan komme, ring meg."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor das Verb.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E10",
+   "type": "gap_fill",
+   "sentence": "Han var skuffet fordi han ___ fikk jobben.",
+   "sentenceTranslation": "Er war enttäuscht, weil er die Stelle nicht bekommen hat.",
+   "accepted": [
+    "ikke"
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E11",
+   "type": "translate_to_no",
+   "question": "Ich komme nicht, weil ich keine Zeit habe.",
+   "accepted": [
+    "Jeg kommer ikke fordi jeg ikke har tid."
+   ],
+   "rule": "A2-ikke-leddsetning",
+   "hints": [
+    {
+     "match": "fordi jeg har ikke",
+     "kind": "order",
+     "explanation": "Im Nebensatz: jeg ikke har."
+    }
+   ]
+  },
+  {
+   "id": "A2-M09-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wenn du nicht verstehst, musst du fragen.",
+   "accepted": [
+    "Hvis du ikke forstår, må du spørre."
+   ],
+   "rule": "A2-ikke-leddsetning",
+   "hints": [
+    {
+     "match": "du forstår ikke",
+     "kind": "order",
+     "explanation": "Im Nebensatz: du ikke forstår."
+    }
+   ]
+  },
+  {
+   "id": "A2-M09-L01-E13",
+   "type": "translate_to_no",
+   "question": "Sie sagt, dass sie nie in Bergen gewesen ist.",
+   "accepted": [
+    "Hun sier at hun aldri har vært i Bergen."
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E14",
+   "type": "translate_to_no",
+   "question": "Ich fürchte, dass ich den Zug nicht schaffe.",
+   "accepted": [
+    "Jeg er redd for at jeg ikke rekker toget."
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E15",
+   "type": "translate_to_de",
+   "question": "Jeg lurer på om han ikke vil komme.",
+   "accepted": [
+    "Ich frage mich, ob er nicht kommen will."
+   ],
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M09-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Warum kann Siri nicht kommen?",
+   "audio": "Jeg føler meg ikke bra. Jeg tror at jeg har feber.",
+   "options": [
+    "Sie fühlt sich nicht gut.",
+    "Sie hat keine Zeit.",
+    "Sie muss arbeiten."
+   ],
+   "answer": "Sie fühlt sich nicht gut."
+  },
+  {
+   "id": "A2-M09-L01-E17",
+   "type": "dictation",
+   "audio": "Jeg kommer ikke fordi jeg ikke har tid.",
+   "explanation": "Ich komme nicht, weil ich keine Zeit habe."
+  },
+  {
+   "id": "A2-M09-L01-E18",
+   "type": "dictation",
+   "audio": "Hun sier at hun aldri har vært i Bergen.",
+   "explanation": "Sie sagt, dass sie nie in Bergen gewesen ist."
+  },
+  {
+   "id": "A2-M09-L01-E19",
+   "type": "write_message",
+   "task": "Sage eine Verabredung ab. Schreibe eine Nachricht mit mindestens drei Nebensätzen mit ikke oder aldri (fordi …, at …, hvis …).",
+   "useWords": [
+    "fordi jeg ikke",
+    "at jeg ikke",
+    "hvis du ikke",
+    "dessverre"
+   ],
+   "sample": "Hei Jonas! Jeg skriver fordi jeg dessverre ikke kan komme på kino i kveld. Sjefen sier at jeg ikke kan gå før klokka åtte. Hvis du ikke har andre planer på fredag, kan vi gå da? Beklager! Hilsen Mia",
+   "criteria": [
+    "ikke im Nebensatz vor dem Verb.",
+    "ikke im Hauptsatz nach dem Verb.",
+    "Höflicher Ton."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M09-L01-E20",
+   "type": "speak_record",
+   "text": "Jeg ringer fordi jeg dessverre ikke kan komme i kveld.",
+   "translation": "Ich rufe an, weil ich heute Abend leider nicht kommen kann."
+  }
+ ]
+}

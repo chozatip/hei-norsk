@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-16T22:10:40.230Z",
- "lessons": 81,
- "uniqueWords": 730,
- "handExercises": 1444,
+ "generatedAt": "2026-12-16T22:41:43.313Z",
+ "lessons": 96,
+ "uniqueWords": 827,
+ "handExercises": 1738,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 134,
-  "choose_word": 275,
-  "listen_input": 27,
-  "speak_record": 90,
-  "open_question": 32,
+  "listen_choice": 156,
+  "choose_word": 338,
+  "listen_input": 28,
+  "speak_record": 105,
+  "open_question": 41,
   "word_input": 30,
-  "fix_error": 134,
+  "fix_error": 167,
   "choose_translation": 7,
-  "dictation": 142,
-  "translate_to_de": 33,
-  "translate_to_no": 238,
-  "build_sentence": 35,
-  "dialogue_continue": 23,
-  "dialogue_build": 5,
-  "write_message": 13,
+  "dictation": 172,
+  "translate_to_de": 47,
+  "translate_to_no": 289,
+  "build_sentence": 57,
+  "dialogue_continue": 25,
+  "dialogue_build": 7,
+  "write_message": 15,
   "describe_situation": 21,
-  "choose_preposition": 24,
-  "gap_fill": 14,
-  "reading": 11,
+  "choose_preposition": 28,
+  "gap_fill": 19,
+  "reading": 15,
   "verb_conjugation": 71,
   "noun_form": 31,
   "retell": 3,
-  "make_question": 14,
-  "make_negation": 6,
+  "make_question": 23,
+  "make_negation": 9,
   "adjective_agreement": 9,
-  "change_tense": 20,
-  "write_essay": 1,
+  "change_tense": 21,
+  "write_essay": 3,
   "write_letter": 1
  },
  "byLevel": {
@@ -58,15 +58,20 @@
    "exercises": 1167
   },
   "A2": {
-   "lessons": 12,
+   "lessons": 27,
    "modules": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
-   "words": 129,
-   "exercises": 277
+   "words": 256,
+   "exercises": 571
   }
  },
  "lessonList": [
@@ -636,6 +641,111 @@
    "words": 9,
    "exercises": 18,
    "dialogues": 0
+  },
+  {
+   "id": "A2-M05-L01",
+   "title": "Skal oder kommer til å?",
+   "words": 10,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M05-L02",
+   "title": "Om to uker: Präsens für die Zukunft",
+   "words": 10,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M05-L03",
+   "title": "Det blir sol: Wetter und Pläne fürs Wochenende",
+   "words": 11,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M06-L01",
+   "title": "Inversion: Was steht am Satzanfang?",
+   "words": 8,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M06-L02",
+   "title": "Wo stehen ikke, alltid und også?",
+   "words": 10,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M06-L03",
+   "title": "Das Satzschema: Ort, Art und Zeit",
+   "words": 9,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M07-L01",
+   "title": "Nebensätze der Zeit: mens, før, etter at",
+   "words": 10,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M07-L02",
+   "title": "Selv om, siden, så … at",
+   "words": 9,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M07-L03",
+   "title": "Indirekte Fragen: Vet du hvor …?",
+   "words": 9,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M08-L01",
+   "title": "Fordi und at: Gründe und Meinungen",
+   "words": 10,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M08-L02",
+   "title": "Hvis oder når? Bedingung und Zeit",
+   "words": 10,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M08-L03",
+   "title": "Da eller når? «Als» und «wenn» in der Vergangenheit",
+   "words": 9,
+   "exercises": 19,
+   "dialogues": 0
+  },
+  {
+   "id": "A2-M09-L01",
+   "title": "Ikke im Nebensatz: fordi jeg ikke har tid",
+   "words": 7,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M09-L02",
+   "title": "Relativsätze mit som",
+   "words": 9,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M09-L03",
+   "title": "Lange Sätze bauen: Haupt- und Nebensatz kombiniert",
+   "words": 8,
+   "exercises": 20,
+   "dialogues": 1
   }
  ]
 }

@@ -1,0 +1,494 @@
+{
+ "id": "A2-M09-L02",
+ "level": "A2",
+ "module": 9,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Relativsätze mit som",
+ "objectives": [
+  "Relativsätze mit som bilden",
+  "Wissen, wann man som weglassen kann",
+  "Die Wortstellung im Relativsatz beherrschen"
+ ],
+ "prerequisites": [
+  "A2-M09-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-som",
+   "title": "som = der, die, das (Relativpronomen)",
+   "explanation": [
+    "«som» leitet Relativsätze ein und ersetzt der/die/das/welcher – für Personen und Sachen, Singular und Plural: mannen som bor her, boka som ligger der, barna som leker.",
+    "«som» ändert sich nie (kein Genus, kein Kasus): der Mann, DEN ich kenne = mannen som jeg kjenner.",
+    "Ist som Objekt im Relativsatz, kann man es weglassen: Filmen (som) vi så, var bra. Ist som Subjekt, muss es stehen: Filmen som gikk i går, var bra.",
+    "Der Relativsatz ist ein Nebensatz: ikke vor dem Verb: en jobb som ikke er så godt betalt.",
+    "Präposition am Ende: huset (som) jeg bor i (das Haus, in dem ich wohne)."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "der Mann, der hier wohnt",
+      "mannen som bor her"
+     ],
+     [
+      "das Buch, das ich lese",
+      "boka (som) jeg leser"
+     ],
+     [
+      "die Stadt, in der ich wohne",
+      "byen (som) jeg bor i"
+     ],
+     [
+      "ein Job, der nicht gut bezahlt ist",
+      "en jobb som ikke er godt betalt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kjenner du kvinnen som står der?",
+     "de": "Kennst du die Frau, die dort steht?"
+    },
+    {
+     "no": "Boka jeg leser, er spennende.",
+     "de": "Das Buch, das ich lese, ist spannend."
+    },
+    {
+     "no": "Det er huset vi bodde i.",
+     "de": "Das ist das Haus, in dem wir gewohnt haben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mannen bor her er hyggelig.",
+     "right": "Mannen som bor her, er hyggelig.",
+     "why": "som als Subjekt darf nicht fehlen."
+    },
+    {
+     "wrong": "byen i som jeg bor",
+     "right": "byen som jeg bor i",
+     "why": "Präposition ans Ende."
+    },
+    {
+     "wrong": "en film som var ikke bra",
+     "right": "en film som ikke var bra",
+     "why": "Relativsatz: ikke vor dem Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "som",
+   "translation": "der, die, das (Relativpronomen); wie",
+   "partOfSpeech": "pronoun",
+   "example": "Det er naboen som hjalp meg.",
+   "exampleTranslation": "Das ist der Nachbar, der mir geholfen hat."
+  },
+  {
+   "word": "kvinne",
+   "gender": "f",
+   "translation": "Frau",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvinna",
+    "indefPl": "kvinner",
+    "defPl": "kvinnene",
+    "defSgAlt": "kvinnen"
+   },
+   "example": "Kvinnen som står der, er sjefen min.",
+   "exampleTranslation": "Die Frau, die dort steht, ist meine Chefin."
+  },
+  {
+   "word": "kollega",
+   "gender": "m",
+   "translation": "Kollege, Kollegin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kollegaen",
+    "indefPl": "kolleger",
+    "defPl": "kollegene"
+   },
+   "example": "Kollegaen som jeg jobber med, er fra Polen.",
+   "exampleTranslation": "Der Kollege, mit dem ich arbeite, ist aus Polen."
+  },
+  {
+   "word": "lønn",
+   "gender": "m",
+   "translation": "Lohn, Gehalt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lønnen",
+    "indefPl": "lønner",
+    "defPl": "lønnene",
+    "defSgAlt": "lønna"
+   },
+   "example": "En jobb som har god lønn.",
+   "exampleTranslation": "Eine Arbeit mit gutem Gehalt."
+  },
+  {
+   "word": "spennende",
+   "translation": "spannend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "spennende",
+    "plural": "spennende"
+   },
+   "example": "Det var en spennende film.",
+   "exampleTranslation": "Das war ein spannender Film."
+  },
+  {
+   "word": "godt betalt",
+   "translation": "gut bezahlt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "godt betalt",
+    "plural": "godt betalte"
+   },
+   "example": "Jobben er godt betalt.",
+   "exampleTranslation": "Die Arbeit ist gut bezahlt."
+  },
+  {
+   "word": "leke",
+   "translation": "spielen (Kinder)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leker",
+    "preteritum": "lekte",
+    "perfektum": "har lekt"
+   },
+   "example": "Barna som leker ute, er glade.",
+   "exampleTranslation": "Die Kinder, die draußen spielen, sind fröhlich."
+  },
+  {
+   "word": "anbefale",
+   "translation": "empfehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anbefaler",
+    "preteritum": "anbefalte",
+    "perfektum": "har anbefalt"
+   },
+   "example": "Boka du anbefalte, var fantastisk.",
+   "exampleTranslation": "Das Buch, das du empfohlen hast, war fantastisch."
+  },
+  {
+   "word": "snakke om",
+   "translation": "sprechen über",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "snakker om",
+    "preteritum": "snakket om",
+    "perfektum": "har snakket om"
+   },
+   "example": "Er det filmen du snakket om?",
+   "exampleTranslation": "Ist das der Film, über den du gesprochen hast?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kjenner du mannen som bor i første etasje?",
+   "de": "Kennst du den Mann, der im ersten Stock wohnt?"
+  },
+  {
+   "no": "Boka du anbefalte, var fantastisk.",
+   "de": "Das Buch, das du empfohlen hast, war fantastisch."
+  },
+  {
+   "no": "Jeg vil ha en jobb som er spennende.",
+   "de": "Ich will eine Arbeit, die spannend ist."
+  },
+  {
+   "no": "Det er kafeen vi snakket om.",
+   "de": "Das ist das Café, über das wir gesprochen haben."
+  },
+  {
+   "no": "Folk som ikke liker snø, bør ikke bo i Tromsø.",
+   "de": "Leute, die keinen Schnee mögen, sollten nicht in Tromsø wohnen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På festen",
+   "situation": "Auf einer Party zeigt eine Gastgeberin ihrem Gast die anderen Gäste.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Vertinne",
+    "B": "Gjest"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Ser du mannen som står ved vinduet?",
+     "translation": "Siehst du den Mann, der am Fenster steht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Han med den røde genseren?",
+     "translation": "Der mit dem roten Pullover?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, det er Lars, kollegaen jeg fortalte om. Han som skriver bøker.",
+     "translation": "Ja, das ist Lars, der Kollege, von dem ich erzählt habe. Der, der Bücher schreibt."
+    },
+    {
+     "speaker": "B",
+     "text": "Å, er det han som skrev krimromanen du ga meg?",
+     "translation": "Oh, ist das der, der den Krimi geschrieben hat, den du mir geschenkt hast?"
+    },
+    {
+     "speaker": "A",
+     "text": "Akkurat. Og kvinnen som snakker med ham, er kona hans.",
+     "translation": "Genau. Und die Frau, die mit ihm redet, ist seine Frau."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg må si at boka var den beste jeg har lest i år!",
+     "translation": "Ich muss sagen, das Buch war das beste, das ich dieses Jahr gelesen habe!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M09-L02-E01",
+   "type": "choose_word",
+   "sentence": "Kjenner du kvinnen ___ står der?",
+   "sentenceTranslation": "Kennst du die Frau, die dort steht?",
+   "options": [
+    "som",
+    "at",
+    "hvem"
+   ],
+   "answer": "som",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det er huset vi bor ___.",
+   "sentenceTranslation": "Das ist das Haus, in dem wir wohnen.",
+   "options": [
+    "i",
+    "som",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg vil ha en jobb som ___ er så stressende.",
+   "sentenceTranslation": "Ich will eine Arbeit, die nicht so stressig ist.",
+   "options": [
+    "ikke",
+    "aldri ikke",
+    "er ikke"
+   ],
+   "answer": "ikke",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E04",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "In welchem Satz darf man «som» weglassen?",
+   "questionLang": "de",
+   "options": [
+    "Filmen som vi så, var bra.",
+    "Filmen som gikk i går, var bra.",
+    "Mannen som bor her, er snill."
+   ],
+   "answer": "Filmen som vi så, var bra.",
+   "rule": "A2-som",
+   "explanation": "«som» ist hier Objekt (vi så filmen)."
+  },
+  {
+   "id": "A2-M09-L02-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "die Stadt, in der ich wohne",
+   "questionLang": "de",
+   "options": [
+    "byen jeg bor i",
+    "byen i som jeg bor",
+    "byen som i jeg bor"
+   ],
+   "answer": "byen jeg bor i",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E06",
+   "type": "build_sentence",
+   "question": "Das Buch, das du empfohlen hast, war fantastisch.",
+   "tokens": [
+    "Boka",
+    "du",
+    "anbefalte,",
+    "var",
+    "fantastisk."
+   ],
+   "distractors": [
+    "hvilken"
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E07",
+   "type": "build_sentence",
+   "question": "Kennst du den Mann, der hier wohnt?",
+   "tokens": [
+    "Kjenner",
+    "du",
+    "mannen",
+    "som",
+    "bor",
+    "her?"
+   ],
+   "distractors": [
+    "hvem"
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E08",
+   "type": "fix_error",
+   "question": "Barna leker ute er glade.",
+   "accepted": [
+    "Barna som leker ute, er glade."
+   ],
+   "errorKind": "missing",
+   "explanation": "som als Subjekt darf nicht fehlen.",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E09",
+   "type": "fix_error",
+   "question": "Det var en film som var ikke spennende.",
+   "accepted": [
+    "Det var en film som ikke var spennende."
+   ],
+   "errorKind": "order",
+   "explanation": "Relativsatz: ikke vor dem Verb.",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E10",
+   "type": "translate_to_no",
+   "question": "Kennst du die Frau, die dort steht?",
+   "accepted": [
+    "Kjenner du kvinnen som står der?"
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E11",
+   "type": "translate_to_no",
+   "question": "Das ist das Café, über das wir gesprochen haben.",
+   "accepted": [
+    "Det er kafeen vi snakket om.",
+    "Det er kafeen som vi snakket om.",
+    "Det er kaféen vi snakket om."
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich will eine Arbeit, die spannend ist.",
+   "accepted": [
+    "Jeg vil ha en jobb som er spennende."
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E13",
+   "type": "translate_to_no",
+   "question": "Leute, die keinen Schnee mögen, sollten nicht in Tromsø wohnen.",
+   "accepted": [
+    "Folk som ikke liker snø, bør ikke bo i Tromsø."
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E14",
+   "type": "translate_to_de",
+   "question": "Kollegaen som jeg jobber med, er fra Polen.",
+   "accepted": [
+    "Der Kollege, mit dem ich arbeite, ist aus Polen.",
+    "Die Kollegin, mit der ich arbeite, ist aus Polen."
+   ],
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M09-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Wo steht Lars?",
+   "audio": "Ser du mannen som står ved vinduet?",
+   "options": [
+    "Am Fenster",
+    "An der Tür",
+    "In der Küche"
+   ],
+   "answer": "Am Fenster"
+  },
+  {
+   "id": "A2-M09-L02-E16",
+   "type": "listen_choice",
+   "prompt": "Was macht Lars beruflich nebenbei?",
+   "audio": "Han som skriver bøker.",
+   "options": [
+    "Er schreibt Bücher.",
+    "Er malt.",
+    "Er kocht."
+   ],
+   "answer": "Er schreibt Bücher."
+  },
+  {
+   "id": "A2-M09-L02-E17",
+   "type": "dictation",
+   "audio": "Kjenner du mannen som bor i første etasje?",
+   "explanation": "Kennst du den Mann, der im ersten Stock wohnt?"
+  },
+  {
+   "id": "A2-M09-L02-E18",
+   "type": "dictation",
+   "audio": "Det er kafeen vi snakket om.",
+   "explanation": "Das ist das Café, über das wir gesprochen haben."
+  },
+  {
+   "id": "A2-M09-L02-E19",
+   "type": "open_question",
+   "task": "Beschreibe deinen Traumjob, deine Traumwohnung und deinen Traumpartner mit Relativsätzen (je 1–2 Sätze).",
+   "useWords": [
+    "som",
+    "en jobb som",
+    "en leilighet som",
+    "en person som",
+    "ikke"
+   ],
+   "sample": "Jeg vil ha en jobb som er spennende og godt betalt. Jeg drømmer om en leilighet som har balkong og ligger nær sjøen. Jeg vil bo sammen med en person som liker å reise og som ikke er sur om morgenen.",
+   "criteria": [
+    "som als Subjekt nicht weglassen.",
+    "ikke im Relativsatz vor dem Verb.",
+    "Präposition am Ende."
+   ]
+  },
+  {
+   "id": "A2-M09-L02-E20",
+   "type": "speak_record",
+   "text": "Ser du mannen som står ved vinduet? Det er kollegaen jeg fortalte om.",
+   "translation": "Siehst du den Mann am Fenster? Das ist der Kollege, von dem ich erzählt habe."
+  }
+ ]
+}

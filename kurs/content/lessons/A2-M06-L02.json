@@ -1,0 +1,496 @@
+{
+ "id": "A2-M06-L02",
+ "level": "A2",
+ "module": 6,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Wo stehen ikke, alltid und også?",
+ "objectives": [
+  "Satzadverbien im Hauptsatz richtig platzieren",
+  "Die Stellung bei Inversion beherrschen",
+  "Pronomen-Objekte vor ikke stellen"
+ ],
+ "prerequisites": [
+  "A2-M06-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-setningsadverb",
+   "title": "Satzadverbien: nach dem Verb – bzw. nach dem Subjekt bei Inversion",
+   "explanation": [
+    "Satzadverbien sind kurze Wörter wie ikke, alltid, aldri, ofte, også, bare, gjerne, kanskje, sikkert, ikke lenger.",
+    "Normale Wortstellung: Subjekt + Verb + Adverb: Jeg drikker ikke kaffe. Hun er alltid blid.",
+    "Bei Inversion: Position 1 + Verb + Subjekt + Adverb: I dag drikker jeg ikke kaffe. Nå er hun alltid blid.",
+    "Mit Hilfsverb steht das Adverb vor dem Hauptverb: Jeg har ikke sett den. I morgen kan jeg dessverre ikke komme.",
+    "Ein unbetontes Pronomen als Objekt steht VOR ikke (bei einfachem Verb): Jeg kjenner ham ikke. Aber: Jeg kjenner ikke Ola. Mit Hilfsverb: Jeg har ikke sett ham."
+   ],
+   "table": {
+    "head": [
+     "Satztyp",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Subjekt zuerst",
+      "Vi spiser ofte fisk."
+     ],
+     [
+      "Inversion",
+      "Om fredagen spiser vi ofte fisk."
+     ],
+     [
+      "mit Hilfsverb",
+      "Vi har ofte spist fisk."
+     ],
+     [
+      "Pronomen-Objekt",
+      "Jeg forstår det ikke."
+     ],
+     [
+      "Frage",
+      "Spiser dere ofte fisk?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Han ringer aldri før ti.",
+     "de": "Er ruft nie vor zehn an."
+    },
+    {
+     "no": "I helga var vi også på hytta.",
+     "de": "Am Wochenende waren wir auch in der Hütte."
+    },
+    {
+     "no": "Jeg forstår det ikke.",
+     "de": "Ich verstehe das nicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I dag jeg drikker ikke kaffe.",
+     "right": "I dag drikker jeg ikke kaffe.",
+     "why": "Inversion."
+    },
+    {
+     "wrong": "I dag drikker ikke jeg kaffe.",
+     "right": "I dag drikker jeg ikke kaffe.",
+     "why": "Pronomen-Subjekt vor ikke."
+    },
+    {
+     "wrong": "Jeg forstår ikke det.",
+     "right": "Jeg forstår det ikke.",
+     "why": "Unbetontes Pronomen vor ikke."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "alltid",
+   "translation": "immer",
+   "partOfSpeech": "adverb",
+   "example": "Hun er alltid blid.",
+   "exampleTranslation": "Sie ist immer gut gelaunt."
+  },
+  {
+   "word": "ofte",
+   "translation": "oft",
+   "partOfSpeech": "adverb",
+   "example": "Vi spiser ofte fisk.",
+   "exampleTranslation": "Wir essen oft Fisch."
+  },
+  {
+   "word": "også",
+   "translation": "auch",
+   "partOfSpeech": "adverb",
+   "example": "Jeg snakker også tysk.",
+   "exampleTranslation": "Ich spreche auch Deutsch."
+  },
+  {
+   "word": "bare",
+   "translation": "nur",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har bare ti kroner.",
+   "exampleTranslation": "Ich habe nur zehn Kronen."
+  },
+  {
+   "word": "gjerne",
+   "translation": "gern",
+   "partOfSpeech": "adverb",
+   "example": "Jeg hjelper deg gjerne.",
+   "exampleTranslation": "Ich helfe dir gern."
+  },
+  {
+   "word": "ikke lenger",
+   "translation": "nicht mehr",
+   "partOfSpeech": "adverb",
+   "example": "Han bor ikke lenger her.",
+   "exampleTranslation": "Er wohnt nicht mehr hier."
+  },
+  {
+   "word": "fortsatt",
+   "translation": "immer noch",
+   "partOfSpeech": "adverb",
+   "example": "Hun jobber fortsatt i banken.",
+   "exampleTranslation": "Sie arbeitet immer noch in der Bank."
+  },
+  {
+   "word": "blid",
+   "translation": "freundlich, gut gelaunt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "blidt",
+    "plural": "blide"
+   },
+   "example": "Naboen er alltid blid.",
+   "exampleTranslation": "Der Nachbar ist immer gut gelaunt."
+  },
+  {
+   "word": "kjenne",
+   "translation": "kennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner",
+    "preteritum": "kjente",
+    "perfektum": "har kjent"
+   },
+   "example": "Jeg kjenner ham ikke.",
+   "exampleTranslation": "Ich kenne ihn nicht."
+  },
+  {
+   "word": "stole på",
+   "translation": "vertrauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stoler på",
+    "preteritum": "stolte på",
+    "perfektum": "har stolt på"
+   },
+   "example": "Jeg stoler på deg.",
+   "exampleTranslation": "Ich vertraue dir."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Om morgenen drikker jeg alltid te.",
+   "de": "Morgens trinke ich immer Tee."
+  },
+  {
+   "no": "Hun bor ikke lenger i Bergen.",
+   "de": "Sie wohnt nicht mehr in Bergen."
+  },
+  {
+   "no": "Jeg har dessverre ikke tid i dag.",
+   "de": "Ich habe heute leider keine Zeit."
+  },
+  {
+   "no": "Kjenner du Ola? – Nei, jeg kjenner ham ikke.",
+   "de": "Kennst du Ola? – Nein, ich kenne ihn nicht."
+  },
+  {
+   "no": "Vi har også en hund.",
+   "de": "Wir haben auch einen Hund."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Den nye naboen",
+   "situation": "Zwei Nachbarinnen unterhalten sich im Garten.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Liv",
+    "B": "Åse"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kjenner du den nye naboen?",
+     "translation": "Kennst du den neuen Nachbarn?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg kjenner ham ikke. Men han hilser alltid.",
+     "translation": "Nein, ich kenne ihn nicht. Aber er grüßt immer."
+    },
+    {
+     "speaker": "A",
+     "text": "Han er også veldig stille. Jeg hører ham aldri.",
+     "translation": "Er ist auch sehr ruhig. Ich höre ihn nie."
+    },
+    {
+     "speaker": "B",
+     "text": "Bor familien Hansen fortsatt i nummer tre?",
+     "translation": "Wohnt die Familie Hansen immer noch in Nummer drei?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, de bor ikke lenger der. De flyttet til Spania.",
+     "translation": "Nein, sie wohnen nicht mehr dort. Sie sind nach Spanien gezogen."
+    },
+    {
+     "speaker": "B",
+     "text": "Så heldige! Dit vil jeg også gjerne flytte.",
+     "translation": "Die Glücklichen! Dorthin würde ich auch gern ziehen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M06-L02-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Heute trinke ich keinen Kaffee.",
+   "questionLang": "de",
+   "options": [
+    "I dag drikker jeg ikke kaffe.",
+    "I dag drikker ikke jeg kaffe.",
+    "I dag jeg drikker ikke kaffe."
+   ],
+   "answer": "I dag drikker jeg ikke kaffe.",
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich verstehe das nicht.",
+   "questionLang": "de",
+   "options": [
+    "Jeg forstår det ikke.",
+    "Jeg forstår ikke det.",
+    "Jeg ikke forstår det."
+   ],
+   "answer": "Jeg forstår det ikke.",
+   "rule": "A2-setningsadverb",
+   "explanation": "Unbetontes Pronomen vor ikke. («Jeg forstår ikke det» geht nur mit Betonung auf «det».)"
+  },
+  {
+   "id": "A2-M06-L02-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe ihn nicht gesehen.",
+   "questionLang": "de",
+   "options": [
+    "Jeg har ikke sett ham.",
+    "Jeg har ham ikke sett.",
+    "Jeg har sett ham ikke."
+   ],
+   "answer": "Jeg har ikke sett ham.",
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E04",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Morgens trinke ich immer Tee.",
+   "questionLang": "de",
+   "options": [
+    "Om morgenen drikker jeg alltid te.",
+    "Om morgenen drikker alltid jeg te.",
+    "Om morgenen alltid drikker jeg te."
+   ],
+   "answer": "Om morgenen drikker jeg alltid te.",
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E05",
+   "type": "build_sentence",
+   "question": "Sie wohnt nicht mehr in Bergen.",
+   "tokens": [
+    "Hun",
+    "bor",
+    "ikke",
+    "lenger",
+    "i",
+    "Bergen."
+   ],
+   "distractors": [
+    "mer"
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E06",
+   "type": "build_sentence",
+   "question": "Am Wochenende waren wir auch in der Hütte.",
+   "tokens": [
+    "I",
+    "helga",
+    "var",
+    "vi",
+    "også",
+    "på",
+    "hytta."
+   ],
+   "distractors": [
+    "vi"
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E07",
+   "type": "make_negation",
+   "question": "Jeg kjenner ham.",
+   "accepted": [
+    "Jeg kjenner ham ikke."
+   ],
+   "rule": "A2-setningsadverb",
+   "hints": [
+    {
+     "match": "ikke ham",
+     "kind": "order",
+     "explanation": "Pronomen vor ikke: kjenner ham ikke."
+    }
+   ]
+  },
+  {
+   "id": "A2-M06-L02-E08",
+   "type": "make_negation",
+   "question": "I morgen kommer hun.",
+   "accepted": [
+    "I morgen kommer hun ikke."
+   ],
+   "rule": "A2-setningsadverb",
+   "hints": [
+    {
+     "match": "ikke hun",
+     "kind": "order",
+     "explanation": "Pronomen-Subjekt vor ikke."
+    }
+   ]
+  },
+  {
+   "id": "A2-M06-L02-E09",
+   "type": "make_negation",
+   "question": "Vi har sett filmen.",
+   "accepted": [
+    "Vi har ikke sett filmen."
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E10",
+   "type": "gap_fill",
+   "sentence": "Han ringer ___ før klokka ti.",
+   "sentenceTranslation": "Er ruft nie vor zehn Uhr an.",
+   "accepted": [
+    "aldri"
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E11",
+   "type": "gap_fill",
+   "sentence": "Hun jobber ___ i banken.",
+   "sentenceTranslation": "Sie arbeitet immer noch in der Bank.",
+   "accepted": [
+    "fortsatt"
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E12",
+   "type": "fix_error",
+   "question": "I går ikke jobbet jeg.",
+   "accepted": [
+    "I går jobbet jeg ikke."
+   ],
+   "errorKind": "order",
+   "explanation": "Verb an Position 2, Adverb nach dem Subjekt.",
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E13",
+   "type": "fix_error",
+   "question": "Jeg kan komme ikke i morgen.",
+   "accepted": [
+    "Jeg kan ikke komme i morgen."
+   ],
+   "errorKind": "order",
+   "explanation": "Adverb vor dem Hauptverb.",
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ich helfe dir gern.",
+   "accepted": [
+    "Jeg hjelper deg gjerne."
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E15",
+   "type": "translate_to_no",
+   "question": "Wir essen oft Fisch.",
+   "accepted": [
+    "Vi spiser ofte fisk."
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E16",
+   "type": "translate_to_no",
+   "question": "Heute habe ich leider keine Zeit.",
+   "accepted": [
+    "I dag har jeg dessverre ikke tid.",
+    "Jeg har dessverre ikke tid i dag."
+   ],
+   "rule": "A2-setningsadverb"
+  },
+  {
+   "id": "A2-M06-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Wohin ist Familie Hansen gezogen?",
+   "audio": "Nei, de bor ikke lenger der. De flyttet til Spania.",
+   "options": [
+    "Nach Spanien",
+    "In Nummer drei",
+    "Nach Bergen"
+   ],
+   "answer": "Nach Spanien"
+  },
+  {
+   "id": "A2-M06-L02-E18",
+   "type": "dictation",
+   "audio": "Kjenner du Ola? – Nei, jeg kjenner ham ikke.",
+   "explanation": "Kennst du Ola? – Nein, ich kenne ihn nicht."
+  },
+  {
+   "id": "A2-M06-L02-E19",
+   "type": "dictation",
+   "audio": "Om morgenen drikker jeg alltid te.",
+   "explanation": "Morgens trinke ich immer Tee."
+  },
+  {
+   "id": "A2-M06-L02-E20",
+   "type": "open_question",
+   "task": "Was machst du immer, oft, nie, nicht mehr, immer noch? Schreibe 5 Sätze, mindestens zwei mit Inversion.",
+   "useWords": [
+    "alltid",
+    "ofte",
+    "aldri",
+    "ikke lenger",
+    "fortsatt"
+   ],
+   "sample": "Om morgenen drikker jeg alltid kaffe. Jeg trener ofte på kvelden. I helga står jeg aldri opp før ni. Jeg røyker ikke lenger. Jeg bor fortsatt i samme leilighet som for fem år siden.",
+   "criteria": [
+    "Adverb nach dem Verb bzw. nach dem Subjekt.",
+    "Inversion nach Zeitangabe.",
+    "Mit Hilfsverb: Adverb vor dem Hauptverb."
+   ]
+  },
+  {
+   "id": "A2-M06-L02-E21",
+   "type": "speak_record",
+   "text": "Jeg kjenner ham ikke, men han hilser alltid.",
+   "translation": "Ich kenne ihn nicht, aber er grüßt immer."
+  }
+ ]
+}

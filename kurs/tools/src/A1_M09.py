@@ -196,7 +196,7 @@ L.rule('A1-folelser', 'Wie fühlst du dich?',
         'Gefühle mit Plural: Vi er glade. Barna er redde.'],
        ex=[('Hun er lei seg i dag.', 'Sie ist heute traurig.'), ('Jeg er redd for hunder.', 'Ich habe Angst vor Hunden.'), ('Vi er så glade!', 'Wir sind so froh!')],
        mistakes=[('Jeg er lei.', 'Jeg er lei meg.', 'traurig = lei meg (mit Pronomen).')])
-L.verb('synes', 'finden, meinen', 'synes', 'syntes', 'har synes', 'Hva synes du?', 'Was meinst du?')
+L.verb('synes', 'finden, meinen', 'synes', 'syntes', 'har syntes', 'Hva synes du?', 'Was meinst du?')
 L.verb('tro', 'glauben', 'tror', 'trodde', 'har trodd', 'Jeg tror det blir sol.', 'Ich glaube, es wird sonnig.')
 L.adj('glad', 'froh', 'glad', 'glade', 'Jeg er glad i dag.', 'Ich bin heute froh.')
 L.adj('sint', 'wütend', 'sint', 'sinte', 'Hvorfor er du sint?', 'Warum bist du wütend?')

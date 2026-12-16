@@ -1,0 +1,550 @@
+{
+ "id": "A2-M06-L03",
+ "level": "A2",
+ "module": 6,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Das Satzschema: Ort, Art und Zeit",
+ "objectives": [
+  "Das norwegische Satzschema anwenden",
+  "Die Reihenfolge Art – Ort – Zeit am Satzende kennen",
+  "Lange Sätze sicher bauen"
+ ],
+ "prerequisites": [
+  "A2-M06-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-satsskjema",
+   "title": "Satzschema des Hauptsatzes",
+   "explanation": [
+    "Ein norwegischer Hauptsatz hat feste Felder: Position 1 – Verb – Subjekt – Satzadverb – weitere Verben – Objekte – Adverbiale.",
+    "Am Satzende stehen die Adverbiale meist in der Reihenfolge Art – Ort – Zeit (wie? – wo? – wann?): Vi reiste med tog til Bergen i går.",
+    "Im Deutschen steht die Zeit oft vorn im Mittelfeld (Wir sind gestern mit dem Zug nach Bergen gefahren). Im Norwegischen steht sie hinten – oder ganz vorn auf Position 1.",
+    "Zwei Objekte: Person vor Sache: Jeg ga mamma en blomst."
+   ],
+   "table": {
+    "head": [
+     "Pos. 1",
+     "Verb",
+     "Subjekt",
+     "Adverb",
+     "Verb 2",
+     "Objekt",
+     "Art",
+     "Ort",
+     "Zeit"
+    ],
+    "rows": [
+     [
+      "Vi",
+      "har",
+      "–",
+      "ikke",
+      "reist",
+      "–",
+      "med fly",
+      "til Tromsø",
+      "i år"
+     ],
+     [
+      "I går",
+      "kjørte",
+      "jeg",
+      "dessverre",
+      "–",
+      "bilen",
+      "for fort",
+      "på motorveien",
+      "–"
+     ],
+     [
+      "Hun",
+      "ga",
+      "–",
+      "alltid",
+      "–",
+      "meg en klem",
+      "–",
+      "på stasjonen",
+      "om morgenen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg jobber hjemme på fredager.",
+     "de": "Ich arbeite freitags zu Hause."
+    },
+    {
+     "no": "Vi spiste godt på restauranten i går.",
+     "de": "Wir haben gestern im Restaurant gut gegessen."
+    },
+    {
+     "no": "Han ga barna is etter middagen.",
+     "de": "Er hat den Kindern nach dem Essen Eis gegeben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi reiste i går til Bergen.",
+     "right": "Vi reiste til Bergen i går.",
+     "why": "Zeit nach dem Ort."
+    },
+    {
+     "wrong": "Jeg ga en blomst mamma.",
+     "right": "Jeg ga mamma en blomst.",
+     "why": "Person vor Sache."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gi",
+   "translation": "geben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gir",
+    "preteritum": "ga",
+    "perfektum": "har gitt"
+   },
+   "example": "Hun ga meg en gave.",
+   "exampleTranslation": "Sie hat mir ein Geschenk gegeben."
+  },
+  {
+   "word": "vise",
+   "translation": "zeigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "viser",
+    "preteritum": "viste",
+    "perfektum": "har vist"
+   },
+   "example": "Kan du vise meg veien?",
+   "exampleTranslation": "Kannst du mir den Weg zeigen?"
+  },
+  {
+   "word": "låne",
+   "translation": "leihen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "låner",
+    "preteritum": "lånte",
+    "perfektum": "har lånt"
+   },
+   "example": "Kan jeg låne bilen din i morgen?",
+   "exampleTranslation": "Kann ich morgen dein Auto leihen?"
+  },
+  {
+   "word": "kjøre",
+   "translation": "fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjører",
+    "preteritum": "kjørte",
+    "perfektum": "har kjørt"
+   },
+   "example": "Han kjørte for fort.",
+   "exampleTranslation": "Er ist zu schnell gefahren."
+  },
+  {
+   "word": "klem",
+   "gender": "m",
+   "translation": "Umarmung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klemmen",
+    "indefPl": "klemmer",
+    "defPl": "klemmene"
+   },
+   "example": "Gi meg en klem!",
+   "exampleTranslation": "Umarme mich!"
+  },
+  {
+   "word": "motorvei",
+   "gender": "m",
+   "translation": "Autobahn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "motorveien",
+    "indefPl": "motorveier",
+    "defPl": "motorveiene"
+   },
+   "example": "Det er kø på motorveien.",
+   "exampleTranslation": "Auf der Autobahn ist Stau."
+  },
+  {
+   "word": "fort",
+   "translation": "schnell",
+   "partOfSpeech": "adverb",
+   "example": "Ikke kjør så fort!",
+   "exampleTranslation": "Fahr nicht so schnell!"
+  },
+  {
+   "word": "hjemme",
+   "translation": "zu Hause",
+   "partOfSpeech": "adverb",
+   "example": "Jeg jobber hjemme på mandager.",
+   "exampleTranslation": "Montags arbeite ich zu Hause."
+  },
+  {
+   "word": "sammen",
+   "translation": "zusammen",
+   "partOfSpeech": "adverb",
+   "example": "Vi spiste sammen på kafé i går.",
+   "exampleTranslation": "Wir haben gestern zusammen im Café gegessen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi reiste med tog til Bergen i påsken.",
+   "de": "Wir sind an Ostern mit dem Zug nach Bergen gefahren."
+  },
+  {
+   "no": "Kan du vise meg veien til stasjonen?",
+   "de": "Kannst du mir den Weg zum Bahnhof zeigen?"
+  },
+  {
+   "no": "Jeg lånte boka på biblioteket forrige uke.",
+   "de": "Ich habe das Buch letzte Woche in der Bibliothek ausgeliehen."
+  },
+  {
+   "no": "I påsken reiste vi med tog til Bergen.",
+   "de": "An Ostern sind wir mit dem Zug nach Bergen gefahren."
+  },
+  {
+   "no": "Hun jobber hjemme på fredager.",
+   "de": "Freitags arbeitet sie zu Hause."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bilen",
+   "situation": "Ein Sohn möchte das Auto leihen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sønn",
+    "B": "Far"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Pappa, kan jeg låne bilen din i morgen?",
+     "translation": "Papa, kann ich morgen dein Auto leihen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hvor skal du?",
+     "translation": "Wohin willst du?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg skal kjøre Lea til flyplassen tidlig om morgenen.",
+     "translation": "Ich soll Lea früh am Morgen zum Flughafen fahren."
+    },
+    {
+     "speaker": "B",
+     "text": "Greit, men ikke kjør for fort på motorveien.",
+     "translation": "In Ordnung, aber fahr auf der Autobahn nicht zu schnell."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg kjører alltid forsiktig!",
+     "translation": "Ich fahre immer vorsichtig!"
+    },
+    {
+     "speaker": "B",
+     "text": "Hm. Og gi meg nøklene tilbake på kvelden.",
+     "translation": "Hm. Und gib mir die Schlüssel am Abend zurück."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M06-L03-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Wir sind gestern mit dem Zug nach Bergen gefahren.",
+   "questionLang": "de",
+   "options": [
+    "Vi reiste med tog til Bergen i går.",
+    "Vi reiste i går med tog til Bergen.",
+    "Vi reiste til Bergen i går med tog."
+   ],
+   "answer": "Vi reiste med tog til Bergen i går.",
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe Mama eine Blume gegeben.",
+   "questionLang": "de",
+   "options": [
+    "Jeg ga mamma en blomst.",
+    "Jeg ga en blomst mamma.",
+    "Jeg mamma ga en blomst."
+   ],
+   "answer": "Jeg ga mamma en blomst.",
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E03",
+   "type": "build_sentence",
+   "question": "Freitags arbeitet sie zu Hause.",
+   "tokens": [
+    "Hun",
+    "jobber",
+    "hjemme",
+    "på",
+    "fredager."
+   ],
+   "distractors": [
+    "er"
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E04",
+   "type": "build_sentence",
+   "question": "Kannst du mir den Weg zeigen?",
+   "tokens": [
+    "Kan",
+    "du",
+    "vise",
+    "meg",
+    "veien?"
+   ],
+   "distractors": [
+    "å"
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E05",
+   "type": "build_sentence",
+   "question": "Wir haben gestern zusammen im Café gegessen.",
+   "tokens": [
+    "Vi",
+    "spiste",
+    "sammen",
+    "på",
+    "kafé",
+    "i",
+    "går."
+   ],
+   "distractors": [
+    "har"
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E06",
+   "type": "build_sentence",
+   "question": "Ich habe das Buch letzte Woche in der Bibliothek ausgeliehen.",
+   "tokens": [
+    "Jeg",
+    "lånte",
+    "boka",
+    "på",
+    "biblioteket",
+    "forrige",
+    "uke."
+   ],
+   "distractors": [
+    "har"
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E07",
+   "type": "fix_error",
+   "question": "Jeg jobber på fredager hjemme.",
+   "accepted": [
+    "Jeg jobber hjemme på fredager."
+   ],
+   "errorKind": "order",
+   "explanation": "Ort vor Zeit.",
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E08",
+   "type": "fix_error",
+   "question": "Han ga is barna.",
+   "accepted": [
+    "Han ga barna is."
+   ],
+   "errorKind": "order",
+   "explanation": "Person vor Sache.",
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E09",
+   "type": "fix_error",
+   "question": "Vi har i går ikke sett ham.",
+   "accepted": [
+    "Vi har ikke sett ham i går."
+   ],
+   "errorKind": "order",
+   "explanation": "Zeit ans Ende (oder an Position 1).",
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E10",
+   "type": "translate_to_no",
+   "question": "Wir sind an Ostern mit dem Zug nach Bergen gefahren.",
+   "accepted": [
+    "Vi reiste med tog til Bergen i påsken.",
+    "I påsken reiste vi med tog til Bergen.",
+    "Vi tok toget til Bergen i påsken."
+   ],
+   "rule": "A2-satsskjema",
+   "hints": [
+    {
+     "match": "i påsken med",
+     "kind": "order",
+     "explanation": "Zeit nach Art und Ort: med tog til Bergen i påsken."
+    }
+   ]
+  },
+  {
+   "id": "A2-M06-L03-E11",
+   "type": "translate_to_no",
+   "question": "Fahr auf der Autobahn nicht zu schnell!",
+   "accepted": [
+    "Ikke kjør for fort på motorveien!"
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E12",
+   "type": "translate_to_no",
+   "question": "Er hat den Kindern nach dem Essen Eis gegeben.",
+   "accepted": [
+    "Han ga barna is etter middagen."
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E13",
+   "type": "translate_to_de",
+   "question": "Jeg skal kjøre Lea til flyplassen tidlig om morgenen.",
+   "accepted": [
+    "Ich soll Lea früh am Morgen zum Flughafen fahren.",
+    "Ich fahre Lea früh am Morgen zum Flughafen.",
+    "Ich werde Lea früh morgens zum Flughafen fahren."
+   ],
+   "rule": "A2-satsskjema"
+  },
+  {
+   "id": "A2-M06-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Wohin will der Sohn fahren?",
+   "audio": "Jeg skal kjøre Lea til flyplassen tidlig om morgenen.",
+   "options": [
+    "Zum Flughafen",
+    "Zum Bahnhof",
+    "Zur Arbeit"
+   ],
+   "answer": "Zum Flughafen"
+  },
+  {
+   "id": "A2-M06-L03-E15",
+   "type": "dictation",
+   "audio": "Vi reiste med tog til Bergen i påsken.",
+   "explanation": "Wir sind an Ostern mit dem Zug nach Bergen gefahren."
+  },
+  {
+   "id": "A2-M06-L03-E16",
+   "type": "dictation",
+   "audio": "Kan du vise meg veien til stasjonen?",
+   "explanation": "Kannst du mir den Weg zum Bahnhof zeigen?"
+  },
+  {
+   "id": "A2-M06-L03-E17",
+   "type": "reading",
+   "title": "En lang søndag",
+   "text": [
+    {
+     "no": "På søndag sto vi opp tidlig.",
+     "de": "Am Sonntag sind wir früh aufgestanden."
+    },
+    {
+     "no": "Vi kjørte med bil til Hemsedal om morgenen.",
+     "de": "Wir sind morgens mit dem Auto nach Hemsedal gefahren."
+    },
+    {
+     "no": "Der gikk vi på ski i fire timer.",
+     "de": "Dort sind wir vier Stunden Ski gefahren."
+    },
+    {
+     "no": "Til lunsj spiste vi vafler i kafeen på toppen.",
+     "de": "Zum Mittag haben wir in dem Café auf dem Gipfel Waffeln gegessen."
+    },
+    {
+     "no": "Om kvelden kjørte vi sakte hjem, for det var mye kø på veien.",
+     "de": "Abends sind wir langsam nach Hause gefahren, denn es war viel Stau auf der Straße."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie sind sie nach Hemsedal gefahren?",
+     "options": [
+      "Mit dem Auto",
+      "Mit dem Zug",
+      "Mit dem Bus"
+     ],
+     "answer": "Mit dem Auto"
+    },
+    {
+     "q": "Was haben sie auf dem Gipfel gegessen?",
+     "options": [
+      "Waffeln",
+      "Fischsuppe",
+      "Pausenbrot"
+     ],
+     "answer": "Waffeln"
+    },
+    {
+     "q": "Warum sind sie langsam gefahren?",
+     "options": [
+      "Wegen des Staus",
+      "Wegen des Schnees",
+      "Weil sie müde waren"
+     ],
+     "answer": "Wegen des Staus"
+    }
+   ]
+  },
+  {
+   "id": "A2-M06-L03-E18",
+   "type": "open_question",
+   "task": "Erzähle von einem Ausflug in 5 Sätzen. Benutze am Satzende die Reihenfolge Art – Ort – Zeit, und beginne zwei Sätze mit einer Zeitangabe.",
+   "useWords": [
+    "med tog/bil/buss",
+    "til …",
+    "i går",
+    "om morgenen",
+    "Om kvelden"
+   ],
+   "sample": "I fjor sommer reiste vi med tog til Flåm. Vi gikk på tur i fjellet hele dagen. Til lunsj spiste vi matpakke ved en foss. Om kvelden tok vi båt til Gudvangen. Vi kom sliten hjem sent på natta.",
+   "criteria": [
+    "Art – Ort – Zeit.",
+    "Inversion nach Zeitangabe.",
+    "Präteritum."
+   ]
+  },
+  {
+   "id": "A2-M06-L03-E19",
+   "type": "speak_record",
+   "text": "Vi reiste med tog til Bergen i påsken.",
+   "translation": "Wir sind an Ostern mit dem Zug nach Bergen gefahren."
+  }
+ ]
+}
