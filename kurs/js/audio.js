@@ -107,9 +107,11 @@ export async function peaks(text, n = 36) {
   if (peakCache.has(k)) return peakCache.get(k);
   let out;
   try {
-    const buf = await (await fetch(url(text))).arrayBuffer();
+    const r = await fetch(url(text));
+    if (!r.ok) throw new Error('no audio');
+    const buf = await r.arrayBuffer();
     actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-    const ab = await new Promise((res, rej) => actx.decodeAudioData(buf, res, rej));
+    const ab = await new Promise((res, rej) => { const p = actx.decodeAudioData(buf, res, rej); if (p && p.catch) p.catch(rej); });
     const d = ab.getChannelData(0), step = Math.floor(d.length / n);
     out = [];
     for (let i = 0; i < n; i++) { let m = 0; for (let j = i * step; j < (i + 1) * step; j += 16) m = Math.max(m, Math.abs(d[j])); out.push(m); }

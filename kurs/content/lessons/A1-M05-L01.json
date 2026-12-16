@@ -1,0 +1,545 @@
+{
+ "id": "A1-M05-L01",
+ "level": "A1",
+ "module": 5,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Das Geschlecht: en, ei, et",
+ "objectives": [
+  "Die drei Geschlechter erkennen",
+  "Den unbestimmten Artikel richtig wählen",
+  "Typische Endungen als Hilfe nutzen"
+ ],
+ "prerequisites": [
+  "A1-M04-L05"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-genus",
+   "title": "Drei Geschlechter – drei Artikel",
+   "explanation": [
+    "Norwegische Substantive sind männlich (en), weiblich (ei) oder sächlich (et).",
+    "Der unbestimmte Artikel steht wie im Deutschen vor dem Wort: en stol (ein Stuhl), ei dør (eine Tür), et bord (ein Tisch).",
+    "Etwa zwei Drittel aller Substantive sind en-Wörter. Weibliche Wörter dürfen im Bokmål auch «en» bekommen: ei/en dør.",
+    "Das Geschlecht passt oft nicht zum Deutschen: der Tisch = et bord, das Auto = en bil. Lerne jedes Wort mit seinem Artikel."
+   ],
+   "table": {
+    "head": [
+     "en (männlich)",
+     "ei (weiblich)",
+     "et (sächlich)"
+    ],
+    "rows": [
+     [
+      "en stol",
+      "ei dør",
+      "et bord"
+     ],
+     [
+      "en gutt",
+      "ei jente",
+      "et vindu"
+     ],
+     [
+      "en lærer",
+      "ei bok",
+      "et eple"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har en stol og et bord.",
+     "de": "Ich habe einen Stuhl und einen Tisch."
+    },
+    {
+     "no": "Hun leser ei bok.",
+     "de": "Sie liest ein Buch."
+    },
+    {
+     "no": "Det er et vindu her.",
+     "de": "Hier ist ein Fenster."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en bord",
+     "right": "et bord",
+     "why": "«bord» ist sächlich, auch wenn es im Deutschen «der Tisch» heißt."
+    },
+    {
+     "wrong": "et bil",
+     "right": "en bil",
+     "why": "«bil» ist männlich."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-genus-tips",
+   "title": "Hilfen beim Erkennen",
+   "explanation": [
+    "Personen sind meist en-Wörter: en mann, en lærer, en venn. Aber: ei kvinne, ei jente, ei mor.",
+    "Wörter auf -het, -else, -er (Personen) und -ing sind meist en-Wörter: en hendelse, en lærer.",
+    "Viele Wörter auf -e mit Betonung vorn sind et-Wörter, wenn sie Dinge sind: et eple, et møte.",
+    "Ganz sicher ist das nicht – im Zweifel im Wörterbuch nachsehen."
+   ],
+   "examples": [
+    {
+     "no": "en venn, en lærer, en mann",
+     "de": "ein Freund, ein Lehrer, ein Mann"
+    },
+    {
+     "no": "ei kvinne, ei jente, ei mor",
+     "de": "eine Frau, ein Mädchen, eine Mutter"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stol",
+   "gender": "en",
+   "translation": "Stuhl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stolen",
+    "indefPl": "stoler",
+    "defPl": "stolene"
+   },
+   "example": "Det er en stol her.",
+   "exampleTranslation": "Hier ist ein Stuhl."
+  },
+  {
+   "word": "bord",
+   "gender": "et",
+   "translation": "Tisch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bordet",
+    "indefPl": "bord",
+    "defPl": "bordene"
+   },
+   "example": "Bordet er stort.",
+   "exampleTranslation": "Der Tisch ist groß."
+  },
+  {
+   "word": "dør",
+   "gender": "ei",
+   "translation": "Tür",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "døra",
+    "indefPl": "dører",
+    "defPl": "dørene",
+    "defSgAlt": "døren"
+   },
+   "example": "Døra er åpen.",
+   "exampleTranslation": "Die Tür ist offen."
+  },
+  {
+   "word": "vindu",
+   "gender": "et",
+   "translation": "Fenster",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vinduet",
+    "indefPl": "vinduer",
+    "defPl": "vinduene"
+   },
+   "example": "Vinduet er stengt.",
+   "exampleTranslation": "Das Fenster ist geschlossen."
+  },
+  {
+   "word": "bok",
+   "gender": "ei",
+   "translation": "Buch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "boka",
+    "indefPl": "bøker",
+    "defPl": "bøkene",
+    "defSgAlt": "boken"
+   },
+   "example": "Jeg leser ei bok.",
+   "exampleTranslation": "Ich lese ein Buch."
+  },
+  {
+   "word": "gutt",
+   "gender": "en",
+   "translation": "Junge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gutten",
+    "indefPl": "gutter",
+    "defPl": "guttene"
+   },
+   "example": "Gutten heter Lars.",
+   "exampleTranslation": "Der Junge heißt Lars."
+  },
+  {
+   "word": "jente",
+   "gender": "ei",
+   "translation": "Mädchen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jenta",
+    "indefPl": "jenter",
+    "defPl": "jentene",
+    "defSgAlt": "jenten"
+   },
+   "example": "Jenta er seks år.",
+   "exampleTranslation": "Das Mädchen ist sechs Jahre alt."
+  },
+  {
+   "word": "eple",
+   "gender": "et",
+   "translation": "Apfel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eplet",
+    "indefPl": "epler",
+    "defPl": "eplene"
+   },
+   "example": "Jeg spiser et eple.",
+   "exampleTranslation": "Ich esse einen Apfel."
+  },
+  {
+   "word": "venn",
+   "gender": "en",
+   "translation": "Freund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vennen",
+    "indefPl": "venner",
+    "defPl": "vennene"
+   },
+   "example": "Han er en god venn.",
+   "exampleTranslation": "Er ist ein guter Freund."
+  },
+  {
+   "word": "kvinne",
+   "gender": "ei",
+   "translation": "Frau",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvinna",
+    "indefPl": "kvinner",
+    "defPl": "kvinnene",
+    "defSgAlt": "kvinnen"
+   },
+   "example": "Kvinna heter Siri.",
+   "exampleTranslation": "Die Frau heißt Siri."
+  },
+  {
+   "word": "telefon",
+   "gender": "en",
+   "translation": "Telefon, Handy",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "telefonen",
+    "indefPl": "telefoner",
+    "defPl": "telefonene"
+   },
+   "example": "Har du en telefon?",
+   "exampleTranslation": "Hast du ein Handy?"
+  },
+  {
+   "word": "kart",
+   "gender": "et",
+   "translation": "Karte (Landkarte)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kartet",
+    "indefPl": "kart",
+    "defPl": "kartene"
+   },
+   "example": "Vi trenger et kart.",
+   "exampleTranslation": "Wir brauchen eine Karte."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har en bil og et hus.",
+   "de": "Ich habe ein Auto und ein Haus."
+  },
+  {
+   "no": "Hun har ei bok og en telefon.",
+   "de": "Sie hat ein Buch und ein Handy."
+  },
+  {
+   "no": "Det er en gutt og ei jente.",
+   "de": "Das sind ein Junge und ein Mädchen."
+  },
+  {
+   "no": "Vi trenger et kart.",
+   "de": "Wir brauchen eine Karte."
+  },
+  {
+   "no": "Det er et eple på bordet.",
+   "de": "Auf dem Tisch liegt ein Apfel."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I klasserommet",
+   "situation": "Die Lehrerin fragt, was im Klassenzimmer ist.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lærer",
+    "B": "Tom"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva er dette, Tom?",
+     "translation": "Was ist das, Tom?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er et bord.",
+     "translation": "Das ist ein Tisch."
+    },
+    {
+     "speaker": "A",
+     "text": "Riktig! Og hva er det?",
+     "translation": "Richtig! Und was ist das?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er en stol.",
+     "translation": "Das ist ein Stuhl."
+    },
+    {
+     "speaker": "A",
+     "text": "Og der, ved vinduet?",
+     "translation": "Und dort, am Fenster?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er ei bok og et kart.",
+     "translation": "Das sind ein Buch und eine Karte."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M05-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ bord.",
+   "sentenceTranslation": "Ich habe einen Tisch.",
+   "options": [
+    "en",
+    "ei",
+    "et"
+   ],
+   "answer": "et",
+   "rule": "A1-genus",
+   "explanation": "«bord» ist ein et-Wort."
+  },
+  {
+   "id": "A1-M05-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det er ___ stol her.",
+   "sentenceTranslation": "Hier ist ein Stuhl.",
+   "options": [
+    "en",
+    "et"
+   ],
+   "answer": "en",
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun har ___ eple.",
+   "sentenceTranslation": "Sie hat einen Apfel.",
+   "options": [
+    "en",
+    "et"
+   ],
+   "answer": "et",
+   "rule": "A1-genus",
+   "explanation": "«eple» ist sächlich: et eple."
+  },
+  {
+   "id": "A1-M05-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han er ___ god venn.",
+   "sentenceTranslation": "Er ist ein guter Freund.",
+   "options": [
+    "en",
+    "et"
+   ],
+   "answer": "en",
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi trenger ___ kart.",
+   "sentenceTranslation": "Wir brauchen eine Karte.",
+   "options": [
+    "en",
+    "ei",
+    "et"
+   ],
+   "answer": "et",
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E06",
+   "type": "translate_to_no",
+   "question": "ein Fenster und eine Tür",
+   "accepted": [
+    "et vindu og ei dør",
+    "et vindu og en dør"
+   ],
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E07",
+   "type": "translate_to_no",
+   "question": "Ich lese ein Buch.",
+   "accepted": [
+    "Jeg leser ei bok.",
+    "Jeg leser en bok."
+   ],
+   "rule": "A1-genus",
+   "hints": [
+    {
+     "match": "et bok",
+     "kind": "form",
+     "explanation": "«bok» ist weiblich: ei bok (oder en bok)."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L01-E08",
+   "type": "translate_to_no",
+   "question": "Wir haben einen Tisch und zwei Stühle.",
+   "accepted": [
+    "Vi har et bord og to stoler."
+   ],
+   "rule": "A1-genus",
+   "hints": [
+    {
+     "match": "en bord",
+     "kind": "form",
+     "explanation": "«bord» ist ein et-Wort."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L01-E09",
+   "type": "fix_error",
+   "question": "Det er en vindu.",
+   "accepted": [
+    "Det er et vindu."
+   ],
+   "errorKind": "form",
+   "explanation": "«vindu» ist sächlich: et vindu.",
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg har et telefon.",
+   "accepted": [
+    "Jeg har en telefon."
+   ],
+   "errorKind": "form",
+   "explanation": "«telefon» ist männlich: en telefon.",
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E11",
+   "type": "build_sentence",
+   "question": "Das ist ein Mädchen.",
+   "tokens": [
+    "Det",
+    "er",
+    "ei",
+    "jente."
+   ],
+   "distractors": [
+    "et",
+    "har"
+   ],
+   "rule": "A1-genus"
+  },
+  {
+   "id": "A1-M05-L01-E12",
+   "type": "listen_choice",
+   "prompt": "Was liegt auf dem Tisch?",
+   "audio": "Det er et eple og ei bok på bordet.",
+   "options": [
+    "Ein Apfel und ein Buch",
+    "Ein Handy und ein Buch",
+    "Ein Apfel und eine Karte"
+   ],
+   "answer": "Ein Apfel und ein Buch"
+  },
+  {
+   "id": "A1-M05-L01-E13",
+   "type": "listen_choice",
+   "prompt": "Welcher Artikel?",
+   "audio": "et kart",
+   "options": [
+    "et",
+    "en",
+    "ei"
+   ],
+   "answer": "et"
+  },
+  {
+   "id": "A1-M05-L01-E14",
+   "type": "dictation",
+   "audio": "Det er en stol og et bord.",
+   "explanation": "Das sind ein Stuhl und ein Tisch."
+  },
+  {
+   "id": "A1-M05-L01-E15",
+   "type": "dictation",
+   "audio": "Hun leser ei bok.",
+   "explanation": "Sie liest ein Buch."
+  },
+  {
+   "id": "A1-M05-L01-E16",
+   "type": "describe_situation",
+   "task": "Was ist in deinem Zimmer? Schreibe 4 Sätze mit «Det er …» oder «Jeg har …» und dem richtigen Artikel.",
+   "useWords": [
+    "Det er …",
+    "Jeg har …",
+    "en stol",
+    "et bord",
+    "ei dør",
+    "et vindu",
+    "en telefon",
+    "ei bok"
+   ],
+   "sample": [
+    "Det er et bord og en stol.",
+    "Det er to vinduer.",
+    "Jeg har ei bok på bordet.",
+    "Jeg har også en telefon."
+   ],
+   "criteria": [
+    "Jedes Substantiv hat den richtigen Artikel (en/ei/et).",
+    "Jeder Satz hat ein Verb.",
+    "Ich benutze mindestens ein et-Wort."
+   ]
+  },
+  {
+   "id": "A1-M05-L01-E17",
+   "type": "speak_record",
+   "text": "Det er ei bok og et kart.",
+   "translation": "Das sind ein Buch und eine Karte."
+  }
+ ]
+}

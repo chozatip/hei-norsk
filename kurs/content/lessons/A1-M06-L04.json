@@ -1,0 +1,504 @@
+{
+ "id": "A1-M06-L04",
+ "level": "A1",
+ "module": 6,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Wochentage und Tageszeiten",
+ "objectives": [
+  "Die Wochentage kennen",
+  "Den Unterschied zwischen «på mandag» und «om mandagen» verstehen",
+  "Tageszeiten benutzen"
+ ],
+ "prerequisites": [
+  "A1-M06-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-ukedager",
+   "title": "Die Wochentage",
+   "explanation": [
+    "mandag, tirsdag, onsdag, torsdag, fredag, lørdag, søndag – kleingeschrieben!",
+    "«på mandag» = am (nächsten oder letzten) Montag, einmalig.",
+    "«om mandagen» / «på mandager» = montags, jeden Montag.",
+    "«i helga» = am Wochenende."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch",
+     "jeden …"
+    ],
+    "rows": [
+     [
+      "Montag",
+      "mandag",
+      "om mandagen"
+     ],
+     [
+      "Dienstag",
+      "tirsdag",
+      "om tirsdagen"
+     ],
+     [
+      "Mittwoch",
+      "onsdag",
+      "om onsdagen"
+     ],
+     [
+      "Donnerstag",
+      "torsdag",
+      "om torsdagen"
+     ],
+     [
+      "Freitag",
+      "fredag",
+      "om fredagen"
+     ],
+     [
+      "Samstag",
+      "lørdag",
+      "om lørdagen"
+     ],
+     [
+      "Sonntag",
+      "søndag",
+      "om søndagen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg jobber på mandag.",
+     "de": "Ich arbeite (diesen) Montag."
+    },
+    {
+     "no": "Om søndagen går vi tur.",
+     "de": "Sonntags gehen wir spazieren."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mandag",
+     "right": "mandag",
+     "why": "Wochentage werden kleingeschrieben."
+    },
+    {
+     "wrong": "i mandag (für «am Montag»)",
+     "right": "på mandag",
+     "why": "Wochentage mit «på»."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-dagtid",
+   "title": "Tageszeiten",
+   "explanation": [
+    "om morgenen (morgens), om formiddagen (vormittags), om ettermiddagen (nachmittags), om kvelden (abends), om natta (nachts).",
+    "Heute: i morges (heute Morgen, vorbei), i dag, i ettermiddag, i kveld (heute Abend), i natt. Morgen: i morgen, gestern: i går."
+   ],
+   "examples": [
+    {
+     "no": "Jeg trener om kvelden.",
+     "de": "Ich trainiere abends."
+    },
+    {
+     "no": "Hva gjør du i kveld?",
+     "de": "Was machst du heute Abend?"
+    },
+    {
+     "no": "I går var jeg hjemme.",
+     "de": "Gestern war ich zu Hause."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "mandag",
+   "gender": "en",
+   "translation": "Montag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mandagen",
+    "indefPl": "mandager",
+    "defPl": "mandagene"
+   },
+   "drill": false,
+   "example": "Jeg begynner på jobb på mandag.",
+   "exampleTranslation": "Am Montag fange ich bei der Arbeit an."
+  },
+  {
+   "word": "tirsdag",
+   "gender": "en",
+   "translation": "Dienstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tirsdagen",
+    "indefPl": "tirsdager",
+    "defPl": "tirsdagene"
+   },
+   "drill": false,
+   "example": "På tirsdag har jeg norskkurs.",
+   "exampleTranslation": "Am Dienstag habe ich Norwegischkurs."
+  },
+  {
+   "word": "onsdag",
+   "gender": "en",
+   "translation": "Mittwoch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "onsdagen",
+    "indefPl": "onsdager",
+    "defPl": "onsdagene"
+   },
+   "drill": false,
+   "example": "Vi ses på onsdag!",
+   "exampleTranslation": "Wir sehen uns am Mittwoch!"
+  },
+  {
+   "word": "torsdag",
+   "gender": "en",
+   "translation": "Donnerstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "torsdagen",
+    "indefPl": "torsdager",
+    "defPl": "torsdagene"
+   },
+   "drill": false,
+   "example": "Om torsdagen spiller jeg fotball.",
+   "exampleTranslation": "Donnerstags spiele ich Fußball."
+  },
+  {
+   "word": "fredag",
+   "gender": "en",
+   "translation": "Freitag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fredagen",
+    "indefPl": "fredager",
+    "defPl": "fredagene"
+   },
+   "drill": false,
+   "example": "Fredag er min favorittdag.",
+   "exampleTranslation": "Freitag ist mein Lieblingstag."
+  },
+  {
+   "word": "lørdag",
+   "gender": "en",
+   "translation": "Samstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lørdagen",
+    "indefPl": "lørdager",
+    "defPl": "lørdagene"
+   },
+   "drill": false,
+   "example": "På lørdag har Kari fest.",
+   "exampleTranslation": "Am Samstag feiert Kari."
+  },
+  {
+   "word": "søndag",
+   "gender": "en",
+   "translation": "Sonntag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søndagen",
+    "indefPl": "søndager",
+    "defPl": "søndagene"
+   },
+   "drill": false,
+   "example": "Om søndagen går vi tur.",
+   "exampleTranslation": "Sonntags gehen wir spazieren."
+  },
+  {
+   "word": "uke",
+   "gender": "ei",
+   "translation": "Woche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uka",
+    "indefPl": "uker",
+    "defPl": "ukene",
+    "defSgAlt": "uken"
+   },
+   "example": "Neste uke er jeg i Oslo.",
+   "exampleTranslation": "Nächste Woche bin ich in Oslo."
+  },
+  {
+   "word": "helg",
+   "gender": "ei",
+   "translation": "Wochenende",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "helga",
+    "indefPl": "helger",
+    "defPl": "helgene",
+    "defSgAlt": "helgen"
+   },
+   "example": "God helg!",
+   "exampleTranslation": "Schönes Wochenende!"
+  },
+  {
+   "word": "kveld",
+   "gender": "en",
+   "translation": "Abend",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvelden",
+    "indefPl": "kvelder",
+    "defPl": "kveldene"
+   },
+   "example": "Hva gjør du i kveld?",
+   "exampleTranslation": "Was machst du heute Abend?"
+  },
+  {
+   "word": "i går",
+   "translation": "gestern",
+   "partOfSpeech": "adverb",
+   "example": "I går var det fint vær.",
+   "exampleTranslation": "Gestern war schönes Wetter."
+  },
+  {
+   "word": "i morgen",
+   "translation": "morgen",
+   "partOfSpeech": "adverb",
+   "example": "Vi ses i morgen.",
+   "exampleTranslation": "Wir sehen uns morgen."
+  },
+  {
+   "word": "neste",
+   "translation": "nächste(r)",
+   "partOfSpeech": "adjective",
+   "example": "Neste uke har jeg ferie.",
+   "exampleTranslation": "Nächste Woche habe ich Urlaub."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken dag er det i dag? – Det er onsdag.",
+   "de": "Welcher Tag ist heute? – Es ist Mittwoch."
+  },
+  {
+   "no": "På fredag skal vi på kino.",
+   "de": "Am Freitag gehen wir ins Kino."
+  },
+  {
+   "no": "Om søndagen sover jeg lenge.",
+   "de": "Sonntags schlafe ich lange."
+  },
+  {
+   "no": "Hva gjør du i helga?",
+   "de": "Was machst du am Wochenende?"
+  },
+  {
+   "no": "Jeg trener om kvelden.",
+   "de": "Ich trainiere abends."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Når har du tid?",
+   "situation": "Zwei Freunde suchen einen Termin.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Nora",
+    "B": "Emil"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi spise middag sammen denne uka?",
+     "translation": "Wollen wir diese Woche zusammen zu Abend essen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne! Passer det på torsdag?",
+     "translation": "Gern! Passt es am Donnerstag?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, om torsdagen har jeg norskkurs. Hva med fredag?",
+     "translation": "Nein, donnerstags habe ich Norwegischkurs. Wie wäre es mit Freitag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Fredag passer fint. Klokka sju?",
+     "translation": "Freitag passt gut. Um sieben?"
+    },
+    {
+     "speaker": "A",
+     "text": "Perfekt. Vi ses på fredag!",
+     "translation": "Perfekt. Wir sehen uns am Freitag!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L04-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har norskkurs ___ tirsdag.",
+   "sentenceTranslation": "Ich habe am Dienstag Norwegischkurs.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E02",
+   "type": "choose_word",
+   "sentence": "___ søndagen går vi tur.",
+   "sentenceTranslation": "Sonntags gehen wir spazieren.",
+   "options": [
+    "Om",
+    "På",
+    "I"
+   ],
+   "answer": "Om",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E03",
+   "type": "choose_word",
+   "sentence": "Hva gjør du i ___?",
+   "sentenceTranslation": "Was machst du heute Abend?",
+   "options": [
+    "kveld",
+    "kvelden",
+    "kvelder"
+   ],
+   "answer": "kveld",
+   "rule": "A1-dagtid"
+  },
+  {
+   "id": "A1-M06-L04-E04",
+   "type": "choose_word",
+   "sentence": "Dagen etter mandag er ___.",
+   "sentenceTranslation": "Der Tag nach Montag ist Dienstag.",
+   "options": [
+    "tirsdag",
+    "torsdag",
+    "onsdag"
+   ],
+   "answer": "tirsdag",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E05",
+   "type": "translate_to_no",
+   "question": "Wir sehen uns am Freitag!",
+   "accepted": [
+    "Vi ses på fredag!"
+   ],
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E06",
+   "type": "translate_to_no",
+   "question": "Samstags schlafe ich lange.",
+   "accepted": [
+    "Om lørdagen sover jeg lenge.",
+    "På lørdager sover jeg lenge.",
+    "Jeg sover lenge om lørdagen."
+   ],
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E07",
+   "type": "translate_to_no",
+   "question": "Was machst du am Wochenende?",
+   "accepted": [
+    "Hva gjør du i helga?"
+   ],
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E08",
+   "type": "fix_error",
+   "question": "Vi ses på Mandag.",
+   "accepted": [
+    "Vi ses på mandag."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Wochentage klein schreiben.",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E09",
+   "type": "fix_error",
+   "question": "Om søndagen jeg sover lenge.",
+   "accepted": [
+    "Om søndagen sover jeg lenge."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Nach «Om søndagen» kommt das Verb.",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M06-L04-E10",
+   "type": "listen_choice",
+   "prompt": "Warum passt Donnerstag nicht?",
+   "audio": "Nei, om torsdagen har jeg norskkurs. Hva med fredag?",
+   "options": [
+    "Sie hat donnerstags Norwegischkurs.",
+    "Sie arbeitet donnerstags.",
+    "Sie ist am Donnerstag verreist."
+   ],
+   "answer": "Sie hat donnerstags Norwegischkurs."
+  },
+  {
+   "id": "A1-M06-L04-E11",
+   "type": "dictation",
+   "audio": "Hva gjør du i helga?",
+   "explanation": "Was machst du am Wochenende?"
+  },
+  {
+   "id": "A1-M06-L04-E12",
+   "type": "dictation",
+   "audio": "Om søndagen går vi tur.",
+   "explanation": "Sonntags gehen wir spazieren."
+  },
+  {
+   "id": "A1-M06-L04-E13",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Woche: Was machst du an welchen Tagen? (5 Sätze)",
+   "useWords": [
+    "om mandagen",
+    "på fredag",
+    "i helga",
+    "jobber",
+    "trener",
+    "handler",
+    "besøker"
+   ],
+   "sample": [
+    "Om mandagen jobber jeg lenge.",
+    "Om tirsdagen og torsdagen har jeg norskkurs.",
+    "Om onsdagen trener jeg.",
+    "På fredag skal jeg på kino.",
+    "I helga besøker jeg familien."
+   ],
+   "criteria": [
+    "Wochentage kleingeschrieben.",
+    "«om …en» für regelmäßig, «på …» für einmalig.",
+    "V2: Beginnt der Satz mit der Zeit, folgt das Verb."
+   ]
+  },
+  {
+   "id": "A1-M06-L04-E14",
+   "type": "speak_record",
+   "text": "Fredag passer fint. Vi ses på fredag!",
+   "translation": "Freitag passt gut. Wir sehen uns am Freitag!"
+  }
+ ]
+}

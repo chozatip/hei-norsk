@@ -1,0 +1,498 @@
+{
+ "id": "A1-M05-L04",
+ "level": "A1",
+ "module": 5,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Bestimmter Plural: bilene, husene",
+ "objectives": [
+  "Den bestimmten Plural mit -ene bilden",
+  "Alle vier Formen eines Substantivs sicher benutzen"
+ ],
+ "prerequisites": [
+  "A1-M05-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-flertall-bestemt",
+   "title": "Die Endung -ene",
+   "explanation": [
+    "Der bestimmte Plural endet fast immer auf -ene: bilene (die Autos), husene (die Häuser), jentene (die Mädchen).",
+    "Endet das Wort auf -e, fällt das -e weg: epler → eplene, hager → hagene.",
+    "Wörter auf -er (Personen) bekommen -ne: lærere → lærerne.",
+    "Ausnahme: barn → barna (die Kinder). Bei et-Wörtern ist -a manchmal möglich: husa, borda (eher gesprochen)."
+   ],
+   "formula": "en bil – bilen – biler – bilene",
+   "table": {
+    "head": [
+     "unbestimmt Sg.",
+     "bestimmt Sg.",
+     "unbestimmt Pl.",
+     "bestimmt Pl."
+    ],
+    "rows": [
+     [
+      "en bil",
+      "bilen",
+      "biler",
+      "bilene"
+     ],
+     [
+      "ei jente",
+      "jenta",
+      "jenter",
+      "jentene"
+     ],
+     [
+      "et hus",
+      "huset",
+      "hus",
+      "husene"
+     ],
+     [
+      "et eple",
+      "eplet",
+      "epler",
+      "eplene"
+     ],
+     [
+      "en lærer",
+      "læreren",
+      "lærere",
+      "lærerne"
+     ],
+     [
+      "et barn",
+      "barnet",
+      "barn",
+      "barna"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Bilene er nye.",
+     "de": "Die Autos sind neu."
+    },
+    {
+     "no": "Barna leker ute.",
+     "de": "Die Kinder spielen draußen."
+    },
+    {
+     "no": "Lærerne er hyggelige.",
+     "de": "Die Lehrer sind nett."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "lærerene",
+     "right": "lærerne",
+     "why": "Bei Wörtern auf -er: -ne statt -ene."
+    },
+    {
+     "wrong": "barnene",
+     "right": "barna",
+     "why": "«barn» hat die besondere Form barna."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "barn",
+   "gender": "et",
+   "translation": "Kind",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barnet",
+    "indefPl": "barn",
+    "defPl": "barna"
+   },
+   "example": "Barna går på skolen.",
+   "exampleTranslation": "Die Kinder gehen in die Schule."
+  },
+  {
+   "word": "sko",
+   "gender": "en",
+   "translation": "Schuh",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skoen",
+    "indefPl": "sko",
+    "defPl": "skoene"
+   },
+   "example": "Skoene er nye.",
+   "exampleTranslation": "Die Schuhe sind neu.",
+   "note": "Plural ohne Endung: sko."
+  },
+  {
+   "word": "klasse",
+   "gender": "en",
+   "translation": "Klasse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klassen",
+    "indefPl": "klasser",
+    "defPl": "klassene"
+   },
+   "example": "Klassene er store.",
+   "exampleTranslation": "Die Klassen sind groß."
+  },
+  {
+   "word": "kollega",
+   "gender": "en",
+   "translation": "Kollege, Kollegin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kollegaen",
+    "indefPl": "kolleger",
+    "defPl": "kollegene"
+   },
+   "example": "Kollegene mine er hyggelige.",
+   "exampleTranslation": "Meine Kollegen sind nett."
+  },
+  {
+   "word": "rose",
+   "gender": "en",
+   "translation": "Rose",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rosen",
+    "indefPl": "roser",
+    "defPl": "rosene"
+   },
+   "example": "Rosene er røde.",
+   "exampleTranslation": "Die Rosen sind rot."
+  },
+  {
+   "word": "time",
+   "gender": "en",
+   "translation": "Stunde; Termin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "timen",
+    "indefPl": "timer",
+    "defPl": "timene"
+   },
+   "example": "Timene er lange.",
+   "exampleTranslation": "Die Stunden sind lang."
+  },
+  {
+   "word": "hyggelig",
+   "translation": "nett, angenehm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hyggelig",
+    "plural": "hyggelige"
+   },
+   "example": "Naboene er hyggelige.",
+   "exampleTranslation": "Die Nachbarn sind nett."
+  },
+  {
+   "word": "ren",
+   "translation": "sauber",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rent",
+    "plural": "rene"
+   },
+   "example": "Rommene er rene.",
+   "exampleTranslation": "Die Zimmer sind sauber."
+  },
+  {
+   "word": "nabo",
+   "gender": "en",
+   "translation": "Nachbar",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "naboen",
+    "indefPl": "naboer",
+    "defPl": "naboene"
+   },
+   "example": "Naboen heter Arne.",
+   "exampleTranslation": "Der Nachbar heißt Arne."
+  },
+  {
+   "word": "ute",
+   "translation": "draußen",
+   "partOfSpeech": "adverb",
+   "example": "Barna er ute.",
+   "exampleTranslation": "Die Kinder sind draußen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor er skoene?",
+   "de": "Wo sind die Schuhe?"
+  },
+  {
+   "no": "Barna er ute.",
+   "de": "Die Kinder sind draußen."
+  },
+  {
+   "no": "Rommene er rene.",
+   "de": "Die Zimmer sind sauber."
+  },
+  {
+   "no": "Naboene er hyggelige.",
+   "de": "Die Nachbarn sind nett."
+  },
+  {
+   "no": "Eplene er på bordet.",
+   "de": "Die Äpfel liegen auf dem Tisch."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Nye naboer",
+   "situation": "Lise erzählt von den neuen Nachbarn.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lise",
+    "B": "Per"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett de nye naboene?",
+     "translation": "Hast du die neuen Nachbarn gesehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, de er veldig hyggelige.",
+     "translation": "Ja, sie sind sehr nett."
+    },
+    {
+     "speaker": "A",
+     "text": "Har de barn?",
+     "translation": "Haben sie Kinder?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, to. Barna leker ute med Emma nå.",
+     "translation": "Ja, zwei. Die Kinder spielen gerade draußen mit Emma."
+    },
+    {
+     "speaker": "A",
+     "text": "Så fint!",
+     "translation": "Wie schön!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M05-L04-E01",
+   "type": "noun_form",
+   "question": "biler",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "bilene"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E02",
+   "type": "noun_form",
+   "question": "hus",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "husene"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E03",
+   "type": "noun_form",
+   "question": "jenter",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "jentene"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E04",
+   "type": "noun_form",
+   "question": "epler",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "eplene"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E05",
+   "type": "noun_form",
+   "question": "lærere",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "lærerne"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E06",
+   "type": "noun_form",
+   "question": "barn",
+   "questionNote": "Bestimmte Form Plural (die …)",
+   "accepted": [
+    "barna"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E07",
+   "type": "choose_word",
+   "sentence": "___ leker i hagen.",
+   "sentenceTranslation": "Die Kinder spielen im Garten.",
+   "options": [
+    "Barna",
+    "Barnene",
+    "Barnet"
+   ],
+   "answer": "Barna",
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E08",
+   "type": "choose_word",
+   "sentence": "Hvor er ___? Jeg finner dem ikke.",
+   "sentenceTranslation": "Wo sind die Schuhe? Ich finde sie nicht.",
+   "options": [
+    "skoene",
+    "skoen",
+    "sko"
+   ],
+   "answer": "skoene",
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E09",
+   "type": "translate_to_no",
+   "question": "Die Autos sind neu.",
+   "accepted": [
+    "Bilene er nye."
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E10",
+   "type": "translate_to_no",
+   "question": "Die Lehrer sind nett.",
+   "accepted": [
+    "Lærerne er hyggelige."
+   ],
+   "rule": "A1-flertall-bestemt",
+   "hints": [
+    {
+     "match": "lærerene",
+     "kind": "form",
+     "explanation": "Bei -er-Wörtern: lærerne."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L04-E11",
+   "type": "translate_to_no",
+   "question": "Die Zimmer sind sauber.",
+   "accepted": [
+    "Rommene er rene."
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E12",
+   "type": "fix_error",
+   "question": "Barnene er ute.",
+   "accepted": [
+    "Barna er ute."
+   ],
+   "errorKind": "form",
+   "explanation": "«barn» hat im bestimmten Plural die Form barna.",
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E13",
+   "type": "fix_error",
+   "question": "Epleene er røde.",
+   "accepted": [
+    "Eplene er røde."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Das -e fällt weg: eplene.",
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E14",
+   "type": "build_sentence",
+   "question": "Die Nachbarn sind sehr nett.",
+   "tokens": [
+    "Naboene",
+    "er",
+    "veldig",
+    "hyggelige."
+   ],
+   "distractors": [
+    "naboer",
+    "har"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M05-L04-E15",
+   "type": "listen_choice",
+   "prompt": "Was machen die Kinder?",
+   "audio": "Barna leker ute med Emma nå.",
+   "options": [
+    "Sie spielen draußen.",
+    "Sie sind in der Schule.",
+    "Sie schlafen."
+   ],
+   "answer": "Sie spielen draußen."
+  },
+  {
+   "id": "A1-M05-L04-E16",
+   "type": "dictation",
+   "audio": "Naboene er hyggelige.",
+   "explanation": "Die Nachbarn sind nett."
+  },
+  {
+   "id": "A1-M05-L04-E17",
+   "type": "dictation",
+   "audio": "Hvor er skoene?",
+   "explanation": "Wo sind die Schuhe?"
+  },
+  {
+   "id": "A1-M05-L04-E18",
+   "type": "open_question",
+   "task": "Schreibe für drei Wörter alle vier Formen auf und bilde mit jeder bestimmten Pluralform einen Satz.",
+   "useWords": [
+    "en …",
+    "…en",
+    "…er",
+    "…ene"
+   ],
+   "sample": [
+    "en bil – bilen – biler – bilene: Bilene er nye.",
+    "et hus – huset – hus – husene: Husene er gamle.",
+    "ei jente – jenta – jenter – jentene: Jentene spiller fotball."
+   ],
+   "criteria": [
+    "Alle vier Formen sind richtig.",
+    "Die bestimmte Pluralform endet auf -ene (Ausnahmen: -erne, barna).",
+    "Jeder Satz hat ein Verb."
+   ]
+  },
+  {
+   "id": "A1-M05-L04-E19",
+   "type": "speak_record",
+   "text": "Barna leker ute med Emma nå.",
+   "translation": "Die Kinder spielen gerade draußen mit Emma."
+  }
+ ]
+}

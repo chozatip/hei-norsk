@@ -1,0 +1,453 @@
+{
+ "id": "A1-M06-L03",
+ "level": "A1",
+ "module": 6,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Die Uhrzeit",
+ "objectives": [
+  "Nach der Uhrzeit fragen",
+  "Volle, halbe und Viertelstunden sagen",
+  "Die Formen «ti på halv», «fem over halv» verstehen"
+ ],
+ "prerequisites": [
+  "A1-M06-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-klokka",
+   "title": "Wie spät ist es?",
+   "explanation": [
+    "Frage: Hva er klokka? / Hvor mye er klokka? Antwort: Klokka er tre. (Es ist drei Uhr.)",
+    "«halv» bezieht sich wie im Deutschen auf die nächste Stunde: halv fire = 3:30.",
+    "kvart over tre = 3:15 · kvart på fire = 3:45 · ti over tre = 3:10.",
+    "Wie in manchen deutschen Regionen: ti på halv fire = 3:20, fem over halv fire = 3:35.",
+    "«um … Uhr» heißt «klokka …»: Jeg kommer klokka sju. Im Alltag nutzt man die 12-Stunden-Uhr; Fahrpläne nutzen 24 Stunden."
+   ],
+   "table": {
+    "head": [
+     "Uhr",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "3:00",
+      "klokka tre"
+     ],
+     [
+      "3:05",
+      "fem over tre"
+     ],
+     [
+      "3:15",
+      "kvart over tre"
+     ],
+     [
+      "3:20",
+      "ti på halv fire"
+     ],
+     [
+      "3:30",
+      "halv fire"
+     ],
+     [
+      "3:35",
+      "fem over halv fire"
+     ],
+     [
+      "3:45",
+      "kvart på fire"
+     ],
+     [
+      "3:50",
+      "ti på fire"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hva er klokka? – Den er halv ni.",
+     "de": "Wie spät ist es? – Es ist halb neun."
+    },
+    {
+     "no": "Toget går klokka kvart over sju.",
+     "de": "Der Zug fährt um Viertel nach sieben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "halv tre (für 3:30)",
+     "right": "halv fire",
+     "why": "«halv» bezieht sich auf die nächste Stunde."
+    },
+    {
+     "wrong": "Jeg kommer på sju.",
+     "right": "Jeg kommer klokka sju.",
+     "why": "«um … Uhr» = klokka …"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "klokke",
+   "gender": "ei",
+   "translation": "Uhr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klokka",
+    "indefPl": "klokker",
+    "defPl": "klokkene",
+    "defSgAlt": "klokken"
+   },
+   "example": "Hva er klokka?",
+   "exampleTranslation": "Wie spät ist es?"
+  },
+  {
+   "word": "time",
+   "gender": "en",
+   "translation": "Stunde; Termin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "timen",
+    "indefPl": "timer",
+    "defPl": "timene"
+   },
+   "example": "Filmen varer to timer.",
+   "exampleTranslation": "Der Film dauert zwei Stunden."
+  },
+  {
+   "word": "tog",
+   "gender": "et",
+   "translation": "Zug",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "toget",
+    "indefPl": "tog",
+    "defPl": "togene"
+   },
+   "example": "Toget går klokka sju.",
+   "exampleTranslation": "Der Zug fährt um sieben."
+  },
+  {
+   "word": "halv",
+   "translation": "halb",
+   "partOfSpeech": "adjective",
+   "example": "Klokka er halv ni.",
+   "exampleTranslation": "Es ist halb neun."
+  },
+  {
+   "word": "kvart",
+   "translation": "Viertel (Uhrzeit)",
+   "partOfSpeech": "phrase",
+   "example": "Klokka er kvart over to.",
+   "exampleTranslation": "Es ist Viertel nach zwei."
+  },
+  {
+   "word": "over",
+   "translation": "nach (Uhrzeit); über",
+   "partOfSpeech": "preposition",
+   "example": "ti over fem",
+   "exampleTranslation": "zehn nach fünf"
+  },
+  {
+   "word": "på",
+   "translation": "vor (Uhrzeit); auf",
+   "partOfSpeech": "preposition",
+   "example": "ti på fem",
+   "exampleTranslation": "zehn vor fünf"
+  },
+  {
+   "word": "begynne",
+   "translation": "anfangen, beginnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begynner",
+    "preteritum": "begynte",
+    "perfektum": "har begynt"
+   },
+   "example": "Filmen begynner klokka åtte.",
+   "exampleTranslation": "Der Film beginnt um acht."
+  },
+  {
+   "word": "vare",
+   "translation": "dauern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "varer",
+    "preteritum": "varte",
+    "perfektum": "har vart"
+   },
+   "example": "Møtet varer en time.",
+   "exampleTranslation": "Das Treffen dauert eine Stunde."
+  },
+  {
+   "word": "sen",
+   "translation": "spät",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sent",
+    "plural": "sene"
+   },
+   "example": "Det er sent.",
+   "exampleTranslation": "Es ist spät."
+  },
+  {
+   "word": "tidlig",
+   "translation": "früh",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tidlig",
+    "plural": "tidlige"
+   },
+   "example": "Jeg står opp tidlig.",
+   "exampleTranslation": "Ich stehe früh auf."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva er klokka?",
+   "de": "Wie spät ist es?"
+  },
+  {
+   "no": "Klokka er kvart over tre.",
+   "de": "Es ist Viertel nach drei."
+  },
+  {
+   "no": "Filmen begynner klokka halv ni.",
+   "de": "Der Film beginnt um halb neun."
+  },
+  {
+   "no": "Toget går ti på sju.",
+   "de": "Der Zug fährt um zehn vor sieben."
+  },
+  {
+   "no": "Det er sent. Jeg går hjem.",
+   "de": "Es ist spät. Ich gehe nach Hause."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På stasjonen",
+   "situation": "Eine Touristin fragt nach dem Zug.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Turist",
+    "B": "Konduktør"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, når går toget til Bergen?",
+     "translation": "Entschuldigung, wann fährt der Zug nach Bergen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det går klokka kvart over åtte.",
+     "translation": "Er fährt um Viertel nach acht."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hva er klokka nå?",
+     "translation": "Und wie spät ist es jetzt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den er fem over halv åtte.",
+     "translation": "Es ist fünf nach halb acht."
+    },
+    {
+     "speaker": "A",
+     "text": "Da har jeg god tid. Takk!",
+     "translation": "Dann habe ich viel Zeit. Danke!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L03-E01",
+   "type": "choose_translation",
+   "question": "Klokka er halv fem.",
+   "options": [
+    "Es ist halb fünf.",
+    "Es ist halb sechs.",
+    "Es ist fünf nach halb."
+   ],
+   "answer": "Es ist halb fünf.",
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E02",
+   "type": "choose_translation",
+   "question": "Klokka er kvart på ti.",
+   "options": [
+    "Es ist Viertel vor zehn.",
+    "Es ist Viertel nach zehn.",
+    "Es ist Viertel vor neun."
+   ],
+   "answer": "Es ist Viertel vor zehn.",
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E03",
+   "type": "choose_translation",
+   "question": "Klokka er ti på halv sju.",
+   "options": [
+    "Es ist 6:20.",
+    "Es ist 6:40.",
+    "Es ist 5:50."
+   ],
+   "answer": "Es ist 6:20.",
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E04",
+   "type": "word_input",
+   "question": "7:30",
+   "questionNote": "Schreibe die Uhrzeit auf Norwegisch.",
+   "accepted": [
+    "halv åtte",
+    "klokka er halv åtte"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E05",
+   "type": "word_input",
+   "question": "2:15",
+   "questionNote": "Schreibe die Uhrzeit auf Norwegisch.",
+   "accepted": [
+    "kvart over to",
+    "klokka er kvart over to"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E06",
+   "type": "word_input",
+   "question": "9:45",
+   "questionNote": "Schreibe die Uhrzeit auf Norwegisch.",
+   "accepted": [
+    "kvart på ti",
+    "klokka er kvart på ti"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E07",
+   "type": "word_input",
+   "question": "4:10",
+   "questionNote": "Schreibe die Uhrzeit auf Norwegisch.",
+   "accepted": [
+    "ti over fire",
+    "klokka er ti over fire"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E08",
+   "type": "translate_to_no",
+   "question": "Wie spät ist es?",
+   "accepted": [
+    "Hva er klokka?",
+    "Hvor mye er klokka?"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E09",
+   "type": "translate_to_no",
+   "question": "Der Film beginnt um acht Uhr.",
+   "accepted": [
+    "Filmen begynner klokka åtte."
+   ],
+   "rule": "A1-klokka",
+   "hints": [
+    {
+     "match": "på åtte",
+     "kind": "word",
+     "explanation": "«um … Uhr» = klokka …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M06-L03-E10",
+   "type": "fix_error",
+   "question": "Klokka er halv tre. (= 3:30)",
+   "accepted": [
+    "Klokka er halv fire.",
+    "Klokka er halv fire. (= 3:30)"
+   ],
+   "errorKind": "meaning",
+   "explanation": "3:30 = halv fire, «halv» bezieht sich auf die nächste Stunde.",
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M06-L03-E11",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Zug nach Bergen?",
+   "audio": "Det går klokka kvart over åtte.",
+   "options": [
+    "8:15",
+    "7:45",
+    "8:45"
+   ],
+   "answer": "8:15"
+  },
+  {
+   "id": "A1-M06-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wie spät ist es?",
+   "audio": "Den er fem over halv åtte.",
+   "options": [
+    "7:35",
+    "8:35",
+    "7:05"
+   ],
+   "answer": "7:35"
+  },
+  {
+   "id": "A1-M06-L03-E13",
+   "type": "dictation",
+   "audio": "Filmen begynner klokka halv ni.",
+   "explanation": "Der Film beginnt um halb neun."
+  },
+  {
+   "id": "A1-M06-L03-E14",
+   "type": "open_question",
+   "task": "Schreibe deinen Tagesplan für morgen mit 4 Uhrzeiten.",
+   "useWords": [
+    "klokka …",
+    "halv",
+    "kvart over",
+    "kvart på",
+    "står opp",
+    "jobber",
+    "spiser",
+    "legger meg"
+   ],
+   "sample": [
+    "Jeg står opp klokka halv sju.",
+    "Jeg begynner å jobbe klokka åtte.",
+    "Jeg spiser lunsj klokka halv tolv.",
+    "Jeg legger meg klokka elleve."
+   ],
+   "criteria": [
+    "Jede Uhrzeit mit «klokka».",
+    "«halv» = 30 Minuten vor der nächsten Stunde.",
+    "Verb an zweiter Stelle."
+   ]
+  },
+  {
+   "id": "A1-M06-L03-E15",
+   "type": "speak_record",
+   "text": "Unnskyld, når går toget til Bergen?",
+   "translation": "Entschuldigung, wann fährt der Zug nach Bergen?"
+  }
+ ]
+}

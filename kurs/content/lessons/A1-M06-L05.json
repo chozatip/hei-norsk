@@ -1,0 +1,448 @@
+{
+ "id": "A1-M06-L05",
+ "level": "A1",
+ "module": 6,
+ "lesson": 5,
+ "kind": "regular",
+ "title": "Ordnungszahlen und Datum",
+ "objectives": [
+  "Ordnungszahlen bilden",
+  "Das Datum sagen und schreiben",
+  "Nach dem Geburtstag fragen"
+ ],
+ "prerequisites": [
+  "A1-M06-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-ordenstall",
+   "title": "Ordnungszahlen",
+   "explanation": [
+    "1.–12. muss man lernen: første, andre, tredje, fjerde, femte, sjette, sjuende, åttende, niende, tiende, ellevte, tolvte.",
+    "Ab 13 kommt meist -de oder -ende dazu: trettende, tjuende, tjueførste, trettiende.",
+    "Man schreibt sie mit Punkt wie im Deutschen: 17. mai."
+   ],
+   "table": {
+    "head": [
+     "Zahl",
+     "Norwegisch",
+     "Zahl",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "1.",
+      "første",
+      "7.",
+      "sjuende"
+     ],
+     [
+      "2.",
+      "andre",
+      "8.",
+      "åttende"
+     ],
+     [
+      "3.",
+      "tredje",
+      "10.",
+      "tiende"
+     ],
+     [
+      "4.",
+      "fjerde",
+      "12.",
+      "tolvte"
+     ],
+     [
+      "5.",
+      "femte",
+      "20.",
+      "tjuende"
+     ],
+     [
+      "6.",
+      "sjette",
+      "31.",
+      "trettiførste"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg bor i andre etasje.",
+     "de": "Ich wohne im zweiten Stock."
+    },
+    {
+     "no": "Det er første gang jeg er i Norge.",
+     "de": "Es ist das erste Mal, dass ich in Norwegen bin."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "toende",
+     "right": "andre",
+     "why": "«der zweite» heißt «andre»."
+    },
+    {
+     "wrong": "treende",
+     "right": "tredje",
+     "why": "«der dritte» heißt «tredje»."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-dato",
+   "title": "Das Datum",
+   "explanation": [
+    "Frage: Hvilken dato er det i dag? Antwort: Det er tolvte mars. (geschrieben: 12. mars)",
+    "«am 3. Mai» = den tredje mai. Monate werden kleingeschrieben.",
+    "Geburtstag: Når har du bursdag? – Jeg har bursdag fjortende juli.",
+    "Jahreszahlen: 1990 = nitten nitti, 2025 = to tusen og tjuefem (oder tjue tjuefem)."
+   ],
+   "examples": [
+    {
+     "no": "17. mai er Norges nasjonaldag.",
+     "de": "Der 17. Mai ist Norwegens Nationalfeiertag."
+    },
+    {
+     "no": "Jeg er født i nitten åttifem.",
+     "de": "Ich bin 1985 geboren."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "første",
+   "translation": "erste(r)",
+   "partOfSpeech": "numeral",
+   "example": "Det er første gang jeg er her.",
+   "exampleTranslation": "Ich bin das erste Mal hier."
+  },
+  {
+   "word": "andre",
+   "translation": "zweite(r); andere",
+   "partOfSpeech": "numeral",
+   "example": "Vi bor i andre etasje.",
+   "exampleTranslation": "Wir wohnen im zweiten Stock."
+  },
+  {
+   "word": "tredje",
+   "translation": "dritte(r)",
+   "partOfSpeech": "numeral",
+   "example": "Hun er den tredje i køen.",
+   "exampleTranslation": "Sie ist die Dritte in der Schlange."
+  },
+  {
+   "word": "fjerde",
+   "translation": "vierte(r)",
+   "partOfSpeech": "numeral",
+   "example": "Det er den fjerde mai i dag.",
+   "exampleTranslation": "Heute ist der vierte Mai."
+  },
+  {
+   "word": "tiende",
+   "translation": "zehnte(r)",
+   "partOfSpeech": "numeral",
+   "example": "Jeg har bursdag tiende juni.",
+   "exampleTranslation": "Ich habe am zehnten Juni Geburtstag."
+  },
+  {
+   "word": "tjuende",
+   "translation": "zwanzigste(r)",
+   "partOfSpeech": "numeral",
+   "example": "Den tjuende april er det ferie.",
+   "exampleTranslation": "Am zwanzigsten April sind Ferien."
+  },
+  {
+   "word": "dato",
+   "gender": "en",
+   "translation": "Datum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "datoen",
+    "indefPl": "datoer",
+    "defPl": "datoene"
+   },
+   "example": "Hvilken dato er det i dag?",
+   "exampleTranslation": "Welches Datum ist heute?"
+  },
+  {
+   "word": "etasje",
+   "gender": "en",
+   "translation": "Stockwerk, Etage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "etasjen",
+    "indefPl": "etasjer",
+    "defPl": "etasjene"
+   },
+   "example": "Jeg bor i tredje etasje.",
+   "exampleTranslation": "Ich wohne im dritten Stock."
+  },
+  {
+   "word": "gang",
+   "gender": "en",
+   "translation": "Mal; Flur",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gangen",
+    "indefPl": "ganger",
+    "defPl": "gangene"
+   },
+   "example": "Det er første gang.",
+   "exampleTranslation": "Es ist das erste Mal."
+  },
+  {
+   "word": "født",
+   "translation": "geboren",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "født",
+    "plural": "fødte"
+   },
+   "example": "Jeg er født i Hamburg.",
+   "exampleTranslation": "Ich bin in Hamburg geboren."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken dato er det i dag?",
+   "de": "Welches Datum ist heute?"
+  },
+  {
+   "no": "Det er tjuende oktober.",
+   "de": "Es ist der zwanzigste Oktober."
+  },
+  {
+   "no": "Når har du bursdag?",
+   "de": "Wann hast du Geburtstag?"
+  },
+  {
+   "no": "Jeg har bursdag fjortende juli.",
+   "de": "Ich habe am vierzehnten Juli Geburtstag."
+  },
+  {
+   "no": "Jeg er født i nitten nittito.",
+   "de": "Ich bin 1992 geboren."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Et skjema",
+   "situation": "Anmeldung beim Arzt: Die Sekretärin fragt nach den Daten.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sekretær",
+    "B": "Lukas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva er fødselsdatoen din?",
+     "translation": "Wie ist dein Geburtsdatum?"
+    },
+    {
+     "speaker": "B",
+     "text": "Tredje februar nitten åttiåtte.",
+     "translation": "Dritter Februar 1988."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvor bor du?",
+     "translation": "Und wo wohnst du?"
+    },
+    {
+     "speaker": "B",
+     "text": "I Storgata ti, i andre etasje.",
+     "translation": "In der Storgata 10, im zweiten Stock."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk. Timen din er tolvte mars klokka ti.",
+     "translation": "Danke. Dein Termin ist am zwölften März um zehn Uhr."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L05-E01",
+   "type": "word_input",
+   "question": "1. (Ordnungszahl als Wort)",
+   "accepted": [
+    "første"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E02",
+   "type": "word_input",
+   "question": "2. (Ordnungszahl als Wort)",
+   "accepted": [
+    "andre"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E03",
+   "type": "word_input",
+   "question": "3. (Ordnungszahl als Wort)",
+   "accepted": [
+    "tredje"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E04",
+   "type": "word_input",
+   "question": "5. (Ordnungszahl als Wort)",
+   "accepted": [
+    "femte"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E05",
+   "type": "word_input",
+   "question": "12. (Ordnungszahl als Wort)",
+   "accepted": [
+    "tolvte"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E06",
+   "type": "word_input",
+   "question": "20. (Ordnungszahl als Wort)",
+   "accepted": [
+    "tjuende"
+   ],
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E07",
+   "type": "choose_word",
+   "sentence": "Jeg bor i ___ etasje (2.).",
+   "sentenceTranslation": "Ich wohne im zweiten Stock.",
+   "options": [
+    "andre",
+    "toende",
+    "to"
+   ],
+   "answer": "andre",
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E08",
+   "type": "choose_word",
+   "sentence": "Det er ___ gang jeg er i Norge.",
+   "sentenceTranslation": "Ich bin das erste Mal in Norwegen.",
+   "options": [
+    "første",
+    "en",
+    "ene"
+   ],
+   "answer": "første",
+   "rule": "A1-ordenstall"
+  },
+  {
+   "id": "A1-M06-L05-E09",
+   "type": "translate_to_no",
+   "question": "Wann hast du Geburtstag?",
+   "accepted": [
+    "Når har du bursdag?"
+   ],
+   "rule": "A1-dato"
+  },
+  {
+   "id": "A1-M06-L05-E10",
+   "type": "translate_to_no",
+   "question": "Heute ist der dritte Mai.",
+   "accepted": [
+    "I dag er det tredje mai.",
+    "Det er tredje mai i dag.",
+    "I dag er det den tredje mai."
+   ],
+   "rule": "A1-dato",
+   "hints": [
+    {
+     "match": "i dag det er",
+     "kind": "order",
+     "explanation": "V2: I dag er det …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M06-L05-E11",
+   "type": "fix_error",
+   "question": "Jeg har bursdag tolvte Mars.",
+   "accepted": [
+    "Jeg har bursdag tolvte mars."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Monate werden kleingeschrieben.",
+   "rule": "A1-dato"
+  },
+  {
+   "id": "A1-M06-L05-E12",
+   "type": "listen_choice",
+   "prompt": "Wann ist Lukas geboren?",
+   "audio": "Tredje februar nitten åttiåtte.",
+   "options": [
+    "3. Februar 1988",
+    "13. Februar 1988",
+    "3. Februar 1998"
+   ],
+   "answer": "3. Februar 1988"
+  },
+  {
+   "id": "A1-M06-L05-E13",
+   "type": "listen_choice",
+   "prompt": "Wann ist der Termin?",
+   "audio": "Timen din er tolvte mars klokka ti.",
+   "options": [
+    "12. März, 10 Uhr",
+    "2. März, 10 Uhr",
+    "12. Mai, 2 Uhr"
+   ],
+   "answer": "12. März, 10 Uhr"
+  },
+  {
+   "id": "A1-M06-L05-E14",
+   "type": "dictation",
+   "audio": "Hvilken dato er det i dag?",
+   "explanation": "Welches Datum ist heute?"
+  },
+  {
+   "id": "A1-M06-L05-E15",
+   "type": "write_message",
+   "task": "Schreibe einer Freundin, wann du Geburtstag hast und wann die Feier ist (Datum und Uhrzeit).",
+   "useWords": [
+    "Jeg har bursdag …",
+    "Festen er …",
+    "klokka …",
+    "Kommer du?"
+   ],
+   "sample": "Hei Lise! Jeg har bursdag tjueandre juni. Festen er lørdag tjuefemte juni klokka sju. Kommer du?",
+   "criteria": [
+    "Datum mit Ordnungszahl (tjueandre juni).",
+    "Monat kleingeschrieben.",
+    "Uhrzeit mit «klokka»."
+   ],
+   "minWords": 15
+  },
+  {
+   "id": "A1-M06-L05-E16",
+   "type": "speak_record",
+   "text": "Jeg har bursdag fjortende juli.",
+   "translation": "Ich habe am vierzehnten Juli Geburtstag."
+  }
+ ]
+}

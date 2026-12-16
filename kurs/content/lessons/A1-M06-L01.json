@@ -1,0 +1,511 @@
+{
+ "id": "A1-M06-L01",
+ "level": "A1",
+ "module": 6,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Zahlen von 0 bis 20",
+ "objectives": [
+  "Die Zahlen von 0 bis 20 sagen und verstehen",
+  "Telefonnummern verstehen",
+  "Nach der Anzahl fragen"
+ ],
+ "prerequisites": [
+  "A1-M05-L05"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-tall-1",
+   "title": "Die Zahlen 0–20",
+   "explanation": [
+    "Die Zahlen 13–19 enden auf -ten (wie im Deutschen -zehn): tretten, fjorten, femten …",
+    "«sju» und «syv» bedeuten beide 7. «sju» ist häufiger.",
+    "Aussprache: «to» wie [tu], «fire» mit kurzem i, «tjue» wie [kjü-e] oder [kjuu-e].",
+    "«en/ei/ett» heißt «eins». Beim Zählen sagt man «en»; vor et-Wörtern «ett»: ett hus."
+   ],
+   "table": {
+    "head": [
+     "Zahl",
+     "Norwegisch",
+     "Zahl",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "0",
+      "null",
+      "11",
+      "elleve"
+     ],
+     [
+      "1",
+      "en / ett",
+      "12",
+      "tolv"
+     ],
+     [
+      "2",
+      "to",
+      "13",
+      "tretten"
+     ],
+     [
+      "3",
+      "tre",
+      "14",
+      "fjorten"
+     ],
+     [
+      "4",
+      "fire",
+      "15",
+      "femten"
+     ],
+     [
+      "5",
+      "fem",
+      "16",
+      "seksten"
+     ],
+     [
+      "6",
+      "seks",
+      "17",
+      "sytten"
+     ],
+     [
+      "7",
+      "sju / syv",
+      "18",
+      "atten"
+     ],
+     [
+      "8",
+      "åtte",
+      "19",
+      "nitten"
+     ],
+     [
+      "9",
+      "ni",
+      "20",
+      "tjue"
+     ],
+     [
+      "10",
+      "ti",
+      "",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har to barn.",
+     "de": "Ich habe zwei Kinder."
+    },
+    {
+     "no": "Bussen kommer om fem minutter.",
+     "de": "Der Bus kommt in fünf Minuten."
+    },
+    {
+     "no": "Hvor mange er dere? – Vi er fire.",
+     "de": "Wie viele seid ihr? – Wir sind vier."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "to hus (gesprochen [to:])",
+     "right": "to [tu:]",
+     "why": "Das o in «to» klingt wie u."
+    },
+    {
+     "wrong": "sexten",
+     "right": "seksten",
+     "why": "Norwegisch schreibt ks statt x."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "null",
+   "translation": "null",
+   "partOfSpeech": "numeral",
+   "example": "Det er null grader.",
+   "exampleTranslation": "Es sind null Grad."
+  },
+  {
+   "word": "to",
+   "translation": "zwei",
+   "partOfSpeech": "numeral",
+   "example": "Jeg har to katter.",
+   "exampleTranslation": "Ich habe zwei Katzen."
+  },
+  {
+   "word": "tre",
+   "translation": "drei",
+   "partOfSpeech": "numeral",
+   "example": "Vi er tre.",
+   "exampleTranslation": "Wir sind drei."
+  },
+  {
+   "word": "fire",
+   "translation": "vier",
+   "partOfSpeech": "numeral",
+   "example": "Hun har fire søsken.",
+   "exampleTranslation": "Sie hat vier Geschwister."
+  },
+  {
+   "word": "fem",
+   "translation": "fünf",
+   "partOfSpeech": "numeral",
+   "example": "Bussen kommer om fem minutter.",
+   "exampleTranslation": "Der Bus kommt in fünf Minuten."
+  },
+  {
+   "word": "seks",
+   "translation": "sechs",
+   "partOfSpeech": "numeral",
+   "example": "Jenta er seks år.",
+   "exampleTranslation": "Das Mädchen ist sechs Jahre alt."
+  },
+  {
+   "word": "sju",
+   "translation": "sieben",
+   "partOfSpeech": "numeral",
+   "example": "En uke har sju dager.",
+   "exampleTranslation": "Eine Woche hat sieben Tage."
+  },
+  {
+   "word": "åtte",
+   "translation": "acht",
+   "partOfSpeech": "numeral",
+   "example": "Jeg står opp klokka åtte.",
+   "exampleTranslation": "Ich stehe um acht Uhr auf."
+  },
+  {
+   "word": "ni",
+   "translation": "neun",
+   "partOfSpeech": "numeral",
+   "example": "Butikken åpner klokka ni.",
+   "exampleTranslation": "Der Laden öffnet um neun Uhr."
+  },
+  {
+   "word": "ti",
+   "translation": "zehn",
+   "partOfSpeech": "numeral",
+   "example": "Det koster ti kroner.",
+   "exampleTranslation": "Das kostet zehn Kronen."
+  },
+  {
+   "word": "elleve",
+   "translation": "elf",
+   "partOfSpeech": "numeral",
+   "example": "Fotballaget har elleve spillere.",
+   "exampleTranslation": "Die Fußballmannschaft hat elf Spieler."
+  },
+  {
+   "word": "tolv",
+   "translation": "zwölf",
+   "partOfSpeech": "numeral",
+   "example": "Et år har tolv måneder.",
+   "exampleTranslation": "Ein Jahr hat zwölf Monate."
+  },
+  {
+   "word": "femten",
+   "translation": "fünfzehn",
+   "partOfSpeech": "numeral",
+   "example": "Han er femten år.",
+   "exampleTranslation": "Er ist fünfzehn Jahre alt."
+  },
+  {
+   "word": "tjue",
+   "translation": "zwanzig",
+   "partOfSpeech": "numeral",
+   "example": "Klassen har tjue elever.",
+   "exampleTranslation": "Die Klasse hat zwanzig Schüler."
+  },
+  {
+   "word": "minutt",
+   "gender": "et",
+   "translation": "Minute",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "minuttet",
+    "indefPl": "minutter",
+    "defPl": "minuttene"
+   },
+   "example": "Vent fem minutter!",
+   "exampleTranslation": "Warte fünf Minuten!"
+  },
+  {
+   "word": "nummer",
+   "gender": "et",
+   "translation": "Nummer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nummeret",
+    "indefPl": "numre",
+    "defPl": "numrene"
+   },
+   "example": "Hva er nummeret ditt?",
+   "exampleTranslation": "Wie ist deine Nummer?"
+  },
+  {
+   "word": "telle",
+   "translation": "zählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "teller",
+    "preteritum": "talte",
+    "perfektum": "har talt"
+   },
+   "example": "Barnet teller til ti.",
+   "exampleTranslation": "Das Kind zählt bis zehn."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg teller til ti: en, to, tre, fire, fem, seks, sju, åtte, ni, ti.",
+   "de": "Ich zähle bis zehn."
+  },
+  {
+   "no": "Hva er telefonnummeret ditt?",
+   "de": "Wie ist deine Telefonnummer?"
+  },
+  {
+   "no": "Det er fire-ni-to, tolv, åtte-null.",
+   "de": "Das ist vier-neun-zwei, zwölf, acht-null."
+  },
+  {
+   "no": "Vi er tolv personer.",
+   "de": "Wir sind zwölf Personen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Telefonnummeret",
+   "situation": "Zwei neue Kollegen tauschen Nummern.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mia",
+    "B": "Leon"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva er telefonnummeret ditt?",
+     "translation": "Wie ist deine Telefonnummer?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er fire-sju-fem, tolv, nitten, åtte.",
+     "translation": "Das ist vier-sieben-fünf, zwölf, neunzehn, acht."
+    },
+    {
+     "speaker": "A",
+     "text": "Fire-sju-fem, tolv, nitten, åtte. Riktig?",
+     "translation": "Vier-sieben-fünf, zwölf, neunzehn, acht. Richtig?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det stemmer. Og ditt?",
+     "translation": "Ja, das stimmt. Und deine?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg sender deg en melding.",
+     "translation": "Ich schicke dir eine Nachricht."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L01-E01",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "sju",
+   "accepted": [
+    "7"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E02",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "tolv",
+   "accepted": [
+    "12"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E03",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "femten",
+   "accepted": [
+    "15"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E04",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "atten",
+   "accepted": [
+    "18"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E05",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "tretten",
+   "accepted": [
+    "13"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E06",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "tjue",
+   "accepted": [
+    "20"
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E07",
+   "type": "choose_word",
+   "sentence": "En uke har ___ dager.",
+   "sentenceTranslation": "Eine Woche hat sieben Tage.",
+   "options": [
+    "sju",
+    "seks",
+    "ni"
+   ],
+   "answer": "sju",
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E08",
+   "type": "choose_word",
+   "sentence": "Et år har ___ måneder.",
+   "sentenceTranslation": "Ein Jahr hat zwölf Monate.",
+   "options": [
+    "tolv",
+    "tjue",
+    "elleve"
+   ],
+   "answer": "tolv",
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E09",
+   "type": "word_input",
+   "question": "16 (als Wort)",
+   "accepted": [
+    "seksten"
+   ],
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E10",
+   "type": "word_input",
+   "question": "14 (als Wort)",
+   "accepted": [
+    "fjorten"
+   ],
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E11",
+   "type": "word_input",
+   "question": "19 (als Wort)",
+   "accepted": [
+    "nitten"
+   ],
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich habe zwei Katzen.",
+   "accepted": [
+    "Jeg har to katter."
+   ],
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E13",
+   "type": "translate_to_no",
+   "question": "Der Bus kommt in fünf Minuten.",
+   "accepted": [
+    "Bussen kommer om fem minutter."
+   ],
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E14",
+   "type": "fix_error",
+   "question": "Han er sexten år.",
+   "accepted": [
+    "Han er seksten år."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Norwegisch schreibt «ks»: seksten.",
+   "rule": "A1-tall-1"
+  },
+  {
+   "id": "A1-M06-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Wie ist Leons Nummer?",
+   "audio": "Det er fire-sju-fem, tolv, nitten, åtte.",
+   "options": [
+    "475 12 19 8",
+    "475 20 19 8",
+    "465 12 90 8"
+   ],
+   "answer": "475 12 19 8"
+  },
+  {
+   "id": "A1-M06-L01-E16",
+   "type": "dictation",
+   "audio": "Vi er tolv personer.",
+   "explanation": "Wir sind zwölf Personen."
+  },
+  {
+   "id": "A1-M06-L01-E17",
+   "type": "open_question",
+   "task": "Schreibe deine (oder eine ausgedachte) Telefonnummer in Worten und zähle von 10 bis 20.",
+   "useWords": [
+    "null",
+    "en",
+    "to",
+    "…",
+    "tjue"
+   ],
+   "sample": [
+    "Nummeret mitt er fire-null-sju, elleve, fjorten, to.",
+    "ti, elleve, tolv, tretten, fjorten, femten, seksten, sytten, atten, nitten, tjue"
+   ],
+   "criteria": [
+    "Alle Zahlwörter sind richtig geschrieben.",
+    "13–19 enden auf -ten.",
+    "ks statt x (seks, seksten)."
+   ]
+  },
+  {
+   "id": "A1-M06-L01-E18",
+   "type": "speak_record",
+   "text": "Det er fire-sju-fem, tolv, nitten, åtte.",
+   "translation": "Das ist vier-sieben-fünf, zwölf, neunzehn, acht."
+  }
+ ]
+}

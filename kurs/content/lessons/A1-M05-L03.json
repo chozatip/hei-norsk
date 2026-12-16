@@ -1,0 +1,519 @@
+{
+ "id": "A1-M05-L03",
+ "level": "A1",
+ "module": 5,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Mehrzahl: biler, hus, epler",
+ "objectives": [
+  "Den unbestimmten Plural bilden",
+  "Die Regel für einsilbige et-Wörter kennen",
+  "Mit Zahlen und «mange» zählen"
+ ],
+ "prerequisites": [
+  "A1-M05-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-flertall",
+   "title": "Der unbestimmte Plural",
+   "explanation": [
+    "Die meisten Substantive bekommen im Plural -er: en bil → biler, ei bok → bøker (mit Umlaut), et eple → epler.",
+    "Endet das Wort auf -e, kommt nur -r dazu: en jente → jenter, en hage → hager.",
+    "Einsilbige et-Wörter bleiben im Plural gleich: et hus → hus, et bord → bord, et barn → barn.",
+    "Wörter auf -er (Personen) bekommen -e: en lærer → lærere, en baker → bakere."
+   ],
+   "formula": "-er · nach -e nur -r · einsilbige et-Wörter: ohne Endung",
+   "table": {
+    "head": [
+     "Singular",
+     "Plural",
+     "Regel"
+    ],
+    "rows": [
+     [
+      "en bil",
+      "biler",
+      "-er"
+     ],
+     [
+      "ei jente",
+      "jenter",
+      "-r"
+     ],
+     [
+      "et eple",
+      "epler",
+      "-r"
+     ],
+     [
+      "et hus",
+      "hus",
+      "einsilbig, et"
+     ],
+     [
+      "et bord",
+      "bord",
+      "einsilbig, et"
+     ],
+     [
+      "en lærer",
+      "lærere",
+      "-er → -ere"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har to biler.",
+     "de": "Wir haben zwei Autos."
+    },
+    {
+     "no": "Det er tre hus her.",
+     "de": "Hier sind drei Häuser."
+    },
+    {
+     "no": "Hun har mange venner.",
+     "de": "Sie hat viele Freunde."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "to huser",
+     "right": "to hus",
+     "why": "Einsilbige et-Wörter haben im Plural keine Endung."
+    },
+    {
+     "wrong": "to jenteer",
+     "right": "to jenter",
+     "why": "Nach -e kommt nur -r."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-mange-noen",
+   "title": "Zahlen, mange, noen",
+   "explanation": [
+    "Nach Zahlen ab 2 und nach «mange» (viele) und «noen» (einige) steht der unbestimmte Plural.",
+    "«en» bedeutet auch «eins»: en bil = ein Auto / ein einziges Auto. Für «ein(e)» bei et-Wörtern: ett hus (genau ein Haus)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg har noen spørsmål.",
+     "de": "Ich habe einige Fragen."
+    },
+    {
+     "no": "Det er mange turister i Bergen.",
+     "de": "In Bergen sind viele Touristen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "spørsmål",
+   "gender": "et",
+   "translation": "Frage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "spørsmålet",
+    "indefPl": "spørsmål",
+    "defPl": "spørsmålene"
+   },
+   "example": "Har du et spørsmål?",
+   "exampleTranslation": "Hast du eine Frage?"
+  },
+  {
+   "word": "lærer",
+   "gender": "en",
+   "translation": "Lehrer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "læreren",
+    "indefPl": "lærere",
+    "defPl": "lærerne"
+   },
+   "example": "Skolen har tjue lærere.",
+   "exampleTranslation": "Die Schule hat zwanzig Lehrer."
+  },
+  {
+   "word": "turist",
+   "gender": "en",
+   "translation": "Tourist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "turisten",
+    "indefPl": "turister",
+    "defPl": "turistene"
+   },
+   "example": "Det er mange turister her.",
+   "exampleTranslation": "Hier sind viele Touristen."
+  },
+  {
+   "word": "blomst",
+   "gender": "en",
+   "translation": "Blume",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "blomsten",
+    "indefPl": "blomster",
+    "defPl": "blomstene"
+   },
+   "example": "Hun kjøper blomster.",
+   "exampleTranslation": "Sie kauft Blumen."
+  },
+  {
+   "word": "skole",
+   "gender": "en",
+   "translation": "Schule",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skolen",
+    "indefPl": "skoler",
+    "defPl": "skolene"
+   },
+   "example": "Byen har tre skoler.",
+   "exampleTranslation": "Die Stadt hat drei Schulen."
+  },
+  {
+   "word": "dag",
+   "gender": "en",
+   "translation": "Tag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dagen",
+    "indefPl": "dager",
+    "defPl": "dagene"
+   },
+   "example": "Jeg er her i fem dager.",
+   "exampleTranslation": "Ich bin fünf Tage hier."
+  },
+  {
+   "word": "ord",
+   "gender": "et",
+   "translation": "Wort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordet",
+    "indefPl": "ord",
+    "defPl": "ordene"
+   },
+   "example": "Jeg lærer nye ord.",
+   "exampleTranslation": "Ich lerne neue Wörter."
+  },
+  {
+   "word": "land",
+   "gender": "et",
+   "translation": "Land",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "landet",
+    "indefPl": "land",
+    "defPl": "landene"
+   },
+   "example": "Hun har bodd i mange land.",
+   "exampleTranslation": "Sie hat in vielen Ländern gewohnt."
+  },
+  {
+   "word": "student",
+   "gender": "en",
+   "translation": "Student",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "studenten",
+    "indefPl": "studenter",
+    "defPl": "studentene"
+   },
+   "example": "Det er tretti studenter i klassen.",
+   "exampleTranslation": "In der Klasse sind dreißig Studenten."
+  },
+  {
+   "word": "mange",
+   "translation": "viele",
+   "partOfSpeech": "adjective",
+   "example": "Vi har mange spørsmål.",
+   "exampleTranslation": "Wir haben viele Fragen."
+  },
+  {
+   "word": "noen",
+   "translation": "einige; jemand",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg har noen venner i Oslo.",
+   "exampleTranslation": "Ich habe einige Freunde in Oslo."
+  },
+  {
+   "word": "ny",
+   "translation": "neu",
+   "partOfSpeech": "adjective",
+   "example": "Jeg lærer nye ord hver dag.",
+   "exampleTranslation": "Ich lerne jeden Tag neue Wörter."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har to katter.",
+   "de": "Ich habe zwei Katzen."
+  },
+  {
+   "no": "Det er fem hus i gata.",
+   "de": "In der Straße sind fünf Häuser."
+  },
+  {
+   "no": "Vi lærer ti nye ord.",
+   "de": "Wir lernen zehn neue Wörter."
+  },
+  {
+   "no": "Hun har mange venner.",
+   "de": "Sie hat viele Freunde."
+  },
+  {
+   "no": "Skolen har tjue lærere.",
+   "de": "Die Schule hat zwanzig Lehrer."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På blomsterbutikken",
+   "situation": "Anna kauft Blumen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Selger",
+    "B": "Anna"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Kan jeg hjelpe deg?",
+     "translation": "Hallo! Kann ich dir helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, takk. Jeg vil gjerne ha noen blomster.",
+     "translation": "Ja, danke. Ich hätte gern ein paar Blumen."
+    },
+    {
+     "speaker": "A",
+     "text": "Roser eller tulipaner?",
+     "translation": "Rosen oder Tulpen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Fem tulipaner, takk.",
+     "translation": "Fünf Tulpen, bitte."
+    },
+    {
+     "speaker": "A",
+     "text": "Vær så god. Det blir hundre kroner.",
+     "translation": "Bitte schön. Das macht hundert Kronen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M05-L03-E01",
+   "type": "noun_form",
+   "question": "en bil",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "biler"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E02",
+   "type": "noun_form",
+   "question": "et hus",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "hus"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E03",
+   "type": "noun_form",
+   "question": "ei jente",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "jenter"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E04",
+   "type": "noun_form",
+   "question": "et eple",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "epler"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E05",
+   "type": "noun_form",
+   "question": "en lærer",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "lærere"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E06",
+   "type": "noun_form",
+   "question": "et ord",
+   "questionNote": "Plural unbestimmt (to …)",
+   "accepted": [
+    "ord"
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det er tre ___ i gata.",
+   "sentenceTranslation": "In der Straße sind drei Häuser.",
+   "options": [
+    "hus",
+    "huser",
+    "husene"
+   ],
+   "answer": "hus",
+   "rule": "A1-flertall",
+   "explanation": "Einsilbiges et-Wort: Plural ohne Endung."
+  },
+  {
+   "id": "A1-M05-L03-E08",
+   "type": "choose_word",
+   "sentence": "Hun har mange ___.",
+   "sentenceTranslation": "Sie hat viele Freunde.",
+   "options": [
+    "venner",
+    "venn",
+    "vennen"
+   ],
+   "answer": "venner",
+   "rule": "A1-mange-noen"
+  },
+  {
+   "id": "A1-M05-L03-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe zwei Fragen.",
+   "accepted": [
+    "Jeg har to spørsmål."
+   ],
+   "rule": "A1-flertall",
+   "hints": [
+    {
+     "match": "to spørsmåler",
+     "kind": "form",
+     "explanation": "«spørsmål» ist ein et-Wort mit langer erster Silbe – im Plural ohne Endung."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L03-E10",
+   "type": "translate_to_no",
+   "question": "Hier sind viele Touristen.",
+   "accepted": [
+    "Det er mange turister her.",
+    "Her er det mange turister."
+   ],
+   "rule": "A1-mange-noen"
+  },
+  {
+   "id": "A1-M05-L03-E11",
+   "type": "translate_to_no",
+   "question": "Wir lernen neue Wörter.",
+   "accepted": [
+    "Vi lærer nye ord."
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E12",
+   "type": "fix_error",
+   "question": "Vi har to huser.",
+   "accepted": [
+    "Vi har to hus."
+   ],
+   "errorKind": "form",
+   "explanation": "Einsilbige et-Wörter: Plural ohne Endung.",
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E13",
+   "type": "fix_error",
+   "question": "Skolen har ti lærerer.",
+   "accepted": [
+    "Skolen har ti lærere."
+   ],
+   "errorKind": "form",
+   "explanation": "Wörter auf -er bekommen nur -e: lærere.",
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M05-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Wie viele Tulpen kauft Anna?",
+   "audio": "Fem tulipaner, takk.",
+   "options": [
+    "Fünf",
+    "Vier",
+    "Zehn"
+   ],
+   "answer": "Fünf"
+  },
+  {
+   "id": "A1-M05-L03-E15",
+   "type": "dictation",
+   "audio": "Jeg har to katter.",
+   "explanation": "Ich habe zwei Katzen."
+  },
+  {
+   "id": "A1-M05-L03-E16",
+   "type": "dictation",
+   "audio": "Det er mange turister her.",
+   "explanation": "Hier sind viele Touristen."
+  },
+  {
+   "id": "A1-M05-L03-E17",
+   "type": "describe_situation",
+   "task": "Was gibt es in deiner Stadt? Schreibe 4 Sätze mit Zahlen oder «mange».",
+   "useWords": [
+    "Det er …",
+    "mange",
+    "to / tre / fem",
+    "skoler",
+    "butikker",
+    "hus",
+    "turister",
+    "parker"
+   ],
+   "sample": [
+    "Det er mange hus i byen.",
+    "Det er tre skoler.",
+    "Det er mange butikker i sentrum.",
+    "Om sommeren er det mange turister."
+   ],
+   "criteria": [
+    "Nach Zahlen und «mange» steht der Plural.",
+    "Einsilbige et-Wörter haben keine Plural-Endung.",
+    "Jeder Satz beginnt mit «Det er» oder einer Ortsangabe."
+   ]
+  },
+  {
+   "id": "A1-M05-L03-E18",
+   "type": "speak_record",
+   "text": "Jeg vil gjerne ha noen blomster.",
+   "translation": "Ich hätte gern ein paar Blumen."
+  }
+ ]
+}

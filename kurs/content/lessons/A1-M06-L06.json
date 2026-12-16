@@ -1,0 +1,553 @@
+{
+ "id": "A1-M06-L06",
+ "level": "A1",
+ "module": 6,
+ "lesson": 6,
+ "kind": "regular",
+ "title": "Monate und Jahreszeiten",
+ "objectives": [
+  "Die Monate und Jahreszeiten kennen",
+  "«i juli», «om sommeren», «i sommer» richtig benutzen",
+  "Über das Wetter in den Jahreszeiten sprechen"
+ ],
+ "prerequisites": [
+  "A1-M06-L05"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-maaneder",
+   "title": "Monate",
+   "explanation": [
+    "januar, februar, mars, april, mai, juni, juli, august, september, oktober, november, desember – kleingeschrieben.",
+    "«im Juli» = i juli."
+   ],
+   "examples": [
+    {
+     "no": "I juli er det sommerferie.",
+     "de": "Im Juli sind Sommerferien."
+    },
+    {
+     "no": "Jeg er født i mars.",
+     "de": "Ich bin im März geboren."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mars",
+     "right": "mars",
+     "why": "Monate klein schreiben."
+    },
+    {
+     "wrong": "Mai (für «Mai»)",
+     "right": "mai",
+     "why": "Klein: mai."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-aarstider",
+   "title": "Jahreszeiten",
+   "explanation": [
+    "vår (Frühling), sommer (Sommer), høst (Herbst), vinter (Winter).",
+    "Regelmäßig/allgemein: om våren, om sommeren, om høsten, om vinteren.",
+    "Dieses Jahr (jetzt, bald, gerade vorbei): i vår, i sommer, i høst, i vinter."
+   ],
+   "table": {
+    "head": [
+     "Jahreszeit",
+     "allgemein",
+     "diese/n …"
+    ],
+    "rows": [
+     [
+      "våren",
+      "om våren",
+      "i vår"
+     ],
+     [
+      "sommeren",
+      "om sommeren",
+      "i sommer"
+     ],
+     [
+      "høsten",
+      "om høsten",
+      "i høst"
+     ],
+     [
+      "vinteren",
+      "om vinteren",
+      "i vinter"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Om vinteren er det kaldt og mørkt.",
+     "de": "Im Winter ist es kalt und dunkel."
+    },
+    {
+     "no": "I sommer reiser vi til Nord-Norge.",
+     "de": "Diesen Sommer reisen wir nach Nordnorwegen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "i vinteren",
+     "right": "om vinteren",
+     "why": "Allgemein: «om vinteren»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "måned",
+   "gender": "en",
+   "translation": "Monat",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "måneden",
+    "indefPl": "måneder",
+    "defPl": "månedene"
+   },
+   "example": "Et år har tolv måneder.",
+   "exampleTranslation": "Ein Jahr hat zwölf Monate."
+  },
+  {
+   "word": "vår",
+   "gender": "en",
+   "translation": "Frühling",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "våren",
+    "indefPl": "vårer",
+    "defPl": "vårene"
+   },
+   "example": "Om våren blir det lyst.",
+   "exampleTranslation": "Im Frühling wird es hell."
+  },
+  {
+   "word": "sommer",
+   "gender": "en",
+   "translation": "Sommer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sommeren",
+    "indefPl": "somrer",
+    "defPl": "somrene"
+   },
+   "example": "Om sommeren er det varmt.",
+   "exampleTranslation": "Im Sommer ist es warm."
+  },
+  {
+   "word": "høst",
+   "gender": "en",
+   "translation": "Herbst",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "høsten",
+    "indefPl": "høster",
+    "defPl": "høstene"
+   },
+   "example": "Om høsten regner det mye.",
+   "exampleTranslation": "Im Herbst regnet es viel."
+  },
+  {
+   "word": "vinter",
+   "gender": "en",
+   "translation": "Winter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vinteren",
+    "indefPl": "vintrer",
+    "defPl": "vintrene"
+   },
+   "example": "Om vinteren går vi på ski.",
+   "exampleTranslation": "Im Winter fahren wir Ski."
+  },
+  {
+   "word": "ferie",
+   "gender": "en",
+   "translation": "Ferien, Urlaub",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ferien",
+    "indefPl": "ferier",
+    "defPl": "feriene"
+   },
+   "example": "Jeg har ferie i juli.",
+   "exampleTranslation": "Ich habe im Juli Urlaub."
+  },
+  {
+   "word": "snø",
+   "gender": "en",
+   "translation": "Schnee",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det er mye snø i januar.",
+   "exampleTranslation": "Im Januar liegt viel Schnee."
+  },
+  {
+   "word": "kald",
+   "translation": "kalt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kaldt",
+    "plural": "kalde"
+   },
+   "example": "Det er kaldt i dag.",
+   "exampleTranslation": "Heute ist es kalt."
+  },
+  {
+   "word": "varm",
+   "translation": "warm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "varmt",
+    "plural": "varme"
+   },
+   "example": "Det er varmt om sommeren.",
+   "exampleTranslation": "Im Sommer ist es warm."
+  },
+  {
+   "word": "mørk",
+   "translation": "dunkel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mørkt",
+    "plural": "mørke"
+   },
+   "example": "Om vinteren er det mørkt.",
+   "exampleTranslation": "Im Winter ist es dunkel."
+  },
+  {
+   "word": "lys",
+   "translation": "hell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lyst",
+    "plural": "lyse"
+   },
+   "example": "Om sommeren er det lyst hele natta.",
+   "exampleTranslation": "Im Sommer ist es die ganze Nacht hell."
+  },
+  {
+   "word": "regne",
+   "translation": "regnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "regner",
+    "preteritum": "regnet",
+    "perfektum": "har regnet"
+   },
+   "example": "Det regner i Bergen.",
+   "exampleTranslation": "In Bergen regnet es."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken måned er det nå? – Det er november.",
+   "de": "Welcher Monat ist jetzt? – Es ist November."
+  },
+  {
+   "no": "Om vinteren er det kaldt og mørkt.",
+   "de": "Im Winter ist es kalt und dunkel."
+  },
+  {
+   "no": "Om sommeren er det lyst hele natta i Nord-Norge.",
+   "de": "Im Sommer ist es in Nordnorwegen die ganze Nacht hell."
+  },
+  {
+   "no": "I sommer reiser vi til Lofoten.",
+   "de": "Diesen Sommer reisen wir zu den Lofoten."
+  },
+  {
+   "no": "Jeg liker høsten best.",
+   "de": "Den Herbst mag ich am liebsten."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Favorittårstid",
+   "situation": "Zwei Kollegen in der Pause sprechen über Jahreszeiten.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Paul"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvilken årstid liker du best?",
+     "translation": "Welche Jahreszeit magst du am liebsten?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg liker vinteren. Jeg elsker å gå på ski.",
+     "translation": "Ich mag den Winter. Ich liebe Skifahren."
+    },
+    {
+     "speaker": "A",
+     "text": "Men det er så mørkt om vinteren!",
+     "translation": "Aber im Winter ist es so dunkel!"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men snøen er fin. Og du?",
+     "translation": "Ja, aber der Schnee ist schön. Und du?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg liker sommeren. Da er det lyst hele natta.",
+     "translation": "Ich mag den Sommer. Da ist es die ganze Nacht hell."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L06-E01",
+   "type": "choose_word",
+   "sentence": "___ vinteren går vi på ski.",
+   "sentenceTranslation": "Im Winter fahren wir Ski.",
+   "options": [
+    "Om",
+    "I",
+    "På"
+   ],
+   "answer": "Om",
+   "rule": "A1-aarstider"
+  },
+  {
+   "id": "A1-M06-L06-E02",
+   "type": "choose_word",
+   "sentence": "___ sommer reiser vi til Lofoten.",
+   "sentenceTranslation": "Diesen Sommer reisen wir zu den Lofoten.",
+   "options": [
+    "I",
+    "Om",
+    "På"
+   ],
+   "answer": "I",
+   "rule": "A1-aarstider"
+  },
+  {
+   "id": "A1-M06-L06-E03",
+   "type": "choose_word",
+   "sentence": "Jeg har bursdag ___ mai.",
+   "sentenceTranslation": "Ich habe im Mai Geburtstag.",
+   "options": [
+    "i",
+    "om",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "A1-maaneder"
+  },
+  {
+   "id": "A1-M06-L06-E04",
+   "type": "choose_word",
+   "sentence": "Måneden etter juni er ___.",
+   "sentenceTranslation": "Der Monat nach Juni ist Juli.",
+   "options": [
+    "juli",
+    "mai",
+    "august"
+   ],
+   "answer": "juli",
+   "rule": "A1-maaneder"
+  },
+  {
+   "id": "A1-M06-L06-E05",
+   "type": "translate_to_no",
+   "question": "Im Winter ist es kalt.",
+   "accepted": [
+    "Om vinteren er det kaldt.",
+    "Det er kaldt om vinteren."
+   ],
+   "rule": "A1-aarstider",
+   "hints": [
+    {
+     "match": "i vinteren",
+     "kind": "word",
+     "explanation": "Allgemein: «om vinteren»."
+    },
+    {
+     "match": "om vinteren det er",
+     "kind": "order",
+     "explanation": "V2: Om vinteren er det …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M06-L06-E06",
+   "type": "translate_to_no",
+   "question": "Ich habe im Juli Urlaub.",
+   "accepted": [
+    "Jeg har ferie i juli."
+   ],
+   "rule": "A1-maaneder"
+  },
+  {
+   "id": "A1-M06-L06-E07",
+   "type": "translate_to_no",
+   "question": "Diesen Herbst lerne ich Norwegisch.",
+   "accepted": [
+    "I høst lærer jeg norsk.",
+    "Jeg lærer norsk i høst."
+   ],
+   "rule": "A1-aarstider"
+  },
+  {
+   "id": "A1-M06-L06-E08",
+   "type": "fix_error",
+   "question": "I sommeren er det varmt.",
+   "accepted": [
+    "Om sommeren er det varmt."
+   ],
+   "errorKind": "word",
+   "explanation": "Allgemein: «om sommeren».",
+   "rule": "A1-aarstider"
+  },
+  {
+   "id": "A1-M06-L06-E09",
+   "type": "fix_error",
+   "question": "Jeg er født i Desember.",
+   "accepted": [
+    "Jeg er født i desember."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Monate klein.",
+   "rule": "A1-maaneder"
+  },
+  {
+   "id": "A1-M06-L06-E10",
+   "type": "listen_choice",
+   "prompt": "Warum mag Paul den Winter?",
+   "audio": "Jeg liker vinteren. Jeg elsker å gå på ski.",
+   "options": [
+    "Er fährt gern Ski.",
+    "Es ist dunkel.",
+    "Er hat Urlaub."
+   ],
+   "answer": "Er fährt gern Ski."
+  },
+  {
+   "id": "A1-M06-L06-E11",
+   "type": "listen_choice",
+   "prompt": "Welcher Monat?",
+   "audio": "september",
+   "options": [
+    "September",
+    "November",
+    "Dezember"
+   ],
+   "answer": "September"
+  },
+  {
+   "id": "A1-M06-L06-E12",
+   "type": "dictation",
+   "audio": "Om vinteren er det kaldt og mørkt.",
+   "explanation": "Im Winter ist es kalt und dunkel."
+  },
+  {
+   "id": "A1-M06-L06-E13",
+   "type": "reading",
+   "title": "Årstider i Norge",
+   "text": [
+    {
+     "no": "Norge har fire årstider.",
+     "de": "Norwegen hat vier Jahreszeiten."
+    },
+    {
+     "no": "Om vinteren er det kaldt, og det er mye snø.",
+     "de": "Im Winter ist es kalt, und es liegt viel Schnee."
+    },
+    {
+     "no": "I desember er det mørkt nesten hele dagen i nord.",
+     "de": "Im Dezember ist es im Norden fast den ganzen Tag dunkel."
+    },
+    {
+     "no": "Om våren blir det lyst og varmere.",
+     "de": "Im Frühling wird es hell und wärmer."
+    },
+    {
+     "no": "Om sommeren er det lyst hele natta. Mange har ferie i juli.",
+     "de": "Im Sommer ist es die ganze Nacht hell. Viele haben im Juli Urlaub."
+    },
+    {
+     "no": "Om høsten regner det mye, særlig i Bergen.",
+     "de": "Im Herbst regnet es viel, besonders in Bergen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann haben viele Norweger Urlaub?",
+     "options": [
+      "Im Juli",
+      "Im Dezember",
+      "Im Oktober"
+     ],
+     "answer": "Im Juli"
+    },
+    {
+     "q": "Wie ist es im Dezember im Norden?",
+     "options": [
+      "Fast den ganzen Tag dunkel",
+      "Die ganze Nacht hell",
+      "Sehr warm"
+     ],
+     "answer": "Fast den ganzen Tag dunkel"
+    },
+    {
+     "q": "Wo regnet es im Herbst besonders viel?",
+     "options": [
+      "In Bergen",
+      "In Oslo",
+      "In Tromsø"
+     ],
+     "answer": "In Bergen"
+    }
+   ]
+  },
+  {
+   "id": "A1-M06-L06-E14",
+   "type": "open_question",
+   "task": "Welche Jahreszeit magst du am liebsten und warum? Schreibe 3–4 Sätze.",
+   "useWords": [
+    "Jeg liker … best.",
+    "om sommeren / om vinteren",
+    "Da er det …",
+    "kaldt",
+    "varmt",
+    "lyst",
+    "mørkt",
+    "snø"
+   ],
+   "sample": [
+    "Jeg liker våren best.",
+    "Om våren blir det lyst og varmt.",
+    "Da går jeg mye tur.",
+    "I mai har jeg også bursdag."
+   ],
+   "criteria": [
+    "Jahreszeiten mit «om …en» (allgemein).",
+    "Monate mit «i», kleingeschrieben.",
+    "Adjektiv nach «det er» mit -t: kaldt, varmt, lyst."
+   ]
+  },
+  {
+   "id": "A1-M06-L06-E15",
+   "type": "speak_record",
+   "text": "Om sommeren er det lyst hele natta.",
+   "translation": "Im Sommer ist es die ganze Nacht hell."
+  }
+ ]
+}
