@@ -327,19 +327,73 @@
      "id": "A1-M13",
      "number": 13,
      "title": "Modalverben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M13-L01",
+       "title": "Können: kan"
+      },
+      {
+       "id": "A1-M13-L02",
+       "title": "Wollen: vil, vil gjerne"
+      },
+      {
+       "id": "A1-M13-L03",
+       "title": "Pläne: skal"
+      },
+      {
+       "id": "A1-M13-L04",
+       "title": "Müssen und sollten: må, bør"
+      },
+      {
+       "id": "A1-M13-L05",
+       "title": "Infinitiv mit und ohne «å»"
+      }
+     ]
     },
     {
      "id": "A1-M14",
      "number": 14,
      "title": "Erste Schritte in der Vergangenheit",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M14-L01",
+       "title": "Präteritum: jobbet, spiste"
+      },
+      {
+       "id": "A1-M14-L02",
+       "title": "Präteritum: prøvde, bodde"
+      },
+      {
+       "id": "A1-M14-L03",
+       "title": "Unregelmäßige Verben im Präteritum"
+      },
+      {
+       "id": "A1-M14-L04",
+       "title": "Von einem vergangenen Tag erzählen"
+      }
+     ]
     },
     {
      "id": "A1-M15",
      "number": 15,
      "title": "Abschlusswiederholung und Prüfung A1",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M15-L01",
+       "title": "Wiederholung: Grammatik A1",
+       "kind": "review"
+      },
+      {
+       "id": "A1-M15-L02",
+       "title": "Wiederholung: Alltagssituationen",
+       "kind": "review"
+      },
+      {
+       "id": "A1-M15-L03",
+       "title": "Probeprüfung A1",
+       "kind": "review"
+      }
+     ]
     }
    ]
   },

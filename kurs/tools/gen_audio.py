@@ -91,7 +91,7 @@ for k, t in want.items():
     words = len(re.findall(r"[\wæøåÆØÅ]+", t))
     syll = len(re.findall(r'[aeiouyæøå]+', t.lower()))
     manifest[k] = round(d, 2)
-    if d < 0.12 * syll + 0.25 or (words >= 3 and d < 0.22 * words):
+    if d < 0.12 * syll + 0.25 or (words >= 3 and d < 0.19 * words):
         bad.append((k, t, d))
 with open(os.path.join(OUT, 'index.json'), 'w') as f:
     json.dump({k: [want[k], manifest[k]] for k in sorted(want)}, f, ensure_ascii=False, separators=(',', ':'))

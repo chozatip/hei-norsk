@@ -1,0 +1,661 @@
+{
+ "id": "A1-M14-L03",
+ "level": "A1",
+ "module": 14,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Unregelmäßige Verben im Präteritum",
+ "objectives": [
+  "Die häufigsten unregelmäßigen Präteritumformen kennen",
+  "var und hadde sicher benutzen"
+ ],
+ "prerequisites": [
+  "A1-M14-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-pret-sterk",
+   "title": "Die wichtigsten unregelmäßigen Formen",
+   "explanation": [
+    "Viele häufige Verben ändern im Präteritum ihren Vokal – wie im Deutschen (gehen → ging):",
+    "være → var · ha → hadde · gå → gikk · komme → kom · se → så · ta → tok · gjøre → gjorde · si → sa · få → fikk · drikke → drakk · sove → sov · skrive → skrev · finne → fant · gi → ga · stå → sto · sitte → satt · ligge → lå · bli → ble · dra → dro · vite → visste.",
+    "Diese Formen sollte man auswendig lernen – sie kommen ständig vor."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präsens",
+     "Präteritum",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "være",
+      "er",
+      "var",
+      "sein"
+     ],
+     [
+      "ha",
+      "har",
+      "hadde",
+      "haben"
+     ],
+     [
+      "gå",
+      "går",
+      "gikk",
+      "gehen"
+     ],
+     [
+      "komme",
+      "kommer",
+      "kom",
+      "kommen"
+     ],
+     [
+      "se",
+      "ser",
+      "så",
+      "sehen"
+     ],
+     [
+      "ta",
+      "tar",
+      "tok",
+      "nehmen"
+     ],
+     [
+      "gjøre",
+      "gjør",
+      "gjorde",
+      "tun"
+     ],
+     [
+      "si",
+      "sier",
+      "sa",
+      "sagen"
+     ],
+     [
+      "få",
+      "får",
+      "fikk",
+      "bekommen"
+     ],
+     [
+      "drikke",
+      "drikker",
+      "drakk",
+      "trinken"
+     ],
+     [
+      "sove",
+      "sover",
+      "sov",
+      "schlafen"
+     ],
+     [
+      "skrive",
+      "skriver",
+      "skrev",
+      "schreiben"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "I går var jeg syk.",
+     "de": "Gestern war ich krank."
+    },
+    {
+     "no": "Vi hadde det fint.",
+     "de": "Wir hatten es schön."
+    },
+    {
+     "no": "Hun gikk hjem klokka ti.",
+     "de": "Sie ist um zehn nach Hause gegangen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg gåtte.",
+     "right": "Jeg gikk.",
+     "why": "«gå» ist unregelmäßig: gikk."
+    },
+    {
+     "wrong": "Han sier i går …",
+     "right": "Han sa i går …",
+     "why": "Präteritum von si: sa."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "være",
+   "translation": "sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "er",
+    "preteritum": "var",
+    "perfektum": "har vært"
+   },
+   "example": "Det var kaldt i går.",
+   "exampleTranslation": "Gestern war es kalt."
+  },
+  {
+   "word": "ha",
+   "translation": "haben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "har",
+    "preteritum": "hadde",
+    "perfektum": "har hatt"
+   },
+   "example": "Vi hadde det gøy.",
+   "exampleTranslation": "Wir hatten Spaß."
+  },
+  {
+   "word": "komme",
+   "translation": "kommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer",
+    "preteritum": "kom",
+    "perfektum": "har kommet"
+   },
+   "example": "Hun kom for sent.",
+   "exampleTranslation": "Sie kam zu spät."
+  },
+  {
+   "word": "gjøre",
+   "translation": "tun, machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjør",
+    "preteritum": "gjorde",
+    "perfektum": "har gjort"
+   },
+   "example": "Hva gjorde du i går?",
+   "exampleTranslation": "Was hast du gestern gemacht?"
+  },
+  {
+   "word": "si",
+   "translation": "sagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sier",
+    "preteritum": "sa",
+    "perfektum": "har sagt"
+   },
+   "example": "Hva sa du?",
+   "exampleTranslation": "Was hast du gesagt?"
+  },
+  {
+   "word": "få",
+   "translation": "bekommen, dürfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "får",
+    "preteritum": "fikk",
+    "perfektum": "har fått"
+   },
+   "example": "Jeg fikk en gave.",
+   "exampleTranslation": "Ich habe ein Geschenk bekommen."
+  },
+  {
+   "word": "skrive",
+   "translation": "schreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skriver",
+    "preteritum": "skrev",
+    "perfektum": "har skrevet"
+   },
+   "example": "Hun skrev et brev.",
+   "exampleTranslation": "Sie hat einen Brief geschrieben."
+  },
+  {
+   "word": "gi",
+   "translation": "geben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gir",
+    "preteritum": "ga",
+    "perfektum": "har gitt"
+   },
+   "example": "Han ga meg en blomst.",
+   "exampleTranslation": "Er hat mir eine Blume gegeben."
+  },
+  {
+   "word": "vite",
+   "translation": "wissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vet",
+    "preteritum": "visste",
+    "perfektum": "har visst"
+   },
+   "example": "Jeg visste ikke det.",
+   "exampleTranslation": "Das wusste ich nicht."
+  },
+  {
+   "word": "drikke",
+   "translation": "trinken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drikker",
+    "preteritum": "drakk",
+    "perfektum": "har drukket"
+   },
+   "example": "Vi drakk kaffe.",
+   "exampleTranslation": "Wir haben Kaffee getrunken."
+  },
+  {
+   "word": "gave",
+   "gender": "en",
+   "translation": "Geschenk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gaven",
+    "indefPl": "gaver",
+    "defPl": "gavene"
+   },
+   "example": "Takk for gaven!",
+   "exampleTranslation": "Danke für das Geschenk!"
+  },
+  {
+   "word": "brev",
+   "gender": "et",
+   "translation": "Brief",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "brevet",
+    "indefPl": "brev",
+    "defPl": "brevene"
+   },
+   "example": "Jeg fikk et brev.",
+   "exampleTranslation": "Ich habe einen Brief bekommen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I går var det fint vær.",
+   "de": "Gestern war schönes Wetter."
+  },
+  {
+   "no": "Vi gikk en tur og drakk kaffe.",
+   "de": "Wir sind spazieren gegangen und haben Kaffee getrunken."
+  },
+  {
+   "no": "Hun kom hjem sent.",
+   "de": "Sie kam spät nach Hause."
+  },
+  {
+   "no": "Jeg fikk en fin gave.",
+   "de": "Ich habe ein schönes Geschenk bekommen."
+  },
+  {
+   "no": "Hva sa han? – Han sa at han var trøtt.",
+   "de": "Was hat er gesagt? – Er hat gesagt, dass er müde war."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bursdagen",
+   "situation": "Am Tag nach einer Geburtstagsfeier.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Linn",
+    "B": "Ali"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan var bursdagen din?",
+     "translation": "Wie war dein Geburtstag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den var kjempefin! Mange venner kom.",
+     "translation": "Er war super! Viele Freunde sind gekommen."
+    },
+    {
+     "speaker": "A",
+     "text": "Fikk du mange gaver?",
+     "translation": "Hast du viele Geschenke bekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og mamma ga meg en ny sykkel.",
+     "translation": "Ja, und Mama hat mir ein neues Fahrrad geschenkt."
+    },
+    {
+     "speaker": "A",
+     "text": "Så heldig! Hva gjorde dere?",
+     "translation": "Was für ein Glück! Was habt ihr gemacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi spiste kake, og etterpå gikk vi på kino. Jeg sov til tolv i dag!",
+     "translation": "Wir haben Kuchen gegessen und danach sind wir ins Kino gegangen. Ich habe heute bis zwölf geschlafen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M14-L03-E01",
+   "type": "verb_conjugation",
+   "question": "å være → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "var",
+    "jeg var"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E02",
+   "type": "verb_conjugation",
+   "question": "å ha → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "hadde",
+    "jeg hadde"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E03",
+   "type": "verb_conjugation",
+   "question": "å gå → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "gikk",
+    "jeg gikk"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E04",
+   "type": "verb_conjugation",
+   "question": "å komme → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "kom",
+    "jeg kom"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E05",
+   "type": "verb_conjugation",
+   "question": "å se → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "så",
+    "jeg så"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E06",
+   "type": "verb_conjugation",
+   "question": "å ta → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "tok",
+    "jeg tok"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E07",
+   "type": "verb_conjugation",
+   "question": "å gjøre → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "gjorde",
+    "jeg gjorde"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E08",
+   "type": "verb_conjugation",
+   "question": "å få → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "fikk",
+    "jeg fikk"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E09",
+   "type": "verb_conjugation",
+   "question": "å sove → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "sov",
+    "jeg sov"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E10",
+   "type": "verb_conjugation",
+   "question": "å drikke → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "drakk",
+    "jeg drakk"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E11",
+   "type": "choose_word",
+   "sentence": "I går ___ jeg syk.",
+   "sentenceTranslation": "Gestern war ich krank.",
+   "options": [
+    "var",
+    "er",
+    "været"
+   ],
+   "answer": "var",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E12",
+   "type": "choose_word",
+   "sentence": "Vi ___ det veldig fint.",
+   "sentenceTranslation": "Wir hatten es sehr schön.",
+   "options": [
+    "hadde",
+    "har",
+    "hatt"
+   ],
+   "answer": "hadde",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E13",
+   "type": "choose_word",
+   "sentence": "Hun ___ hjem klokka ti.",
+   "sentenceTranslation": "Sie ist um zehn nach Hause gegangen.",
+   "options": [
+    "gikk",
+    "gådde",
+    "går"
+   ],
+   "answer": "gikk",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E14",
+   "type": "change_tense",
+   "question": "Vi tar bussen.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi tok bussen."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E15",
+   "type": "change_tense",
+   "question": "Hva gjør du?",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Hva gjorde du?"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E16",
+   "type": "translate_to_no",
+   "question": "Gestern war es kalt.",
+   "accepted": [
+    "I går var det kaldt.",
+    "Det var kaldt i går."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E17",
+   "type": "translate_to_no",
+   "question": "Ich habe ein Geschenk bekommen.",
+   "accepted": [
+    "Jeg fikk en gave.",
+    "Jeg fikk ei gave."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E18",
+   "type": "translate_to_no",
+   "question": "Was hast du gestern gemacht?",
+   "accepted": [
+    "Hva gjorde du i går?"
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E19",
+   "type": "translate_to_no",
+   "question": "Das wusste ich nicht.",
+   "accepted": [
+    "Jeg visste ikke det.",
+    "Det visste jeg ikke."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E20",
+   "type": "fix_error",
+   "question": "Han gådde til jobben.",
+   "accepted": [
+    "Han gikk til jobben."
+   ],
+   "errorKind": "form",
+   "explanation": "«gå» → gikk.",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E21",
+   "type": "fix_error",
+   "question": "Vi haddet det gøy.",
+   "accepted": [
+    "Vi hadde det gøy."
+   ],
+   "errorKind": "form",
+   "explanation": "«ha» → hadde.",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was hat Ali von seiner Mutter bekommen?",
+   "audio": "Ja, og mamma ga meg en ny sykkel.",
+   "options": [
+    "Ein neues Fahrrad",
+    "Einen Kuchen",
+    "Kinokarten"
+   ],
+   "answer": "Ein neues Fahrrad"
+  },
+  {
+   "id": "A1-M14-L03-E23",
+   "type": "listen_choice",
+   "prompt": "Bis wann hat Ali geschlafen?",
+   "audio": "Jeg sov til tolv i dag!",
+   "options": [
+    "Bis zwölf",
+    "Bis zehn",
+    "Bis zwei"
+   ],
+   "answer": "Bis zwölf"
+  },
+  {
+   "id": "A1-M14-L03-E24",
+   "type": "dictation",
+   "audio": "I går var det fint vær.",
+   "explanation": "Gestern war schönes Wetter."
+  },
+  {
+   "id": "A1-M14-L03-E25",
+   "type": "dictation",
+   "audio": "Vi gikk en tur og drakk kaffe.",
+   "explanation": "Wir sind spazieren gegangen und haben Kaffee getrunken."
+  },
+  {
+   "id": "A1-M14-L03-E26",
+   "type": "retell",
+   "task": "Erzähle den Dialog «Bursdagen» in 4–5 Sätzen nach (Präteritum, 3. Person: Ali …).",
+   "useWords": [
+    "Ali hadde …",
+    "mange venner kom",
+    "han fikk",
+    "mora ga ham",
+    "de spiste",
+    "de gikk",
+    "han sov"
+   ],
+   "sample": [
+    "Ali hadde bursdag i går.",
+    "Mange venner kom.",
+    "Han fikk mange gaver, og mora ga ham en ny sykkel.",
+    "De spiste kake og gikk på kino.",
+    "I dag sov han til tolv."
+   ],
+   "criteria": [
+    "Unregelmäßige Formen richtig (kom, fikk, ga, gikk, sov).",
+    "V2.",
+    "Personalpronomen: han / de."
+   ]
+  },
+  {
+   "id": "A1-M14-L03-E27",
+   "type": "speak_record",
+   "text": "Hvordan var bursdagen din?",
+   "translation": "Wie war dein Geburtstag?"
+  }
+ ]
+}

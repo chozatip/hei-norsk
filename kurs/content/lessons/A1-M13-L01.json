@@ -1,0 +1,429 @@
+{
+ "id": "A1-M13-L01",
+ "level": "A1",
+ "module": 13,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Können: kan",
+ "objectives": [
+  "Fähigkeiten und Möglichkeiten mit «kan» ausdrücken",
+  "Höflich fragen: Kan du …?",
+  "Die Satzstellung mit Modalverb beherrschen"
+ ],
+ "prerequisites": [
+  "A1-M12-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-modal",
+   "title": "Modalverb + Infinitiv ohne «å»",
+   "explanation": [
+    "Nach Modalverben (kan, vil, skal, må, bør) steht der Infinitiv OHNE «å»: Jeg kan svømme.",
+    "Modalverben haben im Präsens für alle Personen dieselbe Form: jeg kan, du kan, hun kan, vi kan.",
+    "«ikke» steht nach dem Modalverb: Jeg kan ikke komme."
+   ],
+   "formula": "Subjekt + kan + (ikke) + Infinitiv",
+   "examples": [
+    {
+     "no": "Jeg kan svømme.",
+     "de": "Ich kann schwimmen."
+    },
+    {
+     "no": "Hun kan ikke komme i dag.",
+     "de": "Sie kann heute nicht kommen."
+    },
+    {
+     "no": "Kan du hjelpe meg?",
+     "de": "Kannst du mir helfen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kan å svømme.",
+     "right": "Jeg kan svømme.",
+     "why": "Nach Modalverb kein «å»."
+    },
+    {
+     "wrong": "Jeg kan svømmer.",
+     "right": "Jeg kan svømme.",
+     "why": "Nach Modalverb: Infinitiv."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-kan",
+   "title": "Die Bedeutungen von «kan»",
+   "explanation": [
+    "Fähigkeit: Jeg kan spille gitar. – Möglichkeit/Erlaubnis: Du kan parkere her. – Bitte: Kan du lukke døra?",
+    "Sprachen kann man auch ohne Verb «können»: Jeg kan norsk. (Ich kann Norwegisch.)",
+    "Vergangenheit: kunne. Jeg kunne ikke komme. (Ich konnte nicht kommen.)"
+   ],
+   "examples": [
+    {
+     "no": "Jeg kan litt norsk.",
+     "de": "Ich kann ein bisschen Norwegisch."
+    },
+    {
+     "no": "Kan jeg sitte her?",
+     "de": "Kann ich hier sitzen?"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kunne",
+   "translation": "können",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kan",
+    "preteritum": "kunne",
+    "perfektum": "har kunnet"
+   },
+   "example": "Kan du svømme?",
+   "exampleTranslation": "Kannst du schwimmen?"
+  },
+  {
+   "word": "svømme",
+   "translation": "schwimmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svømmer",
+    "preteritum": "svømte",
+    "perfektum": "har svømt"
+   },
+   "example": "Barna svømmer i sjøen.",
+   "exampleTranslation": "Die Kinder schwimmen im Meer."
+  },
+  {
+   "word": "spille",
+   "translation": "spielen (Instrument, Spiel)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spiller",
+    "preteritum": "spilte",
+    "perfektum": "har spilt"
+   },
+   "example": "Han spiller gitar.",
+   "exampleTranslation": "Er spielt Gitarre."
+  },
+  {
+   "word": "parkere",
+   "translation": "parken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "parkerer",
+    "preteritum": "parkerte",
+    "perfektum": "har parkert"
+   },
+   "example": "Kan jeg parkere her?",
+   "exampleTranslation": "Kann ich hier parken?"
+  },
+  {
+   "word": "lukke",
+   "translation": "schließen, zumachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lukker",
+    "preteritum": "lukket",
+    "perfektum": "har lukket"
+   },
+   "example": "Kan du lukke vinduet?",
+   "exampleTranslation": "Kannst du das Fenster schließen?"
+  },
+  {
+   "word": "stå på ski",
+   "translation": "Ski fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "står på ski",
+    "preteritum": "sto på ski",
+    "perfektum": "har stått på ski"
+   },
+   "example": "Kan du stå på ski?",
+   "exampleTranslation": "Kannst du Ski fahren?"
+  },
+  {
+   "word": "lage mat",
+   "translation": "kochen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lager mat",
+    "preteritum": "laget mat",
+    "perfektum": "har laget mat"
+   },
+   "example": "Han kan lage god mat.",
+   "exampleTranslation": "Er kann gut kochen."
+  },
+  {
+   "word": "gitar",
+   "gender": "en",
+   "translation": "Gitarre",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gitaren",
+    "indefPl": "gitarer",
+    "defPl": "gitarene"
+   },
+   "example": "Gitaren er ny.",
+   "exampleTranslation": "Die Gitarre ist neu."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kan du svømme? – Ja, litt.",
+   "de": "Kannst du schwimmen? – Ja, ein bisschen."
+  },
+  {
+   "no": "Jeg kan ikke stå på ski.",
+   "de": "Ich kann nicht Ski fahren."
+  },
+  {
+   "no": "Kan du snakke litt saktere?",
+   "de": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "no": "Du kan parkere bak huset.",
+   "de": "Du kannst hinter dem Haus parken."
+  },
+  {
+   "no": "Jeg kan tysk, engelsk og litt norsk.",
+   "de": "Ich kann Deutsch, Englisch und ein bisschen Norwegisch."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva kan du?",
+   "situation": "Ein Gespräch beim Sportverein.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Trener",
+    "B": "Mats"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kan du svømme, Mats?",
+     "translation": "Kannst du schwimmen, Mats?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men ikke så fort.",
+     "translation": "Ja, aber nicht so schnell."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan du stå på ski?",
+     "translation": "Kannst du Ski fahren?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, det kan jeg ikke. Jeg kommer fra Tyskland, fra Hamburg.",
+     "translation": "Nein, das kann ich nicht. Ich komme aus Deutschland, aus Hamburg."
+    },
+    {
+     "speaker": "A",
+     "text": "Ingen problem. Du kan lære det her!",
+     "translation": "Kein Problem. Du kannst es hier lernen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M13-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg kan ___ gitar.",
+   "sentenceTranslation": "Ich kann Gitarre spielen.",
+   "options": [
+    "spille",
+    "spiller",
+    "å spille"
+   ],
+   "answer": "spille",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M13-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hun kan ___ komme i dag.",
+   "sentenceTranslation": "Sie kann heute nicht kommen.",
+   "options": [
+    "ikke",
+    "ingen",
+    "nei"
+   ],
+   "answer": "ikke",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M13-L01-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Kannst du mir helfen?",
+   "questionLang": "de",
+   "options": [
+    "Kan du hjelpe meg?",
+    "Kan du å hjelpe meg?",
+    "Du kan hjelpe meg?"
+   ],
+   "answer": "Kan du hjelpe meg?",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M13-L01-E04",
+   "type": "translate_to_no",
+   "question": "Ich kann schwimmen.",
+   "accepted": [
+    "Jeg kan svømme."
+   ],
+   "rule": "A1-modal",
+   "hints": [
+    {
+     "match": "kan å svømme",
+     "kind": "grammar",
+     "explanation": "Nach Modalverb ohne «å»."
+    },
+    {
+     "match": "kan svømmer",
+     "kind": "form",
+     "explanation": "Infinitiv: svømme."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L01-E05",
+   "type": "translate_to_no",
+   "question": "Kann ich hier sitzen?",
+   "accepted": [
+    "Kan jeg sitte her?"
+   ],
+   "rule": "A1-kan"
+  },
+  {
+   "id": "A1-M13-L01-E06",
+   "type": "translate_to_no",
+   "question": "Er kann nicht Ski fahren.",
+   "accepted": [
+    "Han kan ikke stå på ski."
+   ],
+   "rule": "A1-modal",
+   "hints": [
+    {
+     "match": "han ikke kan",
+     "kind": "order",
+     "explanation": "«ikke» nach dem Modalverb."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L01-E07",
+   "type": "translate_to_no",
+   "question": "Kannst du das Fenster schließen?",
+   "accepted": [
+    "Kan du lukke vinduet?"
+   ],
+   "rule": "A1-kan"
+  },
+  {
+   "id": "A1-M13-L01-E08",
+   "type": "fix_error",
+   "question": "Jeg kan å lage mat.",
+   "accepted": [
+    "Jeg kan lage mat."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Nach Modalverb kein «å».",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M13-L01-E09",
+   "type": "fix_error",
+   "question": "Kan du snakker langsommere?",
+   "accepted": [
+    "Kan du snakke langsommere?",
+    "Kan du snakke saktere?"
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Modalverb: Infinitiv.",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M13-L01-E10",
+   "type": "build_sentence",
+   "question": "Ich kann ein bisschen Norwegisch.",
+   "tokens": [
+    "Jeg",
+    "kan",
+    "litt",
+    "norsk."
+   ],
+   "distractors": [
+    "å",
+    "snakker"
+   ],
+   "rule": "A1-kan"
+  },
+  {
+   "id": "A1-M13-L01-E11",
+   "type": "listen_choice",
+   "prompt": "Was kann Mats nicht?",
+   "audio": "Nei, det kan jeg ikke.",
+   "options": [
+    "Ski fahren",
+    "Schwimmen",
+    "Laufen"
+   ],
+   "answer": "Ski fahren"
+  },
+  {
+   "id": "A1-M13-L01-E12",
+   "type": "dictation",
+   "audio": "Kan du snakke litt saktere?",
+   "explanation": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "id": "A1-M13-L01-E13",
+   "type": "dictation",
+   "audio": "Jeg kan ikke stå på ski.",
+   "explanation": "Ich kann nicht Ski fahren."
+  },
+  {
+   "id": "A1-M13-L01-E14",
+   "type": "open_question",
+   "task": "Was kannst du gut, was kannst du nicht? (5 Sätze mit «kan»)",
+   "useWords": [
+    "Jeg kan …",
+    "Jeg kan ikke …",
+    "svømme",
+    "lage mat",
+    "spille",
+    "stå på ski",
+    "snakke"
+   ],
+   "sample": [
+    "Jeg kan svømme godt.",
+    "Jeg kan lage god pizza.",
+    "Jeg kan ikke spille piano.",
+    "Jeg kan tysk og engelsk.",
+    "Jeg kan ikke stå på ski ennå."
+   ],
+   "criteria": [
+    "Kein «å» nach kan.",
+    "«ikke» nach kan.",
+    "Infinitiv nach kan."
+   ]
+  },
+  {
+   "id": "A1-M13-L01-E15",
+   "type": "speak_record",
+   "text": "Kan du snakke litt saktere?",
+   "translation": "Kannst du etwas langsamer sprechen?"
+  }
+ ]
+}

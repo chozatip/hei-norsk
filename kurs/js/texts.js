@@ -15,7 +15,11 @@ const NO_INPUT = new Set(['translate_to_no', 'sentence_input', 'fix_error', 'mak
 // Text, der nach richtiger Antwort vorgelesen wird
 export function sayOnCorrect(ex) {
   if (ex.say) return ex.say;
-  if (ex.sentence && (ex.answer || ex.accepted)) return ex.sentence.replace('___', ex.answer || ex.accepted[0]);
+  if (ex.sentence && (ex.answer || ex.accepted)) {
+    const a = ex.answer || ex.accepted[0];
+    // «–» bedeutet: kein Wort an dieser Stelle; Hinweise in Klammern werden nicht vorgelesen.
+    return ex.sentence.replace(a === '–' ? /\s*___/ : '___', a === '–' ? '' : a).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  }
   if (ex.type === 'build_sentence') return ex.tokens.join(' ');
   if (NO_INPUT.has(ex.type) && ex.accepted) return ex.accepted[0];
   return null;

@@ -1,0 +1,440 @@
+{
+ "id": "A1-M13-L04",
+ "level": "A1",
+ "module": 13,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Müssen und sollten: må, bør",
+ "objectives": [
+  "Notwendigkeit mit «må» ausdrücken",
+  "Ratschläge mit «bør» geben",
+  "«må ikke» und «trenger ikke» unterscheiden"
+ ],
+ "prerequisites": [
+  "A1-M13-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-maa",
+   "title": "må, må ikke, trenger ikke",
+   "explanation": [
+    "«må» = müssen: Jeg må gå nå. (Ich muss jetzt gehen.)",
+    "ACHTUNG: «må ikke» = darf nicht! Du må ikke røyke her. (Du darfst hier nicht rauchen.)",
+    "«nicht müssen» = trenger ikke (å): Du trenger ikke å komme. (Du musst nicht kommen.)",
+    "Vergangenheit: måtte. Jeg måtte jobbe i går."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Jeg må jobbe.",
+      "Ich muss arbeiten."
+     ],
+     [
+      "Du må ikke parkere her.",
+      "Du darfst hier nicht parken."
+     ],
+     [
+      "Du trenger ikke å betale.",
+      "Du musst nicht bezahlen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg må handle etter jobb.",
+     "de": "Ich muss nach der Arbeit einkaufen."
+    },
+    {
+     "no": "Du må ikke glemme nøkkelen!",
+     "de": "Du darfst den Schlüssel nicht vergessen!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du må ikke komme. (= musst nicht)",
+     "right": "Du trenger ikke å komme.",
+     "why": "«må ikke» heißt «darf nicht»."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-boer",
+   "title": "bør = sollte",
+   "explanation": [
+    "«bør» gibt Ratschläge: Du bør gå til legen. (Du solltest zum Arzt gehen.)",
+    "Verneint: Du bør ikke spise så mye sukker. (Du solltest nicht so viel Zucker essen.)",
+    "Ebenfalls ohne «å»: Vi bør dra nå."
+   ],
+   "examples": [
+    {
+     "no": "Du bør sove mer.",
+     "de": "Du solltest mehr schlafen."
+    },
+    {
+     "no": "Man bør ikke kjøre for fort.",
+     "de": "Man sollte nicht zu schnell fahren."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "måtte",
+   "translation": "müssen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "må",
+    "preteritum": "måtte",
+    "perfektum": "har måttet"
+   },
+   "example": "Jeg må gå nå.",
+   "exampleTranslation": "Ich muss jetzt gehen."
+  },
+  {
+   "word": "burde",
+   "translation": "sollen (Rat)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bør",
+    "preteritum": "burde",
+    "perfektum": "har burdet"
+   },
+   "example": "Du bør hvile.",
+   "exampleTranslation": "Du solltest dich ausruhen."
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Ikke glem billetten!",
+   "exampleTranslation": "Vergiss die Fahrkarte nicht!"
+  },
+  {
+   "word": "hvile",
+   "translation": "sich ausruhen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hviler",
+    "preteritum": "hvilte",
+    "perfektum": "har hvilt"
+   },
+   "example": "Du må hvile nå.",
+   "exampleTranslation": "Du musst dich jetzt ausruhen."
+  },
+  {
+   "word": "røyke",
+   "translation": "rauchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "røyker",
+    "preteritum": "røykte",
+    "perfektum": "har røykt"
+   },
+   "example": "Du må ikke røyke her.",
+   "exampleTranslation": "Du darfst hier nicht rauchen."
+  },
+  {
+   "word": "lege",
+   "gender": "en",
+   "translation": "Arzt, Ärztin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "legen",
+    "indefPl": "leger",
+    "defPl": "legene"
+   },
+   "example": "Du bør gå til legen.",
+   "exampleTranslation": "Du solltest zum Arzt gehen."
+  },
+  {
+   "word": "sukker",
+   "gender": "et",
+   "translation": "Zucker",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg tar kaffen uten sukker.",
+   "exampleTranslation": "Ich trinke den Kaffee ohne Zucker."
+  },
+  {
+   "word": "syk",
+   "translation": "krank",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sykt",
+    "plural": "syke"
+   },
+   "example": "Jeg er syk i dag.",
+   "exampleTranslation": "Ich bin heute krank."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg må gå nå, bussen går snart.",
+   "de": "Ich muss jetzt gehen, der Bus fährt gleich."
+  },
+  {
+   "no": "Du må ikke parkere her.",
+   "de": "Du darfst hier nicht parken."
+  },
+  {
+   "no": "Du trenger ikke å ta med noe.",
+   "de": "Du musst nichts mitbringen."
+  },
+  {
+   "no": "Du er syk. Du bør bli hjemme.",
+   "de": "Du bist krank. Du solltest zu Hause bleiben."
+  },
+  {
+   "no": "Vi bør ikke kjøre for fort.",
+   "de": "Wir sollten nicht zu schnell fahren."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hos legen",
+   "situation": "Beim Hausarzt.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lege",
+    "B": "Pasient"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva er problemet?",
+     "translation": "Was ist das Problem?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har vondt i halsen og er veldig sliten.",
+     "translation": "Ich habe Halsschmerzen und bin sehr müde."
+    },
+    {
+     "speaker": "A",
+     "text": "Du har feber. Du må være hjemme i tre dager.",
+     "translation": "Du hast Fieber. Du musst drei Tage zu Hause bleiben."
+    },
+    {
+     "speaker": "B",
+     "text": "Må jeg ta medisin?",
+     "translation": "Muss ich Medikamente nehmen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, du trenger ikke det. Men du bør drikke mye vann og sove mye.",
+     "translation": "Nein, das musst du nicht. Aber du solltest viel Wasser trinken und viel schlafen."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk, doktor.",
+     "translation": "Danke, Herr Doktor."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M13-L04-E01",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke røyke her.",
+   "sentenceTranslation": "Du darfst hier nicht rauchen.",
+   "options": [
+    "må",
+    "trenger",
+    "bør"
+   ],
+   "answer": "må",
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E02",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke å komme i morgen.",
+   "sentenceTranslation": "Du musst morgen nicht kommen.",
+   "options": [
+    "trenger",
+    "må",
+    "kan"
+   ],
+   "answer": "trenger",
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E03",
+   "type": "choose_word",
+   "sentence": "Du er syk. Du ___ gå til legen.",
+   "sentenceTranslation": "Du bist krank. Du solltest zum Arzt gehen.",
+   "options": [
+    "bør",
+    "vil",
+    "kan"
+   ],
+   "answer": "bør",
+   "rule": "A1-boer"
+  },
+  {
+   "id": "A1-M13-L04-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ gå nå, bussen kommer.",
+   "sentenceTranslation": "Ich muss jetzt gehen, der Bus kommt.",
+   "options": [
+    "må",
+    "bør",
+    "skal"
+   ],
+   "answer": "må",
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Du musst nicht bezahlen.",
+   "questionLang": "de",
+   "options": [
+    "Du trenger ikke å betale.",
+    "Du må ikke betale.",
+    "Du bør ikke betale."
+   ],
+   "answer": "Du trenger ikke å betale.",
+   "rule": "A1-maa",
+   "explanation": "«må ikke» bedeutet «darf nicht»."
+  },
+  {
+   "id": "A1-M13-L04-E06",
+   "type": "translate_to_no",
+   "question": "Ich muss arbeiten.",
+   "accepted": [
+    "Jeg må jobbe."
+   ],
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E07",
+   "type": "translate_to_no",
+   "question": "Du darfst den Schlüssel nicht vergessen!",
+   "accepted": [
+    "Du må ikke glemme nøkkelen!"
+   ],
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E08",
+   "type": "translate_to_no",
+   "question": "Du solltest mehr schlafen.",
+   "accepted": [
+    "Du bør sove mer."
+   ],
+   "rule": "A1-boer"
+  },
+  {
+   "id": "A1-M13-L04-E09",
+   "type": "translate_to_no",
+   "question": "Du musst nichts mitbringen.",
+   "accepted": [
+    "Du trenger ikke å ta med noe.",
+    "Du trenger ikke ta med noe."
+   ],
+   "rule": "A1-maa",
+   "hints": [
+    {
+     "match": "må ikke ta med",
+     "kind": "meaning",
+     "explanation": "«må ikke» = darf nicht. Hier: trenger ikke."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L04-E10",
+   "type": "fix_error",
+   "question": "Du må ikke komme, det er frivillig.",
+   "accepted": [
+    "Du trenger ikke å komme, det er frivillig.",
+    "Du trenger ikke komme, det er frivillig."
+   ],
+   "errorKind": "meaning",
+   "explanation": "«nicht müssen» = trenger ikke.",
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M13-L04-E11",
+   "type": "listen_choice",
+   "prompt": "Wie lange muss der Patient zu Hause bleiben?",
+   "audio": "Du har feber. Du må være hjemme i tre dager.",
+   "options": [
+    "Drei Tage",
+    "Eine Woche",
+    "Zwei Tage"
+   ],
+   "answer": "Drei Tage"
+  },
+  {
+   "id": "A1-M13-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Muss der Patient Medikamente nehmen?",
+   "audio": "Nei, du trenger ikke det.",
+   "options": [
+    "Nein",
+    "Ja",
+    "Nur abends"
+   ],
+   "answer": "Nein"
+  },
+  {
+   "id": "A1-M13-L04-E13",
+   "type": "dictation",
+   "audio": "Du må ikke parkere her.",
+   "explanation": "Du darfst hier nicht parken."
+  },
+  {
+   "id": "A1-M13-L04-E14",
+   "type": "dictation",
+   "audio": "Du bør drikke mye vann.",
+   "explanation": "Du solltest viel Wasser trinken."
+  },
+  {
+   "id": "A1-M13-L04-E15",
+   "type": "open_question",
+   "task": "Eine Freundin zieht nach Norwegen. Gib ihr 5 Tipps mit «må», «må ikke», «bør» und «trenger ikke».",
+   "useWords": [
+    "Du må …",
+    "Du må ikke …",
+    "Du bør …",
+    "Du trenger ikke …"
+   ],
+   "sample": [
+    "Du må kjøpe gode vinterklær.",
+    "Du bør lære litt norsk.",
+    "Du må ikke glemme refleks om vinteren.",
+    "Du trenger ikke kontanter, alle betaler med kort.",
+    "Du bør prøve brunost!"
+   ],
+   "criteria": [
+    "må ikke = darf nicht, trenger ikke = muss nicht.",
+    "Kein «å» nach må/bør.",
+    "Nach «trenger ikke» mit oder ohne «å»."
+   ]
+  },
+  {
+   "id": "A1-M13-L04-E16",
+   "type": "speak_record",
+   "text": "Du bør drikke mye vann og sove mye.",
+   "translation": "Du solltest viel Wasser trinken und viel schlafen."
+  }
+ ]
+}

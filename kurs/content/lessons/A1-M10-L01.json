@@ -321,8 +321,8 @@
   {
    "id": "A1-M10-L01-E03",
    "type": "choose_word",
-   "sentence": "Man schläft im ___.",
-   "sentenceTranslation": "Man schläft im Schlafzimmer.",
+   "sentence": "Vi sover på ___.",
+   "sentenceTranslation": "Wir schlafen im Schlafzimmer.",
    "options": [
     "soverommet",
     "kjøkkenet",

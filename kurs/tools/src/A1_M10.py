@@ -37,7 +37,7 @@ L.dialog('Visning', 'Besichtigung einer Mietwohnung.', ('Utleier', 'Sofie'), [
     ('A', 'Elleve tusen kroner i måneden.', 'Elftausend Kronen im Monat.')])
 L.cw('Jeg lager middag ___ kjøkkenet.', 'Ich koche in der Küche.', ['på', 'i', 'til'], 'på', 'A1-bolig')
 L.cw('Vi bor ___ et rekkehus.', 'Wir wohnen in einem Reihenhaus.', ['i', 'på', 'til'], 'i', 'A1-bolig')
-L.cw('Man schläft im ___.', 'Man schläft im Schlafzimmer.', ['soverommet', 'kjøkkenet', 'badet'], 'soverommet', 'A1-bolig')
+L.cw('Vi sover på ___.', 'Wir schlafen im Schlafzimmer.', ['soverommet', 'kjøkkenet', 'badet'], 'soverommet', 'A1-bolig')
 L.cw('Syklene står i ___.', 'Die Fahrräder stehen im Keller.', ['kjelleren', 'stua', 'senga'], 'kjelleren', 'A1-bolig')
 L.tno('Ich wohne in einer Wohnung.', 'Jeg bor i en leilighet.', 'A1-bolig', [('bor på en leilighet', 'word', 'bo i.')])
 L.tno('Die Wohnung hat zwei Schlafzimmer.', 'Leiligheten har to soverom.', 'A1-bolig')
