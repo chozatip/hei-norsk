@@ -281,13 +281,47 @@
      "id": "A1-M11",
      "number": 11,
      "title": "Essen und Einkaufen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M11-L01",
+       "title": "Lebensmittel"
+      },
+      {
+       "id": "A1-M11-L02",
+       "title": "Getränke und Mengenangaben"
+      },
+      {
+       "id": "A1-M11-L03",
+       "title": "Im Supermarkt einkaufen"
+      },
+      {
+       "id": "A1-M11-L04",
+       "title": "Im Café und Restaurant"
+      }
+     ]
     },
     {
      "id": "A1-M12",
      "number": 12,
      "title": "Stadt und Verkehr",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M12-L01",
+       "title": "Orte in der Stadt"
+      },
+      {
+       "id": "A1-M12-L02",
+       "title": "Nach dem Weg fragen"
+      },
+      {
+       "id": "A1-M12-L03",
+       "title": "Mit Bus, Bahn und Fähre"
+      },
+      {
+       "id": "A1-M12-L04",
+       "title": "Wo ist …? Orte erfragen und beschreiben"
+      }
+     ]
     },
     {
      "id": "A1-M13",

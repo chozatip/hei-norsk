@@ -1,0 +1,489 @@
+{
+ "id": "A1-M11-L02",
+ "level": "A1",
+ "module": 11,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Getränke und Mengenangaben",
+ "objectives": [
+  "Getränke benennen",
+  "Mengen angeben: en kopp, et glass, en flaske, en kilo",
+  "litt, noe, mer, nok benutzen"
+ ],
+ "prerequisites": [
+  "A1-M11-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-mengde",
+   "title": "Mengenangaben",
+   "explanation": [
+    "Die Mengenangabe steht direkt vor dem Stoff – ohne «von»: en kopp kaffe (eine Tasse Kaffee), et glass vann, en flaske vin, en kilo poteter, en liter melk.",
+    "«litt» = ein bisschen, «noe» = etwas, «mer» = mehr, «nok» = genug, «for mye» = zu viel.",
+    "Beim Bestellen: Kan jeg få et glass vann? / Jeg vil gjerne ha en kopp te."
+   ],
+   "examples": [
+    {
+     "no": "Jeg drikker en kopp kaffe.",
+     "de": "Ich trinke eine Tasse Kaffee."
+    },
+    {
+     "no": "Kan jeg få litt mer melk?",
+     "de": "Kann ich ein bisschen mehr Milch bekommen?"
+    },
+    {
+     "no": "Vi har ikke nok brød.",
+     "de": "Wir haben nicht genug Brot."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en kopp av kaffe",
+     "right": "en kopp kaffe",
+     "why": "Ohne «av»."
+    },
+    {
+     "wrong": "to kilos",
+     "right": "to kilo",
+     "why": "Mengeneinheiten oft ohne Plural: to kilo, to liter."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vann",
+   "gender": "et",
+   "translation": "Wasser",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Kan jeg få et glass vann?",
+   "exampleTranslation": "Kann ich ein Glas Wasser bekommen?"
+  },
+  {
+   "word": "melk",
+   "gender": "ei",
+   "translation": "Milch",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Barna drikker melk.",
+   "exampleTranslation": "Die Kinder trinken Milch."
+  },
+  {
+   "word": "kaffe",
+   "gender": "en",
+   "translation": "Kaffee",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg drikker kaffe hver morgen.",
+   "exampleTranslation": "Ich trinke jeden Morgen Kaffee."
+  },
+  {
+   "word": "te",
+   "gender": "en",
+   "translation": "Tee",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vil du ha en kopp te?",
+   "exampleTranslation": "Möchtest du eine Tasse Tee?"
+  },
+  {
+   "word": "juice",
+   "gender": "en",
+   "translation": "Saft",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Et glass appelsinjuice, takk.",
+   "exampleTranslation": "Ein Glas Orangensaft, bitte."
+  },
+  {
+   "word": "øl",
+   "gender": "et",
+   "translation": "Bier",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "En øl, takk.",
+   "exampleTranslation": "Ein Bier, bitte.",
+   "note": "Eine Portion: en øl (ein Bier)."
+  },
+  {
+   "word": "vin",
+   "gender": "en",
+   "translation": "Wein",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi drikker et glass vin.",
+   "exampleTranslation": "Wir trinken ein Glas Wein."
+  },
+  {
+   "word": "glass",
+   "gender": "et",
+   "translation": "Glas",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "glasset",
+    "indefPl": "glass",
+    "defPl": "glassene"
+   },
+   "example": "Et glass melk, takk.",
+   "exampleTranslation": "Ein Glas Milch, bitte."
+  },
+  {
+   "word": "flaske",
+   "gender": "ei",
+   "translation": "Flasche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flaska",
+    "indefPl": "flasker",
+    "defPl": "flaskene",
+    "defSgAlt": "flasken"
+   },
+   "example": "En flaske vann koster tjue kroner.",
+   "exampleTranslation": "Eine Flasche Wasser kostet zwanzig Kronen."
+  },
+  {
+   "word": "kilo",
+   "gender": "en",
+   "translation": "Kilo",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kiloen",
+    "indefPl": "kilo",
+    "defPl": "kiloene"
+   },
+   "example": "En kilo poteter, takk.",
+   "exampleTranslation": "Ein Kilo Kartoffeln, bitte."
+  },
+  {
+   "word": "liter",
+   "gender": "en",
+   "translation": "Liter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "literen",
+    "indefPl": "liter",
+    "defPl": "literne"
+   },
+   "example": "En liter melk.",
+   "exampleTranslation": "Ein Liter Milch."
+  },
+  {
+   "word": "pakke",
+   "gender": "en",
+   "translation": "Packung, Paket",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "pakken",
+    "indefPl": "pakker",
+    "defPl": "pakkene"
+   },
+   "example": "En pakke smør.",
+   "exampleTranslation": "Eine Packung Butter."
+  },
+  {
+   "word": "skive",
+   "gender": "ei",
+   "translation": "Scheibe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skiva",
+    "indefPl": "skiver",
+    "defPl": "skivene",
+    "defSgAlt": "skiven"
+   },
+   "example": "To skiver brød.",
+   "exampleTranslation": "Zwei Scheiben Brot."
+  },
+  {
+   "word": "litt",
+   "translation": "ein bisschen",
+   "partOfSpeech": "adverb",
+   "example": "Litt melk, takk.",
+   "exampleTranslation": "Ein bisschen Milch, bitte."
+  },
+  {
+   "word": "mer",
+   "translation": "mehr",
+   "partOfSpeech": "adverb",
+   "example": "Vil du ha mer kaffe?",
+   "exampleTranslation": "Möchtest du mehr Kaffee?"
+  },
+  {
+   "word": "nok",
+   "translation": "genug",
+   "partOfSpeech": "adverb",
+   "example": "Har vi nok mat?",
+   "exampleTranslation": "Haben wir genug zu essen?"
+  },
+  {
+   "word": "drikke",
+   "translation": "trinken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drikker",
+    "preteritum": "drakk",
+    "perfektum": "har drukket"
+   },
+   "example": "Hva vil du drikke?",
+   "exampleTranslation": "Was möchtest du trinken?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "En kopp kaffe med litt melk, takk.",
+   "de": "Eine Tasse Kaffee mit ein bisschen Milch, bitte."
+  },
+  {
+   "no": "Vi trenger to liter melk og en pakke smør.",
+   "de": "Wir brauchen zwei Liter Milch und eine Packung Butter."
+  },
+  {
+   "no": "Vil du ha mer te?",
+   "de": "Möchtest du mehr Tee?"
+  },
+  {
+   "no": "Nei takk, det er nok.",
+   "de": "Nein danke, das ist genug."
+  },
+  {
+   "no": "Jeg drikker ikke øl.",
+   "de": "Ich trinke kein Bier."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Kaffebesøk",
+   "situation": "Bei Freunden zu Besuch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Vert",
+    "B": "Gjest"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vil du ha noe å drikke? Kaffe eller te?",
+     "translation": "Möchtest du etwas trinken? Kaffee oder Tee?"
+    },
+    {
+     "speaker": "B",
+     "text": "En kopp te, takk.",
+     "translation": "Eine Tasse Tee, bitte."
+    },
+    {
+     "speaker": "A",
+     "text": "Med melk og sukker?",
+     "translation": "Mit Milch und Zucker?"
+    },
+    {
+     "speaker": "B",
+     "text": "Bare litt melk, takk.",
+     "translation": "Nur ein bisschen Milch, danke."
+    },
+    {
+     "speaker": "A",
+     "text": "Vær så god. Vil du ha ei skive kake også?",
+     "translation": "Bitte schön. Möchtest du auch ein Stück Kuchen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, gjerne!",
+     "translation": "Ja, gern!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M11-L02-E01",
+   "type": "choose_word",
+   "sentence": "En kopp ___, takk.",
+   "sentenceTranslation": "Eine Tasse Kaffee, bitte.",
+   "options": [
+    "kaffe",
+    "av kaffe",
+    "med kaffe"
+   ],
+   "answer": "kaffe",
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E02",
+   "type": "choose_word",
+   "sentence": "Kan jeg få et ___ vann?",
+   "sentenceTranslation": "Kann ich ein Glas Wasser bekommen?",
+   "options": [
+    "glass",
+    "kopp",
+    "kilo"
+   ],
+   "answer": "glass",
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi har ikke ___ brød.",
+   "sentenceTranslation": "Wir haben nicht genug Brot.",
+   "options": [
+    "nok",
+    "mer",
+    "mange"
+   ],
+   "answer": "nok",
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vil du ha ___ kaffe?",
+   "sentenceTranslation": "Möchtest du mehr Kaffee?",
+   "options": [
+    "mer",
+    "mye",
+    "mange"
+   ],
+   "answer": "mer",
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E05",
+   "type": "translate_to_no",
+   "question": "Eine Flasche Wasser, bitte.",
+   "accepted": [
+    "En flaske vann, takk.",
+    "Ei flaske vann, takk."
+   ],
+   "rule": "A1-mengde",
+   "hints": [
+    {
+     "match": "flaske av vann",
+     "kind": "grammar",
+     "explanation": "Ohne «av»."
+    }
+   ]
+  },
+  {
+   "id": "A1-M11-L02-E06",
+   "type": "translate_to_no",
+   "question": "Ein Kilo Kartoffeln, bitte.",
+   "accepted": [
+    "En kilo poteter, takk."
+   ],
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E07",
+   "type": "translate_to_no",
+   "question": "Möchtest du etwas trinken?",
+   "accepted": [
+    "Vil du ha noe å drikke?"
+   ],
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E08",
+   "type": "translate_to_no",
+   "question": "Nur ein bisschen Milch, danke.",
+   "accepted": [
+    "Bare litt melk, takk."
+   ],
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg vil ha en kopp av te.",
+   "accepted": [
+    "Jeg vil ha en kopp te."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Mengenangabe ohne «av».",
+   "rule": "A1-mengde"
+  },
+  {
+   "id": "A1-M11-L02-E10",
+   "type": "listen_choice",
+   "prompt": "Was möchte der Gast?",
+   "audio": "En kopp te, takk.",
+   "options": [
+    "Tee",
+    "Kaffee",
+    "Wasser"
+   ],
+   "answer": "Tee"
+  },
+  {
+   "id": "A1-M11-L02-E11",
+   "type": "listen_choice",
+   "prompt": "Wie trinkt der Gast den Tee?",
+   "audio": "Bare litt melk, takk.",
+   "options": [
+    "Mit etwas Milch",
+    "Mit Zucker",
+    "Schwarz"
+   ],
+   "answer": "Mit etwas Milch"
+  },
+  {
+   "id": "A1-M11-L02-E12",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vil du ha mer kaffe?",
+     "translation": "Möchtest du mehr Kaffee?"
+    }
+   ],
+   "options": [
+    "Nei takk, det er nok.",
+    "Ja, jeg er kaffe.",
+    "Nei, jeg har mange."
+   ],
+   "answer": "Nei takk, det er nok."
+  },
+  {
+   "id": "A1-M11-L02-E13",
+   "type": "dictation",
+   "audio": "Vi trenger to liter melk.",
+   "explanation": "Wir brauchen zwei Liter Milch."
+  },
+  {
+   "id": "A1-M11-L02-E14",
+   "type": "write_message",
+   "task": "Schreibe eine Einkaufsliste mit Mengen für ein Frühstück für vier Personen (mindestens 6 Dinge).",
+   "useWords": [
+    "en liter",
+    "en pakke",
+    "en kilo",
+    "et brød",
+    "en flaske",
+    "ti egg"
+   ],
+   "sample": "Handleliste: to brød, en pakke smør, en ost, en liter melk, en flaske juice, ti egg, en kilo epler, kaffe.",
+   "criteria": [
+    "Mengenangabe direkt vor dem Stoff, ohne «av».",
+    "Zählbare Dinge im Plural.",
+    "Mindestens 6 Positionen."
+   ]
+  },
+  {
+   "id": "A1-M11-L02-E15",
+   "type": "speak_record",
+   "text": "En kopp kaffe med litt melk, takk.",
+   "translation": "Eine Tasse Kaffee mit ein bisschen Milch, bitte."
+  }
+ ]
+}

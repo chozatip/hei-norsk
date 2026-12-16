@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-16T21:33:46.448Z",
- "lessons": 49,
- "uniqueWords": 511,
- "handExercises": 825,
+ "generatedAt": "2026-12-16T21:42:01.647Z",
+ "lessons": 57,
+ "uniqueWords": 597,
+ "handExercises": 950,
  "exerciseTypesUsed": 25,
  "byType": {
-  "listen_choice": 86,
-  "choose_word": 143,
-  "listen_input": 21,
-  "speak_record": 58,
-  "open_question": 16,
+  "listen_choice": 99,
+  "choose_word": 173,
+  "listen_input": 24,
+  "speak_record": 66,
+  "open_question": 18,
   "word_input": 27,
-  "fix_error": 75,
+  "fix_error": 87,
   "choose_translation": 5,
-  "dictation": 90,
+  "dictation": 102,
   "translate_to_de": 22,
-  "translate_to_no": 133,
+  "translate_to_no": 161,
   "build_sentence": 29,
-  "dialogue_continue": 10,
-  "dialogue_build": 1,
-  "write_message": 8,
-  "describe_situation": 18,
-  "choose_preposition": 15,
+  "dialogue_continue": 12,
+  "dialogue_build": 3,
+  "write_message": 10,
+  "describe_situation": 20,
+  "choose_preposition": 20,
   "gap_fill": 7,
   "reading": 5,
-  "verb_conjugation": 6,
+  "verb_conjugation": 10,
   "noun_form": 25,
   "retell": 1,
   "make_question": 10,
@@ -33,7 +33,7 @@
  },
  "byLevel": {
   "A1": {
-   "lessons": 49,
+   "lessons": 57,
    "modules": [
     1,
     2,
@@ -44,10 +44,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
-   "words": 511,
-   "exercises": 825
+   "words": 597,
+   "exercises": 950
   }
  },
  "lessonList": [
@@ -392,6 +394,62 @@
    "title": "Det er … / Det står … : Was gibt es wo?",
    "words": 12,
    "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M11-L01",
+   "title": "Lebensmittel",
+   "words": 16,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M11-L02",
+   "title": "Getränke und Mengenangaben",
+   "words": 17,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M11-L03",
+   "title": "Im Supermarkt einkaufen",
+   "words": 11,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M11-L04",
+   "title": "Im Café und Restaurant",
+   "words": 13,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M12-L01",
+   "title": "Orte in der Stadt",
+   "words": 15,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M12-L02",
+   "title": "Nach dem Weg fragen",
+   "words": 14,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M12-L03",
+   "title": "Mit Bus, Bahn und Fähre",
+   "words": 14,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M12-L04",
+   "title": "Wo ist …? Orte erfragen und beschreiben",
+   "words": 12,
+   "exercises": 16,
    "dialogues": 1
   }
  ]

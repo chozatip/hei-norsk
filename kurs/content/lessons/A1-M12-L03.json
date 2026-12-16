@@ -1,0 +1,471 @@
+{
+ "id": "A1-M12-L03",
+ "level": "A1",
+ "module": 12,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Mit Bus, Bahn und Fähre",
+ "objectives": [
+  "Verkehrsmittel benennen",
+  "«ta bussen», «med bussen» und «kjøre/reise» richtig benutzen",
+  "Fahrkarten kaufen und nach Abfahrtszeiten fragen"
+ ],
+ "prerequisites": [
+  "A1-M12-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-transport",
+   "title": "Wie fährst du?",
+   "explanation": [
+    "Ein Verkehrsmittel nehmen: ta bussen / toget / trikken / ferja / fly.",
+    "Mit dem …: med bussen, med tog, med bil. Jeg reiser med tog til Bergen.",
+    "Zu Fuß: gå (å gå = gehen). Mit dem Rad: sykle. Selbst Auto fahren: kjøre.",
+    "«fahren» als Reise: reise / dra. Jeg drar til Oslo i morgen."
+   ],
+   "examples": [
+    {
+     "no": "Jeg tar bussen til jobben.",
+     "de": "Ich nehme den Bus zur Arbeit."
+    },
+    {
+     "no": "Vi reiser med tog.",
+     "de": "Wir fahren mit dem Zug."
+    },
+    {
+     "no": "Hun kjører bil.",
+     "de": "Sie fährt Auto."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg fahrer med bussen.",
+     "right": "Jeg tar bussen.",
+     "why": "«fahren» im Bus = ta bussen / reise med bussen."
+    },
+    {
+     "wrong": "Jeg kjører med bussen.",
+     "right": "Jeg tar bussen.",
+     "why": "«kjøre» = selbst lenken."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "buss",
+   "gender": "en",
+   "translation": "Bus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bussen",
+    "indefPl": "busser",
+    "defPl": "bussene"
+   },
+   "example": "Bussen er sen.",
+   "exampleTranslation": "Der Bus ist spät."
+  },
+  {
+   "word": "trikk",
+   "gender": "en",
+   "translation": "Straßenbahn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "trikken",
+    "indefPl": "trikker",
+    "defPl": "trikkene"
+   },
+   "example": "Jeg tar trikken til sentrum.",
+   "exampleTranslation": "Ich nehme die Straßenbahn ins Zentrum."
+  },
+  {
+   "word": "ferje",
+   "gender": "ei",
+   "translation": "Fähre",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ferja",
+    "indefPl": "ferjer",
+    "defPl": "ferjene",
+    "defSgAlt": "ferjen"
+   },
+   "example": "Ferja går hver time.",
+   "exampleTranslation": "Die Fähre fährt jede Stunde."
+  },
+  {
+   "word": "fly",
+   "gender": "et",
+   "translation": "Flugzeug",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flyet",
+    "indefPl": "fly",
+    "defPl": "flyene"
+   },
+   "example": "Flyet går klokka seks.",
+   "exampleTranslation": "Das Flugzeug fliegt um sechs."
+  },
+  {
+   "word": "billett",
+   "gender": "en",
+   "translation": "Fahrkarte, Ticket",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "billetten",
+    "indefPl": "billetter",
+    "defPl": "billettene"
+   },
+   "example": "Jeg kjøper billett i appen.",
+   "exampleTranslation": "Ich kaufe das Ticket in der App."
+  },
+  {
+   "word": "holdeplass",
+   "gender": "en",
+   "translation": "Haltestelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "holdeplassen",
+    "indefPl": "holdeplasser",
+    "defPl": "holdeplassene"
+   },
+   "example": "Holdeplassen er foran skolen.",
+   "exampleTranslation": "Die Haltestelle ist vor der Schule."
+  },
+  {
+   "word": "perrong",
+   "gender": "en",
+   "translation": "Bahnsteig",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "perrongen",
+    "indefPl": "perronger",
+    "defPl": "perrongene"
+   },
+   "example": "Toget går fra perrong tre.",
+   "exampleTranslation": "Der Zug fährt von Gleis drei."
+  },
+  {
+   "word": "flyplass",
+   "gender": "en",
+   "translation": "Flughafen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flyplassen",
+    "indefPl": "flyplasser",
+    "defPl": "flyplassene"
+   },
+   "example": "Hvordan kommer jeg til flyplassen?",
+   "exampleTranslation": "Wie komme ich zum Flughafen?"
+  },
+  {
+   "word": "kjøre",
+   "translation": "fahren (selbst lenken)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjører",
+    "preteritum": "kjørte",
+    "perfektum": "har kjørt"
+   },
+   "example": "Hun kjører bil til jobben.",
+   "exampleTranslation": "Sie fährt mit dem Auto zur Arbeit."
+  },
+  {
+   "word": "reise",
+   "translation": "reisen, fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reiser",
+    "preteritum": "reiste",
+    "perfektum": "har reist"
+   },
+   "example": "Vi reiser med tog.",
+   "exampleTranslation": "Wir fahren mit dem Zug."
+  },
+  {
+   "word": "bytte",
+   "translation": "umsteigen; tauschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bytter",
+    "preteritum": "byttet",
+    "perfektum": "har byttet"
+   },
+   "example": "Du må bytte i Drammen.",
+   "exampleTranslation": "Du musst in Drammen umsteigen."
+  },
+  {
+   "word": "gå av",
+   "translation": "aussteigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går av",
+    "preteritum": "gikk av",
+    "perfektum": "har gått av"
+   },
+   "example": "Jeg går av ved neste holdeplass.",
+   "exampleTranslation": "Ich steige an der nächsten Haltestelle aus."
+  },
+  {
+   "word": "gå på",
+   "translation": "einsteigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går på",
+    "preteritum": "gikk på",
+    "perfektum": "har gått på"
+   },
+   "example": "Vi går på bussen her.",
+   "exampleTranslation": "Wir steigen hier in den Bus ein."
+  },
+  {
+   "word": "forsinket",
+   "translation": "verspätet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forsinket",
+    "plural": "forsinkede"
+   },
+   "example": "Toget er forsinket.",
+   "exampleTranslation": "Der Zug hat Verspätung."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg tar bussen til jobben hver dag.",
+   "de": "Ich nehme jeden Tag den Bus zur Arbeit."
+  },
+  {
+   "no": "Når går neste tog til Bergen?",
+   "de": "Wann fährt der nächste Zug nach Bergen?"
+  },
+  {
+   "no": "Du må bytte i Drammen.",
+   "de": "Du musst in Drammen umsteigen."
+  },
+  {
+   "no": "Toget er forsinket.",
+   "de": "Der Zug hat Verspätung."
+  },
+  {
+   "no": "Jeg går av ved neste holdeplass.",
+   "de": "Ich steige an der nächsten Haltestelle aus."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På stasjonen",
+   "situation": "Am Fahrkartenschalter.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Reisende",
+    "B": "Billettselger"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! En billett til Lillehammer, takk.",
+     "translation": "Hallo! Eine Fahrkarte nach Lillehammer, bitte."
+    },
+    {
+     "speaker": "B",
+     "text": "En vei eller tur-retur?",
+     "translation": "Einfach oder hin und zurück?"
+    },
+    {
+     "speaker": "A",
+     "text": "Tur-retur. Når går neste tog?",
+     "translation": "Hin und zurück. Wann fährt der nächste Zug?"
+    },
+    {
+     "speaker": "B",
+     "text": "Klokka 10.15 fra perrong to. Du må ikke bytte.",
+     "translation": "Um 10.15 Uhr von Gleis zwei. Du musst nicht umsteigen."
+    },
+    {
+     "speaker": "A",
+     "text": "Flott. Hvor lang tid tar det?",
+     "translation": "Toll. Wie lange dauert es?"
+    },
+    {
+     "speaker": "B",
+     "text": "Omtrent to timer.",
+     "translation": "Ungefähr zwei Stunden."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M12-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg ___ bussen til jobben.",
+   "sentenceTranslation": "Ich nehme den Bus zur Arbeit.",
+   "options": [
+    "tar",
+    "kjører",
+    "går"
+   ],
+   "answer": "tar",
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi reiser ___ tog til Oslo.",
+   "sentenceTranslation": "Wir fahren mit dem Zug nach Oslo.",
+   "options": [
+    "med",
+    "på",
+    "i"
+   ],
+   "answer": "med",
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hun ___ bil til jobben.",
+   "sentenceTranslation": "Sie fährt mit dem Auto zur Arbeit.",
+   "options": [
+    "kjører",
+    "tar",
+    "reiser"
+   ],
+   "answer": "kjører",
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E04",
+   "type": "choose_word",
+   "sentence": "Du må ___ i Drammen.",
+   "sentenceTranslation": "Du musst in Drammen umsteigen.",
+   "options": [
+    "bytte",
+    "gå av",
+    "reise"
+   ],
+   "answer": "bytte",
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E05",
+   "type": "translate_to_no",
+   "question": "Wann fährt der nächste Bus?",
+   "accepted": [
+    "Når går neste buss?",
+    "Når går den neste bussen?"
+   ],
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E06",
+   "type": "translate_to_no",
+   "question": "Eine Fahrkarte nach Bergen, bitte.",
+   "accepted": [
+    "En billett til Bergen, takk."
+   ],
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E07",
+   "type": "translate_to_no",
+   "question": "Der Zug hat Verspätung.",
+   "accepted": [
+    "Toget er forsinket."
+   ],
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E08",
+   "type": "translate_to_no",
+   "question": "Ich steige an der nächsten Haltestelle aus.",
+   "accepted": [
+    "Jeg går av ved neste holdeplass."
+   ],
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg kjører med bussen.",
+   "accepted": [
+    "Jeg tar bussen.",
+    "Jeg reiser med bussen."
+   ],
+   "errorKind": "word",
+   "explanation": "«kjøre» = selbst lenken.",
+   "rule": "A1-transport"
+  },
+  {
+   "id": "A1-M12-L03-E10",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Zug?",
+   "audio": "Klokka 10.15 fra perrong to.",
+   "options": [
+    "10:15 von Gleis 2",
+    "10:50 von Gleis 2",
+    "10:15 von Gleis 3"
+   ],
+   "answer": "10:15 von Gleis 2"
+  },
+  {
+   "id": "A1-M12-L03-E11",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauert die Fahrt?",
+   "audio": "Omtrent to timer.",
+   "options": [
+    "Etwa zwei Stunden",
+    "Zwanzig Minuten",
+    "Drei Stunden"
+   ],
+   "answer": "Etwa zwei Stunden"
+  },
+  {
+   "id": "A1-M12-L03-E12",
+   "type": "dictation",
+   "audio": "Når går neste tog til Bergen?",
+   "explanation": "Wann fährt der nächste Zug nach Bergen?"
+  },
+  {
+   "id": "A1-M12-L03-E13",
+   "type": "dictation",
+   "audio": "Du må bytte i Drammen.",
+   "explanation": "Du musst in Drammen umsteigen."
+  },
+  {
+   "id": "A1-M12-L03-E14",
+   "type": "open_question",
+   "task": "Wie kommst du zur Arbeit oder zum Kurs? Beschreibe deinen Weg (4 Sätze).",
+   "useWords": [
+    "tar bussen / trikken",
+    "går",
+    "sykler",
+    "kjører",
+    "bytter",
+    "går av",
+    "Det tar …"
+   ],
+   "sample": [
+    "Jeg går til holdeplassen.",
+    "Der tar jeg bussen til sentrum.",
+    "I sentrum bytter jeg til trikken.",
+    "Det tar omtrent tretti minutter."
+   ],
+   "criteria": [
+    "ta + Verkehrsmittel / med + Verkehrsmittel.",
+    "kjøre nur für selbst fahren.",
+    "Zeitangabe mit «Det tar …»."
+   ]
+  },
+  {
+   "id": "A1-M12-L03-E15",
+   "type": "speak_record",
+   "text": "En billett til Lillehammer, takk.",
+   "translation": "Eine Fahrkarte nach Lillehammer, bitte."
+  }
+ ]
+}

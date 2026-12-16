@@ -1,0 +1,457 @@
+{
+ "id": "A1-M11-L04",
+ "level": "A1",
+ "module": 11,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Im Café und Restaurant",
+ "objectives": [
+  "Essen und Getränke bestellen",
+  "Höflich bitten mit «Kan jeg få …?» und «Jeg vil gjerne ha …»",
+  "Die Rechnung verlangen"
+ ],
+ "prerequisites": [
+  "A1-M11-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-bestille",
+   "title": "Bestellen",
+   "explanation": [
+    "«Kan jeg få …?» (Kann ich … bekommen?) ist die häufigste Bitte. «Jeg vil gjerne ha …» (Ich hätte gern …) ist auch sehr höflich.",
+    "«Jeg vil ha …» ohne «gjerne» klingt fordernd.",
+    "Der Kellner fragt: Hva vil du ha? / Har du bestemt deg? (Hast du dich entschieden?) – Noe å drikke? (Etwas zu trinken?)",
+    "Zahlen: Kan vi få regningen? (Können wir die Rechnung bekommen?) Trinkgeld (tips) ist in Norwegen nicht üblich, aber möglich."
+   ],
+   "examples": [
+    {
+     "no": "Kan jeg få menyen?",
+     "de": "Kann ich die Speisekarte bekommen?"
+    },
+    {
+     "no": "Jeg vil gjerne ha en kopp kaffe og en kanelbolle.",
+     "de": "Ich hätte gern eine Tasse Kaffee und eine Zimtschnecke."
+    },
+    {
+     "no": "Kan vi få regningen, takk?",
+     "de": "Können wir die Rechnung bekommen, bitte?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg får en kaffe.",
+     "right": "Kan jeg få en kaffe?",
+     "why": "Bitte als Frage."
+    },
+    {
+     "wrong": "Regningen, bitte.",
+     "right": "Kan jeg få regningen, takk?",
+     "why": "«bitte» wird mit «takk» ausgedrückt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "meny",
+   "gender": "en",
+   "translation": "Speisekarte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "menyen",
+    "indefPl": "menyer",
+    "defPl": "menyene"
+   },
+   "example": "Kan jeg få menyen?",
+   "exampleTranslation": "Kann ich die Speisekarte bekommen?"
+  },
+  {
+   "word": "regning",
+   "gender": "en",
+   "translation": "Rechnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "regningen",
+    "indefPl": "regninger",
+    "defPl": "regningene"
+   },
+   "example": "Kan vi få regningen?",
+   "exampleTranslation": "Können wir die Rechnung bekommen?"
+  },
+  {
+   "word": "servitør",
+   "gender": "en",
+   "translation": "Kellner(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "servitøren",
+    "indefPl": "servitører",
+    "defPl": "servitørene"
+   },
+   "example": "Servitøren er hyggelig.",
+   "exampleTranslation": "Der Kellner ist nett."
+  },
+  {
+   "word": "kanelbolle",
+   "gender": "en",
+   "translation": "Zimtschnecke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kanelbollen",
+    "indefPl": "kanelboller",
+    "defPl": "kanelbollene"
+   },
+   "example": "En kanelbolle, takk.",
+   "exampleTranslation": "Eine Zimtschnecke, bitte."
+  },
+  {
+   "word": "rett",
+   "gender": "en",
+   "translation": "Gericht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "retten",
+    "indefPl": "retter",
+    "defPl": "rettene"
+   },
+   "example": "Dagens rett er laks.",
+   "exampleTranslation": "Das Tagesgericht ist Lachs."
+  },
+  {
+   "word": "bord",
+   "gender": "et",
+   "translation": "Tisch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bordet",
+    "indefPl": "bord",
+    "defPl": "bordene"
+   },
+   "example": "Har dere et bord for to?",
+   "exampleTranslation": "Habt ihr einen Tisch für zwei?"
+  },
+  {
+   "word": "laks",
+   "gender": "en",
+   "translation": "Lachs",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg tar laksen.",
+   "exampleTranslation": "Ich nehme den Lachs."
+  },
+  {
+   "word": "dessert",
+   "gender": "en",
+   "translation": "Nachtisch",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vil dere ha dessert?",
+   "exampleTranslation": "Möchtet ihr Nachtisch?"
+  },
+  {
+   "word": "bestille",
+   "translation": "bestellen; reservieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestiller",
+    "preteritum": "bestilte",
+    "perfektum": "har bestilt"
+   },
+   "example": "Vi vil gjerne bestille.",
+   "exampleTranslation": "Wir möchten bestellen."
+  },
+  {
+   "word": "smake",
+   "translation": "schmecken; probieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smaker",
+    "preteritum": "smakte",
+    "perfektum": "har smakt"
+   },
+   "example": "Det smaker godt!",
+   "exampleTranslation": "Das schmeckt gut!"
+  },
+  {
+   "word": "Kan jeg få …?",
+   "translation": "Kann ich … bekommen?",
+   "partOfSpeech": "phrase",
+   "example": "Kan jeg få et glass vann?",
+   "exampleTranslation": "Kann ich ein Glas Wasser bekommen?"
+  },
+  {
+   "word": "Jeg vil gjerne ha …",
+   "translation": "Ich hätte gern …",
+   "partOfSpeech": "phrase",
+   "example": "Jeg vil gjerne ha laks.",
+   "exampleTranslation": "Ich hätte gern Lachs."
+  },
+  {
+   "word": "Det smakte godt!",
+   "translation": "Es hat gut geschmeckt!",
+   "partOfSpeech": "phrase",
+   "example": "Takk for maten, det smakte godt!",
+   "exampleTranslation": "Danke für das Essen, es hat gut geschmeckt!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har dere et bord for to?",
+   "de": "Habt ihr einen Tisch für zwei?"
+  },
+  {
+   "no": "Kan vi få menyen?",
+   "de": "Können wir die Speisekarte bekommen?"
+  },
+  {
+   "no": "Jeg vil gjerne ha dagens rett.",
+   "de": "Ich hätte gern das Tagesgericht."
+  },
+  {
+   "no": "Det smakte veldig godt!",
+   "de": "Es hat sehr gut geschmeckt!"
+  },
+  {
+   "no": "Kan vi få regningen, takk?",
+   "de": "Können wir die Rechnung bekommen, bitte?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På kafé",
+   "situation": "Zwei Freunde bestellen in einem Café.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Servitør",
+    "B": "Gjest"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Har dere bestemt dere?",
+     "translation": "Hallo! Habt ihr euch entschieden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja. Jeg vil gjerne ha dagens rett.",
+     "translation": "Ja. Ich hätte gern das Tagesgericht."
+    },
+    {
+     "speaker": "A",
+     "text": "Laks med poteter. Og noe å drikke?",
+     "translation": "Lachs mit Kartoffeln. Und etwas zu trinken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Kan jeg få et glass vann og en kaffe etterpå?",
+     "translation": "Kann ich ein Glas Wasser bekommen und danach einen Kaffee?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig.",
+     "translation": "Natürlich."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk. Og kan vi få regningen med kaffen?",
+     "translation": "Danke. Und können wir mit dem Kaffee die Rechnung bekommen?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M11-L04-E01",
+   "type": "choose_word",
+   "sentence": "Kan jeg ___ et glass vann?",
+   "sentenceTranslation": "Kann ich ein Glas Wasser bekommen?",
+   "options": [
+    "få",
+    "ha",
+    "gi"
+   ],
+   "answer": "få",
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E02",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ ha en kanelbolle.",
+   "sentenceTranslation": "Ich hätte gern eine Zimtschnecke.",
+   "options": [
+    "gjerne",
+    "bare",
+    "godt"
+   ],
+   "answer": "gjerne",
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E03",
+   "type": "choose_word",
+   "sentence": "Kan vi få ___, takk?",
+   "sentenceTranslation": "Können wir die Rechnung bekommen?",
+   "options": [
+    "regningen",
+    "menyen",
+    "kvitteringen"
+   ],
+   "answer": "regningen",
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ godt!",
+   "sentenceTranslation": "Das schmeckt gut!",
+   "options": [
+    "smaker",
+    "liker",
+    "spiser"
+   ],
+   "answer": "smaker"
+  },
+  {
+   "id": "A1-M11-L04-E05",
+   "type": "translate_to_no",
+   "question": "Kann ich die Speisekarte bekommen?",
+   "accepted": [
+    "Kan jeg få menyen?"
+   ],
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E06",
+   "type": "translate_to_no",
+   "question": "Ich hätte gern einen Kaffee.",
+   "accepted": [
+    "Jeg vil gjerne ha en kaffe.",
+    "Jeg vil gjerne ha en kopp kaffe.",
+    "Kan jeg få en kaffe?"
+   ],
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E07",
+   "type": "translate_to_no",
+   "question": "Habt ihr einen Tisch für zwei?",
+   "accepted": [
+    "Har dere et bord for to?"
+   ],
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E08",
+   "type": "translate_to_no",
+   "question": "Es hat sehr gut geschmeckt!",
+   "accepted": [
+    "Det smakte veldig godt!"
+   ],
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E09",
+   "type": "fix_error",
+   "question": "Kan jeg ha menyen?",
+   "accepted": [
+    "Kan jeg få menyen?"
+   ],
+   "errorKind": "word",
+   "explanation": "Bitte um etwas: Kan jeg få …?",
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E10",
+   "type": "choose_word",
+   "prompt": "Was ist am höflichsten?",
+   "question": "Wie bestellst du höflich?",
+   "questionLang": "de",
+   "options": [
+    "Jeg vil gjerne ha en te.",
+    "Jeg vil ha te nå.",
+    "Gi meg te."
+   ],
+   "answer": "Jeg vil gjerne ha en te.",
+   "rule": "A1-bestille"
+  },
+  {
+   "id": "A1-M11-L04-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Noe å drikke?",
+     "translation": "Etwas zu trinken?"
+    }
+   ],
+   "options": [
+    "Ja, et glass vann, takk.",
+    "Ja, jeg er sulten.",
+    "Nei, regningen."
+   ],
+   "answer": "Ja, et glass vann, takk."
+  },
+  {
+   "id": "A1-M11-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Was ist das Tagesgericht?",
+   "audio": "Laks med poteter.",
+   "options": [
+    "Lachs mit Kartoffeln",
+    "Hähnchen mit Reis",
+    "Fischsuppe"
+   ],
+   "answer": "Lachs mit Kartoffeln"
+  },
+  {
+   "id": "A1-M11-L04-E13",
+   "type": "dictation",
+   "audio": "Kan vi få regningen, takk?",
+   "explanation": "Können wir die Rechnung bekommen, bitte?"
+  },
+  {
+   "id": "A1-M11-L04-E14",
+   "type": "dictation",
+   "audio": "Jeg vil gjerne ha dagens rett.",
+   "explanation": "Ich hätte gern das Tagesgericht."
+  },
+  {
+   "id": "A1-M11-L04-E15",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog im Restaurant (6–8 Zeilen): Tisch, Bestellung, Getränk, Rechnung.",
+   "useWords": [
+    "Har dere et bord for …?",
+    "Kan jeg få …?",
+    "Jeg vil gjerne ha …",
+    "regningen",
+    "Det smakte godt"
+   ],
+   "sample": [
+    "A: God kveld! Har dere et bord for to?",
+    "B: Ja, vær så god. Her er menyen.",
+    "A: Takk. Jeg vil gjerne ha laks.",
+    "B: Og noe å drikke?",
+    "A: Kan jeg få et glass hvitvin?",
+    "B: Selvfølgelig.",
+    "A: Det smakte veldig godt! Kan vi få regningen?"
+   ],
+   "criteria": [
+    "Höfliche Bitten (Kan jeg få / vil gjerne ha).",
+    "Rechnung verlangen.",
+    "Mengenangaben ohne «av»."
+   ]
+  },
+  {
+   "id": "A1-M11-L04-E16",
+   "type": "speak_record",
+   "text": "Kan jeg få et glass vann, takk?",
+   "translation": "Kann ich ein Glas Wasser bekommen, bitte?"
+  }
+ ]
+}
