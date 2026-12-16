@@ -34,7 +34,7 @@ async function router() {
       tabbar.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.tab === r.tab));
       document.body.classList.toggle('in-lesson', r.tab === null);
       view.replaceChildren();
-      try { await r.fn(...m.slice(1).map(decodeURIComponent)); }
+      try { await r.fn(...m.slice(1).map(x => x == null ? x : decodeURIComponent(x))); }
       catch (e) { console.error(e); view.replaceChildren(h('div.page', {}, h('h1', {}, 'Fehler'), h('p', {}, String(e.message || e)))); }
       window.scrollTo(0, 0);
       return;
