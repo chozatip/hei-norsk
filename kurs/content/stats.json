@@ -1,46 +1,48 @@
 {
- "generatedAt": "2026-12-16T20:58:00.346Z",
- "lessons": 22,
- "uniqueWords": 248,
- "handExercises": 381,
+ "generatedAt": "2026-12-16T21:22:45.632Z",
+ "lessons": 33,
+ "uniqueWords": 346,
+ "handExercises": 570,
  "exerciseTypesUsed": 24,
  "byType": {
-  "listen_choice": 47,
-  "choose_word": 58,
-  "listen_input": 8,
-  "speak_record": 31,
-  "open_question": 7,
-  "word_input": 11,
-  "fix_error": 28,
-  "choose_translation": 2,
-  "dictation": 44,
-  "translate_to_de": 20,
-  "translate_to_no": 51,
-  "build_sentence": 23,
-  "dialogue_continue": 8,
+  "listen_choice": 62,
+  "choose_word": 83,
+  "listen_input": 21,
+  "speak_record": 42,
+  "open_question": 13,
+  "word_input": 27,
+  "fix_error": 47,
+  "choose_translation": 5,
+  "dictation": 61,
+  "translate_to_de": 21,
+  "translate_to_no": 81,
+  "build_sentence": 25,
+  "dialogue_continue": 9,
   "dialogue_build": 1,
-  "write_message": 5,
-  "describe_situation": 3,
+  "write_message": 6,
+  "describe_situation": 7,
   "choose_preposition": 3,
-  "gap_fill": 4,
-  "reading": 3,
+  "gap_fill": 5,
+  "reading": 4,
   "verb_conjugation": 6,
-  "noun_form": 2,
+  "noun_form": 25,
   "retell": 1,
   "make_question": 10,
   "make_negation": 5
  },
  "byLevel": {
   "A1": {
-   "lessons": 22,
+   "lessons": 33,
    "modules": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ],
-   "words": 248,
-   "exercises": 381
+   "words": 346,
+   "exercises": 570
   }
  },
  "lessonList": [
@@ -196,6 +198,83 @@
    "title": "Fragewörter",
    "words": 14,
    "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M05-L01",
+   "title": "Das Geschlecht: en, ei, et",
+   "words": 12,
+   "exercises": 17,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M05-L02",
+   "title": "Bestimmte Form im Singular",
+   "words": 12,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M05-L03",
+   "title": "Mehrzahl: biler, hus, epler",
+   "words": 12,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M05-L04",
+   "title": "Bestimmter Plural: bilene, husene",
+   "words": 10,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M05-L05",
+   "title": "Unregelmäßige Substantive",
+   "words": 12,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L01",
+   "title": "Zahlen von 0 bis 20",
+   "words": 17,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L02",
+   "title": "Große Zahlen und das Alter",
+   "words": 13,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L03",
+   "title": "Die Uhrzeit",
+   "words": 11,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L04",
+   "title": "Wochentage und Tageszeiten",
+   "words": 13,
+   "exercises": 14,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L05",
+   "title": "Ordnungszahlen und Datum",
+   "words": 10,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M06-L06",
+   "title": "Monate und Jahreszeiten",
+   "words": 12,
+   "exercises": 15,
    "dialogues": 1
   }
  ]

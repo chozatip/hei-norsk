@@ -131,13 +131,59 @@
      "id": "A1-M05",
      "number": 5,
      "title": "Substantive",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M05-L01",
+       "title": "Das Geschlecht: en, ei, et"
+      },
+      {
+       "id": "A1-M05-L02",
+       "title": "Bestimmte Form im Singular"
+      },
+      {
+       "id": "A1-M05-L03",
+       "title": "Mehrzahl: biler, hus, epler"
+      },
+      {
+       "id": "A1-M05-L04",
+       "title": "Bestimmter Plural: bilene, husene"
+      },
+      {
+       "id": "A1-M05-L05",
+       "title": "Unregelmäßige Substantive"
+      }
+     ]
     },
     {
      "id": "A1-M06",
      "number": 6,
      "title": "Zahlen und Zeit",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A1-M06-L01",
+       "title": "Zahlen von 0 bis 20"
+      },
+      {
+       "id": "A1-M06-L02",
+       "title": "Große Zahlen und das Alter"
+      },
+      {
+       "id": "A1-M06-L03",
+       "title": "Die Uhrzeit"
+      },
+      {
+       "id": "A1-M06-L04",
+       "title": "Wochentage und Tageszeiten"
+      },
+      {
+       "id": "A1-M06-L05",
+       "title": "Ordnungszahlen und Datum"
+      },
+      {
+       "id": "A1-M06-L06",
+       "title": "Monate und Jahreszeiten"
+      }
+     ]
     },
     {
      "id": "A1-M07",

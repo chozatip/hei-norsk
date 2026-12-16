@@ -1,0 +1,594 @@
+{
+ "id": "A1-M05-L05",
+ "level": "A1",
+ "module": 5,
+ "lesson": 5,
+ "kind": "regular",
+ "title": "Unregelmäßige Substantive",
+ "objectives": [
+  "Die häufigsten unregelmäßigen Pluralformen kennen",
+  "Wörter mit Umlaut im Plural erkennen",
+  "Familienwörter richtig beugen"
+ ],
+ "prerequisites": [
+  "A1-M05-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-uregelmessig",
+   "title": "Plural mit Vokalwechsel",
+   "explanation": [
+    "Einige häufige Wörter ändern im Plural ihren Vokal – ähnlich wie im Deutschen (Mann → Männer).",
+    "Diese Formen muss man auswendig lernen. Es sind nicht viele, aber man braucht sie jeden Tag."
+   ],
+   "table": {
+    "head": [
+     "Singular",
+     "bestimmt Sg.",
+     "Plural",
+     "bestimmt Pl."
+    ],
+    "rows": [
+     [
+      "en mann",
+      "mannen",
+      "menn",
+      "mennene"
+     ],
+     [
+      "ei bok",
+      "boka",
+      "bøker",
+      "bøkene"
+     ],
+     [
+      "en fot",
+      "foten",
+      "føtter",
+      "føttene"
+     ],
+     [
+      "ei hånd",
+      "hånda",
+      "hender",
+      "hendene"
+     ],
+     [
+      "ei tann",
+      "tanna",
+      "tenner",
+      "tennene"
+     ],
+     [
+      "en bror",
+      "broren",
+      "brødre",
+      "brødrene"
+     ],
+     [
+      "ei datter",
+      "dattera",
+      "døtre",
+      "døtrene"
+     ],
+     [
+      "et øye",
+      "øyet",
+      "øyne",
+      "øynene"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det er tre menn i bilen.",
+     "de": "Im Auto sitzen drei Männer."
+    },
+    {
+     "no": "Jeg har to brødre.",
+     "de": "Ich habe zwei Brüder."
+    },
+    {
+     "no": "Hun har blå øyne.",
+     "de": "Sie hat blaue Augen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "to manner",
+     "right": "to menn",
+     "why": "Plural von «mann» ist «menn»."
+    },
+    {
+     "wrong": "to boker",
+     "right": "to bøker",
+     "why": "Umlaut im Plural: bøker."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-familie-flertall",
+   "title": "Familienwörter",
+   "explanation": [
+    "Die Familienwörter haben besondere Formen: far → fedre, mor → mødre, søster → søstre, bror → brødre.",
+    "Im Singular sagt man oft «faren min» / «far» ohne Artikel, wenn man von der eigenen Familie spricht: Far er hjemme."
+   ],
+   "table": {
+    "head": [
+     "Singular",
+     "bestimmt Sg.",
+     "Plural",
+     "bestimmt Pl."
+    ],
+    "rows": [
+     [
+      "en far",
+      "faren",
+      "fedre",
+      "fedrene"
+     ],
+     [
+      "ei mor",
+      "mora",
+      "mødre",
+      "mødrene"
+     ],
+     [
+      "ei søster",
+      "søstera",
+      "søstre",
+      "søstrene"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Mødrene venter ved skolen.",
+     "de": "Die Mütter warten an der Schule."
+    },
+    {
+     "no": "Søstrene mine bor i Bergen.",
+     "de": "Meine Schwestern wohnen in Bergen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "mann",
+   "gender": "en",
+   "translation": "Mann",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mannen",
+    "indefPl": "menn",
+    "defPl": "mennene"
+   },
+   "example": "Mannen heter Arne.",
+   "exampleTranslation": "Der Mann heißt Arne."
+  },
+  {
+   "word": "fot",
+   "gender": "en",
+   "translation": "Fuß",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "foten",
+    "indefPl": "føtter",
+    "defPl": "føttene"
+   },
+   "example": "Føttene mine er kalde.",
+   "exampleTranslation": "Meine Füße sind kalt."
+  },
+  {
+   "word": "hånd",
+   "gender": "ei",
+   "translation": "Hand",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hånda",
+    "indefPl": "hender",
+    "defPl": "hendene",
+    "defSgAlt": "hånden"
+   },
+   "example": "Vask hendene!",
+   "exampleTranslation": "Wasch dir die Hände!"
+  },
+  {
+   "word": "tann",
+   "gender": "ei",
+   "translation": "Zahn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tanna",
+    "indefPl": "tenner",
+    "defPl": "tennene",
+    "defSgAlt": "tannen"
+   },
+   "example": "Jeg pusser tennene.",
+   "exampleTranslation": "Ich putze mir die Zähne."
+  },
+  {
+   "word": "bror",
+   "gender": "en",
+   "translation": "Bruder",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "broren",
+    "indefPl": "brødre",
+    "defPl": "brødrene"
+   },
+   "example": "Jeg har to brødre.",
+   "exampleTranslation": "Ich habe zwei Brüder."
+  },
+  {
+   "word": "datter",
+   "gender": "ei",
+   "translation": "Tochter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dattera",
+    "indefPl": "døtre",
+    "defPl": "døtrene",
+    "defSgAlt": "datteren"
+   },
+   "example": "De har tre døtre.",
+   "exampleTranslation": "Sie haben drei Töchter."
+  },
+  {
+   "word": "søster",
+   "gender": "ei",
+   "translation": "Schwester",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søstera",
+    "indefPl": "søstre",
+    "defPl": "søstrene",
+    "defSgAlt": "søsteren"
+   },
+   "example": "Søstera mi er lærer.",
+   "exampleTranslation": "Meine Schwester ist Lehrerin."
+  },
+  {
+   "word": "far",
+   "gender": "en",
+   "translation": "Vater",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "faren",
+    "indefPl": "fedre",
+    "defPl": "fedrene"
+   },
+   "example": "Far er hjemme.",
+   "exampleTranslation": "Vater ist zu Hause."
+  },
+  {
+   "word": "mor",
+   "gender": "ei",
+   "translation": "Mutter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mora",
+    "indefPl": "mødre",
+    "defPl": "mødrene",
+    "defSgAlt": "moren"
+   },
+   "example": "Mor jobber i dag.",
+   "exampleTranslation": "Mutter arbeitet heute."
+  },
+  {
+   "word": "øye",
+   "gender": "et",
+   "translation": "Auge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "øyet",
+    "indefPl": "øyne",
+    "defPl": "øynene"
+   },
+   "example": "Hun har blå øyne.",
+   "exampleTranslation": "Sie hat blaue Augen."
+  },
+  {
+   "word": "vaske",
+   "translation": "waschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vasker",
+    "preteritum": "vasket",
+    "perfektum": "har vasket"
+   },
+   "example": "Vask hendene!",
+   "exampleTranslation": "Wasch dir die Hände!"
+  },
+  {
+   "word": "pusse",
+   "translation": "putzen (Zähne)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pusser",
+    "preteritum": "pusset",
+    "perfektum": "har pusset"
+   },
+   "example": "Jeg pusser tennene.",
+   "exampleTranslation": "Ich putze mir die Zähne."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har to brødre og ei søster.",
+   "de": "Ich habe zwei Brüder und eine Schwester."
+  },
+  {
+   "no": "Vask hendene før middag!",
+   "de": "Wasch dir vor dem Essen die Hände!"
+  },
+  {
+   "no": "Barna pusser tennene.",
+   "de": "Die Kinder putzen sich die Zähne."
+  },
+  {
+   "no": "Det er mange menn og kvinner her.",
+   "de": "Hier sind viele Männer und Frauen."
+  },
+  {
+   "no": "Bøkene er på bordet.",
+   "de": "Die Bücher liegen auf dem Tisch."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Familiebildet",
+   "situation": "Jonas zeigt ein Familienfoto.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sara",
+    "B": "Jonas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvem er det på bildet?",
+     "translation": "Wer ist auf dem Foto?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er familien min. Det er mor og far.",
+     "translation": "Das ist meine Familie. Das sind Mutter und Vater."
+    },
+    {
+     "speaker": "A",
+     "text": "Og de to mennene?",
+     "translation": "Und die zwei Männer?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er brødrene mine, Olav og Erik.",
+     "translation": "Das sind meine Brüder, Olav und Erik."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du søstre også?",
+     "translation": "Hast du auch Schwestern?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, bare brødre.",
+     "translation": "Nein, nur Brüder."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M05-L05-E01",
+   "type": "noun_form",
+   "question": "en mann",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "menn"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E02",
+   "type": "noun_form",
+   "question": "ei bok",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "bøker"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E03",
+   "type": "noun_form",
+   "question": "en bror",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "brødre"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E04",
+   "type": "noun_form",
+   "question": "ei hånd",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "hender"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E05",
+   "type": "noun_form",
+   "question": "en fot",
+   "questionNote": "Plural bestimmt",
+   "accepted": [
+    "føttene"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E06",
+   "type": "noun_form",
+   "question": "et øye",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "øyne"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E07",
+   "type": "choose_word",
+   "sentence": "Det er tre ___ i bilen.",
+   "sentenceTranslation": "Im Auto sitzen drei Männer.",
+   "options": [
+    "menn",
+    "manner",
+    "mannen"
+   ],
+   "answer": "menn",
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E08",
+   "type": "choose_word",
+   "sentence": "Jeg pusser ___ to ganger om dagen.",
+   "sentenceTranslation": "Ich putze mir zweimal am Tag die Zähne.",
+   "options": [
+    "tennene",
+    "tannene",
+    "tenner"
+   ],
+   "answer": "tennene",
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe zwei Brüder.",
+   "accepted": [
+    "Jeg har to brødre."
+   ],
+   "rule": "A1-uregelmessig",
+   "hints": [
+    {
+     "match": "brorer",
+     "kind": "form",
+     "explanation": "Plural von «bror»: brødre."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L05-E10",
+   "type": "translate_to_no",
+   "question": "Sie haben drei Töchter.",
+   "accepted": [
+    "De har tre døtre."
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E11",
+   "type": "translate_to_no",
+   "question": "Wasch dir die Hände!",
+   "accepted": [
+    "Vask hendene!",
+    "Vask hendene dine!"
+   ],
+   "rule": "A1-uregelmessig",
+   "hints": [
+    {
+     "match": "håndene",
+     "kind": "form",
+     "explanation": "Plural: hender – hendene."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L05-E12",
+   "type": "fix_error",
+   "question": "Vi har mange boker.",
+   "accepted": [
+    "Vi har mange bøker."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural mit Umlaut: bøker.",
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E13",
+   "type": "fix_error",
+   "question": "Mine føter er kalde.",
+   "accepted": [
+    "Føttene mine er kalde."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural von «fot»: føtter – føttene; «mine» steht nach dem Substantiv.",
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M05-L05-E14",
+   "type": "listen_choice",
+   "prompt": "Wen zeigt Jonas außer den Eltern?",
+   "audio": "Det er brødrene mine, Olav og Erik.",
+   "options": [
+    "Seine Brüder",
+    "Seine Schwestern",
+    "Seine Freunde"
+   ],
+   "answer": "Seine Brüder"
+  },
+  {
+   "id": "A1-M05-L05-E15",
+   "type": "dictation",
+   "audio": "Jeg har to brødre og ei søster.",
+   "explanation": "Ich habe zwei Brüder und eine Schwester."
+  },
+  {
+   "id": "A1-M05-L05-E16",
+   "type": "dictation",
+   "audio": "Hun har blå øyne.",
+   "explanation": "Sie hat blaue Augen."
+  },
+  {
+   "id": "A1-M05-L05-E17",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Familie in 3–4 Sätzen: Wie viele Brüder, Schwestern, Kinder …?",
+   "useWords": [
+    "Jeg har …",
+    "brødre",
+    "søstre",
+    "barn",
+    "døtre",
+    "sønner",
+    "ingen"
+   ],
+   "sample": [
+    "Jeg har en bror og to søstre.",
+    "Søstrene mine bor i Berlin.",
+    "Jeg har ikke barn.",
+    "Foreldrene mine bor i München."
+   ],
+   "criteria": [
+    "Pluralformen sind richtig (brødre, søstre, døtre).",
+    "Zahlen stehen vor dem Plural.",
+    "Jeder Satz hat ein Verb."
+   ]
+  },
+  {
+   "id": "A1-M05-L05-E18",
+   "type": "speak_record",
+   "text": "Det er brødrene mine, Olav og Erik.",
+   "translation": "Das sind meine Brüder, Olav und Erik."
+  }
+ ]
+}

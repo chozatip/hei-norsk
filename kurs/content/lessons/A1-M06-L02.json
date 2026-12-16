@@ -1,0 +1,513 @@
+{
+ "id": "A1-M06-L02",
+ "level": "A1",
+ "module": 6,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Große Zahlen und das Alter",
+ "objectives": [
+  "Zahlen bis 1000 bilden",
+  "Nach dem Alter fragen und es nennen",
+  "Preise verstehen"
+ ],
+ "prerequisites": [
+  "A1-M06-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-tall-2",
+   "title": "Zehner und zusammengesetzte Zahlen",
+   "explanation": [
+    "Die Zehner: tjue (20), tretti (30), førti (40), femti (50), seksti (60), sytti (70), åtti (80), nitti (90), hundre (100), tusen (1000).",
+    "Anders als im Deutschen kommt der Zehner zuerst: 21 = tjueen, 35 = trettifem, 99 = nittini. Man schreibt sie zusammen.",
+    "Nach «hundre» steht «og»: 105 = hundre og fem, 250 = to hundre og femti.",
+    "Ältere Zählweise «en og tjue» (21) hört man manchmal noch bei älteren Menschen."
+   ],
+   "table": {
+    "head": [
+     "Zahl",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "21",
+      "tjueen"
+     ],
+     [
+      "34",
+      "trettifire"
+     ],
+     [
+      "47",
+      "førtisju"
+     ],
+     [
+      "58",
+      "femtiåtte"
+     ],
+     [
+      "66",
+      "sekstiseks"
+     ],
+     [
+      "72",
+      "syttito"
+     ],
+     [
+      "85",
+      "åttifem"
+     ],
+     [
+      "99",
+      "nittini"
+     ],
+     [
+      "100",
+      "hundre"
+     ],
+     [
+      "150",
+      "hundre og femti"
+     ],
+     [
+      "1000",
+      "tusen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er trettifem år.",
+     "de": "Ich bin fünfunddreißig Jahre alt."
+    },
+    {
+     "no": "Det koster hundre og femti kroner.",
+     "de": "Das kostet hundertfünfzig Kronen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "fem og tretti",
+     "right": "trettifem",
+     "why": "Heute sagt man den Zehner zuerst: trettifem."
+    },
+    {
+     "wrong": "fjørti",
+     "right": "førti",
+     "why": "40 schreibt man «førti»."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-alder",
+   "title": "Das Alter",
+   "explanation": [
+    "Frage: Hvor gammel er du? (Wie alt bist du?)",
+    "Antwort: Jeg er tretti år (gammel). «gammel» kann man weglassen.",
+    "Für Babys: Hun er seks måneder."
+   ],
+   "examples": [
+    {
+     "no": "Hvor gammel er du? – Jeg er førtito.",
+     "de": "Wie alt bist du? – Ich bin zweiundvierzig."
+    },
+    {
+     "no": "Sønnen min er tre år.",
+     "de": "Mein Sohn ist drei Jahre alt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har tretti år.",
+     "right": "Jeg er tretti år.",
+     "why": "Beim Alter benutzt man «være»: Jeg er …"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tretti",
+   "translation": "dreißig",
+   "partOfSpeech": "numeral",
+   "example": "Hun er tretti år.",
+   "exampleTranslation": "Sie ist dreißig."
+  },
+  {
+   "word": "førti",
+   "translation": "vierzig",
+   "partOfSpeech": "numeral",
+   "example": "Det koster førti kroner.",
+   "exampleTranslation": "Das kostet vierzig Kronen."
+  },
+  {
+   "word": "femti",
+   "translation": "fünfzig",
+   "partOfSpeech": "numeral",
+   "example": "Far er femti år.",
+   "exampleTranslation": "Vater ist fünfzig."
+  },
+  {
+   "word": "seksti",
+   "translation": "sechzig",
+   "partOfSpeech": "numeral",
+   "example": "En time har seksti minutter.",
+   "exampleTranslation": "Eine Stunde hat sechzig Minuten."
+  },
+  {
+   "word": "sytti",
+   "translation": "siebzig",
+   "partOfSpeech": "numeral",
+   "example": "Bestemor er sytti.",
+   "exampleTranslation": "Oma ist siebzig."
+  },
+  {
+   "word": "åtti",
+   "translation": "achtzig",
+   "partOfSpeech": "numeral",
+   "example": "Han er åtti år.",
+   "exampleTranslation": "Er ist achtzig."
+  },
+  {
+   "word": "nitti",
+   "translation": "neunzig",
+   "partOfSpeech": "numeral",
+   "example": "Det koster nitti kroner.",
+   "exampleTranslation": "Das kostet neunzig Kronen."
+  },
+  {
+   "word": "hundre",
+   "translation": "hundert",
+   "partOfSpeech": "numeral",
+   "example": "Det koster hundre kroner.",
+   "exampleTranslation": "Das kostet hundert Kronen."
+  },
+  {
+   "word": "tusen",
+   "translation": "tausend",
+   "partOfSpeech": "numeral",
+   "example": "Tusen takk!",
+   "exampleTranslation": "Tausend Dank!"
+  },
+  {
+   "word": "krone",
+   "gender": "ei",
+   "translation": "Krone (Währung)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "krona",
+    "indefPl": "kroner",
+    "defPl": "kronene",
+    "defSgAlt": "kronen"
+   },
+   "example": "Det koster femti kroner.",
+   "exampleTranslation": "Das kostet fünfzig Kronen."
+  },
+  {
+   "word": "år",
+   "gender": "et",
+   "translation": "Jahr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "året",
+    "indefPl": "år",
+    "defPl": "årene"
+   },
+   "example": "Jeg er tjuefem år.",
+   "exampleTranslation": "Ich bin fünfundzwanzig Jahre alt."
+  },
+  {
+   "word": "bursdag",
+   "gender": "en",
+   "translation": "Geburtstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bursdagen",
+    "indefPl": "bursdager",
+    "defPl": "bursdagene"
+   },
+   "example": "Gratulerer med dagen!",
+   "exampleTranslation": "Herzlichen Glückwunsch zum Geburtstag!"
+  },
+  {
+   "word": "Gratulerer med dagen!",
+   "translation": "Herzlichen Glückwunsch (zum Geburtstag)!",
+   "partOfSpeech": "phrase",
+   "example": "Gratulerer med dagen, Kari!",
+   "exampleTranslation": "Alles Gute zum Geburtstag, Kari!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor gammel er du?",
+   "de": "Wie alt bist du?"
+  },
+  {
+   "no": "Jeg er trettifem år.",
+   "de": "Ich bin fünfunddreißig Jahre alt."
+  },
+  {
+   "no": "Mormor blir åttifire i dag.",
+   "de": "Oma wird heute vierundachtzig."
+  },
+  {
+   "no": "Det koster to hundre og femti kroner.",
+   "de": "Das kostet zweihundertfünfzig Kronen."
+  },
+  {
+   "no": "En time har seksti minutter.",
+   "de": "Eine Stunde hat sechzig Minuten."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bursdag",
+   "situation": "Kari hat Geburtstag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ole",
+    "B": "Kari"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Gratulerer med dagen, Kari!",
+     "translation": "Alles Gute zum Geburtstag, Kari!"
+    },
+    {
+     "speaker": "B",
+     "text": "Tusen takk!",
+     "translation": "Tausend Dank!"
+    },
+    {
+     "speaker": "A",
+     "text": "Hvor gammel blir du?",
+     "translation": "Wie alt wirst du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg blir trettitre.",
+     "translation": "Ich werde dreiunddreißig."
+    },
+    {
+     "speaker": "A",
+     "text": "Og når er festen?",
+     "translation": "Und wann ist die Feier?"
+    },
+    {
+     "speaker": "B",
+     "text": "På lørdag. Du kommer, ikke sant?",
+     "translation": "Am Samstag. Du kommst doch, oder?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M06-L02-E01",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "trettifem",
+   "accepted": [
+    "35"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E02",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "førtisju",
+   "accepted": [
+    "47"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E03",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "syttito",
+   "accepted": [
+    "72"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E04",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "nittini",
+   "accepted": [
+    "99"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E05",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "hundre og femti",
+   "accepted": [
+    "150"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E06",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe die Zahl als Ziffer.",
+   "audio": "sekstiåtte",
+   "accepted": [
+    "68"
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E07",
+   "type": "word_input",
+   "question": "21 (als Wort)",
+   "accepted": [
+    "tjueen"
+   ],
+   "rule": "A1-tall-2"
+  },
+  {
+   "id": "A1-M06-L02-E08",
+   "type": "word_input",
+   "question": "56 (als Wort)",
+   "accepted": [
+    "femtiseks"
+   ],
+   "rule": "A1-tall-2"
+  },
+  {
+   "id": "A1-M06-L02-E09",
+   "type": "word_input",
+   "question": "83 (als Wort)",
+   "accepted": [
+    "åttitre"
+   ],
+   "rule": "A1-tall-2"
+  },
+  {
+   "id": "A1-M06-L02-E10",
+   "type": "translate_to_no",
+   "question": "Wie alt bist du?",
+   "accepted": [
+    "Hvor gammel er du?"
+   ],
+   "rule": "A1-alder"
+  },
+  {
+   "id": "A1-M06-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich bin vierzig Jahre alt.",
+   "accepted": [
+    "Jeg er førti år.",
+    "Jeg er førti år gammel.",
+    "Jeg er førti."
+   ],
+   "rule": "A1-alder",
+   "hints": [
+    {
+     "match": "jeg har",
+     "kind": "word",
+     "explanation": "Alter mit «være»: Jeg er …"
+    }
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E12",
+   "type": "translate_to_no",
+   "question": "Das kostet hundertfünfzig Kronen.",
+   "accepted": [
+    "Det koster hundre og femti kroner."
+   ],
+   "rule": "A1-tall-2"
+  },
+  {
+   "id": "A1-M06-L02-E13",
+   "type": "fix_error",
+   "question": "Jeg har tjuefem år.",
+   "accepted": [
+    "Jeg er tjuefem år."
+   ],
+   "errorKind": "word",
+   "explanation": "Alter: Jeg er … år.",
+   "rule": "A1-alder"
+  },
+  {
+   "id": "A1-M06-L02-E14",
+   "type": "fix_error",
+   "question": "Hun er fem og tretti.",
+   "accepted": [
+    "Hun er trettifem."
+   ],
+   "errorKind": "order",
+   "explanation": "Zehner zuerst: trettifem.",
+   "rule": "A1-tall-2"
+  },
+  {
+   "id": "A1-M06-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Wie alt wird Kari?",
+   "audio": "Jeg blir trettitre.",
+   "options": [
+    "33",
+    "23",
+    "43"
+   ],
+   "answer": "33"
+  },
+  {
+   "id": "A1-M06-L02-E16",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Gratulerer med dagen!",
+     "translation": "Alles Gute zum Geburtstag!"
+    }
+   ],
+   "options": [
+    "Tusen takk!",
+    "Vær så god!",
+    "Unnskyld!"
+   ],
+   "answer": "Tusen takk!"
+  },
+  {
+   "id": "A1-M06-L02-E17",
+   "type": "dictation",
+   "audio": "Jeg er trettifem år.",
+   "explanation": "Ich bin fünfunddreißig Jahre alt."
+  },
+  {
+   "id": "A1-M06-L02-E18",
+   "type": "open_question",
+   "task": "Stelle dich und zwei Familienmitglieder mit Alter vor (3 Sätze).",
+   "useWords": [
+    "Jeg er … år.",
+    "Broren min er …",
+    "Mora mi er …",
+    "Hun/Han blir … i år."
+   ],
+   "sample": [
+    "Jeg er trettiåtte år.",
+    "Søstera mi er førtien.",
+    "Faren min blir sytti i år."
+   ],
+   "criteria": [
+    "Alter mit «er» (nicht «har»).",
+    "Zahlen: Zehner zuerst, zusammengeschrieben.",
+    "Jeder Satz: Subjekt – Verb – Rest."
+   ]
+  },
+  {
+   "id": "A1-M06-L02-E19",
+   "type": "speak_record",
+   "text": "Gratulerer med dagen! Hvor gammel blir du?",
+   "translation": "Alles Gute zum Geburtstag! Wie alt wirst du?"
+  }
+ ]
+}

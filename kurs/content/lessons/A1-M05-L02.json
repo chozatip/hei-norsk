@@ -1,0 +1,547 @@
+{
+ "id": "A1-M05-L02",
+ "level": "A1",
+ "module": 5,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Bestimmte Form im Singular",
+ "objectives": [
+  "Die bestimmte Form bilden: -en, -a, -et",
+  "Wissen, wann man die bestimmte Form benutzt"
+ ],
+ "prerequisites": [
+  "A1-M05-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-bestemt-sg",
+   "title": "«der, die, das» als Endung",
+   "explanation": [
+    "Im Norwegischen hängt der bestimmte Artikel hinten am Substantiv.",
+    "en-Wörter bekommen -en, ei-Wörter -a (oder -en), et-Wörter -et.",
+    "Endet das Wort auf -e, fällt dieses -e weg: en jente → jenta, et eple → eplet, en hage → hagen.",
+    "Die bestimmte Form benutzt man wie im Deutschen: für etwas Bekanntes oder schon Erwähntes."
+   ],
+   "formula": "en stol → stolen · ei dør → døra · et bord → bordet",
+   "table": {
+    "head": [
+     "unbestimmt",
+     "bestimmt",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "en stol",
+      "stolen",
+      "der Stuhl"
+     ],
+     [
+      "ei dør",
+      "døra / døren",
+      "die Tür"
+     ],
+     [
+      "et bord",
+      "bordet",
+      "der Tisch"
+     ],
+     [
+      "ei jente",
+      "jenta / jenten",
+      "das Mädchen"
+     ],
+     [
+      "et eple",
+      "eplet",
+      "der Apfel"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har en bil. Bilen er rød.",
+     "de": "Ich habe ein Auto. Das Auto ist rot."
+    },
+    {
+     "no": "Hvor er boka?",
+     "de": "Wo ist das Buch?"
+    },
+    {
+     "no": "Huset er gammelt.",
+     "de": "Das Haus ist alt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "den stol",
+     "right": "stolen",
+     "why": "Für «der Stuhl» braucht man kein eigenes Wort, nur die Endung -en."
+    },
+    {
+     "wrong": "epleet",
+     "right": "eplet",
+     "why": "Bei Wörtern auf -e fällt das -e weg: eple → eplet."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-bestemt-bruk",
+   "title": "Bestimmt oder unbestimmt?",
+   "explanation": [
+    "Neues, Unbekanntes: unbestimmt. Jeg ser en hund. (Ich sehe einen Hund.)",
+    "Schon Bekanntes: bestimmt. Hunden er stor. (Der Hund ist groß.)",
+    "Auch bei Dingen, die es nur einmal gibt oder die alle kennen: sola (die Sonne), byen (die Stadt), kjøleskapet (der Kühlschrank zu Hause)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg ser en hund. Hunden er stor.",
+     "de": "Ich sehe einen Hund. Der Hund ist groß."
+    },
+    {
+     "no": "Sola skinner.",
+     "de": "Die Sonne scheint."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hund",
+   "gender": "en",
+   "translation": "Hund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hunden",
+    "indefPl": "hunder",
+    "defPl": "hundene"
+   },
+   "example": "Hunden heter Bamse.",
+   "exampleTranslation": "Der Hund heißt Bamse."
+  },
+  {
+   "word": "katt",
+   "gender": "en",
+   "translation": "Katze",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "katten",
+    "indefPl": "katter",
+    "defPl": "kattene"
+   },
+   "example": "Katten sover.",
+   "exampleTranslation": "Die Katze schläft."
+  },
+  {
+   "word": "hus",
+   "gender": "et",
+   "translation": "Haus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "huset",
+    "indefPl": "hus",
+    "defPl": "husene"
+   },
+   "example": "Huset er gammelt.",
+   "exampleTranslation": "Das Haus ist alt."
+  },
+  {
+   "word": "bil",
+   "gender": "en",
+   "translation": "Auto",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bilen",
+    "indefPl": "biler",
+    "defPl": "bilene"
+   },
+   "example": "Bilen er ny.",
+   "exampleTranslation": "Das Auto ist neu."
+  },
+  {
+   "word": "hage",
+   "gender": "en",
+   "translation": "Garten",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hagen",
+    "indefPl": "hager",
+    "defPl": "hagene"
+   },
+   "example": "Barna leker i hagen.",
+   "exampleTranslation": "Die Kinder spielen im Garten."
+  },
+  {
+   "word": "sol",
+   "gender": "ei",
+   "translation": "Sonne",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sola",
+    "indefPl": "soler",
+    "defPl": "solene",
+    "defSgAlt": "solen"
+   },
+   "example": "Sola skinner i dag.",
+   "exampleTranslation": "Heute scheint die Sonne."
+  },
+  {
+   "word": "nøkkel",
+   "gender": "en",
+   "translation": "Schlüssel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nøkkelen",
+    "indefPl": "nøkler",
+    "defPl": "nøklene"
+   },
+   "example": "Hvor er nøkkelen?",
+   "exampleTranslation": "Wo ist der Schlüssel?"
+  },
+  {
+   "word": "veske",
+   "gender": "ei",
+   "translation": "Tasche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "veska",
+    "indefPl": "vesker",
+    "defPl": "veskene",
+    "defSgAlt": "vesken"
+   },
+   "example": "Veska er på stolen.",
+   "exampleTranslation": "Die Tasche liegt auf dem Stuhl."
+  },
+  {
+   "word": "rom",
+   "gender": "et",
+   "translation": "Zimmer, Raum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rommet",
+    "indefPl": "rom",
+    "defPl": "rommene"
+   },
+   "example": "Rommet er lite.",
+   "exampleTranslation": "Das Zimmer ist klein."
+  },
+  {
+   "word": "se",
+   "translation": "sehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser",
+    "preteritum": "så",
+    "perfektum": "har sett"
+   },
+   "example": "Jeg ser en katt.",
+   "exampleTranslation": "Ich sehe eine Katze."
+  },
+  {
+   "word": "finne",
+   "translation": "finden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finner",
+    "preteritum": "fant",
+    "perfektum": "har funnet"
+   },
+   "example": "Jeg finner ikke nøkkelen.",
+   "exampleTranslation": "Ich finde den Schlüssel nicht."
+  },
+  {
+   "word": "skinne",
+   "translation": "scheinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skinner",
+    "preteritum": "skinte",
+    "perfektum": "har skint"
+   },
+   "example": "Sola skinner.",
+   "exampleTranslation": "Die Sonne scheint."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har en katt. Katten heter Pus.",
+   "de": "Ich habe eine Katze. Die Katze heißt Pus."
+  },
+  {
+   "no": "Hvor er nøkkelen?",
+   "de": "Wo ist der Schlüssel?"
+  },
+  {
+   "no": "Veska er på stolen.",
+   "de": "Die Tasche liegt auf dem Stuhl."
+  },
+  {
+   "no": "Døra er åpen.",
+   "de": "Die Tür ist offen."
+  },
+  {
+   "no": "Rommet er lite, men vinduet er stort.",
+   "de": "Das Zimmer ist klein, aber das Fenster ist groß."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er nøkkelen?",
+   "situation": "Ole sucht morgens seinen Schlüssel.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ole",
+    "B": "Kari"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kari, hvor er nøkkelen?",
+     "translation": "Kari, wo ist der Schlüssel?"
+    },
+    {
+     "speaker": "B",
+     "text": "Er den ikke i veska?",
+     "translation": "Ist er nicht in der Tasche?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei. Og hvor er veska?",
+     "translation": "Nein. Und wo ist die Tasche?"
+    },
+    {
+     "speaker": "B",
+     "text": "Veska er på stolen, ved døra.",
+     "translation": "Die Tasche liegt auf dem Stuhl, bei der Tür."
+    },
+    {
+     "speaker": "A",
+     "text": "Å ja! Og nøkkelen er her. Takk!",
+     "translation": "Ach ja! Und der Schlüssel ist hier. Danke!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M05-L02-E01",
+   "type": "noun_form",
+   "question": "en katt",
+   "questionNote": "Bestimmte Form Singular",
+   "accepted": [
+    "katten"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E02",
+   "type": "noun_form",
+   "question": "et hus",
+   "questionNote": "Bestimmte Form Singular",
+   "accepted": [
+    "huset"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E03",
+   "type": "noun_form",
+   "question": "ei veske",
+   "questionNote": "Bestimmte Form Singular",
+   "accepted": [
+    "veska",
+    "vesken"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E04",
+   "type": "noun_form",
+   "question": "et eple",
+   "questionNote": "Bestimmte Form Singular",
+   "accepted": [
+    "eplet"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E05",
+   "type": "noun_form",
+   "question": "en hage",
+   "questionNote": "Bestimmte Form Singular",
+   "accepted": [
+    "hagen"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ser en hund. ___ er stor.",
+   "sentenceTranslation": "Ich sehe einen Hund. Der Hund ist groß.",
+   "options": [
+    "Hunden",
+    "En hund",
+    "Hundet"
+   ],
+   "answer": "Hunden",
+   "rule": "A1-bestemt-bruk"
+  },
+  {
+   "id": "A1-M05-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hvor er ___? Jeg finner den ikke.",
+   "sentenceTranslation": "Wo ist der Schlüssel? Ich finde ihn nicht.",
+   "options": [
+    "nøkkelen",
+    "en nøkkel",
+    "nøkkelet"
+   ],
+   "answer": "nøkkelen",
+   "rule": "A1-bestemt-bruk"
+  },
+  {
+   "id": "A1-M05-L02-E08",
+   "type": "gap_fill",
+   "sentence": "___ skinner i dag.",
+   "sentenceTranslation": "Heute scheint die Sonne.",
+   "accepted": [
+    "Sola",
+    "Solen"
+   ],
+   "rule": "A1-bestemt-bruk",
+   "questionNote": "sol (ei)"
+  },
+  {
+   "id": "A1-M05-L02-E09",
+   "type": "translate_to_no",
+   "question": "Das Haus ist alt.",
+   "accepted": [
+    "Huset er gammelt."
+   ],
+   "rule": "A1-bestemt-sg",
+   "hints": [
+    {
+     "match": "det hus",
+     "kind": "form",
+     "explanation": "Der Artikel ist eine Endung: huset."
+    }
+   ]
+  },
+  {
+   "id": "A1-M05-L02-E10",
+   "type": "translate_to_no",
+   "question": "Wo ist die Tasche?",
+   "accepted": [
+    "Hvor er veska?",
+    "Hvor er vesken?"
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich habe ein Auto. Das Auto ist neu.",
+   "accepted": [
+    "Jeg har en bil. Bilen er ny."
+   ],
+   "rule": "A1-bestemt-bruk"
+  },
+  {
+   "id": "A1-M05-L02-E12",
+   "type": "fix_error",
+   "question": "Den katt sover.",
+   "accepted": [
+    "Katten sover."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmte Form als Endung: katten.",
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E13",
+   "type": "fix_error",
+   "question": "Epleet er rødt.",
+   "accepted": [
+    "Eplet er rødt."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Das End-e fällt weg: eple → eplet.",
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E14",
+   "type": "translate_to_de",
+   "question": "Katten sover i hagen.",
+   "accepted": [
+    "Die Katze schläft im Garten."
+   ],
+   "rule": "A1-bestemt-sg"
+  },
+  {
+   "id": "A1-M05-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Wo ist die Tasche?",
+   "audio": "Veska er på stolen, ved døra.",
+   "options": [
+    "Auf dem Stuhl bei der Tür",
+    "Auf dem Tisch",
+    "Im Auto"
+   ],
+   "answer": "Auf dem Stuhl bei der Tür"
+  },
+  {
+   "id": "A1-M05-L02-E16",
+   "type": "listen_input",
+   "prompt": "Hör zu und schreibe das Wort in der bestimmten Form.",
+   "audio": "rommet",
+   "accepted": [
+    "rommet"
+   ]
+  },
+  {
+   "id": "A1-M05-L02-E17",
+   "type": "dictation",
+   "audio": "Hvor er nøkkelen?",
+   "explanation": "Wo ist der Schlüssel?"
+  },
+  {
+   "id": "A1-M05-L02-E18",
+   "type": "dictation",
+   "audio": "Huset er gammelt.",
+   "explanation": "Das Haus ist alt."
+  },
+  {
+   "id": "A1-M05-L02-E19",
+   "type": "open_question",
+   "task": "Erzähle von einem Tier oder einem Gegenstand: zuerst unbestimmt, dann bestimmt (3–4 Sätze).",
+   "useWords": [
+    "Jeg har en …",
+    "… heter …",
+    "… er stor / liten",
+    "Jeg ser et …"
+   ],
+   "sample": [
+    "Jeg har en hund.",
+    "Hunden heter Max.",
+    "Hunden er stor og glad.",
+    "Jeg har også et hus med hage."
+   ],
+   "criteria": [
+    "Beim ersten Nennen: unbestimmt (en hund).",
+    "Danach: bestimmt (hunden).",
+    "Die Endung passt zum Geschlecht."
+   ]
+  },
+  {
+   "id": "A1-M05-L02-E20",
+   "type": "speak_record",
+   "text": "Jeg har en katt. Katten heter Pus.",
+   "translation": "Ich habe eine Katze. Die Katze heißt Pus."
+  }
+ ]
+}
