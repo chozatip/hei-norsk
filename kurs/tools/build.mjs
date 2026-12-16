@@ -63,7 +63,7 @@ for (const L of lessons) {
 if (process.argv.includes('--texts')) {
   const all = new Set(EXTRA_TEXTS);
   for (const L of lessons) for (const t of audioTexts(L)) all.add(t);
-  process.stdout.write(JSON.stringify([...all]));
+  fs.writeSync(1, JSON.stringify([...all]));
   process.exit(0);
 }
 

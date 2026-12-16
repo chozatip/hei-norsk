@@ -1,0 +1,428 @@
+{
+ "id": "A1-M12-L04",
+ "level": "A1",
+ "module": 12,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Wo ist …? Orte erfragen und beschreiben",
+ "objectives": [
+  "Hvor? und Hvor … hen? unterscheiden",
+  "her/der, hit/dit benutzen",
+  "Lage in der Stadt beschreiben"
+ ],
+ "prerequisites": [
+  "A1-M12-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-her-hit",
+   "title": "her – hit, der – dit, hjemme – hjem",
+   "explanation": [
+    "Norwegisch unterscheidet Ort (wo?) und Richtung (wohin?) wie das Deutsche «hier/hierher»:",
+    "her (hier) – hit (hierher) · der (dort) – dit (dorthin) · hjemme (zu Hause) – hjem (nach Hause) · ute (draußen) – ut (hinaus) · inne (drinnen) – inn (hinein).",
+    "Wo? = Hvor? · Wohin? = Hvor … hen? / Hvor skal du?"
+   ],
+   "table": {
+    "head": [
+     "Wo? (Ort)",
+     "Wohin? (Richtung)"
+    ],
+    "rows": [
+     [
+      "her",
+      "hit"
+     ],
+     [
+      "der",
+      "dit"
+     ],
+     [
+      "hjemme",
+      "hjem"
+     ],
+     [
+      "ute",
+      "ut"
+     ],
+     [
+      "inne",
+      "inn"
+     ],
+     [
+      "oppe",
+      "opp"
+     ],
+     [
+      "nede",
+      "ned"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er hjemme.",
+     "de": "Ich bin zu Hause."
+    },
+    {
+     "no": "Jeg går hjem.",
+     "de": "Ich gehe nach Hause."
+    },
+    {
+     "no": "Kom hit!",
+     "de": "Komm her!"
+    },
+    {
+     "no": "Hvor skal du hen?",
+     "de": "Wohin gehst du?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg går hjemme.",
+     "right": "Jeg går hjem.",
+     "why": "Richtung: hjem."
+    },
+    {
+     "wrong": "Kom her!",
+     "right": "Kom hit!",
+     "why": "Richtung: hit."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "her",
+   "translation": "hier",
+   "partOfSpeech": "adverb",
+   "example": "Jeg bor her.",
+   "exampleTranslation": "Ich wohne hier."
+  },
+  {
+   "word": "hit",
+   "translation": "hierher",
+   "partOfSpeech": "adverb",
+   "example": "Kom hit!",
+   "exampleTranslation": "Komm hierher!"
+  },
+  {
+   "word": "der",
+   "translation": "dort",
+   "partOfSpeech": "adverb",
+   "example": "Butikken er der.",
+   "exampleTranslation": "Der Laden ist dort."
+  },
+  {
+   "word": "dit",
+   "translation": "dorthin",
+   "partOfSpeech": "adverb",
+   "example": "Vi går dit nå.",
+   "exampleTranslation": "Wir gehen jetzt dorthin."
+  },
+  {
+   "word": "hjemme",
+   "translation": "zu Hause",
+   "partOfSpeech": "adverb",
+   "example": "Er du hjemme?",
+   "exampleTranslation": "Bist du zu Hause?"
+  },
+  {
+   "word": "hjem",
+   "translation": "nach Hause",
+   "partOfSpeech": "adverb",
+   "example": "Jeg går hjem.",
+   "exampleTranslation": "Ich gehe nach Hause."
+  },
+  {
+   "word": "ut",
+   "translation": "hinaus, raus",
+   "partOfSpeech": "adverb",
+   "example": "Vi går ut i kveld.",
+   "exampleTranslation": "Wir gehen heute Abend aus."
+  },
+  {
+   "word": "inne",
+   "translation": "drinnen",
+   "partOfSpeech": "adverb",
+   "example": "Barna er inne.",
+   "exampleTranslation": "Die Kinder sind drinnen."
+  },
+  {
+   "word": "inn",
+   "translation": "hinein, rein",
+   "partOfSpeech": "adverb",
+   "example": "Kom inn!",
+   "exampleTranslation": "Komm rein!"
+  },
+  {
+   "word": "borte",
+   "translation": "weg; drüben",
+   "partOfSpeech": "adverb",
+   "example": "Stasjonen er der borte.",
+   "exampleTranslation": "Der Bahnhof ist dort drüben."
+  },
+  {
+   "word": "langt unna",
+   "translation": "weit weg",
+   "partOfSpeech": "adverb",
+   "example": "Flyplassen er langt unna.",
+   "exampleTranslation": "Der Flughafen ist weit weg."
+  },
+  {
+   "word": "dra",
+   "translation": "fahren, gehen (weg)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drar",
+    "preteritum": "dro",
+    "perfektum": "har dratt"
+   },
+   "example": "Jeg drar hjem nå.",
+   "exampleTranslation": "Ich fahre jetzt nach Hause."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor er du? – Jeg er hjemme.",
+   "de": "Wo bist du? – Ich bin zu Hause."
+  },
+  {
+   "no": "Hvor skal du hen? – Jeg skal hjem.",
+   "de": "Wohin gehst du? – Ich gehe nach Hause."
+  },
+  {
+   "no": "Kom inn! Det er kaldt ute.",
+   "de": "Komm rein! Draußen ist es kalt."
+  },
+  {
+   "no": "Stasjonen er der borte.",
+   "de": "Der Bahnhof ist dort drüben."
+  },
+  {
+   "no": "Vi drar dit i morgen.",
+   "de": "Wir fahren morgen dorthin."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er du?",
+   "situation": "Ein Telefonat zwischen Geschwistern.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ida",
+    "B": "Ole"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, hvor er du?",
+     "translation": "Hallo, wo bist du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg er i byen. Jeg går hjem snart.",
+     "translation": "Ich bin in der Stadt. Ich gehe bald nach Hause."
+    },
+    {
+     "speaker": "A",
+     "text": "Er det langt unna?",
+     "translation": "Ist das weit weg?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg er ved stasjonen. Er du hjemme?",
+     "translation": "Nein, ich bin am Bahnhof. Bist du zu Hause?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja. Kom hit før seks, mamma lager middag.",
+     "translation": "Ja. Komm vor sechs her, Mama kocht."
+    },
+    {
+     "speaker": "B",
+     "text": "Ok, jeg kommer!",
+     "translation": "Okay, ich komme!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M12-L04-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er ___. (zu Hause)",
+   "sentenceTranslation": "Ich bin zu Hause.",
+   "options": [
+    "hjemme",
+    "hjem"
+   ],
+   "answer": "hjemme",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E02",
+   "type": "choose_word",
+   "sentence": "Jeg går ___ nå.",
+   "sentenceTranslation": "Ich gehe jetzt nach Hause.",
+   "options": [
+    "hjem",
+    "hjemme"
+   ],
+   "answer": "hjem",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E03",
+   "type": "choose_word",
+   "sentence": "Kom ___!",
+   "sentenceTranslation": "Komm hierher!",
+   "options": [
+    "hit",
+    "her"
+   ],
+   "answer": "hit",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E04",
+   "type": "choose_word",
+   "sentence": "Barna leker ___. (draußen)",
+   "sentenceTranslation": "Die Kinder spielen draußen.",
+   "options": [
+    "ute",
+    "ut"
+   ],
+   "answer": "ute",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E05",
+   "type": "choose_word",
+   "sentence": "Kom ___! Det er kaldt.",
+   "sentenceTranslation": "Komm rein! Es ist kalt.",
+   "options": [
+    "inn",
+    "inne"
+   ],
+   "answer": "inn",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E06",
+   "type": "choose_word",
+   "sentence": "Vi bor ___.",
+   "sentenceTranslation": "Wir wohnen hier.",
+   "options": [
+    "her",
+    "hit"
+   ],
+   "answer": "her",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E07",
+   "type": "translate_to_no",
+   "question": "Wohin gehst du?",
+   "accepted": [
+    "Hvor skal du hen?",
+    "Hvor skal du?",
+    "Hvor går du?"
+   ],
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E08",
+   "type": "translate_to_no",
+   "question": "Ich bin zu Hause.",
+   "accepted": [
+    "Jeg er hjemme."
+   ],
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E09",
+   "type": "translate_to_no",
+   "question": "Wir gehen heute Abend aus.",
+   "accepted": [
+    "Vi går ut i kveld."
+   ],
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E10",
+   "type": "fix_error",
+   "question": "Jeg kommer hjemme klokka fem.",
+   "accepted": [
+    "Jeg kommer hjem klokka fem."
+   ],
+   "errorKind": "word",
+   "explanation": "Richtung: hjem.",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E11",
+   "type": "fix_error",
+   "question": "Kan du komme her?",
+   "accepted": [
+    "Kan du komme hit?"
+   ],
+   "errorKind": "word",
+   "explanation": "Richtung: hit.",
+   "rule": "A1-her-hit"
+  },
+  {
+   "id": "A1-M12-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Wo ist Ole?",
+   "audio": "Nei, jeg er ved stasjonen.",
+   "options": [
+    "Am Bahnhof",
+    "Zu Hause",
+    "Im Laden"
+   ],
+   "answer": "Am Bahnhof"
+  },
+  {
+   "id": "A1-M12-L04-E13",
+   "type": "dictation",
+   "audio": "Hvor skal du hen?",
+   "explanation": "Wohin gehst du?"
+  },
+  {
+   "id": "A1-M12-L04-E14",
+   "type": "dictation",
+   "audio": "Kom inn! Det er kaldt ute.",
+   "explanation": "Komm rein! Draußen ist es kalt."
+  },
+  {
+   "id": "A1-M12-L04-E15",
+   "type": "write_message",
+   "task": "Schreibe eine SMS: Wo bist du jetzt, wohin gehst du, wann kommst du nach Hause?",
+   "useWords": [
+    "Jeg er …",
+    "Jeg skal …",
+    "Jeg kommer hjem …",
+    "her",
+    "dit",
+    "hjem"
+   ],
+   "sample": "Hei! Jeg er på biblioteket nå. Etterpå skal jeg på butikken. Jeg kommer hjem klokka seks. Trenger du noe?",
+   "criteria": [
+    "Ort (hjemme, her) und Richtung (hjem, hit) unterschieden.",
+    "Uhrzeit mit klokka.",
+    "V2 in jedem Satz."
+   ],
+   "minWords": 15
+  },
+  {
+   "id": "A1-M12-L04-E16",
+   "type": "speak_record",
+   "text": "Jeg er i byen. Jeg går hjem snart.",
+   "translation": "Ich bin in der Stadt. Ich gehe bald nach Hause."
+  }
+ ]
+}

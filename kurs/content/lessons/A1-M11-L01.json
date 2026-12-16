@@ -1,0 +1,531 @@
+{
+ "id": "A1-M11-L01",
+ "level": "A1",
+ "module": 11,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Lebensmittel",
+ "objectives": [
+  "Wichtige Lebensmittel benennen",
+  "Sagen, was man gern isst: liker, liker ikke, er glad i",
+  "Zählbares und Unzählbares unterscheiden"
+ ],
+ "prerequisites": [
+  "A1-M10-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-like",
+   "title": "mögen: liker, er glad i",
+   "explanation": [
+    "«å like» = mögen: Jeg liker fisk. Verneint: Jeg liker ikke ost.",
+    "«være glad i» = sehr gern mögen, lieben (Essen, Menschen): Jeg er glad i sjokolade.",
+    "«foretrekke» = lieber mögen: Jeg foretrekker te.",
+    "Allgemein über Essen spricht man ohne Artikel: Jeg spiser ikke kjøtt. Jeg liker brød."
+   ],
+   "examples": [
+    {
+     "no": "Jeg liker epler, men ikke bananer.",
+     "de": "Ich mag Äpfel, aber keine Bananen."
+    },
+    {
+     "no": "Barna er glad i pizza.",
+     "de": "Die Kinder lieben Pizza."
+    },
+    {
+     "no": "Jeg foretrekker brunost.",
+     "de": "Ich mag lieber Braunkäse."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg liker den fisk.",
+     "right": "Jeg liker fisk.",
+     "why": "Allgemein: ohne Artikel."
+    },
+    {
+     "wrong": "Jeg er glad for sjokolade.",
+     "right": "Jeg er glad i sjokolade.",
+     "why": "gern mögen = glad i."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-tellbar",
+   "title": "Zählbar oder unzählbar?",
+   "explanation": [
+    "Zählbare Wörter haben Plural: ett egg, to egg; en tomat, tre tomater.",
+    "Unzählbare Wörter (Stoffe) stehen ohne Artikel und ohne Plural: brød, melk, ost, smør, kjøtt, ris.",
+    "Für Mengen: mye (viel) + unzählbar, mange (viele) + Plural: mye brød, mange epler."
+   ],
+   "examples": [
+    {
+     "no": "Vi trenger mye melk og mange egg.",
+     "de": "Wir brauchen viel Milch und viele Eier."
+    },
+    {
+     "no": "Hun kjøper brød og ost.",
+     "de": "Sie kauft Brot und Käse."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "mange melk",
+     "right": "mye melk",
+     "why": "Unzählbar: mye."
+    },
+    {
+     "wrong": "to brød (als Stoff)",
+     "right": "to brød = zwei Brote (Laibe)",
+     "why": "«brød» kann auch zählbar sein: et brød = ein Laib."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "brød",
+   "gender": "et",
+   "translation": "Brot",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg spiser brød til frokost.",
+   "exampleTranslation": "Ich esse Brot zum Frühstück.",
+   "note": "zählbar als Laib: et brød, to brød."
+  },
+  {
+   "word": "ost",
+   "gender": "en",
+   "translation": "Käse",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg liker ost.",
+   "exampleTranslation": "Ich mag Käse."
+  },
+  {
+   "word": "brunost",
+   "gender": "en",
+   "translation": "Braunkäse (süßlicher Molkenkäse)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Brunost er typisk norsk.",
+   "exampleTranslation": "Braunkäse ist typisch norwegisch."
+  },
+  {
+   "word": "smør",
+   "gender": "et",
+   "translation": "Butter",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Smøret står i kjøleskapet.",
+   "exampleTranslation": "Die Butter steht im Kühlschrank."
+  },
+  {
+   "word": "ris",
+   "gender": "en",
+   "translation": "Reis",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi spiser ris og kylling.",
+   "exampleTranslation": "Wir essen Reis und Hähnchen."
+  },
+  {
+   "word": "kylling",
+   "gender": "en",
+   "translation": "Hähnchen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg lager kylling til middag.",
+   "exampleTranslation": "Ich mache Hähnchen zum Abendessen."
+  },
+  {
+   "word": "egg",
+   "gender": "et",
+   "translation": "Ei",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "egget",
+    "indefPl": "egg",
+    "defPl": "eggene"
+   },
+   "example": "Jeg spiser et egg til frokost.",
+   "exampleTranslation": "Ich esse ein Ei zum Frühstück."
+  },
+  {
+   "word": "potet",
+   "gender": "en",
+   "translation": "Kartoffel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "poteten",
+    "indefPl": "poteter",
+    "defPl": "potetene"
+   },
+   "example": "Vi spiser fisk og poteter.",
+   "exampleTranslation": "Wir essen Fisch und Kartoffeln."
+  },
+  {
+   "word": "tomat",
+   "gender": "en",
+   "translation": "Tomate",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tomaten",
+    "indefPl": "tomater",
+    "defPl": "tomatene"
+   },
+   "example": "Tomatene er røde.",
+   "exampleTranslation": "Die Tomaten sind rot."
+  },
+  {
+   "word": "banan",
+   "gender": "en",
+   "translation": "Banane",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bananen",
+    "indefPl": "bananer",
+    "defPl": "bananene"
+   },
+   "example": "Barna liker bananer.",
+   "exampleTranslation": "Die Kinder mögen Bananen."
+  },
+  {
+   "word": "pølse",
+   "gender": "ei",
+   "translation": "Würstchen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "pølsa",
+    "indefPl": "pølser",
+    "defPl": "pølsene",
+    "defSgAlt": "pølsen"
+   },
+   "example": "Vi griller pølser.",
+   "exampleTranslation": "Wir grillen Würstchen."
+  },
+  {
+   "word": "grønnsaker",
+   "gender": "en",
+   "translation": "Gemüse",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Spis mer grønnsaker!",
+   "exampleTranslation": "Iss mehr Gemüse!",
+   "note": "Meist Plural: grønnsaker."
+  },
+  {
+   "word": "frukt",
+   "gender": "en",
+   "translation": "Obst",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg spiser frukt hver dag.",
+   "exampleTranslation": "Ich esse jeden Tag Obst."
+  },
+  {
+   "word": "like",
+   "translation": "mögen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "liker",
+    "preteritum": "likte",
+    "perfektum": "har likt"
+   },
+   "example": "Liker du fisk?",
+   "exampleTranslation": "Magst du Fisch?"
+  },
+  {
+   "word": "foretrekke",
+   "translation": "bevorzugen, lieber mögen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "foretrekker",
+    "preteritum": "foretrakk",
+    "perfektum": "har foretrukket"
+   },
+   "example": "Jeg foretrekker te.",
+   "exampleTranslation": "Ich trinke lieber Tee."
+  },
+  {
+   "word": "mye",
+   "translation": "viel (unzählbar)",
+   "partOfSpeech": "adverb",
+   "example": "Vi spiser mye fisk.",
+   "exampleTranslation": "Wir essen viel Fisch."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Til frokost spiser jeg brød med ost.",
+   "de": "Zum Frühstück esse ich Brot mit Käse."
+  },
+  {
+   "no": "Liker du brunost?",
+   "de": "Magst du Braunkäse?"
+  },
+  {
+   "no": "Jeg er glad i fisk og poteter.",
+   "de": "Ich esse sehr gern Fisch und Kartoffeln."
+  },
+  {
+   "no": "Vi trenger mye melk og mange egg.",
+   "de": "Wir brauchen viel Milch und viele Eier."
+  },
+  {
+   "no": "Barna liker ikke grønnsaker.",
+   "de": "Die Kinder mögen kein Gemüse."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva skal vi spise?",
+   "situation": "Ein Paar plant das Abendessen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siv",
+    "B": "Ola"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva skal vi ha til middag i dag?",
+     "translation": "Was gibt es heute zum Abendessen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hva med fisk og poteter?",
+     "translation": "Wie wäre es mit Fisch und Kartoffeln?"
+    },
+    {
+     "speaker": "A",
+     "text": "Hm, jeg foretrekker kylling og ris.",
+     "translation": "Hm, ich mag lieber Hähnchen und Reis."
+    },
+    {
+     "speaker": "B",
+     "text": "Ok. Har vi grønnsaker?",
+     "translation": "Okay. Haben wir Gemüse?"
+    },
+    {
+     "speaker": "A",
+     "text": "Vi har noen tomater, men vi trenger mer.",
+     "translation": "Wir haben ein paar Tomaten, aber wir brauchen mehr."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M11-L01-E01",
+   "type": "choose_word",
+   "sentence": "Vi trenger ___ melk.",
+   "sentenceTranslation": "Wir brauchen viel Milch.",
+   "options": [
+    "mye",
+    "mange",
+    "noen"
+   ],
+   "answer": "mye",
+   "rule": "A1-tellbar"
+  },
+  {
+   "id": "A1-M11-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hun kjøper ___ epler.",
+   "sentenceTranslation": "Sie kauft viele Äpfel.",
+   "options": [
+    "mange",
+    "mye",
+    "mer"
+   ],
+   "answer": "mange",
+   "rule": "A1-tellbar"
+  },
+  {
+   "id": "A1-M11-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg er glad ___ sjokolade.",
+   "sentenceTranslation": "Ich esse sehr gern Schokolade.",
+   "options": [
+    "i",
+    "for",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "A1-like"
+  },
+  {
+   "id": "A1-M11-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg spiser ___ til frokost.",
+   "sentenceTranslation": "Ich esse Brot zum Frühstück.",
+   "options": [
+    "brød",
+    "et brødet",
+    "brødene"
+   ],
+   "answer": "brød",
+   "rule": "A1-tellbar"
+  },
+  {
+   "id": "A1-M11-L01-E05",
+   "type": "translate_to_no",
+   "question": "Magst du Fisch?",
+   "accepted": [
+    "Liker du fisk?"
+   ],
+   "rule": "A1-like"
+  },
+  {
+   "id": "A1-M11-L01-E06",
+   "type": "translate_to_no",
+   "question": "Ich mag keinen Käse.",
+   "accepted": [
+    "Jeg liker ikke ost."
+   ],
+   "rule": "A1-like",
+   "hints": [
+    {
+     "match": "jeg ikke liker",
+     "kind": "order",
+     "explanation": "«ikke» nach dem Verb."
+    }
+   ]
+  },
+  {
+   "id": "A1-M11-L01-E07",
+   "type": "translate_to_no",
+   "question": "Wir brauchen viele Eier.",
+   "accepted": [
+    "Vi trenger mange egg."
+   ],
+   "rule": "A1-tellbar",
+   "hints": [
+    {
+     "match": "mye egg",
+     "kind": "word",
+     "explanation": "Zählbar: mange."
+    },
+    {
+     "match": "mange egger",
+     "kind": "form",
+     "explanation": "Plural: egg (ohne Endung)."
+    }
+   ]
+  },
+  {
+   "id": "A1-M11-L01-E08",
+   "type": "translate_to_no",
+   "question": "Die Kinder lieben Pizza.",
+   "accepted": [
+    "Barna er glad i pizza.",
+    "Barna elsker pizza."
+   ],
+   "rule": "A1-like"
+  },
+  {
+   "id": "A1-M11-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg liker den ost.",
+   "accepted": [
+    "Jeg liker ost."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Allgemein ohne Artikel.",
+   "rule": "A1-like"
+  },
+  {
+   "id": "A1-M11-L01-E10",
+   "type": "fix_error",
+   "question": "Vi spiser mange ris.",
+   "accepted": [
+    "Vi spiser mye ris."
+   ],
+   "errorKind": "word",
+   "explanation": "Unzählbar: mye.",
+   "rule": "A1-tellbar"
+  },
+  {
+   "id": "A1-M11-L01-E11",
+   "type": "listen_choice",
+   "prompt": "Was möchte Siv essen?",
+   "audio": "Hm, jeg foretrekker kylling og ris.",
+   "options": [
+    "Hähnchen und Reis",
+    "Fisch und Kartoffeln",
+    "Pizza"
+   ],
+   "answer": "Hähnchen und Reis"
+  },
+  {
+   "id": "A1-M11-L01-E12",
+   "type": "listen_choice",
+   "prompt": "Was haben sie im Haus?",
+   "audio": "Vi har noen tomater, men vi trenger mer.",
+   "options": [
+    "Ein paar Tomaten",
+    "Viel Gemüse",
+    "Keine Tomaten"
+   ],
+   "answer": "Ein paar Tomaten"
+  },
+  {
+   "id": "A1-M11-L01-E13",
+   "type": "dictation",
+   "audio": "Til frokost spiser jeg brød med ost.",
+   "explanation": "Zum Frühstück esse ich Brot mit Käse."
+  },
+  {
+   "id": "A1-M11-L01-E14",
+   "type": "dictation",
+   "audio": "Liker du brunost?",
+   "explanation": "Magst du Braunkäse?"
+  },
+  {
+   "id": "A1-M11-L01-E15",
+   "type": "open_question",
+   "task": "Was isst du gern, was nicht? Was isst du zum Frühstück? (4–5 Sätze)",
+   "useWords": [
+    "Jeg liker …",
+    "Jeg liker ikke …",
+    "Jeg er glad i …",
+    "til frokost",
+    "til middag",
+    "mye",
+    "mange"
+   ],
+   "sample": [
+    "Jeg er glad i fisk.",
+    "Jeg liker ikke pølser.",
+    "Til frokost spiser jeg brød med ost og et egg.",
+    "Til middag spiser jeg ofte ris og grønnsaker.",
+    "Jeg spiser mye frukt."
+   ],
+   "criteria": [
+    "Allgemein ohne Artikel (Jeg liker fisk).",
+    "mye + unzählbar, mange + Plural.",
+    "glad i für «sehr gern»."
+   ]
+  },
+  {
+   "id": "A1-M11-L01-E16",
+   "type": "speak_record",
+   "text": "Jeg er glad i fisk og poteter.",
+   "translation": "Ich esse sehr gern Fisch und Kartoffeln."
+  }
+ ]
+}

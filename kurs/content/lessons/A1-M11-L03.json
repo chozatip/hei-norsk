@@ -1,0 +1,423 @@
+{
+ "id": "A1-M11-L03",
+ "level": "A1",
+ "module": 11,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Im Supermarkt einkaufen",
+ "objectives": [
+  "Preise erfragen und verstehen",
+  "Im Laden nach Waren fragen",
+  "An der Kasse bezahlen"
+ ],
+ "prerequisites": [
+  "A1-M11-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-handle",
+   "title": "Einkaufen: wichtige Fragen",
+   "explanation": [
+    "Hvor finner jeg …? (Wo finde ich …?) Har dere …? (Habt ihr …?)",
+    "Hva koster …? / Hvor mye koster …? (Was kostet …?) – Det koster 39,90 (trettini nitti).",
+    "An der Kasse: Det blir … kroner. (Das macht … Kronen.) Vil du ha pose? (Möchtest du eine Tüte?) Kort eller kontant? (Karte oder bar?)",
+    "Preise: 49,90 sagt man «førtini nitti». Kronen: én krone, to kroner."
+   ],
+   "examples": [
+    {
+     "no": "Hvor finner jeg melk?",
+     "de": "Wo finde ich Milch?"
+    },
+    {
+     "no": "Det blir hundre og tjue kroner.",
+     "de": "Das macht hundertzwanzig Kronen."
+    },
+    {
+     "no": "Jeg betaler med kort.",
+     "de": "Ich zahle mit Karte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvor mye er det koste?",
+     "right": "Hvor mye koster det?",
+     "why": "Einfach: Hvor mye koster det?"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "pose",
+   "gender": "en",
+   "translation": "Tüte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "posen",
+    "indefPl": "poser",
+    "defPl": "posene"
+   },
+   "example": "Vil du ha pose?",
+   "exampleTranslation": "Möchtest du eine Tüte?"
+  },
+  {
+   "word": "kasse",
+   "gender": "en",
+   "translation": "Kasse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kassen",
+    "indefPl": "kasser",
+    "defPl": "kassene"
+   },
+   "example": "Jeg betaler i kassen.",
+   "exampleTranslation": "Ich zahle an der Kasse."
+  },
+  {
+   "word": "kort",
+   "gender": "et",
+   "translation": "Karte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kortet",
+    "indefPl": "kort",
+    "defPl": "kortene"
+   },
+   "example": "Kan jeg betale med kort?",
+   "exampleTranslation": "Kann ich mit Karte zahlen?"
+  },
+  {
+   "word": "pris",
+   "gender": "en",
+   "translation": "Preis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "prisen",
+    "indefPl": "priser",
+    "defPl": "prisene"
+   },
+   "example": "Prisene er høye i Norge.",
+   "exampleTranslation": "Die Preise in Norwegen sind hoch."
+  },
+  {
+   "word": "tilbud",
+   "gender": "et",
+   "translation": "Angebot, Sonderangebot",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilbudet",
+    "indefPl": "tilbud",
+    "defPl": "tilbudene"
+   },
+   "example": "Kaffen er på tilbud.",
+   "exampleTranslation": "Der Kaffee ist im Angebot."
+  },
+  {
+   "word": "kvittering",
+   "gender": "en",
+   "translation": "Quittung, Kassenbon",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvitteringen",
+    "indefPl": "kvitteringer",
+    "defPl": "kvitteringene"
+   },
+   "example": "Vil du ha kvittering?",
+   "exampleTranslation": "Möchtest du den Bon?"
+  },
+  {
+   "word": "kontant",
+   "translation": "bar",
+   "partOfSpeech": "adverb",
+   "example": "Jeg betaler kontant.",
+   "exampleTranslation": "Ich zahle bar."
+  },
+  {
+   "word": "betale",
+   "translation": "bezahlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betaler",
+    "preteritum": "betalte",
+    "perfektum": "har betalt"
+   },
+   "example": "Jeg betaler med kort.",
+   "exampleTranslation": "Ich zahle mit Karte."
+  },
+  {
+   "word": "koste",
+   "translation": "kosten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "koster",
+    "preteritum": "kostet",
+    "perfektum": "har kostet"
+   },
+   "example": "Hva koster osten?",
+   "exampleTranslation": "Was kostet der Käse?"
+  },
+  {
+   "word": "veie",
+   "translation": "wiegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "veier",
+    "preteritum": "veide",
+    "perfektum": "har veid"
+   },
+   "example": "Du må veie frukten selv.",
+   "exampleTranslation": "Du musst das Obst selbst wiegen."
+  },
+  {
+   "word": "billig",
+   "translation": "billig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "billig",
+    "plural": "billige"
+   },
+   "example": "Bananene er billige i dag.",
+   "exampleTranslation": "Die Bananen sind heute billig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Unnskyld, hvor finner jeg brød?",
+   "de": "Entschuldigung, wo finde ich Brot?"
+  },
+  {
+   "no": "Hva koster en kilo epler?",
+   "de": "Was kostet ein Kilo Äpfel?"
+  },
+  {
+   "no": "Det blir to hundre og femti kroner.",
+   "de": "Das macht zweihundertfünfzig Kronen."
+  },
+  {
+   "no": "Kaffen er på tilbud i dag.",
+   "de": "Der Kaffee ist heute im Angebot."
+  },
+  {
+   "no": "Kan jeg betale med kort?",
+   "de": "Kann ich mit Karte zahlen?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I kassen",
+   "situation": "An der Supermarktkasse.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kasserer",
+    "B": "Kunde"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Vil du ha pose?",
+     "translation": "Hallo! Möchtest du eine Tüte?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, takk. En pose.",
+     "translation": "Ja, danke. Eine Tüte."
+    },
+    {
+     "speaker": "A",
+     "text": "Det blir hundre og åttini kroner og nitti øre.",
+     "translation": "Das macht hundertneunundachtzig Kronen neunzig."
+    },
+    {
+     "speaker": "B",
+     "text": "Kan jeg betale med kort?",
+     "translation": "Kann ich mit Karte zahlen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Vil du ha kvittering?",
+     "translation": "Natürlich. Möchtest du den Bon?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei takk. Ha en fin dag!",
+     "translation": "Nein danke. Einen schönen Tag noch!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M11-L03-E01",
+   "type": "choose_word",
+   "sentence": "___ finner jeg melk?",
+   "sentenceTranslation": "Wo finde ich Milch?",
+   "options": [
+    "Hvor",
+    "Hva",
+    "Hvem"
+   ],
+   "answer": "Hvor",
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hvor mye ___ osten?",
+   "sentenceTranslation": "Wie viel kostet der Käse?",
+   "options": [
+    "koster",
+    "betaler",
+    "er"
+   ],
+   "answer": "koster",
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det ___ femti kroner.",
+   "sentenceTranslation": "Das macht fünfzig Kronen.",
+   "options": [
+    "blir",
+    "har",
+    "går"
+   ],
+   "answer": "blir",
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E04",
+   "type": "choose_word",
+   "sentence": "Kaffen er på ___ i dag.",
+   "sentenceTranslation": "Der Kaffee ist heute im Angebot.",
+   "options": [
+    "tilbud",
+    "pris",
+    "kasse"
+   ],
+   "answer": "tilbud",
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E05",
+   "type": "translate_to_no",
+   "question": "Was kostet das?",
+   "accepted": [
+    "Hva koster det?",
+    "Hvor mye koster det?"
+   ],
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E06",
+   "type": "translate_to_no",
+   "question": "Kann ich mit Karte zahlen?",
+   "accepted": [
+    "Kan jeg betale med kort?"
+   ],
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E07",
+   "type": "translate_to_no",
+   "question": "Entschuldigung, wo finde ich Brot?",
+   "accepted": [
+    "Unnskyld, hvor finner jeg brød?"
+   ],
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E08",
+   "type": "fix_error",
+   "question": "Hvor mye er koster det?",
+   "accepted": [
+    "Hvor mye koster det?"
+   ],
+   "errorKind": "grammar",
+   "explanation": "Nur ein Verb: koster.",
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M11-L03-E09",
+   "type": "listen_input",
+   "prompt": "Hör zu: Wie viel kostet es? Schreibe den Preis in Ziffern.",
+   "audio": "førtini nitti",
+   "accepted": [
+    "49,90",
+    "49.90"
+   ]
+  },
+  {
+   "id": "A1-M11-L03-E10",
+   "type": "listen_input",
+   "prompt": "Hör zu: Wie viel kostet es? Schreibe den Preis in Ziffern.",
+   "audio": "hundre og tjue",
+   "accepted": [
+    "120"
+   ]
+  },
+  {
+   "id": "A1-M11-L03-E11",
+   "type": "listen_input",
+   "prompt": "Hör zu: Wie viel kostet es? Schreibe den Preis in Ziffern.",
+   "audio": "trettisju femti",
+   "accepted": [
+    "37,50",
+    "37.50"
+   ]
+  },
+  {
+   "id": "A1-M11-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wie viel muss der Kunde zahlen?",
+   "audio": "Det blir hundre og åttini kroner og nitti øre.",
+   "options": [
+    "189,90 Kronen",
+    "198,90 Kronen",
+    "189 Kronen"
+   ],
+   "answer": "189,90 Kronen"
+  },
+  {
+   "id": "A1-M11-L03-E13",
+   "type": "dictation",
+   "audio": "Kan jeg betale med kort?",
+   "explanation": "Kann ich mit Karte zahlen?"
+  },
+  {
+   "id": "A1-M11-L03-E14",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog im Supermarkt (6 Zeilen): Du suchst etwas, fragst nach dem Preis und bezahlst.",
+   "useWords": [
+    "Unnskyld, hvor finner jeg …?",
+    "Hva koster …?",
+    "Det blir …",
+    "kort",
+    "pose"
+   ],
+   "sample": [
+    "A: Unnskyld, hvor finner jeg kaffe?",
+    "B: Kaffen står der borte, ved brødet.",
+    "A: Takk. Hva koster den?",
+    "B: Førtini nitti. Den er på tilbud.",
+    "A: Bra! Kan jeg betale med kort?",
+    "B: Ja, selvfølgelig."
+   ],
+   "criteria": [
+    "Fragen nach Ort und Preis.",
+    "Preis in Worten.",
+    "Höfliche Formen (unnskyld, takk)."
+   ]
+  },
+  {
+   "id": "A1-M11-L03-E15",
+   "type": "speak_record",
+   "text": "Unnskyld, hvor finner jeg brød?",
+   "translation": "Entschuldigung, wo finde ich Brot?"
+  }
+ ]
+}

@@ -1,0 +1,533 @@
+{
+ "id": "A1-M12-L02",
+ "level": "A1",
+ "module": 12,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Nach dem Weg fragen",
+ "objectives": [
+  "Nach dem Weg fragen",
+  "Wegbeschreibungen verstehen und geben",
+  "Den Imperativ für Anweisungen benutzen"
+ ],
+ "prerequisites": [
+  "A1-M12-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-imperativ",
+   "title": "Der Imperativ",
+   "explanation": [
+    "Der Imperativ ist der Infinitiv ohne -e: gå! ta! kjør! sving! Bei einsilbigen Verben bleibt alles: gå, ta, se.",
+    "Endet der Infinitiv auf Doppelkonsonant + e, fällt das e weg: komme → kom!, glemme → glem!",
+    "Höflicher mit «bare» oder «vær så snill»: Bare gå rett fram. / Vent litt, er du snill."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Imperativ"
+    ],
+    "rows": [
+     [
+      "å gå",
+      "Gå!"
+     ],
+     [
+      "å ta",
+      "Ta!"
+     ],
+     [
+      "å svinge",
+      "Sving!"
+     ],
+     [
+      "å komme",
+      "Kom!"
+     ],
+     [
+      "å følge",
+      "Følg!"
+     ],
+     [
+      "å krysse",
+      "Kryss!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Gå rett fram!",
+     "de": "Geh geradeaus!"
+    },
+    {
+     "no": "Ta til venstre ved kirka.",
+     "de": "Bieg an der Kirche links ab."
+    },
+    {
+     "no": "Kom hit!",
+     "de": "Komm her!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Gåe rett fram!",
+     "right": "Gå rett fram!",
+     "why": "Einsilbig: gå."
+    },
+    {
+     "wrong": "Komme hit!",
+     "right": "Kom hit!",
+     "why": "Imperativ ohne -e, Doppel-m wird einfach."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-vei",
+   "title": "Wegbeschreibung",
+   "explanation": [
+    "Fragen: Unnskyld, hvordan kommer jeg til stasjonen? / Hvor ligger museet? / Er det langt?",
+    "Antworten: rett fram (geradeaus), til venstre (nach links), til høyre (nach rechts), forbi (vorbei an), over gata (über die Straße), i krysset (an der Kreuzung).",
+    "Entfernung: Det er ikke langt. Det tar fem minutter å gå."
+   ],
+   "examples": [
+    {
+     "no": "Gå rett fram og ta andre gate til høyre.",
+     "de": "Geh geradeaus und nimm die zweite Straße rechts."
+    },
+    {
+     "no": "Det er rett ved siden av banken.",
+     "de": "Es ist direkt neben der Bank."
+    },
+    {
+     "no": "Det tar ti minutter å gå.",
+     "de": "Zu Fuß dauert es zehn Minuten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "på venstre",
+     "right": "til venstre",
+     "why": "Richtung: til venstre/høyre."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gate",
+   "gender": "ei",
+   "translation": "Straße",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gata",
+    "indefPl": "gater",
+    "defPl": "gatene",
+    "defSgAlt": "gaten"
+   },
+   "example": "Gå over gata.",
+   "exampleTranslation": "Geh über die Straße."
+  },
+  {
+   "word": "kryss",
+   "gender": "et",
+   "translation": "Kreuzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "krysset",
+    "indefPl": "kryss",
+    "defPl": "kryssene"
+   },
+   "example": "Ta til høyre i krysset.",
+   "exampleTranslation": "Bieg an der Kreuzung rechts ab."
+  },
+  {
+   "word": "lyskryss",
+   "gender": "et",
+   "translation": "Ampelkreuzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lyskrysset",
+    "indefPl": "lyskryss",
+    "defPl": "lyskryssene"
+   },
+   "example": "Ved lyskrysset går du til venstre.",
+   "exampleTranslation": "An der Ampel gehst du nach links."
+  },
+  {
+   "word": "hjørne",
+   "gender": "et",
+   "translation": "Ecke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hjørnet",
+    "indefPl": "hjørner",
+    "defPl": "hjørnene"
+   },
+   "example": "Banken er på hjørnet.",
+   "exampleTranslation": "Die Bank ist an der Ecke."
+  },
+  {
+   "word": "vei",
+   "gender": "en",
+   "translation": "Weg, Straße",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "veien",
+    "indefPl": "veier",
+    "defPl": "veiene"
+   },
+   "example": "Kan du vise meg veien?",
+   "exampleTranslation": "Kannst du mir den Weg zeigen?"
+  },
+  {
+   "word": "rett fram",
+   "translation": "geradeaus",
+   "partOfSpeech": "adverb",
+   "example": "Gå rett fram.",
+   "exampleTranslation": "Geh geradeaus."
+  },
+  {
+   "word": "til venstre",
+   "translation": "nach links",
+   "partOfSpeech": "adverb",
+   "example": "Ta til venstre.",
+   "exampleTranslation": "Bieg links ab."
+  },
+  {
+   "word": "til høyre",
+   "translation": "nach rechts",
+   "partOfSpeech": "adverb",
+   "example": "Sving til høyre.",
+   "exampleTranslation": "Bieg rechts ab."
+  },
+  {
+   "word": "forbi",
+   "translation": "vorbei (an)",
+   "partOfSpeech": "preposition",
+   "example": "Gå forbi kirka.",
+   "exampleTranslation": "Geh an der Kirche vorbei."
+  },
+  {
+   "word": "langt",
+   "translation": "weit (Entfernung)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "langt",
+    "plural": "lange"
+   },
+   "example": "Er det langt herfra?",
+   "exampleTranslation": "Ist es weit von hier?",
+   "note": "Grundform: lang; «langt» als Adverb: weit."
+  },
+  {
+   "word": "nær",
+   "translation": "nah",
+   "partOfSpeech": "adjective",
+   "example": "Stasjonen er nær.",
+   "exampleTranslation": "Der Bahnhof ist nah."
+  },
+  {
+   "word": "svinge",
+   "translation": "abbiegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svinger",
+    "preteritum": "svingte",
+    "perfektum": "har svingt"
+   },
+   "example": "Sving til høyre!",
+   "exampleTranslation": "Bieg rechts ab!"
+  },
+  {
+   "word": "krysse",
+   "translation": "überqueren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krysser",
+    "preteritum": "krysset",
+    "perfektum": "har krysset"
+   },
+   "example": "Kryss gata ved lyskrysset.",
+   "exampleTranslation": "Überquere die Straße an der Ampel."
+  },
+  {
+   "word": "vise",
+   "translation": "zeigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "viser",
+    "preteritum": "viste",
+    "perfektum": "har vist"
+   },
+   "example": "Kan du vise meg veien?",
+   "exampleTranslation": "Kannst du mir den Weg zeigen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Unnskyld, hvordan kommer jeg til stasjonen?",
+   "de": "Entschuldigung, wie komme ich zum Bahnhof?"
+  },
+  {
+   "no": "Gå rett fram og ta til venstre ved kirka.",
+   "de": "Geh geradeaus und bieg an der Kirche links ab."
+  },
+  {
+   "no": "Er det langt? – Nei, det tar fem minutter.",
+   "de": "Ist es weit? – Nein, es dauert fünf Minuten."
+  },
+  {
+   "no": "Banken er på hjørnet.",
+   "de": "Die Bank ist an der Ecke."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Veien til museet",
+   "situation": "Ein Tourist fragt nach dem Weg.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Turist",
+    "B": "Kvinne"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, hvordan kommer jeg til museet?",
+     "translation": "Entschuldigung, wie komme ich zum Museum?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gå rett fram til lyskrysset.",
+     "translation": "Geh geradeaus bis zur Ampel."
+    },
+    {
+     "speaker": "A",
+     "text": "Til lyskrysset, ja.",
+     "translation": "Bis zur Ampel, ja."
+    },
+    {
+     "speaker": "B",
+     "text": "Der tar du til høyre. Gå forbi kirka. Museet ligger på venstre side.",
+     "translation": "Dort biegst du rechts ab. Geh an der Kirche vorbei. Das Museum liegt auf der linken Seite."
+    },
+    {
+     "speaker": "A",
+     "text": "Er det langt?",
+     "translation": "Ist es weit?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, bare ti minutter å gå.",
+     "translation": "Nein, nur zehn Minuten zu Fuß."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M12-L02-E01",
+   "type": "verb_conjugation",
+   "question": "å gå → Imperativ",
+   "questionLang": "de",
+   "questionNote": "Imperativ",
+   "accepted": [
+    "gå",
+    "gå!"
+   ],
+   "rule": "A1-imperativ"
+  },
+  {
+   "id": "A1-M12-L02-E02",
+   "type": "verb_conjugation",
+   "question": "å komme → Imperativ",
+   "questionLang": "de",
+   "questionNote": "Imperativ",
+   "accepted": [
+    "kom",
+    "kom!"
+   ],
+   "rule": "A1-imperativ"
+  },
+  {
+   "id": "A1-M12-L02-E03",
+   "type": "verb_conjugation",
+   "question": "å svinge → Imperativ",
+   "questionLang": "de",
+   "questionNote": "Imperativ",
+   "accepted": [
+    "sving",
+    "sving!"
+   ],
+   "rule": "A1-imperativ"
+  },
+  {
+   "id": "A1-M12-L02-E04",
+   "type": "verb_conjugation",
+   "question": "å vente → Imperativ",
+   "questionLang": "de",
+   "questionNote": "Imperativ",
+   "accepted": [
+    "vent",
+    "vent!"
+   ],
+   "rule": "A1-imperativ"
+  },
+  {
+   "id": "A1-M12-L02-E05",
+   "type": "choose_word",
+   "sentence": "Ta ___ venstre ved kirka.",
+   "sentenceTranslation": "Bieg an der Kirche links ab.",
+   "options": [
+    "til",
+    "på",
+    "i"
+   ],
+   "answer": "til",
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E06",
+   "type": "choose_word",
+   "sentence": "Gå ___ fram.",
+   "sentenceTranslation": "Geh geradeaus.",
+   "options": [
+    "rett",
+    "riktig",
+    "retten"
+   ],
+   "answer": "rett",
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E07",
+   "type": "choose_word",
+   "sentence": "Banken er på ___.",
+   "sentenceTranslation": "Die Bank ist an der Ecke.",
+   "options": [
+    "hjørnet",
+    "krysset",
+    "veien"
+   ],
+   "answer": "hjørnet",
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E08",
+   "type": "translate_to_no",
+   "question": "Wie komme ich zum Bahnhof?",
+   "accepted": [
+    "Hvordan kommer jeg til stasjonen?"
+   ],
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E09",
+   "type": "translate_to_no",
+   "question": "Geh geradeaus und bieg rechts ab.",
+   "accepted": [
+    "Gå rett fram og ta til høyre.",
+    "Gå rett fram og sving til høyre."
+   ],
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E10",
+   "type": "translate_to_no",
+   "question": "Ist es weit?",
+   "accepted": [
+    "Er det langt?",
+    "Er det langt herfra?"
+   ],
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E11",
+   "type": "fix_error",
+   "question": "Komme hit!",
+   "accepted": [
+    "Kom hit!"
+   ],
+   "errorKind": "form",
+   "explanation": "Imperativ: kom.",
+   "rule": "A1-imperativ"
+  },
+  {
+   "id": "A1-M12-L02-E12",
+   "type": "fix_error",
+   "question": "Ta på høyre i krysset.",
+   "accepted": [
+    "Ta til høyre i krysset."
+   ],
+   "errorKind": "word",
+   "explanation": "Richtung: til høyre.",
+   "rule": "A1-vei"
+  },
+  {
+   "id": "A1-M12-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Wo liegt das Museum?",
+   "audio": "Der tar du til høyre. Gå forbi kirka. Museet ligger på venstre side.",
+   "options": [
+    "Rechts abbiegen, an der Kirche vorbei, links",
+    "Links abbiegen, dann rechts",
+    "Geradeaus, an der Ampel"
+   ],
+   "answer": "Rechts abbiegen, an der Kirche vorbei, links"
+  },
+  {
+   "id": "A1-M12-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wie weit ist es?",
+   "audio": "Nei, bare ti minutter å gå.",
+   "options": [
+    "Zehn Minuten zu Fuß",
+    "Zwei Minuten",
+    "Eine Stunde"
+   ],
+   "answer": "Zehn Minuten zu Fuß"
+  },
+  {
+   "id": "A1-M12-L02-E15",
+   "type": "dictation",
+   "audio": "Gå rett fram og ta til venstre.",
+   "explanation": "Geh geradeaus und bieg links ab."
+  },
+  {
+   "id": "A1-M12-L02-E16",
+   "type": "describe_situation",
+   "task": "Beschreibe den Weg von deiner Wohnung zum nächsten Laden oder zur Haltestelle (4–5 Sätze mit Imperativ).",
+   "useWords": [
+    "Gå …",
+    "Ta til venstre / høyre",
+    "rett fram",
+    "forbi",
+    "i krysset",
+    "Det tar … minutter."
+   ],
+   "sample": [
+    "Gå ut av huset og ta til venstre.",
+    "Gå rett fram til krysset.",
+    "Kryss gata ved lyskrysset.",
+    "Gå forbi skolen.",
+    "Butikken ligger på høyre side. Det tar fem minutter."
+   ],
+   "criteria": [
+    "Imperativ richtig (gå, ta, kryss).",
+    "til venstre / til høyre.",
+    "Logische Reihenfolge."
+   ]
+  },
+  {
+   "id": "A1-M12-L02-E17",
+   "type": "speak_record",
+   "text": "Unnskyld, hvordan kommer jeg til museet?",
+   "translation": "Entschuldigung, wie komme ich zum Museum?"
+  }
+ ]
+}

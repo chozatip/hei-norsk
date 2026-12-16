@@ -1,0 +1,527 @@
+{
+ "id": "A1-M12-L01",
+ "level": "A1",
+ "module": 12,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Orte in der Stadt",
+ "objectives": [
+  "Wichtige Gebäude und Orte benennen",
+  "«på» und «i» bei Orten richtig benutzen",
+  "Sagen, wohin man geht"
+ ],
+ "prerequisites": [
+  "A1-M11-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-paa-i-sted",
+   "title": "på oder i?",
+   "explanation": [
+    "Viele öffentliche Orte stehen mit «på»: på posten, på banken, på biblioteket, på apoteket, på kino, på stasjonen, på sykehuset, på skolen, på jobb.",
+    "Mit «i» stehen Länder, Städte und geschlossene Räume: i Oslo, i byen, i butikken, i parken, i kirka.",
+    "Wohin? Meist «til»: Jeg går til banken. Feste Ausdrücke: gå på kino, gå på butikken (umgangssprachlich).",
+    "Diese Verbindungen muss man lernen – es gibt keine feste Regel."
+   ],
+   "table": {
+    "head": [
+     "på",
+     "i"
+    ],
+    "rows": [
+     [
+      "på posten",
+      "i Bergen"
+     ],
+     [
+      "på banken",
+      "i butikken"
+     ],
+     [
+      "på biblioteket",
+      "i parken"
+     ],
+     [
+      "på apoteket",
+      "i sentrum"
+     ],
+     [
+      "på stasjonen",
+      "i kirka"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er på biblioteket.",
+     "de": "Ich bin in der Bibliothek."
+    },
+    {
+     "no": "Vi møtes i parken.",
+     "de": "Wir treffen uns im Park."
+    },
+    {
+     "no": "Hun går til apoteket.",
+     "de": "Sie geht zur Apotheke."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "i banken (meist)",
+     "right": "på banken",
+     "why": "Bank: på."
+    },
+    {
+     "wrong": "på Oslo",
+     "right": "i Oslo",
+     "why": "Städte: i."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "by",
+   "gender": "en",
+   "translation": "Stadt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "byen",
+    "indefPl": "byer",
+    "defPl": "byene"
+   },
+   "example": "Byen er liten.",
+   "exampleTranslation": "Die Stadt ist klein."
+  },
+  {
+   "word": "sentrum",
+   "gender": "et",
+   "translation": "Zentrum, Innenstadt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sentrum",
+    "indefPl": "sentre",
+    "defPl": "sentrene"
+   },
+   "example": "Jeg jobber i sentrum.",
+   "exampleTranslation": "Ich arbeite in der Innenstadt.",
+   "note": "Meist ohne Endung: i sentrum."
+  },
+  {
+   "word": "bank",
+   "gender": "en",
+   "translation": "Bank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "banken",
+    "indefPl": "banker",
+    "defPl": "bankene"
+   },
+   "example": "Banken stenger klokka tre.",
+   "exampleTranslation": "Die Bank schließt um drei."
+  },
+  {
+   "word": "post",
+   "gender": "en",
+   "translation": "Post",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "posten",
+    "indefPl": "poster",
+    "defPl": "postene"
+   },
+   "example": "Jeg henter en pakke på posten.",
+   "exampleTranslation": "Ich hole ein Paket bei der Post ab."
+  },
+  {
+   "word": "bibliotek",
+   "gender": "et",
+   "translation": "Bibliothek",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "biblioteket",
+    "indefPl": "bibliotek",
+    "defPl": "bibliotekene"
+   },
+   "example": "Jeg låner bøker på biblioteket.",
+   "exampleTranslation": "Ich leihe Bücher in der Bibliothek aus."
+  },
+  {
+   "word": "apotek",
+   "gender": "et",
+   "translation": "Apotheke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "apoteket",
+    "indefPl": "apotek",
+    "defPl": "apotekene"
+   },
+   "example": "Apoteket er åpent til ni.",
+   "exampleTranslation": "Die Apotheke hat bis neun geöffnet."
+  },
+  {
+   "word": "sykehus",
+   "gender": "et",
+   "translation": "Krankenhaus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykehuset",
+    "indefPl": "sykehus",
+    "defPl": "sykehusene"
+   },
+   "example": "Hun jobber på sykehuset.",
+   "exampleTranslation": "Sie arbeitet im Krankenhaus."
+  },
+  {
+   "word": "kirke",
+   "gender": "ei",
+   "translation": "Kirche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kirka",
+    "indefPl": "kirker",
+    "defPl": "kirkene",
+    "defSgAlt": "kirken"
+   },
+   "example": "Kirka er gammel.",
+   "exampleTranslation": "Die Kirche ist alt."
+  },
+  {
+   "word": "kino",
+   "gender": "en",
+   "translation": "Kino",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kinoen",
+    "indefPl": "kinoer",
+    "defPl": "kinoene"
+   },
+   "example": "Vi går på kino i kveld.",
+   "exampleTranslation": "Wir gehen heute Abend ins Kino."
+  },
+  {
+   "word": "stasjon",
+   "gender": "en",
+   "translation": "Bahnhof, Station",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stasjonen",
+    "indefPl": "stasjoner",
+    "defPl": "stasjonene"
+   },
+   "example": "Stasjonen ligger i sentrum.",
+   "exampleTranslation": "Der Bahnhof liegt in der Innenstadt."
+  },
+  {
+   "word": "torg",
+   "gender": "et",
+   "translation": "Marktplatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "torget",
+    "indefPl": "torg",
+    "defPl": "torgene"
+   },
+   "example": "Vi møtes på torget.",
+   "exampleTranslation": "Wir treffen uns auf dem Marktplatz."
+  },
+  {
+   "word": "museum",
+   "gender": "et",
+   "translation": "Museum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "museet",
+    "indefPl": "museer",
+    "defPl": "museene"
+   },
+   "example": "Museet er gratis på søndag.",
+   "exampleTranslation": "Das Museum ist sonntags kostenlos."
+  },
+  {
+   "word": "møtes",
+   "translation": "sich treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "møtes",
+    "preteritum": "møttes",
+    "perfektum": "har møttes"
+   },
+   "example": "Skal vi møtes på torget?",
+   "exampleTranslation": "Treffen wir uns auf dem Marktplatz?"
+  },
+  {
+   "word": "låne",
+   "translation": "leihen, ausleihen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "låner",
+    "preteritum": "lånte",
+    "perfektum": "har lånt"
+   },
+   "example": "Jeg låner ei bok.",
+   "exampleTranslation": "Ich leihe ein Buch aus."
+  },
+  {
+   "word": "hente",
+   "translation": "abholen, holen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henter",
+    "preteritum": "hentet",
+    "perfektum": "har hentet"
+   },
+   "example": "Jeg henter barna.",
+   "exampleTranslation": "Ich hole die Kinder ab."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg går på posten og så til banken.",
+   "de": "Ich gehe zur Post und dann zur Bank."
+  },
+  {
+   "no": "Vi bor i sentrum.",
+   "de": "Wir wohnen in der Innenstadt."
+  },
+  {
+   "no": "Hun låner bøker på biblioteket.",
+   "de": "Sie leiht Bücher in der Bibliothek aus."
+  },
+  {
+   "no": "Skal vi gå på kino i kveld?",
+   "de": "Wollen wir heute Abend ins Kino gehen?"
+  },
+  {
+   "no": "Museet ligger ved torget.",
+   "de": "Das Museum liegt am Marktplatz."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ærend i byen",
+   "situation": "Zwei Freundinnen erledigen Besorgungen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lene",
+    "B": "Karin"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva skal du gjøre i byen?",
+     "translation": "Was machst du in der Stadt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Først må jeg på apoteket, og så på posten.",
+     "translation": "Zuerst muss ich zur Apotheke und dann zur Post."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg skal på biblioteket. Skal vi møtes etterpå?",
+     "translation": "Ich gehe in die Bibliothek. Treffen wir uns danach?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne! På kafeen ved torget?",
+     "translation": "Gern! Im Café am Marktplatz?"
+    },
+    {
+     "speaker": "A",
+     "text": "Perfekt. Klokka to?",
+     "translation": "Perfekt. Um zwei?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M12-L01-E01",
+   "type": "choose_preposition",
+   "sentence": "Jeg låner bøker ___ biblioteket.",
+   "sentenceTranslation": "Ich leihe Bücher in der Bibliothek aus.",
+   "options": [
+    "på",
+    "i",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E02",
+   "type": "choose_preposition",
+   "sentence": "Vi bor ___ Trondheim.",
+   "sentenceTranslation": "Wir wohnen in Trondheim.",
+   "options": [
+    "i",
+    "på",
+    "til"
+   ],
+   "answer": "i",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E03",
+   "type": "choose_preposition",
+   "sentence": "Hun jobber ___ sykehuset.",
+   "sentenceTranslation": "Sie arbeitet im Krankenhaus.",
+   "options": [
+    "på",
+    "i",
+    "ved"
+   ],
+   "answer": "på",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E04",
+   "type": "choose_preposition",
+   "sentence": "Barna leker ___ parken.",
+   "sentenceTranslation": "Die Kinder spielen im Park.",
+   "options": [
+    "i",
+    "på",
+    "til"
+   ],
+   "answer": "i",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E05",
+   "type": "choose_preposition",
+   "sentence": "Jeg går ___ banken nå.",
+   "sentenceTranslation": "Ich gehe jetzt zur Bank.",
+   "options": [
+    "til",
+    "i",
+    "fra"
+   ],
+   "answer": "til",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E06",
+   "type": "translate_to_no",
+   "question": "Wir gehen heute Abend ins Kino.",
+   "accepted": [
+    "Vi går på kino i kveld."
+   ],
+   "rule": "A1-paa-i-sted",
+   "hints": [
+    {
+     "match": "i kino",
+     "kind": "word",
+     "explanation": "ins Kino = på kino."
+    }
+   ]
+  },
+  {
+   "id": "A1-M12-L01-E07",
+   "type": "translate_to_no",
+   "question": "Ich hole ein Paket bei der Post ab.",
+   "accepted": [
+    "Jeg henter en pakke på posten."
+   ],
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E08",
+   "type": "translate_to_no",
+   "question": "Treffen wir uns auf dem Marktplatz?",
+   "accepted": [
+    "Skal vi møtes på torget?"
+   ],
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E09",
+   "type": "fix_error",
+   "question": "Hun er i banken.",
+   "accepted": [
+    "Hun er på banken."
+   ],
+   "errorKind": "word",
+   "explanation": "Bank: på.",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg bor på Bergen.",
+   "accepted": [
+    "Jeg bor i Bergen."
+   ],
+   "errorKind": "word",
+   "explanation": "Städte: i.",
+   "rule": "A1-paa-i-sted"
+  },
+  {
+   "id": "A1-M12-L01-E11",
+   "type": "listen_choice",
+   "prompt": "Wohin muss Karin zuerst?",
+   "audio": "Først må jeg på apoteket, og så på posten.",
+   "options": [
+    "Zur Apotheke",
+    "Zur Post",
+    "Zur Bibliothek"
+   ],
+   "answer": "Zur Apotheke"
+  },
+  {
+   "id": "A1-M12-L01-E12",
+   "type": "listen_choice",
+   "prompt": "Wo treffen sie sich?",
+   "audio": "På kafeen ved torget?",
+   "options": [
+    "Im Café am Marktplatz",
+    "In der Bibliothek",
+    "Am Bahnhof"
+   ],
+   "answer": "Im Café am Marktplatz"
+  },
+  {
+   "id": "A1-M12-L01-E13",
+   "type": "dictation",
+   "audio": "Jeg går på posten og så til banken.",
+   "explanation": "Ich gehe zur Post und dann zur Bank."
+  },
+  {
+   "id": "A1-M12-L01-E14",
+   "type": "describe_situation",
+   "task": "Was gibt es in deiner Stadt und wohin gehst du oft? (5 Sätze)",
+   "useWords": [
+    "I byen min er det …",
+    "Jeg går ofte på / til …",
+    "biblioteket",
+    "kino",
+    "parken",
+    "stasjonen",
+    "torget"
+   ],
+   "sample": [
+    "Jeg bor i en liten by.",
+    "I sentrum er det et torg og en gammel kirke.",
+    "Jeg går ofte på biblioteket.",
+    "I helga går vi i parken.",
+    "Stasjonen ligger ved sjøen."
+   ],
+   "criteria": [
+    "på/i richtig gewählt.",
+    "Wohin mit «til» oder festen Ausdrücken.",
+    "V2 bei Ortsangabe vorn."
+   ]
+  },
+  {
+   "id": "A1-M12-L01-E15",
+   "type": "speak_record",
+   "text": "Først må jeg på apoteket, og så på posten.",
+   "translation": "Zuerst muss ich zur Apotheke und dann zur Post."
+  }
+ ]
+}
