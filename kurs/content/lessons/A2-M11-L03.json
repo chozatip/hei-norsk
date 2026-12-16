@@ -1,0 +1,442 @@
+{
+ "id": "A2-M11-L03",
+ "level": "A2",
+ "module": 11,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Genitiv: Olas nye bil, Norges største by",
+ "objectives": [
+  "Den Genitiv mit -s bilden",
+  "Genitiv + Adjektiv richtig verwenden",
+  "Alternativen mit til, på und sin kennen"
+ ],
+ "prerequisites": [
+  "A2-M11-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-genitiv",
+   "title": "Genitiv mit -s",
+   "explanation": [
+    "Den Besitz drückt man mit -s am Namen oder Substantiv aus – ohne Apostroph: Olas bil, Norges hovedstad, mammas kake.",
+    "Nach dem Genitiv ist das Substantiv unbestimmt und das Adjektiv bestimmt (wie nach einem Possessiv): Olas nye bil, Norges største by.",
+    "Endet der Name auf -s, -x oder -z, schreibt man einen Apostroph: Lars' bil, Max' hus.",
+    "Im Gespräch häufig: Präposition til (bei Personen): bilen til Ola, den nye bilen til Ola. Bei Dingen oft på/i: taket på huset, navnet på gata.",
+    "Mit Substantiven: bestemt form + s: bilens farge, barnas rom (eher schriftlich)."
+   ],
+   "table": {
+    "head": [
+     "Genitiv -s",
+     "mit Präposition"
+    ],
+    "rows": [
+     [
+      "Olas bil",
+      "bilen til Ola"
+     ],
+     [
+      "Olas nye bil",
+      "den nye bilen til Ola"
+     ],
+     [
+      "Norges hovedstad",
+      "hovedstaden i Norge"
+     ],
+     [
+      "husets tak",
+      "taket på huset"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Annas mann er lege.",
+     "de": "Annas Mann ist Arzt."
+    },
+    {
+     "no": "Bergen er Norges nest største by.",
+     "de": "Bergen ist Norwegens zweitgrößte Stadt."
+    },
+    {
+     "no": "Den nye kjæresten til Siri er fra Island.",
+     "de": "Siris neuer Freund ist aus Island."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ola's bil",
+     "right": "Olas bil",
+     "why": "Kein Apostroph."
+    },
+    {
+     "wrong": "Olas bilen",
+     "right": "Olas bil",
+     "why": "Nach Genitiv: unbestimmt."
+    },
+    {
+     "wrong": "Olas ny bil",
+     "right": "Olas nye bil",
+     "why": "Adjektiv bestimmt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hovedstad",
+   "gender": "m",
+   "translation": "Hauptstadt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hovedstaden",
+    "indefPl": "hovedsteder",
+    "defPl": "hovedstedene"
+   },
+   "example": "Oslo er Norges hovedstad.",
+   "exampleTranslation": "Oslo ist Norwegens Hauptstadt."
+  },
+  {
+   "word": "tak",
+   "gender": "n",
+   "translation": "Dach; Decke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "taket",
+    "indefPl": "tak",
+    "defPl": "takene"
+   },
+   "example": "Taket på huset er rødt.",
+   "exampleTranslation": "Das Dach des Hauses ist rot."
+  },
+  {
+   "word": "kjæreste",
+   "gender": "m",
+   "translation": "Freund, Freundin (Partner)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjæresten",
+    "indefPl": "kjærester",
+    "defPl": "kjærestene"
+   },
+   "example": "Kjæresten til Siri er fra Island.",
+   "exampleTranslation": "Siris Freund ist aus Island."
+  },
+  {
+   "word": "bursdag",
+   "gender": "m",
+   "translation": "Geburtstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bursdagen",
+    "indefPl": "bursdager",
+    "defPl": "bursdagene"
+   },
+   "example": "Mammas bursdag er i mai.",
+   "exampleTranslation": "Mamas Geburtstag ist im Mai."
+  },
+  {
+   "word": "kake",
+   "gender": "f",
+   "translation": "Kuchen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kaka",
+    "indefPl": "kaker",
+    "defPl": "kakene"
+   },
+   "example": "Mormors kake er den beste.",
+   "exampleTranslation": "Omas Kuchen ist der beste."
+  },
+  {
+   "word": "nest største",
+   "translation": "zweitgrößte(r)",
+   "partOfSpeech": "adjective",
+   "example": "Bergen er Norges nest største by.",
+   "exampleTranslation": "Bergen ist Norwegens zweitgrößte Stadt."
+  },
+  {
+   "word": "navnet på",
+   "translation": "der Name von",
+   "partOfSpeech": "phrase",
+   "example": "Hva er navnet på gata?",
+   "exampleTranslation": "Wie heißt die Straße?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Mormors kake er den beste i verden.",
+   "de": "Omas Kuchen ist der beste der Welt."
+  },
+  {
+   "no": "Hva er navnet på den nye restauranten?",
+   "de": "Wie heißt das neue Restaurant?"
+  },
+  {
+   "no": "Pers nye leilighet ligger på Grünerløkka.",
+   "de": "Pers neue Wohnung liegt in Grünerløkka."
+  },
+  {
+   "no": "Den gamle bilen til faren min står i garasjen.",
+   "de": "Das alte Auto meines Vaters steht in der Garage."
+  },
+  {
+   "no": "Trondheim var Norges første hovedstad.",
+   "de": "Trondheim war Norwegens erste Hauptstadt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bilder fra familien",
+   "situation": "Zwei Freundinnen schauen Fotos an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Nina",
+    "B": "Eva"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvem er det?",
+     "translation": "Wer ist das?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er Pers nye kjæreste. Hun heter Linn.",
+     "translation": "Das ist Pers neue Freundin. Sie heißt Linn."
+    },
+    {
+     "speaker": "A",
+     "text": "Og huset bak dem?",
+     "translation": "Und das Haus hinter ihnen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er hytta til foreldrene mine. Taket på hytta er nytt.",
+     "translation": "Das ist die Hütte meiner Eltern. Das Dach der Hütte ist neu."
+    },
+    {
+     "speaker": "A",
+     "text": "Så fint! Og kaka på bordet?",
+     "translation": "Wie schön! Und der Kuchen auf dem Tisch?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er mammas berømte eplekake. Hun baker den til alles bursdag.",
+     "translation": "Das ist Mamas berühmter Apfelkuchen. Sie backt ihn zu jedem Geburtstag."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M11-L03-E01",
+   "type": "choose_word",
+   "sentence": "Det er ___ bil.",
+   "sentenceTranslation": "Das ist Olas Auto.",
+   "options": [
+    "Olas",
+    "Ola's",
+    "Ola sin bilen"
+   ],
+   "answer": "Olas",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E02",
+   "type": "choose_word",
+   "sentence": "Bergen er Norges ___ by.",
+   "sentenceTranslation": "Bergen ist Norwegens zweitgrößte Stadt.",
+   "options": [
+    "nest største",
+    "nest størst",
+    "nest stor"
+   ],
+   "answer": "nest største",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det er den nye kjæresten ___ Siri.",
+   "sentenceTranslation": "Das ist Siris neuer Freund.",
+   "options": [
+    "til",
+    "på",
+    "av"
+   ],
+   "answer": "til",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E04",
+   "type": "choose_word",
+   "sentence": "Taket ___ huset er rødt.",
+   "sentenceTranslation": "Das Dach des Hauses ist rot.",
+   "options": [
+    "på",
+    "til",
+    "av"
+   ],
+   "answer": "på",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E05",
+   "type": "choose_word",
+   "sentence": "Annas ___ er lege.",
+   "sentenceTranslation": "Annas Mann ist Arzt.",
+   "options": [
+    "mann",
+    "mannen",
+    "mannens"
+   ],
+   "answer": "mann",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E06",
+   "type": "make_question",
+   "prompt": "Schreibe die andere Variante",
+   "question": "Olas nye bil",
+   "questionNote": "mit «til»",
+   "accepted": [
+    "den nye bilen til Ola"
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E07",
+   "type": "make_question",
+   "prompt": "Schreibe die andere Variante",
+   "question": "huset til Per",
+   "questionNote": "mit -s",
+   "accepted": [
+    "Pers hus"
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E08",
+   "type": "fix_error",
+   "question": "Kari's mann er fra Bergen.",
+   "accepted": [
+    "Karis mann er fra Bergen."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Genitiv ohne Apostroph.",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E09",
+   "type": "fix_error",
+   "question": "Olas nye bilen er rød.",
+   "accepted": [
+    "Olas nye bil er rød."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Genitiv: Substantiv unbestimmt.",
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E10",
+   "type": "translate_to_no",
+   "question": "Oslo ist Norwegens Hauptstadt.",
+   "accepted": [
+    "Oslo er Norges hovedstad.",
+    "Oslo er hovedstaden i Norge."
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E11",
+   "type": "translate_to_no",
+   "question": "Pers neue Wohnung liegt im Zentrum.",
+   "accepted": [
+    "Pers nye leilighet ligger i sentrum.",
+    "Den nye leiligheten til Per ligger i sentrum."
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E12",
+   "type": "translate_to_no",
+   "question": "Mamas Geburtstag ist im Mai.",
+   "accepted": [
+    "Mammas bursdag er i mai.",
+    "Bursdagen til mamma er i mai."
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E13",
+   "type": "translate_to_de",
+   "question": "Trondheim var Norges første hovedstad.",
+   "accepted": [
+    "Trondheim war Norwegens erste Hauptstadt."
+   ],
+   "rule": "A2-genitiv"
+  },
+  {
+   "id": "A2-M11-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Wem gehört die Hütte?",
+   "audio": "Det er hytta til foreldrene mine.",
+   "options": [
+    "Den Eltern",
+    "Per",
+    "Linn"
+   ],
+   "answer": "Den Eltern"
+  },
+  {
+   "id": "A2-M11-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Was backt die Mutter zu jedem Geburtstag?",
+   "audio": "Det er mammas berømte eplekake.",
+   "options": [
+    "Apfelkuchen",
+    "Waffeln",
+    "Brot"
+   ],
+   "answer": "Apfelkuchen"
+  },
+  {
+   "id": "A2-M11-L03-E16",
+   "type": "dictation",
+   "audio": "Mormors kake er den beste i verden.",
+   "explanation": "Omas Kuchen ist der beste der Welt."
+  },
+  {
+   "id": "A2-M11-L03-E17",
+   "type": "dictation",
+   "audio": "Den gamle bilen til faren min står i garasjen.",
+   "explanation": "Das alte Auto meines Vaters steht in der Garage."
+  },
+  {
+   "id": "A2-M11-L03-E18",
+   "type": "describe_situation",
+   "task": "Beschreibe ein Familienfoto (echt oder ausgedacht) in 5 Sätzen. Benutze Genitiv mit -s und mit til.",
+   "useWords": [
+    "… s",
+    "til",
+    "den nye … til",
+    "på"
+   ],
+   "sample": "På bildet ser du min søsters nye leilighet. Ved bordet sitter Annas mann og den lille sønnen til Anna. Bak dem henger mormors gamle maleri. Taket på stua er veldig høyt. Kaka på bordet er pappas spesialitet.",
+   "criteria": [
+    "Genitiv ohne Apostroph.",
+    "Nach Genitiv: unbestimmtes Substantiv, bestimmtes Adjektiv."
+   ]
+  },
+  {
+   "id": "A2-M11-L03-E19",
+   "type": "speak_record",
+   "text": "Det er Pers nye kjæreste, og det er hytta til foreldrene mine.",
+   "translation": "Das ist Pers neue Freundin, und das ist die Hütte meiner Eltern."
+  }
+ ]
+}

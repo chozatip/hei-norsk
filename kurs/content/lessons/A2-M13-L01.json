@@ -1,0 +1,485 @@
+{
+ "id": "A2-M13-L01",
+ "level": "A2",
+ "module": 13,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Sin oder hans? Das reflexive Possessiv",
+ "objectives": [
+  "Den Unterschied zwischen sin/sitt/sine und hans/hennes/deres verstehen",
+  "Das reflexive Possessiv in der 3. Person richtig benutzen",
+  "Missverständnisse vermeiden"
+ ],
+ "prerequisites": [
+  "A2-M12-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-sin",
+   "title": "sin / sitt / sine",
+   "explanation": [
+    "In der 3. Person (han, hun, de, Namen) unterscheidet das Norwegische: Gehört etwas dem Subjekt desselben Satzes, sagt man sin/sitt/sine. Gehört es jemand anderem, sagt man hans/hennes/deres.",
+    "Ola vasker bilen sin. = Ola wäscht sein (eigenes) Auto. – Ola vasker bilen hans. = Ola wäscht sein Auto (das eines anderen Mannes).",
+    "sin, sitt, sine richten sich nach dem Besitz (wie min/mitt/mine): bilen sin, huset sitt, barna sine, kona si (feminin: si).",
+    "sin steht nie im Subjekt selbst: «Sin bil er rød» ist falsch → Bilen hans er rød.",
+    "In der 1. und 2. Person gibt es das nicht: Jeg vasker bilen min. Du vasker bilen din."
+   ],
+   "table": {
+    "head": [
+     "",
+     "m",
+     "f",
+     "n",
+     "Pl."
+    ],
+    "rows": [
+     [
+      "reflexiv (eigenes)",
+      "sin",
+      "si / sin",
+      "sitt",
+      "sine"
+     ],
+     [
+      "nicht reflexiv",
+      "hans / hennes / deres",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kari ringer moren sin.",
+     "de": "Kari ruft ihre (eigene) Mutter an."
+    },
+    {
+     "no": "Kari ringer moren hennes.",
+     "de": "Kari ruft ihre Mutter an (die einer anderen Frau)."
+    },
+    {
+     "no": "De selger huset sitt.",
+     "de": "Sie verkaufen ihr (eigenes) Haus."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Per elsker kona hans. (seine eigene)",
+     "right": "Per elsker kona si.",
+     "why": "Eigene Frau → si."
+    },
+    {
+     "wrong": "Sin bil er ny.",
+     "right": "Bilen hans er ny.",
+     "why": "sin nie im Subjekt."
+    },
+    {
+     "wrong": "Jeg vasker bilen sin.",
+     "right": "Jeg vasker bilen min.",
+     "why": "1. Person: min."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sin",
+   "translation": "sein, ihr (eigener; m)",
+   "partOfSpeech": "pronoun",
+   "example": "Han tar jakka si og bilnøkkelen sin.",
+   "exampleTranslation": "Er nimmt seine Jacke und seinen Autoschlüssel."
+  },
+  {
+   "word": "si",
+   "translation": "seine, ihre (eigene; f)",
+   "partOfSpeech": "pronoun",
+   "example": "Hun ringer datteren si.",
+   "exampleTranslation": "Sie ruft ihre Tochter an."
+  },
+  {
+   "word": "sitt",
+   "translation": "sein, ihr (eigenes; n)",
+   "partOfSpeech": "pronoun",
+   "example": "De selger huset sitt.",
+   "exampleTranslation": "Sie verkaufen ihr Haus."
+  },
+  {
+   "word": "sine",
+   "translation": "seine, ihre (eigenen; Pl.)",
+   "partOfSpeech": "pronoun",
+   "example": "Hun besøker foreldrene sine.",
+   "exampleTranslation": "Sie besucht ihre Eltern."
+  },
+  {
+   "word": "hans",
+   "translation": "sein (eines anderen)",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg kjenner søsteren hans.",
+   "exampleTranslation": "Ich kenne seine Schwester."
+  },
+  {
+   "word": "hennes",
+   "translation": "ihr (einer anderen)",
+   "partOfSpeech": "pronoun",
+   "example": "Mannen hennes er lærer.",
+   "exampleTranslation": "Ihr Mann ist Lehrer."
+  },
+  {
+   "word": "deres",
+   "translation": "ihr (mehrerer)",
+   "partOfSpeech": "pronoun",
+   "example": "Huset deres er stort.",
+   "exampleTranslation": "Ihr Haus ist groß."
+  },
+  {
+   "word": "kone",
+   "gender": "f",
+   "translation": "Ehefrau",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kona",
+    "indefPl": "koner",
+    "defPl": "konene"
+   },
+   "example": "Han elsker kona si.",
+   "exampleTranslation": "Er liebt seine Frau."
+  },
+  {
+   "word": "ektemann",
+   "gender": "m",
+   "translation": "Ehemann",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ektemannen",
+    "indefPl": "ektemenn",
+    "defPl": "ektemennene"
+   },
+   "example": "Hun reiser med ektemannen sin.",
+   "exampleTranslation": "Sie reist mit ihrem Ehemann."
+  },
+  {
+   "word": "besøke",
+   "translation": "besuchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "besøker",
+    "preteritum": "besøkte",
+    "perfektum": "har besøkt"
+   },
+   "example": "Hun besøker foreldrene sine hver søndag.",
+   "exampleTranslation": "Sie besucht jeden Sonntag ihre Eltern."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Lars hjelper sønnen sin med leksene.",
+   "de": "Lars hilft seinem Sohn bei den Hausaufgaben."
+  },
+  {
+   "no": "Anna og Tom feirer bryllupsdagen sin.",
+   "de": "Anna und Tom feiern ihren Hochzeitstag."
+  },
+  {
+   "no": "Mona låner bilen til Per. Bilen hans er ny.",
+   "de": "Mona leiht sich Pers Auto. Sein Auto ist neu."
+  },
+  {
+   "no": "Barna rydder rommene sine.",
+   "de": "Die Kinder räumen ihre Zimmer auf."
+  },
+  {
+   "no": "Hun liker ikke kjæresten hans.",
+   "de": "Sie mag seine Freundin nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Sladder i kantina",
+   "situation": "Zwei Kolleginnen in der Mittagspause.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Turid",
+    "B": "Berit"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Visste du at Jon selger huset sitt?",
+     "translation": "Wusstest du, dass Jon sein Haus verkauft?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei! Flytter han sammen med kjæresten sin?",
+     "translation": "Nein! Zieht er mit seiner Freundin zusammen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, han flytter inn i leiligheten hennes i sentrum.",
+     "translation": "Ja, er zieht in ihre Wohnung im Zentrum."
+    },
+    {
+     "speaker": "B",
+     "text": "Og hunden hans? Leiligheten hennes er jo liten.",
+     "translation": "Und sein Hund? Ihre Wohnung ist doch klein."
+    },
+    {
+     "speaker": "A",
+     "text": "Hunden får bo hos foreldrene sine på landet.",
+     "translation": "Der Hund darf bei seinen Eltern auf dem Land wohnen."
+    },
+    {
+     "speaker": "B",
+     "text": "Stakkars hund!",
+     "translation": "Armer Hund!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M13-L01-E01",
+   "type": "choose_word",
+   "sentence": "Ola vasker bilen ___ (seine eigene).",
+   "sentenceTranslation": "Ola wäscht sein eigenes Auto.",
+   "options": [
+    "sin",
+    "hans",
+    "sitt"
+   ],
+   "answer": "sin",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E02",
+   "type": "choose_word",
+   "sentence": "Kari ringer moren ___ (Karis Mutter).",
+   "sentenceTranslation": "Kari ruft ihre Mutter an.",
+   "options": [
+    "sin",
+    "hennes",
+    "si"
+   ],
+   "answer": "sin",
+   "rule": "A2-sin",
+   "explanation": "moren (m) → sin; mora → si."
+  },
+  {
+   "id": "A2-M13-L01-E03",
+   "type": "choose_word",
+   "sentence": "De selger huset ___.",
+   "sentenceTranslation": "Sie verkaufen ihr Haus.",
+   "options": [
+    "sitt",
+    "sin",
+    "sine"
+   ],
+   "answer": "sitt",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun besøker foreldrene ___.",
+   "sentenceTranslation": "Sie besucht ihre Eltern.",
+   "options": [
+    "sine",
+    "sin",
+    "hennes"
+   ],
+   "answer": "sine",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E05",
+   "type": "choose_word",
+   "sentence": "Per er syk. Kona ___ er hjemme hos ham.",
+   "sentenceTranslation": "Per ist krank. Seine Frau ist bei ihm zu Hause.",
+   "options": [
+    "hans",
+    "si",
+    "sin"
+   ],
+   "answer": "hans",
+   "rule": "A2-sin",
+   "explanation": "Kona ist Subjekt → nicht reflexiv."
+  },
+  {
+   "id": "A2-M13-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ringer moren ___.",
+   "sentenceTranslation": "Ich rufe meine Mutter an.",
+   "options": [
+    "min",
+    "sin",
+    "hans"
+   ],
+   "answer": "min",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E07",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Er liebt seine (eigene) Frau.",
+   "questionLang": "de",
+   "options": [
+    "Han elsker kona si.",
+    "Han elsker kona hans.",
+    "Han elsker si kona."
+   ],
+   "answer": "Han elsker kona si.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E08",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Sein Auto ist neu.",
+   "questionLang": "de",
+   "options": [
+    "Bilen hans er ny.",
+    "Bilen sin er ny.",
+    "Sin bil er ny."
+   ],
+   "answer": "Bilen hans er ny.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E09",
+   "type": "choose_translation",
+   "question": "Mona tar jakka hennes.",
+   "options": [
+    "Mona nimmt die Jacke einer anderen Frau.",
+    "Mona nimmt ihre eigene Jacke.",
+    "Mona nimmt seine Jacke."
+   ],
+   "answer": "Mona nimmt die Jacke einer anderen Frau.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E10",
+   "type": "fix_error",
+   "question": "Barna rydder rommene deres. (ihre eigenen)",
+   "accepted": [
+    "Barna rydder rommene sine."
+   ],
+   "errorKind": "word",
+   "explanation": "Eigenes → sine.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E11",
+   "type": "fix_error",
+   "question": "Sin hund er stor.",
+   "accepted": [
+    "Hunden hans er stor."
+   ],
+   "errorKind": "word",
+   "explanation": "sin nie im Subjekt.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E12",
+   "type": "translate_to_no",
+   "question": "Lars hilft seinem Sohn.",
+   "accepted": [
+    "Lars hjelper sønnen sin."
+   ],
+   "rule": "A2-sin",
+   "hints": [
+    {
+     "match": "sønnen hans",
+     "kind": "word",
+     "explanation": "Eigener Sohn → sin."
+    }
+   ]
+  },
+  {
+   "id": "A2-M13-L01-E13",
+   "type": "translate_to_no",
+   "question": "Sie besucht jeden Sonntag ihre Eltern.",
+   "accepted": [
+    "Hun besøker foreldrene sine hver søndag."
+   ],
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E14",
+   "type": "translate_to_no",
+   "question": "Ihr Mann ist Lehrer.",
+   "accepted": [
+    "Mannen hennes er lærer."
+   ],
+   "rule": "A2-sin",
+   "hints": [
+    {
+     "match": "mannen sin",
+     "kind": "word",
+     "explanation": "Subjekt → hennes."
+    }
+   ]
+  },
+  {
+   "id": "A2-M13-L01-E15",
+   "type": "translate_to_no",
+   "question": "Sie verkaufen ihr Haus.",
+   "accepted": [
+    "De selger huset sitt."
+   ],
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M13-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Wo wohnt der Hund in Zukunft?",
+   "audio": "Hunden får bo hos foreldrene sine på landet.",
+   "options": [
+    "Bei Jons Eltern",
+    "Bei der Freundin",
+    "Im Zentrum"
+   ],
+   "answer": "Bei Jons Eltern"
+  },
+  {
+   "id": "A2-M13-L01-E17",
+   "type": "dictation",
+   "audio": "Lars hjelper sønnen sin med leksene.",
+   "explanation": "Lars hilft seinem Sohn bei den Hausaufgaben."
+  },
+  {
+   "id": "A2-M13-L01-E18",
+   "type": "dictation",
+   "audio": "Mannen hennes er lærer.",
+   "explanation": "Ihr Mann ist Lehrer."
+  },
+  {
+   "id": "A2-M13-L01-E19",
+   "type": "open_question",
+   "task": "Beschreibe eine Person aus deiner Familie in 5 Sätzen: was sie mit ihren Sachen und Menschen macht (sin/sitt/sine) und wie diese sind (hans/hennes).",
+   "useWords": [
+    "sin",
+    "si",
+    "sitt",
+    "sine",
+    "hans",
+    "hennes"
+   ],
+   "sample": "Søsteren min heter Laura. Hun bor i Hamburg med mannen sin og barna sine. Mannen hennes er kokk. Hver dag sykler hun til kontoret sitt. Barna hennes går på samme skole.",
+   "criteria": [
+    "Eigenes im selben Satz → sin/si/sitt/sine.",
+    "Als Subjekt → hans/hennes."
+   ]
+  },
+  {
+   "id": "A2-M13-L01-E20",
+   "type": "speak_record",
+   "text": "Visste du at Jon selger huset sitt?",
+   "translation": "Wusstest du, dass Jon sein Haus verkauft?"
+  }
+ ]
+}

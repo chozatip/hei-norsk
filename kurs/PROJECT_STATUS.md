@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 5184 Texte der 96 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 5929 Texte der 111 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -34,7 +34,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | Niveau | Module gesamt | Module mit Lektionen | Lektionen |
 |---|---|---|---|
 | A1 | 15 | 15 | 69 |
-| A2 | 24 | 9 | 27 |
+| A2 | 24 | 14 | 42 |
 | B1 | 30 | 0 | 0 |
 | B2 | 34 | 0 | 0 |
 
@@ -62,7 +62,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - A2 M07 Unterordnende Konjunktionen und Nebensätze: 3 (Nebensätze der Zeit: mens, før, etter at, Selv om, siden, så … at, Indirekte Fragen: Vet du hvor …?)
 - A2 M08 Fordi, at, hvis, når, da: 3 (Fordi und at: Gründe und Meinungen, Hvis oder når? Bedingung und Zeit, Da eller når? «Als» und «wenn» in der Vergangenheit)
 - A2 M09 Wortstellung im Nebensatz: 3 (Ikke im Nebensatz: fordi jeg ikke har tid, Relativsätze mit som, Lange Sätze bauen: Haupt- und Nebensatz kombiniert)
-- Einzigartige Wörter: 827 · von Hand geschriebene Übungen: 1738 (28 Typen) · Audioaufnahmen: 5184
+- A2 M10 Komparativ und Superlativ: 3 (Komparativ: større, billigere, mer interessant, Superlativ: billigst, den største, God – bedre – best: unregelmäßige Steigerung)
+- A2 M11 Bestimmte Form der Adjektive: 3 (Die bestimmte Form der Adjektive, Min nye jobb: Possessiv und Adjektiv, Genitiv: Olas nye bil, Norges største by)
+- A2 M12 Doppelte Bestimmtheit: 3 (Doppelte Bestimmtheit: den store byen, Denne, dette, disse: dieser und jener, Ausnahmen: hele dagen, neste uke, samme sted)
+- A2 M13 Sin, sitt, sine und andere Possessivformen: 3 (Sin oder hans? Das reflexive Possessiv, Sin im Haupt- und Nebensatz, Hvem sin? Besitz erfragen und erklären)
+- A2 M14 Reflexive Konstruktionen: 3 (Reflexive Verben: glede seg, skynde seg, Seg selv und hverandre, Møtes, ses, trives: Verben auf -s)
+- Einzigartige Wörter: 913 · von Hand geschriebene Übungen: 2061 (28 Typen) · Audioaufnahmen: 5929
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

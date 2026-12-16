@@ -1,0 +1,570 @@
+{
+ "id": "A2-M10-L01",
+ "level": "A2",
+ "module": 10,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Komparativ: større, billigere, mer interessant",
+ "objectives": [
+  "Den Komparativ mit -ere bilden",
+  "Vergleiche mit enn und like … som ausdrücken",
+  "mer + Adjektiv bei langen Wörtern benutzen"
+ ],
+ "prerequisites": [
+  "A2-M09-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-komparativ",
+   "title": "Komparativ",
+   "explanation": [
+    "Regelmäßig: Adjektiv + -ere: billig → billigere, varm → varmere, lang → lengre? Nein: lang ist unregelmäßig (lengre). Regelmäßig sind z. B. billig, varm, kald, rik, fin, sterk, svak, rask.",
+    "Adjektive auf -el, -en, -er verlieren das e: enkel → enklere, vakker → vakrere, sulten → sultnere.",
+    "Lange Adjektive (oft auf -isk, -ende, -et und Partizipien) bilden den Komparativ mit «mer»: mer interessant, mer praktisk, mer spennende.",
+    "Der Komparativ ändert sich nie (kein -t, kein -e): en billigere bil, et billigere hus, billigere sko.",
+    "Vergleich: enn = als: Oslo er større enn Bergen. Gleichheit: like … som = so … wie: Hun er like høy som broren."
+   ],
+   "formula": "Adjektiv + -ere + enn  |  like + Adjektiv + som",
+   "table": {
+    "head": [
+     "Grundform",
+     "Komparativ",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "billig",
+      "billigere",
+      "Bussen er billigere enn toget."
+     ],
+     [
+      "varm",
+      "varmere",
+      "I dag er det varmere enn i går."
+     ],
+     [
+      "enkel",
+      "enklere",
+      "Det er enklere enn du tror."
+     ],
+     [
+      "interessant",
+      "mer interessant",
+      "Boka er mer interessant enn filmen."
+     ],
+     [
+      "praktisk",
+      "mer praktisk",
+      "Sykkel er mer praktisk i byen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Leiligheten er billigere enn huset.",
+     "de": "Die Wohnung ist billiger als das Haus."
+    },
+    {
+     "no": "Norsk er enklere enn jeg trodde.",
+     "de": "Norwegisch ist einfacher, als ich dachte."
+    },
+    {
+     "no": "Hun er like gammel som meg.",
+     "de": "Sie ist so alt wie ich."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "billigere som",
+     "right": "billigere enn",
+     "why": "«als» = enn."
+    },
+    {
+     "wrong": "like stor enn",
+     "right": "like stor som",
+     "why": "«so … wie» = like … som."
+    },
+    {
+     "wrong": "mer billig",
+     "right": "billigere",
+     "why": "Kurze Adjektive: -ere."
+    },
+    {
+     "wrong": "en billigerer bil",
+     "right": "en billigere bil",
+     "why": "Komparativ bleibt unverändert."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "billig",
+   "translation": "billig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "billig",
+    "plural": "billige",
+    "comparative": "billigere",
+    "superlative": "billigst"
+   },
+   "example": "Bussen er billig.",
+   "exampleTranslation": "Der Bus ist billig."
+  },
+  {
+   "word": "dyr",
+   "translation": "teuer",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dyrt",
+    "plural": "dyre",
+    "comparative": "dyrere",
+    "superlative": "dyrest"
+   },
+   "example": "Norge er et dyrt land.",
+   "exampleTranslation": "Norwegen ist ein teures Land."
+  },
+  {
+   "word": "varm",
+   "translation": "warm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "varmt",
+    "plural": "varme",
+    "comparative": "varmere",
+    "superlative": "varmest"
+   },
+   "example": "Det er varmt i dag.",
+   "exampleTranslation": "Es ist warm heute."
+  },
+  {
+   "word": "kald",
+   "translation": "kalt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kaldt",
+    "plural": "kalde",
+    "comparative": "kaldere",
+    "superlative": "kaldest"
+   },
+   "example": "Vannet er kaldt.",
+   "exampleTranslation": "Das Wasser ist kalt."
+  },
+  {
+   "word": "enkel",
+   "translation": "einfach",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "enkelt",
+    "plural": "enkle",
+    "comparative": "enklere",
+    "superlative": "enklest"
+   },
+   "example": "Oppgaven er enkel.",
+   "exampleTranslation": "Die Aufgabe ist einfach."
+  },
+  {
+   "word": "rask",
+   "translation": "schnell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "raskt",
+    "plural": "raske",
+    "comparative": "raskere",
+    "superlative": "raskest"
+   },
+   "example": "Toget er raskt.",
+   "exampleTranslation": "Der Zug ist schnell."
+  },
+  {
+   "word": "interessant",
+   "translation": "interessant",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "interessant",
+    "plural": "interessante",
+    "comparative": "mer interessant",
+    "superlative": "mest interessant"
+   },
+   "example": "Et interessant foredrag.",
+   "exampleTranslation": "Ein interessanter Vortrag."
+  },
+  {
+   "word": "praktisk",
+   "translation": "praktisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "praktisk",
+    "plural": "praktiske",
+    "comparative": "mer praktisk",
+    "superlative": "mest praktisk"
+   },
+   "example": "Sykkel er praktisk.",
+   "exampleTranslation": "Ein Fahrrad ist praktisch."
+  },
+  {
+   "word": "vanskelig",
+   "translation": "schwierig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vanskelig",
+    "plural": "vanskelige",
+    "comparative": "vanskeligere",
+    "superlative": "vanskeligst"
+   },
+   "example": "Grammatikken er vanskelig.",
+   "exampleTranslation": "Die Grammatik ist schwierig."
+  },
+  {
+   "word": "enn",
+   "translation": "als (Vergleich)",
+   "partOfSpeech": "conjunction",
+   "example": "Han er eldre enn meg.",
+   "exampleTranslation": "Er ist älter als ich."
+  },
+  {
+   "word": "like … som",
+   "translation": "so … wie",
+   "partOfSpeech": "phrase",
+   "example": "Hun er like flink som deg.",
+   "exampleTranslation": "Sie ist so tüchtig wie du."
+  },
+  {
+   "word": "mye",
+   "translation": "viel (vor Komparativ: viel)",
+   "partOfSpeech": "adverb",
+   "example": "Det er mye billigere på nett.",
+   "exampleTranslation": "Im Internet ist es viel billiger."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Toget er raskere enn bussen, men bussen er billigere.",
+   "de": "Der Zug ist schneller als der Bus, aber der Bus ist billiger."
+  },
+  {
+   "no": "Bergen er mye våtere enn Oslo.",
+   "de": "Bergen ist viel nasser als Oslo."
+  },
+  {
+   "no": "Det nye kurset er mer interessant enn det gamle.",
+   "de": "Der neue Kurs ist interessanter als der alte."
+  },
+  {
+   "no": "Han er ikke like rask som før.",
+   "de": "Er ist nicht so schnell wie früher."
+  },
+  {
+   "no": "Det er enklere å sykle enn å kjøre bil i byen.",
+   "de": "Es ist einfacher, in der Stadt Rad zu fahren als Auto."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Tog eller fly?",
+   "situation": "Zwei Kolleginnen planen eine Dienstreise nach Bergen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Anne",
+    "B": "Lise"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi ta tog eller fly til Bergen?",
+     "translation": "Sollen wir mit dem Zug oder dem Flugzeug nach Bergen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Flyet er raskere, men toget er mye billigere.",
+     "translation": "Das Flugzeug ist schneller, aber der Zug ist viel billiger."
+    },
+    {
+     "speaker": "A",
+     "text": "Og toget er mer miljøvennlig.",
+     "translation": "Und der Zug ist umweltfreundlicher."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og Bergensbanen er vakrere enn alle flyturer!",
+     "translation": "Ja, und die Bergenbahn ist schöner als alle Flüge!"
+    },
+    {
+     "speaker": "A",
+     "text": "Men sju timer er lengre enn en time …",
+     "translation": "Aber sieben Stunden sind länger als eine Stunde …"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi kan jobbe på toget. Det er like effektivt som på kontoret.",
+     "translation": "Wir können im Zug arbeiten. Das ist so effektiv wie im Büro."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M10-L01-E01",
+   "type": "adjective_agreement",
+   "question": "billig",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "billigere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E02",
+   "type": "adjective_agreement",
+   "question": "varm",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "varmere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E03",
+   "type": "adjective_agreement",
+   "question": "kald",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "kaldere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E04",
+   "type": "adjective_agreement",
+   "question": "rask",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "raskere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E05",
+   "type": "adjective_agreement",
+   "question": "dyr",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "dyrere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E06",
+   "type": "adjective_agreement",
+   "question": "enkel",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "enklere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E07",
+   "type": "adjective_agreement",
+   "question": "vakker",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "vakrere"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E08",
+   "type": "adjective_agreement",
+   "question": "interessant",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "mer interessant"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E09",
+   "type": "adjective_agreement",
+   "question": "praktisk",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "mer praktisk"
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E10",
+   "type": "choose_word",
+   "sentence": "Bussen er billigere ___ toget.",
+   "sentenceTranslation": "Der Bus ist billiger als der Zug.",
+   "options": [
+    "enn",
+    "som",
+    "like"
+   ],
+   "answer": "enn",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E11",
+   "type": "choose_word",
+   "sentence": "Hun er like høy ___ broren.",
+   "sentenceTranslation": "Sie ist so groß wie ihr Bruder.",
+   "options": [
+    "som",
+    "enn",
+    "at"
+   ],
+   "answer": "som",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E12",
+   "type": "choose_word",
+   "sentence": "Denne boka er ___ enn den andre.",
+   "sentenceTranslation": "Dieses Buch ist interessanter als das andere.",
+   "options": [
+    "mer interessant",
+    "interessantere",
+    "mest interessant"
+   ],
+   "answer": "mer interessant",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E13",
+   "type": "choose_word",
+   "sentence": "Vi trenger en ___ leilighet.",
+   "sentenceTranslation": "Wir brauchen eine billigere Wohnung.",
+   "options": [
+    "billigere",
+    "billigerer",
+    "billigste"
+   ],
+   "answer": "billigere",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E14",
+   "type": "fix_error",
+   "question": "Oslo er dyrere som Berlin.",
+   "accepted": [
+    "Oslo er dyrere enn Berlin."
+   ],
+   "errorKind": "word",
+   "explanation": "«als» = enn.",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E15",
+   "type": "fix_error",
+   "question": "Toget er mer rask enn bussen.",
+   "accepted": [
+    "Toget er raskere enn bussen."
+   ],
+   "errorKind": "form",
+   "explanation": "Kurzes Adjektiv: -ere.",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E16",
+   "type": "translate_to_no",
+   "question": "Norwegisch ist einfacher, als ich dachte.",
+   "accepted": [
+    "Norsk er enklere enn jeg trodde."
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E17",
+   "type": "translate_to_no",
+   "question": "Der Zug ist viel billiger als das Flugzeug.",
+   "accepted": [
+    "Toget er mye billigere enn flyet."
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E18",
+   "type": "translate_to_no",
+   "question": "Er ist so alt wie ich.",
+   "accepted": [
+    "Han er like gammel som meg.",
+    "Han er like gammel som jeg."
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E19",
+   "type": "translate_to_no",
+   "question": "Der neue Kurs ist interessanter als der alte.",
+   "accepted": [
+    "Det nye kurset er mer interessant enn det gamle."
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E20",
+   "type": "translate_to_de",
+   "question": "Bergen er mye våtere enn Oslo.",
+   "accepted": [
+    "Bergen ist viel nasser als Oslo."
+   ],
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M10-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was ist laut Lise der Vorteil des Zuges?",
+   "audio": "Flyet er raskere, men toget er mye billigere.",
+   "options": [
+    "Er ist billiger.",
+    "Er ist schneller.",
+    "Er ist bequemer."
+   ],
+   "answer": "Er ist billiger."
+  },
+  {
+   "id": "A2-M10-L01-E22",
+   "type": "dictation",
+   "audio": "Toget er raskere enn bussen, men bussen er billigere.",
+   "explanation": "Der Zug ist schneller als der Bus, aber der Bus ist billiger."
+  },
+  {
+   "id": "A2-M10-L01-E23",
+   "type": "dictation",
+   "audio": "Han er ikke like rask som før.",
+   "explanation": "Er ist nicht so schnell wie früher."
+  },
+  {
+   "id": "A2-M10-L01-E24",
+   "type": "open_question",
+   "task": "Vergleiche dein Heimatland oder deine Heimatstadt mit Norwegen in 5 Sätzen (enn, like … som, mer).",
+   "useWords": [
+    "enn",
+    "like … som",
+    "mer",
+    "billigere",
+    "kaldere",
+    "mye"
+   ],
+   "sample": "Norge er mye dyrere enn Tyskland. Vinteren er kaldere og mørkere her. Naturen i Norge er vakrere, synes jeg. Folk i Norge er like hyggelige som i Tyskland. Kollektivtransporten er mer praktisk i Berlin enn i Oslo.",
+   "criteria": [
+    "-ere bei kurzen, mer bei langen Adjektiven.",
+    "enn = als, like … som = so … wie.",
+    "Komparativ unverändert."
+   ]
+  },
+  {
+   "id": "A2-M10-L01-E25",
+   "type": "speak_record",
+   "text": "Flyet er raskere, men toget er mye billigere.",
+   "translation": "Das Flugzeug ist schneller, aber der Zug ist viel billiger."
+  }
+ ]
+}

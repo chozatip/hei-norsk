@@ -1,0 +1,509 @@
+{
+ "id": "A2-M14-L03",
+ "level": "A2",
+ "module": 14,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Møtes, ses, trives: Verben auf -s",
+ "objectives": [
+  "Verben auf -s (s-Verben) erkennen und benutzen",
+  "Gegenseitigkeit mit -s ausdrücken (vi møtes, vi ses)",
+  "Feste s-Verben wie synes, trives, finnes kennen"
+ ],
+ "prerequisites": [
+  "A2-M14-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-s-verb",
+   "title": "Verben auf -s",
+   "explanation": [
+    "Einige Verben enden immer auf -s. Im Präsens fällt das -r weg: å trives → jeg trives, å synes → jeg synes, å finnes → det finnes.",
+    "Gegenseitig: møtes (sich treffen), ses (sich sehen), snakkes (miteinander sprechen): Vi møtes klokka åtte. Vi ses! Vi snakkes! (ses und snakkes benutzt man fast nur im Präsens.)",
+    "Feste s-Verben ohne Passivbedeutung: synes (finden), trives (sich wohlfühlen), finnes (es gibt), lykkes (gelingen), minnes (sich erinnern), skjemmes (sich schämen).",
+    "Präteritum: møttes, trivdes, syntes, fantes, lyktes. Perfekt: har møttes, har trivdes, har syntes."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präsens",
+     "Präteritum",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "møtes",
+      "møtes",
+      "møttes",
+      "har møttes"
+     ],
+     [
+      "trives",
+      "trives",
+      "trivdes",
+      "har trivdes"
+     ],
+     [
+      "synes",
+      "synes",
+      "syntes",
+      "har syntes"
+     ],
+     [
+      "finnes",
+      "finnes",
+      "fantes",
+      "har funnes"
+     ],
+     [
+      "lykkes",
+      "lykkes",
+      "lyktes",
+      "har lyktes"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi møtes foran kinoen.",
+     "de": "Wir treffen uns vor dem Kino."
+    },
+    {
+     "no": "Trives du i Norge?",
+     "de": "Fühlst du dich in Norwegen wohl?"
+    },
+    {
+     "no": "Det finnes mange elger i skogen.",
+     "de": "Es gibt viele Elche im Wald."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg trivser.",
+     "right": "Jeg trives.",
+     "why": "s-Verb: kein -r."
+    },
+    {
+     "wrong": "Vi møter oss klokka åtte.",
+     "right": "Vi møtes klokka åtte.",
+     "why": "Sich treffen → møtes."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "møtes",
+   "translation": "sich treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "møtes",
+    "preteritum": "møttes",
+    "perfektum": "har møttes"
+   },
+   "example": "Vi møtes på kafeen klokka to.",
+   "exampleTranslation": "Wir treffen uns um zwei im Café."
+  },
+  {
+   "word": "vi ses",
+   "translation": "wir sehen uns, bis dann",
+   "partOfSpeech": "phrase",
+   "example": "Vi ses i morgen!",
+   "exampleTranslation": "Wir sehen uns morgen!"
+  },
+  {
+   "word": "trives",
+   "translation": "sich wohlfühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trives",
+    "preteritum": "trivdes",
+    "perfektum": "har trivdes"
+   },
+   "example": "Jeg trives godt i Bergen.",
+   "exampleTranslation": "Ich fühle mich in Bergen wohl."
+  },
+  {
+   "word": "finnes",
+   "translation": "es gibt, existieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finnes",
+    "preteritum": "fantes",
+    "perfektum": "har funnes"
+   },
+   "example": "Det finnes ingen enkel løsning.",
+   "exampleTranslation": "Es gibt keine einfache Lösung."
+  },
+  {
+   "word": "lykkes",
+   "translation": "gelingen, Erfolg haben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lykkes",
+    "preteritum": "lyktes",
+    "perfektum": "har lyktes"
+   },
+   "example": "Hun lyktes med prosjektet.",
+   "exampleTranslation": "Ihr ist das Projekt gelungen."
+  },
+  {
+   "word": "snakkes",
+   "translation": "bis dann (wir sprechen uns)",
+   "partOfSpeech": "phrase",
+   "example": "Ha det, vi snakkes!",
+   "exampleTranslation": "Tschüss, bis dann!",
+   "note": "Fast nur als Gruß."
+  },
+  {
+   "word": "løsning",
+   "gender": "m",
+   "translation": "Lösung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "løsningen",
+    "indefPl": "løsninger",
+    "defPl": "løsningene"
+   },
+   "example": "Finnes det en løsning?",
+   "exampleTranslation": "Gibt es eine Lösung?"
+  },
+  {
+   "word": "elg",
+   "gender": "m",
+   "translation": "Elch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "elgen",
+    "indefPl": "elger",
+    "defPl": "elgene"
+   },
+   "example": "Det finnes mange elger i Norge.",
+   "exampleTranslation": "In Norwegen gibt es viele Elche."
+  },
+  {
+   "word": "kino",
+   "gender": "m",
+   "translation": "Kino",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kinoen",
+    "indefPl": "kinoer",
+    "defPl": "kinoene"
+   },
+   "example": "Vi møtes foran kinoen.",
+   "exampleTranslation": "Wir treffen uns vor dem Kino."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor skal vi møtes?",
+   "de": "Wo sollen wir uns treffen?"
+  },
+  {
+   "no": "Jeg trivdes ikke i den gamle jobben.",
+   "de": "In der alten Stelle habe ich mich nicht wohlgefühlt."
+  },
+  {
+   "no": "Det fantes ingen butikk i bygda.",
+   "de": "Es gab keinen Laden im Dorf."
+  },
+  {
+   "no": "Hva synes du om filmen?",
+   "de": "Was hältst du von dem Film?"
+  },
+  {
+   "no": "Ha det, vi snakkes!",
+   "de": "Tschüss, bis bald!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Avtale",
+   "situation": "Zwei Freunde verabreden sich per Telefon.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Henrik",
+    "B": "Sofie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi møtes i byen på lørdag?",
+     "translation": "Sollen wir uns am Samstag in der Stadt treffen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne! Hvor skal vi møtes?",
+     "translation": "Gern! Wo treffen wir uns?"
+    },
+    {
+     "speaker": "A",
+     "text": "Foran kinoen klokka seks? Det finnes en ny tapasbar rett ved siden av.",
+     "translation": "Vor dem Kino um sechs? Gleich daneben gibt es eine neue Tapasbar."
+    },
+    {
+     "speaker": "B",
+     "text": "Supert. Forresten, trives du i den nye jobben?",
+     "translation": "Super. Übrigens, fühlst du dich in der neuen Stelle wohl?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, veldig. Jeg synes kollegaene er fantastiske.",
+     "translation": "Ja, sehr. Ich finde die Kollegen fantastisch."
+    },
+    {
+     "speaker": "B",
+     "text": "Så bra! Vi ses på lørdag. Snakkes!",
+     "translation": "Wie schön! Wir sehen uns am Samstag. Bis dann!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M14-L03-E01",
+   "type": "choose_word",
+   "sentence": "Vi ___ foran kinoen klokka seks.",
+   "sentenceTranslation": "Wir treffen uns um sechs vor dem Kino.",
+   "options": [
+    "møtes",
+    "møter",
+    "møter oss"
+   ],
+   "answer": "møtes",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ___ godt i Norge.",
+   "sentenceTranslation": "Ich fühle mich in Norwegen wohl.",
+   "options": [
+    "trives",
+    "triver",
+    "trives meg"
+   ],
+   "answer": "trives",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det ___ mange elger i skogen.",
+   "sentenceTranslation": "Es gibt viele Elche im Wald.",
+   "options": [
+    "finnes",
+    "finner",
+    "fins seg"
+   ],
+   "answer": "finnes",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hva ___ du om boka?",
+   "sentenceTranslation": "Was hältst du von dem Buch?",
+   "options": [
+    "synes",
+    "syner",
+    "synest"
+   ],
+   "answer": "synes",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi ___ første gang i 2015.",
+   "sentenceTranslation": "Wir haben uns 2015 zum ersten Mal getroffen.",
+   "options": [
+    "møttes",
+    "møtes",
+    "møtte"
+   ],
+   "answer": "møttes",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ___ ikke i den gamle jobben.",
+   "sentenceTranslation": "In der alten Stelle habe ich mich nicht wohlgefühlt.",
+   "options": [
+    "trivdes",
+    "trives",
+    "trivet"
+   ],
+   "answer": "trivdes",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E07",
+   "type": "verb_conjugation",
+   "question": "å trives → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "trivdes"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E08",
+   "type": "verb_conjugation",
+   "question": "å finnes → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "fantes"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E09",
+   "type": "verb_conjugation",
+   "question": "å lykkes → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "lyktes"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg trivser ikke her.",
+   "accepted": [
+    "Jeg trives ikke her."
+   ],
+   "errorKind": "form",
+   "explanation": "s-Verb: trives.",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E11",
+   "type": "fix_error",
+   "question": "Vi møter oss i morgen.",
+   "accepted": [
+    "Vi møtes i morgen."
+   ],
+   "errorKind": "form",
+   "explanation": "sich treffen → møtes.",
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E12",
+   "type": "translate_to_no",
+   "question": "Wo sollen wir uns treffen?",
+   "accepted": [
+    "Hvor skal vi møtes?"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E13",
+   "type": "translate_to_no",
+   "question": "Fühlst du dich in Norwegen wohl?",
+   "accepted": [
+    "Trives du i Norge?"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E14",
+   "type": "translate_to_no",
+   "question": "Es gab keinen Laden im Dorf.",
+   "accepted": [
+    "Det fantes ingen butikk i bygda.",
+    "Det fantes ingen butikk i landsbyen."
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wir sehen uns morgen!",
+   "accepted": [
+    "Vi ses i morgen!"
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E16",
+   "type": "translate_to_de",
+   "question": "Hun lyktes med prosjektet.",
+   "accepted": [
+    "Ihr ist das Projekt gelungen.",
+    "Sie hatte Erfolg mit dem Projekt."
+   ],
+   "rule": "A2-s-verb"
+  },
+  {
+   "id": "A2-M14-L03-E17",
+   "type": "listen_choice",
+   "prompt": "Wo treffen sich die beiden?",
+   "audio": "Foran kinoen klokka seks?",
+   "options": [
+    "Vor dem Kino",
+    "In der Tapasbar",
+    "Am Bahnhof"
+   ],
+   "answer": "Vor dem Kino"
+  },
+  {
+   "id": "A2-M14-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was hält Henrik von seinen Kollegen?",
+   "audio": "Jeg synes kollegaene er fantastiske.",
+   "options": [
+    "Sie sind fantastisch.",
+    "Sie sind langweilig.",
+    "Er kennt sie nicht."
+   ],
+   "answer": "Sie sind fantastisch."
+  },
+  {
+   "id": "A2-M14-L03-E19",
+   "type": "dictation",
+   "audio": "Hvor skal vi møtes?",
+   "explanation": "Wo sollen wir uns treffen?"
+  },
+  {
+   "id": "A2-M14-L03-E20",
+   "type": "dictation",
+   "audio": "Det finnes mange elger i skogen.",
+   "explanation": "Es gibt viele Elche im Wald."
+  },
+  {
+   "id": "A2-M14-L03-E21",
+   "type": "write_message",
+   "task": "Verabrede dich mit einer Freundin für das Wochenende. Schreibe, wo und wann ihr euch trefft und was es dort gibt. Benutze møtes, finnes, synes und ses.",
+   "useWords": [
+    "møtes",
+    "det finnes",
+    "jeg synes",
+    "vi ses",
+    "snakkes"
+   ],
+   "sample": "Hei Maja! Skal vi møtes på søndag? Det finnes en fin kafé ved Akerselva. Jeg synes kakene der er de beste i byen. Vi kan møtes der klokka tolv. Vi ses! Snakkes, Nora",
+   "criteria": [
+    "s-Verben ohne -r im Präsens.",
+    "Ort und Zeit klar."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M14-L03-E22",
+   "type": "speak_record",
+   "text": "Skal vi møtes foran kinoen klokka seks? Vi ses!",
+   "translation": "Sollen wir uns um sechs vor dem Kino treffen? Bis dann!"
+  }
+ ]
+}

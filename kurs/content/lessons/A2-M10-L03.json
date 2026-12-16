@@ -1,0 +1,599 @@
+{
+ "id": "A2-M10-L03",
+ "level": "A2",
+ "module": 10,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "God – bedre – best: unregelmäßige Steigerung",
+ "objectives": [
+  "Die wichtigsten unregelmäßigen Steigerungen kennen",
+  "Mengen vergleichen: mer, mest, færre, minst",
+  "Vorlieben mit heller und helst ausdrücken"
+ ],
+ "prerequisites": [
+  "A2-M10-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-komp-uregelmessig",
+   "title": "Unregelmäßige Formen",
+   "explanation": [
+    "Wie im Deutschen (gut – besser – am besten) sind die häufigsten Adjektive unregelmäßig:",
+    "god – bedre – best · dårlig – verre – verst · stor – større – størst · liten – mindre – minst · gammel – eldre – eldst · ung – yngre – yngst · lang – lengre – lengst · mange – flere – flest · mye – mer – mest · få – færre – færrest.",
+    "gjerne – heller – helst (gern – lieber – am liebsten): Jeg drikker helst te.",
+    "Achtung: flere (mehr, zählbar: flere bøker) – mer (mehr, unzählbar: mer melk)."
+   ],
+   "table": {
+    "head": [
+     "Grundform",
+     "Komparativ",
+     "Superlativ",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "god",
+      "bedre",
+      "best",
+      "gut"
+     ],
+     [
+      "dårlig",
+      "verre",
+      "verst",
+      "schlecht"
+     ],
+     [
+      "stor",
+      "større",
+      "størst",
+      "groß"
+     ],
+     [
+      "liten",
+      "mindre",
+      "minst",
+      "klein"
+     ],
+     [
+      "gammel",
+      "eldre",
+      "eldst",
+      "alt"
+     ],
+     [
+      "ung",
+      "yngre",
+      "yngst",
+      "jung"
+     ],
+     [
+      "lang",
+      "lengre",
+      "lengst",
+      "lang"
+     ],
+     [
+      "mange",
+      "flere",
+      "flest",
+      "viele"
+     ],
+     [
+      "mye",
+      "mer",
+      "mest",
+      "viel"
+     ],
+     [
+      "gjerne",
+      "heller",
+      "helst",
+      "gern"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det går bedre nå.",
+     "de": "Es geht jetzt besser."
+    },
+    {
+     "no": "Broren min er to år eldre enn meg.",
+     "de": "Mein Bruder ist zwei Jahre älter als ich."
+    },
+    {
+     "no": "Jeg vil heller gå enn å kjøre.",
+     "de": "Ich gehe lieber, als dass ich fahre."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "godere",
+     "right": "bedre",
+     "why": "god → bedre."
+    },
+    {
+     "wrong": "mer bøker",
+     "right": "flere bøker",
+     "why": "Zählbar: flere."
+    },
+    {
+     "wrong": "gammelere",
+     "right": "eldre",
+     "why": "gammel → eldre."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "god",
+   "translation": "gut",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "godt",
+    "plural": "gode",
+    "comparative": "bedre",
+    "superlative": "best"
+   },
+   "example": "Maten er god.",
+   "exampleTranslation": "Das Essen ist gut."
+  },
+  {
+   "word": "dårlig",
+   "translation": "schlecht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dårlig",
+    "plural": "dårlige",
+    "comparative": "verre",
+    "superlative": "verst"
+   },
+   "example": "Været er dårlig.",
+   "exampleTranslation": "Das Wetter ist schlecht."
+  },
+  {
+   "word": "gammel",
+   "translation": "alt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gammelt",
+    "plural": "gamle",
+    "comparative": "eldre",
+    "superlative": "eldst"
+   },
+   "example": "Huset er gammelt.",
+   "exampleTranslation": "Das Haus ist alt."
+  },
+  {
+   "word": "ung",
+   "translation": "jung",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ungt",
+    "plural": "unge",
+    "comparative": "yngre",
+    "superlative": "yngst"
+   },
+   "example": "Hun er ung.",
+   "exampleTranslation": "Sie ist jung."
+  },
+  {
+   "word": "lang",
+   "translation": "lang",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "langt",
+    "plural": "lange",
+    "comparative": "lengre",
+    "superlative": "lengst"
+   },
+   "example": "En lang dag.",
+   "exampleTranslation": "Ein langer Tag."
+  },
+  {
+   "word": "stor",
+   "translation": "groß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stort",
+    "plural": "store",
+    "comparative": "større",
+    "superlative": "størst"
+   },
+   "example": "Et stort hus.",
+   "exampleTranslation": "Ein großes Haus."
+  },
+  {
+   "word": "flere",
+   "translation": "mehr (zählbar)",
+   "partOfSpeech": "adjective",
+   "example": "Vi trenger flere stoler.",
+   "exampleTranslation": "Wir brauchen mehr Stühle."
+  },
+  {
+   "word": "færre",
+   "translation": "weniger (zählbar)",
+   "partOfSpeech": "adjective",
+   "example": "Det er færre turister om vinteren.",
+   "exampleTranslation": "Im Winter gibt es weniger Touristen."
+  },
+  {
+   "word": "mindre",
+   "translation": "kleiner; weniger",
+   "partOfSpeech": "adjective",
+   "example": "Jeg vil ha mindre sukker.",
+   "exampleTranslation": "Ich möchte weniger Zucker."
+  },
+  {
+   "word": "heller",
+   "translation": "lieber",
+   "partOfSpeech": "adverb",
+   "example": "Jeg tar heller te.",
+   "exampleTranslation": "Ich nehme lieber Tee."
+  },
+  {
+   "word": "helst",
+   "translation": "am liebsten",
+   "partOfSpeech": "adverb",
+   "example": "Hva vil du helst gjøre?",
+   "exampleTranslation": "Was möchtest du am liebsten tun?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det går bedre med norsken nå.",
+   "de": "Es geht jetzt besser mit dem Norwegisch."
+  },
+  {
+   "no": "I dag er været enda verre enn i går.",
+   "de": "Heute ist das Wetter noch schlechter als gestern."
+  },
+  {
+   "no": "Søsteren min er yngst i familien.",
+   "de": "Meine Schwester ist die Jüngste in der Familie."
+  },
+  {
+   "no": "Flere og flere lærer norsk.",
+   "de": "Immer mehr Leute lernen Norwegisch."
+  },
+  {
+   "no": "Jeg vil helst bo nær sjøen.",
+   "de": "Am liebsten möchte ich in der Nähe des Meeres wohnen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hos legen",
+   "situation": "Ein Patient kommt zur Kontrolle.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lege",
+    "B": "Pasient"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan går det med ryggen?",
+     "translation": "Wie geht es dem Rücken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det går bedre enn forrige uke, men om morgenen er det verst.",
+     "translation": "Es geht besser als letzte Woche, aber morgens ist es am schlimmsten."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du gjort øvelsene?",
+     "translation": "Hast du die Übungen gemacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men jeg vil helst ikke løpe.",
+     "translation": "Ja, aber ich möchte lieber nicht laufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Da kan du heller gå lange turer. Det er det beste for ryggen.",
+     "translation": "Dann kannst du lieber lange Spaziergänge machen. Das ist das Beste für den Rücken."
+    },
+    {
+     "speaker": "B",
+     "text": "Det gjør jeg gjerne.",
+     "translation": "Das mache ich gern."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M10-L03-E01",
+   "type": "adjective_agreement",
+   "question": "god",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "bedre"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E02",
+   "type": "adjective_agreement",
+   "question": "god",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "best"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E03",
+   "type": "adjective_agreement",
+   "question": "dårlig",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "verre"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E04",
+   "type": "adjective_agreement",
+   "question": "gammel",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "eldre"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E05",
+   "type": "adjective_agreement",
+   "question": "ung",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "yngst"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E06",
+   "type": "adjective_agreement",
+   "question": "liten",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "mindre"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E07",
+   "type": "adjective_agreement",
+   "question": "lang",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "lengre"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E08",
+   "type": "adjective_agreement",
+   "question": "mange",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "flere"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E09",
+   "type": "adjective_agreement",
+   "question": "gjerne",
+   "questionNote": "Komparativ",
+   "accepted": [
+    "heller"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E10",
+   "type": "choose_word",
+   "sentence": "Vi trenger ___ stoler.",
+   "sentenceTranslation": "Wir brauchen mehr Stühle.",
+   "options": [
+    "flere",
+    "mer",
+    "mest"
+   ],
+   "answer": "flere",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E11",
+   "type": "choose_word",
+   "sentence": "Kan jeg få ___ kaffe?",
+   "sentenceTranslation": "Kann ich mehr Kaffee bekommen?",
+   "options": [
+    "mer",
+    "flere",
+    "bedre"
+   ],
+   "answer": "mer",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E12",
+   "type": "choose_word",
+   "sentence": "Jeg tar ___ te enn kaffe.",
+   "sentenceTranslation": "Ich nehme lieber Tee als Kaffee.",
+   "options": [
+    "heller",
+    "helst",
+    "gjerne"
+   ],
+   "answer": "heller",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E13",
+   "type": "choose_word",
+   "sentence": "Broren min er to år ___ enn meg.",
+   "sentenceTranslation": "Mein Bruder ist zwei Jahre älter als ich.",
+   "options": [
+    "eldre",
+    "gammelere",
+    "eldst"
+   ],
+   "answer": "eldre",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E14",
+   "type": "choose_word",
+   "sentence": "Det er det ___ jeg vet!",
+   "sentenceTranslation": "Das ist das Beste, was ich kenne!",
+   "options": [
+    "beste",
+    "bedre",
+    "godeste"
+   ],
+   "answer": "beste",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E15",
+   "type": "fix_error",
+   "question": "Været er godere i dag.",
+   "accepted": [
+    "Været er bedre i dag."
+   ],
+   "errorKind": "form",
+   "explanation": "god → bedre.",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E16",
+   "type": "fix_error",
+   "question": "Det er mer turister om sommeren.",
+   "accepted": [
+    "Det er flere turister om sommeren."
+   ],
+   "errorKind": "word",
+   "explanation": "Zählbar: flere.",
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E17",
+   "type": "translate_to_no",
+   "question": "Es geht besser als letzte Woche.",
+   "accepted": [
+    "Det går bedre enn forrige uke."
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E18",
+   "type": "translate_to_no",
+   "question": "Meine Schwester ist die Jüngste.",
+   "accepted": [
+    "Søsteren min er yngst.",
+    "Søstera mi er yngst."
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E19",
+   "type": "translate_to_no",
+   "question": "Was möchtest du am liebsten tun?",
+   "accepted": [
+    "Hva vil du helst gjøre?"
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E20",
+   "type": "translate_to_no",
+   "question": "Immer mehr Leute lernen Norwegisch.",
+   "accepted": [
+    "Flere og flere lærer norsk.",
+    "Stadig flere lærer norsk."
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E21",
+   "type": "translate_to_de",
+   "question": "I dag er været enda verre enn i går.",
+   "accepted": [
+    "Heute ist das Wetter noch schlechter als gestern."
+   ],
+   "rule": "A2-komp-uregelmessig"
+  },
+  {
+   "id": "A2-M10-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wann sind die Rückenschmerzen am schlimmsten?",
+   "audio": "Det går bedre enn forrige uke, men om morgenen er det verst.",
+   "options": [
+    "Morgens",
+    "Abends",
+    "Nachts"
+   ],
+   "answer": "Morgens"
+  },
+  {
+   "id": "A2-M10-L03-E23",
+   "type": "listen_choice",
+   "prompt": "Was soll der Patient lieber machen?",
+   "audio": "Da kan du heller gå lange turer.",
+   "options": [
+    "Lange Spaziergänge",
+    "Laufen",
+    "Schwimmen"
+   ],
+   "answer": "Lange Spaziergänge"
+  },
+  {
+   "id": "A2-M10-L03-E24",
+   "type": "dictation",
+   "audio": "Det går bedre med norsken nå.",
+   "explanation": "Es geht jetzt besser mit dem Norwegisch."
+  },
+  {
+   "id": "A2-M10-L03-E25",
+   "type": "dictation",
+   "audio": "Jeg vil helst bo nær sjøen.",
+   "explanation": "Am liebsten möchte ich in der Nähe des Meeres wohnen."
+  },
+  {
+   "id": "A2-M10-L03-E26",
+   "type": "open_question",
+   "task": "Was magst du gern, lieber, am liebsten? Schreibe 4–5 Sätze mit gjerne, heller, helst, bedre, best.",
+   "useWords": [
+    "gjerne",
+    "heller",
+    "helst",
+    "bedre enn",
+    "best"
+   ],
+   "sample": "Jeg drikker gjerne kaffe, men om kvelden drikker jeg heller te. Helst drikker jeg kakao med krem. Jeg liker sommer bedre enn vinter. Den beste årstida er likevel høsten.",
+   "criteria": [
+    "gjerne – heller – helst.",
+    "god – bedre – best.",
+    "enn beim Vergleich."
+   ]
+  },
+  {
+   "id": "A2-M10-L03-E27",
+   "type": "speak_record",
+   "text": "Det går bedre enn forrige uke, men om morgenen er det verst.",
+   "translation": "Es geht besser als letzte Woche, aber morgens ist es am schlimmsten."
+  }
+ ]
+}

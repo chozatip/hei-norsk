@@ -1,0 +1,447 @@
+{
+ "id": "A2-M13-L03",
+ "level": "A2",
+ "module": 13,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hvem sin? Besitz erfragen und erklären",
+ "objectives": [
+  "Nach dem Besitzer fragen (Hvem sin …? Hvem eier …?)",
+  "Besitz mit eie, tilhøre und være … sin ausdrücken",
+  "Possessive im Alltag sicher anwenden"
+ ],
+ "prerequisites": [
+  "A2-M13-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-hvem-sin",
+   "title": "Hvem sin er det?",
+   "explanation": [
+    "Nach dem Besitzer fragt man: Hvem sin jakke er dette? (Wessen Jacke ist das?) – im Neutrum: Hvem sitt …? im Plural: Hvem sine …? Formeller: Hvem eier …? / Hvem tilhører …?",
+    "Antwort: Den er min. Det er Olas. Den er hans.",
+    "Umgangssprachlich hört man oft «Ola sin bil» statt «Olas bil». Das ist im Gespräch normal, in Texten schreibt man besser Olas bil oder bilen til Ola.",
+    "Possessiv allein (ohne Substantiv): Er dette din? – Nei, den er ikke min, den er hennes."
+   ],
+   "examples": [
+    {
+     "no": "Hvem sin sykkel står her?",
+     "de": "Wessen Fahrrad steht hier?"
+    },
+    {
+     "no": "Hvem sitt glass er dette? – Det er mitt.",
+     "de": "Wessen Glas ist das? – Das ist meins."
+    },
+    {
+     "no": "Bilen tilhører firmaet.",
+     "de": "Das Auto gehört der Firma."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvem sin glass?",
+     "right": "Hvem sitt glass?",
+     "why": "Neutrum: sitt."
+    },
+    {
+     "wrong": "Den er mine.",
+     "right": "Den er min.",
+     "why": "Eine Sache: min."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "eie",
+   "translation": "besitzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "eier",
+    "preteritum": "eide",
+    "perfektum": "har eid"
+   },
+   "example": "Hvem eier denne bilen?",
+   "exampleTranslation": "Wem gehört dieses Auto?"
+  },
+  {
+   "word": "tilhøre",
+   "translation": "gehören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tilhører",
+    "preteritum": "tilhørte",
+    "perfektum": "har tilhørt"
+   },
+   "example": "Bilen tilhører firmaet.",
+   "exampleTranslation": "Das Auto gehört der Firma."
+  },
+  {
+   "word": "dele",
+   "translation": "teilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "deler",
+    "preteritum": "delte",
+    "perfektum": "har delt"
+   },
+   "example": "Vi deler kjøleskapet.",
+   "exampleTranslation": "Wir teilen uns den Kühlschrank."
+  },
+  {
+   "word": "merke",
+   "translation": "beschriften, markieren; merken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "merker",
+    "preteritum": "merket",
+    "perfektum": "har merket"
+   },
+   "example": "Merk maten din med navn.",
+   "exampleTranslation": "Beschrifte dein Essen mit Namen."
+  },
+  {
+   "word": "glass",
+   "gender": "n",
+   "translation": "Glas",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "glasset",
+    "indefPl": "glass",
+    "defPl": "glassene"
+   },
+   "example": "Hvem sitt glass er dette?",
+   "exampleTranslation": "Wessen Glas ist das?"
+  },
+  {
+   "word": "kollektiv",
+   "gender": "n",
+   "translation": "Wohngemeinschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kollektivet",
+    "indefPl": "kollektiv",
+    "defPl": "kollektivene"
+   },
+   "example": "Jeg bor i et kollektiv med tre andre.",
+   "exampleTranslation": "Ich wohne in einer WG mit drei anderen."
+  },
+  {
+   "word": "hylle",
+   "gender": "f",
+   "translation": "Regal, Fach",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hylla",
+    "indefPl": "hyller",
+    "defPl": "hyllene"
+   },
+   "example": "Dette er hylla mi.",
+   "exampleTranslation": "Das ist mein Fach."
+  },
+  {
+   "word": "eier",
+   "gender": "m",
+   "translation": "Besitzer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eieren",
+    "indefPl": "eiere",
+    "defPl": "eierne"
+   },
+   "example": "Eieren av hunden kom.",
+   "exampleTranslation": "Der Besitzer des Hundes kam."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvem sin jakke henger her?",
+   "de": "Wessen Jacke hängt hier?"
+  },
+  {
+   "no": "Er denne paraplyen din? – Nei, den er Annas.",
+   "de": "Ist dieser Schirm deiner? – Nein, er gehört Anna."
+  },
+  {
+   "no": "I kollektivet har alle sin egen hylle i kjøleskapet.",
+   "de": "In der WG hat jeder sein eigenes Fach im Kühlschrank."
+  },
+  {
+   "no": "Huset tilhører kommunen.",
+   "de": "Das Haus gehört der Gemeinde."
+  },
+  {
+   "no": "Hvem sine sko er dette?",
+   "de": "Wessen Schuhe sind das?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I kollektivet",
+   "situation": "WG-Besprechung in der Küche.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mia",
+    "B": "Jonas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvem sin ost er dette? Den har ligget her i tre uker.",
+     "translation": "Wessen Käse ist das? Er liegt hier seit drei Wochen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ikke min. Kanskje den er Sondres?",
+     "translation": "Nicht meiner. Vielleicht ist er Sondres?"
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvem sine kopper står i vasken?",
+     "translation": "Und wessen Tassen stehen in der Spüle?"
+    },
+    {
+     "speaker": "B",
+     "text": "De blå er mine, beklager. Jeg vasker dem nå.",
+     "translation": "Die blauen sind meine, Entschuldigung. Ich spüle sie jetzt."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk. Fra nå av merker alle maten sin med navn.",
+     "translation": "Danke. Ab jetzt beschriftet jeder sein Essen mit Namen."
+    },
+    {
+     "speaker": "B",
+     "text": "God idé. Og hver person har sin egen hylle.",
+     "translation": "Gute Idee. Und jede Person hat ihr eigenes Fach."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M13-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hvem ___ jakke er dette?",
+   "sentenceTranslation": "Wessen Jacke ist das?",
+   "options": [
+    "sin",
+    "sitt",
+    "sine"
+   ],
+   "answer": "sin",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hvem ___ glass er dette?",
+   "sentenceTranslation": "Wessen Glas ist das?",
+   "options": [
+    "sitt",
+    "sin",
+    "sine"
+   ],
+   "answer": "sitt",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hvem ___ sko er dette?",
+   "sentenceTranslation": "Wessen Schuhe sind das?",
+   "options": [
+    "sine",
+    "sin",
+    "sitt"
+   ],
+   "answer": "sine",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E04",
+   "type": "choose_word",
+   "sentence": "Er denne paraplyen din? – Ja, den er ___.",
+   "sentenceTranslation": "Ist das dein Schirm? – Ja, er ist meiner.",
+   "options": [
+    "min",
+    "mitt",
+    "mine"
+   ],
+   "answer": "min",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E05",
+   "type": "choose_word",
+   "sentence": "Er dette glasset ditt? – Nei, det er ikke ___.",
+   "sentenceTranslation": "Ist das dein Glas? – Nein, es ist nicht meins.",
+   "options": [
+    "mitt",
+    "min",
+    "mine"
+   ],
+   "answer": "mitt",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E06",
+   "type": "choose_word",
+   "sentence": "Alle merker maten ___ med navn.",
+   "sentenceTranslation": "Alle beschriften ihr Essen mit Namen.",
+   "options": [
+    "sin",
+    "deres",
+    "hans"
+   ],
+   "answer": "sin",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E07",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Denne sykkelen er Olas.",
+   "questionNote": "Frage nach dem Besitzer",
+   "accepted": [
+    "Hvem sin sykkel er dette?"
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E08",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Glasset er mitt.",
+   "questionNote": "Frage nach dem Besitzer",
+   "accepted": [
+    "Hvem sitt glass er dette?"
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E09",
+   "type": "fix_error",
+   "question": "Hvem sine glass er dette? (ein Glas)",
+   "accepted": [
+    "Hvem sitt glass er dette?"
+   ],
+   "errorKind": "form",
+   "explanation": "Ein Glas (Neutrum): sitt.",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E10",
+   "type": "fix_error",
+   "question": "Den kopper er mine.",
+   "accepted": [
+    "De koppene er mine."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural: de koppene.",
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E11",
+   "type": "translate_to_no",
+   "question": "Wessen Fahrrad steht hier?",
+   "accepted": [
+    "Hvem sin sykkel står her?"
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E12",
+   "type": "translate_to_no",
+   "question": "Das Auto gehört der Firma.",
+   "accepted": [
+    "Bilen tilhører firmaet.",
+    "Firmaet eier bilen."
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ist das deine Jacke? – Nein, sie gehört Anna.",
+   "accepted": [
+    "Er dette jakka di? – Nei, den er Annas.",
+    "Er dette jakken din? – Nei, den er Annas."
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E14",
+   "type": "translate_to_de",
+   "question": "I kollektivet har alle sin egen hylle i kjøleskapet.",
+   "accepted": [
+    "In der WG hat jeder sein eigenes Fach im Kühlschrank."
+   ],
+   "rule": "A2-hvem-sin"
+  },
+  {
+   "id": "A2-M13-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wie lange liegt der Käse schon da?",
+   "audio": "Den har ligget her i tre uker.",
+   "options": [
+    "Drei Wochen",
+    "Drei Tage",
+    "Zwei Wochen"
+   ],
+   "answer": "Drei Wochen"
+  },
+  {
+   "id": "A2-M13-L03-E16",
+   "type": "listen_choice",
+   "prompt": "Welche Tassen gehören Jonas?",
+   "audio": "De blå er mine, beklager.",
+   "options": [
+    "Die blauen",
+    "Die roten",
+    "Keine"
+   ],
+   "answer": "Die blauen"
+  },
+  {
+   "id": "A2-M13-L03-E17",
+   "type": "dictation",
+   "audio": "Hvem sin jakke henger her?",
+   "explanation": "Wessen Jacke hängt hier?"
+  },
+  {
+   "id": "A2-M13-L03-E18",
+   "type": "dictation",
+   "audio": "Huset tilhører kommunen.",
+   "explanation": "Das Haus gehört der Gemeinde."
+  },
+  {
+   "id": "A2-M13-L03-E19",
+   "type": "dialogue_build",
+   "task": "Ihr räumt nach einer Party auf. Schreibe einen Dialog (6 Zeilen): Wem gehören die vergessenen Sachen?",
+   "useWords": [
+    "Hvem sin …?",
+    "Hvem sitt …?",
+    "Hvem sine …?",
+    "min",
+    "hans",
+    "hennes"
+   ],
+   "sample": "A: Hvem sin jakke er dette?\nB: Den er Tobias sin, tror jeg.\nA: Og hvem sitt skjerf ligger på sofaen?\nB: Det er mitt! Takk.\nA: Hvem sine nøkler er dette?\nB: De er hennes. Jeg ringer henne.",
+   "criteria": [
+    "sin/sitt/sine passend zum Substantiv.",
+    "Possessiv allein richtig."
+   ]
+  },
+  {
+   "id": "A2-M13-L03-E20",
+   "type": "speak_record",
+   "text": "Hvem sin ost er dette? Den har ligget her i tre uker.",
+   "translation": "Wessen Käse ist das? Er liegt hier seit drei Wochen."
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "id": "A2-M10-L02",
+ "level": "A2",
+ "module": 10,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Superlativ: billigst, den største",
+ "objectives": [
+  "Den Superlativ mit -est und -st bilden",
+  "Den Superlativ prädikativ und attributiv benutzen",
+  "mest bei langen Adjektiven einsetzen"
+ ],
+ "prerequisites": [
+  "A2-M10-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-superlativ",
+   "title": "Superlativ",
+   "explanation": [
+    "Regelmäßig: -est: billig → billigst? Nein: Adjektive auf -ig und -som bekommen nur -st (billigst, vanskeligst, morsomst). Alle anderen: -est (varmest, kaldest, raskest).",
+    "Nach dem Verb (prädikativ): Denne bilen er billigst. Hvem er eldst?",
+    "Vor einem Substantiv (attributiv): den/det/de + Superlativ + -e + bestimmtes Substantiv: den billigste bilen, det varmeste rommet, de raskeste løperne. (Doppelte Bestimmtheit!)",
+    "Lange Adjektive: mest: mest interessant → den mest interessante boka."
+   ],
+   "table": {
+    "head": [
+     "Grundform",
+     "Superlativ",
+     "attributiv"
+    ],
+    "rows": [
+     [
+      "varm",
+      "varmest",
+      "den varmeste dagen"
+     ],
+     [
+      "billig",
+      "billigst",
+      "det billigste hotellet"
+     ],
+     [
+      "morsom",
+      "morsomst",
+      "den morsomste filmen"
+     ],
+     [
+      "interessant",
+      "mest interessant",
+      "den mest interessante boka"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Juli er den varmeste måneden.",
+     "de": "Juli ist der wärmste Monat."
+    },
+    {
+     "no": "Hvilken telefon er billigst?",
+     "de": "Welches Handy ist am billigsten?"
+    },
+    {
+     "no": "Det er det mest spennende jeg har gjort.",
+     "de": "Das ist das Spannendste, was ich je gemacht habe."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "den billigst bilen",
+     "right": "den billigste bilen",
+     "why": "Attributiv: -e."
+    },
+    {
+     "wrong": "den billigste bil",
+     "right": "den billigste bilen",
+     "why": "Substantiv bestimmt."
+    },
+    {
+     "wrong": "billigest",
+     "right": "billigst",
+     "why": "-ig → nur -st."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "morsom",
+   "translation": "lustig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "morsomt",
+    "plural": "morsomme",
+    "comparative": "morsommere",
+    "superlative": "morsomst"
+   },
+   "example": "En morsom film.",
+   "exampleTranslation": "Ein lustiger Film."
+  },
+  {
+   "word": "kjedelig",
+   "translation": "langweilig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjedelig",
+    "plural": "kjedelige",
+    "comparative": "kjedeligere",
+    "superlative": "kjedeligst"
+   },
+   "example": "Møtet var kjedelig.",
+   "exampleTranslation": "Die Besprechung war langweilig."
+  },
+  {
+   "word": "høy",
+   "translation": "hoch, groß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "høyt",
+    "plural": "høye",
+    "comparative": "høyere",
+    "superlative": "høyest"
+   },
+   "example": "Fjellet er høyt.",
+   "exampleTranslation": "Der Berg ist hoch."
+  },
+  {
+   "word": "lav",
+   "translation": "niedrig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lavt",
+    "plural": "lave",
+    "comparative": "lavere",
+    "superlative": "lavest"
+   },
+   "example": "Prisene er lave.",
+   "exampleTranslation": "Die Preise sind niedrig."
+  },
+  {
+   "word": "populær",
+   "translation": "beliebt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "populært",
+    "plural": "populære",
+    "comparative": "mer populær",
+    "superlative": "mest populær"
+   },
+   "example": "En populær restaurant.",
+   "exampleTranslation": "Ein beliebtes Restaurant."
+  },
+  {
+   "word": "kjent",
+   "translation": "bekannt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjent",
+    "plural": "kjente",
+    "comparative": "mer kjent",
+    "superlative": "mest kjent"
+   },
+   "example": "Han er kjent i Norge.",
+   "exampleTranslation": "Er ist in Norwegen bekannt."
+  },
+  {
+   "word": "innsjø",
+   "gender": "m",
+   "translation": "See",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innsjøen",
+    "indefPl": "innsjøer",
+    "defPl": "innsjøene"
+   },
+   "example": "Mjøsa er Norges største innsjø.",
+   "exampleTranslation": "Der Mjøsa ist Norwegens größter See."
+  },
+  {
+   "word": "fjell",
+   "gender": "n",
+   "translation": "Berg",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjellet",
+    "indefPl": "fjell",
+    "defPl": "fjellene"
+   },
+   "example": "Galdhøpiggen er det høyeste fjellet.",
+   "exampleTranslation": "Der Galdhøpiggen ist der höchste Berg."
+  },
+  {
+   "word": "by",
+   "gender": "m",
+   "translation": "Stadt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "byen",
+    "indefPl": "byer",
+    "defPl": "byene"
+   },
+   "example": "Oslo er den største byen.",
+   "exampleTranslation": "Oslo ist die größte Stadt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Galdhøpiggen er det høyeste fjellet i Norge.",
+   "de": "Der Galdhøpiggen ist der höchste Berg Norwegens."
+  },
+  {
+   "no": "Mjøsa er Norges største innsjø.",
+   "de": "Der Mjøsa ist Norwegens größter See."
+  },
+  {
+   "no": "Det billigste hotellet ligger ved stasjonen.",
+   "de": "Das billigste Hotel liegt am Bahnhof."
+  },
+  {
+   "no": "Hvem i familien er eldst?",
+   "de": "Wer in der Familie ist am ältesten?"
+  },
+  {
+   "no": "Det var den morsomste filmen jeg har sett.",
+   "de": "Das war der lustigste Film, den ich gesehen habe."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M10-L02-E01",
+   "type": "reading",
+   "title": "Norge på topp",
+   "text": [
+    {
+     "no": "Norges største by er Oslo, med omtrent 700 000 innbyggere.",
+     "de": "Norwegens größte Stadt ist Oslo, mit etwa 700 000 Einwohnern."
+    },
+    {
+     "no": "Det høyeste fjellet er Galdhøpiggen, som er 2469 meter høyt.",
+     "de": "Der höchste Berg ist der Galdhøpiggen, der 2469 Meter hoch ist."
+    },
+    {
+     "no": "Den lengste fjorden er Sognefjorden.",
+     "de": "Der längste Fjord ist der Sognefjord."
+    },
+    {
+     "no": "Bergen er kanskje den våteste byen i Europa.",
+     "de": "Bergen ist vielleicht die nasseste Stadt Europas."
+    },
+    {
+     "no": "Den mest populære turistattraksjonen er Preikestolen.",
+     "de": "Die beliebteste Touristenattraktion ist der Preikestolen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie hoch ist der Galdhøpiggen?",
+     "options": [
+      "2469 Meter",
+      "700 Meter",
+      "1469 Meter"
+     ],
+     "answer": "2469 Meter"
+    },
+    {
+     "q": "Welcher Fjord ist der längste?",
+     "options": [
+      "Der Sognefjord",
+      "Der Oslofjord",
+      "Der Geirangerfjord"
+     ],
+     "answer": "Der Sognefjord"
+    },
+    {
+     "q": "Was ist die beliebteste Attraktion?",
+     "options": [
+      "Der Preikestolen",
+      "Die Bergenbahn",
+      "Oslo"
+     ],
+     "answer": "Der Preikestolen"
+    }
+   ]
+  },
+  {
+   "id": "A2-M10-L02-E02",
+   "type": "adjective_agreement",
+   "question": "varm",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "varmest"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E03",
+   "type": "adjective_agreement",
+   "question": "billig",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "billigst"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E04",
+   "type": "adjective_agreement",
+   "question": "høy",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "høyest"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E05",
+   "type": "adjective_agreement",
+   "question": "kald",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "kaldest"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E06",
+   "type": "adjective_agreement",
+   "question": "morsom",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "morsomst"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E07",
+   "type": "adjective_agreement",
+   "question": "vanskelig",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "vanskeligst"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E08",
+   "type": "adjective_agreement",
+   "question": "populær",
+   "questionNote": "Superlativ",
+   "accepted": [
+    "mest populær"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E09",
+   "type": "adjective_agreement",
+   "question": "den (billig) bilen",
+   "questionNote": "Superlativ attributiv",
+   "accepted": [
+    "den billigste bilen",
+    "billigste"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E10",
+   "type": "adjective_agreement",
+   "question": "det (høy) fjellet",
+   "questionNote": "Superlativ attributiv",
+   "accepted": [
+    "det høyeste fjellet",
+    "høyeste"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E11",
+   "type": "choose_word",
+   "sentence": "Juli er den ___ måneden.",
+   "sentenceTranslation": "Juli ist der wärmste Monat.",
+   "options": [
+    "varmeste",
+    "varmest",
+    "varmere"
+   ],
+   "answer": "varmeste",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E12",
+   "type": "choose_word",
+   "sentence": "Hvilket hotell er ___?",
+   "sentenceTranslation": "Welches Hotel ist am billigsten?",
+   "options": [
+    "billigst",
+    "billigste",
+    "billigest"
+   ],
+   "answer": "billigst",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E13",
+   "type": "choose_word",
+   "sentence": "Det var den ___ boka jeg har lest.",
+   "sentenceTranslation": "Das war das interessanteste Buch, das ich gelesen habe.",
+   "options": [
+    "mest interessante",
+    "interessanteste",
+    "mest interessant"
+   ],
+   "answer": "mest interessante",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E14",
+   "type": "fix_error",
+   "question": "Det er den største by i Norge.",
+   "accepted": [
+    "Det er den største byen i Norge."
+   ],
+   "errorKind": "form",
+   "explanation": "Doppelte Bestimmtheit: den største byen.",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E15",
+   "type": "fix_error",
+   "question": "Hun er den eldst i klassen.",
+   "accepted": [
+    "Hun er eldst i klassen."
+   ],
+   "errorKind": "form",
+   "explanation": "Prädikativ ohne Artikel: er eldst.",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E16",
+   "type": "translate_to_no",
+   "question": "Der Galdhøpiggen ist der höchste Berg Norwegens.",
+   "accepted": [
+    "Galdhøpiggen er det høyeste fjellet i Norge.",
+    "Galdhøpiggen er Norges høyeste fjell."
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E17",
+   "type": "translate_to_no",
+   "question": "Das billigste Hotel liegt am Bahnhof.",
+   "accepted": [
+    "Det billigste hotellet ligger ved stasjonen."
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E18",
+   "type": "translate_to_no",
+   "question": "Das war der lustigste Film, den ich gesehen habe.",
+   "accepted": [
+    "Det var den morsomste filmen jeg har sett.",
+    "Det var den morsomste filmen som jeg har sett."
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E19",
+   "type": "translate_to_de",
+   "question": "Hvem i familien er eldst?",
+   "accepted": [
+    "Wer in der Familie ist am ältesten?"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M10-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Welche Stadt ist vielleicht die nasseste in Europa?",
+   "audio": "Bergen er kanskje den våteste byen i Europa.",
+   "options": [
+    "Bergen",
+    "Oslo",
+    "Tromsø"
+   ],
+   "answer": "Bergen"
+  },
+  {
+   "id": "A2-M10-L02-E21",
+   "type": "dictation",
+   "audio": "Det billigste hotellet ligger ved stasjonen.",
+   "explanation": "Das billigste Hotel liegt am Bahnhof."
+  },
+  {
+   "id": "A2-M10-L02-E22",
+   "type": "dictation",
+   "audio": "Juli er den varmeste måneden.",
+   "explanation": "Juli ist der wärmste Monat."
+  },
+  {
+   "id": "A2-M10-L02-E23",
+   "type": "open_question",
+   "task": "Schreibe 5 Sätze über dein Land: die größte Stadt, der höchste Berg, das beliebteste Essen, der kälteste Monat, der schönste Ort.",
+   "useWords": [
+    "den største",
+    "det høyeste",
+    "den mest populære",
+    "den kaldeste",
+    "det vakreste"
+   ],
+   "sample": "Den største byen i Østerrike er Wien. Det høyeste fjellet er Großglockner. Den mest populære maten er wienerschnitzel. Den kaldeste måneden er januar. Det vakreste stedet er Hallstatt, synes jeg.",
+   "criteria": [
+    "den/det + Superlativ-e + bestimmtes Substantiv.",
+    "mest bei langen Adjektiven."
+   ]
+  },
+  {
+   "id": "A2-M10-L02-E24",
+   "type": "speak_record",
+   "text": "Galdhøpiggen er det høyeste fjellet i Norge.",
+   "translation": "Der Galdhøpiggen ist der höchste Berg Norwegens."
+  }
+ ]
+}

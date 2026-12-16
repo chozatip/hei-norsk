@@ -1,0 +1,444 @@
+{
+ "id": "A2-M14-L02",
+ "level": "A2",
+ "module": 14,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Seg selv und hverandre",
+ "objectives": [
+  "seg selv zur Betonung benutzen",
+  "hverandre für «einander» einsetzen",
+  "selv als «selbst» richtig platzieren"
+ ],
+ "prerequisites": [
+  "A2-M14-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-selv-hverandre",
+   "title": "selv und hverandre",
+   "explanation": [
+    "meg selv, deg selv, seg selv … betont: die Person selbst und niemand anders: Han snakker med seg selv. Pass på deg selv!",
+    "hverandre = einander, sich gegenseitig: Vi hjelper hverandre. De elsker hverandre. (Nicht «seg» – «De ser seg» bedeutet: jeder sieht sich selbst.)",
+    "«selv» nach Substantiv/Pronomen = selbst (ohne Hilfe): Jeg har laget det selv. Hun reparerte sykkelen selv.",
+    "«selv» vorne = sogar: Selv barna forsto det. (Sogar die Kinder haben es verstanden.)"
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "Han ser på seg selv.",
+      "Er schaut sich (selbst) an."
+     ],
+     [
+      "De ser på hverandre.",
+      "Sie schauen einander an."
+     ],
+     [
+      "Jeg gjorde det selv.",
+      "Ich habe es selbst gemacht."
+     ],
+     [
+      "Selv sjefen kom.",
+      "Sogar der Chef kam."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har kjent hverandre i ti år.",
+     "de": "Wir kennen uns seit zehn Jahren."
+    },
+    {
+     "no": "Ta vare på deg selv!",
+     "de": "Pass auf dich auf!"
+    },
+    {
+     "no": "Hun bakte kaka selv.",
+     "de": "Sie hat den Kuchen selbst gebacken."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi hjelper oss.",
+     "right": "Vi hjelper hverandre.",
+     "why": "Gegenseitig → hverandre."
+    },
+    {
+     "wrong": "Jeg har selv laget det. (= ohne Hilfe)",
+     "right": "Jeg har laget det selv.",
+     "why": "selv ans Ende."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "selv",
+   "translation": "selbst; sogar",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg har malt rommet selv.",
+   "exampleTranslation": "Ich habe das Zimmer selbst gestrichen."
+  },
+  {
+   "word": "hverandre",
+   "translation": "einander, sich gegenseitig",
+   "partOfSpeech": "pronoun",
+   "example": "De ringer hverandre hver dag.",
+   "exampleTranslation": "Sie rufen einander jeden Tag an."
+  },
+  {
+   "word": "ta vare på",
+   "translation": "auf etwas aufpassen, pflegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar vare på",
+    "preteritum": "tok vare på",
+    "perfektum": "har tatt vare på"
+   },
+   "example": "Ta vare på deg selv!",
+   "exampleTranslation": "Pass auf dich auf!"
+  },
+  {
+   "word": "male",
+   "translation": "malen, streichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "maler",
+    "preteritum": "malte",
+    "perfektum": "har malt"
+   },
+   "example": "Vi malte huset selv.",
+   "exampleTranslation": "Wir haben das Haus selbst gestrichen."
+  },
+  {
+   "word": "stole på",
+   "translation": "vertrauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stoler på",
+    "preteritum": "stolte på",
+    "perfektum": "har stolt på"
+   },
+   "example": "Vi stoler på hverandre.",
+   "exampleTranslation": "Wir vertrauen einander."
+  },
+  {
+   "word": "krangle",
+   "translation": "streiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krangler",
+    "preteritum": "kranglet",
+    "perfektum": "har kranglet"
+   },
+   "example": "Søsknene krangler hele tida.",
+   "exampleTranslation": "Die Geschwister streiten sich ständig."
+  },
+  {
+   "word": "klemme",
+   "translation": "umarmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klemmer",
+    "preteritum": "klemte",
+    "perfektum": "har klemt"
+   },
+   "example": "De klemte hverandre lenge.",
+   "exampleTranslation": "Sie umarmten sich lange."
+  },
+  {
+   "word": "søsken",
+   "gender": "n",
+   "translation": "Geschwister",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søskenet",
+    "indefPl": "søsken",
+    "defPl": "søsknene"
+   },
+   "example": "Har du søsken?",
+   "exampleTranslation": "Hast du Geschwister?"
+  },
+  {
+   "word": "selvtillit",
+   "gender": "m",
+   "translation": "Selbstvertrauen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "selvtilliten",
+    "indefPl": "selvtillit",
+    "defPl": "selvtilliten"
+   },
+   "example": "Hun har god selvtillit.",
+   "exampleTranslation": "Sie hat ein gutes Selbstvertrauen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Søsknene krangler, men de er glade i hverandre.",
+   "de": "Die Geschwister streiten, aber sie haben sich gern."
+  },
+  {
+   "no": "Jeg har pusset opp badet selv.",
+   "de": "Ich habe das Bad selbst renoviert."
+  },
+  {
+   "no": "Selv bestemor bruker smarttelefon nå.",
+   "de": "Sogar Oma benutzt jetzt ein Smartphone."
+  },
+  {
+   "no": "Han liker å snakke om seg selv.",
+   "de": "Er redet gern über sich selbst."
+  },
+  {
+   "no": "Vi så hverandre for første gang i 2010.",
+   "de": "Wir haben uns 2010 zum ersten Mal gesehen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Gammel kjærlighet",
+   "situation": "Eine Enkelin fragt ihre Großeltern.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Barnebarn",
+    "B": "Bestemor"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor traff dere hverandre, bestemor?",
+     "translation": "Wo habt ihr euch kennengelernt, Oma?"
+    },
+    {
+     "speaker": "B",
+     "text": "På en dans i 1965. Vi så på hverandre, og da var det gjort.",
+     "translation": "Auf einem Tanz 1965. Wir schauten einander an, und dann war es passiert."
+    },
+    {
+     "speaker": "A",
+     "text": "Har dere aldri kranglet?",
+     "translation": "Habt ihr euch nie gestritten?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jo da, men vi har alltid stolt på hverandre.",
+     "translation": "Doch, aber wir haben einander immer vertraut."
+    },
+    {
+     "speaker": "A",
+     "text": "Og bestefar bygde huset selv?",
+     "translation": "Und Opa hat das Haus selbst gebaut?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, med egne hender. Selv taket la han selv.",
+     "translation": "Ja, mit eigenen Händen. Sogar das Dach hat er selbst gedeckt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M14-L02-E01",
+   "type": "choose_word",
+   "sentence": "Vi hjelper ___.",
+   "sentenceTranslation": "Wir helfen einander.",
+   "options": [
+    "hverandre",
+    "oss selv",
+    "seg"
+   ],
+   "answer": "hverandre",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E02",
+   "type": "choose_word",
+   "sentence": "Ta vare på deg ___!",
+   "sentenceTranslation": "Pass auf dich auf!",
+   "options": [
+    "selv",
+    "hverandre",
+    "sin"
+   ],
+   "answer": "selv",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun bakte kaka ___.",
+   "sentenceTranslation": "Sie hat den Kuchen selbst gebacken.",
+   "options": [
+    "selv",
+    "seg",
+    "hverandre"
+   ],
+   "answer": "selv",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ barna forsto det.",
+   "sentenceTranslation": "Sogar die Kinder haben es verstanden.",
+   "options": [
+    "Selv",
+    "Hverandre",
+    "Seg"
+   ],
+   "answer": "Selv",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Sie lieben sich (gegenseitig).",
+   "questionLang": "de",
+   "options": [
+    "De elsker hverandre.",
+    "De elsker seg.",
+    "De elsker seg selv."
+   ],
+   "answer": "De elsker hverandre.",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E06",
+   "type": "fix_error",
+   "question": "Vi har kjent oss i ti år.",
+   "accepted": [
+    "Vi har kjent hverandre i ti år."
+   ],
+   "errorKind": "word",
+   "explanation": "Gegenseitig → hverandre.",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E07",
+   "type": "fix_error",
+   "question": "Jeg har selv malt rommet (= ohne Hilfe).",
+   "accepted": [
+    "Jeg har malt rommet selv."
+   ],
+   "errorKind": "order",
+   "explanation": "«selbst» (ohne Hilfe) ans Ende.",
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E08",
+   "type": "translate_to_no",
+   "question": "Wir kennen uns seit zehn Jahren.",
+   "accepted": [
+    "Vi har kjent hverandre i ti år."
+   ],
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe das Bad selbst renoviert.",
+   "accepted": [
+    "Jeg har pusset opp badet selv."
+   ],
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E10",
+   "type": "translate_to_no",
+   "question": "Er redet gern über sich selbst.",
+   "accepted": [
+    "Han liker å snakke om seg selv."
+   ],
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E11",
+   "type": "translate_to_no",
+   "question": "Sogar Oma benutzt ein Smartphone.",
+   "accepted": [
+    "Selv bestemor bruker smarttelefon."
+   ],
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E12",
+   "type": "translate_to_de",
+   "question": "Søsknene krangler, men de er glade i hverandre.",
+   "accepted": [
+    "Die Geschwister streiten, aber sie haben sich gern.",
+    "Die Geschwister streiten sich, aber sie mögen einander."
+   ],
+   "rule": "A2-selv-hverandre"
+  },
+  {
+   "id": "A2-M14-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Wann haben sich die Großeltern kennengelernt?",
+   "audio": "På en dans i 1965.",
+   "options": [
+    "1965",
+    "1956",
+    "1975"
+   ],
+   "answer": "1965"
+  },
+  {
+   "id": "A2-M14-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wer hat das Haus gebaut?",
+   "audio": "Ja, med egne hender. Selv taket la han selv.",
+   "options": [
+    "Opa selbst",
+    "Eine Firma",
+    "Oma"
+   ],
+   "answer": "Opa selbst"
+  },
+  {
+   "id": "A2-M14-L02-E15",
+   "type": "dictation",
+   "audio": "Vi så hverandre for første gang i 2010.",
+   "explanation": "Wir haben uns 2010 zum ersten Mal gesehen."
+  },
+  {
+   "id": "A2-M14-L02-E16",
+   "type": "dictation",
+   "audio": "Ta vare på deg selv!",
+   "explanation": "Pass auf dich auf!"
+  },
+  {
+   "id": "A2-M14-L02-E17",
+   "type": "open_question",
+   "task": "Beschreibe eine Freundschaft oder Beziehung in 5 Sätzen mit hverandre, selv und seg selv.",
+   "useWords": [
+    "hverandre",
+    "selv",
+    "seg selv",
+    "stole på",
+    "hjelpe"
+   ],
+   "sample": "Mari og jeg har kjent hverandre siden skolen. Vi ringer hverandre hver uke. Vi stoler på hverandre. Hun er flink til å ta vare på seg selv. Til bursdagen min laget hun en kake selv.",
+   "criteria": [
+    "hverandre für Gegenseitigkeit.",
+    "selv am Ende für «ohne Hilfe»."
+   ]
+  },
+  {
+   "id": "A2-M14-L02-E18",
+   "type": "speak_record",
+   "text": "Vi så på hverandre, og da var det gjort.",
+   "translation": "Wir schauten einander an, und dann war es passiert."
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "id": "A2-M14-L01",
+ "level": "A2",
+ "module": 14,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Reflexive Verben: glede seg, skynde seg",
+ "objectives": [
+  "Reflexive Verben in allen Personen konjugieren",
+  "Häufige reflexive Verben mit Präposition benutzen",
+  "Unterschiede zum Deutschen kennen"
+ ],
+ "prerequisites": [
+  "A2-M13-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-refleksiv",
+   "title": "Reflexivpronomen und typische Verben",
+   "explanation": [
+    "Reflexivpronomen: jeg – meg, du – deg, han/hun/den/det – seg, vi – oss, dere – dere, de – seg.",
+    "Viele norwegische Verben sind reflexiv wie im Deutschen (vaske seg – sich waschen), manche aber nicht: Im Deutschen «sich freuen auf» = glede seg til; «sich beeilen» = skynde seg; aber «sich erinnern» = huske (nicht reflexiv!), «sich treffen» = møtes.",
+    "Wichtige reflexive Verben: glede seg til (sich freuen auf), skynde seg (sich beeilen), kle på seg (sich anziehen), legge seg (ins Bett gehen), sette seg (sich setzen), føle seg (sich fühlen), bestemme seg (sich entscheiden), gifte seg (heiraten), forelske seg i (sich verlieben in), interessere seg for (sich interessieren für).",
+    "Stellung: wie ein Pronomen-Objekt, direkt nach dem Verb bzw. Subjekt: Jeg gleder meg. I dag gleder jeg meg. Im Nebensatz: … fordi jeg ikke føler meg bra."
+   ],
+   "table": {
+    "head": [
+     "Person",
+     "glede seg til"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "gleder meg"
+     ],
+     [
+      "du",
+      "gleder deg"
+     ],
+     [
+      "han / hun",
+      "gleder seg"
+     ],
+     [
+      "vi",
+      "gleder oss"
+     ],
+     [
+      "dere",
+      "gleder dere"
+     ],
+     [
+      "de",
+      "gleder seg"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg gleder meg til ferien.",
+     "de": "Ich freue mich auf den Urlaub."
+    },
+    {
+     "no": "Skynd deg, bussen går nå!",
+     "de": "Beeil dich, der Bus fährt jetzt!"
+    },
+    {
+     "no": "Hun interesserer seg for kunst.",
+     "de": "Sie interessiert sich für Kunst."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg gleder seg.",
+     "right": "Jeg gleder meg.",
+     "why": "1. Person: meg."
+    },
+    {
+     "wrong": "Vi gleder seg.",
+     "right": "Vi gleder oss.",
+     "why": "vi → oss."
+    },
+    {
+     "wrong": "Jeg husker meg.",
+     "right": "Jeg husker.",
+     "why": "«huske» ist nicht reflexiv."
+    },
+    {
+     "wrong": "Jeg gleder meg på ferien.",
+     "right": "Jeg gleder meg til ferien.",
+     "why": "glede seg TIL."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "glede seg til",
+   "translation": "sich freuen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gleder seg til",
+    "preteritum": "gledet seg til",
+    "perfektum": "har gledet seg til"
+   },
+   "example": "Barna gleder seg til jul.",
+   "exampleTranslation": "Die Kinder freuen sich auf Weihnachten."
+  },
+  {
+   "word": "skynde seg",
+   "translation": "sich beeilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skynder seg",
+    "preteritum": "skyndte seg",
+    "perfektum": "har skyndt seg"
+   },
+   "example": "Vi må skynde oss!",
+   "exampleTranslation": "Wir müssen uns beeilen!"
+  },
+  {
+   "word": "kle på seg",
+   "translation": "sich anziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kler på seg",
+    "preteritum": "kledde på seg",
+    "perfektum": "har kledd på seg"
+   },
+   "example": "Kle på deg, det er kaldt!",
+   "exampleTranslation": "Zieh dich an, es ist kalt!"
+  },
+  {
+   "word": "sette seg",
+   "translation": "sich setzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "setter seg",
+    "preteritum": "satte seg",
+    "perfektum": "har satt seg"
+   },
+   "example": "Sett deg, er du snill.",
+   "exampleTranslation": "Setz dich bitte."
+  },
+  {
+   "word": "bestemme seg",
+   "translation": "sich entscheiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestemmer seg",
+    "preteritum": "bestemte seg",
+    "perfektum": "har bestemt seg"
+   },
+   "example": "Har du bestemt deg?",
+   "exampleTranslation": "Hast du dich entschieden?"
+  },
+  {
+   "word": "interessere seg for",
+   "translation": "sich interessieren für",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "interesserer seg for",
+    "preteritum": "interesserte seg for",
+    "perfektum": "har interessert seg for"
+   },
+   "example": "Jeg interesserer meg for historie.",
+   "exampleTranslation": "Ich interessiere mich für Geschichte."
+  },
+  {
+   "word": "forelske seg i",
+   "translation": "sich verlieben in",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forelsker seg i",
+    "preteritum": "forelsket seg i",
+    "perfektum": "har forelsket seg i"
+   },
+   "example": "Hun forelsket seg i en nordmann.",
+   "exampleTranslation": "Sie hat sich in einen Norweger verliebt."
+  },
+  {
+   "word": "kjede seg",
+   "translation": "sich langweilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjeder seg",
+    "preteritum": "kjedet seg",
+    "perfektum": "har kjedet seg"
+   },
+   "example": "Barna kjeder seg.",
+   "exampleTranslation": "Die Kinder langweilen sich."
+  },
+  {
+   "word": "huske",
+   "translation": "sich erinnern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "husker",
+    "preteritum": "husket",
+    "perfektum": "har husket"
+   },
+   "example": "Husker du meg?",
+   "exampleTranslation": "Erinnerst du dich an mich?",
+   "note": "Nicht reflexiv!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi gleder oss til å se dere!",
+   "de": "Wir freuen uns darauf, euch zu sehen!"
+  },
+  {
+   "no": "Sett dere, maten er klar.",
+   "de": "Setzt euch, das Essen ist fertig."
+  },
+  {
+   "no": "Han forelsket seg i Norge på første tur.",
+   "de": "Er hat sich auf der ersten Reise in Norwegen verliebt."
+  },
+  {
+   "no": "Jeg kjeder meg aldri på hytta.",
+   "de": "In der Hütte langweile ich mich nie."
+  },
+  {
+   "no": "Husker du da vi bodde i Bergen?",
+   "de": "Erinnerst du dich, als wir in Bergen wohnten?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Morgenstress",
+   "situation": "Ein Vater weckt seine Kinder.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pappa",
+    "B": "Liv"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Liv, du må stå opp og kle på deg!",
+     "translation": "Liv, du musst aufstehen und dich anziehen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Fem minutter til … Jeg føler meg så trøtt.",
+     "translation": "Noch fünf Minuten … Ich fühle mich so müde."
+    },
+    {
+     "speaker": "A",
+     "text": "Du la deg for sent i går. Skynd deg nå, bussen går om tjue minutter.",
+     "translation": "Du bist gestern zu spät ins Bett gegangen. Beeil dich jetzt, der Bus fährt in zwanzig Minuten."
+    },
+    {
+     "speaker": "B",
+     "text": "Men vi har bare matte i dag. Jeg kjeder meg alltid i matte.",
+     "translation": "Aber wir haben heute nur Mathe. Ich langweile mich immer in Mathe."
+    },
+    {
+     "speaker": "A",
+     "text": "Og i morgen er det tur til Holmenkollen. Gleder du deg ikke?",
+     "translation": "Und morgen ist der Ausflug zum Holmenkollen. Freust du dich nicht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jo! Ok, jeg står opp.",
+     "translation": "Doch! Okay, ich stehe auf."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M14-L01-E01",
+   "type": "verb_conjugation",
+   "question": "jeg – glede seg",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "gleder meg"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E02",
+   "type": "verb_conjugation",
+   "question": "vi – skynde seg",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "skynder oss"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E03",
+   "type": "verb_conjugation",
+   "question": "dere – sette seg (Präsens)",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "setter dere"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E04",
+   "type": "verb_conjugation",
+   "question": "hun – bestemme seg (Präteritum)",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "bestemte seg"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E05",
+   "type": "verb_conjugation",
+   "question": "du – kle på seg (Präsens)",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "kler på deg"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E06",
+   "type": "verb_conjugation",
+   "question": "de – kjede seg",
+   "questionLang": "de",
+   "questionNote": "Verb + Reflexivpronomen",
+   "accepted": [
+    "kjeder seg"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg gleder ___ til helga.",
+   "sentenceTranslation": "Ich freue mich aufs Wochenende.",
+   "options": [
+    "meg",
+    "seg",
+    "deg"
+   ],
+   "answer": "meg",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E08",
+   "type": "choose_word",
+   "sentence": "Vi må skynde ___!",
+   "sentenceTranslation": "Wir müssen uns beeilen!",
+   "options": [
+    "oss",
+    "seg",
+    "dere"
+   ],
+   "answer": "oss",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E09",
+   "type": "choose_word",
+   "sentence": "Hun interesserer seg ___ musikk.",
+   "sentenceTranslation": "Sie interessiert sich für Musik.",
+   "options": [
+    "for",
+    "på",
+    "til"
+   ],
+   "answer": "for",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E10",
+   "type": "choose_word",
+   "sentence": "Barna gleder seg ___ jul.",
+   "sentenceTranslation": "Die Kinder freuen sich auf Weihnachten.",
+   "options": [
+    "til",
+    "på",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E11",
+   "type": "choose_word",
+   "sentence": "___ du hvor vi parkerte?",
+   "sentenceTranslation": "Erinnerst du dich, wo wir geparkt haben?",
+   "options": [
+    "Husker",
+    "Husker deg",
+    "Minnes deg"
+   ],
+   "answer": "Husker",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E12",
+   "type": "fix_error",
+   "question": "Vi gleder seg til sommeren.",
+   "accepted": [
+    "Vi gleder oss til sommeren."
+   ],
+   "errorKind": "form",
+   "explanation": "vi → oss.",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E13",
+   "type": "fix_error",
+   "question": "Jeg husker meg godt.",
+   "accepted": [
+    "Jeg husker godt."
+   ],
+   "errorKind": "extra",
+   "explanation": "«huske» ist nicht reflexiv.",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E14",
+   "type": "fix_error",
+   "question": "I dag føler meg jeg bedre.",
+   "accepted": [
+    "I dag føler jeg meg bedre."
+   ],
+   "errorKind": "order",
+   "explanation": "Verb – Subjekt – Reflexivpronomen.",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich freue mich auf den Urlaub.",
+   "accepted": [
+    "Jeg gleder meg til ferien."
+   ],
+   "rule": "A2-refleksiv",
+   "hints": [
+    {
+     "match": "på ferien",
+     "kind": "preposition",
+     "explanation": "glede seg TIL."
+    }
+   ]
+  },
+  {
+   "id": "A2-M14-L01-E16",
+   "type": "translate_to_no",
+   "question": "Beeil dich!",
+   "accepted": [
+    "Skynd deg!"
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E17",
+   "type": "translate_to_no",
+   "question": "Setzt euch, das Essen ist fertig.",
+   "accepted": [
+    "Sett dere, maten er klar."
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E18",
+   "type": "translate_to_no",
+   "question": "Ich interessiere mich für Geschichte.",
+   "accepted": [
+    "Jeg interesserer meg for historie."
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E19",
+   "type": "translate_to_de",
+   "question": "Hun forelsket seg i en nordmann.",
+   "accepted": [
+    "Sie hat sich in einen Norweger verliebt."
+   ],
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M14-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Bus?",
+   "audio": "Skynd deg nå, bussen går om tjue minutter.",
+   "options": [
+    "In zwanzig Minuten",
+    "In zehn Minuten",
+    "Jetzt"
+   ],
+   "answer": "In zwanzig Minuten"
+  },
+  {
+   "id": "A2-M14-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Worauf freut sich Liv?",
+   "audio": "Og i morgen er det tur til Holmenkollen. Gleder du deg ikke?",
+   "options": [
+    "Auf den Ausflug",
+    "Auf Mathe",
+    "Aufs Wochenende"
+   ],
+   "answer": "Auf den Ausflug"
+  },
+  {
+   "id": "A2-M14-L01-E22",
+   "type": "dictation",
+   "audio": "Vi gleder oss til å se dere!",
+   "explanation": "Wir freuen uns darauf, euch zu sehen!"
+  },
+  {
+   "id": "A2-M14-L01-E23",
+   "type": "dictation",
+   "audio": "Jeg kjeder meg aldri på hytta.",
+   "explanation": "In der Hütte langweile ich mich nie."
+  },
+  {
+   "id": "A2-M14-L01-E24",
+   "type": "open_question",
+   "task": "Worauf freust du dich, wofür interessierst du dich, wann langweilst du dich? Schreibe 5 Sätze mit reflexiven Verben.",
+   "useWords": [
+    "glede seg til",
+    "interessere seg for",
+    "kjede seg",
+    "føle seg",
+    "bestemme seg"
+   ],
+   "sample": "Jeg gleder meg til sommerferien. Jeg interesserer meg for fotografering. Jeg kjeder meg på lange møter. Om vinteren føler jeg meg ofte trøtt. I fjor bestemte jeg meg for å lære norsk.",
+   "criteria": [
+    "Reflexivpronomen passend zur Person.",
+    "Richtige Präposition.",
+    "Wortstellung bei Inversion."
+   ]
+  },
+  {
+   "id": "A2-M14-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg gleder meg til ferien, men nå må jeg skynde meg.",
+   "translation": "Ich freue mich auf den Urlaub, aber jetzt muss ich mich beeilen."
+  }
+ ]
+}
