@@ -1,0 +1,369 @@
+{
+ "id": "A1-M13-L03",
+ "level": "A1",
+ "module": 13,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Pläne: skal",
+ "objectives": [
+  "Pläne und Absichten mit «skal» ausdrücken",
+  "Vorschläge mit «Skal vi …?» machen",
+  "Nach Plänen fragen"
+ ],
+ "prerequisites": [
+  "A1-M13-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-skal",
+   "title": "skal = Plan, Vorhaben",
+   "explanation": [
+    "«skal» drückt aus, was geplant oder verabredet ist: Jeg skal reise til Bergen i morgen. (Ich fahre morgen nach Bergen.)",
+    "Vorschlag: Skal vi gå på kino? (Wollen wir ins Kino gehen?)",
+    "Ohne Verb bei Bewegung: Jeg skal til Oslo. Hvor skal du? (Wohin gehst du?)",
+    "Frage nach Plänen: Hva skal du gjøre i helga?"
+   ],
+   "examples": [
+    {
+     "no": "Vi skal flytte i mai.",
+     "de": "Wir ziehen im Mai um."
+    },
+    {
+     "no": "Skal vi spise sammen?",
+     "de": "Wollen wir zusammen essen?"
+    },
+    {
+     "no": "Jeg skal til tannlegen.",
+     "de": "Ich gehe zum Zahnarzt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg skal å reise.",
+     "right": "Jeg skal reise.",
+     "why": "Kein «å»."
+    },
+    {
+     "wrong": "Jeg vil reise i morgen (als fester Plan).",
+     "right": "Jeg skal reise i morgen.",
+     "why": "Feste Pläne: skal."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "skulle",
+   "translation": "sollen; vorhaben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skal",
+    "preteritum": "skulle",
+    "perfektum": "har skullet"
+   },
+   "example": "Hva skal du gjøre?",
+   "exampleTranslation": "Was hast du vor?"
+  },
+  {
+   "word": "flytte",
+   "translation": "umziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flytter",
+    "preteritum": "flyttet",
+    "perfektum": "har flyttet"
+   },
+   "example": "Vi skal flytte i juni.",
+   "exampleTranslation": "Wir ziehen im Juni um."
+  },
+  {
+   "word": "feire",
+   "translation": "feiern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "feirer",
+    "preteritum": "feiret",
+    "perfektum": "har feiret"
+   },
+   "example": "Vi skal feire bursdagen.",
+   "exampleTranslation": "Wir feiern den Geburtstag."
+  },
+  {
+   "word": "invitere",
+   "translation": "einladen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "inviterer",
+    "preteritum": "inviterte",
+    "perfektum": "har invitert"
+   },
+   "example": "Jeg skal invitere venner.",
+   "exampleTranslation": "Ich lade Freunde ein."
+  },
+  {
+   "word": "tannlege",
+   "gender": "en",
+   "translation": "Zahnarzt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tannlegen",
+    "indefPl": "tannleger",
+    "defPl": "tannlegene"
+   },
+   "example": "Jeg skal til tannlegen i dag.",
+   "exampleTranslation": "Ich gehe heute zum Zahnarzt."
+  },
+  {
+   "word": "plan",
+   "gender": "en",
+   "translation": "Plan",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "planen",
+    "indefPl": "planer",
+    "defPl": "planene"
+   },
+   "example": "Har du planer for helga?",
+   "exampleTranslation": "Hast du Pläne fürs Wochenende?"
+  },
+  {
+   "word": "fest",
+   "gender": "en",
+   "translation": "Feier, Party",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "festen",
+    "indefPl": "fester",
+    "defPl": "festene"
+   },
+   "example": "Festen er på lørdag.",
+   "exampleTranslation": "Die Party ist am Samstag."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva skal du gjøre i helga?",
+   "de": "Was machst du am Wochenende?"
+  },
+  {
+   "no": "Jeg skal besøke foreldrene mine.",
+   "de": "Ich besuche meine Eltern."
+  },
+  {
+   "no": "Skal vi møtes klokka sju?",
+   "de": "Wollen wir uns um sieben treffen?"
+  },
+  {
+   "no": "Hvor skal du? – Jeg skal på jobb.",
+   "de": "Wohin gehst du? – Ich gehe zur Arbeit."
+  },
+  {
+   "no": "Vi skal ikke reise i sommer.",
+   "de": "Wir verreisen diesen Sommer nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bursdagsfest",
+   "situation": "Zwei Kolleginnen sprechen über eine Feier.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Tone",
+    "B": "Rita"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du planer for lørdag?",
+     "translation": "Hast du Pläne für Samstag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg skal feire bursdagen min. Vil du komme?",
+     "translation": "Ja, ich feiere meinen Geburtstag. Willst du kommen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Gjerne! Hvor skal dere være?",
+     "translation": "Gern! Wo seid ihr?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hjemme hos meg. Vi skal grille hvis det er fint vær.",
+     "translation": "Bei mir zu Hause. Wir grillen, wenn das Wetter schön ist."
+    },
+    {
+     "speaker": "A",
+     "text": "Skal jeg ta med noe?",
+     "translation": "Soll ich etwas mitbringen?"
+    },
+    {
+     "speaker": "B",
+     "text": "En salat hadde vært fint!",
+     "translation": "Ein Salat wäre schön!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M13-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hva ___ du gjøre i helga?",
+   "sentenceTranslation": "Was machst du am Wochenende?",
+   "options": [
+    "skal",
+    "kan",
+    "må"
+   ],
+   "answer": "skal",
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ vi gå på kino?",
+   "sentenceTranslation": "Wollen wir ins Kino gehen?",
+   "options": [
+    "Skal",
+    "Vil",
+    "Må"
+   ],
+   "answer": "Skal",
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg skal ___ tannlegen.",
+   "sentenceTranslation": "Ich gehe zum Zahnarzt.",
+   "options": [
+    "til",
+    "på",
+    "i"
+   ],
+   "answer": "til",
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E04",
+   "type": "translate_to_no",
+   "question": "Wir ziehen im Mai um.",
+   "accepted": [
+    "Vi skal flytte i mai."
+   ],
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E05",
+   "type": "translate_to_no",
+   "question": "Wollen wir zusammen essen?",
+   "accepted": [
+    "Skal vi spise sammen?"
+   ],
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E06",
+   "type": "translate_to_no",
+   "question": "Was hast du am Wochenende vor?",
+   "accepted": [
+    "Hva skal du gjøre i helga?"
+   ],
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E07",
+   "type": "translate_to_no",
+   "question": "Wohin gehst du?",
+   "accepted": [
+    "Hvor skal du?",
+    "Hvor skal du hen?"
+   ],
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E08",
+   "type": "fix_error",
+   "question": "Jeg skal å besøke mormor.",
+   "accepted": [
+    "Jeg skal besøke mormor."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Kein «å».",
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E09",
+   "type": "fix_error",
+   "question": "I morgen jeg skal reise.",
+   "accepted": [
+    "I morgen skal jeg reise."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: I morgen skal jeg …",
+   "rule": "A1-skal"
+  },
+  {
+   "id": "A1-M13-L03-E10",
+   "type": "listen_choice",
+   "prompt": "Was macht Rita am Samstag?",
+   "audio": "Ja, jeg skal feire bursdagen min.",
+   "options": [
+    "Sie feiert ihren Geburtstag.",
+    "Sie zieht um.",
+    "Sie arbeitet."
+   ],
+   "answer": "Sie feiert ihren Geburtstag."
+  },
+  {
+   "id": "A1-M13-L03-E11",
+   "type": "listen_choice",
+   "prompt": "Was soll Tone mitbringen?",
+   "audio": "En salat hadde vært fint!",
+   "options": [
+    "Einen Salat",
+    "Getränke",
+    "Kuchen"
+   ],
+   "answer": "Einen Salat"
+  },
+  {
+   "id": "A1-M13-L03-E12",
+   "type": "dictation",
+   "audio": "Hva skal du gjøre i helga?",
+   "explanation": "Was machst du am Wochenende?"
+  },
+  {
+   "id": "A1-M13-L03-E13",
+   "type": "write_message",
+   "task": "Schreibe einem Freund, was du nächste Woche vorhast (5 Sätze mit «skal») und schlage ein Treffen vor.",
+   "useWords": [
+    "Jeg skal …",
+    "Skal vi …?",
+    "på mandag",
+    "i helga",
+    "besøke",
+    "jobbe",
+    "reise"
+   ],
+   "sample": "Hei Jonas! Neste uke blir travel. På mandag skal jeg til tannlegen. På onsdag skal jeg jobbe sent. På fredag skal jeg reise til Bergen. Men på søndag er jeg hjemme. Skal vi ta en kaffe da?",
+   "criteria": [
+    "Kein «å» nach skal.",
+    "V2 nach Zeitangabe.",
+    "Vorschlag mit «Skal vi …?»."
+   ],
+   "minWords": 25
+  },
+  {
+   "id": "A1-M13-L03-E14",
+   "type": "speak_record",
+   "text": "Skal vi møtes klokka sju?",
+   "translation": "Wollen wir uns um sieben treffen?"
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "A1-M13-L05",
+ "level": "A1",
+ "module": 13,
+ "lesson": 5,
+ "kind": "regular",
+ "title": "Infinitiv mit und ohne «å»",
+ "objectives": [
+  "Wissen, wann «å» vor dem Infinitiv steht",
+  "Häufige Verben mit «å» + Infinitiv benutzen",
+  "Modalverben wiederholen"
+ ],
+ "prerequisites": [
+  "A1-M13-L04"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-aa-infinitiv",
+   "title": "Wann steht «å»?",
+   "explanation": [
+    "OHNE «å»: nach Modalverben (kan, vil, skal, må, bør) und nach «la» (lassen): Jeg kan komme. La meg hjelpe!",
+    "MIT «å»: nach den meisten anderen Verben: Jeg liker å lese. Hun begynner å jobbe. Vi prøver å forstå. Jeg har lyst til å reise.",
+    "MIT «å»: nach Adjektiven und Ausdrücken: Det er gøy å lære norsk. Det er lett å finne.",
+    "MIT «å»: nach Präpositionen: Jeg gleder meg til å se deg. Takk for å komme.",
+    "Das «å» klingt wie das Wort «og» [å] – aber nicht verwechseln!"
+   ],
+   "table": {
+    "head": [
+     "ohne å",
+     "mit å"
+    ],
+    "rows": [
+     [
+      "Jeg kan svømme.",
+      "Jeg liker å svømme."
+     ],
+     [
+      "Vi vil reise.",
+      "Vi har lyst til å reise."
+     ],
+     [
+      "Du må lese.",
+      "Det er viktig å lese."
+     ],
+     [
+      "La meg prøve!",
+      "Jeg prøver å forstå."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg liker å lage mat.",
+     "de": "Ich koche gern."
+    },
+    {
+     "no": "Det er gøy å lære norsk.",
+     "de": "Es macht Spaß, Norwegisch zu lernen."
+    },
+    {
+     "no": "Hun har lyst til å danse.",
+     "de": "Sie hat Lust zu tanzen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg liker lese.",
+     "right": "Jeg liker å lese.",
+     "why": "Nach «like»: å."
+    },
+    {
+     "wrong": "Jeg kan å lese.",
+     "right": "Jeg kan lese.",
+     "why": "Nach Modalverb: ohne å."
+    },
+    {
+     "wrong": "Jeg liker og lese.",
+     "right": "Jeg liker å lese.",
+     "why": "«å», nicht «og»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prøve",
+   "translation": "versuchen, probieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "prøver",
+    "preteritum": "prøvde",
+    "perfektum": "har prøvd"
+   },
+   "example": "Jeg prøver å forstå.",
+   "exampleTranslation": "Ich versuche zu verstehen."
+  },
+  {
+   "word": "slutte",
+   "translation": "aufhören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slutter",
+    "preteritum": "sluttet",
+    "perfektum": "har sluttet"
+   },
+   "example": "Han har sluttet å røyke.",
+   "exampleTranslation": "Er hat aufgehört zu rauchen."
+  },
+  {
+   "word": "lære",
+   "translation": "lernen; beibringen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lærer",
+    "preteritum": "lærte",
+    "perfektum": "har lært"
+   },
+   "example": "Jeg lærer å kjøre bil.",
+   "exampleTranslation": "Ich lerne Auto fahren."
+  },
+  {
+   "word": "la",
+   "translation": "lassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lar",
+    "preteritum": "lot",
+    "perfektum": "har latt"
+   },
+   "example": "La meg hjelpe deg!",
+   "exampleTranslation": "Lass mich dir helfen!"
+  },
+  {
+   "word": "danse",
+   "translation": "tanzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "danser",
+    "preteritum": "danset",
+    "perfektum": "har danset"
+   },
+   "example": "Vi liker å danse.",
+   "exampleTranslation": "Wir tanzen gern."
+  },
+  {
+   "word": "lese",
+   "translation": "lesen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leser",
+    "preteritum": "leste",
+    "perfektum": "har lest"
+   },
+   "example": "Jeg liker å lese.",
+   "exampleTranslation": "Ich lese gern."
+  },
+  {
+   "word": "ha lyst til å",
+   "translation": "Lust haben zu",
+   "partOfSpeech": "phrase",
+   "example": "Har du lyst til å gå på kino?",
+   "exampleTranslation": "Hast du Lust, ins Kino zu gehen?"
+  },
+  {
+   "word": "viktig",
+   "translation": "wichtig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "viktig",
+    "plural": "viktige"
+   },
+   "example": "Det er viktig å sove nok.",
+   "exampleTranslation": "Es ist wichtig, genug zu schlafen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg liker å lese om kvelden.",
+   "de": "Ich lese abends gern."
+  },
+  {
+   "no": "Har du lyst til å gå en tur?",
+   "de": "Hast du Lust, spazieren zu gehen?"
+  },
+  {
+   "no": "Det er viktig å øve hver dag.",
+   "de": "Es ist wichtig, jeden Tag zu üben."
+  },
+  {
+   "no": "Han har sluttet å røyke.",
+   "de": "Er hat aufgehört zu rauchen."
+  },
+  {
+   "no": "Jeg kan ikke komme, men jeg prøver å komme i morgen.",
+   "de": "Ich kann nicht kommen, aber ich versuche, morgen zu kommen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hobbyer",
+   "situation": "Zwei neue Kursteilnehmer lernen sich kennen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sara",
+    "B": "Felix"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva liker du å gjøre på fritiden?",
+     "translation": "Was machst du gern in deiner Freizeit?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg liker å lage mat og å gå på tur. Og du?",
+     "translation": "Ich koche gern und gehe gern wandern. Und du?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg elsker å danse. Jeg vil lære å danse salsa.",
+     "translation": "Ich liebe es zu tanzen. Ich will Salsa tanzen lernen."
+    },
+    {
+     "speaker": "B",
+     "text": "Kult! Er det vanskelig å lære?",
+     "translation": "Cool! Ist es schwer zu lernen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Litt, men det er veldig gøy å prøve!",
+     "translation": "Ein bisschen, aber es macht viel Spaß, es zu versuchen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M13-L05-E01",
+   "type": "choose_word",
+   "sentence": "Jeg liker ___ lese.",
+   "sentenceTranslation": "Ich lese gern.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E02",
+   "type": "choose_word",
+   "sentence": "Jeg kan ___ svømme.",
+   "sentenceTranslation": "Ich kann schwimmen.",
+   "options": [
+    "–",
+    "å",
+    "og"
+   ],
+   "answer": "–",
+   "rule": "A1-aa-infinitiv",
+   "explanation": "Nach Modalverb ohne å."
+  },
+  {
+   "id": "A1-M13-L05-E03",
+   "type": "choose_word",
+   "sentence": "Det er gøy ___ lære norsk.",
+   "sentenceTranslation": "Es macht Spaß, Norwegisch zu lernen.",
+   "options": [
+    "å",
+    "og",
+    "–"
+   ],
+   "answer": "å",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E04",
+   "type": "choose_word",
+   "sentence": "Har du lyst til ___ gå på kino?",
+   "sentenceTranslation": "Hast du Lust, ins Kino zu gehen?",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E05",
+   "type": "choose_word",
+   "sentence": "Vi må ___ gå nå.",
+   "sentenceTranslation": "Wir müssen jetzt gehen.",
+   "options": [
+    "–",
+    "å",
+    "og"
+   ],
+   "answer": "–",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E06",
+   "type": "choose_word",
+   "sentence": "Han har sluttet ___ røyke.",
+   "sentenceTranslation": "Er hat aufgehört zu rauchen.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E07",
+   "type": "translate_to_no",
+   "question": "Ich koche gern.",
+   "accepted": [
+    "Jeg liker å lage mat."
+   ],
+   "rule": "A1-aa-infinitiv",
+   "hints": [
+    {
+     "match": "liker lage",
+     "kind": "grammar",
+     "explanation": "Nach «like»: å."
+    },
+    {
+     "match": "liker og lage",
+     "kind": "spelling",
+     "explanation": "«å», nicht «og»."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L05-E08",
+   "type": "translate_to_no",
+   "question": "Hast du Lust, spazieren zu gehen?",
+   "accepted": [
+    "Har du lyst til å gå en tur?",
+    "Har du lyst til å gå tur?"
+   ],
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E09",
+   "type": "translate_to_no",
+   "question": "Es ist wichtig, genug zu schlafen.",
+   "accepted": [
+    "Det er viktig å sove nok."
+   ],
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E10",
+   "type": "translate_to_no",
+   "question": "Lass mich dir helfen!",
+   "accepted": [
+    "La meg hjelpe deg!"
+   ],
+   "rule": "A1-aa-infinitiv",
+   "hints": [
+    {
+     "match": "la meg å",
+     "kind": "grammar",
+     "explanation": "Nach «la» ohne å."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L05-E11",
+   "type": "fix_error",
+   "question": "Jeg prøver forstå.",
+   "accepted": [
+    "Jeg prøver å forstå."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Nach «prøve»: å.",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E12",
+   "type": "fix_error",
+   "question": "Vi skal å reise i morgen.",
+   "accepted": [
+    "Vi skal reise i morgen."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Nach Modalverb ohne å.",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E13",
+   "type": "fix_error",
+   "question": "Det er lett og finne.",
+   "accepted": [
+    "Det er lett å finne."
+   ],
+   "errorKind": "spelling",
+   "explanation": "«å» (Infinitiv), nicht «og» (und).",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M13-L05-E14",
+   "type": "listen_choice",
+   "prompt": "Was will Sara lernen?",
+   "audio": "Jeg elsker å danse. Jeg vil lære å danse salsa.",
+   "options": [
+    "Salsa tanzen",
+    "Kochen",
+    "Wandern"
+   ],
+   "answer": "Salsa tanzen"
+  },
+  {
+   "id": "A1-M13-L05-E15",
+   "type": "dictation",
+   "audio": "Jeg liker å lese om kvelden.",
+   "explanation": "Ich lese abends gern."
+  },
+  {
+   "id": "A1-M13-L05-E16",
+   "type": "dictation",
+   "audio": "Det er viktig å øve hver dag.",
+   "explanation": "Es ist wichtig, jeden Tag zu üben."
+  },
+  {
+   "id": "A1-M13-L05-E17",
+   "type": "open_question",
+   "task": "Was machst du gern, was willst du lernen, was ist für dich wichtig? (5 Sätze, mit und ohne «å»)",
+   "useWords": [
+    "Jeg liker å …",
+    "Jeg vil lære å …",
+    "Det er viktig å …",
+    "Jeg har lyst til å …",
+    "Jeg kan …"
+   ],
+   "sample": [
+    "Jeg liker å gå på tur i skogen.",
+    "Jeg vil lære å stå på ski.",
+    "Det er viktig for meg å ha tid med familien.",
+    "I helga har jeg lyst til å sove lenge.",
+    "Jeg kan ikke synge, men jeg liker å prøve."
+   ],
+   "criteria": [
+    "å nach like/prøve/lyst til/Adjektiv.",
+    "Kein å nach Modalverben.",
+    "«å» nicht mit «og» verwechselt."
+   ]
+  },
+  {
+   "id": "A1-M13-L05-E18",
+   "type": "speak_record",
+   "text": "Det er gøy å lære norsk!",
+   "translation": "Es macht Spaß, Norwegisch zu lernen!"
+  }
+ ]
+}

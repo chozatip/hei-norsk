@@ -1,0 +1,342 @@
+{
+ "id": "A1-M15-L02",
+ "level": "A1",
+ "module": 15,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Wiederholung: Alltagssituationen",
+ "objectives": [
+  "In typischen A1-Situationen sicher reagieren",
+  "Sich vorstellen, einkaufen, nach dem Weg fragen, Termine machen"
+ ],
+ "prerequisites": [
+  "A1-M15-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Wichtige Redemittel A1",
+   "text": [
+    "Kennenlernen: Hei, jeg heter … Jeg kommer fra … Jeg bor i … Jeg jobber som …",
+    "Nachfragen: Unnskyld? Kan du gjenta? Kan du snakke saktere? Hva betyr …?",
+    "Einkaufen: Hva koster …? Kan jeg få …? Jeg vil gjerne ha … Kan jeg betale med kort?",
+    "Weg: Hvordan kommer jeg til …? Er det langt? Gå rett fram, ta til venstre.",
+    "Termine: Skal vi møtes …? Passer det på …? Klokka … er fint."
+   ],
+   "examples": [
+    {
+     "no": "Kan du snakke litt saktere?",
+     "de": "Kannst du etwas langsamer sprechen?"
+    },
+    {
+     "no": "Hva betyr «koselig»?",
+     "de": "Was bedeutet «koselig»?"
+    },
+    {
+     "no": "Passer det på torsdag?",
+     "de": "Passt es am Donnerstag?"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "koselig",
+   "translation": "gemütlich, nett",
+   "partOfSpeech": "adjective",
+   "example": "For en koselig kafé!",
+   "exampleTranslation": "Was für ein gemütliches Café!"
+  },
+  {
+   "word": "bety",
+   "translation": "bedeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betyr",
+    "preteritum": "betydde",
+    "perfektum": "har betydd"
+   },
+   "example": "Hva betyr det?",
+   "exampleTranslation": "Was bedeutet das?"
+  },
+  {
+   "word": "gjenta",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjentar",
+    "preteritum": "gjentok",
+    "perfektum": "har gjentatt"
+   },
+   "example": "Kan du gjenta?",
+   "exampleTranslation": "Kannst du das wiederholen?"
+  },
+  {
+   "word": "passe",
+   "translation": "passen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "passer",
+    "preteritum": "passet",
+    "perfektum": "har passet"
+   },
+   "example": "Passer det i morgen?",
+   "exampleTranslation": "Passt es morgen?"
+  }
+ ],
+ "examples": [],
+ "dialogues": [
+  {
+   "title": "På språkkafé",
+   "situation": "Ein Abend im Sprachcafé.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kristin",
+    "B": "Tobias"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Er du ny her? Jeg heter Kristin.",
+     "translation": "Hallo! Bist du neu hier? Ich heiße Kristin."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg heter Tobias. Jeg kommer fra Østerrike.",
+     "translation": "Ja, ich heiße Tobias. Ich komme aus Österreich."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvor lenge har du bodd i Norge?",
+     "translation": "Wie lange wohnst du schon in Norwegen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Unnskyld, kan du snakke litt saktere?",
+     "translation": "Entschuldigung, kannst du etwas langsamer sprechen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Hvor – lenge – har du bodd her?",
+     "translation": "Natürlich. Wie – lange – wohnst du schon hier?"
+    },
+    {
+     "speaker": "B",
+     "text": "Å, i seks måneder. Jeg jobber som ingeniør.",
+     "translation": "Ach, seit sechs Monaten. Ich arbeite als Ingenieur."
+    },
+    {
+     "speaker": "A",
+     "text": "Så bra! Skal vi ta en kaffe?",
+     "translation": "Wie schön! Wollen wir einen Kaffee trinken?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M15-L02-E01",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg heter Kristin. Hva heter du?",
+     "translation": "Hallo, ich heiße Kristin. Wie heißt du?"
+    }
+   ],
+   "options": [
+    "Jeg heter Tobias.",
+    "Jeg er fra Tobias.",
+    "Hei, jeg bor Tobias."
+   ],
+   "answer": "Jeg heter Tobias."
+  },
+  {
+   "id": "A1-M15-L02-E02",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva koster kaffen?",
+     "translation": "Was kostet der Kaffee?"
+    }
+   ],
+   "options": [
+    "Førti kroner.",
+    "Klokka førti.",
+    "Ja, takk."
+   ],
+   "answer": "Førti kroner."
+  },
+  {
+   "id": "A1-M15-L02-E03",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, hvordan kommer jeg til stasjonen?",
+     "translation": "Entschuldigung, wie komme ich zum Bahnhof?"
+    }
+   ],
+   "options": [
+    "Gå rett fram og ta til høyre.",
+    "Jeg kommer fra stasjonen.",
+    "Klokka åtte."
+   ],
+   "answer": "Gå rett fram og ta til høyre."
+  },
+  {
+   "id": "A1-M15-L02-E04",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi møtes på fredag?",
+     "translation": "Wollen wir uns am Freitag treffen?"
+    }
+   ],
+   "options": [
+    "Ja, gjerne. Klokka sju?",
+    "Ja, jeg er fredag.",
+    "Nei, jeg liker ikke."
+   ],
+   "answer": "Ja, gjerne. Klokka sju?"
+  },
+  {
+   "id": "A1-M15-L02-E05",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vil du ha mer te?",
+     "translation": "Möchtest du mehr Tee?"
+    }
+   ],
+   "options": [
+    "Nei takk, det er nok.",
+    "Ja, jeg er te.",
+    "Nei, jeg kan ikke te."
+   ],
+   "answer": "Nei takk, det er nok."
+  },
+  {
+   "id": "A1-M15-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan har du det?",
+     "translation": "Wie geht es dir?"
+    }
+   ],
+   "options": [
+    "Bare bra, takk. Og du?",
+    "Jeg har en bil.",
+    "Det er tirsdag."
+   ],
+   "answer": "Bare bra, takk. Og du?"
+  },
+  {
+   "id": "A1-M15-L02-E07",
+   "type": "translate_to_no",
+   "question": "Kannst du das wiederholen?",
+   "accepted": [
+    "Kan du gjenta det?"
+   ],
+   "rule": "A1-forstaa"
+  },
+  {
+   "id": "A1-M15-L02-E08",
+   "type": "translate_to_no",
+   "question": "Was bedeutet «koselig»?",
+   "accepted": [
+    "Hva betyr «koselig»?"
+   ]
+  },
+  {
+   "id": "A1-M15-L02-E09",
+   "type": "translate_to_no",
+   "question": "Kann ich mit Karte zahlen?",
+   "accepted": [
+    "Kan jeg betale med kort?"
+   ],
+   "rule": "A1-handle"
+  },
+  {
+   "id": "A1-M15-L02-E10",
+   "type": "translate_to_no",
+   "question": "Passt es am Donnerstag um sieben?",
+   "accepted": [
+    "Passer det på torsdag klokka sju?",
+    "Passer det torsdag klokka sju?"
+   ]
+  },
+  {
+   "id": "A1-M15-L02-E11",
+   "type": "listen_choice",
+   "prompt": "Woher kommt Tobias?",
+   "audio": "Ja, jeg heter Tobias. Jeg kommer fra Østerrike.",
+   "options": [
+    "Aus Österreich",
+    "Aus Deutschland",
+    "Aus der Schweiz"
+   ],
+   "answer": "Aus Österreich"
+  },
+  {
+   "id": "A1-M15-L02-E12",
+   "type": "listen_choice",
+   "prompt": "Was ist Tobias von Beruf?",
+   "audio": "Å, i seks måneder. Jeg jobber som ingeniør.",
+   "options": [
+    "Ingenieur",
+    "Lehrer",
+    "Arzt"
+   ],
+   "answer": "Ingenieur"
+  },
+  {
+   "id": "A1-M15-L02-E13",
+   "type": "dictation",
+   "audio": "Kan du snakke litt saktere?",
+   "explanation": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "id": "A1-M15-L02-E14",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8 Zeilen): Zwei Menschen lernen sich kennen und verabreden sich.",
+   "useWords": [
+    "Jeg heter …",
+    "Jeg kommer fra …",
+    "Jeg bor i …",
+    "Jeg jobber som …",
+    "Skal vi …?",
+    "Passer det …?"
+   ],
+   "sample": [
+    "A: Hei! Jeg heter Lisa.",
+    "B: Hei, Lisa. Jeg heter Marco.",
+    "A: Hvor kommer du fra?",
+    "B: Jeg kommer fra Italia, men jeg bor i Oslo nå.",
+    "A: Hva jobber du med?",
+    "B: Jeg er kokk. Og du?",
+    "A: Jeg er student. Skal vi ta en kaffe på lørdag?",
+    "B: Gjerne! Passer det klokka to?"
+   ],
+   "criteria": [
+    "Begrüßung, Name, Herkunft, Wohnort, Beruf.",
+    "Verabredung mit Tag und Uhrzeit.",
+    "V2 und Fragen richtig gebildet."
+   ]
+  },
+  {
+   "id": "A1-M15-L02-E15",
+   "type": "speak_record",
+   "text": "Unnskyld, kan du snakke litt saktere?",
+   "translation": "Entschuldigung, kannst du etwas langsamer sprechen?"
+  }
+ ]
+}

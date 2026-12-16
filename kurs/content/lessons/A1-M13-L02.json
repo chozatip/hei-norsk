@@ -1,0 +1,386 @@
+{
+ "id": "A1-M13-L02",
+ "level": "A1",
+ "module": 13,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Wollen: vil, vil gjerne",
+ "objectives": [
+  "Wünsche mit «vil» und «vil gjerne» ausdrücken",
+  "«vil ha» (haben wollen) benutzen",
+  "Vorschläge mit «Vil du …?» machen"
+ ],
+ "prerequisites": [
+  "A1-M13-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-vil",
+   "title": "vil – vil gjerne – vil ha",
+   "explanation": [
+    "«vil» = wollen: Jeg vil lære norsk.",
+    "«vil gjerne» = möchte (höflich): Jeg vil gjerne bestille et bord.",
+    "Etwas haben wollen: «vil ha» + Substantiv: Jeg vil ha en kaffe. (Im Deutschen ohne Verb: Ich will einen Kaffee.)",
+    "Einladung: Vil du bli med? (Willst du mitkommen?) Vil du ha mer? (Möchtest du mehr?)",
+    "Achtung: «vil» ist NICHT Futur wie im Englischen «will». Zukunft drückt man mit «skal» oder «kommer til å» aus."
+   ],
+   "examples": [
+    {
+     "no": "Jeg vil bli lege.",
+     "de": "Ich will Arzt werden."
+    },
+    {
+     "no": "Vil du ha en kopp te?",
+     "de": "Möchtest du eine Tasse Tee?"
+    },
+    {
+     "no": "Vi vil gjerne bo i Norge.",
+     "de": "Wir möchten gern in Norwegen wohnen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg vil en kaffe.",
+     "right": "Jeg vil ha en kaffe.",
+     "why": "Mit Substantiv: vil ha."
+    },
+    {
+     "wrong": "Jeg vil å reise.",
+     "right": "Jeg vil reise.",
+     "why": "Kein «å» nach vil."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ville",
+   "translation": "wollen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vil",
+    "preteritum": "ville",
+    "perfektum": "har villet"
+   },
+   "example": "Hva vil du gjøre?",
+   "exampleTranslation": "Was willst du machen?"
+  },
+  {
+   "word": "bli med",
+   "translation": "mitkommen, mitmachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir med",
+    "preteritum": "ble med",
+    "perfektum": "har blitt med"
+   },
+   "example": "Vil du bli med på kino?",
+   "exampleTranslation": "Willst du mit ins Kino kommen?"
+  },
+  {
+   "word": "bli",
+   "translation": "werden; bleiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir",
+    "preteritum": "ble",
+    "perfektum": "har blitt"
+   },
+   "example": "Jeg vil bli lærer.",
+   "exampleTranslation": "Ich will Lehrer werden."
+  },
+  {
+   "word": "besøke",
+   "translation": "besuchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "besøker",
+    "preteritum": "besøkte",
+    "perfektum": "har besøkt"
+   },
+   "example": "Jeg vil besøke Nord-Norge.",
+   "exampleTranslation": "Ich will Nordnorwegen besuchen."
+  },
+  {
+   "word": "se",
+   "translation": "sehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser",
+    "preteritum": "så",
+    "perfektum": "har sett"
+   },
+   "example": "Jeg vil gjerne se nordlyset.",
+   "exampleTranslation": "Ich möchte gern das Nordlicht sehen."
+  },
+  {
+   "word": "nordlys",
+   "gender": "et",
+   "translation": "Nordlicht",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Nordlyset er fantastisk.",
+   "exampleTranslation": "Das Nordlicht ist fantastisch."
+  },
+  {
+   "word": "tur",
+   "gender": "en",
+   "translation": "Ausflug, Tour, Spaziergang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "turen",
+    "indefPl": "turer",
+    "defPl": "turene"
+   },
+   "example": "Vil du gå en tur?",
+   "exampleTranslation": "Willst du einen Spaziergang machen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vil lære norsk.",
+   "de": "Ich will Norwegisch lernen."
+  },
+  {
+   "no": "Jeg vil gjerne se nordlyset.",
+   "de": "Ich möchte gern das Nordlicht sehen."
+  },
+  {
+   "no": "Vil du bli med på tur?",
+   "de": "Willst du mit auf den Ausflug kommen?"
+  },
+  {
+   "no": "Barna vil ha is.",
+   "de": "Die Kinder wollen Eis."
+  },
+  {
+   "no": "Hun vil ikke stå opp.",
+   "de": "Sie will nicht aufstehen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Planer for helga",
+   "situation": "Zwei Freunde planen das Wochenende.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Even",
+    "B": "Paula"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva vil du gjøre i helga?",
+     "translation": "Was willst du am Wochenende machen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vil gjerne gå en tur i skogen.",
+     "translation": "Ich möchte gern im Wald spazieren gehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Fint! Vil du at jeg blir med?",
+     "translation": "Schön! Willst du, dass ich mitkomme?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, gjerne! Og etterpå vil jeg ha vafler.",
+     "translation": "Ja, gern! Und danach will ich Waffeln."
+    },
+    {
+     "speaker": "A",
+     "text": "Haha, det vil jeg også!",
+     "translation": "Haha, die will ich auch!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M13-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ en kaffe.",
+   "sentenceTranslation": "Ich will einen Kaffee.",
+   "options": [
+    "ha",
+    "gjerne",
+    "få"
+   ],
+   "answer": "ha",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ bestille et bord.",
+   "sentenceTranslation": "Ich möchte einen Tisch reservieren.",
+   "options": [
+    "gjerne",
+    "ha",
+    "å"
+   ],
+   "answer": "gjerne",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vil du ___ med på kino?",
+   "sentenceTranslation": "Willst du mit ins Kino kommen?",
+   "options": [
+    "bli",
+    "blir",
+    "å bli"
+   ],
+   "answer": "bli",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E04",
+   "type": "translate_to_no",
+   "question": "Ich will Norwegisch lernen.",
+   "accepted": [
+    "Jeg vil lære norsk."
+   ],
+   "rule": "A1-vil",
+   "hints": [
+    {
+     "match": "vil å lære",
+     "kind": "grammar",
+     "explanation": "Kein «å» nach vil."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L02-E05",
+   "type": "translate_to_no",
+   "question": "Möchtest du eine Tasse Tee?",
+   "accepted": [
+    "Vil du ha en kopp te?",
+    "Vil du ha en te?"
+   ],
+   "rule": "A1-vil",
+   "hints": [
+    {
+     "match": "vil du en",
+     "kind": "grammar",
+     "explanation": "Mit Substantiv: vil ha."
+    }
+   ]
+  },
+  {
+   "id": "A1-M13-L02-E06",
+   "type": "translate_to_no",
+   "question": "Ich möchte gern das Nordlicht sehen.",
+   "accepted": [
+    "Jeg vil gjerne se nordlyset."
+   ],
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E07",
+   "type": "translate_to_no",
+   "question": "Die Kinder wollen nicht schlafen.",
+   "accepted": [
+    "Barna vil ikke sove."
+   ],
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E08",
+   "type": "fix_error",
+   "question": "Jeg vil en is.",
+   "accepted": [
+    "Jeg vil ha en is."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Mit Substantiv: vil ha.",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E09",
+   "type": "fix_error",
+   "question": "Hun vil å bli lege.",
+   "accepted": [
+    "Hun vil bli lege."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Kein «å» nach vil.",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vil du bli med på kino i kveld?",
+     "translation": "Willst du heute Abend mit ins Kino?"
+    }
+   ],
+   "options": [
+    "Ja, gjerne!",
+    "Ja, jeg vil kino.",
+    "Nei, jeg vil ha."
+   ],
+   "answer": "Ja, gjerne!",
+   "rule": "A1-vil"
+  },
+  {
+   "id": "A1-M13-L02-E11",
+   "type": "listen_choice",
+   "prompt": "Was möchte Paula am Wochenende machen?",
+   "audio": "Jeg vil gjerne gå en tur i skogen.",
+   "options": [
+    "Im Wald spazieren gehen",
+    "Ins Kino gehen",
+    "Waffeln backen"
+   ],
+   "answer": "Im Wald spazieren gehen"
+  },
+  {
+   "id": "A1-M13-L02-E12",
+   "type": "dictation",
+   "audio": "Jeg vil gjerne se nordlyset.",
+   "explanation": "Ich möchte gern das Nordlicht sehen."
+  },
+  {
+   "id": "A1-M13-L02-E13",
+   "type": "open_question",
+   "task": "Was willst du in Norwegen machen oder sehen? (4–5 Sätze mit vil / vil gjerne / vil ha)",
+   "useWords": [
+    "Jeg vil …",
+    "Jeg vil gjerne …",
+    "Jeg vil ha …",
+    "besøke",
+    "se",
+    "lære",
+    "bo"
+   ],
+   "sample": [
+    "Jeg vil gjerne besøke Lofoten.",
+    "Jeg vil se nordlyset.",
+    "Jeg vil lære å stå på ski.",
+    "Jeg vil smake brunost.",
+    "Kanskje vil jeg bo i Norge en dag."
+   ],
+   "criteria": [
+    "Kein «å» nach vil.",
+    "vil ha + Substantiv.",
+    "V2 nach «Kanskje»."
+   ]
+  },
+  {
+   "id": "A1-M13-L02-E14",
+   "type": "speak_record",
+   "text": "Vil du bli med på tur?",
+   "translation": "Willst du mit auf den Ausflug kommen?"
+  }
+ ]
+}

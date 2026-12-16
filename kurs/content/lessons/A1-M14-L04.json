@@ -1,0 +1,478 @@
+{
+ "id": "A1-M14-L04",
+ "level": "A1",
+ "module": 14,
+ "lesson": 4,
+ "kind": "regular",
+ "title": "Von einem vergangenen Tag erzählen",
+ "objectives": [
+  "Einen zusammenhängenden Text in der Vergangenheit schreiben",
+  "Reihenfolge und Zeit verbinden: først, så, etterpå, da",
+  "«da» als Zeitwort benutzen"
+ ],
+ "prerequisites": [
+  "A1-M14-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-fortelle",
+   "title": "Eine Geschichte erzählen",
+   "explanation": [
+    "Verbinde Sätze mit først, så, etterpå, senere (später), til slutt. Jedes Mal: V2.",
+    "«da» = da/dann (zu diesem Zeitpunkt): Klokka åtte kom bussen. Da gikk jeg på.",
+    "«og» und «men» ändern die Wortstellung nicht: Jeg var trøtt, men jeg gikk på jobb.",
+    "Bleibe in der Zeit: Wenn du im Präteritum erzählst, benutze Präteritum für alle Ereignisse."
+   ],
+   "examples": [
+    {
+     "no": "Først spiste vi frokost. Så gikk vi på tur.",
+     "de": "Zuerst haben wir gefrühstückt. Dann sind wir wandern gegangen."
+    },
+    {
+     "no": "Da begynte det å regne.",
+     "de": "Da fing es an zu regnen."
+    },
+    {
+     "no": "Til slutt kom vi hjem.",
+     "de": "Schließlich kamen wir nach Hause."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Så vi gikk hjem.",
+     "right": "Så gikk vi hjem.",
+     "why": "V2 nach «så»."
+    },
+    {
+     "wrong": "I går jeg står opp …",
+     "right": "I går sto jeg opp …",
+     "why": "Im Präteritum bleiben, V2."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "begynne",
+   "translation": "anfangen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begynner",
+    "preteritum": "begynte",
+    "perfektum": "har begynt"
+   },
+   "example": "Det begynte å regne.",
+   "exampleTranslation": "Es fing an zu regnen."
+  },
+  {
+   "word": "stå opp",
+   "translation": "aufstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "står opp",
+    "preteritum": "sto opp",
+    "perfektum": "har stått opp"
+   },
+   "example": "Jeg sto opp klokka sju.",
+   "exampleTranslation": "Ich bin um sieben aufgestanden."
+  },
+  {
+   "word": "legge seg",
+   "translation": "ins Bett gehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger seg",
+    "preteritum": "la seg",
+    "perfektum": "har lagt seg"
+   },
+   "example": "Jeg la meg sent.",
+   "exampleTranslation": "Ich bin spät ins Bett gegangen."
+  },
+  {
+   "word": "møte",
+   "translation": "treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "møter",
+    "preteritum": "møtte",
+    "perfektum": "har møtt"
+   },
+   "example": "Jeg møtte en venn i byen.",
+   "exampleTranslation": "Ich habe einen Freund in der Stadt getroffen."
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Jeg glemte paraplyen.",
+   "exampleTranslation": "Ich habe den Regenschirm vergessen."
+  },
+  {
+   "word": "bli",
+   "translation": "werden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir",
+    "preteritum": "ble",
+    "perfektum": "har blitt"
+   },
+   "example": "Jeg ble våt.",
+   "exampleTranslation": "Ich wurde nass."
+  },
+  {
+   "word": "paraply",
+   "gender": "en",
+   "translation": "Regenschirm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "paraplyen",
+    "indefPl": "paraplyer",
+    "defPl": "paraplyene"
+   },
+   "example": "Ta med paraply!",
+   "exampleTranslation": "Nimm einen Regenschirm mit!"
+  },
+  {
+   "word": "våt",
+   "translation": "nass",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vått",
+    "plural": "våte"
+   },
+   "example": "Jeg ble helt våt.",
+   "exampleTranslation": "Ich wurde ganz nass."
+  },
+  {
+   "word": "senere",
+   "translation": "später",
+   "partOfSpeech": "adverb",
+   "example": "Senere gikk vi hjem.",
+   "exampleTranslation": "Später gingen wir nach Hause."
+  },
+  {
+   "word": "da",
+   "translation": "da, dann (zu dem Zeitpunkt)",
+   "partOfSpeech": "adverb",
+   "example": "Da begynte det å regne.",
+   "exampleTranslation": "Da fing es an zu regnen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I går sto jeg opp klokka sju.",
+   "de": "Gestern bin ich um sieben aufgestanden."
+  },
+  {
+   "no": "Først spiste jeg frokost, så tok jeg bussen.",
+   "de": "Zuerst habe ich gefrühstückt, dann habe ich den Bus genommen."
+  },
+  {
+   "no": "I byen møtte jeg en venn.",
+   "de": "In der Stadt habe ich einen Freund getroffen."
+  },
+  {
+   "no": "Da begynte det å regne, og jeg glemte paraplyen.",
+   "de": "Da fing es an zu regnen, und ich hatte den Regenschirm vergessen."
+  },
+  {
+   "no": "Til slutt kom jeg hjem helt våt.",
+   "de": "Schließlich kam ich ganz nass nach Hause."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En dårlig dag",
+   "situation": "Nora erzählt von ihrem Tag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Venninne",
+    "B": "Nora"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du ser sliten ut. Hva skjedde?",
+     "translation": "Du siehst müde aus. Was ist passiert?"
+    },
+    {
+     "speaker": "B",
+     "text": "Først hørte jeg ikke vekkerklokka.",
+     "translation": "Zuerst habe ich den Wecker nicht gehört."
+    },
+    {
+     "speaker": "A",
+     "text": "Å nei!",
+     "translation": "Oh nein!"
+    },
+    {
+     "speaker": "B",
+     "text": "Så gikk bussen rett foran meg. Da måtte jeg gå til jobben.",
+     "translation": "Dann ist mir der Bus direkt vor der Nase weggefahren. Da musste ich zur Arbeit laufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Og så?",
+     "translation": "Und dann?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det begynte å regne, og jeg glemte paraplyen. Til slutt kom jeg våt og sent på jobb!",
+     "translation": "Es fing an zu regnen, und ich hatte den Regenschirm vergessen. Am Ende kam ich nass und zu spät zur Arbeit!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M14-L04-E01",
+   "type": "choose_word",
+   "sentence": "Først spiste vi. ___ gikk vi hjem.",
+   "sentenceTranslation": "Zuerst haben wir gegessen. Dann sind wir nach Hause gegangen.",
+   "options": [
+    "Så",
+    "Og",
+    "Men"
+   ],
+   "answer": "Så",
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Dann sind wir nach Hause gegangen.",
+   "questionLang": "de",
+   "options": [
+    "Så gikk vi hjem.",
+    "Så vi gikk hjem.",
+    "Så vi går hjem."
+   ],
+   "answer": "Så gikk vi hjem.",
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Da fing es an zu regnen.",
+   "questionLang": "de",
+   "options": [
+    "Da begynte det å regne.",
+    "Da det begynte å regne.",
+    "Da begynner det regne."
+   ],
+   "answer": "Da begynte det å regne.",
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E04",
+   "type": "change_tense",
+   "question": "Jeg står opp klokka sju.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Jeg sto opp klokka sju."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M14-L04-E05",
+   "type": "change_tense",
+   "question": "Vi møter Kari i byen.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi møtte Kari i byen."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L04-E06",
+   "type": "translate_to_no",
+   "question": "Gestern bin ich spät ins Bett gegangen.",
+   "accepted": [
+    "I går la jeg meg sent.",
+    "Jeg la meg sent i går."
+   ],
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E07",
+   "type": "translate_to_no",
+   "question": "Zuerst habe ich gefrühstückt, dann habe ich den Bus genommen.",
+   "accepted": [
+    "Først spiste jeg frokost, så tok jeg bussen.",
+    "Først spiste jeg frokost, og så tok jeg bussen."
+   ],
+   "rule": "A1-fortelle",
+   "hints": [
+    {
+     "match": "så jeg tok",
+     "kind": "order",
+     "explanation": "V2 nach «så»."
+    }
+   ]
+  },
+  {
+   "id": "A1-M14-L04-E08",
+   "type": "translate_to_no",
+   "question": "Ich habe den Regenschirm vergessen.",
+   "accepted": [
+    "Jeg glemte paraplyen."
+   ],
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E09",
+   "type": "fix_error",
+   "question": "Etterpå vi gikk på kino.",
+   "accepted": [
+    "Etterpå gikk vi på kino."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «etterpå».",
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E10",
+   "type": "fix_error",
+   "question": "I går jeg står opp sent.",
+   "accepted": [
+    "I går sto jeg opp sent."
+   ],
+   "errorKind": "form",
+   "explanation": "Präteritum + V2: I går sto jeg opp …",
+   "rule": "A1-fortelle"
+  },
+  {
+   "id": "A1-M14-L04-E11",
+   "type": "listen_choice",
+   "prompt": "Was ist Nora zuerst passiert?",
+   "audio": "Først hørte jeg ikke vekkerklokka.",
+   "options": [
+    "Sie hat den Wecker nicht gehört.",
+    "Der Bus ist weggefahren.",
+    "Es hat geregnet."
+   ],
+   "answer": "Sie hat den Wecker nicht gehört."
+  },
+  {
+   "id": "A1-M14-L04-E12",
+   "type": "listen_choice",
+   "prompt": "Wie kam Nora zur Arbeit?",
+   "audio": "Til slutt kom jeg våt og sent på jobb!",
+   "options": [
+    "Nass und zu spät",
+    "Pünktlich",
+    "Mit dem Taxi"
+   ],
+   "answer": "Nass und zu spät"
+  },
+  {
+   "id": "A1-M14-L04-E13",
+   "type": "dictation",
+   "audio": "Først spiste jeg frokost, så tok jeg bussen.",
+   "explanation": "Zuerst habe ich gefrühstückt, dann habe ich den Bus genommen."
+  },
+  {
+   "id": "A1-M14-L04-E14",
+   "type": "reading",
+   "title": "Søndagen min",
+   "text": [
+    {
+     "no": "På søndag sto jeg opp klokka ni.",
+     "de": "Am Sonntag bin ich um neun aufgestanden."
+    },
+    {
+     "no": "Først drakk jeg kaffe og leste avisen.",
+     "de": "Zuerst habe ich Kaffee getrunken und Zeitung gelesen."
+    },
+    {
+     "no": "Så ringte Lise. Hun ville gå på tur.",
+     "de": "Dann hat Lise angerufen. Sie wollte wandern gehen."
+    },
+    {
+     "no": "Vi tok bussen til skogen og gikk i tre timer.",
+     "de": "Wir haben den Bus zum Wald genommen und sind drei Stunden gewandert."
+    },
+    {
+     "no": "Etterpå spiste vi vafler på en kafé.",
+     "de": "Danach haben wir in einem Café Waffeln gegessen."
+    },
+    {
+     "no": "Om kvelden var jeg veldig trøtt, så jeg la meg klokka ti.",
+     "de": "Abends war ich sehr müde, deshalb bin ich um zehn ins Bett gegangen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was hat die Person zuerst gemacht?",
+     "options": [
+      "Kaffee getrunken und Zeitung gelesen",
+      "Lise angerufen",
+      "Waffeln gegessen"
+     ],
+     "answer": "Kaffee getrunken und Zeitung gelesen"
+    },
+    {
+     "q": "Wie lange sind sie gewandert?",
+     "options": [
+      "Drei Stunden",
+      "Eine Stunde",
+      "Den ganzen Tag"
+     ],
+     "answer": "Drei Stunden"
+    },
+    {
+     "q": "Wann ist die Person ins Bett gegangen?",
+     "options": [
+      "Um zehn",
+      "Um neun",
+      "Um zwölf"
+     ],
+     "answer": "Um zehn"
+    }
+   ]
+  },
+  {
+   "id": "A1-M14-L04-E15",
+   "type": "write_essay",
+   "task": "Erzähle von deinem letzten Wochenende (8–10 Sätze). Benutze først, så, etterpå, da, til slutt und mindestens 5 unregelmäßige Verben.",
+   "useWords": [
+    "Først …",
+    "Så …",
+    "Etterpå …",
+    "Da …",
+    "Til slutt …",
+    "var",
+    "hadde",
+    "gikk",
+    "kom",
+    "tok",
+    "fikk",
+    "sov"
+   ],
+   "sample": "På lørdag sov jeg lenge. Først spiste jeg frokost med familien. Så gikk vi på markedet i byen. Der kjøpte vi grønnsaker og blomster. Etterpå tok vi bussen hjem. Om kvelden kom noen venner på besøk. Vi lagde pizza og hadde det veldig hyggelig. På søndag regnet det, så vi var hjemme. Da så vi en film. Til slutt la jeg meg tidlig.",
+   "criteria": [
+    "Alle Ereignisse im Präteritum.",
+    "V2 nach først/så/etterpå/da/til slutt.",
+    "Mindestens 5 unregelmäßige Verben richtig."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A1-M14-L04-E16",
+   "type": "speak_record",
+   "text": "Først hørte jeg ikke vekkerklokka.",
+   "translation": "Zuerst habe ich den Wecker nicht gehört."
+  }
+ ]
+}

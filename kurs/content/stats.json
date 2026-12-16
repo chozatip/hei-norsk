@@ -1,39 +1,41 @@
 {
- "generatedAt": "2026-12-16T21:42:01.647Z",
- "lessons": 57,
- "uniqueWords": 597,
- "handExercises": 950,
- "exerciseTypesUsed": 25,
+ "generatedAt": "2026-12-16T21:54:12.171Z",
+ "lessons": 69,
+ "uniqueWords": 643,
+ "handExercises": 1167,
+ "exerciseTypesUsed": 27,
  "byType": {
-  "listen_choice": 99,
-  "choose_word": 173,
-  "listen_input": 24,
-  "speak_record": 66,
-  "open_question": 18,
+  "listen_choice": 120,
+  "choose_word": 217,
+  "listen_input": 25,
+  "speak_record": 78,
+  "open_question": 24,
   "word_input": 27,
-  "fix_error": 87,
+  "fix_error": 111,
   "choose_translation": 5,
-  "dictation": 102,
+  "dictation": 119,
   "translate_to_de": 22,
-  "translate_to_no": 161,
-  "build_sentence": 29,
-  "dialogue_continue": 12,
-  "dialogue_build": 3,
-  "write_message": 10,
-  "describe_situation": 20,
+  "translate_to_no": 203,
+  "build_sentence": 30,
+  "dialogue_continue": 19,
+  "dialogue_build": 4,
+  "write_message": 12,
+  "describe_situation": 21,
   "choose_preposition": 20,
   "gap_fill": 7,
-  "reading": 5,
-  "verb_conjugation": 10,
-  "noun_form": 25,
-  "retell": 1,
+  "reading": 8,
+  "verb_conjugation": 33,
+  "noun_form": 27,
+  "retell": 2,
   "make_question": 10,
   "make_negation": 5,
-  "adjective_agreement": 9
+  "adjective_agreement": 9,
+  "change_tense": 8,
+  "write_essay": 1
  },
  "byLevel": {
   "A1": {
-   "lessons": 57,
+   "lessons": 69,
    "modules": [
     1,
     2,
@@ -46,10 +48,13 @@
     9,
     10,
     11,
-    12
+    12,
+    13,
+    14,
+    15
    ],
-   "words": 597,
-   "exercises": 950
+   "words": 643,
+   "exercises": 1167
   }
  },
  "lessonList": [
@@ -451,6 +456,90 @@
    "words": 12,
    "exercises": 16,
    "dialogues": 1
+  },
+  {
+   "id": "A1-M13-L01",
+   "title": "Können: kan",
+   "words": 8,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M13-L02",
+   "title": "Wollen: vil, vil gjerne",
+   "words": 7,
+   "exercises": 14,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M13-L03",
+   "title": "Pläne: skal",
+   "words": 7,
+   "exercises": 14,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M13-L04",
+   "title": "Müssen und sollten: må, bør",
+   "words": 8,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M13-L05",
+   "title": "Infinitiv mit und ohne «å»",
+   "words": 8,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M14-L01",
+   "title": "Präteritum: jobbet, spiste",
+   "words": 11,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M14-L02",
+   "title": "Präteritum: prøvde, bodde",
+   "words": 9,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M14-L03",
+   "title": "Unregelmäßige Verben im Präteritum",
+   "words": 12,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M14-L04",
+   "title": "Von einem vergangenen Tag erzählen",
+   "words": 10,
+   "exercises": 16,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M15-L01",
+   "title": "Wiederholung: Grammatik A1",
+   "words": 1,
+   "exercises": 21,
+   "dialogues": 0
+  },
+  {
+   "id": "A1-M15-L02",
+   "title": "Wiederholung: Alltagssituationen",
+   "words": 4,
+   "exercises": 15,
+   "dialogues": 1
+  },
+  {
+   "id": "A1-M15-L03",
+   "title": "Probeprüfung A1",
+   "words": 0,
+   "exercises": 19,
+   "dialogues": 0
   }
  ]
 }

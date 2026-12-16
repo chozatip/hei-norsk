@@ -1,0 +1,543 @@
+{
+ "id": "A1-M14-L01",
+ "level": "A1",
+ "module": 14,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Präteritum: jobbet, spiste",
+ "objectives": [
+  "Die Präteritumformen auf -et und -te bilden",
+  "Über gestern sprechen",
+  "Zeitangaben der Vergangenheit benutzen"
+ ],
+ "prerequisites": [
+  "A1-M13-L05"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-pret-1",
+   "title": "Regelmäßige Verben: -et und -te",
+   "explanation": [
+    "Das Präteritum ist für alle Personen gleich: jeg jobbet, du jobbet, de jobbet.",
+    "Gruppe 1: -et. Meist Verben mit zwei Konsonanten vor dem -e: jobbe → jobbet, snakke → snakket, vaske → vasket, hente → hentet.",
+    "Gruppe 2: -te. Meist Verben mit einem Konsonanten vor dem -e: spise → spiste, lese → leste, kjøpe → kjøpte, lære → lærte.",
+    "Die Gruppen sind nicht ganz sicher – im Wörterbuch stehen die Formen. In dieser App sind sie bei jedem Verb angegeben."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präsens",
+     "Präteritum"
+    ],
+    "rows": [
+     [
+      "jobbe",
+      "jobber",
+      "jobbet"
+     ],
+     [
+      "snakke",
+      "snakker",
+      "snakket"
+     ],
+     [
+      "vaske",
+      "vasker",
+      "vasket"
+     ],
+     [
+      "spise",
+      "spiser",
+      "spiste"
+     ],
+     [
+      "lese",
+      "leser",
+      "leste"
+     ],
+     [
+      "kjøpe",
+      "kjøper",
+      "kjøpte"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "I går jobbet jeg til fem.",
+     "de": "Gestern habe ich bis fünf gearbeitet."
+    },
+    {
+     "no": "Vi spiste pizza.",
+     "de": "Wir haben Pizza gegessen."
+    },
+    {
+     "no": "Hun kjøpte en ny jakke.",
+     "de": "Sie hat eine neue Jacke gekauft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg jobbete.",
+     "right": "Jeg jobbet.",
+     "why": "Endung -et."
+    },
+    {
+     "wrong": "Jeg spiset.",
+     "right": "Jeg spiste.",
+     "why": "«spise» gehört zur -te-Gruppe."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A1-fortid-tid",
+   "title": "Zeitangaben der Vergangenheit",
+   "explanation": [
+    "i går (gestern), i forgårs (vorgestern), i går kveld (gestern Abend), i morges (heute Morgen), i helga (am letzten Wochenende), forrige uke (letzte Woche), i fjor (letztes Jahr), for … siden (vor …).",
+    "Das Präteritum benutzt man für abgeschlossene Ereignisse mit Zeitangabe: I går spiste vi fisk.",
+    "Steht die Zeitangabe vorn: V2 – I går jobbet jeg."
+   ],
+   "examples": [
+    {
+     "no": "Forrige uke var jeg i Oslo.",
+     "de": "Letzte Woche war ich in Oslo."
+    },
+    {
+     "no": "I fjor lærte jeg å svømme.",
+     "de": "Letztes Jahr habe ich schwimmen gelernt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "snakke",
+   "translation": "sprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "snakker",
+    "preteritum": "snakket",
+    "perfektum": "har snakket"
+   },
+   "example": "Vi snakket lenge.",
+   "exampleTranslation": "Wir haben lange geredet."
+  },
+  {
+   "word": "kjøpe",
+   "translation": "kaufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjøper",
+    "preteritum": "kjøpte",
+    "perfektum": "har kjøpt"
+   },
+   "example": "Jeg kjøpte brød.",
+   "exampleTranslation": "Ich habe Brot gekauft."
+  },
+  {
+   "word": "lese",
+   "translation": "lesen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leser",
+    "preteritum": "leste",
+    "perfektum": "har lest"
+   },
+   "example": "Hun leste en bok.",
+   "exampleTranslation": "Sie hat ein Buch gelesen."
+  },
+  {
+   "word": "vaske",
+   "translation": "waschen, putzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vasker",
+    "preteritum": "vasket",
+    "perfektum": "har vasket"
+   },
+   "example": "Jeg vasket kjøkkenet.",
+   "exampleTranslation": "Ich habe die Küche geputzt."
+  },
+  {
+   "word": "ringe",
+   "translation": "anrufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ringer",
+    "preteritum": "ringte",
+    "perfektum": "har ringt"
+   },
+   "example": "Mamma ringte i går.",
+   "exampleTranslation": "Mama hat gestern angerufen."
+  },
+  {
+   "word": "reise",
+   "translation": "reisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reiser",
+    "preteritum": "reiste",
+    "perfektum": "har reist"
+   },
+   "example": "Vi reiste til Bergen.",
+   "exampleTranslation": "Wir sind nach Bergen gefahren."
+  },
+  {
+   "word": "lage",
+   "translation": "machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lager",
+    "preteritum": "laget",
+    "perfektum": "har laget"
+   },
+   "example": "Han laget middag.",
+   "exampleTranslation": "Er hat das Essen gekocht."
+  },
+  {
+   "word": "hjelpe",
+   "translation": "helfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hjelper",
+    "preteritum": "hjalp",
+    "perfektum": "har hjulpet"
+   },
+   "example": "Hun hjalp meg.",
+   "exampleTranslation": "Sie hat mir geholfen."
+  },
+  {
+   "word": "i går",
+   "translation": "gestern",
+   "partOfSpeech": "adverb",
+   "example": "I går regnet det.",
+   "exampleTranslation": "Gestern hat es geregnet."
+  },
+  {
+   "word": "forrige",
+   "translation": "letzte(r), vorige(r)",
+   "partOfSpeech": "adjective",
+   "example": "Forrige uke var jeg syk.",
+   "exampleTranslation": "Letzte Woche war ich krank."
+  },
+  {
+   "word": "i fjor",
+   "translation": "letztes Jahr",
+   "partOfSpeech": "adverb",
+   "example": "I fjor flyttet vi.",
+   "exampleTranslation": "Letztes Jahr sind wir umgezogen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I går jobbet jeg til fem.",
+   "de": "Gestern habe ich bis fünf gearbeitet."
+  },
+  {
+   "no": "Etterpå kjøpte jeg mat og laget middag.",
+   "de": "Danach habe ich Essen gekauft und gekocht."
+  },
+  {
+   "no": "Om kvelden leste jeg en bok.",
+   "de": "Abends habe ich ein Buch gelesen."
+  },
+  {
+   "no": "Mamma ringte i går kveld.",
+   "de": "Mama hat gestern Abend angerufen."
+  },
+  {
+   "no": "I fjor reiste vi til Lofoten.",
+   "de": "Letztes Jahr sind wir zu den Lofoten gefahren."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva gjorde du i går?",
+   "situation": "Zwei Kollegen am Montagmorgen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kari",
+    "B": "Jens"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "God morgen! Hadde du en fin helg?",
+     "translation": "Guten Morgen! Hattest du ein schönes Wochenende?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, takk. På lørdag vasket jeg leiligheten.",
+     "translation": "Ja, danke. Am Samstag habe ich die Wohnung geputzt."
+    },
+    {
+     "speaker": "A",
+     "text": "Kjedelig! Og på søndag?",
+     "translation": "Langweilig! Und am Sonntag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Da reiste vi til hytta. Vi laget mat ute og snakket med naboene.",
+     "translation": "Da sind wir zur Hütte gefahren. Wir haben draußen gekocht und mit den Nachbarn geredet."
+    },
+    {
+     "speaker": "A",
+     "text": "Høres hyggelig ut!",
+     "translation": "Klingt gemütlich!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M14-L01-E01",
+   "type": "verb_conjugation",
+   "question": "å jobbe → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "jobbet",
+    "jeg jobbet"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E02",
+   "type": "verb_conjugation",
+   "question": "å spise → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "spiste",
+    "jeg spiste"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E03",
+   "type": "verb_conjugation",
+   "question": "å snakke → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "snakket",
+    "jeg snakket"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E04",
+   "type": "verb_conjugation",
+   "question": "å kjøpe → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "kjøpte",
+    "jeg kjøpte"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E05",
+   "type": "verb_conjugation",
+   "question": "å lese → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "leste",
+    "jeg leste"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E06",
+   "type": "verb_conjugation",
+   "question": "å vaske → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "vasket",
+    "jeg vasket"
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E07",
+   "type": "choose_word",
+   "sentence": "I går ___ jeg pizza.",
+   "sentenceTranslation": "Gestern habe ich Pizza gegessen.",
+   "options": [
+    "spiste",
+    "spiser",
+    "spiset"
+   ],
+   "answer": "spiste",
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E08",
+   "type": "choose_word",
+   "sentence": "Hun ___ en ny jakke i fjor.",
+   "sentenceTranslation": "Sie hat letztes Jahr eine neue Jacke gekauft.",
+   "options": [
+    "kjøpte",
+    "kjøpet",
+    "kjøper"
+   ],
+   "answer": "kjøpte",
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E09",
+   "type": "change_tense",
+   "question": "Jeg jobber til fem.",
+   "questionNote": "Präteritum (i går)",
+   "accepted": [
+    "Jeg jobbet til fem.",
+    "I går jobbet jeg til fem."
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E10",
+   "type": "change_tense",
+   "question": "Vi snakker lenge.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi snakket lenge."
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E11",
+   "type": "translate_to_no",
+   "question": "Gestern habe ich gearbeitet.",
+   "accepted": [
+    "I går jobbet jeg.",
+    "Jeg jobbet i går."
+   ],
+   "rule": "A1-pret-1",
+   "hints": [
+    {
+     "match": "i går jeg jobbet",
+     "kind": "order",
+     "explanation": "V2: I går jobbet jeg."
+    }
+   ]
+  },
+  {
+   "id": "A1-M14-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wir haben Pizza gegessen.",
+   "accepted": [
+    "Vi spiste pizza."
+   ],
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E13",
+   "type": "translate_to_no",
+   "question": "Letztes Jahr sind wir nach Bergen gefahren.",
+   "accepted": [
+    "I fjor reiste vi til Bergen.",
+    "Vi reiste til Bergen i fjor."
+   ],
+   "rule": "A1-fortid-tid"
+  },
+  {
+   "id": "A1-M14-L01-E14",
+   "type": "fix_error",
+   "question": "I går jeg leste en bok.",
+   "accepted": [
+    "I går leste jeg en bok."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: I går leste jeg …",
+   "rule": "A1-fortid-tid"
+  },
+  {
+   "id": "A1-M14-L01-E15",
+   "type": "fix_error",
+   "question": "Hun snakkte med meg.",
+   "accepted": [
+    "Hun snakket med meg."
+   ],
+   "errorKind": "form",
+   "explanation": "«snakke» → snakket.",
+   "rule": "A1-pret-1"
+  },
+  {
+   "id": "A1-M14-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Was hat Jens am Samstag gemacht?",
+   "audio": "På lørdag vasket jeg leiligheten.",
+   "options": [
+    "Die Wohnung geputzt",
+    "Zur Hütte gefahren",
+    "Gekocht"
+   ],
+   "answer": "Die Wohnung geputzt"
+  },
+  {
+   "id": "A1-M14-L01-E17",
+   "type": "listen_choice",
+   "prompt": "Präsens oder Präteritum?",
+   "audio": "Vi laget mat ute.",
+   "options": [
+    "Präteritum",
+    "Präsens"
+   ],
+   "answer": "Präteritum"
+  },
+  {
+   "id": "A1-M14-L01-E18",
+   "type": "dictation",
+   "audio": "I går jobbet jeg til fem.",
+   "explanation": "Gestern habe ich bis fünf gearbeitet."
+  },
+  {
+   "id": "A1-M14-L01-E19",
+   "type": "dictation",
+   "audio": "Mamma ringte i går kveld.",
+   "explanation": "Mama hat gestern Abend angerufen."
+  },
+  {
+   "id": "A1-M14-L01-E20",
+   "type": "open_question",
+   "task": "Was hast du gestern gemacht? (5 Sätze im Präteritum mit -et/-te-Verben)",
+   "useWords": [
+    "I går …",
+    "jobbet",
+    "spiste",
+    "kjøpte",
+    "leste",
+    "ringte",
+    "snakket",
+    "vasket"
+   ],
+   "sample": [
+    "I går jobbet jeg til fire.",
+    "Etterpå kjøpte jeg mat.",
+    "Jeg laget middag og spiste med familien.",
+    "Om kvelden ringte jeg til en venn.",
+    "Til slutt leste jeg litt."
+   ],
+   "criteria": [
+    "Präteritum für alle Personen gleich.",
+    "V2 nach «I går».",
+    "-et oder -te richtig."
+   ]
+  },
+  {
+   "id": "A1-M14-L01-E21",
+   "type": "speak_record",
+   "text": "I går jobbet jeg, og etterpå kjøpte jeg mat.",
+   "translation": "Gestern habe ich gearbeitet, und danach habe ich Essen gekauft."
+  }
+ ]
+}

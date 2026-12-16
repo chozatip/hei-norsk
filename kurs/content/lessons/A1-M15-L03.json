@@ -1,0 +1,364 @@
+{
+ "id": "A1-M15-L03",
+ "level": "A1",
+ "module": 15,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Probeprüfung A1",
+ "objectives": [
+  "Alle vier Fertigkeiten auf A1-Niveau prüfen: Lesen, Hören, Schreiben, Sprechen",
+  "Den eigenen Stand einschätzen"
+ ],
+ "prerequisites": [
+  "A1-M15-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "So funktioniert die Probeprüfung",
+   "text": [
+    "Diese Lektion ist wie eine kleine Prüfung aufgebaut: Lesen, Hören, Grammatik und Wortschatz, Schreiben und Sprechen.",
+    "Ziel: mindestens 80 % in der Lernkontrolle. Schreiben und Sprechen bewertest du selbst mit Musterantwort und Kriterien.",
+    "Danach kannst du im Bereich «Kurs» den großen Niveautest A1 machen. Das ist eine Übung – kein offizielles GER-Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A1-M15-L03-E01",
+   "type": "reading",
+   "title": "Lesen 1: En e-post",
+   "text": [
+    {
+     "no": "Hei Maria!",
+     "de": "Hallo Maria!"
+    },
+    {
+     "no": "Takk for sist! Nå bor jeg i Tromsø.",
+     "de": "Danke für das letzte Treffen! Jetzt wohne ich in Tromsø."
+    },
+    {
+     "no": "Leiligheten min er liten, men den har en stor balkong.",
+     "de": "Meine Wohnung ist klein, aber sie hat einen großen Balkon."
+    },
+    {
+     "no": "Jeg jobber på et hotell i sentrum. Jeg begynner klokka sju om morgenen.",
+     "de": "Ich arbeite in einem Hotel im Zentrum. Ich fange um sieben Uhr morgens an."
+    },
+    {
+     "no": "Om vinteren er det mørkt her, men nordlyset er fantastisk.",
+     "de": "Im Winter ist es hier dunkel, aber das Nordlicht ist fantastisch."
+    },
+    {
+     "no": "Vil du besøke meg i mars? Hilsen Eva",
+     "de": "Willst du mich im März besuchen? Grüße, Eva"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wo wohnt Eva jetzt?",
+     "options": [
+      "In Tromsø",
+      "In Oslo",
+      "In Bergen"
+     ],
+     "answer": "In Tromsø"
+    },
+    {
+     "q": "Wie ist ihre Wohnung?",
+     "options": [
+      "Klein, mit großem Balkon",
+      "Groß, ohne Balkon",
+      "Klein und dunkel"
+     ],
+     "answer": "Klein, mit großem Balkon"
+    },
+    {
+     "q": "Wo arbeitet Eva?",
+     "options": [
+      "In einem Hotel",
+      "In einem Laden",
+      "In einer Schule"
+     ],
+     "answer": "In einem Hotel"
+    },
+    {
+     "q": "Wann soll Maria kommen?",
+     "options": [
+      "Im März",
+      "Im Mai",
+      "Im Winter"
+     ],
+     "answer": "Im März"
+    }
+   ]
+  },
+  {
+   "id": "A1-M15-L03-E02",
+   "type": "reading",
+   "title": "Lesen 2: Skilt og beskjeder",
+   "text": [
+    {
+     "no": "Apoteket: Åpent mandag–fredag 9–18, lørdag 10–15. Søndag stengt.",
+     "de": "Apotheke: Montag–Freitag 9–18, Samstag 10–15 Uhr geöffnet. Sonntag geschlossen."
+    },
+    {
+     "no": "Bussen til flyplassen går hvert tjuende minutt fra holdeplass B.",
+     "de": "Der Bus zum Flughafen fährt alle zwanzig Minuten von Haltestelle B."
+    },
+    {
+     "no": "Norskkurset på torsdag er avlyst. Neste time er tirsdag klokka 18.",
+     "de": "Der Norwegischkurs am Donnerstag fällt aus. Die nächste Stunde ist Dienstag um 18 Uhr."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kann man am Sonntag in die Apotheke?",
+     "options": [
+      "Nein",
+      "Ja, 10–15 Uhr",
+      "Ja, 9–18 Uhr"
+     ],
+     "answer": "Nein"
+    },
+    {
+     "q": "Wie oft fährt der Flughafenbus?",
+     "options": [
+      "Alle 20 Minuten",
+      "Jede Stunde",
+      "Alle 10 Minuten"
+     ],
+     "answer": "Alle 20 Minuten"
+    },
+    {
+     "q": "Wann ist die nächste Kursstunde?",
+     "options": [
+      "Dienstag, 18 Uhr",
+      "Donnerstag, 18 Uhr",
+      "Dienstag, 8 Uhr"
+     ],
+     "answer": "Dienstag, 18 Uhr"
+    }
+   ]
+  },
+  {
+   "id": "A1-M15-L03-E03",
+   "type": "listen_choice",
+   "prompt": "Hören 1: Wann kommt der Zug?",
+   "audio": "Toget til Bergen er forsinket. Det kommer klokka kvart over ni.",
+   "options": [
+    "9:15",
+    "9:45",
+    "8:15"
+   ],
+   "answer": "9:15"
+  },
+  {
+   "id": "A1-M15-L03-E04",
+   "type": "listen_choice",
+   "prompt": "Hören 2: Was kauft die Person?",
+   "audio": "Jeg vil gjerne ha to kanelboller og en kopp kaffe.",
+   "options": [
+    "Zwei Zimtschnecken und einen Kaffee",
+    "Einen Kuchen und Tee",
+    "Zwei Kaffee"
+   ],
+   "answer": "Zwei Zimtschnecken und einen Kaffee"
+  },
+  {
+   "id": "A1-M15-L03-E05",
+   "type": "listen_choice",
+   "prompt": "Hören 3: Wo ist die Bank?",
+   "audio": "Banken ligger ved siden av posten, på hjørnet.",
+   "options": [
+    "Neben der Post, an der Ecke",
+    "Hinter dem Bahnhof",
+    "Gegenüber der Kirche"
+   ],
+   "answer": "Neben der Post, an der Ecke"
+  },
+  {
+   "id": "A1-M15-L03-E06",
+   "type": "listen_choice",
+   "prompt": "Hören 4: Was hat die Person gestern gemacht?",
+   "audio": "I går var jeg hjemme. Jeg leste og lagde middag.",
+   "options": [
+    "Gelesen und gekocht",
+    "Gearbeitet",
+    "Eingekauft"
+   ],
+   "answer": "Gelesen und gekocht"
+  },
+  {
+   "id": "A1-M15-L03-E07",
+   "type": "listen_input",
+   "prompt": "Hören 5: Schreibe die Uhrzeit in Ziffern.",
+   "audio": "Møtet begynner klokka halv to.",
+   "accepted": [
+    "1:30",
+    "13:30",
+    "13.30",
+    "1.30"
+   ]
+  },
+  {
+   "id": "A1-M15-L03-E08",
+   "type": "choose_word",
+   "sentence": "Jeg ___ fra Tyskland.",
+   "sentenceTranslation": "Ich komme aus Deutschland.",
+   "options": [
+    "kommer",
+    "er",
+    "bor"
+   ],
+   "answer": "kommer",
+   "rule": "A1-komme-fra"
+  },
+  {
+   "id": "A1-M15-L03-E09",
+   "type": "choose_word",
+   "sentence": "Om morgenen ___ jeg kaffe.",
+   "sentenceTranslation": "Morgens trinke ich Kaffee.",
+   "options": [
+    "drikker",
+    "jeg drikker",
+    "drikke"
+   ],
+   "answer": "drikker",
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M15-L03-E10",
+   "type": "choose_word",
+   "sentence": "Barna ___ ute.",
+   "sentenceTranslation": "Die Kinder spielen draußen.",
+   "options": [
+    "leker",
+    "leke",
+    "å leke"
+   ],
+   "answer": "leker",
+   "rule": "A1-presens"
+  },
+  {
+   "id": "A1-M15-L03-E11",
+   "type": "choose_word",
+   "sentence": "Det er ___ problem.",
+   "sentenceTranslation": "Das ist ein kleines Problem.",
+   "options": [
+    "et lite",
+    "en liten",
+    "et liten"
+   ],
+   "answer": "et lite",
+   "rule": "A1-liten"
+  },
+  {
+   "id": "A1-M15-L03-E12",
+   "type": "choose_word",
+   "sentence": "Hun har ___ øyne.",
+   "sentenceTranslation": "Sie hat blaue Augen.",
+   "options": [
+    "blå",
+    "blått",
+    "blåe"
+   ],
+   "answer": "blå",
+   "rule": "A1-farger"
+  },
+  {
+   "id": "A1-M15-L03-E13",
+   "type": "choose_word",
+   "sentence": "Vi ses ___ mandag.",
+   "sentenceTranslation": "Wir sehen uns am Montag.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A1-ukedager"
+  },
+  {
+   "id": "A1-M15-L03-E14",
+   "type": "translate_to_no",
+   "question": "Ich habe zwei Kinder.",
+   "accepted": [
+    "Jeg har to barn."
+   ],
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M15-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wie spät ist es?",
+   "accepted": [
+    "Hva er klokka?",
+    "Hvor mye er klokka?"
+   ],
+   "rule": "A1-klokka"
+  },
+  {
+   "id": "A1-M15-L03-E16",
+   "type": "dictation",
+   "audio": "Jeg bor i en liten leilighet i sentrum.",
+   "explanation": "Ich wohne in einer kleinen Wohnung im Zentrum."
+  },
+  {
+   "id": "A1-M15-L03-E17",
+   "type": "write_message",
+   "task": "Schreiben: Antworte Eva auf ihre E-Mail (40–60 Wörter): Wie geht es dir, wo wohnst und arbeitest du, kannst du im März kommen?",
+   "useWords": [
+    "Hei Eva!",
+    "Takk for e-posten.",
+    "Jeg bor …",
+    "Jeg jobber …",
+    "Jeg kan (ikke) komme …",
+    "Hilsen"
+   ],
+   "sample": "Hei Eva! Takk for e-posten. Jeg har det bra. Jeg bor fortsatt i Hamburg, men jeg har en ny jobb. Nå jobber jeg på et kontor i sentrum. Jeg vil gjerne besøke deg i mars! Jeg vil se nordlyset. Passer det i uke elleve? Hilsen Maria",
+   "criteria": [
+    "Anrede und Gruß.",
+    "Alle drei Fragen beantwortet.",
+    "V2, Modalverb ohne «å», Präsens richtig."
+   ],
+   "minWords": 40
+  },
+  {
+   "id": "A1-M15-L03-E18",
+   "type": "describe_situation",
+   "task": "Sprechen (nimm dich auf): Stell dich vor – Name, Herkunft, Wohnort, Familie, Arbeit, Hobbys, warum du Norwegisch lernst (1 Minute).",
+   "useWords": [
+    "Jeg heter …",
+    "Jeg kommer fra …",
+    "Jeg bor …",
+    "Jeg har …",
+    "Jeg jobber …",
+    "Jeg liker å …",
+    "Jeg lærer norsk fordi …"
+   ],
+   "sample": [
+    "Hei! Jeg heter Daniel, og jeg er trettifire år.",
+    "Jeg kommer fra Tyskland, fra Köln.",
+    "Nå bor jeg i Stavanger med kona mi og to barn.",
+    "Jeg jobber som ingeniør.",
+    "På fritiden liker jeg å gå på tur og lage mat.",
+    "Jeg lærer norsk fordi jeg vil bo i Norge lenge."
+   ],
+   "criteria": [
+    "Mindestens 6 Informationen.",
+    "Deutlich und in ganzen Sätzen gesprochen.",
+    "V2 und «å» nach «liker»."
+   ]
+  },
+  {
+   "id": "A1-M15-L03-E19",
+   "type": "speak_record",
+   "text": "Hei! Jeg heter Daniel. Jeg kommer fra Tyskland, og nå bor jeg i Stavanger.",
+   "translation": "Hallo! Ich heiße Daniel. Ich komme aus Deutschland und wohne jetzt in Stavanger."
+  }
+ ]
+}

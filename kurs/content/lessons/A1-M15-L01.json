@@ -1,0 +1,303 @@
+{
+ "id": "A1-M15-L01",
+ "level": "A1",
+ "module": 15,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Wiederholung: Grammatik A1",
+ "objectives": [
+  "Die wichtigsten A1-Regeln wiederholen",
+  "Typische Fehler erkennen und korrigieren"
+ ],
+ "prerequisites": [
+  "A1-M14-L04"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Die A1-Grammatik auf einen Blick",
+   "text": [
+    "Wortstellung: Das Verb steht an zweiter Stelle (V2). I dag jobber jeg. «ikke» und Adverbien wie «alltid» stehen nach dem Verb.",
+    "Fragen: Verb zuerst (Snakker du norsk?) oder Fragewort + Verb (Hvor bor du?).",
+    "Substantive: en/ei/et; bestimmte Form als Endung (bilen, boka, huset); Plural -er, bestimmter Plural -ene.",
+    "Adjektive: stor – stort – store; liten – lita – lite – små.",
+    "Pronomen: jeg/meg, du/deg, han/ham, hun/henne, vi/oss, de/dem; Possessiv: bilen min, huset mitt.",
+    "Verben: Präsens auf -r (jobber), Präteritum -et/-te/-de/-dde oder unregelmäßig (var, hadde, gikk).",
+    "Modalverben (kan, vil, skal, må, bør) + Infinitiv ohne «å»; andere Verben + «å» + Infinitiv."
+   ],
+   "examples": [
+    {
+     "no": "I dag jobber jeg ikke.",
+     "de": "Heute arbeite ich nicht."
+    },
+    {
+     "no": "Hvor bor du?",
+     "de": "Wo wohnst du?"
+    },
+    {
+     "no": "Huset mitt er stort.",
+     "de": "Mein Haus ist groß."
+    },
+    {
+     "no": "I går gikk vi på kino.",
+     "de": "Gestern sind wir ins Kino gegangen."
+    },
+    {
+     "no": "Jeg liker å lese, men jeg kan ikke synge.",
+     "de": "Ich lese gern, aber ich kann nicht singen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "repetere",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "repeterer",
+    "preteritum": "repeterte",
+    "perfektum": "har repetert"
+   },
+   "example": "Vi repeterer grammatikken.",
+   "exampleTranslation": "Wir wiederholen die Grammatik."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A1-M15-L01-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Heute arbeite ich nicht.",
+   "questionLang": "de",
+   "options": [
+    "I dag jobber jeg ikke.",
+    "I dag jeg jobber ikke.",
+    "I dag ikke jobber jeg."
+   ],
+   "answer": "I dag jobber jeg ikke.",
+   "rule": "A1-ikke"
+  },
+  {
+   "id": "A1-M15-L01-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Wo wohnst du?",
+   "questionLang": "de",
+   "options": [
+    "Hvor bor du?",
+    "Hvor du bor?",
+    "Bor hvor du?"
+   ],
+   "answer": "Hvor bor du?",
+   "rule": "A1-frageworte"
+  },
+  {
+   "id": "A1-M15-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi har et ___ hus.",
+   "sentenceTranslation": "Wir haben ein großes Haus.",
+   "options": [
+    "stort",
+    "stor",
+    "store"
+   ],
+   "answer": "stort",
+   "rule": "A1-adj-samsvar"
+  },
+  {
+   "id": "A1-M15-L01-E04",
+   "type": "choose_word",
+   "sentence": "Huset ___ er gammelt.",
+   "sentenceTranslation": "Mein Haus ist alt.",
+   "options": [
+    "mitt",
+    "min",
+    "mine"
+   ],
+   "answer": "mitt",
+   "rule": "A1-possessiv"
+  },
+  {
+   "id": "A1-M15-L01-E05",
+   "type": "choose_word",
+   "sentence": "Kan du hjelpe ___?",
+   "sentenceTranslation": "Kannst du mir helfen?",
+   "options": [
+    "meg",
+    "jeg",
+    "min"
+   ],
+   "answer": "meg",
+   "rule": "A1-objekt"
+  },
+  {
+   "id": "A1-M15-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg liker ___ lage mat.",
+   "sentenceTranslation": "Ich koche gern.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A1-aa-infinitiv"
+  },
+  {
+   "id": "A1-M15-L01-E07",
+   "type": "choose_word",
+   "sentence": "I går ___ vi på kino.",
+   "sentenceTranslation": "Gestern sind wir ins Kino gegangen.",
+   "options": [
+    "gikk",
+    "går",
+    "gådde"
+   ],
+   "answer": "gikk",
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M15-L01-E08",
+   "type": "noun_form",
+   "question": "et barn",
+   "questionNote": "Bestimmte Form Plural",
+   "accepted": [
+    "barna"
+   ],
+   "rule": "A1-flertall-bestemt"
+  },
+  {
+   "id": "A1-M15-L01-E09",
+   "type": "noun_form",
+   "question": "ei bok",
+   "questionNote": "Plural unbestimmt",
+   "accepted": [
+    "bøker"
+   ],
+   "rule": "A1-uregelmessig"
+  },
+  {
+   "id": "A1-M15-L01-E10",
+   "type": "verb_conjugation",
+   "question": "å bo → i fjor",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "bodde",
+    "jeg bodde"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M15-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg kan å snakke norsk.",
+   "accepted": [
+    "Jeg kan snakke norsk."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Nach Modalverb ohne «å».",
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M15-L01-E12",
+   "type": "fix_error",
+   "question": "På mandag jeg har kurs.",
+   "accepted": [
+    "På mandag har jeg kurs."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M15-L01-E13",
+   "type": "fix_error",
+   "question": "Det er et norskt ord.",
+   "accepted": [
+    "Det er et norsk ord."
+   ],
+   "errorKind": "form",
+   "explanation": "-sk ohne t.",
+   "rule": "A1-adj-unntak"
+  },
+  {
+   "id": "A1-M15-L01-E14",
+   "type": "fix_error",
+   "question": "Vi har to huser.",
+   "accepted": [
+    "Vi har to hus."
+   ],
+   "errorKind": "form",
+   "explanation": "Einsilbiges et-Wort: Plural ohne Endung.",
+   "rule": "A1-flertall"
+  },
+  {
+   "id": "A1-M15-L01-E15",
+   "type": "fix_error",
+   "question": "Han ser ut trøtt.",
+   "accepted": [
+    "Han ser trøtt ut."
+   ],
+   "errorKind": "order",
+   "explanation": "«ut» am Ende.",
+   "rule": "A1-beskrive"
+  },
+  {
+   "id": "A1-M15-L01-E16",
+   "type": "fix_error",
+   "question": "Du må ikke komme, det er frivillig.",
+   "accepted": [
+    "Du trenger ikke å komme, det er frivillig.",
+    "Du trenger ikke komme, det er frivillig."
+   ],
+   "errorKind": "meaning",
+   "explanation": "«nicht müssen» = trenger ikke.",
+   "rule": "A1-maa"
+  },
+  {
+   "id": "A1-M15-L01-E17",
+   "type": "translate_to_no",
+   "question": "Am Wochenende besuche ich meine Eltern.",
+   "accepted": [
+    "I helga besøker jeg foreldrene mine.",
+    "Jeg besøker foreldrene mine i helga."
+   ],
+   "rule": "A1-v2"
+  },
+  {
+   "id": "A1-M15-L01-E18",
+   "type": "translate_to_no",
+   "question": "Gestern war ich krank und bin zu Hause geblieben.",
+   "accepted": [
+    "I går var jeg syk og ble hjemme.",
+    "Jeg var syk i går og ble hjemme."
+   ],
+   "rule": "A1-pret-sterk"
+  },
+  {
+   "id": "A1-M15-L01-E19",
+   "type": "translate_to_no",
+   "question": "Wir müssen jetzt gehen.",
+   "accepted": [
+    "Vi må gå nå."
+   ],
+   "rule": "A1-modal"
+  },
+  {
+   "id": "A1-M15-L01-E20",
+   "type": "dictation",
+   "audio": "I går gikk vi på kino.",
+   "explanation": "Gestern sind wir ins Kino gegangen."
+  },
+  {
+   "id": "A1-M15-L01-E21",
+   "type": "speak_record",
+   "text": "Jeg liker å lese, men jeg kan ikke synge.",
+   "translation": "Ich lese gern, aber ich kann nicht singen."
+  }
+ ]
+}

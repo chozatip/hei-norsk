@@ -1,0 +1,503 @@
+{
+ "id": "A1-M14-L02",
+ "level": "A1",
+ "module": 14,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Präteritum: prøvde, bodde",
+ "objectives": [
+  "Die Präteritumformen auf -de und -dde bilden",
+  "Alle vier regelmäßigen Gruppen kennen"
+ ],
+ "prerequisites": [
+  "A1-M14-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A1-pret-2",
+   "title": "Gruppen 3 und 4: -de und -dde",
+   "explanation": [
+    "Gruppe 3: -de. Verben, deren Stamm auf -v, -g oder Diphthong endet: prøve → prøvde, leve → levde, eie → eide, leie → leide.",
+    "Gruppe 4: -dde. Kurze Verben, die auf betonten Vokal enden: bo → bodde, tro → trodde, nå → nådde, sy → sydde.",
+    "Übersicht: -et (jobbet), -te (spiste), -de (prøvde), -dde (bodde)."
+   ],
+   "table": {
+    "head": [
+     "Gruppe",
+     "Infinitiv",
+     "Präteritum"
+    ],
+    "rows": [
+     [
+      "1 -et",
+      "jobbe",
+      "jobbet"
+     ],
+     [
+      "2 -te",
+      "spise",
+      "spiste"
+     ],
+     [
+      "3 -de",
+      "prøve",
+      "prøvde"
+     ],
+     [
+      "4 -dde",
+      "bo",
+      "bodde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg bodde i Berlin i ti år.",
+     "de": "Ich habe zehn Jahre in Berlin gewohnt."
+    },
+    {
+     "no": "Vi prøvde brunost.",
+     "de": "Wir haben Braunkäse probiert."
+    },
+    {
+     "no": "Jeg trodde det var søndag.",
+     "de": "Ich dachte, es sei Sonntag."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg boet i Berlin.",
+     "right": "Jeg bodde i Berlin.",
+     "why": "«bo» → bodde."
+    },
+    {
+     "wrong": "Hun prøvet.",
+     "right": "Hun prøvde.",
+     "why": "«prøve» → prøvde."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prøve",
+   "translation": "versuchen, probieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "prøver",
+    "preteritum": "prøvde",
+    "perfektum": "har prøvd"
+   },
+   "example": "Vi prøvde fiskesuppe.",
+   "exampleTranslation": "Wir haben Fischsuppe probiert."
+  },
+  {
+   "word": "bo",
+   "translation": "wohnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bor",
+    "preteritum": "bodde",
+    "perfektum": "har bodd"
+   },
+   "example": "Han bodde i Paris.",
+   "exampleTranslation": "Er hat in Paris gewohnt."
+  },
+  {
+   "word": "tro",
+   "translation": "glauben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tror",
+    "preteritum": "trodde",
+    "perfektum": "har trodd"
+   },
+   "example": "Jeg trodde du var hjemme.",
+   "exampleTranslation": "Ich dachte, du wärst zu Hause."
+  },
+  {
+   "word": "leve",
+   "translation": "leben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lever",
+    "preteritum": "levde",
+    "perfektum": "har levd"
+   },
+   "example": "Bestefar levde til han var nitti.",
+   "exampleTranslation": "Opa lebte, bis er neunzig war."
+  },
+  {
+   "word": "leie",
+   "translation": "mieten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leier",
+    "preteritum": "leide",
+    "perfektum": "har leid"
+   },
+   "example": "Vi leide en bil.",
+   "exampleTranslation": "Wir haben ein Auto gemietet."
+  },
+  {
+   "word": "nå",
+   "translation": "erreichen, schaffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "når",
+    "preteritum": "nådde",
+    "perfektum": "har nådd"
+   },
+   "example": "Vi nådde bussen.",
+   "exampleTranslation": "Wir haben den Bus erwischt."
+  },
+  {
+   "word": "greie",
+   "translation": "schaffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "greier",
+    "preteritum": "greide",
+    "perfektum": "har greid"
+   },
+   "example": "Jeg greide testen!",
+   "exampleTranslation": "Ich habe den Test geschafft!"
+  },
+  {
+   "word": "like",
+   "translation": "mögen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "liker",
+    "preteritum": "likte",
+    "perfektum": "har likt"
+   },
+   "example": "Jeg likte filmen.",
+   "exampleTranslation": "Ich mochte den Film."
+  },
+  {
+   "word": "høre",
+   "translation": "hören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hører",
+    "preteritum": "hørte",
+    "perfektum": "har hørt"
+   },
+   "example": "Jeg hørte ikke klokka.",
+   "exampleTranslation": "Ich habe den Wecker nicht gehört."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Før bodde jeg i München.",
+   "de": "Früher habe ich in München gewohnt."
+  },
+  {
+   "no": "I sommer leide vi en hytte.",
+   "de": "Diesen Sommer haben wir eine Hütte gemietet."
+  },
+  {
+   "no": "Jeg prøvde å ringe deg.",
+   "de": "Ich habe versucht, dich anzurufen."
+  },
+  {
+   "no": "Vi nådde toget i siste øyeblikk.",
+   "de": "Wir haben den Zug im letzten Moment erwischt."
+  },
+  {
+   "no": "Jeg trodde det var lørdag.",
+   "de": "Ich dachte, es sei Samstag."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ferieminner",
+   "situation": "Zwei Freunde sprechen über den letzten Urlaub.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hanne",
+    "B": "Tim"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor var du i ferien?",
+     "translation": "Wo warst du in den Ferien?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi leide en hytte på Lofoten.",
+     "translation": "Wir haben eine Hütte auf den Lofoten gemietet."
+    },
+    {
+     "speaker": "A",
+     "text": "Så fint! Likte dere det?",
+     "translation": "Wie schön! Hat es euch gefallen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, veldig. Vi prøvde å fiske, og jeg greide å få en torsk!",
+     "translation": "Ja, sehr. Wir haben versucht zu angeln, und ich habe es geschafft, einen Dorsch zu fangen!"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow! Jeg trodde du ikke likte fisk.",
+     "translation": "Wow! Ich dachte, du magst keinen Fisch."
+    },
+    {
+     "speaker": "B",
+     "text": "Nå gjør jeg det!",
+     "translation": "Jetzt schon!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A1-M14-L02-E01",
+   "type": "verb_conjugation",
+   "question": "å bo → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "bodde",
+    "jeg bodde"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E02",
+   "type": "verb_conjugation",
+   "question": "å prøve → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "prøvde",
+    "jeg prøvde"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E03",
+   "type": "verb_conjugation",
+   "question": "å tro → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "trodde",
+    "jeg trodde"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E04",
+   "type": "verb_conjugation",
+   "question": "å leie → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "leide",
+    "jeg leide"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E05",
+   "type": "verb_conjugation",
+   "question": "å like → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "likte",
+    "jeg likte"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E06",
+   "type": "verb_conjugation",
+   "question": "å høre → i går",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "hørte",
+    "jeg hørte"
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E07",
+   "type": "choose_word",
+   "sentence": "Før ___ jeg i Hamburg.",
+   "sentenceTranslation": "Früher habe ich in Hamburg gewohnt.",
+   "options": [
+    "bodde",
+    "boet",
+    "bor"
+   ],
+   "answer": "bodde",
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E08",
+   "type": "choose_word",
+   "sentence": "Vi ___ en bil i ferien.",
+   "sentenceTranslation": "Wir haben im Urlaub ein Auto gemietet.",
+   "options": [
+    "leide",
+    "leiet",
+    "leier"
+   ],
+   "answer": "leide",
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E09",
+   "type": "choose_word",
+   "sentence": "Jeg ___ ikke klokka i morges.",
+   "sentenceTranslation": "Ich habe heute Morgen den Wecker nicht gehört.",
+   "options": [
+    "hørte",
+    "hørde",
+    "hører"
+   ],
+   "answer": "hørte",
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E10",
+   "type": "change_tense",
+   "question": "Jeg bor i Bergen.",
+   "questionNote": "Präteritum (i fjor)",
+   "accepted": [
+    "Jeg bodde i Bergen.",
+    "I fjor bodde jeg i Bergen."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E11",
+   "type": "change_tense",
+   "question": "Hun prøver brunost.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Hun prøvde brunost."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich habe zehn Jahre in Berlin gewohnt.",
+   "accepted": [
+    "Jeg bodde i Berlin i ti år."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich dachte, du wärst krank.",
+   "accepted": [
+    "Jeg trodde du var syk."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E14",
+   "type": "translate_to_no",
+   "question": "Wir haben den Bus erwischt.",
+   "accepted": [
+    "Vi nådde bussen."
+   ],
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E15",
+   "type": "fix_error",
+   "question": "Vi boet i Oslo i fem år.",
+   "accepted": [
+    "Vi bodde i Oslo i fem år."
+   ],
+   "errorKind": "form",
+   "explanation": "«bo» → bodde.",
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E16",
+   "type": "fix_error",
+   "question": "Jeg prøvet å ringe.",
+   "accepted": [
+    "Jeg prøvde å ringe."
+   ],
+   "errorKind": "form",
+   "explanation": "«prøve» → prøvde.",
+   "rule": "A1-pret-2"
+  },
+  {
+   "id": "A1-M14-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Wo hat Tim Urlaub gemacht?",
+   "audio": "Vi leide en hytte på Lofoten.",
+   "options": [
+    "Auf den Lofoten",
+    "In Bergen",
+    "In Schweden"
+   ],
+   "answer": "Auf den Lofoten"
+  },
+  {
+   "id": "A1-M14-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Was hat Tim geschafft?",
+   "audio": "Vi prøvde å fiske, og jeg greide å få en torsk!",
+   "options": [
+    "Einen Dorsch zu fangen",
+    "Ski zu fahren",
+    "Den Zug zu erreichen"
+   ],
+   "answer": "Einen Dorsch zu fangen"
+  },
+  {
+   "id": "A1-M14-L02-E19",
+   "type": "dictation",
+   "audio": "Før bodde jeg i München.",
+   "explanation": "Früher habe ich in München gewohnt."
+  },
+  {
+   "id": "A1-M14-L02-E20",
+   "type": "open_question",
+   "task": "Wo hast du früher gewohnt? Was hast du im letzten Urlaub probiert oder geschafft? (4–5 Sätze)",
+   "useWords": [
+    "Før bodde jeg …",
+    "I ferien leide vi …",
+    "Vi prøvde …",
+    "Jeg greide …",
+    "Jeg likte …"
+   ],
+   "sample": [
+    "Før bodde jeg i Stuttgart.",
+    "I fjor leide vi en leilighet i Spania.",
+    "Vi prøvde mye god mat.",
+    "Jeg likte stranden best.",
+    "Jeg greide å snakke litt spansk!"
+   ],
+   "criteria": [
+    "Gruppen -et/-te/-de/-dde richtig.",
+    "V2 nach Zeitangabe.",
+    "Präteritum für abgeschlossene Ereignisse."
+   ]
+  },
+  {
+   "id": "A1-M14-L02-E21",
+   "type": "speak_record",
+   "text": "Før bodde jeg i Tyskland.",
+   "translation": "Früher habe ich in Deutschland gewohnt."
+  }
+ ]
+}
