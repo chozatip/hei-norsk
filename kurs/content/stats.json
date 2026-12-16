@@ -1,35 +1,35 @@
 {
- "generatedAt": "2026-12-16T22:41:43.313Z",
- "lessons": 96,
- "uniqueWords": 827,
- "handExercises": 1738,
+ "generatedAt": "2026-12-16T22:55:47.949Z",
+ "lessons": 111,
+ "uniqueWords": 913,
+ "handExercises": 2061,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 156,
-  "choose_word": 338,
+  "listen_choice": 181,
+  "choose_word": 415,
   "listen_input": 28,
-  "speak_record": 105,
-  "open_question": 41,
-  "word_input": 30,
-  "fix_error": 167,
-  "choose_translation": 7,
-  "dictation": 172,
-  "translate_to_de": 47,
-  "translate_to_no": 289,
+  "speak_record": 120,
+  "open_question": 49,
+  "word_input": 38,
+  "fix_error": 201,
+  "choose_translation": 8,
+  "dictation": 202,
+  "translate_to_de": 61,
+  "translate_to_no": 341,
   "build_sentence": 57,
   "dialogue_continue": 25,
-  "dialogue_build": 7,
-  "write_message": 15,
-  "describe_situation": 21,
+  "dialogue_build": 9,
+  "write_message": 17,
+  "describe_situation": 24,
   "choose_preposition": 28,
   "gap_fill": 19,
-  "reading": 15,
-  "verb_conjugation": 71,
+  "reading": 16,
+  "verb_conjugation": 80,
   "noun_form": 31,
   "retell": 3,
-  "make_question": 23,
+  "make_question": 30,
   "make_negation": 9,
-  "adjective_agreement": 9,
+  "adjective_agreement": 44,
   "change_tense": 21,
   "write_essay": 3,
   "write_letter": 1
@@ -58,7 +58,7 @@
    "exercises": 1167
   },
   "A2": {
-   "lessons": 27,
+   "lessons": 42,
    "modules": [
     1,
     2,
@@ -68,10 +68,15 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
    ],
-   "words": 256,
-   "exercises": 571
+   "words": 380,
+   "exercises": 894
   }
  },
  "lessonList": [
@@ -745,6 +750,111 @@
    "title": "Lange Sätze bauen: Haupt- und Nebensatz kombiniert",
    "words": 8,
    "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M10-L01",
+   "title": "Komparativ: større, billigere, mer interessant",
+   "words": 12,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M10-L02",
+   "title": "Superlativ: billigst, den største",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 0
+  },
+  {
+   "id": "A2-M10-L03",
+   "title": "God – bedre – best: unregelmäßige Steigerung",
+   "words": 11,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M11-L01",
+   "title": "Die bestimmte Form der Adjektive",
+   "words": 10,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M11-L02",
+   "title": "Min nye jobb: Possessiv und Adjektiv",
+   "words": 8,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M11-L03",
+   "title": "Genitiv: Olas nye bil, Norges største by",
+   "words": 7,
+   "exercises": 19,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M12-L01",
+   "title": "Doppelte Bestimmtheit: den store byen",
+   "words": 8,
+   "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M12-L02",
+   "title": "Denne, dette, disse: dieser und jener",
+   "words": 10,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M12-L03",
+   "title": "Ausnahmen: hele dagen, neste uke, samme sted",
+   "words": 8,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M13-L01",
+   "title": "Sin oder hans? Das reflexive Possessiv",
+   "words": 10,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M13-L02",
+   "title": "Sin im Haupt- und Nebensatz",
+   "words": 6,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M13-L03",
+   "title": "Hvem sin? Besitz erfragen und erklären",
+   "words": 8,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M14-L01",
+   "title": "Reflexive Verben: glede seg, skynde seg",
+   "words": 9,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M14-L02",
+   "title": "Seg selv und hverandre",
+   "words": 9,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M14-L03",
+   "title": "Møtes, ses, trives: Verben auf -s",
+   "words": 9,
+   "exercises": 22,
    "dialogues": 1
   }
  ]

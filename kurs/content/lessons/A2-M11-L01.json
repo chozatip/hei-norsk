@@ -1,0 +1,549 @@
+{
+ "id": "A2-M11-L01",
+ "level": "A2",
+ "module": 11,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Die bestimmte Form der Adjektive",
+ "objectives": [
+  "Die bestimmte Form der Adjektive mit -e bilden",
+  "Wissen, wann die bestimmte Form nötig ist",
+  "Unregelmäßige Formen wie lille und små kennen"
+ ],
+ "prerequisites": [
+  "A2-M10-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-adj-bestemt",
+   "title": "Bestimmte Form: immer -e",
+   "explanation": [
+    "Ein Adjektiv hat drei unbestimmte Formen (en fin bil, et fint hus, fine biler) – aber nur EINE bestimmte Form: -e. Sie gilt für alle Genera und Singular wie Plural.",
+    "Die bestimmte Form steht, wenn vor dem Adjektiv ein «bestimmendes» Wort steht: den/det/de, denne/dette/disse, ein Possessiv (min, din …) oder ein Genitiv (Olas, Norges).",
+    "Beispiele: den fine bilen, det fine huset, de fine bilene; min fine bil, Olas fine hus.",
+    "Adjektive, die schon auf -e enden oder unveränderlich sind, bleiben gleich: den moderne leiligheten, det rosa huset.",
+    "Unregelmäßig: liten → den lille gutten (Sg.), de små barna (Pl.). gammel → den gamle mannen. Adjektive auf -el/-en/-er verlieren das e: sulten → den sultne hunden, vakker → det vakre landskapet."
+   ],
+   "table": {
+    "head": [
+     "unbestimmt",
+     "bestimmt"
+    ],
+    "rows": [
+     [
+      "en fin bil",
+      "den fine bilen"
+     ],
+     [
+      "et fint hus",
+      "det fine huset"
+     ],
+     [
+      "fine biler",
+      "de fine bilene"
+     ],
+     [
+      "en liten gutt",
+      "den lille gutten"
+     ],
+     [
+      "små barn",
+      "de små barna"
+     ],
+     [
+      "en gammel mann",
+      "den gamle mannen"
+     ],
+     [
+      "et vakkert land",
+      "det vakre landet"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Den nye kollegaen er fra Spania.",
+     "de": "Der neue Kollege ist aus Spanien."
+    },
+    {
+     "no": "Det lille huset er vårt.",
+     "de": "Das kleine Haus gehört uns."
+    },
+    {
+     "no": "De gamle bildene ligger i skuffen.",
+     "de": "Die alten Bilder liegen in der Schublade."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "det fint huset",
+     "right": "det fine huset",
+     "why": "Bestimmte Form: -e."
+    },
+    {
+     "wrong": "den liten gutten",
+     "right": "den lille gutten",
+     "why": "liten → lille."
+    },
+    {
+     "wrong": "de lille barna",
+     "right": "de små barna",
+     "why": "Plural: små."
+    },
+    {
+     "wrong": "det vakkere landet",
+     "right": "det vakre landet",
+     "why": "-er-Adjektiv: vakre."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ny",
+   "translation": "neu",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nytt",
+    "plural": "nye",
+    "definite": "nye"
+   },
+   "example": "en ny bil",
+   "exampleTranslation": "ein neues Auto"
+  },
+  {
+   "word": "liten",
+   "translation": "klein",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lite",
+    "plural": "små",
+    "fem": "lita",
+    "definite": "lille"
+   },
+   "example": "en liten gutt",
+   "exampleTranslation": "ein kleiner Junge"
+  },
+  {
+   "word": "gammel",
+   "translation": "alt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gammelt",
+    "plural": "gamle",
+    "definite": "gamle"
+   },
+   "example": "en gammel mann",
+   "exampleTranslation": "ein alter Mann"
+  },
+  {
+   "word": "sulten",
+   "translation": "hungrig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sultent",
+    "plural": "sultne",
+    "definite": "sultne"
+   },
+   "example": "en sulten hund",
+   "exampleTranslation": "ein hungriger Hund"
+  },
+  {
+   "word": "moderne",
+   "translation": "modern",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "moderne",
+    "plural": "moderne",
+    "definite": "moderne"
+   },
+   "example": "en moderne leilighet",
+   "exampleTranslation": "eine moderne Wohnung"
+  },
+  {
+   "word": "rød",
+   "translation": "rot",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rødt",
+    "plural": "røde",
+    "definite": "røde"
+   },
+   "example": "den røde jakka",
+   "exampleTranslation": "die rote Jacke"
+  },
+  {
+   "word": "hvit",
+   "translation": "weiß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hvitt",
+    "plural": "hvite",
+    "definite": "hvite"
+   },
+   "example": "det hvite huset",
+   "exampleTranslation": "das weiße Haus"
+  },
+  {
+   "word": "landskap",
+   "gender": "n",
+   "translation": "Landschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "landskapet",
+    "indefPl": "landskap",
+    "defPl": "landskapene"
+   },
+   "example": "Det vakre landskapet i Lofoten.",
+   "exampleTranslation": "Die schöne Landschaft auf den Lofoten."
+  },
+  {
+   "word": "gutt",
+   "gender": "m",
+   "translation": "Junge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gutten",
+    "indefPl": "gutter",
+    "defPl": "guttene"
+   },
+   "example": "Den lille gutten gråter.",
+   "exampleTranslation": "Der kleine Junge weint."
+  },
+  {
+   "word": "skuff",
+   "gender": "m",
+   "translation": "Schublade",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skuffen",
+    "indefPl": "skuffer",
+    "defPl": "skuffene"
+   },
+   "example": "Nøklene ligger i den øverste skuffen.",
+   "exampleTranslation": "Die Schlüssel liegen in der obersten Schublade."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Den røde jakka er min, den blå er din.",
+   "de": "Die rote Jacke ist meine, die blaue ist deine."
+  },
+  {
+   "no": "Det lille barnet sover.",
+   "de": "Das kleine Kind schläft."
+  },
+  {
+   "no": "De små barna leker ute.",
+   "de": "Die kleinen Kinder spielen draußen."
+  },
+  {
+   "no": "Den gamle mannen på hjørnet er naboen min.",
+   "de": "Der alte Mann an der Ecke ist mein Nachbar."
+  },
+  {
+   "no": "Det hvite huset ved sjøen er til salgs.",
+   "de": "Das weiße Haus am Meer steht zum Verkauf."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I klesbutikken",
+   "situation": "Eine Kundin probiert Jacken an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Ekspeditør"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kan jeg prøve den røde jakka i vinduet?",
+     "translation": "Kann ich die rote Jacke im Schaufenster anprobieren?"
+    },
+    {
+     "speaker": "B",
+     "text": "Selvfølgelig. Hvilken størrelse?",
+     "translation": "Natürlich. Welche Größe?"
+    },
+    {
+     "speaker": "A",
+     "text": "Medium. Og har dere den samme jakka i svart?",
+     "translation": "Medium. Und haben Sie dieselbe Jacke in Schwarz?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men den svarte er litt dyrere.",
+     "translation": "Ja, aber die schwarze ist etwas teurer."
+    },
+    {
+     "speaker": "A",
+     "text": "Hm. Den røde er fin, men den lille lomma er for liten for telefonen min.",
+     "translation": "Hm. Die rote ist schön, aber die kleine Tasche ist zu klein für mein Handy."
+    },
+    {
+     "speaker": "B",
+     "text": "Da kan du se på de nye vinterjakkene der borte.",
+     "translation": "Dann kannst du dir die neuen Winterjacken dort drüben ansehen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M11-L01-E01",
+   "type": "adjective_agreement",
+   "question": "det (fin) huset",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "fine",
+    "det fine huset"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E02",
+   "type": "adjective_agreement",
+   "question": "den (gammel) mannen",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "gamle",
+    "den gamle mannen"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E03",
+   "type": "adjective_agreement",
+   "question": "det (liten) barnet",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "lille",
+    "det lille barnet"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E04",
+   "type": "adjective_agreement",
+   "question": "de (liten) barna",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "små",
+    "de små barna"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E05",
+   "type": "adjective_agreement",
+   "question": "det (vakker) landskapet",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "vakre",
+    "det vakre landskapet"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E06",
+   "type": "adjective_agreement",
+   "question": "den (sulten) hunden",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "sultne",
+    "den sultne hunden"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E07",
+   "type": "adjective_agreement",
+   "question": "de (ny) skoene",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "nye",
+    "de nye skoene"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E08",
+   "type": "adjective_agreement",
+   "question": "den (moderne) leiligheten",
+   "questionNote": "bestimmte Form",
+   "accepted": [
+    "moderne",
+    "den moderne leiligheten"
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E09",
+   "type": "choose_word",
+   "sentence": "Jeg liker det ___ huset ved sjøen.",
+   "sentenceTranslation": "Ich mag das weiße Haus am Meer.",
+   "options": [
+    "hvite",
+    "hvitt",
+    "hvit"
+   ],
+   "answer": "hvite",
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E10",
+   "type": "choose_word",
+   "sentence": "De ___ barna sover.",
+   "sentenceTranslation": "Die kleinen Kinder schlafen.",
+   "options": [
+    "små",
+    "lille",
+    "lite"
+   ],
+   "answer": "små",
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E11",
+   "type": "choose_word",
+   "sentence": "Den ___ gutten heter Emil.",
+   "sentenceTranslation": "Der kleine Junge heißt Emil.",
+   "options": [
+    "lille",
+    "liten",
+    "små"
+   ],
+   "answer": "lille",
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E12",
+   "type": "fix_error",
+   "question": "Det gammelt huset er rødt.",
+   "accepted": [
+    "Det gamle huset er rødt."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmte Form: gamle.",
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E13",
+   "type": "fix_error",
+   "question": "De lille hundene bjeffer.",
+   "accepted": [
+    "De små hundene bjeffer."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural: små.",
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E14",
+   "type": "translate_to_no",
+   "question": "Der neue Kollege ist aus Spanien.",
+   "accepted": [
+    "Den nye kollegaen er fra Spania."
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die kleinen Kinder spielen draußen.",
+   "accepted": [
+    "De små barna leker ute."
+   ],
+   "rule": "A2-adj-bestemt",
+   "hints": [
+    {
+     "match": "lille barna",
+     "kind": "form",
+     "explanation": "Plural von liten: små."
+    }
+   ]
+  },
+  {
+   "id": "A2-M11-L01-E16",
+   "type": "translate_to_no",
+   "question": "Das alte Haus ist rot.",
+   "accepted": [
+    "Det gamle huset er rødt."
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E17",
+   "type": "translate_to_de",
+   "question": "Det hvite huset ved sjøen er til salgs.",
+   "accepted": [
+    "Das weiße Haus am Meer steht zum Verkauf.",
+    "Das weiße Haus am Meer ist zu verkaufen."
+   ],
+   "rule": "A2-adj-bestemt"
+  },
+  {
+   "id": "A2-M11-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Welche Jacke möchte die Kundin anprobieren?",
+   "audio": "Kan jeg prøve den røde jakka i vinduet?",
+   "options": [
+    "Die rote",
+    "Die schwarze",
+    "Die blaue"
+   ],
+   "answer": "Die rote"
+  },
+  {
+   "id": "A2-M11-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was stört die Kundin an der roten Jacke?",
+   "audio": "Den røde er fin, men den lille lomma er for liten for telefonen min.",
+   "options": [
+    "Die Tasche ist zu klein.",
+    "Sie ist zu teuer.",
+    "Die Farbe."
+   ],
+   "answer": "Die Tasche ist zu klein."
+  },
+  {
+   "id": "A2-M11-L01-E20",
+   "type": "dictation",
+   "audio": "De små barna leker ute.",
+   "explanation": "Die kleinen Kinder spielen draußen."
+  },
+  {
+   "id": "A2-M11-L01-E21",
+   "type": "dictation",
+   "audio": "Den gamle mannen på hjørnet er naboen min.",
+   "explanation": "Der alte Mann an der Ecke ist mein Nachbar."
+  },
+  {
+   "id": "A2-M11-L01-E22",
+   "type": "describe_situation",
+   "task": "Beschreibe drei Dinge in deinem Zimmer mit bestimmten Adjektivformen (den …, det …, de …).",
+   "useWords": [
+    "den store",
+    "det lille",
+    "de gamle",
+    "den nye"
+   ],
+   "sample": "Den store sofaen står ved vinduet. Det lille bordet er fra IKEA. De gamle bøkene står i hylla. Den nye lampa er hvit.",
+   "criteria": [
+    "den/det/de + Adjektiv-e + bestimmtes Substantiv.",
+    "liten → lille / små."
+   ]
+  },
+  {
+   "id": "A2-M11-L01-E23",
+   "type": "speak_record",
+   "text": "Kan jeg prøve den røde jakka i vinduet?",
+   "translation": "Kann ich die rote Jacke im Schaufenster anprobieren?"
+  }
+ ]
+}

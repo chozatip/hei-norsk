@@ -1,0 +1,461 @@
+{
+ "id": "A2-M12-L03",
+ "level": "A2",
+ "module": 12,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ausnahmen: hele dagen, neste uke, samme sted",
+ "objectives": [
+  "Wörter kennen, nach denen keine doppelte Bestimmtheit steht",
+  "hele, halve, neste, forrige, samme richtig benutzen",
+  "Feste Namen und Ausdrücke erkennen"
+ ],
+ "prerequisites": [
+  "A2-M12-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-dobbel-unntak",
+   "title": "Wann kein den/det/de?",
+   "explanation": [
+    "hele / halve: ohne Artikel, Substantiv bestimmt: hele dagen, hele huset, halve året.",
+    "neste / forrige: ohne Artikel, Substantiv unbestimmt: neste uke, forrige år, neste stasjon.",
+    "samme: mit Artikel, Substantiv meist unbestimmt: den samme jobben / det samme stedet – oder kurz: samme sted, samme tid.",
+    "første / siste: mit Artikel und bestimmtem Substantiv: den første dagen, det siste toget. In festen Ausdrücken auch ohne: første gang, siste gang.",
+    "In Namen und festen Ausdrücken fällt «den/det» oft weg: Det hvite hus, Den norske kirke, Stortinget; Norske Skog."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "hele",
+      "hele dagen, hele familien"
+     ],
+     [
+      "halve",
+      "halve kaka"
+     ],
+     [
+      "neste",
+      "neste uke, neste gang"
+     ],
+     [
+      "forrige",
+      "forrige måned"
+     ],
+     [
+      "samme",
+      "samme dag / den samme dagen"
+     ],
+     [
+      "første / siste",
+      "den første uka / første gang"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det regnet hele dagen.",
+     "de": "Es hat den ganzen Tag geregnet."
+    },
+    {
+     "no": "Vi ses neste uke!",
+     "de": "Wir sehen uns nächste Woche!"
+    },
+    {
+     "no": "Vi bor i samme gate.",
+     "de": "Wir wohnen in derselben Straße."
+    },
+    {
+     "no": "Det var første gang jeg så nordlyset.",
+     "de": "Das war das erste Mal, dass ich das Nordlicht sah."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "hele den dagen",
+     "right": "hele dagen",
+     "why": "hele ohne Artikel."
+    },
+    {
+     "wrong": "den neste uka",
+     "right": "neste uke",
+     "why": "neste ohne Artikel, Substantiv unbestimmt."
+    },
+    {
+     "wrong": "hele dag",
+     "right": "hele dagen",
+     "why": "Nach hele: bestimmt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hele",
+   "translation": "ganz",
+   "partOfSpeech": "adjective",
+   "example": "Jeg har jobbet hele dagen.",
+   "exampleTranslation": "Ich habe den ganzen Tag gearbeitet."
+  },
+  {
+   "word": "halve",
+   "translation": "halb",
+   "partOfSpeech": "adjective",
+   "example": "Han spiste halve kaka.",
+   "exampleTranslation": "Er hat den halben Kuchen gegessen."
+  },
+  {
+   "word": "samme",
+   "translation": "derselbe, dieselbe, dasselbe",
+   "partOfSpeech": "adjective",
+   "example": "Vi har samme lærer.",
+   "exampleTranslation": "Wir haben dieselbe Lehrerin."
+  },
+  {
+   "word": "første",
+   "translation": "erste(r)",
+   "partOfSpeech": "adjective",
+   "example": "Den første dagen var vanskelig.",
+   "exampleTranslation": "Der erste Tag war schwierig."
+  },
+  {
+   "word": "siste",
+   "translation": "letzte(r)",
+   "partOfSpeech": "adjective",
+   "example": "Når går det siste toget?",
+   "exampleTranslation": "Wann fährt der letzte Zug?"
+  },
+  {
+   "word": "stasjon",
+   "gender": "m",
+   "translation": "Bahnhof, Station",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stasjonen",
+    "indefPl": "stasjoner",
+    "defPl": "stasjonene"
+   },
+   "example": "Jeg går av på neste stasjon.",
+   "exampleTranslation": "Ich steige an der nächsten Station aus."
+  },
+  {
+   "word": "sted",
+   "gender": "n",
+   "translation": "Ort, Stelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stedet",
+    "indefPl": "steder",
+    "defPl": "stedene"
+   },
+   "example": "Vi møtes på samme sted.",
+   "exampleTranslation": "Wir treffen uns am selben Ort."
+  },
+  {
+   "word": "uke",
+   "gender": "f",
+   "translation": "Woche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uka",
+    "indefPl": "uker",
+    "defPl": "ukene"
+   },
+   "example": "Neste uke har jeg ferie.",
+   "exampleTranslation": "Nächste Woche habe ich Urlaub."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det regnet hele helga.",
+   "de": "Es hat das ganze Wochenende geregnet."
+  },
+  {
+   "no": "Neste gang tar vi toget.",
+   "de": "Nächstes Mal nehmen wir den Zug."
+  },
+  {
+   "no": "Den første uka i Norge var vanskelig.",
+   "de": "Die erste Woche in Norwegen war schwierig."
+  },
+  {
+   "no": "Vi jobber på samme sykehus.",
+   "de": "Wir arbeiten im selben Krankenhaus."
+  },
+  {
+   "no": "Når går siste buss?",
+   "de": "Wann fährt der letzte Bus?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bussen hjem",
+   "situation": "Spät abends an der Bushaltestelle.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mann",
+    "B": "Kvinne"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, vet du når siste buss går?",
+     "translation": "Entschuldigung, wissen Sie, wann der letzte Bus fährt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Klokka 00.30, men den var forsinket hele forrige uke.",
+     "translation": "Um 00.30, aber er hatte die ganze letzte Woche Verspätung."
+    },
+    {
+     "speaker": "A",
+     "text": "Typisk. Tar du også bussen hver dag?",
+     "translation": "Typisch. Nimmst du auch jeden Tag den Bus?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg tar den samme bussen hver morgen. Bor du på Sagene også?",
+     "translation": "Ja, ich nehme jeden Morgen denselben Bus. Wohnst du auch in Sagene?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, i samme gate som bakeriet.",
+     "translation": "Ja, in derselben Straße wie die Bäckerei."
+    },
+    {
+     "speaker": "B",
+     "text": "Da er vi naboer! Neste gang kan vi dele taxi.",
+     "translation": "Dann sind wir Nachbarn! Nächstes Mal können wir uns ein Taxi teilen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M12-L03-E01",
+   "type": "choose_word",
+   "sentence": "Det regnet ___ dagen.",
+   "sentenceTranslation": "Es hat den ganzen Tag geregnet.",
+   "options": [
+    "hele",
+    "den hele",
+    "hel"
+   ],
+   "answer": "hele",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi ses ___ uke!",
+   "sentenceTranslation": "Wir sehen uns nächste Woche!",
+   "options": [
+    "neste",
+    "den neste",
+    "nest"
+   ],
+   "answer": "neste",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg går av på neste ___.",
+   "sentenceTranslation": "Ich steige an der nächsten Station aus.",
+   "options": [
+    "stasjon",
+    "stasjonen",
+    "stasjoner"
+   ],
+   "answer": "stasjon",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E04",
+   "type": "choose_word",
+   "sentence": "Han spiste halve ___.",
+   "sentenceTranslation": "Er hat den halben Kuchen gegessen.",
+   "options": [
+    "kaka",
+    "kake",
+    "kaker"
+   ],
+   "answer": "kaka",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E05",
+   "type": "choose_word",
+   "sentence": "___ første dagen var lang.",
+   "sentenceTranslation": "Der erste Tag war lang.",
+   "options": [
+    "Den",
+    "Det",
+    "–"
+   ],
+   "answer": "Den",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vi bor i ___ gate.",
+   "sentenceTranslation": "Wir wohnen in derselben Straße.",
+   "options": [
+    "samme",
+    "den samme gata",
+    "det samme"
+   ],
+   "answer": "samme",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E07",
+   "type": "fix_error",
+   "question": "Jeg har jobbet hele den dagen.",
+   "accepted": [
+    "Jeg har jobbet hele dagen."
+   ],
+   "errorKind": "form",
+   "explanation": "hele ohne Artikel.",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E08",
+   "type": "fix_error",
+   "question": "Den neste uka har jeg ferie.",
+   "accepted": [
+    "Neste uke har jeg ferie."
+   ],
+   "errorKind": "form",
+   "explanation": "neste + unbestimmtes Substantiv, ohne Artikel.",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E09",
+   "type": "fix_error",
+   "question": "Forrige måneden var travel.",
+   "accepted": [
+    "Forrige måned var travel."
+   ],
+   "errorKind": "form",
+   "explanation": "forrige + unbestimmt.",
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E10",
+   "type": "translate_to_no",
+   "question": "Es hat das ganze Wochenende geregnet.",
+   "accepted": [
+    "Det regnet hele helga.",
+    "Det regnet hele helgen."
+   ],
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E11",
+   "type": "translate_to_no",
+   "question": "Nächstes Mal nehmen wir den Zug.",
+   "accepted": [
+    "Neste gang tar vi toget."
+   ],
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die erste Woche war schwierig.",
+   "accepted": [
+    "Den første uka var vanskelig.",
+    "Den første uken var vanskelig."
+   ],
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E13",
+   "type": "translate_to_no",
+   "question": "Wann fährt der letzte Bus?",
+   "accepted": [
+    "Når går siste buss?",
+    "Når går den siste bussen?"
+   ],
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E14",
+   "type": "translate_to_de",
+   "question": "Vi jobber på samme sykehus.",
+   "accepted": [
+    "Wir arbeiten im selben Krankenhaus."
+   ],
+   "rule": "A2-dobbel-unntak"
+  },
+  {
+   "id": "A2-M12-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der letzte Bus?",
+   "audio": "Klokka 00.30, men den var forsinket hele forrige uke.",
+   "options": [
+    "Um 00.30",
+    "Um 23.30",
+    "Um 0.13"
+   ],
+   "answer": "Um 00.30"
+  },
+  {
+   "id": "A2-M12-L03-E16",
+   "type": "listen_choice",
+   "prompt": "Was schlägt die Frau vor?",
+   "audio": "Neste gang kan vi dele taxi.",
+   "options": [
+    "Sich ein Taxi teilen",
+    "Zusammen laufen",
+    "Den Zug nehmen"
+   ],
+   "answer": "Sich ein Taxi teilen"
+  },
+  {
+   "id": "A2-M12-L03-E17",
+   "type": "dictation",
+   "audio": "Den første uka i Norge var vanskelig.",
+   "explanation": "Die erste Woche in Norwegen war schwierig."
+  },
+  {
+   "id": "A2-M12-L03-E18",
+   "type": "dictation",
+   "audio": "Neste gang tar vi toget.",
+   "explanation": "Nächstes Mal nehmen wir den Zug."
+  },
+  {
+   "id": "A2-M12-L03-E19",
+   "type": "open_question",
+   "task": "Schreibe 5 Sätze über deine erste Zeit in Norwegen oder in einer neuen Stadt mit hele, første, siste, neste und samme.",
+   "useWords": [
+    "hele",
+    "den første",
+    "siste",
+    "neste",
+    "samme"
+   ],
+   "sample": "Den første uka var veldig vanskelig. Det regnet nesten hele tida. Jeg bodde i samme leilighet som en student fra Spania. Den siste dagen i måneden fikk jeg jobb. Neste år vil jeg ta norskprøven.",
+   "criteria": [
+    "hele/neste/forrige ohne Artikel.",
+    "den første/siste + bestimmtes Substantiv."
+   ]
+  },
+  {
+   "id": "A2-M12-L03-E20",
+   "type": "speak_record",
+   "text": "Unnskyld, vet du når siste buss går?",
+   "translation": "Entschuldigung, wissen Sie, wann der letzte Bus fährt?"
+  }
+ ]
+}

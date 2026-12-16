@@ -1,0 +1,447 @@
+{
+ "id": "A2-M13-L02",
+ "level": "A2",
+ "module": 13,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Sin im Haupt- und Nebensatz",
+ "objectives": [
+  "sin im Nebensatz richtig beziehen",
+  "Possessive in langen Sätzen sicher wählen",
+  "Alle Possessivformen wiederholen"
+ ],
+ "prerequisites": [
+  "A2-M13-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-sin-ledd",
+   "title": "sin bezieht sich auf das Subjekt seines eigenen Satzes",
+   "explanation": [
+    "Jeder Satz (auch Nebensatz) hat sein eigenes Subjekt. sin bezieht sich nur darauf.",
+    "Per sier at Kari har mistet nøklene sine. = Kari hat ihre eigenen Schlüssel verloren (Subjekt im Nebensatz: Kari).",
+    "Per sier at Kari har mistet nøklene hans. = Kari hat Pers Schlüssel verloren.",
+    "Übersicht aller Possessive: min/mi/mitt/mine · din/di/ditt/dine · hans/hennes · sin/si/sitt/sine · vår/vårt/våre · deres."
+   ],
+   "table": {
+    "head": [
+     "Person",
+     "m",
+     "f",
+     "n",
+     "Pl."
+    ],
+    "rows": [
+     [
+      "jeg",
+      "min",
+      "mi",
+      "mitt",
+      "mine"
+     ],
+     [
+      "du",
+      "din",
+      "di",
+      "ditt",
+      "dine"
+     ],
+     [
+      "han/hun (fremd)",
+      "hans / hennes",
+      "hans / hennes",
+      "hans / hennes",
+      "hans / hennes"
+     ],
+     [
+      "han/hun/de (eigen)",
+      "sin",
+      "si",
+      "sitt",
+      "sine"
+     ],
+     [
+      "vi",
+      "vår",
+      "vår",
+      "vårt",
+      "våre"
+     ],
+     [
+      "dere / de (fremd)",
+      "deres",
+      "deres",
+      "deres",
+      "deres"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Mamma sier at Emil må rydde rommet sitt.",
+     "de": "Mama sagt, dass Emil sein Zimmer aufräumen muss."
+    },
+    {
+     "no": "Han vet ikke hvor hun har lagt telefonen sin.",
+     "de": "Er weiß nicht, wo sie ihr Handy hingelegt hat."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ola sier at Kari har glemt vesken sin (Olas Tasche).",
+     "right": "Ola sier at Kari har glemt vesken hans.",
+     "why": "Im Nebensatz ist Kari Subjekt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "veske",
+   "gender": "f",
+   "translation": "Tasche, Handtasche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "veska",
+    "indefPl": "vesker",
+    "defPl": "veskene"
+   },
+   "example": "Hun har glemt veska si.",
+   "exampleTranslation": "Sie hat ihre Tasche vergessen."
+  },
+  {
+   "word": "lekse",
+   "gender": "f",
+   "translation": "Hausaufgabe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leksa",
+    "indefPl": "lekser",
+    "defPl": "leksene"
+   },
+   "example": "Har du gjort leksene dine?",
+   "exampleTranslation": "Hast du deine Hausaufgaben gemacht?"
+  },
+  {
+   "word": "naboer",
+   "gender": "m",
+   "translation": "Nachbarn (Plural)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "naboen",
+    "indefPl": "naboer",
+    "defPl": "naboene"
+   },
+   "example": "Naboene våre er hyggelige.",
+   "exampleTranslation": "Unsere Nachbarn sind nett.",
+   "note": "Singular: en nabo, naboen."
+  },
+  {
+   "word": "legge",
+   "translation": "legen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger",
+    "preteritum": "la",
+    "perfektum": "har lagt"
+   },
+   "example": "Hvor har du lagt telefonen din?",
+   "exampleTranslation": "Wo hast du dein Handy hingelegt?"
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Hun glemte veska si på toget.",
+   "exampleTranslation": "Sie hat ihre Tasche im Zug vergessen."
+  },
+  {
+   "word": "passe på",
+   "translation": "aufpassen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "passer på",
+    "preteritum": "passet på",
+    "perfektum": "har passet på"
+   },
+   "example": "Kan du passe på hunden vår?",
+   "exampleTranslation": "Kannst du auf unseren Hund aufpassen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Mamma sier at Emil må gjøre leksene sine.",
+   "de": "Mama sagt, dass Emil seine Hausaufgaben machen muss."
+  },
+  {
+   "no": "Kari ble glad da Per ga henne blomstene sine.",
+   "de": "Kari freute sich, als Per ihr seine Blumen gab."
+  },
+  {
+   "no": "Naboene våre passer på katten vår når vi er borte.",
+   "de": "Unsere Nachbarn passen auf unsere Katze auf, wenn wir weg sind."
+  },
+  {
+   "no": "Han lurer på om hun har glemt veska si.",
+   "de": "Er fragt sich, ob sie ihre Tasche vergessen hat."
+  },
+  {
+   "no": "Dere må ta med passene deres.",
+   "de": "Ihr müsst eure Pässe mitnehmen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Glemt på toget",
+   "situation": "Ein Mann ruft beim Fundbüro an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mann",
+    "B": "Hittegods"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, kona mi har glemt veska si på toget fra Bergen.",
+     "translation": "Hallo, meine Frau hat ihre Tasche im Zug aus Bergen vergessen."
+    },
+    {
+     "speaker": "B",
+     "text": "Hvordan ser veska hennes ut?",
+     "translation": "Wie sieht ihre Tasche aus?"
+    },
+    {
+     "speaker": "A",
+     "text": "Den er brun. Lommeboka hennes og passet mitt er i den.",
+     "translation": "Sie ist braun. Ihr Portemonnaie und mein Pass sind darin."
+    },
+    {
+     "speaker": "B",
+     "text": "Ditt pass? Hvorfor er passet ditt i veska hennes?",
+     "translation": "Dein Pass? Warum ist dein Pass in ihrer Tasche?"
+    },
+    {
+     "speaker": "A",
+     "text": "Hun passer alltid på papirene våre.",
+     "translation": "Sie passt immer auf unsere Papiere auf."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg sjekker. … Ja, vi har en brun veske. Hun kan hente den i morgen.",
+     "translation": "Ich schaue nach. … Ja, wir haben eine braune Tasche. Sie kann sie morgen abholen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M13-L02-E01",
+   "type": "choose_word",
+   "sentence": "Mamma sier at Emil må rydde rommet ___.",
+   "sentenceTranslation": "Mama sagt, dass Emil sein Zimmer aufräumen muss.",
+   "options": [
+    "sitt",
+    "hans",
+    "sin"
+   ],
+   "answer": "sitt",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E02",
+   "type": "choose_word",
+   "sentence": "Kona mi har glemt veska ___.",
+   "sentenceTranslation": "Meine Frau hat ihre Tasche vergessen.",
+   "options": [
+    "si",
+    "hennes",
+    "mi"
+   ],
+   "answer": "si",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E03",
+   "type": "choose_word",
+   "sentence": "Har du gjort leksene ___?",
+   "sentenceTranslation": "Hast du deine Hausaufgaben gemacht?",
+   "options": [
+    "dine",
+    "sine",
+    "din"
+   ],
+   "answer": "dine",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E04",
+   "type": "choose_word",
+   "sentence": "Naboene ___ er hyggelige.",
+   "sentenceTranslation": "Unsere Nachbarn sind nett.",
+   "options": [
+    "våre",
+    "vår",
+    "sine"
+   ],
+   "answer": "våre",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E05",
+   "type": "choose_word",
+   "sentence": "Dere må ta med passene ___.",
+   "sentenceTranslation": "Ihr müsst eure Pässe mitnehmen.",
+   "options": [
+    "deres",
+    "sine",
+    "dine"
+   ],
+   "answer": "deres",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hvordan ser veska ___ ut?",
+   "sentenceTranslation": "Wie sieht ihre Tasche aus?",
+   "options": [
+    "hennes",
+    "si",
+    "sin"
+   ],
+   "answer": "hennes",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E07",
+   "type": "fix_error",
+   "question": "Han vet ikke hvor hun har lagt telefonen hennes (ihr eigenes Handy).",
+   "accepted": [
+    "Han vet ikke hvor hun har lagt telefonen sin."
+   ],
+   "errorKind": "word",
+   "explanation": "Subjekt des Nebensatzes ist «hun» → sin.",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E08",
+   "type": "fix_error",
+   "question": "Vi besøker foreldrene sine.",
+   "accepted": [
+    "Vi besøker foreldrene våre."
+   ],
+   "errorKind": "word",
+   "explanation": "1. Person Plural: våre.",
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E09",
+   "type": "translate_to_no",
+   "question": "Mama sagt, dass Emil seine Hausaufgaben machen muss.",
+   "accepted": [
+    "Mamma sier at Emil må gjøre leksene sine."
+   ],
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E10",
+   "type": "translate_to_no",
+   "question": "Kannst du auf unseren Hund aufpassen?",
+   "accepted": [
+    "Kan du passe på hunden vår?"
+   ],
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E11",
+   "type": "translate_to_no",
+   "question": "Sie hat ihre Tasche im Zug vergessen.",
+   "accepted": [
+    "Hun glemte veska si på toget.",
+    "Hun har glemt veska si på toget.",
+    "Hun glemte vesken sin på toget."
+   ],
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E12",
+   "type": "translate_to_de",
+   "question": "Kari ble glad da Per ga henne blomstene sine.",
+   "accepted": [
+    "Kari freute sich, als Per ihr seine Blumen gab.",
+    "Kari hat sich gefreut, als Per ihr seine Blumen gegeben hat."
+   ],
+   "rule": "A2-sin-ledd"
+  },
+  {
+   "id": "A2-M13-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Was ist in der Tasche?",
+   "audio": "Lommeboka hennes og passet mitt er i den.",
+   "options": [
+    "Ihr Portemonnaie und sein Pass",
+    "Ihr Pass und sein Portemonnaie",
+    "Nur ihr Handy"
+   ],
+   "answer": "Ihr Portemonnaie und sein Pass"
+  },
+  {
+   "id": "A2-M13-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wann kann sie die Tasche abholen?",
+   "audio": "Hun kan hente den i morgen.",
+   "options": [
+    "Morgen",
+    "Heute",
+    "Nächste Woche"
+   ],
+   "answer": "Morgen"
+  },
+  {
+   "id": "A2-M13-L02-E15",
+   "type": "dictation",
+   "audio": "Naboene våre passer på katten vår når vi er borte.",
+   "explanation": "Unsere Nachbarn passen auf unsere Katze auf, wenn wir weg sind."
+  },
+  {
+   "id": "A2-M13-L02-E16",
+   "type": "dictation",
+   "audio": "Dere må ta med passene deres.",
+   "explanation": "Ihr müsst eure Pässe mitnehmen."
+  },
+  {
+   "id": "A2-M13-L02-E17",
+   "type": "write_message",
+   "task": "Du verreist. Schreibe deiner Nachbarin eine Nachricht: Sie soll auf deine Katze und deine Pflanzen aufpassen. Erwähne auch, was dein Partner oder deine Partnerin mitnimmt (sin/si/sitt/sine).",
+   "useWords": [
+    "katten min",
+    "plantene mine",
+    "sin",
+    "sine",
+    "vår",
+    "nøkkelen"
+   ],
+   "sample": "Hei Gunn! Vi reiser til Spania på lørdag. Kan du passe på katten vår og vanne plantene mine? Nøkkelen ligger under matta. Tom tar med seg katten sin? Nei, han tar med seg gitaren sin og bøkene sine. Tusen takk! Hilsen Lisa",
+   "criteria": [
+    "Possessive passend zur Person.",
+    "sin/si/sitt/sine für das Eigene des Subjekts."
+   ],
+   "minWords": 35
+  },
+  {
+   "id": "A2-M13-L02-E18",
+   "type": "speak_record",
+   "text": "Kona mi har glemt veska si på toget.",
+   "translation": "Meine Frau hat ihre Tasche im Zug vergessen."
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "A2-M12-L01",
+ "level": "A2",
+ "module": 12,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Doppelte Bestimmtheit: den store byen",
+ "objectives": [
+  "Das Prinzip der doppelten Bestimmtheit verstehen",
+  "den/det/de nur mit Adjektiv benutzen",
+  "Typische Fehler deutscher Lernender vermeiden"
+ ],
+ "prerequisites": [
+  "A2-M11-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-dobbel",
+   "title": "Zweimal bestimmt: vorn und hinten",
+   "explanation": [
+    "Ohne Adjektiv ist das Substantiv nur hinten bestimmt: bilen, huset, barna. Ein «den» davor ist dann falsch (außer als Zeigewort: «DEN bilen» = dieses Auto).",
+    "Mit Adjektiv braucht man zusätzlich vorn den/det/de: den nye bilen, det store huset, de små barna. Darum heißt es «doppelte Bestimmtheit».",
+    "den = Maskulin und Feminin Singular, det = Neutrum Singular, de = Plural.",
+    "Im Deutschen gibt es nur einen Artikel (das große Haus). Im Norwegischen also: det store huset – nicht «det store hus» und nicht «store huset»."
+   ],
+   "formula": "den/det/de + Adjektiv-e + Substantiv bestimmt",
+   "table": {
+    "head": [
+     "ohne Adjektiv",
+     "mit Adjektiv"
+    ],
+    "rows": [
+     [
+      "bilen",
+      "den nye bilen"
+     ],
+     [
+      "jakka",
+      "den varme jakka"
+     ],
+     [
+      "huset",
+      "det store huset"
+     ],
+     [
+      "barna",
+      "de små barna"
+     ],
+     [
+      "skoene",
+      "de gamle skoene"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Den lange vinteren er over.",
+     "de": "Der lange Winter ist vorbei."
+    },
+    {
+     "no": "Har du sett det nye kjøpesenteret?",
+     "de": "Hast du das neue Einkaufszentrum gesehen?"
+    },
+    {
+     "no": "De norske barna går på ski.",
+     "de": "Die norwegischen Kinder fahren Ski."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "det store hus",
+     "right": "det store huset",
+     "why": "Substantiv auch bestimmt."
+    },
+    {
+     "wrong": "store huset",
+     "right": "det store huset",
+     "why": "Mit Adjektiv: det vorne."
+    },
+    {
+     "wrong": "Den bilen er ny (= das Auto)",
+     "right": "Bilen er ny.",
+     "why": "Ohne Adjektiv kein den."
+    },
+    {
+     "wrong": "den store huset",
+     "right": "det store huset",
+     "why": "Neutrum: det."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kjøpesenter",
+   "gender": "n",
+   "translation": "Einkaufszentrum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøpesenteret",
+    "indefPl": "kjøpesentre",
+    "defPl": "kjøpesentrene"
+   },
+   "example": "Det nye kjøpesenteret er stort.",
+   "exampleTranslation": "Das neue Einkaufszentrum ist groß."
+  },
+  {
+   "word": "vinter",
+   "gender": "m",
+   "translation": "Winter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vinteren",
+    "indefPl": "vintrer",
+    "defPl": "vintrene"
+   },
+   "example": "Den lange vinteren er over.",
+   "exampleTranslation": "Der lange Winter ist vorbei."
+  },
+  {
+   "word": "utsikt",
+   "gender": "m",
+   "translation": "Aussicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utsikten",
+    "indefPl": "utsikter",
+    "defPl": "utsiktene"
+   },
+   "example": "Den flotte utsikten!",
+   "exampleTranslation": "Die tolle Aussicht!"
+  },
+  {
+   "word": "gate",
+   "gender": "f",
+   "translation": "Straße",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gata",
+    "indefPl": "gater",
+    "defPl": "gatene"
+   },
+   "example": "Den smale gata er stengt.",
+   "exampleTranslation": "Die schmale Straße ist gesperrt."
+  },
+  {
+   "word": "smal",
+   "translation": "schmal",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "smalt",
+    "plural": "smale",
+    "definite": "smale"
+   },
+   "example": "en smal gate",
+   "exampleTranslation": "eine schmale Straße"
+  },
+  {
+   "word": "flott",
+   "translation": "toll, prächtig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "flott",
+    "plural": "flotte",
+    "definite": "flotte"
+   },
+   "example": "en flott utsikt",
+   "exampleTranslation": "eine tolle Aussicht"
+  },
+  {
+   "word": "norsk",
+   "translation": "norwegisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "norsk",
+    "plural": "norske",
+    "definite": "norske"
+   },
+   "example": "det norske flagget",
+   "exampleTranslation": "die norwegische Flagge"
+  },
+  {
+   "word": "mørk",
+   "translation": "dunkel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mørkt",
+    "plural": "mørke",
+    "definite": "mørke"
+   },
+   "example": "de mørke kveldene",
+   "exampleTranslation": "die dunklen Abende"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Den smale gata er stengt i dag.",
+   "de": "Die schmale Straße ist heute gesperrt."
+  },
+  {
+   "no": "De mørke kveldene er koselige med stearinlys.",
+   "de": "Die dunklen Abende sind mit Kerzen gemütlich."
+  },
+  {
+   "no": "Det norske flagget er rødt, hvitt og blått.",
+   "de": "Die norwegische Flagge ist rot, weiß und blau."
+  },
+  {
+   "no": "Vi bodde i det gule huset ved kirken.",
+   "de": "Wir wohnten in dem gelben Haus bei der Kirche."
+  },
+  {
+   "no": "Barna er ute. – De små barna også?",
+   "de": "Die Kinder sind draußen. – Die kleinen Kinder auch?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Byvandring",
+   "situation": "Eine Stadtführerin zeigt Touristen Bergen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Guide",
+    "B": "Turist"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Her ser dere de gamle husene på Bryggen.",
+     "translation": "Hier seht ihr die alten Häuser auf Bryggen."
+    },
+    {
+     "speaker": "B",
+     "text": "Er det røde huset også fra middelalderen?",
+     "translation": "Ist das rote Haus auch aus dem Mittelalter?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, det røde huset er fra 1702, etter den store brannen.",
+     "translation": "Nein, das rote Haus ist von 1702, nach dem großen Brand."
+    },
+    {
+     "speaker": "B",
+     "text": "Og den smale gata der?",
+     "translation": "Und die schmale Gasse dort?"
+    },
+    {
+     "speaker": "A",
+     "text": "Den går opp til det berømte fisketorget.",
+     "translation": "Sie führt hinauf zum berühmten Fischmarkt."
+    },
+    {
+     "speaker": "B",
+     "text": "For en flott utsikt!",
+     "translation": "Was für eine tolle Aussicht!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M12-L01-E01",
+   "type": "choose_word",
+   "sentence": "Vi bor i ___ store huset.",
+   "sentenceTranslation": "Wir wohnen in dem großen Haus.",
+   "options": [
+    "det",
+    "den",
+    "de"
+   ],
+   "answer": "det",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ små barna sover.",
+   "sentenceTranslation": "Die kleinen Kinder schlafen.",
+   "options": [
+    "De",
+    "Den",
+    "Det"
+   ],
+   "answer": "De",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E03",
+   "type": "choose_word",
+   "sentence": "Den lange ___ er over.",
+   "sentenceTranslation": "Der lange Winter ist vorbei.",
+   "options": [
+    "vinteren",
+    "vinter",
+    "vintere"
+   ],
+   "answer": "vinteren",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ er ny.",
+   "sentenceTranslation": "Das Auto ist neu.",
+   "options": [
+    "Bilen",
+    "Den bilen",
+    "Den nye bilen"
+   ],
+   "answer": "Bilen",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "das große Haus",
+   "questionLang": "de",
+   "options": [
+    "det store huset",
+    "det store hus",
+    "store huset"
+   ],
+   "answer": "det store huset",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "die schmale Straße",
+   "questionLang": "de",
+   "options": [
+    "den smale gata",
+    "det smale gata",
+    "den smal gata"
+   ],
+   "answer": "den smale gata",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E07",
+   "type": "word_input",
+   "question": "das neue Einkaufszentrum",
+   "questionNote": "mit Adjektiv",
+   "accepted": [
+    "det nye kjøpesenteret"
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E08",
+   "type": "word_input",
+   "question": "die dunklen Abende",
+   "questionNote": "mit Adjektiv",
+   "accepted": [
+    "de mørke kveldene"
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E09",
+   "type": "word_input",
+   "question": "die norwegische Flagge",
+   "questionNote": "mit Adjektiv",
+   "accepted": [
+    "det norske flagget"
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E10",
+   "type": "word_input",
+   "question": "die warme Jacke",
+   "questionNote": "mit Adjektiv",
+   "accepted": [
+    "den varme jakka",
+    "den varme jakken"
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E11",
+   "type": "fix_error",
+   "question": "Vi bodde i det gule hus.",
+   "accepted": [
+    "Vi bodde i det gule huset."
+   ],
+   "errorKind": "form",
+   "explanation": "Doppelte Bestimmtheit: huset.",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E12",
+   "type": "fix_error",
+   "question": "Store byen er Oslo.",
+   "accepted": [
+    "Den store byen er Oslo."
+   ],
+   "errorKind": "missing",
+   "explanation": "Mit Adjektiv: den davor.",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E13",
+   "type": "fix_error",
+   "question": "Den store huset er gult.",
+   "accepted": [
+    "Det store huset er gult."
+   ],
+   "errorKind": "gender",
+   "explanation": "«hus» ist Neutrum: det.",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E14",
+   "type": "translate_to_no",
+   "question": "Der lange Winter ist vorbei.",
+   "accepted": [
+    "Den lange vinteren er over."
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E15",
+   "type": "translate_to_no",
+   "question": "Hast du das neue Einkaufszentrum gesehen?",
+   "accepted": [
+    "Har du sett det nye kjøpesenteret?"
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E16",
+   "type": "translate_to_no",
+   "question": "Die kleinen Kinder spielen draußen.",
+   "accepted": [
+    "De små barna leker ute."
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E17",
+   "type": "translate_to_de",
+   "question": "De mørke kveldene er koselige med stearinlys.",
+   "accepted": [
+    "Die dunklen Abende sind mit Kerzen gemütlich."
+   ],
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M12-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Von wann ist das rote Haus?",
+   "audio": "Nei, det røde huset er fra 1702, etter den store brannen.",
+   "options": [
+    "1702",
+    "Aus dem Mittelalter",
+    "1902"
+   ],
+   "answer": "1702"
+  },
+  {
+   "id": "A2-M12-L01-E19",
+   "type": "dictation",
+   "audio": "Den smale gata er stengt i dag.",
+   "explanation": "Die schmale Straße ist heute gesperrt."
+  },
+  {
+   "id": "A2-M12-L01-E20",
+   "type": "dictation",
+   "audio": "Det norske flagget er rødt, hvitt og blått.",
+   "explanation": "Die norwegische Flagge ist rot, weiß und blau."
+  },
+  {
+   "id": "A2-M12-L01-E21",
+   "type": "describe_situation",
+   "task": "Beschreibe deine Straße oder dein Viertel in 5 Sätzen mit doppelter Bestimmtheit.",
+   "useWords": [
+    "den gamle",
+    "det store",
+    "de små",
+    "den nye"
+   ],
+   "sample": "I den lange gata min er det mange butikker. Det store kjøpesenteret ligger på hjørnet. De små kafeene er koselige. Den nye parken er fin om sommeren. Det gamle biblioteket er stengt på søndager.",
+   "criteria": [
+    "den/det/de + Adjektiv-e + bestimmtes Substantiv.",
+    "Genus richtig."
+   ]
+  },
+  {
+   "id": "A2-M12-L01-E22",
+   "type": "speak_record",
+   "text": "Her ser dere de gamle husene på Bryggen.",
+   "translation": "Hier seht ihr die alten Häuser auf Bryggen."
+  }
+ ]
+}

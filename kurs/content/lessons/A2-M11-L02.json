@@ -1,0 +1,458 @@
+{
+ "id": "A2-M11-L02",
+ "level": "A2",
+ "module": 11,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Min nye jobb: Possessiv und Adjektiv",
+ "objectives": [
+  "Possessiv + Adjektiv + Substantiv bilden",
+  "Beide Stellungen des Possessivs kennen",
+  "Mit «egen» ausdrücken, dass etwas jemandem selbst gehört"
+ ],
+ "prerequisites": [
+  "A2-M11-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-poss-adj",
+   "title": "Possessiv vor dem Substantiv + Adjektiv",
+   "explanation": [
+    "Steht das Possessiv VOR dem Substantiv, ist das Substantiv unbestimmt und das Adjektiv bestimmt (-e): min nye jobb, mitt gamle hus, mine beste venner.",
+    "Steht das Possessiv NACH dem Substantiv (häufiger im Gespräch), steht vor dem Adjektiv «den/det/de» und das Substantiv ist bestimmt: den nye jobben min, det gamle huset mitt.",
+    "Beide Varianten bedeuten dasselbe. Die Variante mit vorangestelltem Possessiv betont den Besitzer: Det er MIN bil, ikke din.",
+    "egen (eigen): min egen bil, mitt eget rom, mine egne barn."
+   ],
+   "table": {
+    "head": [
+     "Possessiv vorn",
+     "Possessiv hinten"
+    ],
+    "rows": [
+     [
+      "min nye jobb",
+      "den nye jobben min"
+     ],
+     [
+      "mitt gamle hus",
+      "det gamle huset mitt"
+     ],
+     [
+      "mine beste venner",
+      "de beste vennene mine"
+     ],
+     [
+      "hennes lille datter",
+      "den lille dattera hennes"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Min nye jobb er spennende.",
+     "de": "Meine neue Stelle ist spannend."
+    },
+    {
+     "no": "Det gamle huset vårt er solgt.",
+     "de": "Unser altes Haus ist verkauft."
+    },
+    {
+     "no": "Hun har sitt eget firma.",
+     "de": "Sie hat ihre eigene Firma."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "min ny jobb",
+     "right": "min nye jobb",
+     "why": "Nach Possessiv: bestimmte Adjektivform."
+    },
+    {
+     "wrong": "min nye jobben",
+     "right": "min nye jobb",
+     "why": "Possessiv vorn → Substantiv unbestimmt."
+    },
+    {
+     "wrong": "nye jobben min",
+     "right": "den nye jobben min",
+     "why": "Mit Adjektiv: den davor."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "egen",
+   "translation": "eigen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "eget",
+    "plural": "egne",
+    "definite": "egne"
+   },
+   "example": "Jeg har mitt eget rom.",
+   "exampleTranslation": "Ich habe mein eigenes Zimmer."
+  },
+  {
+   "word": "beste",
+   "translation": "beste(r)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "beste",
+    "plural": "beste"
+   },
+   "example": "Hun er min beste venninne.",
+   "exampleTranslation": "Sie ist meine beste Freundin."
+  },
+  {
+   "word": "forrige",
+   "translation": "vorige(r), letzte(r)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forrige",
+    "plural": "forrige"
+   },
+   "example": "Min forrige jobb var kjedelig.",
+   "exampleTranslation": "Meine letzte Stelle war langweilig."
+  },
+  {
+   "word": "firma",
+   "gender": "n",
+   "translation": "Firma",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "firmaet",
+    "indefPl": "firmaer",
+    "defPl": "firmaene"
+   },
+   "example": "Hun har sitt eget firma.",
+   "exampleTranslation": "Sie hat ihre eigene Firma."
+  },
+  {
+   "word": "venninne",
+   "gender": "f",
+   "translation": "Freundin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "venninna",
+    "indefPl": "venninner",
+    "defPl": "venninnene"
+   },
+   "example": "Min beste venninne bor i Oslo.",
+   "exampleTranslation": "Meine beste Freundin wohnt in Oslo."
+  },
+  {
+   "word": "sjef",
+   "gender": "m",
+   "translation": "Chef, Chefin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sjefen",
+    "indefPl": "sjefer",
+    "defPl": "sjefene"
+   },
+   "example": "Den nye sjefen min er hyggelig.",
+   "exampleTranslation": "Meine neue Chefin ist nett."
+  },
+  {
+   "word": "arbeidsplass",
+   "gender": "m",
+   "translation": "Arbeitsplatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidsplassen",
+    "indefPl": "arbeidsplasser",
+    "defPl": "arbeidsplassene"
+   },
+   "example": "Min nye arbeidsplass ligger i sentrum.",
+   "exampleTranslation": "Mein neuer Arbeitsplatz liegt im Zentrum."
+  },
+  {
+   "word": "trives",
+   "translation": "sich wohlfühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trives",
+    "preteritum": "trivdes",
+    "perfektum": "har trivdes"
+   },
+   "example": "Jeg trives i den nye jobben min.",
+   "exampleTranslation": "Ich fühle mich in meiner neuen Stelle wohl."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Min nye sjef er veldig hyggelig.",
+   "de": "Meine neue Chefin ist sehr nett."
+  },
+  {
+   "no": "Den forrige jobben min var kjedelig.",
+   "de": "Meine letzte Stelle war langweilig."
+  },
+  {
+   "no": "Barna har hvert sitt eget rom.",
+   "de": "Die Kinder haben jedes ihr eigenes Zimmer."
+  },
+  {
+   "no": "Mine beste venner bor i Tyskland.",
+   "de": "Meine besten Freunde wohnen in Deutschland."
+  },
+  {
+   "no": "Jeg trives godt på den nye arbeidsplassen min.",
+   "de": "Ich fühle mich an meinem neuen Arbeitsplatz wohl."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ny jobb",
+   "situation": "Zwei alte Freunde treffen sich zufällig.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ola",
+    "B": "Kari"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Jeg hørte at du har fått ny jobb?",
+     "translation": "Hallo! Ich habe gehört, du hast eine neue Stelle?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja! Den nye jobben min er i et lite IT-firma.",
+     "translation": "Ja! Meine neue Stelle ist in einer kleinen IT-Firma."
+    },
+    {
+     "speaker": "A",
+     "text": "Trives du bedre enn i den forrige jobben din?",
+     "translation": "Fühlst du dich wohler als in deiner letzten Stelle?"
+    },
+    {
+     "speaker": "B",
+     "text": "Mye bedre. Min nye sjef er fantastisk, og jeg har mitt eget kontor.",
+     "translation": "Viel wohler. Meine neue Chefin ist fantastisch, und ich habe mein eigenes Büro."
+    },
+    {
+     "speaker": "A",
+     "text": "Eget kontor! Det har ikke jeg en gang.",
+     "translation": "Ein eigenes Büro! Das habe nicht mal ich."
+    },
+    {
+     "speaker": "B",
+     "text": "Kanskje du også trenger en ny jobb?",
+     "translation": "Vielleicht brauchst du auch eine neue Stelle?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M11-L02-E01",
+   "type": "choose_word",
+   "sentence": "Min ___ jobb er spennende.",
+   "sentenceTranslation": "Meine neue Stelle ist spannend.",
+   "options": [
+    "nye",
+    "ny",
+    "nytt"
+   ],
+   "answer": "nye",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det gamle ___ mitt er solgt.",
+   "sentenceTranslation": "Mein altes Haus ist verkauft.",
+   "options": [
+    "huset",
+    "hus",
+    "husene"
+   ],
+   "answer": "huset",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg har mitt ___ rom.",
+   "sentenceTranslation": "Ich habe mein eigenes Zimmer.",
+   "options": [
+    "eget",
+    "egen",
+    "egne"
+   ],
+   "answer": "eget",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E04",
+   "type": "choose_word",
+   "sentence": "Mine ___ venner bor i Tyskland.",
+   "sentenceTranslation": "Meine besten Freunde wohnen in Deutschland.",
+   "options": [
+    "beste",
+    "best",
+    "bedre"
+   ],
+   "answer": "beste",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E05",
+   "type": "make_question",
+   "prompt": "Schreibe die andere Variante",
+   "question": "min nye jobb",
+   "questionNote": "Possessiv nach hinten",
+   "accepted": [
+    "den nye jobben min"
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E06",
+   "type": "make_question",
+   "prompt": "Schreibe die andere Variante",
+   "question": "det store rommet vårt",
+   "questionNote": "Possessiv nach vorn",
+   "accepted": [
+    "vårt store rom"
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E07",
+   "type": "make_question",
+   "prompt": "Schreibe die andere Variante",
+   "question": "mine gamle sko",
+   "questionNote": "Possessiv nach hinten",
+   "accepted": [
+    "de gamle skoene mine"
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E08",
+   "type": "fix_error",
+   "question": "Min ny sykkel er rød.",
+   "accepted": [
+    "Min nye sykkel er rød."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Possessiv: nye.",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E09",
+   "type": "fix_error",
+   "question": "Min nye sykkelen er rød.",
+   "accepted": [
+    "Min nye sykkel er rød."
+   ],
+   "errorKind": "form",
+   "explanation": "Possessiv vorn → Substantiv unbestimmt.",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E10",
+   "type": "fix_error",
+   "question": "Nye bilen min er rask.",
+   "accepted": [
+    "Den nye bilen min er rask."
+   ],
+   "errorKind": "missing",
+   "explanation": "Mit Adjektiv braucht man «den».",
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E11",
+   "type": "translate_to_no",
+   "question": "Meine neue Chefin ist sehr nett.",
+   "accepted": [
+    "Min nye sjef er veldig hyggelig.",
+    "Den nye sjefen min er veldig hyggelig."
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich habe mein eigenes Büro.",
+   "accepted": [
+    "Jeg har mitt eget kontor."
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E13",
+   "type": "translate_to_no",
+   "question": "Unser altes Haus ist verkauft.",
+   "accepted": [
+    "Det gamle huset vårt er solgt.",
+    "Vårt gamle hus er solgt."
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E14",
+   "type": "translate_to_de",
+   "question": "Jeg trives godt på den nye arbeidsplassen min.",
+   "accepted": [
+    "Ich fühle mich an meinem neuen Arbeitsplatz wohl.",
+    "Ich fühle mich an meinem neuen Arbeitsplatz gut."
+   ],
+   "rule": "A2-poss-adj"
+  },
+  {
+   "id": "A2-M11-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Wo arbeitet Kari jetzt?",
+   "audio": "Den nye jobben min er i et lite IT-firma.",
+   "options": [
+    "In einer kleinen IT-Firma",
+    "In einem großen Büro",
+    "Zu Hause"
+   ],
+   "answer": "In einer kleinen IT-Firma"
+  },
+  {
+   "id": "A2-M11-L02-E16",
+   "type": "dictation",
+   "audio": "Min nye sjef er veldig hyggelig.",
+   "explanation": "Meine neue Chefin ist sehr nett."
+  },
+  {
+   "id": "A2-M11-L02-E17",
+   "type": "dictation",
+   "audio": "Barna har hvert sitt eget rom.",
+   "explanation": "Die Kinder haben jedes ihr eigenes Zimmer."
+  },
+  {
+   "id": "A2-M11-L02-E18",
+   "type": "open_question",
+   "task": "Vergleiche deine jetzige Wohnung oder Arbeit mit der früheren (4–5 Sätze). Benutze beide Possessiv-Stellungen und «egen».",
+   "useWords": [
+    "min nye",
+    "den gamle … min",
+    "mitt eget",
+    "forrige"
+   ],
+   "sample": "Min nye leilighet er større enn den gamle. Den gamle leiligheten min lå i sentrum. Nå har jeg mitt eget arbeidsrom. Det forrige kjøkkenet mitt var veldig lite. Jeg trives bedre i den nye leiligheten min.",
+   "criteria": [
+    "Possessiv vorn: Substantiv unbestimmt.",
+    "Possessiv hinten: den/det/de + bestimmtes Substantiv.",
+    "egen/eget/egne."
+   ]
+  },
+  {
+   "id": "A2-M11-L02-E19",
+   "type": "speak_record",
+   "text": "Den nye jobben min er spennende, og jeg har mitt eget kontor.",
+   "translation": "Meine neue Stelle ist spannend, und ich habe mein eigenes Büro."
+  }
+ ]
+}

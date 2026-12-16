@@ -1,0 +1,494 @@
+{
+ "id": "A2-M12-L02",
+ "level": "A2",
+ "module": 12,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Denne, dette, disse: dieser und jener",
+ "objectives": [
+  "Demonstrativpronomen denne/dette/disse benutzen",
+  "den/det/de … her/der als Zeigewort kennen",
+  "Demonstrativ + Adjektiv kombinieren"
+ ],
+ "prerequisites": [
+  "A2-M12-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-demonstrativ",
+   "title": "Zeigewörter",
+   "explanation": [
+    "denne (m/f), dette (n), disse (Pl.) = dieser, diese, dieses (nah). Das Substantiv ist BESTIMMT: denne bilen, dette huset, disse skoene.",
+    "den/det/de (betont) = jener, der da: den bilen, det huset. Oft mit her/der: den bilen her (dieses Auto hier), det huset der (das Haus dort).",
+    "Mit Adjektiv: denne nye bilen, dette store huset, disse fine skoene (Adjektiv bestimmt, Substantiv bestimmt).",
+    "Allein stehend: Hva er dette? (Was ist das?) – Dette er min bror."
+   ],
+   "table": {
+    "head": [
+     "",
+     "nah",
+     "fern"
+    ],
+    "rows": [
+     [
+      "m/f",
+      "denne bilen",
+      "den bilen (der)"
+     ],
+     [
+      "n",
+      "dette huset",
+      "det huset (der)"
+     ],
+     [
+      "Pl.",
+      "disse skoene",
+      "de skoene (der)"
+     ],
+     [
+      "mit Adjektiv",
+      "denne røde jakka",
+      "den røde jakka der"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Denne jakka er for liten.",
+     "de": "Diese Jacke ist zu klein."
+    },
+    {
+     "no": "Kan jeg prøve de skoene der?",
+     "de": "Kann ich die Schuhe dort anprobieren?"
+    },
+    {
+     "no": "Dette lille huset er til salgs.",
+     "de": "Dieses kleine Haus steht zum Verkauf."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "denne bil",
+     "right": "denne bilen",
+     "why": "Nach denne: bestimmtes Substantiv."
+    },
+    {
+     "wrong": "denne huset",
+     "right": "dette huset",
+     "why": "Neutrum: dette."
+    },
+    {
+     "wrong": "disse sko",
+     "right": "disse skoene",
+     "why": "Bestimmt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "denne",
+   "translation": "dieser, diese (m/f)",
+   "partOfSpeech": "pronoun",
+   "example": "Denne boka er god.",
+   "exampleTranslation": "Dieses Buch ist gut."
+  },
+  {
+   "word": "dette",
+   "translation": "dieses; das (Neutrum)",
+   "partOfSpeech": "pronoun",
+   "example": "Dette huset er gammelt.",
+   "exampleTranslation": "Dieses Haus ist alt."
+  },
+  {
+   "word": "disse",
+   "translation": "diese (Plural)",
+   "partOfSpeech": "pronoun",
+   "example": "Disse eplene er søte.",
+   "exampleTranslation": "Diese Äpfel sind süß."
+  },
+  {
+   "word": "sko",
+   "gender": "m",
+   "translation": "Schuh",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skoen",
+    "indefPl": "sko",
+    "defPl": "skoene"
+   },
+   "example": "Disse skoene er for små.",
+   "exampleTranslation": "Diese Schuhe sind zu klein."
+  },
+  {
+   "word": "eple",
+   "gender": "n",
+   "translation": "Apfel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eplet",
+    "indefPl": "epler",
+    "defPl": "eplene"
+   },
+   "example": "Disse eplene er fra Hardanger.",
+   "exampleTranslation": "Diese Äpfel sind aus Hardanger."
+  },
+  {
+   "word": "størrelse",
+   "gender": "m",
+   "translation": "Größe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "størrelsen",
+    "indefPl": "størrelser",
+    "defPl": "størrelsene"
+   },
+   "example": "Har du denne i en annen størrelse?",
+   "exampleTranslation": "Haben Sie das in einer anderen Größe?"
+  },
+  {
+   "word": "kasse",
+   "gender": "m",
+   "translation": "Kasse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kassen",
+    "indefPl": "kasser",
+    "defPl": "kassene",
+    "defSgAlt": "kassa"
+   },
+   "example": "Du kan betale i kassen der borte.",
+   "exampleTranslation": "Du kannst dort drüben an der Kasse zahlen."
+  },
+  {
+   "word": "søt",
+   "translation": "süß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "søtt",
+    "plural": "søte",
+    "definite": "søte"
+   },
+   "example": "søte epler",
+   "exampleTranslation": "süße Äpfel"
+  },
+  {
+   "word": "stilig",
+   "translation": "schick",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stilig",
+    "plural": "stilige",
+    "definite": "stilige"
+   },
+   "example": "en stilig kjole",
+   "exampleTranslation": "ein schickes Kleid"
+  },
+  {
+   "word": "passe",
+   "translation": "passen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "passer",
+    "preteritum": "passet",
+    "perfektum": "har passet"
+   },
+   "example": "Passer denne jakka?",
+   "exampleTranslation": "Passt diese Jacke?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Denne kjolen er stilig, men den er for dyr.",
+   "de": "Dieses Kleid ist schick, aber es ist zu teuer."
+  },
+  {
+   "no": "Disse eplene er fra Hardanger.",
+   "de": "Diese Äpfel sind aus Hardanger."
+  },
+  {
+   "no": "Har du denne i en større størrelse?",
+   "de": "Haben Sie das in einer größeren Größe?"
+  },
+  {
+   "no": "Det huset der er over hundre år gammelt.",
+   "de": "Das Haus dort ist über hundert Jahre alt."
+  },
+  {
+   "no": "Hva er dette?",
+   "de": "Was ist das?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På markedet",
+   "situation": "Eine Kundin am Obststand.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Selger"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor kommer disse eplene fra?",
+     "translation": "Woher kommen diese Äpfel?"
+    },
+    {
+     "speaker": "B",
+     "text": "De er fra Hardanger. Disse røde er veldig søte.",
+     "translation": "Sie sind aus Hardanger. Diese roten sind sehr süß."
+    },
+    {
+     "speaker": "A",
+     "text": "Og de grønne der?",
+     "translation": "Und die grünen dort?"
+    },
+    {
+     "speaker": "B",
+     "text": "De er litt sure, men de er perfekte til kake.",
+     "translation": "Sie sind etwas sauer, aber perfekt für Kuchen."
+    },
+    {
+     "speaker": "A",
+     "text": "Da tar jeg en kilo av disse og en halv kilo av de grønne.",
+     "translation": "Dann nehme ich ein Kilo von diesen und ein halbes Kilo von den grünen."
+    },
+    {
+     "speaker": "B",
+     "text": "Vær så god. Det blir åtti kroner.",
+     "translation": "Bitte schön. Das macht achtzig Kronen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M12-L02-E01",
+   "type": "choose_word",
+   "sentence": "___ jakka er for liten.",
+   "sentenceTranslation": "Diese Jacke ist zu klein.",
+   "options": [
+    "Denne",
+    "Dette",
+    "Disse"
+   ],
+   "answer": "Denne",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ huset er til salgs.",
+   "sentenceTranslation": "Dieses Haus steht zum Verkauf.",
+   "options": [
+    "Dette",
+    "Denne",
+    "Disse"
+   ],
+   "answer": "Dette",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E03",
+   "type": "choose_word",
+   "sentence": "___ skoene passer ikke.",
+   "sentenceTranslation": "Diese Schuhe passen nicht.",
+   "options": [
+    "Disse",
+    "Denne",
+    "Dette"
+   ],
+   "answer": "Disse",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E04",
+   "type": "choose_word",
+   "sentence": "Kan jeg prøve den ___ der?",
+   "sentenceTranslation": "Kann ich die Jacke dort anprobieren?",
+   "options": [
+    "jakka",
+    "jakke",
+    "jakkene"
+   ],
+   "answer": "jakka",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E05",
+   "type": "choose_word",
+   "sentence": "Dette ___ huset er gammelt.",
+   "sentenceTranslation": "Dieses kleine Haus ist alt.",
+   "options": [
+    "lille",
+    "lite",
+    "små"
+   ],
+   "answer": "lille",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E06",
+   "type": "word_input",
+   "question": "dieses Buch",
+   "accepted": [
+    "denne boka",
+    "denne boken"
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E07",
+   "type": "word_input",
+   "question": "dieses Haus",
+   "accepted": [
+    "dette huset"
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E08",
+   "type": "word_input",
+   "question": "diese Äpfel",
+   "accepted": [
+    "disse eplene"
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E09",
+   "type": "word_input",
+   "question": "diese schicke Jacke",
+   "accepted": [
+    "denne stilige jakka",
+    "denne stilige jakken"
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E10",
+   "type": "fix_error",
+   "question": "Denne bil er rask.",
+   "accepted": [
+    "Denne bilen er rask."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach denne: bestimmtes Substantiv.",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E11",
+   "type": "fix_error",
+   "question": "Denne eplet er søtt.",
+   "accepted": [
+    "Dette eplet er søtt."
+   ],
+   "errorKind": "gender",
+   "explanation": "Neutrum: dette.",
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E12",
+   "type": "translate_to_no",
+   "question": "Diese Jacke ist zu klein.",
+   "accepted": [
+    "Denne jakka er for liten.",
+    "Denne jakken er for liten."
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E13",
+   "type": "translate_to_no",
+   "question": "Haben Sie das in einer anderen Größe?",
+   "accepted": [
+    "Har du denne i en annen størrelse?",
+    "Har dere denne i en annen størrelse?"
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E14",
+   "type": "translate_to_no",
+   "question": "Das Haus dort ist alt.",
+   "accepted": [
+    "Det huset der er gammelt."
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E15",
+   "type": "translate_to_de",
+   "question": "Disse eplene er fra Hardanger.",
+   "accepted": [
+    "Diese Äpfel sind aus Hardanger."
+   ],
+   "rule": "A2-demonstrativ"
+  },
+  {
+   "id": "A2-M12-L02-E16",
+   "type": "listen_choice",
+   "prompt": "Wofür sind die grünen Äpfel gut?",
+   "audio": "De er litt sure, men de er perfekte til kake.",
+   "options": [
+    "Für Kuchen",
+    "Zum Essen",
+    "Für Saft"
+   ],
+   "answer": "Für Kuchen"
+  },
+  {
+   "id": "A2-M12-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Wie viel kostet alles?",
+   "audio": "Vær så god. Det blir åtti kroner.",
+   "options": [
+    "80 Kronen",
+    "18 Kronen",
+    "800 Kronen"
+   ],
+   "answer": "80 Kronen"
+  },
+  {
+   "id": "A2-M12-L02-E18",
+   "type": "dictation",
+   "audio": "Denne kjolen er stilig, men den er for dyr.",
+   "explanation": "Dieses Kleid ist schick, aber es ist zu teuer."
+  },
+  {
+   "id": "A2-M12-L02-E19",
+   "type": "dictation",
+   "audio": "Har du denne i en større størrelse?",
+   "explanation": "Haben Sie das in einer größeren Größe?"
+  },
+  {
+   "id": "A2-M12-L02-E20",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog im Kleidergeschäft (6 Zeilen) mit denne/dette/disse und den … der.",
+   "useWords": [
+    "denne",
+    "dette",
+    "disse",
+    "den … der",
+    "passer",
+    "størrelse"
+   ],
+   "sample": "A: Kan jeg prøve denne genseren?\nB: Ja, prøverommet er der borte.\nA: Den er for stor. Har du denne i small?\nB: Nei, men de blå genserne der er mindre.\nA: Disse er fine! Hva koster de?\nB: Fire hundre kroner.",
+   "criteria": [
+    "denne/dette/disse + bestimmtes Substantiv.",
+    "Genus richtig."
+   ]
+  },
+  {
+   "id": "A2-M12-L02-E21",
+   "type": "speak_record",
+   "text": "Hvor kommer disse eplene fra?",
+   "translation": "Woher kommen diese Äpfel?"
+  }
+ ]
+}

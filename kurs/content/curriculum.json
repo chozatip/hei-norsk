@@ -576,31 +576,96 @@
      "id": "A2-M10",
      "number": 10,
      "title": "Komparativ und Superlativ",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M10-L01",
+       "title": "Komparativ: større, billigere, mer interessant"
+      },
+      {
+       "id": "A2-M10-L02",
+       "title": "Superlativ: billigst, den største"
+      },
+      {
+       "id": "A2-M10-L03",
+       "title": "God – bedre – best: unregelmäßige Steigerung"
+      }
+     ]
     },
     {
      "id": "A2-M11",
      "number": 11,
      "title": "Bestimmte Form der Adjektive",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M11-L01",
+       "title": "Die bestimmte Form der Adjektive"
+      },
+      {
+       "id": "A2-M11-L02",
+       "title": "Min nye jobb: Possessiv und Adjektiv"
+      },
+      {
+       "id": "A2-M11-L03",
+       "title": "Genitiv: Olas nye bil, Norges største by"
+      }
+     ]
     },
     {
      "id": "A2-M12",
      "number": 12,
      "title": "Doppelte Bestimmtheit",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M12-L01",
+       "title": "Doppelte Bestimmtheit: den store byen"
+      },
+      {
+       "id": "A2-M12-L02",
+       "title": "Denne, dette, disse: dieser und jener"
+      },
+      {
+       "id": "A2-M12-L03",
+       "title": "Ausnahmen: hele dagen, neste uke, samme sted"
+      }
+     ]
     },
     {
      "id": "A2-M13",
      "number": 13,
      "title": "Sin, sitt, sine und andere Possessivformen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M13-L01",
+       "title": "Sin oder hans? Das reflexive Possessiv"
+      },
+      {
+       "id": "A2-M13-L02",
+       "title": "Sin im Haupt- und Nebensatz"
+      },
+      {
+       "id": "A2-M13-L03",
+       "title": "Hvem sin? Besitz erfragen und erklären"
+      }
+     ]
     },
     {
      "id": "A2-M14",
      "number": 14,
      "title": "Reflexive Konstruktionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M14-L01",
+       "title": "Reflexive Verben: glede seg, skynde seg"
+      },
+      {
+       "id": "A2-M14-L02",
+       "title": "Seg selv und hverandre"
+      },
+      {
+       "id": "A2-M14-L03",
+       "title": "Møtes, ses, trives: Verben auf -s"
+      }
+     ]
     },
     {
      "id": "A2-M15",
