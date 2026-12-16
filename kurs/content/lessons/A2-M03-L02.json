@@ -1,0 +1,501 @@
+{
+ "id": "A2-M03-L02",
+ "level": "A2",
+ "module": 3,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Har du noen gang …? Über Erfahrungen sprechen",
+ "objectives": [
+  "Mit dem Perfekt über Lebenserfahrungen sprechen",
+  "noen gang, aldri, mange ganger, allerede benutzen",
+  "Perfekt mit «er» bei Bewegung und Veränderung kennen"
+ ],
+ "prerequisites": [
+  "A2-M03-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-perf-erfaring",
+   "title": "Perfekt für Erfahrungen und Ergebnisse",
+   "explanation": [
+    "Das Perfekt beschreibt Erfahrungen bis jetzt, ohne genaue Zeitangabe: Har du noen gang vært i Nord-Norge? Jeg har aldri smakt lutefisk.",
+    "Es beschreibt auch ein Ergebnis, das jetzt wichtig ist: Jeg har mistet nøkkelen (= ich habe ihn jetzt nicht).",
+    "Typische Wörter: noen gang (jemals), aldri (nie), mange ganger (oft), en gang (einmal), allerede (schon), ennå ikke / ikke ennå (noch nicht), nettopp (gerade eben).",
+    "Wie ikke stehen aldri, allerede und nettopp zwischen «har» und dem Partizip."
+   ],
+   "examples": [
+    {
+     "no": "Har du noen gang sett nordlyset?",
+     "de": "Hast du jemals das Nordlicht gesehen?"
+    },
+    {
+     "no": "Jeg har vært i Tromsø to ganger.",
+     "de": "Ich war zweimal in Tromsø."
+    },
+    {
+     "no": "Hun har nettopp gått.",
+     "de": "Sie ist gerade gegangen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har vært aldri i Bergen.",
+     "right": "Jeg har aldri vært i Bergen.",
+     "why": "«aldri» vor dem Partizip."
+    },
+    {
+     "wrong": "Har du noen gang så nordlyset?",
+     "right": "Har du noen gang sett nordlyset?",
+     "why": "Partizip: sett."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-perf-er",
+   "title": "er kommet, er blitt: Perfekt mit «er»",
+   "explanation": [
+    "Bei einigen Verben der Bewegung und Veränderung kann man das Perfekt auch mit «er» bilden: Hun er kommet / Hun har kommet. Det er blitt kaldt / Det har blitt kaldt.",
+    "Beide Formen sind richtig. Mit «er» betont man den Zustand jetzt: Toget er kommet (= es ist jetzt da).",
+    "Häufig: er kommet, er gått, er reist, er blitt, er flyttet. Mit Objekt steht immer «har»: Hun har flyttet sofaen."
+   ],
+   "examples": [
+    {
+     "no": "Gjestene er kommet.",
+     "de": "Die Gäste sind gekommen."
+    },
+    {
+     "no": "Han er blitt far.",
+     "de": "Er ist Vater geworden."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun er flyttet sofaen.",
+     "right": "Hun har flyttet sofaen.",
+     "why": "Mit Objekt nur «har»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "smake",
+   "translation": "schmecken, probieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smaker",
+    "preteritum": "smakte",
+    "perfektum": "har smakt"
+   },
+   "example": "Har du smakt brunost?",
+   "exampleTranslation": "Hast du Braunkäse probiert?"
+  },
+  {
+   "word": "oppleve",
+   "translation": "erleben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplever",
+    "preteritum": "opplevde",
+    "perfektum": "har opplevd"
+   },
+   "example": "Vi har opplevd mye sammen.",
+   "exampleTranslation": "Wir haben viel zusammen erlebt."
+  },
+  {
+   "word": "besøke",
+   "translation": "besuchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "besøker",
+    "preteritum": "besøkte",
+    "perfektum": "har besøkt"
+   },
+   "example": "Jeg har besøkt Lofoten.",
+   "exampleTranslation": "Ich habe die Lofoten besucht."
+  },
+  {
+   "word": "klatre",
+   "translation": "klettern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klatrer",
+    "preteritum": "klatret",
+    "perfektum": "har klatret"
+   },
+   "example": "Har du klatret i fjellet?",
+   "exampleTranslation": "Bist du schon in den Bergen geklettert?"
+  },
+  {
+   "word": "bade",
+   "translation": "baden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bader",
+    "preteritum": "badet",
+    "perfektum": "har badet"
+   },
+   "example": "Jeg har badet i Nordsjøen.",
+   "exampleTranslation": "Ich habe in der Nordsee gebadet."
+  },
+  {
+   "word": "reise",
+   "translation": "reisen, fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reiser",
+    "preteritum": "reiste",
+    "perfektum": "har reist"
+   },
+   "example": "Hun er reist til Spania.",
+   "exampleTranslation": "Sie ist nach Spanien gefahren."
+  },
+  {
+   "word": "noen gang",
+   "translation": "jemals",
+   "partOfSpeech": "adverb",
+   "example": "Har du noen gang vært i Paris?",
+   "exampleTranslation": "Warst du jemals in Paris?"
+  },
+  {
+   "word": "aldri",
+   "translation": "nie",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har aldri sett snø.",
+   "exampleTranslation": "Ich habe nie Schnee gesehen."
+  },
+  {
+   "word": "nettopp",
+   "translation": "gerade eben",
+   "partOfSpeech": "adverb",
+   "example": "Toget har nettopp gått.",
+   "exampleTranslation": "Der Zug ist gerade abgefahren."
+  },
+  {
+   "word": "nordlys",
+   "gender": "n",
+   "translation": "Nordlicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nordlyset",
+    "indefPl": "nordlys",
+    "defPl": "nordlysene"
+   },
+   "example": "Nordlyset var grønt.",
+   "exampleTranslation": "Das Nordlicht war grün."
+  },
+  {
+   "word": "opplevelse",
+   "gender": "m",
+   "translation": "Erlebnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "opplevelsen",
+    "indefPl": "opplevelser",
+    "defPl": "opplevelsene"
+   },
+   "example": "Det var en fin opplevelse.",
+   "exampleTranslation": "Das war ein schönes Erlebnis."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har du noen gang smakt lutefisk?",
+   "de": "Hast du jemals Lutefisk probiert?"
+  },
+  {
+   "no": "Nei, aldri, og jeg vil ikke heller!",
+   "de": "Nein, nie, und ich will auch nicht!"
+  },
+  {
+   "no": "Jeg har vært i Nord-Norge mange ganger.",
+   "de": "Ich war schon oft in Nordnorwegen."
+  },
+  {
+   "no": "Bussen har nettopp gått.",
+   "de": "Der Bus ist gerade abgefahren."
+  },
+  {
+   "no": "Det er blitt mørkt ute.",
+   "de": "Draußen ist es dunkel geworden."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Har du noen gang …?",
+   "situation": "Zwei neue Kollegen lernen sich in der Kantine kennen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Jonas",
+    "B": "Mira"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du bodd i Norge lenge?",
+     "translation": "Wohnst du schon lange in Norwegen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, bare et år. Men jeg har allerede opplevd mye.",
+     "translation": "Nein, nur ein Jahr. Aber ich habe schon viel erlebt."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du sett nordlyset?",
+     "translation": "Hast du das Nordlicht gesehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, to ganger! Men jeg har aldri gått på ski.",
+     "translation": "Ja, zweimal! Aber ich bin noch nie Ski gefahren."
+    },
+    {
+     "speaker": "A",
+     "text": "Aldri? Da må du bli med meg til Holmenkollen!",
+     "translation": "Nie? Dann musst du mit mir zum Holmenkollen kommen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne, hvis du ikke ler av meg.",
+     "translation": "Gern, wenn du nicht über mich lachst."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M03-L02-E01",
+   "type": "choose_word",
+   "sentence": "Har du ___ vært på Svalbard?",
+   "sentenceTranslation": "Warst du jemals auf Spitzbergen?",
+   "options": [
+    "noen gang",
+    "aldri",
+    "nettopp"
+   ],
+   "answer": "noen gang",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ smakt reinsdyr.",
+   "sentenceTranslation": "Ich habe nie Rentier probiert.",
+   "options": [
+    "aldri",
+    "ikke ennå",
+    "noen gang"
+   ],
+   "answer": "aldri",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E03",
+   "type": "choose_word",
+   "sentence": "Toget har ___ gått.",
+   "sentenceTranslation": "Der Zug ist gerade abgefahren.",
+   "options": [
+    "nettopp",
+    "noen gang",
+    "aldri"
+   ],
+   "answer": "nettopp",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E04",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich war nie in Bergen.",
+   "questionLang": "de",
+   "options": [
+    "Jeg har aldri vært i Bergen.",
+    "Jeg har vært aldri i Bergen.",
+    "Jeg aldri har vært i Bergen."
+   ],
+   "answer": "Jeg har aldri vært i Bergen.",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Sie hat das Sofa verschoben.",
+   "questionLang": "de",
+   "options": [
+    "Hun har flyttet sofaen.",
+    "Hun er flyttet sofaen.",
+    "Hun er flyttet med sofaen."
+   ],
+   "answer": "Hun har flyttet sofaen.",
+   "rule": "A2-perf-er"
+  },
+  {
+   "id": "A2-M03-L02-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Die Gäste sind gekommen.",
+   "questionLang": "de",
+   "options": [
+    "Gjestene er kommet.",
+    "Gjestene er kommer.",
+    "Gjestene har kom."
+   ],
+   "answer": "Gjestene er kommet.",
+   "rule": "A2-perf-er",
+   "explanation": "Auch richtig: Gjestene har kommet."
+  },
+  {
+   "id": "A2-M03-L02-E07",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Du har sett nordlyset.",
+   "accepted": [
+    "Har du sett nordlyset?",
+    "Har du noen gang sett nordlyset?"
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E08",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Hun har vært i Tromsø.",
+   "accepted": [
+    "Har hun vært i Tromsø?",
+    "Har hun noen gang vært i Tromsø?"
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E09",
+   "type": "make_negation",
+   "question": "Jeg har smakt brunost.",
+   "accepted": [
+    "Jeg har ikke smakt brunost.",
+    "Jeg har aldri smakt brunost."
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg har klatret aldri.",
+   "accepted": [
+    "Jeg har aldri klatret."
+   ],
+   "errorKind": "order",
+   "explanation": "«aldri» vor dem Partizip.",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E11",
+   "type": "translate_to_no",
+   "question": "Hast du jemals das Nordlicht gesehen?",
+   "accepted": [
+    "Har du noen gang sett nordlyset?"
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich war zweimal in Tromsø.",
+   "accepted": [
+    "Jeg har vært i Tromsø to ganger.",
+    "Jeg har vært to ganger i Tromsø."
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E13",
+   "type": "translate_to_no",
+   "question": "Er ist Vater geworden.",
+   "accepted": [
+    "Han er blitt far.",
+    "Han har blitt far."
+   ],
+   "rule": "A2-perf-er"
+  },
+  {
+   "id": "A2-M03-L02-E14",
+   "type": "translate_to_de",
+   "question": "Bussen har nettopp gått.",
+   "accepted": [
+    "Der Bus ist gerade abgefahren.",
+    "Der Bus ist gerade weggefahren."
+   ],
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M03-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Was hat Mira noch nie gemacht?",
+   "audio": "Men jeg har aldri gått på ski.",
+   "options": [
+    "Skifahren",
+    "Nordlicht sehen",
+    "In Norwegen wohnen"
+   ],
+   "answer": "Skifahren"
+  },
+  {
+   "id": "A2-M03-L02-E16",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du noen gang vært i Nord-Norge?",
+     "translation": "Warst du jemals in Nordnorwegen?"
+    }
+   ],
+   "options": [
+    "Ja, jeg har vært i Bodø en gang.",
+    "Ja, jeg er i Bodø en gang.",
+    "Nei, jeg har aldri vært ikke der."
+   ],
+   "answer": "Ja, jeg har vært i Bodø en gang."
+  },
+  {
+   "id": "A2-M03-L02-E17",
+   "type": "dictation",
+   "audio": "Har du noen gang smakt lutefisk?",
+   "explanation": "Hast du jemals Lutefisk probiert?"
+  },
+  {
+   "id": "A2-M03-L02-E18",
+   "type": "dictation",
+   "audio": "Det er blitt mørkt ute.",
+   "explanation": "Draußen ist es dunkel geworden."
+  },
+  {
+   "id": "A2-M03-L02-E19",
+   "type": "open_question",
+   "task": "Schreibe 5 Fragen an einen neuen Kollegen mit «Har du noen gang …?» und beantworte zwei davon selbst.",
+   "useWords": [
+    "Har du noen gang …?",
+    "aldri",
+    "en gang",
+    "mange ganger"
+   ],
+   "sample": "Har du noen gang vært i Nord-Norge? Har du noen gang gått på ski? Har du smakt brunost? Har du klatret i fjellet? Har du sett en elg? – Jeg har vært i Bodø en gang. Jeg har aldri sett en elg.",
+   "criteria": [
+    "Fragen mit Verb zuerst.",
+    "Partizipien richtig.",
+    "aldri/en gang an der richtigen Stelle."
+   ]
+  },
+  {
+   "id": "A2-M03-L02-E20",
+   "type": "speak_record",
+   "text": "Har du noen gang sett nordlyset?",
+   "translation": "Hast du jemals das Nordlicht gesehen?"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "id": "A2-M02-L01",
+ "level": "A2",
+ "module": 2,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Die vier Gruppen der regelmäßigen Verben",
+ "objectives": [
+  "Die Gruppe eines regelmäßigen Verbs aus seiner Form erraten",
+  "Sonderfälle wie studere, drømme und bestille richtig bilden",
+  "Präteritum und Partizip zusammen lernen"
+ ],
+ "prerequisites": [
+  "A2-M01-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-pret-grupper",
+   "title": "Welche Endung? Faustregeln",
+   "explanation": [
+    "Gruppe 1 (-et, har -et): Der Stamm endet auf zwei oder mehr Konsonanten: snakke → snakket, hoppe → hoppet, vaske → vasket, huske → husket. Auch viele Verben auf -le, -ne, -re nach kurzem Vokal: åpne → åpnet.",
+    "Gruppe 2 (-te, har -t): Der Stamm endet auf einen Konsonanten: spise → spiste, kjøre → kjørte, lese → leste. Dazu alle Verben auf -ere: studere → studerte, reparere → reparerte. Doppelte Konsonanten fallen weg: drømme → drømte, kjenne → kjente, bestille → bestilte.",
+    "Gruppe 3 (-de, har -d): Der Stamm endet auf -v, -g oder einen Diphthong (ei, øy, au): prøve → prøvde, leve → levde, eie → eide, pleie → pleide.",
+    "Gruppe 4 (-dde, har -dd): einsilbige Verben auf betonten Vokal: bo → bodde, tro → trodde, nå → nådde, bety → betydde.",
+    "Es sind Faustregeln: Lerne bei jedem neuen Verb die drei Formen zusammen (spise – spiste – har spist)."
+   ],
+   "table": {
+    "head": [
+     "Gruppe",
+     "Infinitiv",
+     "Präteritum",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "1",
+      "huske",
+      "husket",
+      "har husket"
+     ],
+     [
+      "2",
+      "kjøre",
+      "kjørte",
+      "har kjørt"
+     ],
+     [
+      "2 (-ere)",
+      "studere",
+      "studerte",
+      "har studert"
+     ],
+     [
+      "2 (mm/nn/ll)",
+      "drømme",
+      "drømte",
+      "har drømt"
+     ],
+     [
+      "3",
+      "prøve",
+      "prøvde",
+      "har prøvd"
+     ],
+     [
+      "4",
+      "bety",
+      "betydde",
+      "har betydd"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun studerte medisin i Bergen.",
+     "de": "Sie hat in Bergen Medizin studiert."
+    },
+    {
+     "no": "Jeg drømte om sommeren.",
+     "de": "Ich habe vom Sommer geträumt."
+    },
+    {
+     "no": "Vi bestilte bord til fire.",
+     "de": "Wir haben einen Tisch für vier bestellt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han studeret.",
+     "right": "Han studerte.",
+     "why": "Verben auf -ere → -te."
+    },
+    {
+     "wrong": "Jeg drømmte.",
+     "right": "Jeg drømte.",
+     "why": "Doppelkonsonant fällt vor -te weg."
+    },
+    {
+     "wrong": "Jeg huskte.",
+     "right": "Jeg husket.",
+     "why": "Zwei Konsonanten (sk) → -et."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "huske",
+   "translation": "sich erinnern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "husker",
+    "preteritum": "husket",
+    "perfektum": "har husket"
+   },
+   "example": "Husket du å kjøpe melk?",
+   "exampleTranslation": "Hast du daran gedacht, Milch zu kaufen?"
+  },
+  {
+   "word": "studere",
+   "translation": "studieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "studerer",
+    "preteritum": "studerte",
+    "perfektum": "har studert"
+   },
+   "example": "Hun studerte i Trondheim.",
+   "exampleTranslation": "Sie hat in Trondheim studiert."
+  },
+  {
+   "word": "reparere",
+   "translation": "reparieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reparerer",
+    "preteritum": "reparerte",
+    "perfektum": "har reparert"
+   },
+   "example": "Han reparerte sykkelen.",
+   "exampleTranslation": "Er hat das Fahrrad repariert."
+  },
+  {
+   "word": "drømme",
+   "translation": "träumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drømmer",
+    "preteritum": "drømte",
+    "perfektum": "har drømt"
+   },
+   "example": "Jeg drømte noe rart.",
+   "exampleTranslation": "Ich habe etwas Seltsames geträumt."
+  },
+  {
+   "word": "kjenne",
+   "translation": "kennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner",
+    "preteritum": "kjente",
+    "perfektum": "har kjent"
+   },
+   "example": "Jeg kjente ingen der.",
+   "exampleTranslation": "Ich kannte dort niemanden."
+  },
+  {
+   "word": "bestille",
+   "translation": "bestellen, buchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestiller",
+    "preteritum": "bestilte",
+    "perfektum": "har bestilt"
+   },
+   "example": "Vi bestilte pizza.",
+   "exampleTranslation": "Wir haben Pizza bestellt."
+  },
+  {
+   "word": "kjøre",
+   "translation": "fahren (Auto)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjører",
+    "preteritum": "kjørte",
+    "perfektum": "har kjørt"
+   },
+   "example": "Hun kjørte til jobben.",
+   "exampleTranslation": "Sie ist zur Arbeit gefahren."
+  },
+  {
+   "word": "åpne",
+   "translation": "öffnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "åpner",
+    "preteritum": "åpnet",
+    "perfektum": "har åpnet"
+   },
+   "example": "Han åpnet vinduet.",
+   "exampleTranslation": "Er hat das Fenster geöffnet."
+  },
+  {
+   "word": "pleie",
+   "translation": "pflegen; gewöhnlich tun",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pleier",
+    "preteritum": "pleide",
+    "perfektum": "har pleid"
+   },
+   "example": "Jeg pleide å gå tur hver dag.",
+   "exampleTranslation": "Früher bin ich jeden Tag spazieren gegangen.",
+   "note": "pleie å + Infinitiv = etwas gewöhnlich tun."
+  },
+  {
+   "word": "bety",
+   "translation": "bedeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betyr",
+    "preteritum": "betydde",
+    "perfektum": "har betydd"
+   },
+   "example": "Hva betyr dette ordet?",
+   "exampleTranslation": "Was bedeutet dieses Wort?"
+  },
+  {
+   "word": "flytte",
+   "translation": "umziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flytter",
+    "preteritum": "flyttet",
+    "perfektum": "har flyttet"
+   },
+   "example": "Vi flyttet til Norge i fjor.",
+   "exampleTranslation": "Wir sind letztes Jahr nach Norwegen gezogen."
+  },
+  {
+   "word": "betale",
+   "translation": "bezahlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betaler",
+    "preteritum": "betalte",
+    "perfektum": "har betalt"
+   },
+   "example": "Jeg betalte med kort.",
+   "exampleTranslation": "Ich habe mit Karte bezahlt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Før pleide jeg å sykle til jobben.",
+   "de": "Früher bin ich immer mit dem Rad zur Arbeit gefahren."
+  },
+  {
+   "no": "Vi flyttet til Stavanger for to år siden.",
+   "de": "Wir sind vor zwei Jahren nach Stavanger gezogen."
+  },
+  {
+   "no": "Han reparerte bilen selv.",
+   "de": "Er hat das Auto selbst repariert."
+  },
+  {
+   "no": "Husket du nøklene?",
+   "de": "Hast du an die Schlüssel gedacht?"
+  },
+  {
+   "no": "Jeg betalte regningen i går.",
+   "de": "Ich habe gestern die Rechnung bezahlt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Da du var student",
+   "situation": "Zwei Kolleginnen reden in der Pause über früher.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mona",
+    "B": "Petra"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor studerte du?",
+     "translation": "Wo hast du studiert?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg studerte økonomi i Leipzig. Etterpå flyttet jeg til Norge.",
+     "translation": "Ich habe in Leipzig Wirtschaft studiert. Danach bin ich nach Norwegen gezogen."
+    },
+    {
+     "speaker": "A",
+     "text": "Kjente du noen her?",
+     "translation": "Kanntest du hier jemanden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, ingen. Men jeg pleide å gå på kafé og snakke med folk.",
+     "translation": "Nein, niemanden. Aber ich bin gewöhnlich ins Café gegangen und habe mit Leuten geredet."
+    },
+    {
+     "speaker": "A",
+     "text": "Lurt! Lærte du norsk på den måten?",
+     "translation": "Clever! Hast du so Norwegisch gelernt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og jeg drømte til og med på norsk etter et år.",
+     "translation": "Ja, und nach einem Jahr habe ich sogar auf Norwegisch geträumt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M02-L01-E01",
+   "type": "verb_conjugation",
+   "question": "å studere → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "studerte"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E02",
+   "type": "verb_conjugation",
+   "question": "å huske → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "husket"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E03",
+   "type": "verb_conjugation",
+   "question": "å drømme → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "drømte"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E04",
+   "type": "verb_conjugation",
+   "question": "å bestille → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "bestilte"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E05",
+   "type": "verb_conjugation",
+   "question": "å pleie → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "pleide"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E06",
+   "type": "verb_conjugation",
+   "question": "å bety → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "betydde"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E07",
+   "type": "verb_conjugation",
+   "question": "å kjøre → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "kjørte"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E08",
+   "type": "verb_conjugation",
+   "question": "å åpne → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "åpnet"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E09",
+   "type": "verb_conjugation",
+   "question": "å reparere → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har reparert",
+    "reparert"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E10",
+   "type": "verb_conjugation",
+   "question": "å drømme → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har drømt",
+    "drømt"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E11",
+   "type": "choose_word",
+   "sentence": "Vi ___ til Norge i 2019.",
+   "sentenceTranslation": "Wir sind 2019 nach Norwegen gezogen.",
+   "options": [
+    "flyttet",
+    "flyttte",
+    "flyttde"
+   ],
+   "answer": "flyttet",
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E12",
+   "type": "choose_word",
+   "sentence": "Han ___ informatikk.",
+   "sentenceTranslation": "Er hat Informatik studiert.",
+   "options": [
+    "studerte",
+    "studeret",
+    "studerde"
+   ],
+   "answer": "studerte",
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E13",
+   "type": "choose_word",
+   "sentence": "Jeg ___ å løpe hver morgen.",
+   "sentenceTranslation": "Früher bin ich jeden Morgen gelaufen.",
+   "options": [
+    "pleide",
+    "pleiet",
+    "pleite"
+   ],
+   "answer": "pleide",
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E14",
+   "type": "fix_error",
+   "question": "Jeg kjennte ingen på festen.",
+   "accepted": [
+    "Jeg kjente ingen på festen."
+   ],
+   "errorKind": "form",
+   "explanation": "«kjenne» → kjente (nn → n).",
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E15",
+   "type": "fix_error",
+   "question": "Vi bestillte et rom.",
+   "accepted": [
+    "Vi bestilte et rom."
+   ],
+   "errorKind": "form",
+   "explanation": "«bestille» → bestilte (ll → l).",
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E16",
+   "type": "change_tense",
+   "question": "Jeg betaler med kort.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Jeg betalte med kort."
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E17",
+   "type": "change_tense",
+   "question": "Hva betyr det?",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Hva betydde det?"
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E18",
+   "type": "translate_to_no",
+   "question": "Sie hat in Bergen Medizin studiert.",
+   "accepted": [
+    "Hun studerte medisin i Bergen.",
+    "Hun har studert medisin i Bergen."
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E19",
+   "type": "translate_to_no",
+   "question": "Wir sind letztes Jahr umgezogen.",
+   "accepted": [
+    "Vi flyttet i fjor.",
+    "I fjor flyttet vi."
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E20",
+   "type": "translate_to_de",
+   "question": "Før pleide jeg å sykle til jobben.",
+   "accepted": [
+    "Früher bin ich immer mit dem Rad zur Arbeit gefahren.",
+    "Früher fuhr ich gewöhnlich mit dem Rad zur Arbeit.",
+    "Früher bin ich mit dem Fahrrad zur Arbeit gefahren."
+   ],
+   "rule": "A2-pret-grupper"
+  },
+  {
+   "id": "A2-M02-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was hat Petra studiert?",
+   "audio": "Jeg studerte økonomi i Leipzig.",
+   "options": [
+    "Wirtschaft",
+    "Medizin",
+    "Informatik"
+   ],
+   "answer": "Wirtschaft"
+  },
+  {
+   "id": "A2-M02-L01-E22",
+   "type": "dictation",
+   "audio": "Vi flyttet til Stavanger for to år siden.",
+   "explanation": "Wir sind vor zwei Jahren nach Stavanger gezogen."
+  },
+  {
+   "id": "A2-M02-L01-E23",
+   "type": "dictation",
+   "audio": "Han reparerte bilen selv.",
+   "explanation": "Er hat das Auto selbst repariert."
+  },
+  {
+   "id": "A2-M02-L01-E24",
+   "type": "open_question",
+   "task": "Erzähle in 5 Sätzen, wie dein Leben vor fünf Jahren war. Benutze pleide å und mindestens vier Verben aus verschiedenen Gruppen.",
+   "useWords": [
+    "pleide å",
+    "bodde",
+    "studerte",
+    "jobbet",
+    "kjente",
+    "flyttet"
+   ],
+   "sample": "For fem år siden bodde jeg i Hamburg. Jeg studerte og jobbet i en butikk. Jeg pleide å sykle overalt. Jeg kjente ikke noen nordmenn. I 2021 flyttet jeg til Oslo.",
+   "criteria": [
+    "Präteritum der richtigen Gruppe.",
+    "pleide å + Infinitiv.",
+    "V2 nach Zeitangaben."
+   ]
+  },
+  {
+   "id": "A2-M02-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg studerte i Leipzig, og etterpå flyttet jeg til Norge.",
+   "translation": "Ich habe in Leipzig studiert, und danach bin ich nach Norwegen gezogen."
+  }
+ ]
+}

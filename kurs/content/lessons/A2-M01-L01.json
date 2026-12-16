@@ -1,0 +1,563 @@
+{
+ "id": "A2-M01-L01",
+ "level": "A2",
+ "module": 1,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Sätze verbinden: og, men, eller, for, så",
+ "objectives": [
+  "Zwei Hauptsätze mit og, men, eller, for und så verbinden",
+  "Die Wortstellung nach diesen Konjunktionen sicher anwenden",
+  "Längere Sätze über den Alltag bilden"
+ ],
+ "prerequisites": [
+  "A1-M15-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-konj-hoved",
+   "title": "Nebenordnende Konjunktionen",
+   "explanation": [
+    "og (und), men (aber), eller (oder), for (denn) und så (also, deshalb) verbinden zwei Hauptsätze.",
+    "Die Konjunktion zählt nicht als Satzglied: Danach kommt ein normaler Hauptsatz mit Subjekt und Verb. Jeg er trøtt, for jeg sov dårlig.",
+    "Vor men, for und så steht meistens ein Komma. Vor og und eller nur, wenn beide Sätze ein eigenes Subjekt haben und lang sind.",
+    "«så» im Sinne von «deshalb» ist eine Konjunktion: Det regner, så vi blir hjemme. Wenn «så» «dann» bedeutet und am Satzanfang steht, ist es ein Adverb und braucht Inversion: Så gikk vi hjem."
+   ],
+   "formula": "Hauptsatz + (Komma) + og/men/eller/for/så + Subjekt + Verb …",
+   "table": {
+    "head": [
+     "Konjunktion",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "og",
+      "und",
+      "Jeg jobber, og hun studerer."
+     ],
+     [
+      "men",
+      "aber",
+      "Det er kaldt, men sola skinner."
+     ],
+     [
+      "eller",
+      "oder",
+      "Vil du ha te, eller vil du ha kaffe?"
+     ],
+     [
+      "for",
+      "denn",
+      "Jeg blir hjemme, for jeg er syk."
+     ],
+     [
+      "så",
+      "deshalb, also",
+      "Jeg er syk, så jeg blir hjemme."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg liker sommer, men jeg elsker vinter.",
+     "de": "Ich mag den Sommer, aber ich liebe den Winter."
+    },
+    {
+     "no": "Bussen var sen, så jeg kom for sent.",
+     "de": "Der Bus war spät, deshalb bin ich zu spät gekommen."
+    },
+    {
+     "no": "Hun tar ikke bilen, for hun liker å sykle.",
+     "de": "Sie nimmt nicht das Auto, denn sie fährt gern Rad."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er sulten, for har jeg ikke spist.",
+     "right": "Jeg er sulten, for jeg har ikke spist.",
+     "why": "Nach «for» steht ein normaler Hauptsatz: Subjekt vor Verb."
+    },
+    {
+     "wrong": "Det regner, så blir vi hjemme.",
+     "right": "Det regner, så vi blir hjemme.",
+     "why": "«så» = deshalb: keine Inversion."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-derfor",
+   "title": "derfor, likevel, dessuten: Adverbien mit Inversion",
+   "explanation": [
+    "derfor (deshalb), likevel (trotzdem) und dessuten (außerdem) sind Adverbien, keine Konjunktionen.",
+    "Stehen sie am Satzanfang, zählen sie als erstes Satzglied: Danach kommt sofort das Verb (V2). Derfor blir jeg hjemme.",
+    "Vergleiche: …, så jeg blir hjemme (Konjunktion, keine Inversion) – Derfor blir jeg hjemme (Adverb, Inversion)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg har ikke bil. Derfor tar jeg bussen.",
+     "de": "Ich habe kein Auto. Deshalb nehme ich den Bus."
+    },
+    {
+     "no": "Det var dyrt. Likevel kjøpte hun det.",
+     "de": "Es war teuer. Trotzdem hat sie es gekauft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Derfor jeg tar bussen.",
+     "right": "Derfor tar jeg bussen.",
+     "why": "Nach «derfor» am Anfang kommt das Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "men",
+   "translation": "aber",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg vil, men jeg kan ikke.",
+   "exampleTranslation": "Ich will, aber ich kann nicht."
+  },
+  {
+   "word": "eller",
+   "translation": "oder",
+   "partOfSpeech": "conjunction",
+   "example": "Kommer du i dag eller i morgen?",
+   "exampleTranslation": "Kommst du heute oder morgen?"
+  },
+  {
+   "word": "for",
+   "translation": "denn",
+   "partOfSpeech": "conjunction",
+   "example": "Vi går inn, for det er kaldt.",
+   "exampleTranslation": "Wir gehen hinein, denn es ist kalt."
+  },
+  {
+   "word": "så",
+   "translation": "deshalb, also",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg var trøtt, så jeg la meg tidlig.",
+   "exampleTranslation": "Ich war müde, deshalb bin ich früh ins Bett gegangen."
+  },
+  {
+   "word": "likevel",
+   "translation": "trotzdem",
+   "partOfSpeech": "adverb",
+   "example": "Det regnet, men vi gikk likevel.",
+   "exampleTranslation": "Es regnete, aber wir gingen trotzdem."
+  },
+  {
+   "word": "dessuten",
+   "translation": "außerdem",
+   "partOfSpeech": "adverb",
+   "example": "Leiligheten er stor. Dessuten er den billig.",
+   "exampleTranslation": "Die Wohnung ist groß. Außerdem ist sie billig."
+  },
+  {
+   "word": "derfor",
+   "translation": "deshalb",
+   "partOfSpeech": "adverb",
+   "example": "Jeg er syk. Derfor blir jeg hjemme.",
+   "exampleTranslation": "Ich bin krank. Deshalb bleibe ich zu Hause."
+  },
+  {
+   "word": "sliten",
+   "translation": "erschöpft, müde",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "slitent",
+    "plural": "slitne"
+   },
+   "example": "Jeg er helt sliten i dag.",
+   "exampleTranslation": "Ich bin heute völlig erschöpft."
+  },
+  {
+   "word": "bli",
+   "translation": "bleiben; werden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir",
+    "preteritum": "ble",
+    "perfektum": "har blitt"
+   },
+   "example": "Vi blir hjemme i kveld.",
+   "exampleTranslation": "Wir bleiben heute Abend zu Hause."
+  },
+  {
+   "word": "rekke",
+   "translation": "schaffen, erreichen (rechtzeitig)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rekker",
+    "preteritum": "rakk",
+    "perfektum": "har rukket"
+   },
+   "example": "Jeg rakk ikke bussen.",
+   "exampleTranslation": "Ich habe den Bus nicht erwischt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg jobber i Oslo, men jeg bor i Drammen.",
+   "de": "Ich arbeite in Oslo, aber ich wohne in Drammen."
+  },
+  {
+   "no": "Vil du gå på kino, eller skal vi se en film hjemme?",
+   "de": "Willst du ins Kino gehen, oder sollen wir zu Hause einen Film sehen?"
+  },
+  {
+   "no": "Jeg tar paraply, for det skal regne.",
+   "de": "Ich nehme einen Schirm, denn es soll regnen."
+  },
+  {
+   "no": "Det var sent, så vi tok taxi.",
+   "de": "Es war spät, also haben wir ein Taxi genommen."
+  },
+  {
+   "no": "Han var syk. Likevel gikk han på jobb.",
+   "de": "Er war krank. Trotzdem ist er zur Arbeit gegangen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En lang dag",
+   "situation": "Zwei Freundinnen telefonieren am Abend.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Sara"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Kommer du på trening i kveld?",
+     "translation": "Hallo! Kommst du heute Abend zum Training?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg er helt sliten, for jeg har jobbet i ti timer.",
+     "translation": "Nein, ich bin völlig erschöpft, denn ich habe zehn Stunden gearbeitet."
+    },
+    {
+     "speaker": "A",
+     "text": "Stakkars! Skal vi heller ta en kaffe i morgen?",
+     "translation": "Du Arme! Sollen wir lieber morgen einen Kaffee trinken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne, men jeg slutter ikke før fire.",
+     "translation": "Gern, aber ich höre nicht vor vier auf."
+    },
+    {
+     "speaker": "A",
+     "text": "Det går bra. Jeg har fri i morgen, så jeg kan vente.",
+     "translation": "Das ist kein Problem. Ich habe morgen frei, also kann ich warten."
+    },
+    {
+     "speaker": "B",
+     "text": "Supert! Da ses vi i morgen.",
+     "translation": "Super! Dann sehen wir uns morgen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M01-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er sulten, ___ jeg har ikke spist frokost.",
+   "sentenceTranslation": "Ich habe Hunger, denn ich habe nicht gefrühstückt.",
+   "options": [
+    "for",
+    "så",
+    "eller"
+   ],
+   "answer": "for",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det regner, ___ vi tar bussen.",
+   "sentenceTranslation": "Es regnet, deshalb nehmen wir den Bus.",
+   "options": [
+    "så",
+    "for",
+    "men"
+   ],
+   "answer": "så",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun er ung, ___ hun er veldig flink.",
+   "sentenceTranslation": "Sie ist jung, aber sie ist sehr tüchtig.",
+   "options": [
+    "men",
+    "eller",
+    "så"
+   ],
+   "answer": "men",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vil du ha te, ___ vil du ha kaffe?",
+   "sentenceTranslation": "Möchtest du Tee, oder möchtest du Kaffee?",
+   "options": [
+    "eller",
+    "og",
+    "for"
+   ],
+   "answer": "eller",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich bin müde, deshalb gehe ich ins Bett.",
+   "questionLang": "de",
+   "options": [
+    "Jeg er trøtt, så jeg legger meg.",
+    "Jeg er trøtt, så legger jeg meg.",
+    "Jeg er trøtt, for jeg legger meg."
+   ],
+   "answer": "Jeg er trøtt, så jeg legger meg.",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Deshalb nehme ich den Bus.",
+   "questionLang": "de",
+   "options": [
+    "Derfor tar jeg bussen.",
+    "Derfor jeg tar bussen.",
+    "Så tar jeg bussen derfor."
+   ],
+   "answer": "Derfor tar jeg bussen.",
+   "rule": "A2-derfor"
+  },
+  {
+   "id": "A2-M01-L01-E07",
+   "type": "gap_fill",
+   "sentence": "Det var dyrt. ___ kjøpte vi det.",
+   "sentenceTranslation": "Es war teuer. Trotzdem haben wir es gekauft.",
+   "accepted": [
+    "Likevel"
+   ],
+   "rule": "A2-derfor"
+  },
+  {
+   "id": "A2-M01-L01-E08",
+   "type": "gap_fill",
+   "sentence": "Jeg har ikke bil. ___ sykler jeg.",
+   "sentenceTranslation": "Ich habe kein Auto. Deshalb fahre ich Rad.",
+   "accepted": [
+    "Derfor"
+   ],
+   "rule": "A2-derfor"
+  },
+  {
+   "id": "A2-M01-L01-E09",
+   "type": "build_sentence",
+   "question": "Ich bleibe zu Hause, denn ich bin krank.",
+   "tokens": [
+    "Jeg",
+    "blir",
+    "hjemme,",
+    "for",
+    "jeg",
+    "er",
+    "syk."
+   ],
+   "distractors": [
+    "er",
+    "så"
+   ],
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E10",
+   "type": "build_sentence",
+   "question": "Es war kalt, aber die Sonne schien.",
+   "tokens": [
+    "Det",
+    "var",
+    "kaldt,",
+    "men",
+    "sola",
+    "skinte."
+   ],
+   "distractors": [
+    "eller"
+   ],
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E11",
+   "type": "translate_to_no",
+   "question": "Ich wohne in Bergen, aber ich arbeite in Oslo.",
+   "accepted": [
+    "Jeg bor i Bergen, men jeg jobber i Oslo.",
+    "Jeg bor i Bergen, men jobber i Oslo."
+   ],
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E12",
+   "type": "translate_to_no",
+   "question": "Der Bus war spät, deshalb bin ich zu spät gekommen.",
+   "accepted": [
+    "Bussen var sen, så jeg kom for sent.",
+    "Bussen var forsinket, så jeg kom for sent."
+   ],
+   "rule": "A2-konj-hoved",
+   "hints": [
+    {
+     "match": "så kom jeg",
+     "kind": "order",
+     "explanation": "«så» = deshalb: keine Inversion – så jeg kom."
+    }
+   ]
+  },
+  {
+   "id": "A2-M01-L01-E13",
+   "type": "translate_to_no",
+   "question": "Er ist krank. Trotzdem arbeitet er.",
+   "accepted": [
+    "Han er syk. Likevel jobber han.",
+    "Han er syk. Likevel arbeider han."
+   ],
+   "rule": "A2-derfor",
+   "hints": [
+    {
+     "match": "likevel han",
+     "kind": "order",
+     "explanation": "Nach «likevel» am Anfang kommt das Verb."
+    }
+   ]
+  },
+  {
+   "id": "A2-M01-L01-E14",
+   "type": "fix_error",
+   "question": "Jeg tar paraply, for skal det regne.",
+   "accepted": [
+    "Jeg tar paraply, for det skal regne."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach «for» steht ein normaler Hauptsatz.",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E15",
+   "type": "fix_error",
+   "question": "Derfor vi blir hjemme.",
+   "accepted": [
+    "Derfor blir vi hjemme."
+   ],
+   "errorKind": "order",
+   "explanation": "«derfor» am Satzanfang → Verb an zweiter Stelle.",
+   "rule": "A2-derfor"
+  },
+  {
+   "id": "A2-M01-L01-E16",
+   "type": "choose_translation",
+   "question": "Jeg rakk ikke bussen, så jeg gikk.",
+   "options": [
+    "Ich habe den Bus nicht erwischt, also bin ich gelaufen.",
+    "Ich bin gelaufen, denn ich habe den Bus erwischt.",
+    "Ich habe den Bus erwischt und bin gelaufen."
+   ],
+   "answer": "Ich habe den Bus nicht erwischt, also bin ich gelaufen.",
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E17",
+   "type": "translate_to_de",
+   "question": "Leiligheten er liten, men den er billig.",
+   "accepted": [
+    "Die Wohnung ist klein, aber sie ist billig.",
+    "Die Wohnung ist klein, aber billig."
+   ],
+   "rule": "A2-konj-hoved"
+  },
+  {
+   "id": "A2-M01-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Warum kommt Sara nicht zum Training?",
+   "audio": "Nei, jeg er helt sliten, for jeg har jobbet i ti timer.",
+   "options": [
+    "Sie hat zehn Stunden gearbeitet.",
+    "Sie ist krank.",
+    "Sie hat keine Zeit."
+   ],
+   "answer": "Sie hat zehn Stunden gearbeitet."
+  },
+  {
+   "id": "A2-M01-L01-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi gå på tur i dag?",
+     "translation": "Sollen wir heute wandern gehen?"
+    }
+   ],
+   "options": [
+    "Gjerne, men ikke før klokka to.",
+    "Gjerne, men ikke før to klokka.",
+    "Ja, for vi er tur."
+   ],
+   "answer": "Gjerne, men ikke før klokka to."
+  },
+  {
+   "id": "A2-M01-L01-E20",
+   "type": "dictation",
+   "audio": "Det var sent, så vi tok taxi.",
+   "explanation": "Es war spät, also haben wir ein Taxi genommen."
+  },
+  {
+   "id": "A2-M01-L01-E21",
+   "type": "dictation",
+   "audio": "Han var syk. Likevel gikk han på jobb.",
+   "explanation": "Er war krank. Trotzdem ist er zur Arbeit gegangen."
+  },
+  {
+   "id": "A2-M01-L01-E22",
+   "type": "open_question",
+   "task": "Beschreibe deinen Tag gestern in 5 Sätzen. Verbinde die Sätze mit og, men, for, så und mindestens einmal derfor oder likevel.",
+   "useWords": [
+    "og",
+    "men",
+    "for",
+    "så",
+    "derfor",
+    "likevel"
+   ],
+   "sample": "I går sto jeg opp tidlig, for jeg skulle på jobb. Det regnet, så jeg tok bussen. Jeg jobbet hele dagen, men det var ikke så mye å gjøre. Etterpå var jeg sliten. Likevel gikk jeg på trening.",
+   "criteria": [
+    "Nach og/men/for/så: Subjekt vor Verb.",
+    "Nach derfor/likevel am Satzanfang: Verb vor Subjekt.",
+    "Komma vor men, for und så."
+   ]
+  },
+  {
+   "id": "A2-M01-L01-E23",
+   "type": "speak_record",
+   "text": "Jeg er sliten, for jeg har jobbet hele dagen.",
+   "translation": "Ich bin erschöpft, denn ich habe den ganzen Tag gearbeitet."
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "id": "A2-M01-L03",
+ "level": "A2",
+ "module": 1,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Alle, hver, ingen, begge",
+ "objectives": [
+  "Die Pronomen alle, hver, ingen, noen, begge und andre benutzen",
+  "Den Unterschied zwischen hver und alle kennen",
+  "«ingen» und «ikke noen» richtig einsetzen"
+ ],
+ "prerequisites": [
+  "A2-M01-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-kvantor",
+   "title": "Mengenpronomen",
+   "explanation": [
+    "alle (alle): immer Plural. Alle barna, alle elevene. Mit bestimmter Form: alle barna = alle (bestimmten) Kinder.",
+    "hver / hvert (jede, jeder, jedes): immer Singular, Neutrum hvert. Hver dag, hvert år, hver uke.",
+    "begge (beide): Plural, mit bestimmter Form. Begge barna, begge to (alle beide).",
+    "andre (andere): Plural. Andre land, de andre (die anderen). Singular: en annen bil, et annet hus.",
+    "ingen (kein/keine/niemand) und noen (einige/jemand) kennst du schon. ingen steht nicht nach einem Hilfsverb, sondern wird zu «ikke noen»: Jeg har ikke sett noen (nicht: Jeg har sett ingen)."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Form",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "alle",
+      "Plural",
+      "Alle var glade."
+     ],
+     [
+      "hver / hvert",
+      "Singular",
+      "Hver dag, hvert år"
+     ],
+     [
+      "begge",
+      "Plural, bestimmt",
+      "begge barna"
+     ],
+     [
+      "en annen / et annet / andre",
+      "Sg. m/f, n, Pl.",
+      "en annen dag, et annet sted, andre folk"
+     ],
+     [
+      "ingen / ikke noen",
+      "kein, niemand",
+      "Ingen kom. / Jeg så ikke noen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg trener hver dag.",
+     "de": "Ich trainiere jeden Tag."
+    },
+    {
+     "no": "Begge barna går på skolen.",
+     "de": "Beide Kinder gehen zur Schule."
+    },
+    {
+     "no": "Vi tar det en annen gang.",
+     "de": "Wir machen das ein anderes Mal."
+    },
+    {
+     "no": "Ingen svarte.",
+     "de": "Niemand hat geantwortet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "hver dager",
+     "right": "hver dag",
+     "why": "«hver» steht mit Singular."
+    },
+    {
+     "wrong": "hver år",
+     "right": "hvert år",
+     "why": "Neutrum: hvert."
+    },
+    {
+     "wrong": "Jeg har sett ingen.",
+     "right": "Jeg har ikke sett noen.",
+     "why": "Nach Hilfsverb: ikke … noen."
+    },
+    {
+     "wrong": "en annet dag",
+     "right": "en annen dag",
+     "why": "Maskulin: annen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "alle",
+   "translation": "alle",
+   "partOfSpeech": "pronoun",
+   "example": "Alle elsker sommeren.",
+   "exampleTranslation": "Alle lieben den Sommer."
+  },
+  {
+   "word": "hver",
+   "translation": "jeder, jede (Neutrum: hvert)",
+   "partOfSpeech": "pronoun",
+   "example": "Hver morgen drikker jeg kaffe.",
+   "exampleTranslation": "Jeden Morgen trinke ich Kaffee."
+  },
+  {
+   "word": "begge",
+   "translation": "beide",
+   "partOfSpeech": "pronoun",
+   "example": "Begge foreldrene mine jobber.",
+   "exampleTranslation": "Meine Eltern arbeiten beide."
+  },
+  {
+   "word": "annen",
+   "translation": "anderer, andere (Neutrum: annet, Plural: andre)",
+   "partOfSpeech": "pronoun",
+   "example": "Har du en annen størrelse?",
+   "exampleTranslation": "Haben Sie eine andere Größe?"
+  },
+  {
+   "word": "ingen",
+   "translation": "kein, keine; niemand",
+   "partOfSpeech": "pronoun",
+   "example": "Det er ingen hjemme.",
+   "exampleTranslation": "Es ist niemand zu Hause."
+  },
+  {
+   "word": "ingenting",
+   "translation": "nichts",
+   "partOfSpeech": "pronoun",
+   "example": "Jeg har ingenting å gjøre.",
+   "exampleTranslation": "Ich habe nichts zu tun."
+  },
+  {
+   "word": "alt",
+   "translation": "alles",
+   "partOfSpeech": "pronoun",
+   "example": "Alt er klart.",
+   "exampleTranslation": "Alles ist fertig."
+  },
+  {
+   "word": "hverandre",
+   "translation": "einander, sich gegenseitig",
+   "partOfSpeech": "pronoun",
+   "example": "Vi ser hverandre i morgen.",
+   "exampleTranslation": "Wir sehen uns morgen."
+  },
+  {
+   "word": "noen ganger",
+   "translation": "manchmal",
+   "partOfSpeech": "adverb",
+   "example": "Noen ganger jobber jeg hjemme.",
+   "exampleTranslation": "Manchmal arbeite ich zu Hause."
+  },
+  {
+   "word": "gang",
+   "gender": "m",
+   "translation": "Mal",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gangen",
+    "indefPl": "ganger",
+    "defPl": "gangene"
+   },
+   "example": "Det var første gang.",
+   "exampleTranslation": "Es war das erste Mal."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Alle i klassen snakker norsk.",
+   "de": "Alle in der Klasse sprechen Norwegisch."
+  },
+  {
+   "no": "Hvert år reiser vi til Spania.",
+   "de": "Jedes Jahr fahren wir nach Spanien."
+  },
+  {
+   "no": "Begge to er fra Polen.",
+   "de": "Beide sind aus Polen."
+  },
+  {
+   "no": "Jeg forstår ingenting.",
+   "de": "Ich verstehe nichts."
+  },
+  {
+   "no": "De andre kommer senere.",
+   "de": "Die anderen kommen später."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Klassefest",
+   "situation": "Die Lehrerin plant mit einem Kursteilnehmer das Abschlussfest.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lærer",
+    "B": "Ahmed"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kommer alle på festen på fredag?",
+     "translation": "Kommen alle zur Feier am Freitag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nesten alle. Maria og Ivan kan ikke, for begge jobber.",
+     "translation": "Fast alle. Maria und Ivan können nicht, denn beide arbeiten."
+    },
+    {
+     "speaker": "A",
+     "text": "Synd. Skal hver person ta med noe?",
+     "translation": "Schade. Soll jede Person etwas mitbringen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, hver tar med en rett fra hjemlandet sitt.",
+     "translation": "Ja, jede bringt ein Gericht aus ihrem Heimatland mit."
+    },
+    {
+     "speaker": "A",
+     "text": "Flott! Og drikke?",
+     "translation": "Toll! Und Getränke?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ingen problem. Det ordner de andre.",
+     "translation": "Kein Problem. Das organisieren die anderen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M01-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg trener ___ dag.",
+   "sentenceTranslation": "Ich trainiere jeden Tag.",
+   "options": [
+    "hver",
+    "hvert",
+    "alle"
+   ],
+   "answer": "hver",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi reiser til Tromsø ___ år.",
+   "sentenceTranslation": "Wir fahren jedes Jahr nach Tromsø.",
+   "options": [
+    "hvert",
+    "hver",
+    "alle"
+   ],
+   "answer": "hvert",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E03",
+   "type": "choose_word",
+   "sentence": "___ barna er på skolen.",
+   "sentenceTranslation": "Beide Kinder sind in der Schule.",
+   "options": [
+    "Begge",
+    "Hver",
+    "Hvert"
+   ],
+   "answer": "Begge",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E04",
+   "type": "choose_word",
+   "sentence": "Har du en ___ farge?",
+   "sentenceTranslation": "Haben Sie eine andere Farbe?",
+   "options": [
+    "annen",
+    "annet",
+    "andre"
+   ],
+   "answer": "annen",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi bor i et ___ hus nå.",
+   "sentenceTranslation": "Wir wohnen jetzt in einem anderen Haus.",
+   "options": [
+    "annet",
+    "annen",
+    "andre"
+   ],
+   "answer": "annet",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ studentene bestod eksamen.",
+   "sentenceTranslation": "Alle Studenten haben die Prüfung bestanden.",
+   "options": [
+    "Alle",
+    "Hver",
+    "Ingen av"
+   ],
+   "answer": "Alle",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E07",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe niemanden gesehen.",
+   "questionLang": "de",
+   "options": [
+    "Jeg har ikke sett noen.",
+    "Jeg har sett ingen.",
+    "Jeg har ikke sett ingen."
+   ],
+   "answer": "Jeg har ikke sett noen.",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E08",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Niemand war zu Hause.",
+   "questionLang": "de",
+   "options": [
+    "Ingen var hjemme.",
+    "Ikke noen var hjemme.",
+    "Noen var ikke hjemme."
+   ],
+   "answer": "Ingen var hjemme.",
+   "rule": "A2-kvantor",
+   "explanation": "Am Satzanfang als Subjekt: ingen."
+  },
+  {
+   "id": "A2-M01-L03-E09",
+   "type": "gap_fill",
+   "sentence": "Jeg forstår ___.",
+   "sentenceTranslation": "Ich verstehe nichts.",
+   "accepted": [
+    "ingenting"
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E10",
+   "type": "gap_fill",
+   "sentence": "Vi ser ___ i morgen!",
+   "sentenceTranslation": "Wir sehen uns morgen!",
+   "accepted": [
+    "hverandre"
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E11",
+   "type": "fix_error",
+   "question": "Hver dager står jeg opp klokka sju.",
+   "accepted": [
+    "Hver dag står jeg opp klokka sju."
+   ],
+   "errorKind": "form",
+   "explanation": "«hver» + Singular.",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E12",
+   "type": "fix_error",
+   "question": "Vi har kjøpt ingen melk.",
+   "accepted": [
+    "Vi har ikke kjøpt noen melk."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Hilfsverb: ikke … noen.",
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E13",
+   "type": "translate_to_no",
+   "question": "Jedes Jahr fahren wir nach Spanien.",
+   "accepted": [
+    "Hvert år reiser vi til Spania.",
+    "Vi reiser til Spania hvert år."
+   ],
+   "rule": "A2-kvantor",
+   "hints": [
+    {
+     "match": "hver år",
+     "kind": "gender",
+     "explanation": "«år» ist Neutrum: hvert år."
+    }
+   ]
+  },
+  {
+   "id": "A2-M01-L03-E14",
+   "type": "translate_to_no",
+   "question": "Beide Kinder gehen zur Schule.",
+   "accepted": [
+    "Begge barna går på skolen.",
+    "Begge barna går på skole."
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E15",
+   "type": "translate_to_no",
+   "question": "Die anderen kommen später.",
+   "accepted": [
+    "De andre kommer senere."
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E16",
+   "type": "translate_to_de",
+   "question": "Jeg har ingenting å gjøre i dag.",
+   "accepted": [
+    "Ich habe heute nichts zu tun.",
+    "Ich habe nichts zu tun heute."
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E17",
+   "type": "build_sentence",
+   "question": "Alle in der Klasse sprechen Norwegisch.",
+   "tokens": [
+    "Alle",
+    "i",
+    "klassen",
+    "snakker",
+    "norsk."
+   ],
+   "distractors": [
+    "hver"
+   ],
+   "rule": "A2-kvantor"
+  },
+  {
+   "id": "A2-M01-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Warum kommen Maria und Ivan nicht?",
+   "audio": "Maria og Ivan kan ikke, for begge jobber.",
+   "options": [
+    "Beide arbeiten.",
+    "Beide sind krank.",
+    "Sie haben keine Lust."
+   ],
+   "answer": "Beide arbeiten."
+  },
+  {
+   "id": "A2-M01-L03-E19",
+   "type": "dictation",
+   "audio": "Hvert år reiser vi til Spania.",
+   "explanation": "Jedes Jahr fahren wir nach Spanien."
+  },
+  {
+   "id": "A2-M01-L03-E20",
+   "type": "dictation",
+   "audio": "Begge to er fra Polen.",
+   "explanation": "Beide sind aus Polen."
+  },
+  {
+   "id": "A2-M01-L03-E21",
+   "type": "reading",
+   "title": "Familien Berg",
+   "text": [
+    {
+     "no": "Familien Berg bor i et stort hus i Trondheim.",
+     "de": "Die Familie Berg wohnt in einem großen Haus in Trondheim."
+    },
+    {
+     "no": "Begge foreldrene jobber, men på forskjellige steder.",
+     "de": "Beide Eltern arbeiten, aber an verschiedenen Orten."
+    },
+    {
+     "no": "Hver morgen kjører faren barna til skolen.",
+     "de": "Jeden Morgen fährt der Vater die Kinder zur Schule."
+    },
+    {
+     "no": "Alle tre barna spiller fotball, men ingen av dem liker å trene om vinteren.",
+     "de": "Alle drei Kinder spielen Fußball, aber keines von ihnen trainiert gern im Winter."
+    },
+    {
+     "no": "Hvert år reiser familien til hytta i påsken.",
+     "de": "Jedes Jahr fährt die Familie zu Ostern zur Hütte."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer arbeitet?",
+     "options": [
+      "Beide Eltern",
+      "Nur der Vater",
+      "Niemand"
+     ],
+     "answer": "Beide Eltern"
+    },
+    {
+     "q": "Wie viele Kinder hat die Familie?",
+     "options": [
+      "Drei",
+      "Zwei",
+      "Vier"
+     ],
+     "answer": "Drei"
+    },
+    {
+     "q": "Was mögen die Kinder nicht?",
+     "options": [
+      "Im Winter trainieren",
+      "Fußball spielen",
+      "Zur Hütte fahren"
+     ],
+     "answer": "Im Winter trainieren"
+    }
+   ]
+  },
+  {
+   "id": "A2-M01-L03-E22",
+   "type": "open_question",
+   "task": "Beschreibe deine Familie oder deinen Freundeskreis in 4–5 Sätzen mit alle, hver/hvert, begge, ingen und andre.",
+   "useWords": [
+    "alle",
+    "hver",
+    "hvert",
+    "begge",
+    "ingen",
+    "andre"
+   ],
+   "sample": "Jeg har to brødre. Begge bor i Tyskland. Hver søndag snakker vi sammen på telefon. Hvert år møtes alle i familien til jul. Ingen av oss liker å lage mat, så vi spiser ute.",
+   "criteria": [
+    "hver/hvert + Singular.",
+    "alle/begge/andre + Plural.",
+    "ingen nicht nach Hilfsverb."
+   ]
+  },
+  {
+   "id": "A2-M01-L03-E23",
+   "type": "speak_record",
+   "text": "Hver morgen drikker jeg kaffe, men ingen andre i familien gjør det.",
+   "translation": "Jeden Morgen trinke ich Kaffee, aber sonst niemand in der Familie."
+  }
+ ]
+}

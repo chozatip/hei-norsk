@@ -1,0 +1,691 @@
+{
+ "id": "A2-M03-L01",
+ "level": "A2",
+ "module": 3,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Presens perfektum: har spist, har gått",
+ "objectives": [
+  "Das Perfekt mit har + Partizip bilden",
+  "Die Partizipien der vier Gruppen und der unregelmäßigen Verben kennen",
+  "Die Stellung von ikke im Perfekt beherrschen"
+ ],
+ "prerequisites": [
+  "A2-M02-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-perf-form",
+   "title": "Bildung: har + Partizip",
+   "explanation": [
+    "Das Perfekt besteht aus «har» und dem Partizip: jeg har spist, vi har snakket. «har» ist für alle Personen gleich.",
+    "Regelmäßige Partizipien: Gruppe 1 -et (har snakket), Gruppe 2 -t (har spist), Gruppe 3 -d (har prøvd), Gruppe 4 -dd (har bodd).",
+    "Unregelmäßige Partizipien enden oft auf -et oder -t: har skrevet, har funnet, har gått, har sett, har gjort, har sagt, har vært, har hatt, har fått, har tatt.",
+    "Im Hauptsatz stehen ikke und andere kurze Adverbien zwischen «har» und dem Partizip: Jeg har ikke spist. Hun har aldri vært i Bergen.",
+    "Anders als im Deutschen steht das Partizip nicht am Satzende: Jeg har spist frokost (Ich habe gefrühstückt)."
+   ],
+   "formula": "Subjekt + har + (ikke/aldri/allerede) + Partizip + Rest",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präteritum",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "snakke",
+      "snakket",
+      "har snakket"
+     ],
+     [
+      "spise",
+      "spiste",
+      "har spist"
+     ],
+     [
+      "prøve",
+      "prøvde",
+      "har prøvd"
+     ],
+     [
+      "bo",
+      "bodde",
+      "har bodd"
+     ],
+     [
+      "gå",
+      "gikk",
+      "har gått"
+     ],
+     [
+      "se",
+      "så",
+      "har sett"
+     ],
+     [
+      "gjøre",
+      "gjorde",
+      "har gjort"
+     ],
+     [
+      "skrive",
+      "skrev",
+      "har skrevet"
+     ],
+     [
+      "være",
+      "var",
+      "har vært"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har lest boka.",
+     "de": "Ich habe das Buch gelesen."
+    },
+    {
+     "no": "Har du spist?",
+     "de": "Hast du gegessen?"
+    },
+    {
+     "no": "Vi har ikke sett filmen.",
+     "de": "Wir haben den Film nicht gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har boka lest.",
+     "right": "Jeg har lest boka.",
+     "why": "Das Partizip steht direkt nach har (bzw. nach ikke)."
+    },
+    {
+     "wrong": "Jeg har spiset.",
+     "right": "Jeg har spist.",
+     "why": "Gruppe 2: -t."
+    },
+    {
+     "wrong": "Jeg ikke har spist.",
+     "right": "Jeg har ikke spist.",
+     "why": "ikke nach har."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gå",
+   "translation": "gehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går",
+    "preteritum": "gikk",
+    "perfektum": "har gått"
+   },
+   "example": "Hun har gått hjem.",
+   "exampleTranslation": "Sie ist nach Hause gegangen."
+  },
+  {
+   "word": "se",
+   "translation": "sehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser",
+    "preteritum": "så",
+    "perfektum": "har sett"
+   },
+   "example": "Har du sett filmen?",
+   "exampleTranslation": "Hast du den Film gesehen?"
+  },
+  {
+   "word": "ta",
+   "translation": "nehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar",
+    "preteritum": "tok",
+    "perfektum": "har tatt"
+   },
+   "example": "Hvem har tatt pennen min?",
+   "exampleTranslation": "Wer hat meinen Stift genommen?"
+  },
+  {
+   "word": "drikke",
+   "translation": "trinken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drikker",
+    "preteritum": "drakk",
+    "perfektum": "har drukket"
+   },
+   "example": "Jeg har drukket for mye kaffe.",
+   "exampleTranslation": "Ich habe zu viel Kaffee getrunken."
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Jeg har glemt navnet hans.",
+   "exampleTranslation": "Ich habe seinen Namen vergessen."
+  },
+  {
+   "word": "miste",
+   "translation": "verlieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mister",
+    "preteritum": "mistet",
+    "perfektum": "har mistet"
+   },
+   "example": "Jeg har mistet lommeboka.",
+   "exampleTranslation": "Ich habe das Portemonnaie verloren."
+  },
+  {
+   "word": "vaske opp",
+   "translation": "abwaschen, spülen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vasker opp",
+    "preteritum": "vasket opp",
+    "perfektum": "har vasket opp"
+   },
+   "example": "Har du vasket opp?",
+   "exampleTranslation": "Hast du abgewaschen?"
+  },
+  {
+   "word": "rydde",
+   "translation": "aufräumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rydder",
+    "preteritum": "ryddet",
+    "perfektum": "har ryddet"
+   },
+   "example": "Jeg har ryddet rommet.",
+   "exampleTranslation": "Ich habe das Zimmer aufgeräumt."
+  },
+  {
+   "word": "sende",
+   "translation": "schicken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sender",
+    "preteritum": "sendte",
+    "perfektum": "har sendt"
+   },
+   "example": "Jeg har sendt deg en e-post.",
+   "exampleTranslation": "Ich habe dir eine E-Mail geschickt."
+  },
+  {
+   "word": "ordne",
+   "translation": "erledigen, regeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ordner",
+    "preteritum": "ordnet",
+    "perfektum": "har ordnet"
+   },
+   "example": "Jeg har ordnet alt.",
+   "exampleTranslation": "Ich habe alles erledigt."
+  },
+  {
+   "word": "allerede",
+   "translation": "schon, bereits",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har allerede spist.",
+   "exampleTranslation": "Ich habe schon gegessen."
+  },
+  {
+   "word": "ennå",
+   "translation": "noch",
+   "partOfSpeech": "adverb",
+   "example": "Har du ikke gjort det ennå?",
+   "exampleTranslation": "Hast du das noch nicht gemacht?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har du vasket opp?",
+   "de": "Hast du abgewaschen?"
+  },
+  {
+   "no": "Nei, men jeg har ryddet stua.",
+   "de": "Nein, aber ich habe das Wohnzimmer aufgeräumt."
+  },
+  {
+   "no": "Hun har glemt nøklene igjen.",
+   "de": "Sie hat die Schlüssel schon wieder vergessen."
+  },
+  {
+   "no": "Vi har allerede bestilt bord.",
+   "de": "Wir haben schon einen Tisch bestellt."
+  },
+  {
+   "no": "Jeg har ikke sendt søknaden ennå.",
+   "de": "Ich habe die Bewerbung noch nicht abgeschickt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Har du ordnet alt?",
+   "situation": "Ein Paar vor der Abreise in den Urlaub.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siri",
+    "B": "Morten"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du pakket kofferten?",
+     "translation": "Hast du den Koffer gepackt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg har pakket alt. Har du bestilt taxi?",
+     "translation": "Ja, ich habe alles gepackt. Hast du ein Taxi bestellt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, den kommer klokka seks. Har du tatt med passene?",
+     "translation": "Ja, es kommt um sechs. Hast du die Pässe mitgenommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Passene … Nei! Jeg har glemt dem i skuffen.",
+     "translation": "Die Pässe … Nein! Ich habe sie in der Schublade vergessen."
+    },
+    {
+     "speaker": "A",
+     "text": "Typisk! Har du i det minste slått av kaffetrakteren?",
+     "translation": "Typisch! Hast du wenigstens die Kaffeemaschine ausgeschaltet?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det har jeg gjort. Jeg henter passene nå.",
+     "translation": "Ja, das habe ich gemacht. Ich hole jetzt die Pässe."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M03-L01-E01",
+   "type": "verb_conjugation",
+   "question": "å spise → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har spist",
+    "spist"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E02",
+   "type": "verb_conjugation",
+   "question": "å snakke → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har snakket",
+    "snakket"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E03",
+   "type": "verb_conjugation",
+   "question": "å bo → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har bodd",
+    "bodd"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E04",
+   "type": "verb_conjugation",
+   "question": "å prøve → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har prøvd",
+    "prøvd"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E05",
+   "type": "verb_conjugation",
+   "question": "å gå → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har gått",
+    "gått"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E06",
+   "type": "verb_conjugation",
+   "question": "å se → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har sett",
+    "sett"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E07",
+   "type": "verb_conjugation",
+   "question": "å gjøre → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har gjort",
+    "gjort"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E08",
+   "type": "verb_conjugation",
+   "question": "å skrive → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har skrevet",
+    "skrevet"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E09",
+   "type": "verb_conjugation",
+   "question": "å drikke → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har drukket",
+    "drukket"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E10",
+   "type": "verb_conjugation",
+   "question": "å si → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har sagt",
+    "sagt"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E11",
+   "type": "verb_conjugation",
+   "question": "å være → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har vært",
+    "vært"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E12",
+   "type": "verb_conjugation",
+   "question": "å ta → Perfekt",
+   "questionLang": "de",
+   "questionNote": "har + Partizip",
+   "accepted": [
+    "har tatt",
+    "tatt"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E13",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ boka.",
+   "sentenceTranslation": "Ich habe das Buch gelesen.",
+   "options": [
+    "lest",
+    "leset",
+    "lese"
+   ],
+   "answer": "lest",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E14",
+   "type": "choose_word",
+   "sentence": "Har du ___ i Bergen?",
+   "sentenceTranslation": "Bist du schon in Bergen gewesen?",
+   "options": [
+    "vært",
+    "var",
+    "være"
+   ],
+   "answer": "vært",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E15",
+   "type": "choose_word",
+   "sentence": "Vi har ___ alt.",
+   "sentenceTranslation": "Wir haben alles erledigt.",
+   "options": [
+    "ordnet",
+    "ordnte",
+    "ordne"
+   ],
+   "answer": "ordnet",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E16",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe noch nicht gegessen.",
+   "questionLang": "de",
+   "options": [
+    "Jeg har ikke spist ennå.",
+    "Jeg ikke har spist ennå.",
+    "Jeg har spist ikke ennå."
+   ],
+   "answer": "Jeg har ikke spist ennå.",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E17",
+   "type": "build_sentence",
+   "question": "Ich habe dir eine E-Mail geschickt.",
+   "tokens": [
+    "Jeg",
+    "har",
+    "sendt",
+    "deg",
+    "en",
+    "e-post."
+   ],
+   "distractors": [
+    "sendte"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E18",
+   "type": "build_sentence",
+   "question": "Wir haben den Film nicht gesehen.",
+   "tokens": [
+    "Vi",
+    "har",
+    "ikke",
+    "sett",
+    "filmen."
+   ],
+   "distractors": [
+    "så"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E19",
+   "type": "change_tense",
+   "question": "Jeg rydder rommet.",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Jeg har ryddet rommet."
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E20",
+   "type": "change_tense",
+   "question": "Hun skriver et brev.",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Hun har skrevet et brev."
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E21",
+   "type": "change_tense",
+   "question": "Vi drikker kaffe.",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Vi har drukket kaffe."
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E22",
+   "type": "fix_error",
+   "question": "Jeg har nøklene glemt.",
+   "accepted": [
+    "Jeg har glemt nøklene."
+   ],
+   "errorKind": "order",
+   "explanation": "Partizip direkt nach har.",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E23",
+   "type": "fix_error",
+   "question": "Hun har ikke sendet e-posten.",
+   "accepted": [
+    "Hun har ikke sendt e-posten."
+   ],
+   "errorKind": "form",
+   "explanation": "«sende» → har sendt.",
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E24",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Du har vasket opp.",
+   "accepted": [
+    "Har du vasket opp?"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E25",
+   "type": "translate_to_no",
+   "question": "Ich habe das Portemonnaie verloren.",
+   "accepted": [
+    "Jeg har mistet lommeboka.",
+    "Jeg har mistet lommeboken."
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E26",
+   "type": "translate_to_no",
+   "question": "Hast du die Pässe mitgenommen?",
+   "accepted": [
+    "Har du tatt med passene?"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E27",
+   "type": "translate_to_de",
+   "question": "Jeg har ikke sendt søknaden ennå.",
+   "accepted": [
+    "Ich habe die Bewerbung noch nicht abgeschickt.",
+    "Ich habe die Bewerbung noch nicht geschickt."
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M03-L01-E28",
+   "type": "listen_choice",
+   "prompt": "Was hat Morten vergessen?",
+   "audio": "Passene … Nei! Jeg har glemt dem i skuffen.",
+   "options": [
+    "Die Pässe",
+    "Den Koffer",
+    "Das Taxi"
+   ],
+   "answer": "Die Pässe"
+  },
+  {
+   "id": "A2-M03-L01-E29",
+   "type": "dictation",
+   "audio": "Har du vasket opp?",
+   "explanation": "Hast du abgewaschen?"
+  },
+  {
+   "id": "A2-M03-L01-E30",
+   "type": "dictation",
+   "audio": "Vi har allerede bestilt bord.",
+   "explanation": "Wir haben schon einen Tisch bestellt."
+  },
+  {
+   "id": "A2-M03-L01-E31",
+   "type": "open_question",
+   "task": "Was hast du heute schon gemacht und was noch nicht? Schreibe 5 Sätze im Perfekt mit allerede und ikke … ennå.",
+   "useWords": [
+    "har",
+    "allerede",
+    "ikke … ennå",
+    "har spist",
+    "har ryddet"
+   ],
+   "sample": "I dag har jeg allerede spist frokost. Jeg har sendt to e-poster. Jeg har ryddet kjøkkenet. Jeg har ikke handlet ennå. Jeg har ikke ringt mamma ennå.",
+   "criteria": [
+    "har + Partizip.",
+    "ikke/allerede zwischen har und Partizip.",
+    "Partizip nicht am Satzende."
+   ]
+  },
+  {
+   "id": "A2-M03-L01-E32",
+   "type": "speak_record",
+   "text": "Har du tatt med passene?",
+   "translation": "Hast du die Pässe mitgenommen?"
+  }
+ ]
+}

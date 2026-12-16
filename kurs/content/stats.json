@@ -1,37 +1,38 @@
 {
- "generatedAt": "2026-12-16T21:54:12.171Z",
- "lessons": 69,
- "uniqueWords": 643,
- "handExercises": 1167,
- "exerciseTypesUsed": 27,
+ "generatedAt": "2026-12-16T22:10:40.230Z",
+ "lessons": 81,
+ "uniqueWords": 730,
+ "handExercises": 1444,
+ "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 120,
-  "choose_word": 217,
-  "listen_input": 25,
-  "speak_record": 78,
-  "open_question": 24,
-  "word_input": 27,
-  "fix_error": 111,
-  "choose_translation": 5,
-  "dictation": 119,
-  "translate_to_de": 22,
-  "translate_to_no": 203,
-  "build_sentence": 30,
-  "dialogue_continue": 19,
-  "dialogue_build": 4,
-  "write_message": 12,
+  "listen_choice": 134,
+  "choose_word": 275,
+  "listen_input": 27,
+  "speak_record": 90,
+  "open_question": 32,
+  "word_input": 30,
+  "fix_error": 134,
+  "choose_translation": 7,
+  "dictation": 142,
+  "translate_to_de": 33,
+  "translate_to_no": 238,
+  "build_sentence": 35,
+  "dialogue_continue": 23,
+  "dialogue_build": 5,
+  "write_message": 13,
   "describe_situation": 21,
-  "choose_preposition": 20,
-  "gap_fill": 7,
-  "reading": 8,
-  "verb_conjugation": 33,
-  "noun_form": 27,
-  "retell": 2,
-  "make_question": 10,
-  "make_negation": 5,
+  "choose_preposition": 24,
+  "gap_fill": 14,
+  "reading": 11,
+  "verb_conjugation": 71,
+  "noun_form": 31,
+  "retell": 3,
+  "make_question": 14,
+  "make_negation": 6,
   "adjective_agreement": 9,
-  "change_tense": 8,
-  "write_essay": 1
+  "change_tense": 20,
+  "write_essay": 1,
+  "write_letter": 1
  },
  "byLevel": {
   "A1": {
@@ -55,6 +56,17 @@
    ],
    "words": 643,
    "exercises": 1167
+  },
+  "A2": {
+   "lessons": 12,
+   "modules": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "words": 129,
+   "exercises": 277
   }
  },
  "lessonList": [
@@ -539,6 +551,90 @@
    "title": "Probeprüfung A1",
    "words": 0,
    "exercises": 19,
+   "dialogues": 0
+  },
+  {
+   "id": "A2-M01-L01",
+   "title": "Sätze verbinden: og, men, eller, for, så",
+   "words": 10,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M01-L02",
+   "title": "Zusammengesetzte Wörter",
+   "words": 11,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M01-L03",
+   "title": "Alle, hver, ingen, begge",
+   "words": 10,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M02-L01",
+   "title": "Die vier Gruppen der regelmäßigen Verben",
+   "words": 12,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M02-L02",
+   "title": "Weitere unregelmäßige Verben",
+   "words": 16,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M02-L03",
+   "title": "Kunne, måtte, skulle: Modalverben in der Vergangenheit",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M03-L01",
+   "title": "Presens perfektum: har spist, har gått",
+   "words": 12,
+   "exercises": 32,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M03-L02",
+   "title": "Har du noen gang …? Über Erfahrungen sprechen",
+   "words": 11,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M03-L03",
+   "title": "Wie lange schon? Perfekt mit i og siden",
+   "words": 10,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M04-L01",
+   "title": "Preteritum oder Perfekt? Die Grundregel",
+   "words": 9,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M04-L02",
+   "title": "Erst Perfekt, dann Präteritum: so erzählt man",
+   "words": 10,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M04-L03",
+   "title": "Präsens, Präteritum, Perfekt im Text",
+   "words": 9,
+   "exercises": 18,
    "dialogues": 0
   }
  ]

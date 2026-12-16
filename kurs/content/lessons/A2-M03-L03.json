@@ -1,0 +1,567 @@
+{
+ "id": "A2-M03-L03",
+ "level": "A2",
+ "module": 3,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Wie lange schon? Perfekt mit i og siden",
+ "objectives": [
+  "Mit dem Perfekt ausdrücken, wie lange etwas schon dauert",
+  "i, siden und fra … til unterscheiden",
+  "Das Plusquamperfekt (hadde + Partizip) erkennen"
+ ],
+ "prerequisites": [
+  "A2-M03-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-perf-varighet",
+   "title": "Wie lange? – i to år / siden 2020",
+   "explanation": [
+    "Wenn etwas in der Vergangenheit begonnen hat und jetzt noch dauert, benutzt man im Norwegischen das Perfekt (im Deutschen oft das Präsens): Jeg har bodd i Norge i tre år (Ich wohne seit drei Jahren in Norwegen).",
+    "«i» + Zeitdauer: i tre år, i to måneder, i en uke.",
+    "«siden» + Zeitpunkt: siden 2020, siden januar, siden i går.",
+    "Frage: Hvor lenge har du bodd her? (Wie lange wohnst du schon hier?)",
+    "Mit Präsens bedeutet «Jeg bor i Norge i tre år» etwas anderes: Ich werde (für) drei Jahre in Norwegen wohnen."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Ich wohne seit 3 Jahren hier.",
+      "Jeg har bodd her i tre år."
+     ],
+     [
+      "Ich arbeite seit Mai hier.",
+      "Jeg har jobbet her siden mai."
+     ],
+     [
+      "Wie lange lernst du schon Norwegisch?",
+      "Hvor lenge har du lært norsk?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har kjent hverandre i ti år.",
+     "de": "Wir kennen uns seit zehn Jahren."
+    },
+    {
+     "no": "Hun har vært syk siden mandag.",
+     "de": "Sie ist seit Montag krank."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg bor her siden tre år.",
+     "right": "Jeg har bodd her i tre år.",
+     "why": "Dauer bis jetzt: Perfekt + i."
+    },
+    {
+     "wrong": "Jeg har jobbet her i 2020.",
+     "right": "Jeg har jobbet her siden 2020.",
+     "why": "Zeitpunkt: siden."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-pluskv",
+   "title": "Plusquamperfekt: hadde + Partizip",
+   "explanation": [
+    "Das Plusquamperfekt beschreibt etwas, das vor einem anderen Ereignis in der Vergangenheit passiert war: Da jeg kom, hadde de allerede spist (Als ich kam, hatten sie schon gegessen).",
+    "Form: hadde + Partizip, für alle Personen gleich: jeg hadde glemt, vi hadde reist.",
+    "Mit «være»-Verben auch: var kommet, var blitt."
+   ],
+   "examples": [
+    {
+     "no": "Filmen hadde begynt da vi kom.",
+     "de": "Der Film hatte schon angefangen, als wir kamen."
+    },
+    {
+     "no": "Jeg hadde aldri sett snø før.",
+     "de": "Ich hatte vorher nie Schnee gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Da jeg kom, de hadde spist.",
+     "right": "Da jeg kom, hadde de spist.",
+     "why": "Nach dem Nebensatz kommt das Verb (Inversion)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kjenne",
+   "translation": "kennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner",
+    "preteritum": "kjente",
+    "perfektum": "har kjent"
+   },
+   "example": "Vi har kjent hverandre lenge.",
+   "exampleTranslation": "Wir kennen uns schon lange."
+  },
+  {
+   "word": "lære",
+   "translation": "lernen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lærer",
+    "preteritum": "lærte",
+    "perfektum": "har lært"
+   },
+   "example": "Jeg har lært norsk i to år.",
+   "exampleTranslation": "Ich lerne seit zwei Jahren Norwegisch."
+  },
+  {
+   "word": "begynne",
+   "translation": "anfangen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begynner",
+    "preteritum": "begynte",
+    "perfektum": "har begynt"
+   },
+   "example": "Kurset har begynt.",
+   "exampleTranslation": "Der Kurs hat angefangen."
+  },
+  {
+   "word": "slutte",
+   "translation": "aufhören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slutter",
+    "preteritum": "sluttet",
+    "perfektum": "har sluttet"
+   },
+   "example": "Han har sluttet å røyke.",
+   "exampleTranslation": "Er hat aufgehört zu rauchen."
+  },
+  {
+   "word": "være gift",
+   "translation": "verheiratet sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "er gift",
+    "preteritum": "var gift",
+    "perfektum": "har vært gift"
+   },
+   "example": "De har vært gift i tjue år.",
+   "exampleTranslation": "Sie sind seit zwanzig Jahren verheiratet."
+  },
+  {
+   "word": "hvor lenge",
+   "translation": "wie lange",
+   "partOfSpeech": "adverb",
+   "example": "Hvor lenge har du bodd her?",
+   "exampleTranslation": "Wie lange wohnst du schon hier?"
+  },
+  {
+   "word": "siden",
+   "translation": "seit; vor (for … siden)",
+   "partOfSpeech": "preposition",
+   "example": "Jeg har vært her siden mandag.",
+   "exampleTranslation": "Ich bin seit Montag hier."
+  },
+  {
+   "word": "lenge",
+   "translation": "lange",
+   "partOfSpeech": "adverb",
+   "example": "Vi har ventet lenge.",
+   "exampleTranslation": "Wir haben lange gewartet."
+  },
+  {
+   "word": "før",
+   "translation": "vorher, früher; vor",
+   "partOfSpeech": "adverb",
+   "example": "Jeg hadde aldri vært der før.",
+   "exampleTranslation": "Ich war vorher nie dort gewesen."
+  },
+  {
+   "word": "måned",
+   "gender": "m",
+   "translation": "Monat",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "måneden",
+    "indefPl": "måneder",
+    "defPl": "månedene"
+   },
+   "example": "Jeg har jobbet her i seks måneder.",
+   "exampleTranslation": "Ich arbeite seit sechs Monaten hier."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor lenge har du lært norsk?",
+   "de": "Wie lange lernst du schon Norwegisch?"
+  },
+  {
+   "no": "Jeg har lært norsk i halvannet år.",
+   "de": "Ich lerne seit anderthalb Jahren Norwegisch."
+  },
+  {
+   "no": "De har vært gift siden 2005.",
+   "de": "Sie sind seit 2005 verheiratet."
+  },
+  {
+   "no": "Da vi kom til stasjonen, hadde toget gått.",
+   "de": "Als wir zum Bahnhof kamen, war der Zug abgefahren."
+  },
+  {
+   "no": "Han har sluttet å røyke.",
+   "de": "Er hat aufgehört zu rauchen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På språkkafé",
+   "situation": "Im Sprachcafé in der Bibliothek.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Frivillig",
+    "B": "Deltaker"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor lenge har du bodd i Norge?",
+     "translation": "Wie lange wohnst du schon in Norwegen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har bodd her i to år, siden august 2022.",
+     "translation": "Ich wohne seit zwei Jahren hier, seit August 2022."
+    },
+    {
+     "speaker": "A",
+     "text": "Og du snakker allerede så godt! Hvor lenge har du lært norsk?",
+     "translation": "Und du sprichst schon so gut! Wie lange lernst du schon Norwegisch?"
+    },
+    {
+     "speaker": "B",
+     "text": "I halvannet år. Før jeg kom hit, hadde jeg bare lært litt på nettet.",
+     "translation": "Seit anderthalb Jahren. Bevor ich herkam, hatte ich nur ein bisschen im Internet gelernt."
+    },
+    {
+     "speaker": "A",
+     "text": "Jobber du også?",
+     "translation": "Arbeitest du auch?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg har jobbet på et hotell siden mars.",
+     "translation": "Ja, ich arbeite seit März in einem Hotel."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M03-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Jeg har bodd her ___ tre år.",
+   "sentenceTranslation": "Ich wohne seit drei Jahren hier.",
+   "options": [
+    "i",
+    "siden",
+    "for"
+   ],
+   "answer": "i",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Hun har vært syk ___ mandag.",
+   "sentenceTranslation": "Sie ist seit Montag krank.",
+   "options": [
+    "siden",
+    "i",
+    "på"
+   ],
+   "answer": "siden",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E03",
+   "type": "choose_preposition",
+   "sentence": "Vi har kjent hverandre ___ 2010.",
+   "sentenceTranslation": "Wir kennen uns seit 2010.",
+   "options": [
+    "siden",
+    "i",
+    "fra"
+   ],
+   "answer": "siden",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E04",
+   "type": "choose_preposition",
+   "sentence": "Jeg har ventet ___ en time.",
+   "sentenceTranslation": "Ich warte seit einer Stunde.",
+   "options": [
+    "i",
+    "siden",
+    "om"
+   ],
+   "answer": "i",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich arbeite seit Mai hier.",
+   "questionLang": "de",
+   "options": [
+    "Jeg har jobbet her siden mai.",
+    "Jeg jobber her siden mai.",
+    "Jeg har jobbet her i mai."
+   ],
+   "answer": "Jeg har jobbet her siden mai.",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Als wir kamen, hatte der Film schon angefangen.",
+   "questionLang": "de",
+   "options": [
+    "Da vi kom, hadde filmen allerede begynt.",
+    "Da vi kom, filmen hadde allerede begynt.",
+    "Da vi kom, har filmen allerede begynt."
+   ],
+   "answer": "Da vi kom, hadde filmen allerede begynt.",
+   "rule": "A2-pluskv"
+  },
+  {
+   "id": "A2-M03-L03-E07",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg har bodd her i fem år.",
+   "questionNote": "Frage nach der Dauer",
+   "accepted": [
+    "Hvor lenge har du bodd her?"
+   ],
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E08",
+   "type": "translate_to_no",
+   "question": "Ich wohne seit drei Jahren in Norwegen.",
+   "accepted": [
+    "Jeg har bodd i Norge i tre år.",
+    "Jeg har bodd i Norge i 3 år."
+   ],
+   "rule": "A2-perf-varighet",
+   "hints": [
+    {
+     "match": "jeg bor",
+     "kind": "tense",
+     "explanation": "Dauer bis jetzt → Perfekt: har bodd."
+    },
+    {
+     "match": "siden tre",
+     "kind": "preposition",
+     "explanation": "Bei einer Zeitdauer: i tre år."
+    }
+   ]
+  },
+  {
+   "id": "A2-M03-L03-E09",
+   "type": "translate_to_no",
+   "question": "Wie lange lernst du schon Norwegisch?",
+   "accepted": [
+    "Hvor lenge har du lært norsk?"
+   ],
+   "rule": "A2-perf-varighet",
+   "hints": [
+    {
+     "match": "lærer du",
+     "kind": "tense",
+     "explanation": "Perfekt: har du lært."
+    }
+   ]
+  },
+  {
+   "id": "A2-M03-L03-E10",
+   "type": "translate_to_no",
+   "question": "Wir kennen uns seit zehn Jahren.",
+   "accepted": [
+    "Vi har kjent hverandre i ti år.",
+    "Vi har kjent hverandre i 10 år."
+   ],
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E11",
+   "type": "translate_to_no",
+   "question": "Ich hatte vorher nie Schnee gesehen.",
+   "accepted": [
+    "Jeg hadde aldri sett snø før."
+   ],
+   "rule": "A2-pluskv"
+  },
+  {
+   "id": "A2-M03-L03-E12",
+   "type": "fix_error",
+   "question": "Jeg jobber her siden to år.",
+   "accepted": [
+    "Jeg har jobbet her i to år."
+   ],
+   "errorKind": "tense",
+   "explanation": "Dauer bis jetzt: Perfekt + i.",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E13",
+   "type": "fix_error",
+   "question": "Da vi kom, de hadde gått.",
+   "accepted": [
+    "Da vi kom, hadde de gått."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz: Verb vor Subjekt.",
+   "rule": "A2-pluskv"
+  },
+  {
+   "id": "A2-M03-L03-E14",
+   "type": "translate_to_de",
+   "question": "De har vært gift siden 2005.",
+   "accepted": [
+    "Sie sind seit 2005 verheiratet."
+   ],
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M03-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Seit wann arbeitet die Person im Hotel?",
+   "audio": "Ja, jeg har jobbet på et hotell siden mars.",
+   "options": [
+    "Seit März",
+    "Seit zwei Jahren",
+    "Seit August"
+   ],
+   "answer": "Seit März"
+  },
+  {
+   "id": "A2-M03-L03-E16",
+   "type": "listen_choice",
+   "prompt": "Wie lange wohnt die Person schon in Norwegen?",
+   "audio": "Jeg har bodd her i to år, siden august 2022.",
+   "options": [
+    "Zwei Jahre",
+    "Anderthalb Jahre",
+    "Ein Jahr"
+   ],
+   "answer": "Zwei Jahre"
+  },
+  {
+   "id": "A2-M03-L03-E17",
+   "type": "dictation",
+   "audio": "Hvor lenge har du lært norsk?",
+   "explanation": "Wie lange lernst du schon Norwegisch?"
+  },
+  {
+   "id": "A2-M03-L03-E18",
+   "type": "dictation",
+   "audio": "Da vi kom til stasjonen, hadde toget gått.",
+   "explanation": "Als wir zum Bahnhof kamen, war der Zug abgefahren."
+  },
+  {
+   "id": "A2-M03-L03-E19",
+   "type": "reading",
+   "title": "Fra Polen til Ålesund",
+   "text": [
+    {
+     "no": "Kasia kommer fra Gdańsk, men hun har bodd i Ålesund i fire år.",
+     "de": "Kasia kommt aus Danzig, aber sie wohnt seit vier Jahren in Ålesund."
+    },
+    {
+     "no": "Før hun flyttet, hadde hun aldri vært i Norge.",
+     "de": "Bevor sie umzog, war sie nie in Norwegen gewesen."
+    },
+    {
+     "no": "Hun har jobbet på et fiskeforedlingsanlegg siden hun kom.",
+     "de": "Sie arbeitet seit ihrer Ankunft in einer Fischverarbeitungsfabrik."
+    },
+    {
+     "no": "Hun har lært norsk på kveldskurs i tre år, og nå snakker hun ganske godt.",
+     "de": "Sie lernt seit drei Jahren in Abendkursen Norwegisch, und jetzt spricht sie ziemlich gut."
+    },
+    {
+     "no": "Kasia og kjæresten har vært sammen siden 2021.",
+     "de": "Kasia und ihr Freund sind seit 2021 zusammen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange wohnt Kasia in Ålesund?",
+     "options": [
+      "Vier Jahre",
+      "Drei Jahre",
+      "Seit 2021"
+     ],
+     "answer": "Vier Jahre"
+    },
+    {
+     "q": "War Kasia vorher schon in Norwegen?",
+     "options": [
+      "Nein, nie",
+      "Ja, oft",
+      "Ja, einmal"
+     ],
+     "answer": "Nein, nie"
+    },
+    {
+     "q": "Wie lange lernt sie Norwegisch?",
+     "options": [
+      "Drei Jahre",
+      "Vier Jahre",
+      "Ein Jahr"
+     ],
+     "answer": "Drei Jahre"
+    }
+   ]
+  },
+  {
+   "id": "A2-M03-L03-E20",
+   "type": "open_question",
+   "task": "Stelle dich vor: Wie lange wohnst du schon hier, wie lange lernst du Norwegisch, seit wann machst du deine Arbeit oder Ausbildung? (5 Sätze, Perfekt mit i und siden)",
+   "useWords": [
+    "har bodd",
+    "har lært",
+    "har jobbet",
+    "i … år",
+    "siden"
+   ],
+   "sample": "Jeg heter Lukas. Jeg har bodd i Trondheim i to år. Jeg har lært norsk siden 2022. Jeg har jobbet som ingeniør i fem år, og siden januar har jeg jobbet i et norsk firma. Før jeg kom hit, hadde jeg aldri vært i Skandinavia.",
+   "criteria": [
+    "Perfekt für Dauer bis jetzt.",
+    "i + Zeitdauer, siden + Zeitpunkt.",
+    "Optional: hadde + Partizip."
+   ]
+  },
+  {
+   "id": "A2-M03-L03-E21",
+   "type": "speak_record",
+   "text": "Jeg har bodd i Norge i to år, og jeg har lært norsk siden jeg kom.",
+   "translation": "Ich wohne seit zwei Jahren in Norwegen und lerne Norwegisch, seit ich gekommen bin."
+  }
+ ]
+}

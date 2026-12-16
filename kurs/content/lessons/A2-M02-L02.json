@@ -1,0 +1,687 @@
+{
+ "id": "A2-M02-L02",
+ "level": "A2",
+ "module": 2,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Weitere unregelmäßige Verben",
+ "objectives": [
+  "20 weitere unregelmäßige Verben im Präteritum kennen",
+  "Vokalmuster wie i → a und i → e nutzen",
+  "Verben mit Vokalwechsel und -te erkennen (selge – solgte)"
+ ],
+ "prerequisites": [
+  "A2-M02-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-pret-sterk2",
+   "title": "Muster bei den unregelmäßigen Verben",
+   "explanation": [
+    "i → a: drikke → drakk, finne → fant, vinne → vant, synge → sang, hjelpe → hjalp, treffe → traff.",
+    "i/ei → e: skrive → skrev, bli → ble, bite → bet, rive → rev.",
+    "kurzer Stamm → o: ta → tok, dra → dro, stå → sto, le → lo, slå → slo, forstå → forsto.",
+    "Vokalwechsel + -te («gemischte» Verben): selge → solgte, fortelle → fortalte, velge → valgte, spørre → spurte, legge → la, sette → satte.",
+    "Weitere: sitte → satt, ligge → lå, falle → falt, holde → holdt, løpe → løp, fly → fløy, bære → bar."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präteritum",
+     "Perfekt",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "finne",
+      "fant",
+      "har funnet",
+      "finden"
+     ],
+     [
+      "treffe",
+      "traff",
+      "har truffet",
+      "treffen"
+     ],
+     [
+      "forstå",
+      "forsto",
+      "har forstått",
+      "verstehen"
+     ],
+     [
+      "selge",
+      "solgte",
+      "har solgt",
+      "verkaufen"
+     ],
+     [
+      "fortelle",
+      "fortalte",
+      "har fortalt",
+      "erzählen"
+     ],
+     [
+      "spørre",
+      "spurte",
+      "har spurt",
+      "fragen"
+     ],
+     [
+      "legge",
+      "la",
+      "har lagt",
+      "legen"
+     ],
+     [
+      "sette",
+      "satte",
+      "har satt",
+      "setzen"
+     ],
+     [
+      "løpe",
+      "løp",
+      "har løpt",
+      "laufen"
+     ],
+     [
+      "fly",
+      "fløy",
+      "har fløyet",
+      "fliegen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi traff noen venner i byen.",
+     "de": "Wir haben in der Stadt ein paar Freunde getroffen."
+    },
+    {
+     "no": "Hun fortalte en morsom historie.",
+     "de": "Sie hat eine lustige Geschichte erzählt."
+    },
+    {
+     "no": "Jeg forsto ikke spørsmålet.",
+     "de": "Ich habe die Frage nicht verstanden."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han selgte bilen.",
+     "right": "Han solgte bilen.",
+     "why": "«selge» → solgte."
+    },
+    {
+     "wrong": "Jeg spørte.",
+     "right": "Jeg spurte.",
+     "why": "«spørre» → spurte."
+    },
+    {
+     "wrong": "Hun legget boka på bordet.",
+     "right": "Hun la boka på bordet.",
+     "why": "«legge» → la."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "finne",
+   "translation": "finden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finner",
+    "preteritum": "fant",
+    "perfektum": "har funnet"
+   },
+   "example": "Jeg fant nøklene.",
+   "exampleTranslation": "Ich habe die Schlüssel gefunden."
+  },
+  {
+   "word": "treffe",
+   "translation": "treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "treffer",
+    "preteritum": "traff",
+    "perfektum": "har truffet"
+   },
+   "example": "Hvor traff dere hverandre?",
+   "exampleTranslation": "Wo habt ihr euch kennengelernt?"
+  },
+  {
+   "word": "forstå",
+   "translation": "verstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forstår",
+    "preteritum": "forsto",
+    "perfektum": "har forstått"
+   },
+   "example": "Forsto du alt?",
+   "exampleTranslation": "Hast du alles verstanden?"
+  },
+  {
+   "word": "selge",
+   "translation": "verkaufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "selger",
+    "preteritum": "solgte",
+    "perfektum": "har solgt"
+   },
+   "example": "De solgte huset.",
+   "exampleTranslation": "Sie haben das Haus verkauft."
+  },
+  {
+   "word": "fortelle",
+   "translation": "erzählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forteller",
+    "preteritum": "fortalte",
+    "perfektum": "har fortalt"
+   },
+   "example": "Han fortalte om ferien.",
+   "exampleTranslation": "Er hat vom Urlaub erzählt."
+  },
+  {
+   "word": "spørre",
+   "translation": "fragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spør",
+    "preteritum": "spurte",
+    "perfektum": "har spurt"
+   },
+   "example": "Hun spurte om veien.",
+   "exampleTranslation": "Sie hat nach dem Weg gefragt."
+  },
+  {
+   "word": "velge",
+   "translation": "wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "velger",
+    "preteritum": "valgte",
+    "perfektum": "har valgt"
+   },
+   "example": "Vi valgte den billigste.",
+   "exampleTranslation": "Wir haben den billigsten gewählt."
+  },
+  {
+   "word": "legge",
+   "translation": "legen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger",
+    "preteritum": "la",
+    "perfektum": "har lagt"
+   },
+   "example": "Jeg la telefonen på bordet.",
+   "exampleTranslation": "Ich habe das Handy auf den Tisch gelegt."
+  },
+  {
+   "word": "sette",
+   "translation": "setzen, stellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "setter",
+    "preteritum": "satte",
+    "perfektum": "har satt"
+   },
+   "example": "Hun satte koppen i skapet.",
+   "exampleTranslation": "Sie hat die Tasse in den Schrank gestellt."
+  },
+  {
+   "word": "vinne",
+   "translation": "gewinnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vinner",
+    "preteritum": "vant",
+    "perfektum": "har vunnet"
+   },
+   "example": "Norge vant kampen.",
+   "exampleTranslation": "Norwegen hat das Spiel gewonnen."
+  },
+  {
+   "word": "synge",
+   "translation": "singen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "synger",
+    "preteritum": "sang",
+    "perfektum": "har sunget"
+   },
+   "example": "Barna sang en sang.",
+   "exampleTranslation": "Die Kinder haben ein Lied gesungen."
+  },
+  {
+   "word": "løpe",
+   "translation": "laufen, rennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "løper",
+    "preteritum": "løp",
+    "perfektum": "har løpt"
+   },
+   "example": "Han løp til bussen.",
+   "exampleTranslation": "Er ist zum Bus gerannt."
+  },
+  {
+   "word": "fly",
+   "translation": "fliegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flyr",
+    "preteritum": "fløy",
+    "perfektum": "har fløyet"
+   },
+   "example": "Vi fløy til Tromsø.",
+   "exampleTranslation": "Wir sind nach Tromsø geflogen."
+  },
+  {
+   "word": "le",
+   "translation": "lachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ler",
+    "preteritum": "lo",
+    "perfektum": "har ledd"
+   },
+   "example": "Alle lo av vitsen.",
+   "exampleTranslation": "Alle haben über den Witz gelacht."
+  },
+  {
+   "word": "falle",
+   "translation": "fallen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "faller",
+    "preteritum": "falt",
+    "perfektum": "har falt"
+   },
+   "example": "Hun falt på isen.",
+   "exampleTranslation": "Sie ist auf dem Eis gestürzt."
+  },
+  {
+   "word": "holde",
+   "translation": "halten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "holder",
+    "preteritum": "holdt",
+    "perfektum": "har holdt"
+   },
+   "example": "Han holdt meg i hånda.",
+   "exampleTranslation": "Er hat mich an der Hand gehalten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I helga traff jeg en gammel venn.",
+   "de": "Am Wochenende habe ich einen alten Freund getroffen."
+  },
+  {
+   "no": "Han fortalte at han solgte bilen.",
+   "de": "Er hat erzählt, dass er das Auto verkauft hat."
+  },
+  {
+   "no": "Barnet falt og begynte å gråte.",
+   "de": "Das Kind ist hingefallen und hat angefangen zu weinen."
+  },
+  {
+   "no": "Vi fløy fra Oslo til Bodø.",
+   "de": "Wir sind von Oslo nach Bodø geflogen."
+  },
+  {
+   "no": "Hun spurte meg om hjelp.",
+   "de": "Sie hat mich um Hilfe gebeten."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvordan møttes dere?",
+   "situation": "Auf einer Feier fragt eine Bekannte ein Paar.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kari",
+    "B": "Nils"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor traff dere hverandre?",
+     "translation": "Wo habt ihr euch kennengelernt?"
+    },
+    {
+     "speaker": "B",
+     "text": "På et fly til Tromsø! Hun satt ved siden av meg.",
+     "translation": "In einem Flugzeug nach Tromsø! Sie saß neben mir."
+    },
+    {
+     "speaker": "A",
+     "text": "Så romantisk! Hvem snakket først?",
+     "translation": "Wie romantisch! Wer hat zuerst geredet?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hun spurte om jeg forsto kartet hennes. Jeg forsto ingenting!",
+     "translation": "Sie hat gefragt, ob ich ihre Karte verstehe. Ich habe nichts verstanden!"
+    },
+    {
+     "speaker": "A",
+     "text": "Og så?",
+     "translation": "Und dann?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi lo hele turen, og etterpå fant vi en kafé sammen.",
+     "translation": "Wir haben den ganzen Flug gelacht, und danach haben wir zusammen ein Café gefunden."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M02-L02-E01",
+   "type": "verb_conjugation",
+   "question": "å finne → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "fant"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E02",
+   "type": "verb_conjugation",
+   "question": "å treffe → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "traff"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E03",
+   "type": "verb_conjugation",
+   "question": "å selge → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "solgte"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E04",
+   "type": "verb_conjugation",
+   "question": "å fortelle → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "fortalte"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E05",
+   "type": "verb_conjugation",
+   "question": "å spørre → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "spurte"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E06",
+   "type": "verb_conjugation",
+   "question": "å legge → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "la"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E07",
+   "type": "verb_conjugation",
+   "question": "å sette → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "satte"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E08",
+   "type": "verb_conjugation",
+   "question": "å forstå → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "forsto"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E09",
+   "type": "verb_conjugation",
+   "question": "å fly → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "fløy"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E10",
+   "type": "verb_conjugation",
+   "question": "å le → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "lo"
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E11",
+   "type": "choose_word",
+   "sentence": "Jeg ___ nøklene under sofaen.",
+   "sentenceTranslation": "Ich habe die Schlüssel unter dem Sofa gefunden.",
+   "options": [
+    "fant",
+    "finnet",
+    "fann"
+   ],
+   "answer": "fant",
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E12",
+   "type": "choose_word",
+   "sentence": "De ___ huset for tre millioner.",
+   "sentenceTranslation": "Sie haben das Haus für drei Millionen verkauft.",
+   "options": [
+    "solgte",
+    "selgte",
+    "salg"
+   ],
+   "answer": "solgte",
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E13",
+   "type": "choose_word",
+   "sentence": "Hun ___ boka på bordet.",
+   "sentenceTranslation": "Sie hat das Buch auf den Tisch gelegt.",
+   "options": [
+    "la",
+    "legget",
+    "lå"
+   ],
+   "answer": "la",
+   "rule": "A2-pret-sterk2",
+   "explanation": "«la» = legte (legge), «lå» = lag (ligge)."
+  },
+  {
+   "id": "A2-M02-L02-E14",
+   "type": "fix_error",
+   "question": "Vi treffet Ola i byen.",
+   "accepted": [
+    "Vi traff Ola i byen."
+   ],
+   "errorKind": "form",
+   "explanation": "«treffe» → traff.",
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E15",
+   "type": "fix_error",
+   "question": "Hun fortellte om ferien.",
+   "accepted": [
+    "Hun fortalte om ferien."
+   ],
+   "errorKind": "form",
+   "explanation": "«fortelle» → fortalte.",
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E16",
+   "type": "change_tense",
+   "question": "Han spør om veien.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Han spurte om veien."
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E17",
+   "type": "change_tense",
+   "question": "Vi flyr til Bergen.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi fløy til Bergen."
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E18",
+   "type": "translate_to_no",
+   "question": "Ich habe die Frage nicht verstanden.",
+   "accepted": [
+    "Jeg forsto ikke spørsmålet.",
+    "Jeg har ikke forstått spørsmålet."
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E19",
+   "type": "translate_to_no",
+   "question": "Norwegen hat das Spiel gewonnen.",
+   "accepted": [
+    "Norge vant kampen.",
+    "Norge har vunnet kampen."
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E20",
+   "type": "translate_to_no",
+   "question": "Sie hat nach dem Weg gefragt.",
+   "accepted": [
+    "Hun spurte om veien.",
+    "Hun har spurt om veien."
+   ],
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E21",
+   "type": "choose_translation",
+   "question": "Alle lo av vitsen.",
+   "options": [
+    "Alle haben über den Witz gelacht.",
+    "Alle lachen über den Witz.",
+    "Alle haben den Witz erzählt."
+   ],
+   "answer": "Alle haben über den Witz gelacht.",
+   "rule": "A2-pret-sterk2"
+  },
+  {
+   "id": "A2-M02-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wo haben sich die beiden kennengelernt?",
+   "audio": "På et fly til Tromsø! Hun satt ved siden av meg.",
+   "options": [
+    "In einem Flugzeug",
+    "In einem Café",
+    "In Tromsø"
+   ],
+   "answer": "In einem Flugzeug"
+  },
+  {
+   "id": "A2-M02-L02-E23",
+   "type": "listen_input",
+   "prompt": "Schreibe die Verbform, die du hörst.",
+   "audio": "spurte",
+   "accepted": [
+    "spurte"
+   ]
+  },
+  {
+   "id": "A2-M02-L02-E24",
+   "type": "dictation",
+   "audio": "I helga traff jeg en gammel venn.",
+   "explanation": "Am Wochenende habe ich einen alten Freund getroffen."
+  },
+  {
+   "id": "A2-M02-L02-E25",
+   "type": "dictation",
+   "audio": "Barnet falt og begynte å gråte.",
+   "explanation": "Das Kind ist hingefallen und hat angefangen zu weinen."
+  },
+  {
+   "id": "A2-M02-L02-E26",
+   "type": "retell",
+   "task": "Erzähle den Dialog «Hvordan møttes dere?» in 4–5 Sätzen nach (Nils og kona …).",
+   "useWords": [
+    "traff",
+    "satt",
+    "spurte",
+    "forsto",
+    "lo",
+    "fant"
+   ],
+   "sample": "Nils og kona traff hverandre på et fly til Tromsø. Hun satt ved siden av ham. Hun spurte om han forsto kartet. Han forsto ingenting. De lo hele turen og fant en kafé etterpå.",
+   "criteria": [
+    "Präteritum durchgehend.",
+    "Unregelmäßige Formen richtig.",
+    "3. Person: han, hun, de."
+   ]
+  },
+  {
+   "id": "A2-M02-L02-E27",
+   "type": "speak_record",
+   "text": "Hvor traff dere hverandre?",
+   "translation": "Wo habt ihr euch kennengelernt?"
+  }
+ ]
+}
