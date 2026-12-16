@@ -1,0 +1,66 @@
+{
+ "id": "A1-M03-L02", "level": "A1", "module": 3, "lesson": 2, "kind": "regular",
+ "title": "Das Verb «å være» (sein)",
+ "objectives": ["«å være» in allen Personen benutzen", "Beruf, Herkunft und Befinden mit «er» ausdrücken", "Berufe ohne Artikel nennen"],
+ "prerequisites": ["A1-M03-L01"],
+ "theory": [
+  {"type": "rule", "id": "A1-vaere", "title": "å være – eine Form für alle",
+   "explanation": ["Im Präsens heißt «sein» für alle Personen «er». Du musst also nicht «bin, bist, ist, sind, seid» lernen – nur «er».", "Bei Berufen steht kein Artikel – wie im Deutschen: Hun er lærer. (Sie ist Lehrerin.)"],
+   "formula": "Subjekt + er + Beruf / Adjektiv / Ort",
+   "table": {"head": ["Person", "Präsens", "Deutsch"], "rows": [["jeg", "er", "ich bin"], ["du", "er", "du bist"], ["han / hun / den / det", "er", "er / sie / es ist"], ["vi", "er", "wir sind"], ["dere", "er", "ihr seid"], ["de", "er", "sie sind"]]},
+   "examples": [{"no": "Jeg er lærer.", "de": "Ich bin Lehrer."}, {"no": "Er du gift?", "de": "Bist du verheiratet?"}, {"no": "Vi er hjemme.", "de": "Wir sind zu Hause."}, {"no": "De er glade.", "de": "Sie sind froh."}],
+   "mistakes": [{"wrong": "Jeg er en lærer.", "right": "Jeg er lærer.", "why": "Bei Berufen steht kein Artikel."}, {"wrong": "Vi ere hjemme.", "right": "Vi er hjemme.", "why": "Die Form ist für alle Personen gleich: er."}]}
+ ],
+ "vocabulary": [
+  {"word": "lærer", "gender": "en", "translation": "Lehrer, Lehrerin", "partOfSpeech": "noun", "forms": {"defSg": "læreren", "indefPl": "lærere", "defPl": "lærerne"}, "example": "Jeg er lærer.", "exampleTranslation": "Ich bin Lehrer.", "note": "Wörter auf -er: lærere, lærerne."},
+  {"word": "sykepleier", "gender": "en", "translation": "Krankenpfleger, Krankenschwester", "partOfSpeech": "noun", "forms": {"defSg": "sykepleieren", "indefPl": "sykepleiere", "defPl": "sykepleierne"}, "example": "Kari er sykepleier.", "exampleTranslation": "Kari ist Krankenschwester."},
+  {"word": "ingeniør", "gender": "en", "translation": "Ingenieur", "partOfSpeech": "noun", "forms": {"defSg": "ingeniøren", "indefPl": "ingeniører", "defPl": "ingeniørene"}, "example": "Han er ingeniør.", "exampleTranslation": "Er ist Ingenieur."},
+  {"word": "glad", "translation": "froh, glücklich", "partOfSpeech": "adjective", "forms": {"neuter": "glad", "plural": "glade"}, "example": "Jeg er glad i dag.", "exampleTranslation": "Ich bin heute froh."},
+  {"word": "trøtt", "translation": "müde", "partOfSpeech": "adjective", "forms": {"neuter": "trøtt", "plural": "trøtte"}, "example": "Er du trøtt?", "exampleTranslation": "Bist du müde?"},
+  {"word": "syk", "translation": "krank", "partOfSpeech": "adjective", "forms": {"neuter": "sykt", "plural": "syke"}, "example": "Ole er syk i dag.", "exampleTranslation": "Ole ist heute krank."},
+  {"word": "gift", "translation": "verheiratet", "partOfSpeech": "adjective", "forms": {"neuter": "gift", "plural": "gifte"}, "example": "Er du gift?", "exampleTranslation": "Bist du verheiratet?"},
+  {"word": "hjemme", "translation": "zu Hause", "partOfSpeech": "adverb", "example": "Vi er hjemme.", "exampleTranslation": "Wir sind zu Hause.", "note": "hjemme = zu Hause (wo?), hjem = nach Hause (wohin?)."},
+  {"word": "her", "translation": "hier", "partOfSpeech": "adverb", "example": "Jeg er her.", "exampleTranslation": "Ich bin hier."},
+  {"word": "der", "translation": "dort, da", "partOfSpeech": "adverb", "example": "Er Ole der?", "exampleTranslation": "Ist Ole da?"},
+  {"word": "på jobb", "translation": "bei der Arbeit", "partOfSpeech": "phrase", "example": "Hun er på jobb nå.", "exampleTranslation": "Sie ist jetzt bei der Arbeit."},
+  {"word": "Jeg er fra …", "translation": "Ich bin aus …", "partOfSpeech": "phrase", "example": "Jeg er fra Tyskland.", "exampleTranslation": "Ich bin aus Deutschland.", "drill": false}
+ ],
+ "examples": [
+  {"no": "Jeg er lærer.", "de": "Ich bin Lehrer."},
+  {"no": "Kari er sykepleier.", "de": "Kari ist Krankenschwester."},
+  {"no": "Er du gift?", "de": "Bist du verheiratet?"},
+  {"no": "Vi er hjemme.", "de": "Wir sind zu Hause."},
+  {"no": "Ole er syk i dag.", "de": "Ole ist heute krank."},
+  {"no": "Hun er på jobb nå.", "de": "Sie ist jetzt bei der Arbeit."},
+  {"no": "Jeg er fra Tyskland.", "de": "Ich bin aus Deutschland."}
+ ],
+ "dialogues": [
+  {"title": "Er Ole her?", "situation": "Anna ruft bei Ole an. Seine Mitbewohnerin Lena geht ans Telefon.", "speakers": ["A", "B"], "names": {"A": "Anna", "B": "Lena"},
+   "lines": [
+    {"speaker": "A", "text": "Hei, det er Anna. Er Ole der?", "translation": "Hallo, hier ist Anna. Ist Ole da?"},
+    {"speaker": "B", "text": "Nei, han er ikke hjemme. Han er på jobb.", "translation": "Nein, er ist nicht zu Hause. Er ist bei der Arbeit."},
+    {"speaker": "A", "text": "Å ja. Er han syk?", "translation": "Ach so. Ist er krank?"},
+    {"speaker": "B", "text": "Nei da, han er bare trøtt.", "translation": "Ach nein, er ist nur müde."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M03-L02-E01", "type": "verb_conjugation", "question": "vi + å være", "questionLang": "de", "questionNote": "Präsens: vi ___", "accepted": ["er", "vi er"], "rule": "A1-vaere"},
+  {"id": "A1-M03-L02-E02", "type": "choose_word", "sentence": "Jeg ___ lærer.", "sentenceTranslation": "Ich bin Lehrer.", "options": ["er", "har", "heter"], "answer": "er", "rule": "A1-vaere"},
+  {"id": "A1-M03-L02-E03", "type": "choose_word", "sentence": "Hun er ___.", "sentenceTranslation": "Sie ist Krankenschwester.", "options": ["sykepleier", "en sykepleier", "sykepleieren"], "answer": "sykepleier", "rule": "A1-vaere", "explanation": "Beruf ohne Artikel."},
+  {"id": "A1-M03-L02-E04", "type": "choose_word", "sentence": "Vi er ___.", "sentenceTranslation": "Wir sind zu Hause.", "options": ["hjemme", "hjem"], "answer": "hjemme", "explanation": "Wo? → hjemme. Wohin? → hjem."},
+  {"id": "A1-M03-L02-E05", "type": "build_sentence", "question": "Bist du verheiratet?", "tokens": ["Er", "du", "gift?"], "distractors": ["har", "en"]},
+  {"id": "A1-M03-L02-E06", "type": "translate_to_no", "question": "Er ist Ingenieur.", "accepted": ["Han er ingeniør."], "rule": "A1-vaere", "hints": [{"match": "en ingeniør", "kind": "grammar", "explanation": "Beim Beruf kein Artikel: Han er ingeniør."}]},
+  {"id": "A1-M03-L02-E07", "type": "translate_to_no", "question": "Wir sind heute müde.", "accepted": ["Vi er trøtte i dag.", "I dag er vi trøtte.", "Vi er slitne i dag."], "rule": "A1-vaere", "explanation": "Nach einem Pluralsubjekt steht das Adjektiv im Plural: trøtte."},
+  {"id": "A1-M03-L02-E08", "type": "translate_to_no", "question": "Ist Ole da?", "accepted": ["Er Ole der?", "Er Ole her?"]},
+  {"id": "A1-M03-L02-E09", "type": "translate_to_de", "question": "Hun er på jobb nå.", "accepted": ["Sie ist jetzt bei der Arbeit.", "Sie ist jetzt auf der Arbeit.", "Sie ist gerade bei der Arbeit."]},
+  {"id": "A1-M03-L02-E10", "type": "fix_error", "question": "Jeg er en lærer.", "accepted": ["Jeg er lærer."], "rule": "A1-vaere", "errorKind": "grammar", "explanation": "Berufe ohne Artikel."},
+  {"id": "A1-M03-L02-E11", "type": "fix_error", "question": "Vi er hjem.", "accepted": ["Vi er hjemme."], "errorKind": "word", "explanation": "Ort (wo?): hjemme."},
+  {"id": "A1-M03-L02-E12", "type": "listen_choice", "prompt": "Wo ist Ole?", "audio": "Nei, han er ikke hjemme. Han er på jobb.", "options": ["Bei der Arbeit", "Zu Hause", "Beim Arzt"], "answer": "Bei der Arbeit"},
+  {"id": "A1-M03-L02-E13", "type": "listen_input", "prompt": "Hör zu: Was ist Kari von Beruf? Schreibe das norwegische Wort.", "audio": "Kari er sykepleier.", "accepted": ["sykepleier"]},
+  {"id": "A1-M03-L02-E14", "type": "dictation", "audio": "Ole er syk i dag.", "explanation": "Ole ist heute krank."},
+  {"id": "A1-M03-L02-E15", "type": "reading", "title": "Familien Berg",
+   "text": [{"no": "Dette er familien Berg.", "de": "Das ist die Familie Berg."}, {"no": "Per er ingeniør, og Kari er lærer.", "de": "Per ist Ingenieur, und Kari ist Lehrerin."}, {"no": "De er gift.", "de": "Sie sind verheiratet."}, {"no": "I dag er Per syk.", "de": "Heute ist Per krank."}, {"no": "Han er hjemme, men Kari er på jobb.", "de": "Er ist zu Hause, aber Kari ist bei der Arbeit."}],
+   "questions": [{"q": "Was ist Kari von Beruf?", "options": ["Lehrerin", "Ingenieurin", "Krankenschwester"], "answer": "Lehrerin"}, {"q": "Warum ist Per zu Hause?", "options": ["Er ist krank.", "Er ist müde.", "Er hat frei."], "answer": "Er ist krank."}, {"q": "Wo ist Kari heute?", "options": ["Bei der Arbeit", "Zu Hause", "In Bergen"], "answer": "Bei der Arbeit"}]},
+  {"id": "A1-M03-L02-E16", "type": "write_message", "task": "Stell dich vor: Wer bist du, woher bist du, was bist du von Beruf, und wie geht es dir heute? (4 Sätze mit «er»)", "minWords": 14, "useWords": ["Jeg er …", "Jeg er fra …", "glad", "trøtt"], "sample": "Jeg er Thomas. Jeg er fra Tyskland. Jeg er ingeniør. I dag er jeg litt trøtt.", "criteria": ["Ich benutze «er» für «bin».", "Mein Beruf steht ohne Artikel.", "Jeder Satz hat ein Subjekt und ein Verb."]},
+  {"id": "A1-M03-L02-E17", "type": "speak_record", "text": "Jeg er fra Tyskland, og jeg er lærer.", "translation": "Ich bin aus Deutschland, und ich bin Lehrer."}
+ ]
+}

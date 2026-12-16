@@ -1,0 +1,51 @@
+{
+ "id": "A1-M01-L06", "level": "A1", "module": 1, "lesson": 6, "kind": "phonetics",
+ "title": "Stumme Buchstaben",
+ "objectives": ["Wissen, welche Buchstaben man nicht spricht", "Häufige Wörter mit stummen Buchstaben richtig sprechen", "Sie trotzdem richtig schreiben"],
+ "prerequisites": ["A1-M01-L05"],
+ "theory": [
+  {"type": "rule", "id": "A1-stumm", "title": "Geschrieben, aber nicht gesprochen",
+   "explanation": ["Im Norwegischen gibt es einige Buchstaben, die man schreibt, aber nicht spricht. Die wichtigsten:", "h vor v und j (hva, hvor, hjem) · d nach Vokal und nach l, n, r am Wortende (god, med, kald, land, gård) · t in «det» und in der Endung -et (huset) · g in der Endung -ig (deilig, veldig) · g in «jeg», «meg», «deg», «seg» (Diphthong statt g)."],
+   "table": {"head": ["Wort", "gesprochen etwa", "Deutsch"], "rows": [["hva", "va", "was"], ["hjem", "jem", "nach Hause"], ["god", "gu", "gut"], ["med", "me", "mit"], ["kald", "kall", "kalt"], ["det", "de", "das, es"], ["huset", "hüse", "das Haus"], ["veldig", "veldi", "sehr"], ["meg", "mäi", "mich"]]},
+   "examples": [{"no": "Hvem er det?", "de": "Wer ist das?"}, {"no": "Det er veldig kaldt.", "de": "Es ist sehr kalt."}, {"no": "Jeg går hjem med deg.", "de": "Ich gehe mit dir nach Hause."}],
+   "mistakes": [{"wrong": "va (für «was»)", "right": "hva", "why": "Das h wird nicht gesprochen, aber immer geschrieben."}, {"wrong": "veldi", "right": "veldig", "why": "Die Endung -ig wird [i] gesprochen, aber mit g geschrieben."}]}
+ ],
+ "vocabulary": [
+  {"word": "hvem", "translation": "wer", "partOfSpeech": "question", "example": "Hvem er det?", "exampleTranslation": "Wer ist das?"},
+  {"word": "det", "translation": "das, es", "partOfSpeech": "pronoun", "example": "Det er fint.", "exampleTranslation": "Das ist schön."},
+  {"word": "med", "translation": "mit", "partOfSpeech": "preposition", "example": "Kommer du med meg?", "exampleTranslation": "Kommst du mit mir?"},
+  {"word": "god", "translation": "gut", "partOfSpeech": "adjective", "forms": {"neuter": "godt", "plural": "gode", "comparative": "bedre", "superlative": "best"}, "example": "God morgen!", "exampleTranslation": "Guten Morgen!", "note": "god [gu], godt [gått]."},
+  {"word": "kald", "translation": "kalt", "partOfSpeech": "adjective", "forms": {"neuter": "kaldt", "plural": "kalde"}, "example": "Det er kaldt i dag.", "exampleTranslation": "Es ist kalt heute."},
+  {"word": "land", "gender": "et", "translation": "Land", "partOfSpeech": "noun", "forms": {"defSg": "landet", "indefPl": "land", "defPl": "landene"}, "example": "Norge er et langt land.", "exampleTranslation": "Norwegen ist ein langes Land."},
+  {"word": "veldig", "translation": "sehr", "partOfSpeech": "adverb", "example": "Det er veldig fint.", "exampleTranslation": "Das ist sehr schön."},
+  {"word": "billig", "translation": "billig, günstig", "partOfSpeech": "adjective", "forms": {"neuter": "billig", "plural": "billige"}, "example": "Boka er billig.", "exampleTranslation": "Das Buch ist günstig."},
+  {"word": "rød", "translation": "rot", "partOfSpeech": "adjective", "forms": {"neuter": "rødt", "plural": "røde"}, "example": "Huset er rødt.", "exampleTranslation": "Das Haus ist rot."},
+  {"word": "hjelpe", "translation": "helfen", "partOfSpeech": "verb", "forms": {"presens": "hjelper", "preteritum": "hjalp", "perfektum": "har hjulpet"}, "example": "Kan du hjelpe meg?", "exampleTranslation": "Kannst du mir helfen?"},
+  {"word": "meg", "translation": "mich, mir", "partOfSpeech": "pronoun", "example": "Kan du hjelpe meg?", "exampleTranslation": "Kannst du mir helfen?"}
+ ],
+ "examples": [
+  {"no": "Hvem er det?", "de": "Wer ist das?"},
+  {"no": "Det er veldig kaldt.", "de": "Es ist sehr kalt."},
+  {"no": "Kan du hjelpe meg?", "de": "Kannst du mir helfen?"},
+  {"no": "Huset er rødt.", "de": "Das Haus ist rot."},
+  {"no": "God morgen!", "de": "Guten Morgen!"},
+  {"no": "Kommer du med meg?", "de": "Kommst du mit mir?"}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L06-E01", "type": "choose_word", "prompt": "Welcher Buchstabe ist stumm?", "question": "hvem", "questionLang": "no", "options": ["h", "v", "m"], "keepOrder": true, "answer": "h", "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E02", "type": "choose_word", "prompt": "Welcher Buchstabe ist stumm?", "question": "kald", "questionLang": "no", "options": ["k", "l", "d"], "keepOrder": true, "answer": "d", "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E03", "type": "choose_word", "prompt": "Welcher Buchstabe ist stumm?", "question": "veldig", "questionLang": "no", "options": ["v", "d", "g"], "keepOrder": true, "answer": "g", "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E04", "type": "choose_word", "prompt": "Welcher Buchstabe ist stumm?", "question": "huset", "questionLang": "no", "options": ["h", "s", "t"], "keepOrder": true, "answer": "t", "rule": "A1-stumm", "explanation": "Die Endung -et klingt wie [e]: huset [hüse]."},
+  {"id": "A1-M01-L06-E05", "type": "listen_input", "prompt": "Hör zu und schreibe das Wort richtig (mit stummem Buchstaben).", "audio": "hva", "accepted": ["hva"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E06", "type": "listen_input", "prompt": "Hör zu und schreibe das Wort richtig.", "audio": "veldig", "accepted": ["veldig"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E07", "type": "listen_input", "prompt": "Hör zu und schreibe das Wort richtig.", "audio": "hjem", "accepted": ["hjem"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E08", "type": "word_input", "question": "wer", "accepted": ["hvem"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E09", "type": "word_input", "question": "gut (Grundform)", "accepted": ["god"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E10", "type": "translate_to_no", "question": "Wer ist das?", "accepted": ["Hvem er det?"], "rule": "A1-stumm"},
+  {"id": "A1-M01-L06-E11", "type": "translate_to_de", "question": "Det er veldig kaldt.", "accepted": ["Es ist sehr kalt.", "Das ist sehr kalt."]},
+  {"id": "A1-M01-L06-E12", "type": "dictation", "audio": "Kan du hjelpe meg?", "explanation": "Kannst du mir helfen?"},
+  {"id": "A1-M01-L06-E13", "type": "dictation", "audio": "Huset er rødt.", "explanation": "Das Haus ist rot. – rødt [rött]."},
+  {"id": "A1-M01-L06-E14", "type": "speak_record", "text": "Hvem er det?", "translation": "Wer ist das?"},
+  {"id": "A1-M01-L06-E15", "type": "speak_record", "text": "Det er veldig kaldt i dag.", "translation": "Es ist sehr kalt heute."}
+ ]
+}

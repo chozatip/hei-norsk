@@ -1,0 +1,56 @@
+{
+ "id": "A1-M01-L04", "level": "A1", "module": 1, "lesson": 4, "kind": "phonetics",
+ "title": "Diphthonge: ei, øy, au",
+ "objectives": ["Die drei norwegischen Diphthonge erkennen", "Sie richtig aussprechen", "Häufige Wörter mit Diphthong kennen"],
+ "prerequisites": ["A1-M01-L03"],
+ "theory": [
+  {"type": "sounds", "title": "Drei Doppellaute", "text": "Ein Diphthong ist ein Gleitlaut aus zwei Vokalen in einer Silbe – wie «ei» oder «au» im Deutschen.",
+   "items": [
+    {"no": "ei", "say": "hei", "de": "Wie «äi» – beginnt mit ä, nicht mit a wie im deutschen «Hai».", "examples": ["hei", "nei", "vei", "deilig"]},
+    {"no": "øy", "say": "øy", "de": "Wie deutsches «eu» in «heute», aber mit runden Lippen: ö + ü.", "examples": ["øy", "høy", "gøy"]},
+    {"no": "au", "say": "sau", "de": "Wie «äu» mit rundem Ende: beginnt mit ä und gleitet zu ü/u.", "examples": ["sau", "pause", "august"]}]},
+  {"type": "rule", "id": "A1-diphthonge", "title": "Diphthonge in der Schrift",
+   "explanation": ["Diphthonge werden immer mit zwei Buchstaben geschrieben: ei, øy, au.", "Achtung: Das norwegische «ei» klingt heller als das deutsche «ei». «Hei» klingt fast wie «Häi»."],
+   "table": {"head": ["Schreibung", "ungefähr wie", "Beispiel"], "rows": [["ei", "äi", "nei – nein"], ["øy", "öü / eu", "øy – Insel"], ["au", "äu", "sau – Schaf"]]},
+   "examples": [{"no": "Hei!", "de": "Hallo!"}, {"no": "Nei, takk.", "de": "Nein, danke."}, {"no": "Det er gøy!", "de": "Das macht Spaß!"}],
+   "mistakes": [{"wrong": "oy / öy", "right": "øy", "why": "Den Diphthong schreibt man mit ø: øy, høy, gøy."}]}
+ ],
+ "vocabulary": [
+  {"word": "hei", "translation": "hallo, hi", "partOfSpeech": "interjection", "example": "Hei, Kari!", "exampleTranslation": "Hallo, Kari!"},
+  {"word": "nei", "translation": "nein", "partOfSpeech": "interjection", "example": "Nei, takk.", "exampleTranslation": "Nein, danke."},
+  {"word": "ja", "translation": "ja", "partOfSpeech": "interjection", "example": "Ja, takk!", "exampleTranslation": "Ja, bitte! / Ja, danke!"},
+  {"word": "vei", "gender": "en", "translation": "Weg, Straße", "partOfSpeech": "noun", "forms": {"defSg": "veien", "indefPl": "veier", "defPl": "veiene"}, "example": "Veien er lang.", "exampleTranslation": "Der Weg ist lang."},
+  {"word": "øy", "gender": "ei", "translation": "Insel", "partOfSpeech": "noun", "forms": {"defSg": "øya", "defSgAlt": "øyen", "indefPl": "øyer", "defPl": "øyene"}, "example": "Øya er fin.", "exampleTranslation": "Die Insel ist schön."},
+  {"word": "sau", "gender": "en", "translation": "Schaf", "partOfSpeech": "noun", "forms": {"defSg": "sauen", "indefPl": "sauer", "defPl": "sauene"}, "example": "Sauene er ute.", "exampleTranslation": "Die Schafe sind draußen."},
+  {"word": "pause", "gender": "en", "translation": "Pause", "partOfSpeech": "noun", "forms": {"defSg": "pausen", "indefPl": "pauser", "defPl": "pausene"}, "example": "Nå tar vi en pause.", "exampleTranslation": "Jetzt machen wir eine Pause."},
+  {"word": "høy", "translation": "hoch; groß (Person)", "partOfSpeech": "adjective", "forms": {"neuter": "høyt", "plural": "høye", "comparative": "høyere", "superlative": "høyest"}, "example": "Fjellet er høyt.", "exampleTranslation": "Der Berg ist hoch."},
+  {"word": "deilig", "translation": "herrlich, lecker", "partOfSpeech": "adjective", "forms": {"neuter": "deilig", "plural": "deilige"}, "example": "Maten er deilig.", "exampleTranslation": "Das Essen ist lecker.", "note": "Das g in -ig wird nicht gesprochen: [deili]."},
+  {"word": "gøy", "translation": "lustig; macht Spaß", "partOfSpeech": "adjective", "forms": {"neuter": "gøy", "plural": "gøye"}, "example": "Det er gøy å lære norsk.", "exampleTranslation": "Es macht Spaß, Norwegisch zu lernen."},
+  {"word": "mai", "translation": "Mai", "partOfSpeech": "noun", "noForms": true, "example": "I mai er det lyst.", "exampleTranslation": "Im Mai ist es hell."}
+ ],
+ "examples": [
+  {"no": "Hei, Kari!", "de": "Hallo, Kari!"},
+  {"no": "Nei, takk.", "de": "Nein, danke."},
+  {"no": "Ja, takk!", "de": "Ja, gerne!"},
+  {"no": "Øya er fin.", "de": "Die Insel ist schön."},
+  {"no": "Nå tar vi en pause.", "de": "Jetzt machen wir eine Pause."},
+  {"no": "Det er gøy å lære norsk.", "de": "Es macht Spaß, Norwegisch zu lernen."},
+  {"no": "Maten er deilig.", "de": "Das Essen ist lecker."}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L04-E01", "type": "listen_choice", "prompt": "Welchen Diphthong hörst du?", "audio": "nei", "options": ["ei", "øy", "au"], "keepOrder": true, "answer": "ei", "rule": "A1-diphthonge"},
+  {"id": "A1-M01-L04-E02", "type": "listen_choice", "prompt": "Welchen Diphthong hörst du?", "audio": "høy", "options": ["ei", "øy", "au"], "keepOrder": true, "answer": "øy", "rule": "A1-diphthonge"},
+  {"id": "A1-M01-L04-E03", "type": "listen_choice", "prompt": "Welchen Diphthong hörst du?", "audio": "sau", "options": ["ei", "øy", "au"], "keepOrder": true, "answer": "au", "rule": "A1-diphthonge"},
+  {"id": "A1-M01-L04-E04", "type": "listen_choice", "prompt": "Welchen Diphthong hörst du?", "audio": "deilig", "options": ["ei", "øy", "au"], "keepOrder": true, "answer": "ei", "rule": "A1-diphthonge", "explanation": "deilig – das g am Ende ist stumm."},
+  {"id": "A1-M01-L04-E05", "type": "choose_word", "prompt": "Welche Schreibung ist richtig?", "question": "Insel", "questionLang": "de", "options": ["øy", "oy", "öy", "eu"], "answer": "øy", "rule": "A1-diphthonge", "explanation": "Insel = ei øy."},
+  {"id": "A1-M01-L04-E06", "type": "word_input", "question": "nein", "accepted": ["nei"], "explanation": "nei – mit hellem «äi»."},
+  {"id": "A1-M01-L04-E07", "type": "word_input", "question": "hoch (Grundform)", "accepted": ["høy"], "rule": "A1-diphthonge"},
+  {"id": "A1-M01-L04-E08", "type": "choose_translation", "question": "Det er gøy å lære norsk.", "options": ["Es macht Spaß, Norwegisch zu lernen.", "Es ist schwer, Norwegisch zu lernen.", "Ich lerne Norwegisch auf einer Insel."], "answer": "Es macht Spaß, Norwegisch zu lernen."},
+  {"id": "A1-M01-L04-E09", "type": "translate_to_no", "question": "Nein, danke.", "accepted": ["Nei, takk.", "Nei takk."]},
+  {"id": "A1-M01-L04-E10", "type": "translate_to_de", "question": "Maten er deilig.", "accepted": ["Das Essen ist lecker.", "Das Essen ist köstlich.", "Das Essen ist herrlich."]},
+  {"id": "A1-M01-L04-E11", "type": "dictation", "audio": "Øya er fin.", "explanation": "Die Insel ist schön."},
+  {"id": "A1-M01-L04-E12", "type": "dictation", "audio": "Nå tar vi en pause.", "explanation": "Jetzt machen wir eine Pause."},
+  {"id": "A1-M01-L04-E13", "type": "speak_record", "text": "Hei! Det er gøy å lære norsk.", "translation": "Hallo! Es macht Spaß, Norwegisch zu lernen."},
+  {"id": "A1-M01-L04-E14", "type": "speak_record", "text": "Fjellet er høyt.", "translation": "Der Berg ist hoch."}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "A1-M03-L01", "level": "A1", "module": 3, "lesson": 1, "kind": "regular",
+ "title": "Personalpronomen",
+ "objectives": ["Alle Personalpronomen kennen: jeg, du, han, hun, den, det, vi, dere, de", "Wissen, wann man «den» und wann «det» sagt", "Substantive durch Pronomen ersetzen"],
+ "prerequisites": ["A1-M02-L05"],
+ "theory": [
+  {"type": "rule", "id": "A1-pronomen", "title": "Personalpronomen (Subjektform)",
+   "explanation": ["Die Personalpronomen stehen als Subjekt vor dem Verb. Das Verb ist für alle Personen gleich – das macht Norwegisch einfacher als Deutsch.", "Achtung Aussprache: «de» (sie, Plural) spricht man [di], «dere» (ihr) [dere]."],
+   "table": {"head": ["Person", "Singular", "Plural"], "rows": [["1.", "jeg – ich", "vi – wir"], ["2.", "du – du", "dere – ihr"], ["3.", "han – er (Person) · hun – sie (Person) · den / det – er, sie, es (Sache)", "de – sie"]]},
+   "examples": [{"no": "Han heter Ole.", "de": "Er heißt Ole."}, {"no": "Hun kommer fra Bergen.", "de": "Sie kommt aus Bergen."}, {"no": "Vi bor i Oslo.", "de": "Wir wohnen in Oslo."}, {"no": "Hvor bor dere?", "de": "Wo wohnt ihr?"}, {"no": "De snakker tysk.", "de": "Sie sprechen Deutsch."}],
+   "mistakes": [{"wrong": "Dere snakker norsk? (für «Sie» höflich)", "right": "Snakker du norsk?", "why": "Eine Höflichkeitsform wie «Sie» benutzt man heute praktisch nicht. Man duzt jeden."}]},
+  {"type": "rule", "id": "A1-den-det", "title": "den oder det?",
+   "explanation": ["Für Personen benutzt man han (männlich) und hun (weiblich).", "Für Dinge und Tiere richtet sich das Pronomen nach dem Geschlecht des Wortes: en- und ei-Wörter → den; et-Wörter → det.", "«det» heißt außerdem «es» oder «das»: Det er fint. (Es ist schön.)"],
+   "table": {"head": ["Wort", "Pronomen", "Beispiel"], "rows": [["en bil", "den", "Bilen er ny. Den er rød."], ["ei bok", "den", "Boka er fin. Den er ny."], ["et hus", "det", "Huset er stort. Det er rødt."]]},
+   "examples": [{"no": "Bilen er ny. Den er rød.", "de": "Das Auto ist neu. Es ist rot."}, {"no": "Huset er stort. Det er rødt.", "de": "Das Haus ist groß. Es ist rot."}],
+   "mistakes": [{"wrong": "Bilen er ny. Det er rød.", "right": "Bilen er ny. Den er rød.", "why": "«en bil» ist ein en-Wort, daher «den». Im Deutschen heißt es «es», weil «das Auto» sächlich ist – das Geschlecht ist im Norwegischen oft anders."}]}
+ ],
+ "vocabulary": [
+  {"word": "han", "translation": "er", "partOfSpeech": "pronoun", "example": "Han heter Ole.", "exampleTranslation": "Er heißt Ole."},
+  {"word": "hun", "translation": "sie (Singular)", "partOfSpeech": "pronoun", "example": "Hun kommer fra Bergen.", "exampleTranslation": "Sie kommt aus Bergen."},
+  {"word": "den", "translation": "er, sie, es (für en-/ei-Wörter)", "partOfSpeech": "pronoun", "example": "Bilen er ny. Den er rød.", "exampleTranslation": "Das Auto ist neu. Es ist rot."},
+  {"word": "vi", "translation": "wir", "partOfSpeech": "pronoun", "example": "Vi bor i Oslo.", "exampleTranslation": "Wir wohnen in Oslo."},
+  {"word": "dere", "translation": "ihr", "partOfSpeech": "pronoun", "example": "Hvor bor dere?", "exampleTranslation": "Wo wohnt ihr?"},
+  {"word": "de", "translation": "sie (Plural)", "partOfSpeech": "pronoun", "example": "De snakker tysk.", "exampleTranslation": "Sie sprechen Deutsch.", "note": "Gesprochen [di]."},
+  {"word": "venn", "gender": "en", "translation": "Freund", "partOfSpeech": "noun", "forms": {"defSg": "vennen", "indefPl": "venner", "defPl": "vennene"}, "example": "Ole er en god venn.", "exampleTranslation": "Ole ist ein guter Freund."},
+  {"word": "venninne", "gender": "ei", "translation": "Freundin", "partOfSpeech": "noun", "forms": {"defSg": "venninna", "defSgAlt": "venninnen", "indefPl": "venninner", "defPl": "venninnene"}, "example": "Kari er venninna mi.", "exampleTranslation": "Kari ist meine Freundin."},
+  {"word": "mann", "gender": "en", "translation": "Mann", "partOfSpeech": "noun", "forms": {"defSg": "mannen", "indefPl": "menn", "defPl": "mennene"}, "example": "Mannen heter Per.", "exampleTranslation": "Der Mann heißt Per.", "note": "Unregelmäßiger Plural: menn."},
+  {"word": "kvinne", "gender": "ei", "translation": "Frau", "partOfSpeech": "noun", "forms": {"defSg": "kvinna", "defSgAlt": "kvinnen", "indefPl": "kvinner", "defPl": "kvinnene"}, "example": "Kvinnen kommer fra Tyskland.", "exampleTranslation": "Die Frau kommt aus Deutschland."},
+  {"word": "barn", "gender": "et", "translation": "Kind", "partOfSpeech": "noun", "forms": {"defSg": "barnet", "indefPl": "barn", "defPl": "barna"}, "example": "Barna er hjemme.", "exampleTranslation": "Die Kinder sind zu Hause.", "note": "Bestimmter Plural unregelmäßig: barna."},
+  {"word": "bil", "gender": "en", "translation": "Auto", "partOfSpeech": "noun", "forms": {"defSg": "bilen", "indefPl": "biler", "defPl": "bilene"}, "example": "Bilen er ny.", "exampleTranslation": "Das Auto ist neu."},
+  {"word": "kollega", "gender": "en", "translation": "Kollege, Kollegin", "partOfSpeech": "noun", "forms": {"defSg": "kollegaen", "indefPl": "kolleger", "defPl": "kollegene"}, "example": "Hun er en kollega.", "exampleTranslation": "Sie ist eine Kollegin."}
+ ],
+ "examples": [
+  {"no": "Han heter Ole, og hun heter Kari.", "de": "Er heißt Ole, und sie heißt Kari."},
+  {"no": "Vi bor i Oslo.", "de": "Wir wohnen in Oslo."},
+  {"no": "Hvor bor dere?", "de": "Wo wohnt ihr?"},
+  {"no": "De snakker tysk.", "de": "Sie sprechen Deutsch."},
+  {"no": "Bilen er ny. Den er rød.", "de": "Das Auto ist neu. Es ist rot."},
+  {"no": "Huset er stort. Det er rødt.", "de": "Das Haus ist groß. Es ist rot."},
+  {"no": "Barna er hjemme.", "de": "Die Kinder sind zu Hause."}
+ ],
+ "dialogues": [
+  {"title": "Hvem er det?", "situation": "Anna zeigt Erik ein Foto.", "speakers": ["A", "B"], "names": {"A": "Erik", "B": "Anna"},
+   "lines": [
+    {"speaker": "A", "text": "Hvem er det?", "translation": "Wer ist das?"},
+    {"speaker": "B", "text": "Det er Kari og Ole. De er venner.", "translation": "Das sind Kari und Ole. Sie sind Freunde."},
+    {"speaker": "A", "text": "Hvor bor de?", "translation": "Wo wohnen sie?"},
+    {"speaker": "B", "text": "Hun bor i Bergen, og han bor i Tromsø.", "translation": "Sie wohnt in Bergen, und er wohnt in Tromsø."},
+    {"speaker": "A", "text": "Og dere? Hvor bor dere?", "translation": "Und ihr? Wo wohnt ihr?"},
+    {"speaker": "B", "text": "Vi bor i Oslo.", "translation": "Wir wohnen in Oslo."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M03-L01-E01", "type": "choose_word", "sentence": "Erik kommer fra Norge. ___ bor i Bergen.", "sentenceTranslation": "Erik kommt aus Norwegen. Er wohnt in Bergen.", "options": ["Han", "Hun", "Den", "Det"], "answer": "Han", "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E02", "type": "choose_word", "sentence": "Anna og jeg bor i Oslo. ___ snakker norsk.", "sentenceTranslation": "Anna und ich wohnen in Oslo. Wir sprechen Norwegisch.", "options": ["Vi", "De", "Dere", "Hun"], "answer": "Vi", "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E03", "type": "choose_word", "sentence": "Du og Ole – hvor bor ___?", "sentenceTranslation": "Du und Ole – wo wohnt ihr?", "options": ["dere", "de", "vi", "du"], "answer": "dere", "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E04", "type": "choose_word", "sentence": "Kari og Ole er venner. ___ bor i Bergen.", "sentenceTranslation": "Kari und Ole sind Freunde. Sie wohnen in Bergen.", "options": ["De", "Dere", "Vi", "Det"], "answer": "De", "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E05", "type": "choose_word", "sentence": "Bilen er ny. ___ er rød.", "sentenceTranslation": "Das Auto ist neu. Es ist rot.", "options": ["Den", "Det", "Han"], "answer": "Den", "rule": "A1-den-det", "explanation": "en bil → den."},
+  {"id": "A1-M03-L01-E06", "type": "choose_word", "sentence": "Huset er stort. ___ er rødt.", "sentenceTranslation": "Das Haus ist groß. Es ist rot.", "options": ["Det", "Den", "Hun"], "answer": "Det", "rule": "A1-den-det", "explanation": "et hus → det."},
+  {"id": "A1-M03-L01-E07", "type": "choose_word", "sentence": "Boka er fin. ___ er ny.", "sentenceTranslation": "Das Buch ist schön. Es ist neu.", "options": ["Den", "Det", "Hun"], "answer": "Den", "rule": "A1-den-det", "explanation": "ei bok → den (auch für ei-Wörter)."},
+  {"id": "A1-M03-L01-E08", "type": "translate_to_no", "question": "Wir wohnen in Oslo.", "accepted": ["Vi bor i Oslo."], "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E09", "type": "translate_to_no", "question": "Wo wohnt ihr?", "accepted": ["Hvor bor dere?"], "rule": "A1-pronomen", "hints": [{"match": "hvor bor de", "kind": "word", "explanation": "«de» heißt «sie» (Plural). «ihr» = dere."}]},
+  {"id": "A1-M03-L01-E10", "type": "translate_to_no", "question": "Sie heißt Kari, und er heißt Ole.", "accepted": ["Hun heter Kari, og han heter Ole."], "rule": "A1-pronomen"},
+  {"id": "A1-M03-L01-E11", "type": "translate_to_de", "question": "De snakker tysk.", "accepted": ["Sie sprechen Deutsch."], "rule": "A1-pronomen", "hints": [{"match": "ihr sprecht deutsch", "kind": "meaning", "explanation": "«de» [di] heißt «sie» (Plural). «ihr» wäre «dere»."}]},
+  {"id": "A1-M03-L01-E12", "type": "fix_error", "question": "Bilen er ny. Det er rød.", "accepted": ["Bilen er ny. Den er rød."], "rule": "A1-den-det", "errorKind": "word"},
+  {"id": "A1-M03-L01-E13", "type": "listen_choice", "prompt": "Wer wohnt in Tromsø?", "audio": "Hun bor i Bergen, og han bor i Tromsø.", "options": ["er", "sie (Singular)", "sie (Plural)"], "answer": "er", "explanation": "han bor i Tromsø – er wohnt in Tromsø."},
+  {"id": "A1-M03-L01-E14", "type": "listen_choice", "prompt": "Welches Pronomen hörst du?", "audio": "De snakker tysk.", "options": ["de", "dere", "vi"], "answer": "de", "explanation": "«de» klingt wie [di]."},
+  {"id": "A1-M03-L01-E15", "type": "dictation", "audio": "Hvor bor dere?", "explanation": "Wo wohnt ihr?"},
+  {"id": "A1-M03-L01-E16", "type": "dictation", "audio": "Barna er hjemme.", "explanation": "Die Kinder sind zu Hause."},
+  {"id": "A1-M03-L01-E17", "type": "describe_situation", "task": "Beschreibe zwei Menschen, die du kennst: Wie heißen sie, woher kommen sie, wo wohnen sie? Benutze han, hun und de.", "useWords": ["han", "hun", "de", "heter", "kommer fra", "bor i"], "sample": ["Det er Tom og Lisa.", "Han kommer fra Tyskland, og hun kommer fra Norge.", "De bor i Hamburg."], "criteria": ["Ich benutze han für einen Mann und hun für eine Frau.", "Für beide zusammen benutze ich de.", "Das Verb steht nach dem Pronomen."]},
+  {"id": "A1-M03-L01-E18", "type": "speak_record", "text": "Han heter Ole, og hun heter Kari.", "translation": "Er heißt Ole, und sie heißt Kari."}
+ ]
+}

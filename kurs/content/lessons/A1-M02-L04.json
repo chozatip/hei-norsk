@@ -1,0 +1,70 @@
+{
+ "id": "A1-M02-L04", "level": "A1", "module": 2, "lesson": 4, "kind": "regular",
+ "title": "Höflich bitten und nachfragen",
+ "objectives": ["Höflich um etwas bitten", "Sagen, dass man etwas nicht versteht", "Um Wiederholung oder langsameres Sprechen bitten", "Nach der Bedeutung eines Wortes fragen"],
+ "prerequisites": ["A1-M02-L03"],
+ "theory": [
+  {"type": "rule", "id": "A1-kan-jeg-faa", "title": "Höflich bitten: Kan jeg få …? und Kan du …?",
+   "explanation": ["Norwegisch ist höflich durch die Satzform, nicht durch viele «bitte». Man fragt: «Kan jeg få …?» (Kann ich … bekommen?) oder «Kan du …?» (Kannst du …?) und bedankt sich danach.", "«Vær så snill» (sei so lieb) bedeutet «bitte» als Bitte – es klingt aber oft nachdrücklich. Im Alltag reicht meist «Kan du …?» und «takk»."],
+   "formula": "Kan jeg få + Sache, takk?   ·   Kan du + Infinitiv (ohne å)?",
+   "examples": [{"no": "Kan jeg få et glass vann, takk?", "de": "Kann ich bitte ein Glas Wasser bekommen?"}, {"no": "Kan du snakke litt langsommere?", "de": "Kannst du bitte etwas langsamer sprechen?"}, {"no": "Kan du gjenta det?", "de": "Kannst du das wiederholen?"}],
+   "mistakes": [{"wrong": "Kan du å gjenta?", "right": "Kan du gjenta?", "why": "Nach «kan» steht der Infinitiv ohne «å»."}, {"wrong": "Jeg vil en kaffe.", "right": "Kan jeg få en kaffe?", "why": "«Jeg vil …» ohne «gjerne ha» klingt unhöflich. Besser: Kan jeg få …? oder Jeg vil gjerne ha …"}]},
+  {"type": "rule", "id": "A1-forstaa", "title": "Wenn du etwas nicht verstehst",
+   "explanation": ["Diese Sätze helfen dir in jedem Gespräch. Die Verneinung «ikke» steht nach dem Verb: Jeg forstår ikke."],
+   "table": {"head": ["Norwegisch", "Deutsch"], "rows": [["Jeg forstår ikke.", "Ich verstehe nicht."], ["Kan du gjenta det?", "Kannst du das wiederholen?"], ["Kan du snakke langsommere?", "Kannst du langsamer sprechen?"], ["Hva betyr «hytte»?", "Was bedeutet «hytte»?"], ["Snakker du tysk / engelsk?", "Sprichst du Deutsch / Englisch?"], ["Jeg snakker bare litt norsk.", "Ich spreche nur ein bisschen Norwegisch."]]},
+   "examples": [{"no": "Unnskyld, jeg forstår ikke.", "de": "Entschuldigung, ich verstehe nicht."}, {"no": "Hva betyr det?", "de": "Was bedeutet das?"}]}
+ ],
+ "vocabulary": [
+  {"word": "Kan jeg få …?", "display": "Kan jeg få …?", "translation": "Kann ich … bekommen?", "partOfSpeech": "phrase", "example": "Kan jeg få regningen, takk?", "exampleTranslation": "Kann ich bitte die Rechnung bekommen?"},
+  {"word": "vær så snill", "translation": "bitte (als Bitte)", "partOfSpeech": "phrase", "example": "Kan du hjelpe meg, vær så snill?", "exampleTranslation": "Kannst du mir bitte helfen?"},
+  {"word": "gjerne", "translation": "gern", "partOfSpeech": "adverb", "example": "Ja, gjerne!", "exampleTranslation": "Ja, gern!"},
+  {"word": "selvfølgelig", "translation": "selbstverständlich, natürlich", "partOfSpeech": "adverb", "example": "Ja, selvfølgelig!", "exampleTranslation": "Ja, natürlich!"},
+  {"word": "gjenta", "translation": "wiederholen", "partOfSpeech": "verb", "forms": {"presens": "gjentar", "preteritum": "gjentok", "perfektum": "har gjentatt"}, "example": "Kan du gjenta det?", "exampleTranslation": "Kannst du das wiederholen?"},
+  {"word": "bety", "translation": "bedeuten", "partOfSpeech": "verb", "forms": {"presens": "betyr", "preteritum": "betydde", "perfektum": "har betydd"}, "example": "Hva betyr «hytte»?", "exampleTranslation": "Was bedeutet «hytte»?"},
+  {"word": "litt", "translation": "ein bisschen, etwas", "partOfSpeech": "adverb", "example": "Jeg snakker litt norsk.", "exampleTranslation": "Ich spreche ein bisschen Norwegisch."},
+  {"word": "bare", "translation": "nur", "partOfSpeech": "adverb", "example": "Jeg snakker bare litt norsk.", "exampleTranslation": "Ich spreche nur ein bisschen Norwegisch."},
+  {"word": "langsomt", "translation": "langsam", "partOfSpeech": "adverb", "example": "Kan du snakke langsommere?", "exampleTranslation": "Kannst du langsamer sprechen?", "note": "Steigerung: langsommere (langsamer)."},
+  {"word": "tysk", "translation": "deutsch; Deutsch", "partOfSpeech": "adjective", "forms": {"neuter": "tysk", "plural": "tyske"}, "example": "Snakker du tysk?", "exampleTranslation": "Sprichst du Deutsch?"},
+  {"word": "engelsk", "translation": "englisch; Englisch", "partOfSpeech": "adjective", "forms": {"neuter": "engelsk", "plural": "engelske"}, "example": "Alle snakker engelsk her.", "exampleTranslation": "Alle sprechen hier Englisch."},
+  {"word": "vann", "gender": "et", "translation": "Wasser", "partOfSpeech": "noun", "forms": {"defSg": "vannet", "indefPl": "vann", "defPl": "vannene"}, "example": "Kan jeg få et glass vann?", "exampleTranslation": "Kann ich ein Glas Wasser bekommen?"},
+  {"word": "glass", "gender": "et", "translation": "Glas", "partOfSpeech": "noun", "forms": {"defSg": "glasset", "indefPl": "glass", "defPl": "glassene"}, "example": "Et glass vann, takk.", "exampleTranslation": "Ein Glas Wasser, bitte."},
+  {"word": "regning", "gender": "en", "translation": "Rechnung", "partOfSpeech": "noun", "forms": {"defSg": "regningen", "indefPl": "regninger", "defPl": "regningene"}, "example": "Kan jeg få regningen?", "exampleTranslation": "Kann ich die Rechnung bekommen?"}
+ ],
+ "examples": [
+  {"no": "Kan jeg få et glass vann, takk?", "de": "Kann ich bitte ein Glas Wasser bekommen?"},
+  {"no": "Unnskyld, jeg forstår ikke.", "de": "Entschuldigung, ich verstehe nicht."},
+  {"no": "Kan du gjenta det?", "de": "Kannst du das wiederholen?"},
+  {"no": "Kan du snakke langsommere?", "de": "Kannst du langsamer sprechen?"},
+  {"no": "Hva betyr «hytte»?", "de": "Was bedeutet «hytte»?"},
+  {"no": "Snakker du tysk?", "de": "Sprichst du Deutsch?"},
+  {"no": "Jeg snakker bare litt norsk.", "de": "Ich spreche nur ein bisschen Norwegisch."},
+  {"no": "Ja, gjerne!", "de": "Ja, gern!"}
+ ],
+ "dialogues": [
+  {"title": "På gata", "situation": "Auf der Straße fragt ein Tourist eine Frau etwas.", "speakers": ["A", "B"], "names": {"A": "Tourist", "B": "Frau"},
+   "lines": [
+    {"speaker": "A", "text": "Unnskyld, snakker du engelsk?", "translation": "Entschuldigung, sprichst du Englisch?"},
+    {"speaker": "B", "text": "Ja, litt. Men du kan snakke norsk med meg!", "translation": "Ja, ein bisschen. Aber du kannst Norwegisch mit mir sprechen!"},
+    {"speaker": "A", "text": "Jeg snakker bare litt norsk. Kan du snakke langsommere?", "translation": "Ich spreche nur ein bisschen Norwegisch. Kannst du langsamer sprechen?"},
+    {"speaker": "B", "text": "Ja, selvfølgelig!", "translation": "Ja, natürlich!"}]}
+ ],
+ "exercises": [
+  {"id": "A1-M02-L04-E01", "type": "choose_word", "sentence": "Kan jeg ___ et glass vann?", "sentenceTranslation": "Kann ich ein Glas Wasser bekommen?", "options": ["få", "ha", "gi"], "answer": "få", "rule": "A1-kan-jeg-faa"},
+  {"id": "A1-M02-L04-E02", "type": "choose_word", "sentence": "Kan du ___ det?", "sentenceTranslation": "Kannst du das wiederholen?", "options": ["gjenta", "å gjenta", "gjentar"], "answer": "gjenta", "rule": "A1-kan-jeg-faa", "explanation": "Nach «kan» steht der Infinitiv ohne «å»."},
+  {"id": "A1-M02-L04-E03", "type": "choose_word", "sentence": "Hva ___ «hytte»?", "sentenceTranslation": "Was bedeutet «hytte»?", "options": ["betyr", "heter", "snakker"], "answer": "betyr", "rule": "A1-forstaa"},
+  {"id": "A1-M02-L04-E04", "type": "build_sentence", "question": "Kannst du langsamer sprechen?", "tokens": ["Kan", "du", "snakke", "langsommere?"], "distractors": ["å", "snakker"], "rule": "A1-kan-jeg-faa"},
+  {"id": "A1-M02-L04-E05", "type": "build_sentence", "question": "Ich spreche nur ein bisschen Norwegisch.", "tokens": ["Jeg", "snakker", "bare", "litt", "norsk."], "distractors": ["tysk", "ikke"]},
+  {"id": "A1-M02-L04-E06", "type": "translate_to_no", "question": "Ich verstehe nicht.", "accepted": ["Jeg forstår ikke."], "rule": "A1-forstaa", "hints": [{"match": "jeg ikke forstår", "kind": "order", "explanation": "«ikke» steht nach dem Verb: Jeg forstår ikke."}]},
+  {"id": "A1-M02-L04-E07", "type": "translate_to_no", "question": "Sprichst du Deutsch?", "accepted": ["Snakker du tysk?"], "explanation": "Sprachnamen schreibt man klein: tysk, norsk, engelsk."},
+  {"id": "A1-M02-L04-E08", "type": "translate_to_no", "question": "Kann ich die Rechnung bekommen?", "accepted": ["Kan jeg få regningen?", "Kan jeg få regningen, takk?"], "rule": "A1-kan-jeg-faa"},
+  {"id": "A1-M02-L04-E09", "type": "fix_error", "question": "Kan du å gjenta det?", "accepted": ["Kan du gjenta det?"], "rule": "A1-kan-jeg-faa", "errorKind": "grammar", "explanation": "Nach «kan» kein «å»."},
+  {"id": "A1-M02-L04-E10", "type": "fix_error", "question": "Jeg ikke forstår.", "accepted": ["Jeg forstår ikke."], "rule": "A1-forstaa", "errorKind": "order", "explanation": "«ikke» steht nach dem Verb."},
+  {"id": "A1-M02-L04-E11", "type": "translate_to_de", "question": "Ja, selvfølgelig!", "accepted": ["Ja, natürlich!", "Ja, selbstverständlich!", "Ja, klar!"]},
+  {"id": "A1-M02-L04-E12", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Hvor kommer du fra? Snakker du norsk?", "translation": "Woher kommst du? Sprichst du Norwegisch?"}], "options": ["Jeg kommer fra Tyskland. Jeg snakker litt norsk.", "Kan jeg få regningen?", "Ingen årsak!"], "answer": "Jeg kommer fra Tyskland. Jeg snakker litt norsk."},
+  {"id": "A1-M02-L04-E13", "type": "listen_choice", "prompt": "Worum bittet die Person?", "audio": "Kan du snakke langsommere?", "options": ["Langsamer zu sprechen", "Etwas zu wiederholen", "Englisch zu sprechen"], "answer": "Langsamer zu sprechen"},
+  {"id": "A1-M02-L04-E14", "type": "dictation", "audio": "Kan du gjenta det?", "explanation": "Kannst du das wiederholen?"},
+  {"id": "A1-M02-L04-E15", "type": "dictation", "audio": "Jeg snakker bare litt norsk.", "explanation": "Ich spreche nur ein bisschen Norwegisch."},
+  {"id": "A1-M02-L04-E16", "type": "open_question", "task": "Jemand spricht sehr schnell Norwegisch mit dir. Schreibe zwei Sätze: Sag, dass du nicht verstehst, und bitte um langsameres Sprechen.", "sample": ["Unnskyld, jeg forstår ikke.", "Kan du snakke langsommere?"], "criteria": ["«ikke» steht nach «forstår».", "Nach «kan du» steht der Infinitiv ohne «å»."]},
+  {"id": "A1-M02-L04-E17", "type": "speak_record", "text": "Unnskyld, jeg forstår ikke. Kan du gjenta det?", "translation": "Entschuldigung, ich verstehe nicht. Kannst du das wiederholen?"}
+ ]
+}

@@ -1,0 +1,745 @@
+{
+ "levels": [
+  {
+   "id": "A1",
+   "name": "Anfänger",
+   "modules": [
+    {
+     "id": "A1-M01",
+     "number": 1,
+     "title": "Alphabet und Aussprache",
+     "lessons": [
+      {
+       "id": "A1-M01-L01",
+       "title": "Das norwegische Alphabet",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L02",
+       "title": "Die Buchstaben Æ, Ø und Å",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L03",
+       "title": "Vokale: lang und kurz",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L04",
+       "title": "Diphthonge: ei, øy, au",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L05",
+       "title": "kj, skj, sj, ng und andere Verbindungen",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L06",
+       "title": "Stumme Buchstaben",
+       "kind": "phonetics"
+      },
+      {
+       "id": "A1-M01-L07",
+       "title": "Betonung und Sprachmelodie",
+       "kind": "phonetics"
+      }
+     ]
+    },
+    {
+     "id": "A1-M02",
+     "number": 2,
+     "title": "Erste Wörter und Ausdrücke",
+     "lessons": [
+      {
+       "id": "A1-M02-L01",
+       "title": "Begrüßen"
+      },
+      {
+       "id": "A1-M02-L02",
+       "title": "Sich verabschieden"
+      },
+      {
+       "id": "A1-M02-L03",
+       "title": "Danken und sich entschuldigen"
+      },
+      {
+       "id": "A1-M02-L04",
+       "title": "Höflich bitten und nachfragen"
+      },
+      {
+       "id": "A1-M02-L05",
+       "title": "Kennenlernen"
+      }
+     ]
+    },
+    {
+     "id": "A1-M03",
+     "number": 3,
+     "title": "Personalpronomen und erste Verben",
+     "lessons": [
+      {
+       "id": "A1-M03-L01",
+       "title": "Personalpronomen"
+      },
+      {
+       "id": "A1-M03-L02",
+       "title": "Das Verb «å være» (sein)"
+      },
+      {
+       "id": "A1-M03-L03",
+       "title": "Das Verb «å ha» (haben)"
+      },
+      {
+       "id": "A1-M03-L04",
+       "title": "Das Präsens"
+      },
+      {
+       "id": "A1-M03-L05",
+       "title": "Einfache Aussagesätze"
+      }
+     ]
+    },
+    {
+     "id": "A1-M04",
+     "number": 4,
+     "title": "Satzbau",
+     "lessons": [
+      {
+       "id": "A1-M04-L01",
+       "title": "Satzglieder: Wer, was, wo, wann?"
+      },
+      {
+       "id": "A1-M04-L02",
+       "title": "Die V2-Regel"
+      },
+      {
+       "id": "A1-M04-L03",
+       "title": "Verneinung mit «ikke»"
+      },
+      {
+       "id": "A1-M04-L04",
+       "title": "Ja/Nein-Fragen"
+      },
+      {
+       "id": "A1-M04-L05",
+       "title": "Fragewörter"
+      }
+     ]
+    },
+    {
+     "id": "A1-M05",
+     "number": 5,
+     "title": "Substantive",
+     "lessons": []
+    },
+    {
+     "id": "A1-M06",
+     "number": 6,
+     "title": "Zahlen und Zeit",
+     "lessons": []
+    },
+    {
+     "id": "A1-M07",
+     "number": 7,
+     "title": "Familie und Menschen",
+     "lessons": []
+    },
+    {
+     "id": "A1-M08",
+     "number": 8,
+     "title": "Alltag",
+     "lessons": []
+    },
+    {
+     "id": "A1-M09",
+     "number": 9,
+     "title": "Adjektive",
+     "lessons": []
+    },
+    {
+     "id": "A1-M10",
+     "number": 10,
+     "title": "Wohnung und Umgebung",
+     "lessons": []
+    },
+    {
+     "id": "A1-M11",
+     "number": 11,
+     "title": "Essen und Einkaufen",
+     "lessons": []
+    },
+    {
+     "id": "A1-M12",
+     "number": 12,
+     "title": "Stadt und Verkehr",
+     "lessons": []
+    },
+    {
+     "id": "A1-M13",
+     "number": 13,
+     "title": "Modalverben",
+     "lessons": []
+    },
+    {
+     "id": "A1-M14",
+     "number": 14,
+     "title": "Erste Schritte in der Vergangenheit",
+     "lessons": []
+    },
+    {
+     "id": "A1-M15",
+     "number": 15,
+     "title": "Abschlusswiederholung und Prüfung A1",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "name": "Grundlegende Kenntnisse",
+   "modules": [
+    {
+     "id": "A2-M01",
+     "number": 1,
+     "title": "Wiederholung und Erweiterung der A1-Grammatik",
+     "lessons": []
+    },
+    {
+     "id": "A2-M02",
+     "number": 2,
+     "title": "Preteritum und die Gruppen der regelmäßigen Verben",
+     "lessons": []
+    },
+    {
+     "id": "A2-M03",
+     "number": 3,
+     "title": "Presens perfektum",
+     "lessons": []
+    },
+    {
+     "id": "A2-M04",
+     "number": 4,
+     "title": "Preteritum oder Presens perfektum?",
+     "lessons": []
+    },
+    {
+     "id": "A2-M05",
+     "number": 5,
+     "title": "Zukunft ausdrücken",
+     "lessons": []
+    },
+    {
+     "id": "A2-M06",
+     "number": 6,
+     "title": "Inversion und erweiterte V2-Regel",
+     "lessons": []
+    },
+    {
+     "id": "A2-M07",
+     "number": 7,
+     "title": "Unterordnende Konjunktionen und Nebensätze",
+     "lessons": []
+    },
+    {
+     "id": "A2-M08",
+     "number": 8,
+     "title": "Fordi, at, hvis, når, da",
+     "lessons": []
+    },
+    {
+     "id": "A2-M09",
+     "number": 9,
+     "title": "Wortstellung im Nebensatz",
+     "lessons": []
+    },
+    {
+     "id": "A2-M10",
+     "number": 10,
+     "title": "Komparativ und Superlativ",
+     "lessons": []
+    },
+    {
+     "id": "A2-M11",
+     "number": 11,
+     "title": "Bestimmte Form der Adjektive",
+     "lessons": []
+    },
+    {
+     "id": "A2-M12",
+     "number": 12,
+     "title": "Doppelte Bestimmtheit",
+     "lessons": []
+    },
+    {
+     "id": "A2-M13",
+     "number": 13,
+     "title": "Sin, sitt, sine und andere Possessivformen",
+     "lessons": []
+    },
+    {
+     "id": "A2-M14",
+     "number": 14,
+     "title": "Reflexive Konstruktionen",
+     "lessons": []
+    },
+    {
+     "id": "A2-M15",
+     "number": 15,
+     "title": "Präpositionen des Ortes, der Zeit und der Richtung",
+     "lessons": []
+    },
+    {
+     "id": "A2-M16",
+     "number": 16,
+     "title": "Gesundheit und Befinden",
+     "lessons": []
+    },
+    {
+     "id": "A2-M17",
+     "number": 17,
+     "title": "Arbeit und Ausbildung",
+     "lessons": []
+    },
+    {
+     "id": "A2-M18",
+     "number": 18,
+     "title": "Reisen und Hotels",
+     "lessons": []
+    },
+    {
+     "id": "A2-M19",
+     "number": 19,
+     "title": "Wohnen und Alltagssituationen",
+     "lessons": []
+    },
+    {
+     "id": "A2-M20",
+     "number": 20,
+     "title": "Telefonate und Schriftverkehr",
+     "lessons": []
+    },
+    {
+     "id": "A2-M21",
+     "number": 21,
+     "title": "Wetter und Natur",
+     "lessons": []
+    },
+    {
+     "id": "A2-M22",
+     "number": 22,
+     "title": "Gefühle, Wünsche und Vorlieben",
+     "lessons": []
+    },
+    {
+     "id": "A2-M23",
+     "number": 23,
+     "title": "Über Vergangenes erzählen und Zukunft planen",
+     "lessons": []
+    },
+    {
+     "id": "A2-M24",
+     "number": 24,
+     "title": "Wiederholung und Prüfung A2",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Mittelstufe",
+   "modules": [
+    {
+     "id": "B1-M01",
+     "number": 1,
+     "title": "Vertiefte Wiederholung der Zeiten",
+     "lessons": []
+    },
+    {
+     "id": "B1-M02",
+     "number": 2,
+     "title": "Pluskvamperfektum",
+     "lessons": []
+    },
+    {
+     "id": "B1-M03",
+     "number": 3,
+     "title": "Zukunft in der Vergangenheit",
+     "lessons": []
+    },
+    {
+     "id": "B1-M04",
+     "number": 4,
+     "title": "Bedingungssätze",
+     "lessons": []
+    },
+    {
+     "id": "B1-M05",
+     "number": 5,
+     "title": "Reale und hypothetische Situationen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M06",
+     "number": 6,
+     "title": "Passiv mit bli",
+     "lessons": []
+    },
+    {
+     "id": "B1-M07",
+     "number": 7,
+     "title": "S-Passiv",
+     "lessons": []
+    },
+    {
+     "id": "B1-M08",
+     "number": 8,
+     "title": "Relativsätze mit som",
+     "lessons": []
+    },
+    {
+     "id": "B1-M09",
+     "number": 9,
+     "title": "Indirekte Rede",
+     "lessons": []
+    },
+    {
+     "id": "B1-M10",
+     "number": 10,
+     "title": "Infinitivkonstruktionen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M11",
+     "number": 11,
+     "title": "Komplexe Konjunktionen und Verbindungswörter",
+     "lessons": []
+    },
+    {
+     "id": "B1-M12",
+     "number": 12,
+     "title": "Partikelverben",
+     "lessons": []
+    },
+    {
+     "id": "B1-M13",
+     "number": 13,
+     "title": "Feste Wendungen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M14",
+     "number": 14,
+     "title": "Wortbildung und Komposita",
+     "lessons": []
+    },
+    {
+     "id": "B1-M15",
+     "number": 15,
+     "title": "Die eigene Meinung ausdrücken",
+     "lessons": []
+    },
+    {
+     "id": "B1-M16",
+     "number": 16,
+     "title": "Zustimmung und Widerspruch",
+     "lessons": []
+    },
+    {
+     "id": "B1-M17",
+     "number": 17,
+     "title": "Entscheidungen begründen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M18",
+     "number": 18,
+     "title": "Ereignisse und Eindrücke beschreiben",
+     "lessons": []
+    },
+    {
+     "id": "B1-M19",
+     "number": 19,
+     "title": "Arbeit und berufliche Kommunikation",
+     "lessons": []
+    },
+    {
+     "id": "B1-M20",
+     "number": 20,
+     "title": "Gesellschaft und Behörden",
+     "lessons": []
+    },
+    {
+     "id": "B1-M21",
+     "number": 21,
+     "title": "Finanzen und Alltagsökonomie",
+     "lessons": []
+    },
+    {
+     "id": "B1-M22",
+     "number": 22,
+     "title": "Kultur und Traditionen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M23",
+     "number": 23,
+     "title": "Nachrichten und Medien",
+     "lessons": []
+    },
+    {
+     "id": "B1-M24",
+     "number": 24,
+     "title": "Formelle und informelle Korrespondenz",
+     "lessons": []
+    },
+    {
+     "id": "B1-M25",
+     "number": 25,
+     "title": "Natürliche gesprochene Sprache verstehen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M26",
+     "number": 26,
+     "title": "Einführung in die norwegischen Dialekte",
+     "lessons": []
+    },
+    {
+     "id": "B1-M27",
+     "number": 27,
+     "title": "Gespräche selbstständig führen",
+     "lessons": []
+    },
+    {
+     "id": "B1-M28",
+     "number": 28,
+     "title": "Zusammenhängende Texte schreiben",
+     "lessons": []
+    },
+    {
+     "id": "B1-M29",
+     "number": 29,
+     "title": "Umfassende Wiederholung",
+     "lessons": []
+    },
+    {
+     "id": "B1-M30",
+     "number": 30,
+     "title": "Abschlussprüfung B1",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Gute Mittelstufe",
+   "modules": [
+    {
+     "id": "B2-M01",
+     "number": 1,
+     "title": "Komplexe grammatische Konstruktionen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M02",
+     "number": 2,
+     "title": "Wortstellung vertieft",
+     "lessons": []
+    },
+    {
+     "id": "B2-M03",
+     "number": 3,
+     "title": "Stilistische Unterschiede der Zeitformen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M04",
+     "number": 4,
+     "title": "Erweiterte Bedingungssätze",
+     "lessons": []
+    },
+    {
+     "id": "B2-M05",
+     "number": 5,
+     "title": "Modalität und Bedeutungsnuancen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M06",
+     "number": 6,
+     "title": "Partizipialkonstruktionen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M07",
+     "number": 7,
+     "title": "Nominalisierung",
+     "lessons": []
+    },
+    {
+     "id": "B2-M08",
+     "number": 8,
+     "title": "Fortgeschrittene Passivkonstruktionen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M09",
+     "number": 9,
+     "title": "Synonyme und Bedeutungsnuancen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M10",
+     "number": 10,
+     "title": "Antonyme und Mehrdeutigkeit",
+     "lessons": []
+    },
+    {
+     "id": "B2-M11",
+     "number": 11,
+     "title": "Idiomatische Ausdrücke",
+     "lessons": []
+    },
+    {
+     "id": "B2-M12",
+     "number": 12,
+     "title": "Umgangssprache",
+     "lessons": []
+    },
+    {
+     "id": "B2-M13",
+     "number": 13,
+     "title": "Formelles und informelles Register",
+     "lessons": []
+    },
+    {
+     "id": "B2-M14",
+     "number": 14,
+     "title": "Argumentation und Gegenargumentation",
+     "lessons": []
+    },
+    {
+     "id": "B2-M15",
+     "number": 15,
+     "title": "Diskussionen und Debatten",
+     "lessons": []
+    },
+    {
+     "id": "B2-M16",
+     "number": 16,
+     "title": "Informationen analysieren",
+     "lessons": []
+    },
+    {
+     "id": "B2-M17",
+     "number": 17,
+     "title": "Komplexe Texte verstehen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M18",
+     "number": 18,
+     "title": "Nachrichten und Interviews verstehen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M19",
+     "number": 19,
+     "title": "Politik und Gesellschaft",
+     "lessons": []
+    },
+    {
+     "id": "B2-M20",
+     "number": 20,
+     "title": "Wirtschaft",
+     "lessons": []
+    },
+    {
+     "id": "B2-M21",
+     "number": 21,
+     "title": "Wissenschaft und Technik",
+     "lessons": []
+    },
+    {
+     "id": "B2-M22",
+     "number": 22,
+     "title": "Umwelt",
+     "lessons": []
+    },
+    {
+     "id": "B2-M23",
+     "number": 23,
+     "title": "Kultur und Kunst",
+     "lessons": []
+    },
+    {
+     "id": "B2-M24",
+     "number": 24,
+     "title": "Psychologie und zwischenmenschliche Beziehungen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M25",
+     "number": 25,
+     "title": "Berufliche Kommunikation",
+     "lessons": []
+    },
+    {
+     "id": "B2-M26",
+     "number": 26,
+     "title": "Verhandlungen und Konfliktlösung",
+     "lessons": []
+    },
+    {
+     "id": "B2-M27",
+     "number": 27,
+     "title": "Offizielle Briefe schreiben",
+     "lessons": []
+    },
+    {
+     "id": "B2-M28",
+     "number": 28,
+     "title": "Argumentative Essays schreiben",
+     "lessons": []
+    },
+    {
+     "id": "B2-M29",
+     "number": 29,
+     "title": "Zusammenfassen und Nacherzählen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M30",
+     "number": 30,
+     "title": "Verschiedene Dialekte verstehen",
+     "lessons": []
+    },
+    {
+     "id": "B2-M31",
+     "number": 31,
+     "title": "Spontane gesprochene Sprache",
+     "lessons": []
+    },
+    {
+     "id": "B2-M32",
+     "number": 32,
+     "title": "Typische Fehler korrigieren",
+     "lessons": []
+    },
+    {
+     "id": "B2-M33",
+     "number": 33,
+     "title": "Umfassende Wiederholung",
+     "lessons": []
+    },
+    {
+     "id": "B2-M34",
+     "number": 34,
+     "title": "Abschlussprüfung B2",
+     "lessons": []
+    }
+   ]
+  }
+ ]
+}

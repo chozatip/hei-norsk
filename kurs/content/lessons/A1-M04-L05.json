@@ -1,0 +1,82 @@
+{
+ "id": "A1-M04-L05", "level": "A1", "module": 4, "lesson": 5, "kind": "regular",
+ "title": "Fragewörter",
+ "objectives": ["Die wichtigsten Fragewörter kennen", "W-Fragen mit Fragewort + Verb + Subjekt bilden", "«hvor mye», «hvor mange» und «hvor gammel» benutzen"],
+ "prerequisites": ["A1-M04-L04"],
+ "theory": [
+  {"type": "rule", "id": "A1-frageworte", "title": "Fragewort – Verb – Subjekt",
+   "explanation": ["Bei W-Fragen steht das Fragewort auf Position 1, danach sofort das Verb (V2-Regel) und dann das Subjekt.", "Fast alle Fragewörter beginnen mit «hv-». Das h ist stumm: hva = [va].", "Mit «hvor» bildet man viele Fragen: hvor (wo), hvor mye (wie viel), hvor mange (wie viele), hvor gammel (wie alt)."],
+   "formula": "Fragewort + Verb + Subjekt + Rest + ?",
+   "table": {"head": ["Fragewort", "Deutsch", "Beispiel"], "rows": [["hva", "was", "Hva gjør du?"], ["hvem", "wer", "Hvem er det?"], ["hvor", "wo / wohin", "Hvor bor du?"], ["hvor … fra", "woher", "Hvor kommer du fra?"], ["når", "wann", "Når kommer bussen?"], ["hvorfor", "warum", "Hvorfor lærer du norsk?"], ["hvordan", "wie", "Hvordan har du det?"], ["hvilken / hvilket / hvilke", "welcher / welches / welche", "Hvilken buss tar du?"], ["hvor mye", "wie viel", "Hvor mye koster det?"], ["hvor mange", "wie viele", "Hvor mange barn har du?"], ["hvor gammel", "wie alt", "Hvor gammel er du?"]]},
+   "examples": [{"no": "Hva heter du?", "de": "Wie heißt du?"}, {"no": "Hvor gammel er du?", "de": "Wie alt bist du?"}, {"no": "Når begynner kurset?", "de": "Wann beginnt der Kurs?"}, {"no": "Hvorfor lærer du norsk?", "de": "Warum lernst du Norwegisch?"}],
+   "mistakes": [{"wrong": "Hvor du bor?", "right": "Hvor bor du?", "why": "Nach dem Fragewort kommt sofort das Verb."}, {"wrong": "Hva er du gammel?", "right": "Hvor gammel er du?", "why": "«wie alt» heißt «hvor gammel»."}, {"wrong": "Hvor kommer du fra? – Fra Tyskland jeg kommer.", "right": "Jeg kommer fra Tyskland.", "why": "Auch in der Antwort gilt V2."}]},
+  {"type": "rule", "id": "A1-hvilken", "title": "hvilken – hvilket – hvilke",
+   "explanation": ["«hvilken» (welcher) richtet sich nach dem Substantiv: hvilken bei en/ei-Wörtern, hvilket bei et-Wörtern, hvilke im Plural.", "Fragen mit «hvor mye» stehen bei Unzählbarem (mye penger, mye tid), «hvor mange» bei Zählbarem (mange barn, mange dager)."],
+   "examples": [{"no": "Hvilken dag er det i dag?", "de": "Welcher Tag ist heute?"}, {"no": "Hvilket språk snakker du?", "de": "Welche Sprache sprichst du?"}, {"no": "Hvilke bøker leser du?", "de": "Welche Bücher liest du?"}, {"no": "Hvor mye tid har du?", "de": "Wie viel Zeit hast du?"}],
+   "mistakes": [{"wrong": "Hvor mange tid har du?", "right": "Hvor mye tid har du?", "why": "«tid» ist unzählbar: hvor mye."}, {"wrong": "Hvilken språk snakker du?", "right": "Hvilket språk snakker du?", "why": "«et språk» ist ein et-Wort: hvilket."}]}
+ ],
+ "vocabulary": [
+  {"word": "hva", "translation": "was", "partOfSpeech": "pronoun", "example": "Hva gjør du?", "exampleTranslation": "Was machst du?"},
+  {"word": "hvem", "translation": "wer", "partOfSpeech": "pronoun", "example": "Hvem er det?", "exampleTranslation": "Wer ist das?"},
+  {"word": "hvor", "translation": "wo, wohin; wie (in «hvor mye»)", "partOfSpeech": "adverb", "example": "Hvor bor du?", "exampleTranslation": "Wo wohnst du?"},
+  {"word": "når", "translation": "wann", "partOfSpeech": "adverb", "example": "Når kommer bussen?", "exampleTranslation": "Wann kommt der Bus?"},
+  {"word": "hvorfor", "translation": "warum", "partOfSpeech": "adverb", "example": "Hvorfor lærer du norsk?", "exampleTranslation": "Warum lernst du Norwegisch?"},
+  {"word": "hvordan", "translation": "wie", "partOfSpeech": "adverb", "example": "Hvordan går det?", "exampleTranslation": "Wie geht's?"},
+  {"word": "hvilken", "translation": "welcher, welche, welches", "partOfSpeech": "pronoun", "display": "hvilken / hvilket / hvilke", "example": "Hvilken buss tar du?", "exampleTranslation": "Welchen Bus nimmst du?"},
+  {"word": "hvor mye", "translation": "wie viel", "partOfSpeech": "adverb", "example": "Hvor mye koster det?", "exampleTranslation": "Wie viel kostet das?"},
+  {"word": "hvor mange", "translation": "wie viele", "partOfSpeech": "adverb", "example": "Hvor mange barn har du?", "exampleTranslation": "Wie viele Kinder hast du?"},
+  {"word": "gammel", "translation": "alt", "partOfSpeech": "adjective", "forms": {"neuter": "gammelt", "plural": "gamle"}, "example": "Hvor gammel er du?", "exampleTranslation": "Wie alt bist du?"},
+  {"word": "koste", "translation": "kosten", "partOfSpeech": "verb", "forms": {"presens": "koster", "preteritum": "kostet", "perfektum": "har kostet"}, "example": "Det koster hundre kroner.", "exampleTranslation": "Das kostet hundert Kronen."},
+  {"word": "språk", "gender": "et", "translation": "Sprache", "partOfSpeech": "noun", "forms": {"defSg": "språket", "indefPl": "språk", "defPl": "språkene"}, "example": "Hvilket språk snakker du?", "exampleTranslation": "Welche Sprache sprichst du?"},
+  {"word": "buss", "gender": "en", "translation": "Bus", "partOfSpeech": "noun", "forms": {"defSg": "bussen", "indefPl": "busser", "defPl": "bussene"}, "example": "Bussen kommer klokka åtte.", "exampleTranslation": "Der Bus kommt um acht Uhr."},
+  {"word": "år", "gender": "et", "translation": "Jahr", "partOfSpeech": "noun", "forms": {"defSg": "året", "indefPl": "år", "defPl": "årene"}, "example": "Jeg er tretti år.", "exampleTranslation": "Ich bin dreißig Jahre alt."}
+ ],
+ "examples": [
+  {"no": "Hva heter du?", "de": "Wie heißt du?"},
+  {"no": "Hvor gammel er du?", "de": "Wie alt bist du?"},
+  {"no": "Jeg er tretti år.", "de": "Ich bin dreißig Jahre alt."},
+  {"no": "Hvem er det?", "de": "Wer ist das?"},
+  {"no": "Når kommer bussen?", "de": "Wann kommt der Bus?"},
+  {"no": "Hvor mye koster det?", "de": "Wie viel kostet das?"},
+  {"no": "Hvor mange språk snakker du?", "de": "Wie viele Sprachen sprichst du?"},
+  {"no": "Hvorfor lærer du norsk?", "de": "Warum lernst du Norwegisch?"}
+ ],
+ "dialogues": [
+  {"title": "På norskkurset", "situation": "Die Lehrerin fragt eine neue Kursteilnehmerin.", "speakers": ["A", "B"], "names": {"A": "Lærer", "B": "Sara"},
+   "lines": [
+    {"speaker": "A", "text": "Velkommen! Hva heter du?", "translation": "Willkommen! Wie heißt du?"},
+    {"speaker": "B", "text": "Jeg heter Sara.", "translation": "Ich heiße Sara."},
+    {"speaker": "A", "text": "Hvor kommer du fra, Sara?", "translation": "Woher kommst du, Sara?"},
+    {"speaker": "B", "text": "Jeg kommer fra Østerrike, fra Wien.", "translation": "Ich komme aus Österreich, aus Wien."},
+    {"speaker": "A", "text": "Hvor mange språk snakker du?", "translation": "Wie viele Sprachen sprichst du?"},
+    {"speaker": "B", "text": "Tre: tysk, engelsk og litt norsk.", "translation": "Drei: Deutsch, Englisch und ein bisschen Norwegisch."},
+    {"speaker": "A", "text": "Hvorfor lærer du norsk?", "translation": "Warum lernst du Norwegisch?"},
+    {"speaker": "B", "text": "Fordi jeg jobber i Norge nå.", "translation": "Weil ich jetzt in Norwegen arbeite."}
+   ]}
+ ],
+ "exercises": [
+  {"id": "A1-M04-L05-E01", "type": "choose_word", "sentence": "___ bor du? – I Trondheim.", "sentenceTranslation": "Wo wohnst du? – In Trondheim.", "options": ["Hvor", "Hva", "Når"], "answer": "Hvor", "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E02", "type": "choose_word", "sentence": "___ kommer bussen? – Klokka åtte.", "sentenceTranslation": "Wann kommt der Bus? – Um acht Uhr.", "options": ["Når", "Hvem", "Hvordan"], "answer": "Når", "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E03", "type": "choose_word", "sentence": "___ er det? – Det er Ole.", "sentenceTranslation": "Wer ist das? – Das ist Ole.", "options": ["Hvem", "Hva", "Hvilken"], "answer": "Hvem", "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E04", "type": "choose_word", "sentence": "Hvor ___ barn har du? – To.", "sentenceTranslation": "Wie viele Kinder hast du? – Zwei.", "options": ["mange", "mye", "gammel"], "answer": "mange", "rule": "A1-hvilken"},
+  {"id": "A1-M04-L05-E05", "type": "choose_word", "sentence": "___ språk snakker du?", "sentenceTranslation": "Welche Sprache sprichst du?", "options": ["Hvilket", "Hvilken", "Hvilke"], "answer": "Hvilket", "rule": "A1-hvilken", "explanation": "et språk → hvilket."},
+  {"id": "A1-M04-L05-E06", "type": "build_sentence", "question": "Wie alt bist du?", "tokens": ["Hvor", "gammel", "er", "du?"], "distractors": ["hva", "har"], "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E07", "type": "build_sentence", "question": "Warum lernst du Norwegisch?", "tokens": ["Hvorfor", "lærer", "du", "norsk?"], "distractors": ["hvordan", "lese"], "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E08", "type": "translate_to_no", "question": "Wie viel kostet das?", "accepted": ["Hvor mye koster det?", "Hva koster det?"], "rule": "A1-frageworte", "hints": [{"match": "hvor mange koster", "kind": "word", "explanation": "Bei Preisen: «hvor mye»."}]},
+  {"id": "A1-M04-L05-E09", "type": "translate_to_no", "question": "Wo wohnst du?", "accepted": ["Hvor bor du?"], "rule": "A1-frageworte", "hints": [{"match": "hvor du bor", "kind": "order", "explanation": "Nach dem Fragewort kommt sofort das Verb: Hvor bor du?"}]},
+  {"id": "A1-M04-L05-E10", "type": "translate_to_no", "question": "Was machst du heute?", "accepted": ["Hva gjør du i dag?"], "rule": "A1-frageworte", "hints": [{"match": "hva du gjør", "kind": "order", "explanation": "Fragewort – Verb – Subjekt: Hva gjør du i dag?"}]},
+  {"id": "A1-M04-L05-E11", "type": "translate_to_no", "question": "Wie viel Zeit hast du?", "accepted": ["Hvor mye tid har du?"], "rule": "A1-hvilken", "hints": [{"match": "hvor mange tid", "kind": "word", "explanation": "«tid» ist unzählbar: hvor mye."}]},
+  {"id": "A1-M04-L05-E12", "type": "make_question", "prompt": "Stelle die passende W-Frage", "question": "Jeg bor i Bergen.", "questionNote": "Frage nach dem Ort (i Bergen).", "accepted": ["Hvor bor du?"], "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E13", "type": "make_question", "prompt": "Stelle die passende W-Frage", "question": "Kurset begynner klokka ni.", "questionNote": "Frage nach der Zeit (klokka ni).", "accepted": ["Når begynner kurset?"], "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E14", "type": "make_question", "prompt": "Stelle die passende W-Frage", "question": "Hun er tjuefem år.", "questionNote": "Frage nach dem Alter.", "accepted": ["Hvor gammel er hun?"], "rule": "A1-frageworte"},
+  {"id": "A1-M04-L05-E15", "type": "fix_error", "question": "Hvor du kommer fra?", "accepted": ["Hvor kommer du fra?"], "rule": "A1-frageworte", "errorKind": "order", "explanation": "Fragewort – Verb – Subjekt: Hvor kommer du fra?"},
+  {"id": "A1-M04-L05-E16", "type": "fix_error", "question": "Hva er du gammel?", "accepted": ["Hvor gammel er du?"], "rule": "A1-frageworte", "errorKind": "word", "explanation": "«wie alt» heißt «hvor gammel»."},
+  {"id": "A1-M04-L05-E17", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Hvor mange språk snakker du?", "translation": "Wie viele Sprachen sprichst du?"}], "options": ["Tre: tysk, engelsk og litt norsk.", "Jeg kommer fra Wien.", "Klokka åtte."], "answer": "Tre: tysk, engelsk og litt norsk."},
+  {"id": "A1-M04-L05-E18", "type": "listen_choice", "prompt": "Warum lernt Sara Norwegisch?", "audio": "Fordi jeg jobber i Norge nå.", "options": ["Sie arbeitet jetzt in Norwegen.", "Ihr Freund ist Norweger.", "Sie macht Urlaub in Norwegen."], "answer": "Sie arbeitet jetzt in Norwegen."},
+  {"id": "A1-M04-L05-E19", "type": "listen_choice", "prompt": "Welches Fragewort hörst du?", "audio": "Hvordan har du det?", "options": ["hvordan", "hvorfor", "hvor"], "answer": "hvordan"},
+  {"id": "A1-M04-L05-E20", "type": "dictation", "audio": "Hvor gammel er du?", "explanation": "Wie alt bist du?"},
+  {"id": "A1-M04-L05-E21", "type": "dictation", "audio": "Hvor mye koster det?", "explanation": "Wie viel kostet das?"},
+  {"id": "A1-M04-L05-E22", "type": "open_question", "task": "Du triffst eine neue Person. Schreibe 5 Fragen mit verschiedenen Fragewörtern.", "useWords": ["Hva", "Hvor", "Hvor gammel", "Hvor mange", "Hvorfor", "Når"], "sample": ["Hva heter du?", "Hvor bor du?", "Hvor gammel er du?", "Hvor mange søsken har du?", "Hvorfor lærer du norsk?"], "criteria": ["Nach dem Fragewort steht sofort das Verb.", "Mindestens 4 verschiedene Fragewörter.", "hvor mye (unzählbar) / hvor mange (zählbar) richtig."]},
+  {"id": "A1-M04-L05-E23", "type": "speak_record", "text": "Hva heter du, og hvor kommer du fra?", "translation": "Wie heißt du und woher kommst du?"}
+ ]
+}

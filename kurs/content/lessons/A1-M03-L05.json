@@ -1,0 +1,59 @@
+{
+ "id": "A1-M03-L05", "level": "A1", "module": 3, "lesson": 5, "kind": "regular",
+ "title": "Einfache Aussagesätze",
+ "objectives": ["Einfache Aussagesätze nach dem Muster Subjekt – Verb – Rest bilden", "Sätze mit «og», «men» und «også» verbinden", "Einen kurzen Text über eine Person verstehen und schreiben"],
+ "prerequisites": ["A1-M03-L04"],
+ "theory": [
+  {"type": "rule", "id": "A1-aussagesatz", "title": "Subjekt – Verb – Rest",
+   "explanation": ["Der einfachste norwegische Satz hat dieselbe Reihenfolge wie im Deutschen: zuerst das Subjekt, dann das Verb, dann der Rest.", "«og» (und) und «men» (aber) verbinden zwei Hauptsätze. Die Wortstellung ändert sich danach nicht.", "«også» (auch) steht nach dem Verb: Jeg liker også kaffe. (Ich mag auch Kaffee.)"],
+   "formula": "Subjekt + Verb + (også / ikke) + Objekt / Ort / Zeit",
+   "table": {"head": ["Subjekt", "Verb", "Rest"], "rows": [["Kari", "drikker", "te."], ["Vi", "bor", "i Bergen."], ["Barna", "går", "på skole."], ["Jeg", "liker", "også kaffe."]]},
+   "examples": [{"no": "Kari drikker te, men Ole drikker kaffe.", "de": "Kari trinkt Tee, aber Ole trinkt Kaffee."}, {"no": "Jeg liker også kaffe.", "de": "Ich mag auch Kaffee."}, {"no": "Vi spiser frokost sammen.", "de": "Wir frühstücken zusammen."}],
+   "mistakes": [{"wrong": "Jeg også liker kaffe.", "right": "Jeg liker også kaffe.", "why": "«også» steht im Hauptsatz nach dem Verb."}, {"wrong": "Kari te drikker.", "right": "Kari drikker te.", "why": "Das Verb steht direkt nach dem Subjekt, nicht am Ende."}]}
+ ],
+ "vocabulary": [
+  {"word": "dette", "translation": "das (hier), dies", "partOfSpeech": "pronoun", "example": "Dette er Kari.", "exampleTranslation": "Das ist Kari."},
+  {"word": "også", "translation": "auch", "partOfSpeech": "adverb", "example": "Jeg liker også kaffe.", "exampleTranslation": "Ich mag auch Kaffee."},
+  {"word": "sammen", "translation": "zusammen", "partOfSpeech": "adverb", "example": "Vi spiser frokost sammen.", "exampleTranslation": "Wir frühstücken zusammen."},
+  {"word": "mye", "translation": "viel", "partOfSpeech": "adverb", "example": "Hun leser mye.", "exampleTranslation": "Sie liest viel."},
+  {"word": "te", "gender": "en", "translation": "Tee", "partOfSpeech": "noun", "forms": {"defSg": "teen", "indefPl": "teer", "defPl": "teene"}, "example": "Kari drikker te.", "exampleTranslation": "Kari trinkt Tee."},
+  {"word": "melk", "gender": "ei", "translation": "Milch", "partOfSpeech": "noun", "noForms": true, "drill": false, "example": "Barna drikker melk.", "exampleTranslation": "Die Kinder trinken Milch.", "note": "Bestimmt: melka / melken. Kein Plural."},
+  {"word": "frokost", "gender": "en", "translation": "Frühstück", "partOfSpeech": "noun", "forms": {"defSg": "frokosten", "indefPl": "frokoster", "defPl": "frokostene"}, "example": "Frokosten er klar.", "exampleTranslation": "Das Frühstück ist fertig.", "note": "spise frokost = frühstücken"},
+  {"word": "avis", "gender": "ei", "translation": "Zeitung", "partOfSpeech": "noun", "forms": {"defSg": "avisa", "defSgAlt": "avisen", "indefPl": "aviser", "defPl": "avisene"}, "example": "Ole leser avisa.", "exampleTranslation": "Ole liest die Zeitung."},
+  {"word": "skole", "gender": "en", "translation": "Schule", "partOfSpeech": "noun", "forms": {"defSg": "skolen", "indefPl": "skoler", "defPl": "skolene"}, "example": "Barna går på skole.", "exampleTranslation": "Die Kinder gehen zur Schule."},
+  {"word": "kontor", "gender": "et", "translation": "Büro", "partOfSpeech": "noun", "forms": {"defSg": "kontoret", "indefPl": "kontorer", "defPl": "kontorene"}, "example": "Hun jobber på et kontor.", "exampleTranslation": "Sie arbeitet in einem Büro."},
+  {"word": "sykehus", "gender": "et", "translation": "Krankenhaus", "partOfSpeech": "noun", "forms": {"defSg": "sykehuset", "indefPl": "sykehus", "defPl": "sykehusene"}, "example": "Per jobber på sykehuset.", "exampleTranslation": "Per arbeitet im Krankenhaus."},
+  {"word": "tur", "gender": "en", "translation": "Ausflug, Spaziergang", "partOfSpeech": "noun", "forms": {"defSg": "turen", "indefPl": "turer", "defPl": "turene"}, "example": "Vi går tur sammen.", "exampleTranslation": "Wir gehen zusammen spazieren.", "note": "gå tur = spazieren / wandern gehen"}
+ ],
+ "examples": [
+  {"no": "Dette er Kari.", "de": "Das ist Kari."},
+  {"no": "Kari drikker te, men Ole drikker kaffe.", "de": "Kari trinkt Tee, aber Ole trinkt Kaffee."},
+  {"no": "Jeg liker også kaffe.", "de": "Ich mag auch Kaffee."},
+  {"no": "Barna går på skole.", "de": "Die Kinder gehen zur Schule."},
+  {"no": "Hun jobber på et kontor.", "de": "Sie arbeitet in einem Büro."},
+  {"no": "Vi går tur sammen.", "de": "Wir gehen zusammen spazieren."},
+  {"no": "Ole leser avisa.", "de": "Ole liest die Zeitung."}
+ ],
+ "exercises": [
+  {"id": "A1-M03-L05-E01", "type": "build_sentence", "question": "Kari trinkt Tee.", "tokens": ["Kari", "drikker", "te."], "distractors": ["drikke", "å"], "rule": "A1-aussagesatz"},
+  {"id": "A1-M03-L05-E02", "type": "build_sentence", "question": "Ich mag auch Kaffee.", "tokens": ["Jeg", "liker", "også", "kaffe."], "distractors": ["er"], "rule": "A1-aussagesatz", "hints": [{"match": "jeg også liker", "kind": "order", "explanation": "«også» steht nach dem Verb."}]},
+  {"id": "A1-M03-L05-E03", "type": "build_sentence", "question": "Die Kinder gehen zur Schule.", "tokens": ["Barna", "går", "på", "skole."], "distractors": ["i", "til"], "rule": "A1-aussagesatz", "explanation": "«gå på skole» – zur Schule gehen."},
+  {"id": "A1-M03-L05-E04", "type": "choose_word", "sentence": "Kari drikker te, ___ Ole drikker kaffe.", "sentenceTranslation": "Kari trinkt Tee, aber Ole trinkt Kaffee.", "options": ["men", "og", "også"], "answer": "men", "rule": "A1-aussagesatz"},
+  {"id": "A1-M03-L05-E05", "type": "choose_preposition", "sentence": "Hun jobber ___ et kontor.", "sentenceTranslation": "Sie arbeitet in einem Büro.", "options": ["på", "i", "fra"], "answer": "på", "explanation": "Arbeitsplätze stehen oft mit «på»: på et kontor, på sykehuset, på skolen."},
+  {"id": "A1-M03-L05-E06", "type": "translate_to_no", "question": "Sie liest viel.", "accepted": ["Hun leser mye."], "rule": "A1-aussagesatz"},
+  {"id": "A1-M03-L05-E07", "type": "translate_to_no", "question": "Wir frühstücken zusammen.", "accepted": ["Vi spiser frokost sammen."], "rule": "A1-aussagesatz", "explanation": "frühstücken = spise frokost."},
+  {"id": "A1-M03-L05-E08", "type": "translate_to_no", "question": "Per arbeitet im Krankenhaus.", "accepted": ["Per jobber på sykehuset.", "Per jobber på et sykehus."]},
+  {"id": "A1-M03-L05-E09", "type": "fix_error", "question": "Jeg også drikker te.", "accepted": ["Jeg drikker også te."], "rule": "A1-aussagesatz", "errorKind": "order"},
+  {"id": "A1-M03-L05-E10", "type": "fix_error", "question": "Ole avisa leser.", "accepted": ["Ole leser avisa.", "Ole leser avisen."], "rule": "A1-aussagesatz", "errorKind": "order"},
+  {"id": "A1-M03-L05-E11", "type": "translate_to_de", "question": "Vi går tur sammen.", "accepted": ["Wir gehen zusammen spazieren.", "Wir machen zusammen einen Spaziergang.", "Wir gehen zusammen wandern."]},
+  {"id": "A1-M03-L05-E12", "type": "reading", "title": "Familien Haugen",
+   "text": [{"no": "Dette er familien Haugen.", "de": "Das ist die Familie Haugen."}, {"no": "Per og Lise bor i Trondheim.", "de": "Per und Lise wohnen in Trondheim."}, {"no": "Per er sykepleier og jobber på sykehuset.", "de": "Per ist Krankenpfleger und arbeitet im Krankenhaus."}, {"no": "Lise er ingeniør. Hun jobber på et kontor.", "de": "Lise ist Ingenieurin. Sie arbeitet in einem Büro."}, {"no": "De har to barn, Emma og Jonas.", "de": "Sie haben zwei Kinder, Emma und Jonas."}, {"no": "Barna går på skole.", "de": "Die Kinder gehen zur Schule."}, {"no": "Om morgenen spiser familien frokost sammen.", "de": "Morgens frühstückt die Familie zusammen."}, {"no": "Per drikker kaffe, men Lise drikker te.", "de": "Per trinkt Kaffee, aber Lise trinkt Tee."}],
+   "questions": [{"q": "Wo arbeitet Per?", "options": ["Im Krankenhaus", "In einem Büro", "In der Schule"], "answer": "Im Krankenhaus"}, {"q": "Was ist Lise von Beruf?", "options": ["Ingenieurin", "Krankenschwester", "Lehrerin"], "answer": "Ingenieurin"}, {"q": "Wie viele Kinder haben sie?", "options": ["Zwei", "Eins", "Drei"], "answer": "Zwei"}, {"q": "Was trinkt Lise?", "options": ["Tee", "Kaffee", "Milch"], "answer": "Tee"}]},
+  {"id": "A1-M03-L05-E13", "type": "listen_choice", "prompt": "Was trinken die Kinder?", "audio": "Barna drikker melk.", "options": ["Milch", "Tee", "Wasser"], "answer": "Milch"},
+  {"id": "A1-M03-L05-E14", "type": "dictation", "audio": "Hun jobber på et kontor.", "explanation": "Sie arbeitet in einem Büro."},
+  {"id": "A1-M03-L05-E15", "type": "dictation", "audio": "Vi spiser frokost sammen.", "explanation": "Wir frühstücken zusammen."},
+  {"id": "A1-M03-L05-E16", "type": "retell", "task": "Erzähle den Text «Familien Haugen» mit eigenen Worten in 4–5 einfachen Sätzen nach.", "text": ["Dette er familien Haugen.", "Per og Lise bor i Trondheim.", "Per er sykepleier og jobber på sykehuset.", "Lise er ingeniør. Hun jobber på et kontor.", "De har to barn, Emma og Jonas."], "sample": ["Familien Haugen bor i Trondheim.", "Per er sykepleier, og Lise er ingeniør.", "Han jobber på sykehuset, og hun jobber på et kontor.", "De har to barn."], "criteria": ["Jeder Satz hat die Reihenfolge Subjekt – Verb – Rest.", "Ich nenne Wohnort, Berufe und Kinder.", "Ich benutze «og» oder «men» mindestens einmal."]},
+  {"id": "A1-M03-L05-E17", "type": "write_message", "task": "Schreibe einen kurzen Text über deine Familie oder deine Freunde (4–6 Sätze): Wer sind sie, wo wohnen sie, was machen sie?", "minWords": 20, "useWords": ["Dette er …", "bor i", "jobber på", "er … (Beruf)", "har", "også"], "sample": "Dette er vennen min Markus. Han bor i Köln. Han er lærer og jobber på en skole. Han har en katt. Han liker også Norge.", "criteria": ["Subjekt – Verb – Rest in jedem Satz.", "Berufe ohne Artikel.", "«også» steht nach dem Verb."]},
+  {"id": "A1-M03-L05-E18", "type": "speak_record", "text": "Kari drikker te, men Ole drikker kaffe.", "translation": "Kari trinkt Tee, aber Ole trinkt Kaffee."}
+ ]
+}

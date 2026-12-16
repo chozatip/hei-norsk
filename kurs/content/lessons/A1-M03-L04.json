@@ -1,0 +1,69 @@
+{
+ "id": "A1-M03-L04", "level": "A1", "module": 3, "lesson": 4, "kind": "regular",
+ "title": "Das Präsens",
+ "objectives": ["Das Präsens aus dem Infinitiv bilden", "Die wichtigsten unregelmäßigen Präsensformen kennen", "Über Alltagstätigkeiten sprechen"],
+ "prerequisites": ["A1-M03-L03"],
+ "theory": [
+  {"type": "rule", "id": "A1-presens", "title": "Präsens: Infinitiv + r",
+   "explanation": ["Das Präsens bildet man fast immer so: Infinitiv ohne «å» + -r. Die Form ist für alle Personen gleich.", "Endet der Infinitiv nicht auf -e (z. B. bo, gå, se), wird trotzdem nur -r angehängt: bor, går, ser.", "Wenige Verben sind unregelmäßig: være → er, gjøre → gjør, vite → vet, si → sier, spørre → spør. Die Modalverben (kan, vil, skal, må) haben kein -r."],
+   "formula": "å snakke → snakke + r → snakker",
+   "table": {"head": ["Infinitiv", "Präsens", "Deutsch"], "rows": [["å snakke", "snakker", "sprechen"], ["å jobbe", "jobber", "arbeiten"], ["å bo", "bor", "wohnen"], ["å se", "ser", "sehen"], ["å gjøre", "gjør", "machen"], ["å vite", "vet", "wissen"], ["å si", "sier", "sagen"]]},
+   "examples": [{"no": "Jeg jobber i Oslo.", "de": "Ich arbeite in Oslo."}, {"no": "Hun leser en bok.", "de": "Sie liest ein Buch."}, {"no": "Vi spiser middag.", "de": "Wir essen zu Abend."}, {"no": "Hva sier du?", "de": "Was sagst du?"}],
+   "mistakes": [{"wrong": "Hun leses en bok.", "right": "Hun leser en bok.", "why": "Präsens: Infinitiv + r. Die Endung -s hat eine andere Funktion (Passiv)."}, {"wrong": "Jeg vite ikke.", "right": "Jeg vet ikke.", "why": "«vite» ist unregelmäßig: vet."}, {"wrong": "Jeg å snakker norsk.", "right": "Jeg snakker norsk.", "why": "«å» steht nur beim Infinitiv, nie bei der Präsensform."}]}
+ ],
+ "vocabulary": [
+  {"word": "jobbe", "translation": "arbeiten", "partOfSpeech": "verb", "forms": {"presens": "jobber", "preteritum": "jobbet", "perfektum": "har jobbet"}, "example": "Jeg jobber i Oslo.", "exampleTranslation": "Ich arbeite in Oslo."},
+  {"word": "lese", "translation": "lesen", "partOfSpeech": "verb", "forms": {"presens": "leser", "preteritum": "leste", "perfektum": "har lest"}, "example": "Hun leser en bok.", "exampleTranslation": "Sie liest ein Buch."},
+  {"word": "skrive", "translation": "schreiben", "partOfSpeech": "verb", "forms": {"presens": "skriver", "preteritum": "skrev", "perfektum": "har skrevet"}, "example": "Jeg skriver en e-post.", "exampleTranslation": "Ich schreibe eine E-Mail."},
+  {"word": "spise", "translation": "essen", "partOfSpeech": "verb", "forms": {"presens": "spiser", "preteritum": "spiste", "perfektum": "har spist"}, "example": "Vi spiser middag klokka fem.", "exampleTranslation": "Wir essen um fünf Uhr zu Abend."},
+  {"word": "drikke", "translation": "trinken", "partOfSpeech": "verb", "forms": {"presens": "drikker", "preteritum": "drakk", "perfektum": "har drukket"}, "example": "Drikker du kaffe?", "exampleTranslation": "Trinkst du Kaffee?"},
+  {"word": "høre", "translation": "hören", "partOfSpeech": "verb", "forms": {"presens": "hører", "preteritum": "hørte", "perfektum": "har hørt"}, "example": "Jeg hører på musikk.", "exampleTranslation": "Ich höre Musik."},
+  {"word": "se", "translation": "sehen", "partOfSpeech": "verb", "forms": {"presens": "ser", "preteritum": "så", "perfektum": "har sett"}, "example": "Vi ser på TV.", "exampleTranslation": "Wir sehen fern."},
+  {"word": "vite", "translation": "wissen", "partOfSpeech": "verb", "forms": {"presens": "vet", "preteritum": "visste", "perfektum": "har visst"}, "example": "Jeg vet ikke.", "exampleTranslation": "Ich weiß nicht."},
+  {"word": "si", "translation": "sagen", "partOfSpeech": "verb", "forms": {"presens": "sier", "preteritum": "sa", "perfektum": "har sagt"}, "example": "Hva sier du?", "exampleTranslation": "Was sagst du?"},
+  {"word": "like", "translation": "mögen", "partOfSpeech": "verb", "forms": {"presens": "liker", "preteritum": "likte", "perfektum": "har likt"}, "example": "Jeg liker Norge.", "exampleTranslation": "Ich mag Norwegen."},
+  {"word": "middag", "gender": "en", "translation": "Abendessen (Hauptmahlzeit)", "partOfSpeech": "noun", "forms": {"defSg": "middagen", "indefPl": "middager", "defPl": "middagene"}, "example": "Middagen er klar!", "exampleTranslation": "Das Essen ist fertig!", "note": "In Norwegen isst man «middag» oft schon um 16–17 Uhr."},
+  {"word": "musikk", "gender": "en", "translation": "Musik", "partOfSpeech": "noun", "noForms": true, "drill": false, "example": "Jeg hører på musikk.", "exampleTranslation": "Ich höre Musik.", "note": "Bestimmt: musikken. Kein Plural."},
+  {"word": "e-post", "gender": "en", "translation": "E-Mail", "partOfSpeech": "noun", "forms": {"defSg": "e-posten", "indefPl": "e-poster", "defPl": "e-postene"}, "example": "Jeg skriver en e-post.", "exampleTranslation": "Ich schreibe eine E-Mail."}
+ ],
+ "examples": [
+  {"no": "Jeg jobber i Oslo.", "de": "Ich arbeite in Oslo."},
+  {"no": "Hun leser en bok.", "de": "Sie liest ein Buch."},
+  {"no": "Drikker du kaffe?", "de": "Trinkst du Kaffee?"},
+  {"no": "Vi spiser middag klokka fem.", "de": "Wir essen um fünf Uhr zu Abend."},
+  {"no": "Jeg vet ikke.", "de": "Ich weiß nicht."},
+  {"no": "Hva sier du?", "de": "Was sagst du?"},
+  {"no": "Jeg liker Norge.", "de": "Ich mag Norwegen."},
+  {"no": "Vi ser på TV.", "de": "Wir sehen fern."}
+ ],
+ "dialogues": [
+  {"title": "Hva gjør du?", "situation": "Kari ruft ihren Bruder Lars an.", "speakers": ["A", "B"], "names": {"A": "Kari", "B": "Lars"},
+   "lines": [
+    {"speaker": "A", "text": "Hei, Lars! Hva gjør du?", "translation": "Hallo, Lars! Was machst du?"},
+    {"speaker": "B", "text": "Jeg leser en bok. Og du?", "translation": "Ich lese ein Buch. Und du?"},
+    {"speaker": "A", "text": "Jeg jobber. Jeg skriver e-poster.", "translation": "Ich arbeite. Ich schreibe E-Mails."},
+    {"speaker": "B", "text": "Spiser du middag hos oss i kveld?", "translation": "Isst du heute Abend bei uns zu Abend?"},
+    {"speaker": "A", "text": "Ja, gjerne! Tusen takk!", "translation": "Ja, gern! Tausend Dank!"}]}
+ ],
+ "exercises": [
+  {"id": "A1-M03-L04-E01", "type": "verb_conjugation", "question": "å jobbe → jeg ___", "questionLang": "de", "questionNote": "Präsens", "accepted": ["jobber", "jeg jobber"], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E02", "type": "verb_conjugation", "question": "å bo → vi ___", "questionLang": "de", "questionNote": "Präsens", "accepted": ["bor", "vi bor"], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E03", "type": "verb_conjugation", "question": "å vite → jeg ___", "questionLang": "de", "questionNote": "Präsens (unregelmäßig)", "accepted": ["vet", "jeg vet"], "rule": "A1-presens", "hints": [{"match": "viter", "kind": "form", "explanation": "«vite» ist unregelmäßig: jeg vet."}]},
+  {"id": "A1-M03-L04-E04", "type": "verb_conjugation", "question": "å si → hun ___", "questionLang": "de", "questionNote": "Präsens (unregelmäßig)", "accepted": ["sier", "hun sier"], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E05", "type": "gap_fill", "sentence": "Hun ___ en bok. (lese)", "sentenceTranslation": "Sie liest ein Buch.", "accepted": ["leser"], "say": "Hun leser en bok.", "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E06", "type": "gap_fill", "sentence": "Vi ___ middag klokka fem. (spise)", "sentenceTranslation": "Wir essen um fünf zu Abend.", "accepted": ["spiser"], "say": "Vi spiser middag klokka fem.", "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E07", "type": "gap_fill", "sentence": "Hva ___ du? (gjøre)", "sentenceTranslation": "Was machst du?", "accepted": ["gjør"], "say": "Hva gjør du?", "rule": "A1-presens", "hints": [{"match": "gjører", "kind": "form", "explanation": "Unregelmäßig: gjøre → gjør."}]},
+  {"id": "A1-M03-L04-E08", "type": "build_sentence", "question": "Ich höre Musik.", "tokens": ["Jeg", "hører", "på", "musikk."], "distractors": ["høre", "å"], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E09", "type": "translate_to_no", "question": "Ich weiß nicht.", "accepted": ["Jeg vet ikke."], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E10", "type": "translate_to_no", "question": "Trinkst du Kaffee?", "accepted": ["Drikker du kaffe?"], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E11", "type": "translate_to_no", "question": "Wir mögen Norwegen.", "accepted": ["Vi liker Norge."], "rule": "A1-presens"},
+  {"id": "A1-M03-L04-E12", "type": "translate_to_de", "question": "Jeg skriver en e-post.", "accepted": ["Ich schreibe eine E-Mail.", "Ich schreibe eine Mail."]},
+  {"id": "A1-M03-L04-E13", "type": "fix_error", "question": "Jeg å snakker norsk.", "accepted": ["Jeg snakker norsk."], "rule": "A1-presens", "errorKind": "grammar", "explanation": "Kein «å» vor der Präsensform."},
+  {"id": "A1-M03-L04-E14", "type": "fix_error", "question": "Hun spise middag.", "accepted": ["Hun spiser middag."], "rule": "A1-presens", "errorKind": "form", "explanation": "Präsens: spise + r."},
+  {"id": "A1-M03-L04-E15", "type": "listen_choice", "prompt": "Was macht Lars?", "audio": "Jeg leser en bok. Og du?", "options": ["Er liest ein Buch.", "Er schreibt E-Mails.", "Er isst zu Abend."], "answer": "Er liest ein Buch."},
+  {"id": "A1-M03-L04-E16", "type": "dictation", "audio": "Vi ser på TV.", "explanation": "Wir sehen fern."},
+  {"id": "A1-M03-L04-E17", "type": "dictation", "audio": "Hva sier du?", "explanation": "Was sagst du?"},
+  {"id": "A1-M03-L04-E18", "type": "open_question", "task": "Was machst du an einem normalen Abend? Schreibe 3–4 Sätze im Präsens.", "useWords": ["spiser middag", "leser", "ser på TV", "hører på musikk", "drikker te"], "sample": ["Jeg spiser middag klokka seks.", "Så leser jeg en bok eller ser på TV.", "Jeg drikker te og hører på musikk."], "criteria": ["Alle Verben stehen im Präsens (mit -r).", "Kein «å» vor den Präsensformen.", "Unregelmäßige Formen sind richtig (gjør, vet, sier)."]},
+  {"id": "A1-M03-L04-E19", "type": "speak_record", "text": "Jeg jobber i Oslo, og jeg liker Norge.", "translation": "Ich arbeite in Oslo, und ich mag Norwegen."}
+ ]
+}

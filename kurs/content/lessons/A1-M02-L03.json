@@ -1,0 +1,76 @@
+{
+ "id": "A1-M02-L03", "level": "A1", "module": 2, "lesson": 3, "kind": "regular",
+ "title": "Danken und sich entschuldigen",
+ "objectives": ["Sich auf verschiedene Arten bedanken", "Auf einen Dank reagieren", "Sich entschuldigen und eine Entschuldigung annehmen", "Die drei Bedeutungen des deutschen «bitte» richtig übersetzen"],
+ "prerequisites": ["A1-M02-L02"],
+ "theory": [
+  {"type": "rule", "id": "A1-takk", "title": "Danke sagen – und auf Dank reagieren",
+   "explanation": ["Norweger bedanken sich sehr oft. Neben «takk» gibt es stärkere Formen: «tusen takk» (tausend Dank), «mange takk» (vielen Dank), «takk skal du ha» (danke dir).", "Auf einen Dank antwortet man mit «bare hyggelig» (gern geschehen) oder «ingen årsak» (keine Ursache)."],
+   "examples": [{"no": "Tusen takk for hjelpen!", "de": "Tausend Dank für die Hilfe!"}, {"no": "Bare hyggelig!", "de": "Gern geschehen!"}, {"no": "Takk skal du ha!", "de": "Danke dir!"}],
+   "mistakes": [{"wrong": "Tusen takker!", "right": "Tusen takk!", "why": "«takk» bleibt unverändert."}]},
+  {"type": "rule", "id": "A1-bitte", "title": "Das deutsche «bitte» hat vier Entsprechungen",
+   "explanation": ["Ein einziges norwegisches Wort für «bitte» gibt es nicht. Es kommt auf die Situation an:"],
+   "table": {"head": ["Situation", "Deutsch", "Norwegisch"], "rows": [["etwas bestellen/annehmen", "Einen Kaffee, bitte.", "En kaffe, takk."], ["etwas geben", "Bitte schön!", "Vær så god!"], ["auf Dank antworten", "Bitte! (gern geschehen)", "Bare hyggelig! / Ingen årsak!"], ["um etwas bitten", "Hilf mir bitte.", "Kan du hjelpe meg? (oder: vær så snill)"]]},
+   "examples": [{"no": "En kaffe, takk.", "de": "Einen Kaffee, bitte."}, {"no": "Vær så god!", "de": "Bitte schön! (beim Geben)"}, {"no": "Ingen årsak!", "de": "Keine Ursache!"}],
+   "mistakes": [{"wrong": "En kaffe, vær så god.", "right": "En kaffe, takk.", "why": "Wer bestellt, sagt «takk». «Vær så god» sagt die Person, die den Kaffee überreicht."}]},
+  {"type": "rule", "id": "A1-unnskyld", "title": "Unnskyld und beklager",
+   "explanation": ["«Unnskyld» ist «Entschuldigung» – um jemanden anzusprechen oder für einen kleinen Fehler.", "«Beklager» heißt «tut mir leid» und ist etwas ernster.", "Antwort: «Det går bra.» (Schon gut.) oder «Ikke noe problem.» (Kein Problem.)"],
+   "examples": [{"no": "Unnskyld, hvor er toalettet?", "de": "Entschuldigung, wo ist die Toilette?"}, {"no": "Beklager, jeg er sent ute.", "de": "Tut mir leid, ich bin spät dran."}, {"no": "Det går bra.", "de": "Schon gut."}]}
+ ],
+ "vocabulary": [
+  {"word": "Tusen takk!", "translation": "Tausend Dank!", "partOfSpeech": "phrase", "example": "Tusen takk for hjelpen!", "exampleTranslation": "Tausend Dank für die Hilfe!"},
+  {"word": "Mange takk!", "translation": "Vielen Dank!", "partOfSpeech": "phrase", "example": "Mange takk for maten!", "exampleTranslation": "Vielen Dank für das Essen!"},
+  {"word": "Takk skal du ha!", "translation": "Danke dir!", "partOfSpeech": "phrase", "example": "Takk skal du ha, Ole!", "exampleTranslation": "Danke dir, Ole!"},
+  {"word": "Vær så god!", "translation": "Bitte schön! (beim Geben)", "partOfSpeech": "phrase", "example": "Her er kaffen. Vær så god!", "exampleTranslation": "Hier ist der Kaffee. Bitte schön!", "note": "Gesprochen [værsågu]. Auch: «Bitte, greift zu!» bei Tisch."},
+  {"word": "Bare hyggelig!", "translation": "Gern geschehen!", "partOfSpeech": "phrase", "example": "Takk for hjelpen! – Bare hyggelig!", "exampleTranslation": "Danke für die Hilfe! – Gern geschehen!"},
+  {"word": "Ingen årsak!", "translation": "Keine Ursache!", "partOfSpeech": "phrase", "example": "Tusen takk! – Ingen årsak!", "exampleTranslation": "Tausend Dank! – Keine Ursache!"},
+  {"word": "unnskyld", "translation": "Entschuldigung", "partOfSpeech": "interjection", "example": "Unnskyld, hvor er toalettet?", "exampleTranslation": "Entschuldigung, wo ist die Toilette?"},
+  {"word": "beklager", "translation": "tut mir leid", "partOfSpeech": "interjection", "example": "Beklager, jeg forstår ikke.", "exampleTranslation": "Tut mir leid, ich verstehe nicht."},
+  {"word": "Det går bra.", "translation": "Schon gut. / Das ist okay.", "partOfSpeech": "phrase", "example": "Unnskyld! – Det går bra.", "exampleTranslation": "Entschuldigung! – Schon gut."},
+  {"word": "Ikke noe problem.", "translation": "Kein Problem.", "partOfSpeech": "phrase", "example": "Beklager! – Ikke noe problem.", "exampleTranslation": "Tut mir leid! – Kein Problem."},
+  {"word": "hjelp", "gender": "en", "translation": "Hilfe", "partOfSpeech": "noun", "forms": {"defSg": "hjelpen", "indefPl": "hjelper", "defPl": "hjelpene"}, "example": "Takk for hjelpen!", "exampleTranslation": "Danke für die Hilfe!", "note": "Meist im Singular."},
+  {"word": "mat", "gender": "en", "translation": "Essen", "partOfSpeech": "noun", "noForms": true, "drill": false, "example": "Takk for maten!", "exampleTranslation": "Danke für das Essen!", "note": "Bestimmt: maten. Kein Plural."},
+  {"word": "kaffe", "gender": "en", "translation": "Kaffee", "partOfSpeech": "noun", "forms": {"defSg": "kaffen", "indefPl": "kaffer", "defPl": "kaffene"}, "example": "En kaffe, takk.", "exampleTranslation": "Einen Kaffee, bitte."},
+  {"word": "for", "translation": "für", "partOfSpeech": "preposition", "example": "Takk for i dag!", "exampleTranslation": "Danke für heute!"}
+ ],
+ "examples": [
+  {"no": "Tusen takk for hjelpen!", "de": "Tausend Dank für die Hilfe!"},
+  {"no": "Bare hyggelig!", "de": "Gern geschehen!"},
+  {"no": "En kaffe, takk.", "de": "Einen Kaffee, bitte."},
+  {"no": "Her er kaffen. Vær så god!", "de": "Hier ist der Kaffee. Bitte schön!"},
+  {"no": "Unnskyld, hvor er toalettet?", "de": "Entschuldigung, wo ist die Toilette?"},
+  {"no": "Beklager, jeg er sent ute.", "de": "Tut mir leid, ich bin spät dran."},
+  {"no": "Det går bra.", "de": "Schon gut."},
+  {"no": "Takk for maten!", "de": "Danke für das Essen!"}
+ ],
+ "dialogues": [
+  {"title": "På kafé", "situation": "In einem Café bestellt Anna einen Kaffee.", "speakers": ["A", "B"], "names": {"A": "Anna", "B": "Kellner"},
+   "lines": [
+    {"speaker": "A", "text": "Hei! En kaffe, takk.", "translation": "Hallo! Einen Kaffee, bitte."},
+    {"speaker": "B", "text": "Vær så god!", "translation": "Bitte schön!"},
+    {"speaker": "A", "text": "Tusen takk!", "translation": "Tausend Dank!"},
+    {"speaker": "B", "text": "Bare hyggelig!", "translation": "Gern geschehen!"}]},
+  {"title": "På bussen", "situation": "Im Bus tritt Ole jemandem auf den Fuß.", "speakers": ["A", "B"], "names": {"A": "Ole", "B": "Frau"},
+   "lines": [
+    {"speaker": "A", "text": "Å, unnskyld! Beklager!", "translation": "Oh, Entschuldigung! Tut mir leid!"},
+    {"speaker": "B", "text": "Det går bra. Ikke noe problem.", "translation": "Schon gut. Kein Problem."}]}
+ ],
+ "exercises": [
+  {"id": "A1-M02-L03-E01", "type": "choose_word", "prompt": "Was sagst du?", "question": "Du bestellst einen Kaffee: «Einen Kaffee, bitte.»", "questionLang": "de", "options": ["En kaffe, takk.", "En kaffe, vær så god.", "En kaffe, bare hyggelig."], "answer": "En kaffe, takk.", "rule": "A1-bitte"},
+  {"id": "A1-M02-L03-E02", "type": "choose_word", "prompt": "Was sagst du?", "question": "Du gibst jemandem ein Glas Wasser: «Bitte schön!»", "questionLang": "de", "options": ["Vær så god!", "Takk!", "Unnskyld!"], "answer": "Vær så god!", "rule": "A1-bitte"},
+  {"id": "A1-M02-L03-E03", "type": "choose_word", "prompt": "Was antwortest du?", "question": "Jemand sagt zu dir: «Tusen takk for hjelpen!»", "questionLang": "de", "options": ["Bare hyggelig!", "Vær så god!", "Beklager!"], "answer": "Bare hyggelig!", "alsoCorrect": [], "rule": "A1-bitte", "explanation": "Auf Dank: «Bare hyggelig!» oder «Ingen årsak!»."},
+  {"id": "A1-M02-L03-E04", "type": "choose_word", "prompt": "Was sagst du?", "question": "Du willst einen Fremden nach dem Weg fragen.", "questionLang": "de", "options": ["Unnskyld, …", "Beklager, …", "Ingen årsak, …"], "answer": "Unnskyld, …", "rule": "A1-unnskyld"},
+  {"id": "A1-M02-L03-E05", "type": "dialogue_continue", "lines": [{"speaker": "A", "text": "Å, unnskyld!", "translation": "Oh, Entschuldigung!"}], "options": ["Det går bra.", "Vær så god!", "God helg!"], "answer": "Det går bra.", "rule": "A1-unnskyld"},
+  {"id": "A1-M02-L03-E06", "type": "build_sentence", "question": "Tausend Dank für die Hilfe!", "tokens": ["Tusen", "takk", "for", "hjelpen!"], "distractors": ["takker", "på"], "rule": "A1-takk"},
+  {"id": "A1-M02-L03-E07", "type": "translate_to_no", "question": "Einen Kaffee, bitte.", "accepted": ["En kaffe, takk.", "Kan jeg få en kaffe?", "Jeg vil gjerne ha en kaffe."], "rule": "A1-bitte", "hints": [{"match": "vær så god", "kind": "word", "explanation": "Beim Bestellen sagt man «takk». «Vær så god» sagt, wer etwas überreicht."}]},
+  {"id": "A1-M02-L03-E08", "type": "translate_to_no", "question": "Gern geschehen!", "accepted": ["Bare hyggelig!", "Ingen årsak!"], "rule": "A1-takk"},
+  {"id": "A1-M02-L03-E09", "type": "translate_to_no", "question": "Danke für das Essen!", "accepted": ["Takk for maten!", "Mange takk for maten!", "Tusen takk for maten!"], "explanation": "«Takk for maten» sagt man in Norwegen nach jeder Mahlzeit."},
+  {"id": "A1-M02-L03-E10", "type": "translate_to_de", "question": "Beklager, jeg er sent ute.", "accepted": ["Tut mir leid, ich bin spät dran.", "Entschuldigung, ich bin spät dran.", "Tut mir leid, ich bin zu spät.", "Entschuldigung, ich bin zu spät."]},
+  {"id": "A1-M02-L03-E11", "type": "fix_error", "question": "Tusen takker!", "accepted": ["Tusen takk!"], "rule": "A1-takk", "errorKind": "form"},
+  {"id": "A1-M02-L03-E12", "type": "listen_choice", "prompt": "Was sagt die Person?", "audio": "Her er kaffen. Vær så god!", "options": ["Hier ist der Kaffee. Bitte schön!", "Einen Kaffee, bitte.", "Danke für den Kaffee!"], "answer": "Hier ist der Kaffee. Bitte schön!"},
+  {"id": "A1-M02-L03-E13", "type": "dictation", "audio": "Tusen takk for hjelpen!", "explanation": "Tausend Dank für die Hilfe!"},
+  {"id": "A1-M02-L03-E14", "type": "dictation", "audio": "Unnskyld, hvor er toalettet?", "explanation": "Entschuldigung, wo ist die Toilette?"},
+  {"id": "A1-M02-L03-E15", "type": "describe_situation", "task": "Du hast im Bus deinen Kaffee auf die Jacke eines Mannes geschüttet. Was sagst du? Was antwortet er? Schreibe 2–4 Sätze.", "useWords": ["Unnskyld!", "Beklager!", "Det går bra.", "Ikke noe problem."], "sample": ["Å, unnskyld! Beklager så mye!", "Det går bra. Ikke noe problem."], "criteria": ["Ich entschuldige mich (Unnskyld / Beklager).", "Die Antwort nimmt die Entschuldigung an (Det går bra / Ikke noe problem)."]},
+  {"id": "A1-M02-L03-E16", "type": "speak_record", "text": "Tusen takk! – Bare hyggelig!", "translation": "Tausend Dank! – Gern geschehen!"}
+ ]
+}

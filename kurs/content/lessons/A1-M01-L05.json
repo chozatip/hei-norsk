@@ -1,0 +1,62 @@
+{
+ "id": "A1-M01-L05", "level": "A1", "module": 1, "lesson": 5, "kind": "phonetics",
+ "title": "kj, skj, sj, ng und andere Verbindungen",
+ "objectives": ["Die ch-Laute kj/tj und die sch-Laute sj/skj unterscheiden", "ng, gj, hj und rs richtig aussprechen", "Zu wissen, wann k und sk vor i/y weich werden"],
+ "prerequisites": ["A1-M01-L04"],
+ "theory": [
+  {"type": "sounds", "title": "Die wichtigsten Verbindungen",
+   "items": [
+    {"no": "kj · tj", "say": "kjøkken", "de": "Wie deutsches «ch» in «ich»: kjøkken, tjue. Auch k vor i und y: kino.", "examples": ["kjøkken", "tjue", "kino"]},
+    {"no": "sj · skj", "say": "sju", "de": "Wie deutsches «sch»: sju, skje, skjorte. Auch sk vor i, y, ei, øy: ski, sky.", "examples": ["sju", "skje", "skjorte", "ski", "sky"]},
+    {"no": "rs", "say": "norsk", "de": "r + s verschmelzen zu einem «sch»: norsk [noschk].", "examples": ["norsk", "person"]},
+    {"no": "ng", "say": "ting", "de": "Wie in «singen» – ohne hörbares g: ting, lang.", "examples": ["ting", "lang"]},
+    {"no": "gj · hj · g vor i/y", "say": "gjøre", "de": "Wie deutsches j: gjøre, hjem, gi.", "examples": ["gjøre", "hjem", "gi"]}]},
+  {"type": "rule", "id": "A1-weiche-konsonanten", "title": "Weiche Konsonanten vor i, y, ei, øy",
+   "explanation": ["Vor den hellen Vokalen i, y, ei und øy verändern sich k, g und sk: k → ch-Laut, g → j, sk → sch.", "Vor a, o, u, å bleiben sie hart: kake (Kuchen), god, skole (Schule)."],
+   "table": {"head": ["Buchstabe", "vor i, y, ei, øy", "sonst"], "rows": [["k", "kino [chino]", "kake [kake]"], ["g", "gi [ji]", "god [gu]"], ["sk", "ski [schi]", "skole [skule]"]]},
+   "examples": [{"no": "Kinoen er stengt.", "de": "Das Kino ist geschlossen."}, {"no": "Jeg går på ski.", "de": "Ich fahre Ski."}, {"no": "Hva skal vi gjøre?", "de": "Was sollen wir machen?"}],
+   "mistakes": [{"wrong": "ski [ski]", "right": "ski [schi]", "why": "sk vor i klingt wie sch."}, {"wrong": "norsk [norsk]", "right": "norsk [noschk]", "why": "rs verschmilzt zu sch."}]}
+ ],
+ "vocabulary": [
+  {"word": "kjøkken", "gender": "et", "translation": "Küche", "partOfSpeech": "noun", "forms": {"defSg": "kjøkkenet", "indefPl": "kjøkken", "defPl": "kjøkkenene"}, "example": "Kjøkkenet er lite.", "exampleTranslation": "Die Küche ist klein."},
+  {"word": "kino", "gender": "en", "translation": "Kino", "partOfSpeech": "noun", "forms": {"defSg": "kinoen", "indefPl": "kinoer", "defPl": "kinoene"}, "example": "Vi går på kino.", "exampleTranslation": "Wir gehen ins Kino."},
+  {"word": "tjue", "translation": "zwanzig", "partOfSpeech": "numeral", "example": "Jeg er tjue år.", "exampleTranslation": "Ich bin zwanzig Jahre alt."},
+  {"word": "sju", "translation": "sieben", "partOfSpeech": "numeral", "example": "Klokka er sju.", "exampleTranslation": "Es ist sieben Uhr.", "note": "Auch «syv» ist korrekt."},
+  {"word": "skje", "gender": "ei", "translation": "Löffel", "partOfSpeech": "noun", "forms": {"defSg": "skjea", "defSgAlt": "skjeen", "indefPl": "skjeer", "defPl": "skjeene"}, "example": "Kan jeg få en skje?", "exampleTranslation": "Kann ich einen Löffel bekommen?"},
+  {"word": "skjorte", "gender": "ei", "translation": "Hemd", "partOfSpeech": "noun", "forms": {"defSg": "skjorta", "defSgAlt": "skjorten", "indefPl": "skjorter", "defPl": "skjortene"}, "example": "Skjorta er blå.", "exampleTranslation": "Das Hemd ist blau."},
+  {"word": "ski", "gender": "en", "translation": "Ski", "partOfSpeech": "noun", "forms": {"defSg": "skien", "indefPl": "ski", "defPl": "skiene"}, "example": "Jeg går på ski.", "exampleTranslation": "Ich fahre Ski."},
+  {"word": "sky", "gender": "en", "translation": "Wolke", "partOfSpeech": "noun", "forms": {"defSg": "skyen", "indefPl": "skyer", "defPl": "skyene"}, "example": "Det er mange skyer i dag.", "exampleTranslation": "Heute gibt es viele Wolken."},
+  {"word": "ting", "gender": "en", "translation": "Ding, Sache", "partOfSpeech": "noun", "forms": {"defSg": "tingen", "indefPl": "ting", "defPl": "tingene"}, "example": "Det er en fin ting.", "exampleTranslation": "Das ist eine schöne Sache."},
+  {"word": "norsk", "translation": "norwegisch; Norwegisch", "partOfSpeech": "adjective", "forms": {"neuter": "norsk", "plural": "norske"}, "example": "Jeg snakker litt norsk.", "exampleTranslation": "Ich spreche ein bisschen Norwegisch."},
+  {"word": "lang", "translation": "lang", "partOfSpeech": "adjective", "forms": {"neuter": "langt", "plural": "lange", "comparative": "lengre", "superlative": "lengst"}, "example": "Veien er lang.", "exampleTranslation": "Der Weg ist lang."},
+  {"word": "gjøre", "translation": "machen, tun", "partOfSpeech": "verb", "forms": {"presens": "gjør", "preteritum": "gjorde", "perfektum": "har gjort"}, "example": "Hva gjør du?", "exampleTranslation": "Was machst du?"},
+  {"word": "hjem", "translation": "nach Hause", "partOfSpeech": "adverb", "example": "Nå går jeg hjem.", "exampleTranslation": "Jetzt gehe ich nach Hause."}
+ ],
+ "examples": [
+  {"no": "Vi går på kino.", "de": "Wir gehen ins Kino."},
+  {"no": "Jeg går på ski.", "de": "Ich fahre Ski."},
+  {"no": "Hva gjør du?", "de": "Was machst du?"},
+  {"no": "Nå går jeg hjem.", "de": "Jetzt gehe ich nach Hause."},
+  {"no": "Jeg snakker litt norsk.", "de": "Ich spreche ein bisschen Norwegisch."},
+  {"no": "Kjøkkenet er lite.", "de": "Die Küche ist klein."},
+  {"no": "Klokka er sju.", "de": "Es ist sieben Uhr."}
+ ],
+ "exercises": [
+  {"id": "A1-M01-L05-E01", "type": "listen_choice", "prompt": "Welchen Laut hörst du am Wortanfang?", "audio": "kjøkken", "options": ["ch wie in «ich»", "sch", "k"], "keepOrder": true, "answer": "ch wie in «ich»", "rule": "A1-weiche-konsonanten"},
+  {"id": "A1-M01-L05-E02", "type": "listen_choice", "prompt": "Welchen Laut hörst du am Wortanfang?", "audio": "skjorte", "options": ["ch wie in «ich»", "sch", "sk"], "keepOrder": true, "answer": "sch", "rule": "A1-weiche-konsonanten"},
+  {"id": "A1-M01-L05-E03", "type": "listen_choice", "prompt": "Welchen Laut hörst du am Wortanfang?", "audio": "kino", "options": ["ch wie in «ich»", "sch", "k"], "keepOrder": true, "answer": "ch wie in «ich»", "rule": "A1-weiche-konsonanten", "explanation": "k vor i wird weich: kino [chino]."},
+  {"id": "A1-M01-L05-E04", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "sju", "options": ["sju", "tjue", "ski"], "answer": "sju"},
+  {"id": "A1-M01-L05-E05", "type": "listen_choice", "prompt": "Welches Wort hörst du?", "audio": "tjue", "options": ["tjue", "sju", "kjøkken"], "answer": "tjue"},
+  {"id": "A1-M01-L05-E06", "type": "choose_word", "prompt": "In welchem Wort klingt k wie «ch»?", "question": "k vor i, y, ei, øy wird weich", "questionLang": "de", "options": ["kino", "kake", "kort"], "answer": "kino", "rule": "A1-weiche-konsonanten"},
+  {"id": "A1-M01-L05-E07", "type": "choose_word", "prompt": "In welchem Wort klingt g wie j?", "question": "g vor i, y, ei, øy wird zu j", "questionLang": "de", "options": ["gi", "god", "gå"], "answer": "gi", "rule": "A1-weiche-konsonanten"},
+  {"id": "A1-M01-L05-E08", "type": "word_input", "question": "Küche (mit Artikel)", "accepted": ["et kjøkken"]},
+  {"id": "A1-M01-L05-E09", "type": "word_input", "question": "sieben", "accepted": ["sju", "syv"]},
+  {"id": "A1-M01-L05-E10", "type": "translate_to_no", "question": "Was machst du?", "accepted": ["Hva gjør du?"], "explanation": "gjør – gj klingt wie j."},
+  {"id": "A1-M01-L05-E11", "type": "translate_to_de", "question": "Nå går jeg hjem.", "accepted": ["Jetzt gehe ich nach Hause.", "Ich gehe jetzt nach Hause."]},
+  {"id": "A1-M01-L05-E12", "type": "dictation", "audio": "Jeg snakker litt norsk.", "explanation": "Ich spreche ein bisschen Norwegisch. – norsk: rs klingt wie sch."},
+  {"id": "A1-M01-L05-E13", "type": "dictation", "audio": "Vi går på kino.", "explanation": "Wir gehen ins Kino."},
+  {"id": "A1-M01-L05-E14", "type": "dictation", "audio": "Skjorta er blå.", "explanation": "Das Hemd ist blau."},
+  {"id": "A1-M01-L05-E15", "type": "speak_record", "text": "Kjøkkenet er lite.", "translation": "Die Küche ist klein."},
+  {"id": "A1-M01-L05-E16", "type": "speak_record", "text": "Jeg går på ski.", "translation": "Ich fahre Ski."}
+ ]
+}
