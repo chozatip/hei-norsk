@@ -1,0 +1,507 @@
+{
+ "id": "A2-M05-L02",
+ "level": "A2",
+ "module": 5,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Om to uker: Präsens für die Zukunft",
+ "objectives": [
+  "Das Präsens mit Zeitangabe für die Zukunft benutzen",
+  "om, til og neste für Zukunftsangaben einsetzen",
+  "Absichten mit har tenkt å und vil ausdrücken"
+ ],
+ "prerequisites": [
+  "A2-M05-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-futur-presens",
+   "title": "Präsens + Zeitangabe",
+   "explanation": [
+    "Wie im Deutschen kann das Präsens Zukunft ausdrücken, wenn eine Zeitangabe dabei ist: Jeg reiser i morgen. Toget går klokka sju.",
+    "Fahrpläne und feste Termine stehen fast immer im Präsens: Flyet lander 14.30. Butikken åpner klokka ti.",
+    "«om» + Zeitraum = in (Zukunft): om to uker (in zwei Wochen), om en time, om et år. Nicht verwechseln mit «for … siden» (vor).",
+    "«til» + Tag/Fest = nächste(n): til sommeren, til jul, til helga."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "om to dager",
+      "in zwei Tagen"
+     ],
+     [
+      "for to dager siden",
+      "vor zwei Tagen"
+     ],
+     [
+      "i morgen tidlig",
+      "morgen früh"
+     ],
+     [
+      "til sommeren",
+      "im kommenden Sommer"
+     ],
+     [
+      "neste fredag",
+      "nächsten Freitag"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi flytter om tre måneder.",
+     "de": "Wir ziehen in drei Monaten um."
+    },
+    {
+     "no": "Bussen går om fem minutter.",
+     "de": "Der Bus fährt in fünf Minuten."
+    },
+    {
+     "no": "Til sommeren reiser vi til Island.",
+     "de": "Im Sommer fahren wir nach Island."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kommer i to timer.",
+     "right": "Jeg kommer om to timer.",
+     "why": "Zukunft «in»: om."
+    },
+    {
+     "wrong": "Bussen går i fem minutter.",
+     "right": "Bussen går om fem minutter.",
+     "why": "«om» für einen Zeitpunkt in der Zukunft."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-har-tenkt",
+   "title": "har tenkt å, vil, planlegger å",
+   "explanation": [
+    "har tenkt å + Infinitiv = haben vor, planen: Jeg har tenkt å kjøpe bil.",
+    "vil + Infinitiv = wollen (Wunsch): Jeg vil lære å seile.",
+    "planlegger å + Infinitiv = planen: Vi planlegger å bygge hus.",
+    "Frage: Hva har du tenkt å gjøre? (Was hast du vor?)"
+   ],
+   "examples": [
+    {
+     "no": "Hva har du tenkt å gjøre i ferien?",
+     "de": "Was hast du in den Ferien vor?"
+    },
+    {
+     "no": "Jeg har tenkt å slutte å røyke.",
+     "de": "Ich habe vor, mit dem Rauchen aufzuhören."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har tenkt kjøpe bil.",
+     "right": "Jeg har tenkt å kjøpe bil.",
+     "why": "«har tenkt å» + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "lande",
+   "translation": "landen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lander",
+    "preteritum": "landet",
+    "perfektum": "har landet"
+   },
+   "example": "Flyet lander klokka tre.",
+   "exampleTranslation": "Das Flugzeug landet um drei."
+  },
+  {
+   "word": "planlegge",
+   "translation": "planen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "planlegger",
+    "preteritum": "planla",
+    "perfektum": "har planlagt"
+   },
+   "example": "Vi planlegger en tur.",
+   "exampleTranslation": "Wir planen einen Ausflug."
+  },
+  {
+   "word": "tenke",
+   "translation": "denken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tenker",
+    "preteritum": "tenkte",
+    "perfektum": "har tenkt"
+   },
+   "example": "Hva har du tenkt å gjøre?",
+   "exampleTranslation": "Was hast du vor?"
+  },
+  {
+   "word": "seile",
+   "translation": "segeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "seiler",
+    "preteritum": "seilte",
+    "perfektum": "har seilt"
+   },
+   "example": "Jeg vil lære å seile.",
+   "exampleTranslation": "Ich will segeln lernen."
+  },
+  {
+   "word": "gå av",
+   "translation": "aussteigen; abfahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går av",
+    "preteritum": "gikk av",
+    "perfektum": "har gått av"
+   },
+   "example": "Toget går av klokka åtte.",
+   "exampleTranslation": "Der Zug fährt um acht ab."
+  },
+  {
+   "word": "om",
+   "translation": "in (zeitlich, Zukunft)",
+   "partOfSpeech": "preposition",
+   "example": "Vi ses om en uke.",
+   "exampleTranslation": "Wir sehen uns in einer Woche."
+  },
+  {
+   "word": "i morgen tidlig",
+   "translation": "morgen früh",
+   "partOfSpeech": "adverb",
+   "example": "Jeg drar i morgen tidlig.",
+   "exampleTranslation": "Ich fahre morgen früh."
+  },
+  {
+   "word": "snart",
+   "translation": "bald",
+   "partOfSpeech": "adverb",
+   "example": "Vi ses snart!",
+   "exampleTranslation": "Bis bald!"
+  },
+  {
+   "word": "rutetabell",
+   "gender": "m",
+   "translation": "Fahrplan",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rutetabellen",
+    "indefPl": "rutetabeller",
+    "defPl": "rutetabellene"
+   },
+   "example": "Se på rutetabellen.",
+   "exampleTranslation": "Schau auf den Fahrplan."
+  },
+  {
+   "word": "avgang",
+   "gender": "m",
+   "translation": "Abfahrt, Abflug",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avgangen",
+    "indefPl": "avganger",
+    "defPl": "avgangene"
+   },
+   "example": "Neste avgang er 15.20.",
+   "exampleTranslation": "Die nächste Abfahrt ist um 15.20."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Neste buss går om ti minutter.",
+   "de": "Der nächste Bus fährt in zehn Minuten."
+  },
+  {
+   "no": "Vi ses om en uke!",
+   "de": "Wir sehen uns in einer Woche!"
+  },
+  {
+   "no": "Hun begynner i ny jobb neste mandag.",
+   "de": "Sie fängt nächsten Montag in einer neuen Stelle an."
+  },
+  {
+   "no": "Jeg har tenkt å ta lappen i år.",
+   "de": "Ich habe vor, dieses Jahr den Führerschein zu machen."
+  },
+  {
+   "no": "Til jul reiser vi hjem til Tyskland.",
+   "de": "Zu Weihnachten fahren wir nach Hause nach Deutschland."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På stasjonen",
+   "situation": "Eine Reisende fragt am Schalter nach dem Zug.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Reisende",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, når går neste tog til Lillehammer?",
+     "translation": "Entschuldigung, wann fährt der nächste Zug nach Lillehammer?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det går om tjue minutter, klokka 14.05.",
+     "translation": "Er fährt in zwanzig Minuten, um 14.05."
+    },
+    {
+     "speaker": "A",
+     "text": "Og når er det framme?",
+     "translation": "Und wann kommt er an?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er framme 16.15. Skal du tilbake i dag?",
+     "translation": "Er kommt um 16.15 an. Fährst du heute zurück?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, jeg har tenkt å bli der til søndag.",
+     "translation": "Nein, ich habe vor, bis Sonntag dort zu bleiben."
+    },
+    {
+     "speaker": "B",
+     "text": "Da vil du ha en enkeltbillett. Det blir 520 kroner.",
+     "translation": "Dann möchtest du eine einfache Fahrkarte. Das macht 520 Kronen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M05-L02-E01",
+   "type": "choose_preposition",
+   "sentence": "Bussen går ___ fem minutter.",
+   "sentenceTranslation": "Der Bus fährt in fünf Minuten.",
+   "options": [
+    "om",
+    "i",
+    "for"
+   ],
+   "answer": "om",
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg kom ___ to dager siden.",
+   "sentenceTranslation": "Ich bin vor zwei Tagen gekommen.",
+   "options": [
+    "for",
+    "om",
+    "i"
+   ],
+   "answer": "for",
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E03",
+   "type": "choose_preposition",
+   "sentence": "Vi ses ___ en uke!",
+   "sentenceTranslation": "Wir sehen uns in einer Woche!",
+   "options": [
+    "om",
+    "på",
+    "i"
+   ],
+   "answer": "om",
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E04",
+   "type": "choose_preposition",
+   "sentence": "___ jul reiser vi hjem.",
+   "sentenceTranslation": "Zu Weihnachten fahren wir nach Hause.",
+   "options": [
+    "Til",
+    "Om",
+    "For"
+   ],
+   "answer": "Til",
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg har tenkt ___ kjøpe ny sykkel.",
+   "sentenceTranslation": "Ich habe vor, ein neues Fahrrad zu kaufen.",
+   "options": [
+    "å",
+    "–",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "A2-har-tenkt"
+  },
+  {
+   "id": "A2-M05-L02-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Der Film beginnt um acht.",
+   "questionLang": "de",
+   "options": [
+    "Filmen begynner klokka åtte.",
+    "Filmen kommer til å begynne klokka åtte.",
+    "Filmen skal begynne klokka åtte."
+   ],
+   "answer": "Filmen begynner klokka åtte.",
+   "rule": "A2-futur-presens",
+   "explanation": "Fester Termin → Präsens."
+  },
+  {
+   "id": "A2-M05-L02-E07",
+   "type": "fix_error",
+   "question": "Vi flytter i tre måneder (= in drei Monaten).",
+   "accepted": [
+    "Vi flytter om tre måneder."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Zukunft «in» = om.",
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E08",
+   "type": "fix_error",
+   "question": "Hva har du tenkt gjøre?",
+   "accepted": [
+    "Hva har du tenkt å gjøre?"
+   ],
+   "errorKind": "form",
+   "explanation": "«har tenkt å» + Infinitiv.",
+   "rule": "A2-har-tenkt"
+  },
+  {
+   "id": "A2-M05-L02-E09",
+   "type": "translate_to_no",
+   "question": "Der Bus fährt in zehn Minuten.",
+   "accepted": [
+    "Bussen går om ti minutter.",
+    "Bussen går om 10 minutter."
+   ],
+   "rule": "A2-futur-presens",
+   "hints": [
+    {
+     "match": "i ti",
+     "kind": "preposition",
+     "explanation": "Zukunft: om ti minutter."
+    }
+   ]
+  },
+  {
+   "id": "A2-M05-L02-E10",
+   "type": "translate_to_no",
+   "question": "Was hast du in den Ferien vor?",
+   "accepted": [
+    "Hva har du tenkt å gjøre i ferien?"
+   ],
+   "rule": "A2-har-tenkt"
+  },
+  {
+   "id": "A2-M05-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich fahre morgen früh.",
+   "accepted": [
+    "Jeg drar i morgen tidlig.",
+    "Jeg reiser i morgen tidlig."
+   ],
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E12",
+   "type": "translate_to_no",
+   "question": "Wir sehen uns bald!",
+   "accepted": [
+    "Vi ses snart!"
+   ],
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E13",
+   "type": "translate_to_de",
+   "question": "Hun begynner i ny jobb neste mandag.",
+   "accepted": [
+    "Sie fängt nächsten Montag in einer neuen Stelle an.",
+    "Sie beginnt nächsten Montag eine neue Arbeit.",
+    "Sie fängt nächsten Montag eine neue Stelle an."
+   ],
+   "rule": "A2-futur-presens"
+  },
+  {
+   "id": "A2-M05-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Zug?",
+   "audio": "Det går om tjue minutter, klokka 14.05.",
+   "options": [
+    "In zwanzig Minuten",
+    "In zwei Minuten",
+    "Um 16.15"
+   ],
+   "answer": "In zwanzig Minuten"
+  },
+  {
+   "id": "A2-M05-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Bis wann bleibt die Reisende?",
+   "audio": "Nei, jeg har tenkt å bli der til søndag.",
+   "options": [
+    "Bis Sonntag",
+    "Bis Samstag",
+    "Nur heute"
+   ],
+   "answer": "Bis Sonntag"
+  },
+  {
+   "id": "A2-M05-L02-E16",
+   "type": "dictation",
+   "audio": "Vi ses om en uke!",
+   "explanation": "Wir sehen uns in einer Woche!"
+  },
+  {
+   "id": "A2-M05-L02-E17",
+   "type": "dictation",
+   "audio": "Jeg har tenkt å ta lappen i år.",
+   "explanation": "Ich habe vor, dieses Jahr den Führerschein zu machen."
+  },
+  {
+   "id": "A2-M05-L02-E18",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog am Bahnhof oder Flughafen (6 Zeilen): Frage nach Abfahrt und Ankunft und sage, was du vorhast.",
+   "useWords": [
+    "Når går …?",
+    "om … minutter",
+    "er framme",
+    "har tenkt å"
+   ],
+   "sample": "A: Unnskyld, når går neste fly til Tromsø?\nB: Det går om en time, klokka 12.40.\nA: Når lander det?\nB: Det lander 14.30.\nA: Takk. Jeg har tenkt å se nordlyset der.\nB: God tur!",
+   "criteria": [
+    "Präsens für Fahrpläne.",
+    "om + Zeitraum.",
+    "har tenkt å + Infinitiv."
+   ]
+  },
+  {
+   "id": "A2-M05-L02-E19",
+   "type": "speak_record",
+   "text": "Når går neste tog til Lillehammer?",
+   "translation": "Wann fährt der nächste Zug nach Lillehammer?"
+  }
+ ]
+}

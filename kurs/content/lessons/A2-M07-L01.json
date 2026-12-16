@@ -1,0 +1,500 @@
+{
+ "id": "A2-M07-L01",
+ "level": "A2",
+ "module": 7,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Nebensätze der Zeit: mens, før, etter at",
+ "objectives": [
+  "Nebensätze mit mens, før, etter at und til bilden",
+  "Den großen Unterschied zum Deutschen kennen: Das Verb steht nicht am Ende",
+  "Nach einem vorangestellten Nebensatz invertieren"
+ ],
+ "prerequisites": [
+  "A2-M06-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-leddsetning",
+   "title": "Der Nebensatz: Verb NICHT am Ende",
+   "explanation": [
+    "Ein Nebensatz beginnt mit einer unterordnenden Konjunktion (Subjunktion): mens (während), før (bevor), etter at (nachdem), til (bis), når, hvis, fordi, at …",
+    "Großer Unterschied zum Deutschen: Im norwegischen Nebensatz steht das Verb direkt nach dem Subjekt, nicht am Ende! … mens jeg lager mat (… während ich Essen koche).",
+    "Steht der Nebensatz zuerst, zählt er als Position 1. Dann folgt im Hauptsatz sofort das Verb: Mens jeg lager mat, hører jeg på radio.",
+    "Nach einem vorangestellten Nebensatz steht meist ein Komma."
+   ],
+   "formula": "Subjunktion + Subjekt + Verb + Rest  |  Nebensatz, + Verb + Subjekt …",
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "…, während ich koche.",
+      "…, mens jeg lager mat."
+     ],
+     [
+      "…, bevor wir essen.",
+      "…, før vi spiser."
+     ],
+     [
+      "…, nachdem sie gegangen war.",
+      "…, etter at hun hadde gått."
+     ],
+     [
+      "Während ich koche, höre ich Radio.",
+      "Mens jeg lager mat, hører jeg på radio."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg hører på podkast mens jeg løper.",
+     "de": "Ich höre Podcasts, während ich laufe."
+    },
+    {
+     "no": "Før vi spiser, vasker vi hendene.",
+     "de": "Bevor wir essen, waschen wir die Hände."
+    },
+    {
+     "no": "Etter at filmen var ferdig, gikk vi hjem.",
+     "de": "Nachdem der Film zu Ende war, gingen wir nach Hause."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "…, mens jeg mat lager.",
+     "right": "…, mens jeg lager mat.",
+     "why": "Kein Verb am Ende – Subjekt + Verb."
+    },
+    {
+     "wrong": "Før vi spiser, vi vasker hendene.",
+     "right": "Før vi spiser, vasker vi hendene.",
+     "why": "Nach dem Nebensatz: Verb zuerst."
+    },
+    {
+     "wrong": "Etter filmen var ferdig …",
+     "right": "Etter at filmen var ferdig …",
+     "why": "«etter» + Satz → etter at."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "mens",
+   "translation": "während",
+   "partOfSpeech": "conjunction",
+   "example": "Hun leser mens barna sover.",
+   "exampleTranslation": "Sie liest, während die Kinder schlafen."
+  },
+  {
+   "word": "før",
+   "translation": "bevor",
+   "partOfSpeech": "conjunction",
+   "example": "Ring meg før du kommer.",
+   "exampleTranslation": "Ruf mich an, bevor du kommst."
+  },
+  {
+   "word": "etter at",
+   "translation": "nachdem",
+   "partOfSpeech": "conjunction",
+   "example": "Etter at vi hadde spist, gikk vi ut.",
+   "exampleTranslation": "Nachdem wir gegessen hatten, gingen wir hinaus."
+  },
+  {
+   "word": "til",
+   "translation": "bis",
+   "partOfSpeech": "conjunction",
+   "example": "Vent til jeg kommer!",
+   "exampleTranslation": "Warte, bis ich komme!"
+  },
+  {
+   "word": "helt til",
+   "translation": "bis (ganz)",
+   "partOfSpeech": "conjunction",
+   "example": "Vi danset helt til det ble lyst.",
+   "exampleTranslation": "Wir tanzten, bis es hell wurde."
+  },
+  {
+   "word": "lage mat",
+   "translation": "kochen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lager mat",
+    "preteritum": "laget mat",
+    "perfektum": "har laget mat"
+   },
+   "example": "Jeg lager mat hver dag.",
+   "exampleTranslation": "Ich koche jeden Tag."
+  },
+  {
+   "word": "høre på",
+   "translation": "zuhören, hören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hører på",
+    "preteritum": "hørte på",
+    "perfektum": "har hørt på"
+   },
+   "example": "Jeg hører på radio.",
+   "exampleTranslation": "Ich höre Radio."
+  },
+  {
+   "word": "danse",
+   "translation": "tanzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "danser",
+    "preteritum": "danset",
+    "perfektum": "har danset"
+   },
+   "example": "Vi danset hele natta.",
+   "exampleTranslation": "Wir haben die ganze Nacht getanzt."
+  },
+  {
+   "word": "pusse tennene",
+   "translation": "Zähne putzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pusser tennene",
+    "preteritum": "pusset tennene",
+    "perfektum": "har pusset tennene"
+   },
+   "example": "Barna pusser tennene før de legger seg.",
+   "exampleTranslation": "Die Kinder putzen die Zähne, bevor sie ins Bett gehen."
+  },
+  {
+   "word": "podkast",
+   "gender": "m",
+   "translation": "Podcast",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "podkasten",
+    "indefPl": "podkaster",
+    "defPl": "podkastene"
+   },
+   "example": "Jeg hører på en norsk podkast.",
+   "exampleTranslation": "Ich höre einen norwegischen Podcast."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Mens jeg venter på bussen, leser jeg nyheter.",
+   "de": "Während ich auf den Bus warte, lese ich Nachrichten."
+  },
+  {
+   "no": "Barna pusser tennene før de legger seg.",
+   "de": "Die Kinder putzen die Zähne, bevor sie ins Bett gehen."
+  },
+  {
+   "no": "Etter at hun flyttet til Norge, begynte hun å lære norsk.",
+   "de": "Nachdem sie nach Norwegen gezogen war, begann sie Norwegisch zu lernen."
+  },
+  {
+   "no": "Vent her til jeg kommer tilbake.",
+   "de": "Warte hier, bis ich zurückkomme."
+  },
+  {
+   "no": "Hun sov mens vi så film.",
+   "de": "Sie schlief, während wir einen Film sahen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Kveldsrutiner",
+   "situation": "Eine Mutter und ihr Sohn am Abend.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mor",
+    "B": "Emil"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Emil, før du legger deg, må du pusse tennene.",
+     "translation": "Emil, bevor du ins Bett gehst, musst du die Zähne putzen."
+    },
+    {
+     "speaker": "B",
+     "text": "Kan jeg se ferdig serien først?",
+     "translation": "Darf ich zuerst die Serie zu Ende sehen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei. Du kan høre på en podkast mens du pusser tennene.",
+     "translation": "Nein. Du kannst einen Podcast hören, während du die Zähne putzt."
+    },
+    {
+     "speaker": "B",
+     "text": "Og etter at jeg har pusset tennene?",
+     "translation": "Und nachdem ich die Zähne geputzt habe?"
+    },
+    {
+     "speaker": "A",
+     "text": "Da kan du lese litt til klokka er ni.",
+     "translation": "Dann kannst du ein bisschen lesen, bis es neun ist."
+    },
+    {
+     "speaker": "B",
+     "text": "Greit, mamma.",
+     "translation": "Okay, Mama."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M07-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg hører på radio ___ jeg lager mat.",
+   "sentenceTranslation": "Ich höre Radio, während ich koche.",
+   "options": [
+    "mens",
+    "før",
+    "etter at"
+   ],
+   "answer": "mens",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E02",
+   "type": "choose_word",
+   "sentence": "Vask hendene ___ du spiser!",
+   "sentenceTranslation": "Wasch die Hände, bevor du isst!",
+   "options": [
+    "før",
+    "mens",
+    "etter at"
+   ],
+   "answer": "før",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ vi hadde spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, machten wir einen Spaziergang.",
+   "options": [
+    "Etter at",
+    "Etter",
+    "Mens"
+   ],
+   "answer": "Etter at",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vent her ___ jeg kommer.",
+   "sentenceTranslation": "Warte hier, bis ich komme.",
+   "options": [
+    "til",
+    "før",
+    "mens"
+   ],
+   "answer": "til",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E05",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Während ich warte, lese ich.",
+   "questionLang": "de",
+   "options": [
+    "Mens jeg venter, leser jeg.",
+    "Mens jeg venter, jeg leser.",
+    "Mens venter jeg, leser jeg."
+   ],
+   "answer": "Mens jeg venter, leser jeg.",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "…, während ich Essen koche.",
+   "questionLang": "de",
+   "options": [
+    "…, mens jeg lager mat.",
+    "…, mens jeg mat lager.",
+    "…, mens lager jeg mat."
+   ],
+   "answer": "…, mens jeg lager mat.",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E07",
+   "type": "build_sentence",
+   "question": "Bevor wir essen, waschen wir die Hände.",
+   "tokens": [
+    "Før",
+    "vi",
+    "spiser,",
+    "vasker",
+    "vi",
+    "hendene."
+   ],
+   "distractors": [
+    "vi",
+    "spise"
+   ],
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E08",
+   "type": "build_sentence",
+   "question": "Sie schlief, während wir einen Film sahen.",
+   "tokens": [
+    "Hun",
+    "sov",
+    "mens",
+    "vi",
+    "så",
+    "film."
+   ],
+   "distractors": [
+    "så",
+    "vi"
+   ],
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E09",
+   "type": "fix_error",
+   "question": "Før jeg går på jobb, jeg drikker kaffe.",
+   "accepted": [
+    "Før jeg går på jobb, drikker jeg kaffe."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz: Verb zuerst.",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg hører på radio mens jeg mat lager.",
+   "accepted": [
+    "Jeg hører på radio mens jeg lager mat."
+   ],
+   "errorKind": "order",
+   "explanation": "Im Nebensatz steht das Verb nicht am Ende: Subjekt + Verb.",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E11",
+   "type": "fix_error",
+   "question": "Etter vi hadde spist, gikk vi hjem.",
+   "accepted": [
+    "Etter at vi hadde spist, gikk vi hjem."
+   ],
+   "errorKind": "form",
+   "explanation": "Vor einem Satz: etter at.",
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ruf mich an, bevor du kommst.",
+   "accepted": [
+    "Ring meg før du kommer."
+   ],
+   "rule": "A2-leddsetning",
+   "hints": [
+    {
+     "match": "du kommer før",
+     "kind": "order",
+     "explanation": "før du kommer."
+    }
+   ]
+  },
+  {
+   "id": "A2-M07-L01-E13",
+   "type": "translate_to_no",
+   "question": "Während ich auf den Bus warte, lese ich Nachrichten.",
+   "accepted": [
+    "Mens jeg venter på bussen, leser jeg nyheter."
+   ],
+   "rule": "A2-leddsetning",
+   "hints": [
+    {
+     "match": "jeg leser",
+     "kind": "order",
+     "explanation": "Nach dem Nebensatz: leser jeg."
+    }
+   ]
+  },
+  {
+   "id": "A2-M07-L01-E14",
+   "type": "translate_to_no",
+   "question": "Nachdem der Film zu Ende war, gingen wir nach Hause.",
+   "accepted": [
+    "Etter at filmen var ferdig, gikk vi hjem."
+   ],
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E15",
+   "type": "translate_to_de",
+   "question": "Vi danset helt til det ble lyst.",
+   "accepted": [
+    "Wir tanzten, bis es hell wurde.",
+    "Wir haben getanzt, bis es hell wurde."
+   ],
+   "rule": "A2-leddsetning"
+  },
+  {
+   "id": "A2-M07-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Was darf Emil nach dem Zähneputzen machen?",
+   "audio": "Da kan du lese litt til klokka er ni.",
+   "options": [
+    "Bis neun lesen",
+    "Eine Serie sehen",
+    "Einen Podcast hören"
+   ],
+   "answer": "Bis neun lesen"
+  },
+  {
+   "id": "A2-M07-L01-E17",
+   "type": "dictation",
+   "audio": "Før vi spiser, vasker vi hendene.",
+   "explanation": "Bevor wir essen, waschen wir die Hände."
+  },
+  {
+   "id": "A2-M07-L01-E18",
+   "type": "dictation",
+   "audio": "Mens jeg venter på bussen, leser jeg nyheter.",
+   "explanation": "Während ich auf den Bus warte, lese ich Nachrichten."
+  },
+  {
+   "id": "A2-M07-L01-E19",
+   "type": "open_question",
+   "task": "Beschreibe deine Morgen- oder Abendroutine in 5 Sätzen mit mens, før, etter at und til. Stelle mindestens zwei Nebensätze an den Anfang.",
+   "useWords": [
+    "mens",
+    "før",
+    "etter at",
+    "til"
+   ],
+   "sample": "Før jeg står opp, sjekker jeg telefonen. Mens kaffen koker, dusjer jeg. Jeg spiser frokost mens jeg hører på nyhetene. Etter at jeg har spist, sykler jeg til jobben. Jeg jobber til klokka er fire.",
+   "criteria": [
+    "Im Nebensatz: Subjekt + Verb.",
+    "Nach vorangestelltem Nebensatz: Verb + Subjekt.",
+    "Komma nach dem Nebensatz am Anfang."
+   ]
+  },
+  {
+   "id": "A2-M07-L01-E20",
+   "type": "speak_record",
+   "text": "Mens jeg lager mat, hører jeg på radio.",
+   "translation": "Während ich koche, höre ich Radio."
+  }
+ ]
+}

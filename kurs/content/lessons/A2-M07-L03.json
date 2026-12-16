@@ -1,0 +1,486 @@
+{
+ "id": "A2-M07-L03",
+ "level": "A2",
+ "module": 7,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Indirekte Fragen: Vet du hvor …?",
+ "objectives": [
+  "Indirekte Fragen mit Fragewort bilden",
+  "Ja/Nein-Fragen indirekt mit om stellen",
+  "Höfliche Fragen formulieren (Vet du …? Kan du si meg …?)"
+ ],
+ "prerequisites": [
+  "A2-M07-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-indirekte",
+   "title": "Indirekte Fragen",
+   "explanation": [
+    "Eine indirekte Frage ist ein Nebensatz. Deshalb: KEINE Inversion – Subjekt vor Verb: Hvor bor du? → Vet du hvor han bor?",
+    "Ja/Nein-Fragen werden mit «om» (ob) eingeleitet: Kommer hun? → Jeg vet ikke om hun kommer.",
+    "Fragt das Fragewort nach dem Subjekt (hvem, hva), braucht man «som»: Hvem kommer? → Vet du hvem som kommer? Hva skjedde? → Jeg vet ikke hva som skjedde.",
+    "Höfliche Formeln: Vet du …? Kan du si meg …? Jeg lurer på … (Ich frage mich …)"
+   ],
+   "table": {
+    "head": [
+     "Direkte Frage",
+     "Indirekte Frage"
+    ],
+    "rows": [
+     [
+      "Hvor bor han?",
+      "Vet du hvor han bor?"
+     ],
+     [
+      "Når går toget?",
+      "Kan du si meg når toget går?"
+     ],
+     [
+      "Kommer hun?",
+      "Jeg vet ikke om hun kommer."
+     ],
+     [
+      "Hvem ringte?",
+      "Vet du hvem som ringte?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vet du hva klokka er?",
+     "de": "Weißt du, wie spät es ist?"
+    },
+    {
+     "no": "Jeg lurer på om butikken er åpen.",
+     "de": "Ich frage mich, ob der Laden offen ist."
+    },
+    {
+     "no": "Kan du si meg hvor toalettet er?",
+     "de": "Können Sie mir sagen, wo die Toilette ist?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vet du hvor bor han?",
+     "right": "Vet du hvor han bor?",
+     "why": "Indirekte Frage: Subjekt vor Verb."
+    },
+    {
+     "wrong": "Jeg vet ikke hvis hun kommer.",
+     "right": "Jeg vet ikke om hun kommer.",
+     "why": "«ob» = om, nicht hvis."
+    },
+    {
+     "wrong": "Vet du hvem ringte?",
+     "right": "Vet du hvem som ringte?",
+     "why": "Fragewort = Subjekt → som."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "om",
+   "translation": "ob",
+   "partOfSpeech": "conjunction",
+   "example": "Jeg vet ikke om han kommer.",
+   "exampleTranslation": "Ich weiß nicht, ob er kommt."
+  },
+  {
+   "word": "lure på",
+   "translation": "sich fragen, überlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer på",
+    "preteritum": "lurte på",
+    "perfektum": "har lurt på"
+   },
+   "example": "Jeg lurer på om det blir regn.",
+   "exampleTranslation": "Ich frage mich, ob es regnen wird."
+  },
+  {
+   "word": "vite",
+   "translation": "wissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vet",
+    "preteritum": "visste",
+    "perfektum": "har visst"
+   },
+   "example": "Vet du hvor hun bor?",
+   "exampleTranslation": "Weißt du, wo sie wohnt?"
+  },
+  {
+   "word": "si",
+   "translation": "sagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sier",
+    "preteritum": "sa",
+    "perfektum": "har sagt"
+   },
+   "example": "Kan du si meg når toget går?",
+   "exampleTranslation": "Kannst du mir sagen, wann der Zug fährt?"
+  },
+  {
+   "word": "finne ut",
+   "translation": "herausfinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finner ut",
+    "preteritum": "fant ut",
+    "perfektum": "har funnet ut"
+   },
+   "example": "Jeg skal finne ut hva det koster.",
+   "exampleTranslation": "Ich werde herausfinden, was es kostet."
+  },
+  {
+   "word": "åpne",
+   "translation": "öffnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "åpner",
+    "preteritum": "åpnet",
+    "perfektum": "har åpnet"
+   },
+   "example": "Vet du når apoteket åpner?",
+   "exampleTranslation": "Weißt du, wann die Apotheke öffnet?"
+  },
+  {
+   "word": "apotek",
+   "gender": "n",
+   "translation": "Apotheke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "apoteket",
+    "indefPl": "apotek",
+    "defPl": "apotekene"
+   },
+   "example": "Apoteket ligger i sentrum.",
+   "exampleTranslation": "Die Apotheke liegt im Zentrum."
+  },
+  {
+   "word": "toalett",
+   "gender": "n",
+   "translation": "Toilette",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "toalettet",
+    "indefPl": "toaletter",
+    "defPl": "toalettene"
+   },
+   "example": "Hvor er toalettet?",
+   "exampleTranslation": "Wo ist die Toilette?"
+  },
+  {
+   "word": "åpningstid",
+   "gender": "m",
+   "translation": "Öffnungszeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "åpningstiden",
+    "indefPl": "åpningstider",
+    "defPl": "åpningstidene"
+   },
+   "example": "Hva er åpningstidene?",
+   "exampleTranslation": "Wie sind die Öffnungszeiten?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vet du når apoteket åpner?",
+   "de": "Weißt du, wann die Apotheke öffnet?"
+  },
+  {
+   "no": "Jeg vet ikke om jeg har tid i morgen.",
+   "de": "Ich weiß nicht, ob ich morgen Zeit habe."
+  },
+  {
+   "no": "Kan du si meg hva dette koster?",
+   "de": "Können Sie mir sagen, was das kostet?"
+  },
+  {
+   "no": "Vet du hvem som har tatt pennen min?",
+   "de": "Weißt du, wer meinen Stift genommen hat?"
+  },
+  {
+   "no": "Jeg lurer på hvorfor hun ikke svarer.",
+   "de": "Ich frage mich, warum sie nicht antwortet."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I resepsjonen",
+   "situation": "Ein Hotelgast fragt an der Rezeption.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Gjest",
+    "B": "Resepsjonist"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, vet du når frokosten begynner?",
+     "translation": "Entschuldigung, wissen Sie, wann das Frühstück beginnt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den begynner klokka sju.",
+     "translation": "Es beginnt um sieben."
+    },
+    {
+     "speaker": "A",
+     "text": "Og kan du si meg hvor nærmeste apotek er?",
+     "translation": "Und können Sie mir sagen, wo die nächste Apotheke ist?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det ligger rett over gata. Men jeg vet ikke om det er åpent nå.",
+     "translation": "Sie liegt direkt gegenüber. Aber ich weiß nicht, ob sie jetzt offen hat."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg lurer også på om dere har parkering.",
+     "translation": "Ich frage mich auch, ob Sie einen Parkplatz haben."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, i garasjen. Jeg skal finne ut hva det koster.",
+     "translation": "Ja, in der Garage. Ich finde heraus, was es kostet."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M07-L03-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Weißt du, wo er wohnt?",
+   "questionLang": "de",
+   "options": [
+    "Vet du hvor han bor?",
+    "Vet du hvor bor han?",
+    "Vet du om han bor?"
+   ],
+   "answer": "Vet du hvor han bor?",
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich weiß nicht, ob sie kommt.",
+   "questionLang": "de",
+   "options": [
+    "Jeg vet ikke om hun kommer.",
+    "Jeg vet ikke hvis hun kommer.",
+    "Jeg vet ikke om kommer hun."
+   ],
+   "answer": "Jeg vet ikke om hun kommer.",
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Weißt du, wer angerufen hat?",
+   "questionLang": "de",
+   "options": [
+    "Vet du hvem som ringte?",
+    "Vet du hvem ringte?",
+    "Vet du hvem ringte han?"
+   ],
+   "answer": "Vet du hvem som ringte?",
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E04",
+   "type": "make_question",
+   "prompt": "Mach eine indirekte Frage daraus",
+   "question": "Når går bussen?",
+   "questionNote": "Beginne mit «Vet du …»",
+   "accepted": [
+    "Vet du når bussen går?"
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E05",
+   "type": "make_question",
+   "prompt": "Mach eine indirekte Frage daraus",
+   "question": "Hvor er toalettet?",
+   "questionNote": "Beginne mit «Kan du si meg …»",
+   "accepted": [
+    "Kan du si meg hvor toalettet er?"
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E06",
+   "type": "make_question",
+   "prompt": "Mach eine indirekte Frage daraus",
+   "question": "Er butikken åpen?",
+   "questionNote": "Beginne mit «Jeg lurer på …»",
+   "accepted": [
+    "Jeg lurer på om butikken er åpen."
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E07",
+   "type": "make_question",
+   "prompt": "Mach eine indirekte Frage daraus",
+   "question": "Hva koster billetten?",
+   "questionNote": "Beginne mit «Vet du …»",
+   "accepted": [
+    "Vet du hva billetten koster?"
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E08",
+   "type": "make_question",
+   "prompt": "Mach eine indirekte Frage daraus",
+   "question": "Hvem har tatt pennen min?",
+   "questionNote": "Beginne mit «Vet du …»",
+   "accepted": [
+    "Vet du hvem som har tatt pennen min?"
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E09",
+   "type": "fix_error",
+   "question": "Kan du si meg hva koster det?",
+   "accepted": [
+    "Kan du si meg hva det koster?"
+   ],
+   "errorKind": "order",
+   "explanation": "Indirekte Frage: Subjekt vor Verb.",
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg vet ikke hvis han har tid.",
+   "accepted": [
+    "Jeg vet ikke om han har tid."
+   ],
+   "errorKind": "form",
+   "explanation": "«ob» = om.",
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E11",
+   "type": "translate_to_no",
+   "question": "Weißt du, wie spät es ist?",
+   "accepted": [
+    "Vet du hva klokka er?"
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich frage mich, ob der Laden offen ist.",
+   "accepted": [
+    "Jeg lurer på om butikken er åpen.",
+    "Jeg lurer på om butikken har åpent."
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E13",
+   "type": "translate_to_no",
+   "question": "Können Sie mir sagen, wann der Zug fährt?",
+   "accepted": [
+    "Kan du si meg når toget går?"
+   ],
+   "rule": "A2-indirekte",
+   "hints": [
+    {
+     "match": "når går toget",
+     "kind": "order",
+     "explanation": "Indirekte Frage: når toget går."
+    }
+   ]
+  },
+  {
+   "id": "A2-M07-L03-E14",
+   "type": "translate_to_de",
+   "question": "Jeg lurer på hvorfor hun ikke svarer.",
+   "accepted": [
+    "Ich frage mich, warum sie nicht antwortet."
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M07-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wann beginnt das Frühstück?",
+   "audio": "Den begynner klokka sju.",
+   "options": [
+    "Um sieben",
+    "Um sechs",
+    "Um acht"
+   ],
+   "answer": "Um sieben"
+  },
+  {
+   "id": "A2-M07-L03-E16",
+   "type": "listen_choice",
+   "prompt": "Wo ist die Apotheke?",
+   "audio": "Det ligger rett over gata.",
+   "options": [
+    "Direkt gegenüber",
+    "Im Hotel",
+    "Am Bahnhof"
+   ],
+   "answer": "Direkt gegenüber"
+  },
+  {
+   "id": "A2-M07-L03-E17",
+   "type": "dictation",
+   "audio": "Vet du når apoteket åpner?",
+   "explanation": "Weißt du, wann die Apotheke öffnet?"
+  },
+  {
+   "id": "A2-M07-L03-E18",
+   "type": "dictation",
+   "audio": "Jeg vet ikke om jeg har tid i morgen.",
+   "explanation": "Ich weiß nicht, ob ich morgen Zeit habe."
+  },
+  {
+   "id": "A2-M07-L03-E19",
+   "type": "dialogue_build",
+   "task": "Du bist neu in der Stadt. Schreibe einen Dialog (6 Zeilen) mit einer Passantin. Stelle drei höfliche indirekte Fragen.",
+   "useWords": [
+    "Unnskyld, vet du …?",
+    "Kan du si meg …?",
+    "Jeg lurer på om …",
+    "hvor",
+    "når",
+    "om"
+   ],
+   "sample": "A: Unnskyld, vet du hvor biblioteket ligger?\nB: Ja, det ligger ved torget.\nA: Kan du si meg når det åpner?\nB: Klokka ti, tror jeg.\nA: Jeg lurer også på om det er en kafé der.\nB: Ja, i andre etasje.",
+   "criteria": [
+    "Subjekt vor Verb in der indirekten Frage.",
+    "om für Ja/Nein-Fragen.",
+    "Höfliche Einleitung."
+   ]
+  },
+  {
+   "id": "A2-M07-L03-E20",
+   "type": "speak_record",
+   "text": "Unnskyld, kan du si meg hvor nærmeste apotek er?",
+   "translation": "Entschuldigung, können Sie mir sagen, wo die nächste Apotheke ist?"
+  }
+ ]
+}

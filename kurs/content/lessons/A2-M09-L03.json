@@ -1,0 +1,500 @@
+{
+ "id": "A2-M09-L03",
+ "level": "A2",
+ "module": 9,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Lange Sätze bauen: Haupt- und Nebensatz kombiniert",
+ "objectives": [
+  "Nebensätze mit Hilfsverb und Satzadverb bilden",
+  "Jeg tror ikke at … und Jeg tror at … ikke … unterscheiden",
+  "Lange Sätze mit mehreren Nebensätzen sicher bauen"
+ ],
+ "prerequisites": [
+  "A2-M09-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-lange-setninger",
+   "title": "Hilfsverben und Adverbien im Nebensatz",
+   "explanation": [
+    "Mit Hilfsverb: Subjunktion + Subjekt + Adverb + Hilfsverb + Hauptverb: … fordi jeg ikke har spist. … hvis du ikke kan komme. … at hun aldri har vært der.",
+    "Negation im Haupt- oder Nebensatz: Jeg tror ikke at han kommer (Ich glaube nicht, dass er kommt) – Jeg tror at han ikke kommer (Ich glaube, dass er nicht kommt). Beides ist möglich, die erste Form ist im Gespräch häufiger.",
+    "Mehrere Nebensätze: Hun sa at hun ikke kom fordi hun var syk. Jeder Nebensatz hat Subjekt + (Adverb) + Verb.",
+    "Ein vorangestellter Nebensatz – egal wie lang – ist Position 1: Hvis du ikke har tid i morgen fordi du jobber, kan vi møtes på fredag."
+   ],
+   "examples": [
+    {
+     "no": "Jeg er sulten fordi jeg ikke har spist frokost.",
+     "de": "Ich habe Hunger, weil ich nicht gefrühstückt habe."
+    },
+    {
+     "no": "Hun sa at hun aldri hadde sett snø før.",
+     "de": "Sie sagte, dass sie vorher nie Schnee gesehen hatte."
+    },
+    {
+     "no": "Selv om vi ikke hadde tid, hjalp vi ham.",
+     "de": "Obwohl wir keine Zeit hatten, haben wir ihm geholfen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "… fordi jeg har ikke spist.",
+     "right": "… fordi jeg ikke har spist.",
+     "why": "Adverb vor dem Hilfsverb."
+    },
+    {
+     "wrong": "… at hun har aldri vært der.",
+     "right": "… at hun aldri har vært der.",
+     "why": "Adverb vor dem Hilfsverb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "rekke",
+   "translation": "schaffen (zeitlich)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rekker",
+    "preteritum": "rakk",
+    "perfektum": "har rukket"
+   },
+   "example": "Jeg rakk ikke å spise.",
+   "exampleTranslation": "Ich habe es nicht geschafft zu essen."
+  },
+  {
+   "word": "bestemme seg",
+   "translation": "sich entscheiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestemmer seg",
+    "preteritum": "bestemte seg",
+    "perfektum": "har bestemt seg"
+   },
+   "example": "Jeg har ikke bestemt meg ennå.",
+   "exampleTranslation": "Ich habe mich noch nicht entschieden."
+  },
+  {
+   "word": "melde seg på",
+   "translation": "sich anmelden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "melder seg på",
+    "preteritum": "meldte seg på",
+    "perfektum": "har meldt seg på"
+   },
+   "example": "Jeg har meldt meg på kurset.",
+   "exampleTranslation": "Ich habe mich für den Kurs angemeldet."
+  },
+  {
+   "word": "bekymre seg",
+   "translation": "sich Sorgen machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekymrer seg",
+    "preteritum": "bekymret seg",
+    "perfektum": "har bekymret seg"
+   },
+   "example": "Ikke bekymre deg!",
+   "exampleTranslation": "Mach dir keine Sorgen!"
+  },
+  {
+   "word": "frist",
+   "gender": "m",
+   "translation": "Frist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fristen",
+    "indefPl": "frister",
+    "defPl": "fristene"
+   },
+   "example": "Fristen er på fredag.",
+   "exampleTranslation": "Die Frist ist am Freitag."
+  },
+  {
+   "word": "søknad",
+   "gender": "m",
+   "translation": "Bewerbung, Antrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søknaden",
+    "indefPl": "søknader",
+    "defPl": "søknadene"
+   },
+   "example": "Har du sendt søknaden?",
+   "exampleTranslation": "Hast du die Bewerbung abgeschickt?"
+  },
+  {
+   "word": "ennå",
+   "translation": "noch",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har ikke svart ennå.",
+   "exampleTranslation": "Ich habe noch nicht geantwortet."
+  },
+  {
+   "word": "sannsynligvis",
+   "translation": "wahrscheinlich",
+   "partOfSpeech": "adverb",
+   "example": "Hun kommer sannsynligvis i morgen.",
+   "exampleTranslation": "Sie kommt wahrscheinlich morgen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg tror ikke at det blir regn.",
+   "de": "Ich glaube nicht, dass es regnet."
+  },
+  {
+   "no": "Hun sa at hun ikke hadde fått e-posten.",
+   "de": "Sie sagte, dass sie die E-Mail nicht bekommen hatte."
+  },
+  {
+   "no": "Selv om fristen var i går, har jeg ikke sendt søknaden ennå.",
+   "de": "Obwohl die Frist gestern war, habe ich die Bewerbung noch nicht abgeschickt."
+  },
+  {
+   "no": "Hvis du ikke har meldt deg på, må du gjøre det i dag.",
+   "de": "Wenn du dich nicht angemeldet hast, musst du es heute tun."
+  },
+  {
+   "no": "Jeg er glad fordi jeg endelig har bestemt meg.",
+   "de": "Ich bin froh, weil ich mich endlich entschieden habe."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Søknadsfristen",
+   "situation": "Zwei Studierende reden über eine Bewerbung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Amir",
+    "B": "Julie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sendt søknaden til masterstudiet?",
+     "translation": "Hast du die Bewerbung für den Master abgeschickt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, fordi jeg ikke har bestemt meg ennå.",
+     "translation": "Nein, weil ich mich noch nicht entschieden habe."
+    },
+    {
+     "speaker": "A",
+     "text": "Men visste du ikke at fristen er i morgen?",
+     "translation": "Aber wusstest du nicht, dass die Frist morgen ist?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jo, men jeg er redd for at jeg ikke kommer inn.",
+     "translation": "Doch, aber ich habe Angst, dass ich nicht angenommen werde."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvis du ikke søker, kommer du i hvert fall ikke inn!",
+     "translation": "Wenn du dich nicht bewirbst, kommst du jedenfalls nicht rein!"
+    },
+    {
+     "speaker": "B",
+     "text": "Du har rett. Jeg sender den i kveld.",
+     "translation": "Du hast recht. Ich schicke sie heute Abend ab."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M09-L03-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "…, weil ich nicht gefrühstückt habe.",
+   "questionLang": "de",
+   "options": [
+    "…, fordi jeg ikke har spist frokost.",
+    "…, fordi jeg har ikke spist frokost.",
+    "…, fordi jeg har spist ikke frokost."
+   ],
+   "answer": "…, fordi jeg ikke har spist frokost.",
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Sie sagte, dass sie nie dort gewesen war.",
+   "questionLang": "de",
+   "options": [
+    "Hun sa at hun aldri hadde vært der.",
+    "Hun sa at hun hadde aldri vært der.",
+    "Hun sa at aldri hun hadde vært der."
+   ],
+   "answer": "Hun sa at hun aldri hadde vært der.",
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E03",
+   "type": "build_sentence",
+   "question": "Ich glaube nicht, dass es regnet.",
+   "tokens": [
+    "Jeg",
+    "tror",
+    "ikke",
+    "at",
+    "det",
+    "blir",
+    "regn."
+   ],
+   "distractors": [
+    "regner"
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E04",
+   "type": "build_sentence",
+   "question": "Wenn du dich nicht angemeldet hast, musst du es heute tun.",
+   "tokens": [
+    "Hvis",
+    "du",
+    "ikke",
+    "har",
+    "meldt",
+    "deg",
+    "på,",
+    "må",
+    "du",
+    "gjøre",
+    "det",
+    "i",
+    "dag."
+   ],
+   "distractors": [
+    "du"
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E05",
+   "type": "fix_error",
+   "question": "Jeg er glad fordi jeg har endelig bestemt meg.",
+   "accepted": [
+    "Jeg er glad fordi jeg endelig har bestemt meg."
+   ],
+   "errorKind": "order",
+   "explanation": "Adverb vor dem Hilfsverb im Nebensatz.",
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E06",
+   "type": "fix_error",
+   "question": "Selv om vi hadde ikke tid, hjalp vi ham.",
+   "accepted": [
+    "Selv om vi ikke hadde tid, hjalp vi ham."
+   ],
+   "errorKind": "order",
+   "explanation": "ikke vor dem Verb im Nebensatz.",
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E07",
+   "type": "fix_error",
+   "question": "Hvis du ikke har tid, vi kan møtes i morgen.",
+   "accepted": [
+    "Hvis du ikke har tid, kan vi møtes i morgen."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach dem Nebensatz.",
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E08",
+   "type": "gap_fill",
+   "sentence": "Hun sa at hun ___ ___ fått e-posten.",
+   "sentenceTranslation": "Sie sagte, dass sie die E-Mail nicht bekommen hatte.",
+   "accepted": [
+    "ikke hadde"
+   ],
+   "rule": "A2-lange-setninger",
+   "explanation": "Im Nebensatz: ikke vor dem Hilfsverb."
+  },
+  {
+   "id": "A2-M09-L03-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe Hunger, weil ich nicht gefrühstückt habe.",
+   "accepted": [
+    "Jeg er sulten fordi jeg ikke har spist frokost."
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E10",
+   "type": "translate_to_no",
+   "question": "Obwohl wir keine Zeit hatten, haben wir ihm geholfen.",
+   "accepted": [
+    "Selv om vi ikke hadde tid, hjalp vi ham."
+   ],
+   "rule": "A2-lange-setninger",
+   "hints": [
+    {
+     "match": "vi hjalp",
+     "kind": "order",
+     "explanation": "Inversion: hjalp vi."
+    }
+   ]
+  },
+  {
+   "id": "A2-M09-L03-E11",
+   "type": "translate_to_no",
+   "question": "Mach dir keine Sorgen!",
+   "accepted": [
+    "Ikke bekymre deg!"
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich habe Angst, dass ich nicht angenommen werde.",
+   "accepted": [
+    "Jeg er redd for at jeg ikke kommer inn.",
+    "Jeg er redd at jeg ikke kommer inn."
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E13",
+   "type": "translate_to_de",
+   "question": "Hvis du ikke søker, kommer du i hvert fall ikke inn!",
+   "accepted": [
+    "Wenn du dich nicht bewirbst, kommst du jedenfalls nicht rein!",
+    "Wenn du dich nicht bewirbst, wirst du auf jeden Fall nicht angenommen!"
+   ],
+   "rule": "A2-lange-setninger"
+  },
+  {
+   "id": "A2-M09-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Warum hat Julie die Bewerbung nicht abgeschickt?",
+   "audio": "Nei, fordi jeg ikke har bestemt meg ennå.",
+   "options": [
+    "Sie hat sich noch nicht entschieden.",
+    "Die Frist ist vorbei.",
+    "Sie hat keine Zeit."
+   ],
+   "answer": "Sie hat sich noch nicht entschieden."
+  },
+  {
+   "id": "A2-M09-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wann ist die Frist?",
+   "audio": "Men visste du ikke at fristen er i morgen?",
+   "options": [
+    "Morgen",
+    "Heute",
+    "Nächste Woche"
+   ],
+   "answer": "Morgen"
+  },
+  {
+   "id": "A2-M09-L03-E16",
+   "type": "dictation",
+   "audio": "Hun sa at hun ikke hadde fått e-posten.",
+   "explanation": "Sie sagte, dass sie die E-Mail nicht bekommen hatte."
+  },
+  {
+   "id": "A2-M09-L03-E17",
+   "type": "dictation",
+   "audio": "Selv om vi ikke hadde tid, hjalp vi ham.",
+   "explanation": "Obwohl wir keine Zeit hatten, haben wir ihm geholfen."
+  },
+  {
+   "id": "A2-M09-L03-E18",
+   "type": "reading",
+   "title": "Ny i jobben",
+   "text": [
+    {
+     "no": "Marta har jobbet på et sykehjem i Bergen siden august.",
+     "de": "Marta arbeitet seit August in einem Pflegeheim in Bergen."
+    },
+    {
+     "no": "Den første uka var vanskelig fordi hun ikke forsto dialekten.",
+     "de": "Die erste Woche war schwierig, weil sie den Dialekt nicht verstand."
+    },
+    {
+     "no": "Kollegaene som hun jobber med, var tålmodige og forklarte alt to ganger.",
+     "de": "Die Kollegen, mit denen sie arbeitet, waren geduldig und erklärten alles zweimal."
+    },
+    {
+     "no": "Hun sier at hun aldri har lært så mye på så kort tid.",
+     "de": "Sie sagt, dass sie noch nie so viel in so kurzer Zeit gelernt hat."
+    },
+    {
+     "no": "Selv om hun ikke snakker bergensk ennå, forstår hun nesten alt nå.",
+     "de": "Obwohl sie noch kein Bergensisch spricht, versteht sie jetzt fast alles."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum war die erste Woche schwierig?",
+     "options": [
+      "Sie verstand den Dialekt nicht.",
+      "Die Kollegen waren unfreundlich.",
+      "Sie war krank."
+     ],
+     "answer": "Sie verstand den Dialekt nicht."
+    },
+    {
+     "q": "Wie waren die Kollegen?",
+     "options": [
+      "Geduldig",
+      "Streng",
+      "Neu"
+     ],
+     "answer": "Geduldig"
+    },
+    {
+     "q": "Spricht Marta jetzt Bergensisch?",
+     "options": [
+      "Nein, noch nicht",
+      "Ja, fließend",
+      "Ein bisschen"
+     ],
+     "answer": "Nein, noch nicht"
+    }
+   ]
+  },
+  {
+   "id": "A2-M09-L03-E19",
+   "type": "write_essay",
+   "task": "Schreibe über deinen ersten Monat in einer neuen Stadt, Schule oder Arbeit (60–80 Wörter). Benutze mindestens vier verschiedene Nebensätze, zwei davon mit ikke oder aldri.",
+   "useWords": [
+    "fordi … ikke",
+    "som",
+    "at … aldri",
+    "selv om",
+    "da"
+   ],
+   "sample": "Da jeg begynte i ny jobb, kjente jeg ingen. Den første uka var vanskelig fordi jeg ikke forsto alle ordene. Kollegaen som satt ved siden av meg, hjalp meg mye. Selv om jeg ikke snakket perfekt norsk, var alle tålmodige. Nå sier sjefen at jeg aldri har gjort en stor feil. Jeg er glad for at jeg ikke ga opp.",
+   "criteria": [
+    "Adverb vor dem Verb im Nebensatz.",
+    "Inversion nach vorangestelltem Nebensatz.",
+    "som-Sätze korrekt."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M09-L03-E20",
+   "type": "speak_record",
+   "text": "Jeg har ikke sendt søknaden fordi jeg ikke har bestemt meg ennå.",
+   "translation": "Ich habe die Bewerbung nicht abgeschickt, weil ich mich noch nicht entschieden habe."
+  }
+ ]
+}

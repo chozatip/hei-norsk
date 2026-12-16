@@ -1,0 +1,480 @@
+{
+ "id": "A2-M08-L02",
+ "level": "A2",
+ "module": 8,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hvis oder når? Bedingung und Zeit",
+ "objectives": [
+  "Bedingungen mit hvis ausdrücken",
+  "Zeitliche Nebensätze mit når bilden",
+  "Das deutsche «wenn» richtig übersetzen"
+ ],
+ "prerequisites": [
+  "A2-M08-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-hvis-naar",
+   "title": "Das deutsche «wenn»: hvis oder når",
+   "explanation": [
+    "hvis = wenn, falls (Bedingung – vielleicht passiert es, vielleicht nicht): Hvis det regner, blir vi hjemme.",
+    "når = wenn (Zeit – es passiert sicher, oder immer wieder): Når jeg kommer hjem, lager jeg mat. Når det regner, tar jeg bussen (jedes Mal).",
+    "når ist auch das Fragewort «wann»: Når kommer du? – Indirekt: Jeg vet ikke når han kommer.",
+    "Steht der Nebensatz vorn, folgt Inversion: Hvis du vil, kan vi gå. Når jeg er ferdig, ringer jeg deg.",
+    "Test: Kann man «falls» sagen? → hvis. Kann man «sobald/immer wenn» sagen? → når."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Wenn (falls) du Zeit hast, …",
+      "Hvis du har tid, …"
+     ],
+     [
+      "Wenn (sobald) ich fertig bin, …",
+      "Når jeg er ferdig, …"
+     ],
+     [
+      "Wenn (immer wenn) es schneit, …",
+      "Når det snør, …"
+     ],
+     [
+      "Wann kommst du?",
+      "Når kommer du?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis du er sulten, kan du ta en brødskive.",
+     "de": "Wenn du Hunger hast, kannst du dir ein Brot nehmen."
+    },
+    {
+     "no": "Når jeg blir pensjonist, skal jeg reise mye.",
+     "de": "Wenn ich in Rente gehe, werde ich viel reisen."
+    },
+    {
+     "no": "Ring meg når du er framme.",
+     "de": "Ruf mich an, wenn du angekommen bist."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Når du har lyst, kan du bli med (falls).",
+     "right": "Hvis du har lyst, kan du bli med.",
+     "why": "Bedingung → hvis."
+    },
+    {
+     "wrong": "Hvis jeg kommer hjem, lager jeg mat (sicher, jeden Tag).",
+     "right": "Når jeg kommer hjem, lager jeg mat.",
+     "why": "Zeit → når."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "når",
+   "translation": "wenn (Zeit); wann",
+   "partOfSpeech": "conjunction",
+   "example": "Når jeg er ferdig, ringer jeg deg.",
+   "exampleTranslation": "Wenn ich fertig bin, rufe ich dich an."
+  },
+  {
+   "word": "hvis",
+   "translation": "wenn, falls",
+   "partOfSpeech": "conjunction",
+   "example": "Hvis du vil, kan du sove her.",
+   "exampleTranslation": "Wenn du willst, kannst du hier schlafen."
+  },
+  {
+   "word": "framme",
+   "translation": "angekommen, am Ziel",
+   "partOfSpeech": "adverb",
+   "example": "Send en melding når du er framme.",
+   "exampleTranslation": "Schick eine Nachricht, wenn du angekommen bist."
+  },
+  {
+   "word": "ferdig",
+   "translation": "fertig",
+   "partOfSpeech": "adjective",
+   "example": "Er du ferdig snart?",
+   "exampleTranslation": "Bist du bald fertig?"
+  },
+  {
+   "word": "snø",
+   "translation": "schneien",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "snør",
+    "preteritum": "snødde",
+    "perfektum": "har snødd"
+   },
+   "example": "Når det snør, går vi på ski.",
+   "exampleTranslation": "Wenn es schneit, fahren wir Ski."
+  },
+  {
+   "word": "bli med",
+   "translation": "mitkommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir med",
+    "preteritum": "ble med",
+    "perfektum": "har blitt med"
+   },
+   "example": "Vil du bli med på kino?",
+   "exampleTranslation": "Willst du mit ins Kino kommen?"
+  },
+  {
+   "word": "gå i stykker",
+   "translation": "kaputtgehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går i stykker",
+    "preteritum": "gikk i stykker",
+    "perfektum": "har gått i stykker"
+   },
+   "example": "Hvis vaskemaskinen går i stykker, ring vaktmesteren.",
+   "exampleTranslation": "Wenn die Waschmaschine kaputtgeht, ruf den Hausmeister an."
+  },
+  {
+   "word": "pensjonist",
+   "gender": "m",
+   "translation": "Rentner, Rentnerin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "pensjonisten",
+    "indefPl": "pensjonister",
+    "defPl": "pensjonistene"
+   },
+   "example": "Bestefar er pensjonist.",
+   "exampleTranslation": "Opa ist Rentner."
+  },
+  {
+   "word": "vaktmester",
+   "gender": "m",
+   "translation": "Hausmeister",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vaktmesteren",
+    "indefPl": "vaktmestere",
+    "defPl": "vaktmesterne"
+   },
+   "example": "Vaktmesteren kommer i morgen.",
+   "exampleTranslation": "Der Hausmeister kommt morgen."
+  },
+  {
+   "word": "vaskemaskin",
+   "gender": "m",
+   "translation": "Waschmaschine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vaskemaskinen",
+    "indefPl": "vaskemaskiner",
+    "defPl": "vaskemaskinene"
+   },
+   "example": "Vaskemaskinen er i kjelleren.",
+   "exampleTranslation": "Die Waschmaschine ist im Keller."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis det blir fint vær, griller vi.",
+   "de": "Wenn das Wetter schön wird, grillen wir."
+  },
+  {
+   "no": "Når det snør, går barna på ski.",
+   "de": "Wenn es schneit, fahren die Kinder Ski."
+  },
+  {
+   "no": "Hvis du trenger hjelp, kan du ringe meg.",
+   "de": "Wenn du Hilfe brauchst, kannst du mich anrufen."
+  },
+  {
+   "no": "Når jeg er ferdig med kurset, skal jeg søke jobb.",
+   "de": "Wenn ich mit dem Kurs fertig bin, werde ich mich bewerben."
+  },
+  {
+   "no": "Send en melding når du er framme.",
+   "de": "Schick eine Nachricht, wenn du angekommen bist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ny i leiligheten",
+   "situation": "Der Vermieter erklärt der neuen Mieterin einiges.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Utleier",
+    "B": "Leietaker"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvis du har spørsmål, kan du ringe meg.",
+     "translation": "Wenn du Fragen hast, kannst du mich anrufen."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk. Hva gjør jeg hvis vaskemaskinen går i stykker?",
+     "translation": "Danke. Was mache ich, wenn die Waschmaschine kaputtgeht?"
+    },
+    {
+     "speaker": "A",
+     "text": "Da ringer du vaktmesteren. Nummeret henger i gangen.",
+     "translation": "Dann rufst du den Hausmeister an. Die Nummer hängt im Flur."
+    },
+    {
+     "speaker": "B",
+     "text": "Og søppelet?",
+     "translation": "Und der Müll?"
+    },
+    {
+     "speaker": "A",
+     "text": "Når søppeldunken er full, setter du den ut på tirsdag kveld.",
+     "translation": "Wenn die Mülltonne voll ist, stellst du sie am Dienstagabend raus."
+    },
+    {
+     "speaker": "B",
+     "text": "Greit. Når kan jeg få den andre nøkkelen?",
+     "translation": "In Ordnung. Wann kann ich den zweiten Schlüssel bekommen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Når låsesmeden har laget den, sannsynligvis på fredag.",
+     "translation": "Wenn der Schlüsseldienst ihn gemacht hat, wahrscheinlich am Freitag."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M08-L02-E01",
+   "type": "choose_word",
+   "sentence": "___ du har tid, kan du hjelpe meg?",
+   "sentenceTranslation": "Wenn (falls) du Zeit hast, kannst du mir helfen?",
+   "options": [
+    "Hvis",
+    "Når"
+   ],
+   "answer": "Hvis",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ jeg kommer hjem, lager jeg middag.",
+   "sentenceTranslation": "Wenn ich nach Hause komme, koche ich Abendessen.",
+   "options": [
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Når",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E03",
+   "type": "choose_word",
+   "sentence": "___ det snør, går vi på ski.",
+   "sentenceTranslation": "Immer wenn es schneit, fahren wir Ski.",
+   "options": [
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Når",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vi går på tur ___ det ikke regner.",
+   "sentenceTranslation": "Wir gehen wandern, falls es nicht regnet.",
+   "options": [
+    "hvis",
+    "når"
+   ],
+   "answer": "hvis",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ kommer toget?",
+   "sentenceTranslation": "Wann kommt der Zug?",
+   "options": [
+    "Når",
+    "Hvis",
+    "Om"
+   ],
+   "answer": "Når",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E06",
+   "type": "choose_word",
+   "sentence": "Ring meg ___ du er framme.",
+   "sentenceTranslation": "Ruf mich an, wenn du angekommen bist.",
+   "options": [
+    "når",
+    "hvis"
+   ],
+   "answer": "når",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E07",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Wenn du willst, können wir gehen.",
+   "questionLang": "de",
+   "options": [
+    "Hvis du vil, kan vi gå.",
+    "Hvis du vil, vi kan gå.",
+    "Hvis vil du, kan vi gå."
+   ],
+   "answer": "Hvis du vil, kan vi gå.",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E08",
+   "type": "fix_error",
+   "question": "Når jeg er ferdig, jeg ringer deg.",
+   "accepted": [
+    "Når jeg er ferdig, ringer jeg deg."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach dem Nebensatz.",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E09",
+   "type": "fix_error",
+   "question": "Når du trenger hjelp, kan du kanskje ringe (falls).",
+   "accepted": [
+    "Hvis du trenger hjelp, kan du ringe."
+   ],
+   "errorKind": "word",
+   "explanation": "Bedingung → hvis.",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E10",
+   "type": "translate_to_no",
+   "question": "Wenn du Hilfe brauchst, kannst du mich anrufen.",
+   "accepted": [
+    "Hvis du trenger hjelp, kan du ringe meg."
+   ],
+   "rule": "A2-hvis-naar",
+   "hints": [
+    {
+     "match": "når du",
+     "kind": "word",
+     "explanation": "Bedingung (falls) → hvis."
+    }
+   ]
+  },
+  {
+   "id": "A2-M08-L02-E11",
+   "type": "translate_to_no",
+   "question": "Wenn ich in Rente gehe, werde ich viel reisen.",
+   "accepted": [
+    "Når jeg blir pensjonist, skal jeg reise mye.",
+    "Når jeg blir pensjonist, kommer jeg til å reise mye."
+   ],
+   "rule": "A2-hvis-naar",
+   "hints": [
+    {
+     "match": "hvis jeg",
+     "kind": "word",
+     "explanation": "Das passiert sicher → når."
+    }
+   ]
+  },
+  {
+   "id": "A2-M08-L02-E12",
+   "type": "translate_to_no",
+   "question": "Wenn es schneit, fahren die Kinder Ski.",
+   "accepted": [
+    "Når det snør, går barna på ski."
+   ],
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E13",
+   "type": "translate_to_de",
+   "question": "Send en melding når du er framme.",
+   "accepted": [
+    "Schick eine Nachricht, wenn du angekommen bist.",
+    "Schick eine Nachricht, wenn du da bist."
+   ],
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Was soll die Mieterin tun, wenn die Waschmaschine kaputtgeht?",
+   "audio": "Da ringer du vaktmesteren.",
+   "options": [
+    "Den Hausmeister anrufen",
+    "Den Vermieter anrufen",
+    "Eine neue kaufen"
+   ],
+   "answer": "Den Hausmeister anrufen"
+  },
+  {
+   "id": "A2-M08-L02-E15",
+   "type": "listen_choice",
+   "prompt": "Wann stellt man die Mülltonne raus?",
+   "audio": "Når søppeldunken er full, setter du den ut på tirsdag kveld.",
+   "options": [
+    "Am Dienstagabend",
+    "Am Freitag",
+    "Jeden Morgen"
+   ],
+   "answer": "Am Dienstagabend"
+  },
+  {
+   "id": "A2-M08-L02-E16",
+   "type": "dictation",
+   "audio": "Hvis du trenger hjelp, kan du ringe meg.",
+   "explanation": "Wenn du Hilfe brauchst, kannst du mich anrufen."
+  },
+  {
+   "id": "A2-M08-L02-E17",
+   "type": "dictation",
+   "audio": "Når jeg er ferdig med kurset, skal jeg søke jobb.",
+   "explanation": "Wenn ich mit dem Kurs fertig bin, werde ich mich bewerben."
+  },
+  {
+   "id": "A2-M08-L02-E18",
+   "type": "open_question",
+   "task": "Schreibe 3 Sätze mit hvis (was du tust, falls …) und 3 Sätze mit når (was du immer tust, wenn …).",
+   "useWords": [
+    "hvis",
+    "når",
+    "Hvis det regner, …",
+    "Når jeg …"
+   ],
+   "sample": "Hvis det regner i helga, ser vi film. Hvis jeg får ny jobb, flytter vi. Hvis du vil, kan du komme på middag. Når jeg står opp, drikker jeg kaffe. Når det er sol, sykler jeg til jobben. Når barna sover, leser jeg.",
+   "criteria": [
+    "hvis für Bedingung, når für Zeit.",
+    "Inversion nach dem Nebensatz.",
+    "Subjekt + Verb im Nebensatz."
+   ]
+  },
+  {
+   "id": "A2-M08-L02-E19",
+   "type": "speak_record",
+   "text": "Hvis du har spørsmål, kan du ringe meg.",
+   "translation": "Wenn du Fragen hast, kannst du mich anrufen."
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "id": "A2-M08-L03",
+ "level": "A2",
+ "module": 8,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Da eller når? «Als» und «wenn» in der Vergangenheit",
+ "objectives": [
+  "«da» für einmalige Ereignisse in der Vergangenheit benutzen",
+  "«når» für Wiederholungen in der Vergangenheit benutzen",
+  "Alle fünf Subjunktionen in einem Text anwenden"
+ ],
+ "prerequisites": [
+  "A2-M08-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-da-naar",
+   "title": "da = als (einmal), når = wenn (immer wieder)",
+   "explanation": [
+    "da = als: ein einmaliges Ereignis oder ein Zeitraum in der Vergangenheit: Da jeg var barn, bodde vi i Graz. Da jeg kom hjem, var det mørkt.",
+    "når = (immer) wenn: wiederholte Handlungen, auch in der Vergangenheit: Når vi besøkte bestemor, fikk vi alltid vafler.",
+    "Genau wie im Deutschen: als → da, wenn → når.",
+    "«da» kann auch «dann/damals» bedeuten (Adverb): Vi spiste, og da ringte telefonen. Dann steht es im Hauptsatz und zählt als Position 1: Da ringte telefonen."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Als ich klein war, …",
+      "Da jeg var liten, …"
+     ],
+     [
+      "Als wir ankamen, …",
+      "Da vi kom fram, …"
+     ],
+     [
+      "(Immer) wenn wir Oma besuchten, …",
+      "Når vi besøkte bestemor, …"
+     ],
+     [
+      "Wenn ich nach Hause komme (Gegenwart/Zukunft)",
+      "Når jeg kommer hjem"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Da jeg var tjue, flyttet jeg hjemmefra.",
+     "de": "Als ich zwanzig war, bin ich von zu Hause ausgezogen."
+    },
+    {
+     "no": "Når det var snø, akte vi hele dagen.",
+     "de": "Wenn Schnee lag, sind wir den ganzen Tag Schlitten gefahren."
+    },
+    {
+     "no": "Da vi kom til stasjonen, var toget gått.",
+     "de": "Als wir zum Bahnhof kamen, war der Zug weg."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Når jeg var barn, bodde vi i Graz.",
+     "right": "Da jeg var barn, bodde vi i Graz.",
+     "why": "Einmaliger Zeitraum → da."
+    },
+    {
+     "wrong": "Da jeg var barn, vi bodde i Graz.",
+     "right": "Da jeg var barn, bodde vi i Graz.",
+     "why": "Inversion."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "da",
+   "translation": "als (Vergangenheit); dann",
+   "partOfSpeech": "conjunction",
+   "example": "Da jeg var liten, var jeg redd for hunder.",
+   "exampleTranslation": "Als ich klein war, hatte ich Angst vor Hunden."
+  },
+  {
+   "word": "hjemmefra",
+   "translation": "von zu Hause (weg)",
+   "partOfSpeech": "adverb",
+   "example": "Hun flyttet hjemmefra da hun var atten.",
+   "exampleTranslation": "Sie ist mit achtzehn von zu Hause ausgezogen."
+  },
+  {
+   "word": "ake",
+   "translation": "Schlitten fahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "aker",
+    "preteritum": "akte",
+    "perfektum": "har akt"
+   },
+   "example": "Barna aker i bakken.",
+   "exampleTranslation": "Die Kinder fahren am Hang Schlitten."
+  },
+  {
+   "word": "være redd for",
+   "translation": "Angst haben vor",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "er redd for",
+    "preteritum": "var redd for",
+    "perfektum": "har vært redd for"
+   },
+   "example": "Jeg var redd for mørket.",
+   "exampleTranslation": "Ich hatte Angst vor der Dunkelheit."
+  },
+  {
+   "word": "komme fram",
+   "translation": "ankommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer fram",
+    "preteritum": "kom fram",
+    "perfektum": "har kommet fram"
+   },
+   "example": "Da vi kom fram, var det mørkt.",
+   "exampleTranslation": "Als wir ankamen, war es dunkel."
+  },
+  {
+   "word": "barndom",
+   "gender": "m",
+   "translation": "Kindheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barndommen",
+    "indefPl": "barndommer",
+    "defPl": "barndommene"
+   },
+   "example": "Jeg hadde en fin barndom.",
+   "exampleTranslation": "Ich hatte eine schöne Kindheit."
+  },
+  {
+   "word": "bestemor",
+   "gender": "f",
+   "translation": "Großmutter",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bestemora",
+    "indefPl": "bestemødre",
+    "defPl": "bestemødrene"
+   },
+   "example": "Bestemor bakte alltid vafler.",
+   "exampleTranslation": "Oma hat immer Waffeln gebacken."
+  },
+  {
+   "word": "landsby",
+   "gender": "m",
+   "translation": "Dorf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "landsbyen",
+    "indefPl": "landsbyer",
+    "defPl": "landsbyene"
+   },
+   "example": "Vi bodde i en liten landsby.",
+   "exampleTranslation": "Wir wohnten in einem kleinen Dorf."
+  },
+  {
+   "word": "sommerferie",
+   "gender": "m",
+   "translation": "Sommerferien",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sommerferien",
+    "indefPl": "sommerferier",
+    "defPl": "sommerferiene"
+   },
+   "example": "I sommerferien var vi alltid ved sjøen.",
+   "exampleTranslation": "In den Sommerferien waren wir immer am Meer."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Da jeg var liten, bodde vi i en landsby i Bayern.",
+   "de": "Als ich klein war, wohnten wir in einem Dorf in Bayern."
+  },
+  {
+   "no": "Når vi besøkte bestemor, fikk vi alltid vafler.",
+   "de": "Wenn wir Oma besuchten, bekamen wir immer Waffeln."
+  },
+  {
+   "no": "Da jeg begynte på skolen, kunne jeg allerede lese.",
+   "de": "Als ich in die Schule kam, konnte ich schon lesen."
+  },
+  {
+   "no": "Når det var sommerferie, reiste vi til Italia.",
+   "de": "Wenn Sommerferien waren, fuhren wir nach Italien."
+  },
+  {
+   "no": "Vi spiste middag, og da ringte det på døra.",
+   "de": "Wir aßen zu Abend, und da klingelte es an der Tür."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M08-L03-E01",
+   "type": "reading",
+   "title": "Barndommen min",
+   "text": [
+    {
+     "no": "Da jeg var liten, bodde familien min i en liten landsby i Østerrike.",
+     "de": "Als ich klein war, wohnte meine Familie in einem kleinen Dorf in Österreich."
+    },
+    {
+     "no": "Når det var vinter, akte vi i bakken bak huset hver dag.",
+     "de": "Wenn Winter war, fuhren wir jeden Tag am Hang hinter dem Haus Schlitten."
+    },
+    {
+     "no": "Hvis det var veldig kaldt, laget mamma varm sjokolade.",
+     "de": "Wenn es sehr kalt war, machte Mama heiße Schokolade."
+    },
+    {
+     "no": "Da jeg var ti, flyttet vi til Wien fordi pappa fikk ny jobb.",
+     "de": "Als ich zehn war, zogen wir nach Wien, weil Papa eine neue Stelle bekam."
+    },
+    {
+     "no": "Jeg tror at jeg savnet landsbyen i mange år.",
+     "de": "Ich glaube, dass ich das Dorf viele Jahre vermisst habe."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was machte die Familie, wenn Winter war?",
+     "options": [
+      "Schlitten fahren",
+      "Ski fahren",
+      "Verreisen"
+     ],
+     "answer": "Schlitten fahren"
+    },
+    {
+     "q": "Wann zog die Familie nach Wien?",
+     "options": [
+      "Als die Person zehn war",
+      "Im Winter",
+      "Als die Person zwanzig war"
+     ],
+     "answer": "Als die Person zehn war"
+    },
+    {
+     "q": "Warum steht «Når det var vinter» und nicht «Da»?",
+     "options": [
+      "Weil es sich wiederholte",
+      "Weil es einmal passierte",
+      "Weil es Zukunft ist"
+     ],
+     "answer": "Weil es sich wiederholte"
+    }
+   ]
+  },
+  {
+   "id": "A2-M08-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ jeg var barn, bodde vi på landet.",
+   "sentenceTranslation": "Als ich ein Kind war, wohnten wir auf dem Land.",
+   "options": [
+    "Da",
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Da",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E03",
+   "type": "choose_word",
+   "sentence": "___ vi besøkte bestemor, fikk vi alltid kake.",
+   "sentenceTranslation": "Wenn wir Oma besuchten, bekamen wir immer Kuchen.",
+   "options": [
+    "Når",
+    "Da",
+    "Hvis"
+   ],
+   "answer": "Når",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E04",
+   "type": "choose_word",
+   "sentence": "___ vi kom fram, var det mørkt.",
+   "sentenceTranslation": "Als wir ankamen, war es dunkel.",
+   "options": [
+    "Da",
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Da",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E05",
+   "type": "choose_word",
+   "sentence": "___ jeg kommer hjem i dag, skal jeg sove.",
+   "sentenceTranslation": "Wenn ich heute nach Hause komme, werde ich schlafen.",
+   "options": [
+    "Når",
+    "Da",
+    "Hvis"
+   ],
+   "answer": "Når",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ringer deg ___ jeg har tid.",
+   "sentenceTranslation": "Ich rufe dich an, wenn (falls) ich Zeit habe.",
+   "options": [
+    "hvis",
+    "da",
+    "fordi"
+   ],
+   "answer": "hvis",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M08-L03-E07",
+   "type": "choose_word",
+   "sentence": "Jeg bor her ___ jeg jobber i byen.",
+   "sentenceTranslation": "Ich wohne hier, weil ich in der Stadt arbeite.",
+   "options": [
+    "fordi",
+    "at",
+    "da"
+   ],
+   "answer": "fordi",
+   "rule": "A2-fordi"
+  },
+  {
+   "id": "A2-M08-L03-E08",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Als ich zwanzig war, bin ich ausgezogen.",
+   "questionLang": "de",
+   "options": [
+    "Da jeg var tjue, flyttet jeg hjemmefra.",
+    "Når jeg var tjue, flyttet jeg hjemmefra.",
+    "Da jeg var tjue, jeg flyttet hjemmefra."
+   ],
+   "answer": "Da jeg var tjue, flyttet jeg hjemmefra.",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E09",
+   "type": "fix_error",
+   "question": "Når jeg var liten, hadde jeg en katt.",
+   "accepted": [
+    "Da jeg var liten, hadde jeg en katt."
+   ],
+   "errorKind": "word",
+   "explanation": "Einmaliger Zeitraum → da.",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E10",
+   "type": "fix_error",
+   "question": "Da vi kom hjem, vi var sultne.",
+   "accepted": [
+    "Da vi kom hjem, var vi sultne."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach dem Nebensatz.",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E11",
+   "type": "translate_to_no",
+   "question": "Als ich klein war, wohnten wir in einem Dorf.",
+   "accepted": [
+    "Da jeg var liten, bodde vi i en landsby."
+   ],
+   "rule": "A2-da-naar",
+   "hints": [
+    {
+     "match": "når jeg",
+     "kind": "word",
+     "explanation": "Einmaliger Zeitraum → da."
+    },
+    {
+     "match": "vi bodde",
+     "kind": "order",
+     "explanation": "Inversion: bodde vi."
+    }
+   ]
+  },
+  {
+   "id": "A2-M08-L03-E12",
+   "type": "translate_to_no",
+   "question": "Wenn wir Oma besuchten, bekamen wir immer Waffeln.",
+   "accepted": [
+    "Når vi besøkte bestemor, fikk vi alltid vafler."
+   ],
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E13",
+   "type": "translate_to_no",
+   "question": "Als wir zum Bahnhof kamen, war der Zug weg.",
+   "accepted": [
+    "Da vi kom til stasjonen, var toget gått.",
+    "Da vi kom til stasjonen, hadde toget gått."
+   ],
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E14",
+   "type": "translate_to_de",
+   "question": "Da jeg begynte på skolen, kunne jeg allerede lese.",
+   "accepted": [
+    "Als ich in die Schule kam, konnte ich schon lesen.",
+    "Als ich mit der Schule anfing, konnte ich schon lesen."
+   ],
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M08-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wie alt war die Person beim Umzug nach Wien?",
+   "audio": "Da jeg var ti, flyttet vi til Wien fordi pappa fikk ny jobb.",
+   "options": [
+    "Zehn",
+    "Zwanzig",
+    "Zwölf"
+   ],
+   "answer": "Zehn"
+  },
+  {
+   "id": "A2-M08-L03-E16",
+   "type": "dictation",
+   "audio": "Da jeg var liten, bodde vi i en landsby.",
+   "explanation": "Als ich klein war, wohnten wir in einem Dorf."
+  },
+  {
+   "id": "A2-M08-L03-E17",
+   "type": "dictation",
+   "audio": "Når vi besøkte bestemor, fikk vi alltid vafler.",
+   "explanation": "Wenn wir Oma besuchten, bekamen wir immer Waffeln."
+  },
+  {
+   "id": "A2-M08-L03-E18",
+   "type": "write_essay",
+   "task": "Erzähle von deiner Kindheit (60–80 Wörter). Benutze da, når, hvis, fordi und at mindestens je einmal.",
+   "useWords": [
+    "da jeg var liten",
+    "når",
+    "hvis",
+    "fordi",
+    "at"
+   ],
+   "sample": "Da jeg var liten, bodde vi i en by ved sjøen. Når det var sommer, badet vi hver dag. Hvis det regnet, spilte vi kort hos naboen. Jeg elsket skolen fordi jeg hadde en snill lærer. Da jeg var tolv, fikk jeg en hund. Mamma sier at jeg gikk tur med den tre ganger om dagen. Jeg tror at det var en lykkelig tid.",
+   "criteria": [
+    "da für Einmaliges, når für Wiederholung.",
+    "Subjekt + Verb im Nebensatz, Inversion danach.",
+    "Präteritum durchgehend."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M08-L03-E19",
+   "type": "speak_record",
+   "text": "Da jeg var liten, bodde vi i en landsby, og når det var vinter, akte vi hver dag.",
+   "translation": "Als ich klein war, wohnten wir in einem Dorf, und wenn Winter war, fuhren wir jeden Tag Schlitten."
+  }
+ ]
+}

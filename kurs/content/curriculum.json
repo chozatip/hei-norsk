@@ -481,31 +481,96 @@
      "id": "A2-M05",
      "number": 5,
      "title": "Zukunft ausdrücken",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M05-L01",
+       "title": "Skal oder kommer til å?"
+      },
+      {
+       "id": "A2-M05-L02",
+       "title": "Om to uker: Präsens für die Zukunft"
+      },
+      {
+       "id": "A2-M05-L03",
+       "title": "Det blir sol: Wetter und Pläne fürs Wochenende"
+      }
+     ]
     },
     {
      "id": "A2-M06",
      "number": 6,
      "title": "Inversion und erweiterte V2-Regel",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M06-L01",
+       "title": "Inversion: Was steht am Satzanfang?"
+      },
+      {
+       "id": "A2-M06-L02",
+       "title": "Wo stehen ikke, alltid und også?"
+      },
+      {
+       "id": "A2-M06-L03",
+       "title": "Das Satzschema: Ort, Art und Zeit"
+      }
+     ]
     },
     {
      "id": "A2-M07",
      "number": 7,
      "title": "Unterordnende Konjunktionen und Nebensätze",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M07-L01",
+       "title": "Nebensätze der Zeit: mens, før, etter at"
+      },
+      {
+       "id": "A2-M07-L02",
+       "title": "Selv om, siden, så … at"
+      },
+      {
+       "id": "A2-M07-L03",
+       "title": "Indirekte Fragen: Vet du hvor …?"
+      }
+     ]
     },
     {
      "id": "A2-M08",
      "number": 8,
      "title": "Fordi, at, hvis, når, da",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M08-L01",
+       "title": "Fordi und at: Gründe und Meinungen"
+      },
+      {
+       "id": "A2-M08-L02",
+       "title": "Hvis oder når? Bedingung und Zeit"
+      },
+      {
+       "id": "A2-M08-L03",
+       "title": "Da eller når? «Als» und «wenn» in der Vergangenheit"
+      }
+     ]
     },
     {
      "id": "A2-M09",
      "number": 9,
      "title": "Wortstellung im Nebensatz",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M09-L01",
+       "title": "Ikke im Nebensatz: fordi jeg ikke har tid"
+      },
+      {
+       "id": "A2-M09-L02",
+       "title": "Relativsätze mit som"
+      },
+      {
+       "id": "A2-M09-L03",
+       "title": "Lange Sätze bauen: Haupt- und Nebensatz kombiniert"
+      }
+     ]
     },
     {
      "id": "A2-M10",
