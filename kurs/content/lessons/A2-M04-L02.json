@@ -1,0 +1,420 @@
+{
+ "id": "A2-M04-L02",
+ "level": "A2",
+ "module": 4,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Erst Perfekt, dann Präteritum: so erzählt man",
+ "objectives": [
+  "Ein Gespräch über Vergangenes typisch norwegisch beginnen und fortsetzen",
+  "Fragen mit Hva gjorde du …? und Hva har du gjort …? unterscheiden",
+  "Die Zeit wechseln, sobald ein Zeitpunkt klar ist"
+ ],
+ "prerequisites": [
+  "A2-M04-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-fortelling",
+   "title": "Vom Perfekt ins Präteritum wechseln",
+   "explanation": [
+    "Ein Gespräch beginnt oft im Perfekt (Erfahrung oder Neuigkeit, ohne Zeitpunkt): Har du hørt? Ola har fått ny jobb!",
+    "Sobald man Details erzählt, ist der Zeitpunkt klar, und man wechselt ins Präteritum: Han fikk tilbudet på fredag. Han ble så glad.",
+    "Fragen: Hva har du gjort i dag? (der Tag ist noch nicht vorbei) – Hva gjorde du i går? (abgeschlossen).",
+    "Auch «i dag», «i år», «denne uka» können mit Perfekt stehen, solange der Zeitraum noch läuft: Jeg har jobbet mye denne uka."
+   ],
+   "examples": [
+    {
+     "no": "Har du hørt at Siri har flyttet? – Ja, hun flyttet i forrige måned.",
+     "de": "Hast du gehört, dass Siri umgezogen ist? – Ja, sie ist letzten Monat umgezogen."
+    },
+    {
+     "no": "Hva har du gjort i dag? – Jeg har jobbet og handlet.",
+     "de": "Was hast du heute gemacht? – Ich habe gearbeitet und eingekauft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hva har du gjort i går?",
+     "right": "Hva gjorde du i går?",
+     "why": "«i går» → Präteritum."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "høre",
+   "translation": "hören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hører",
+    "preteritum": "hørte",
+    "perfektum": "har hørt"
+   },
+   "example": "Har du hørt nyheten?",
+   "exampleTranslation": "Hast du die Neuigkeit gehört?"
+  },
+  {
+   "word": "skje",
+   "translation": "geschehen, passieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skjer",
+    "preteritum": "skjedde",
+    "perfektum": "har skjedd"
+   },
+   "example": "Hva har skjedd?",
+   "exampleTranslation": "Was ist passiert?"
+  },
+  {
+   "word": "få",
+   "translation": "bekommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "får",
+    "preteritum": "fikk",
+    "perfektum": "har fått"
+   },
+   "example": "Hun har fått ny jobb.",
+   "exampleTranslation": "Sie hat eine neue Stelle bekommen."
+  },
+  {
+   "word": "ringe",
+   "translation": "anrufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ringer",
+    "preteritum": "ringte",
+    "perfektum": "har ringt"
+   },
+   "example": "Hvem ringte i går?",
+   "exampleTranslation": "Wer hat gestern angerufen?"
+  },
+  {
+   "word": "feire",
+   "translation": "feiern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "feirer",
+    "preteritum": "feiret",
+    "perfektum": "har feiret"
+   },
+   "example": "Vi feiret bursdagen hennes.",
+   "exampleTranslation": "Wir haben ihren Geburtstag gefeiert."
+  },
+  {
+   "word": "skade",
+   "translation": "verletzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skader",
+    "preteritum": "skadet",
+    "perfektum": "har skadet"
+   },
+   "example": "Han skadet foten.",
+   "exampleTranslation": "Er hat sich den Fuß verletzt."
+  },
+  {
+   "word": "nyhet",
+   "gender": "m",
+   "translation": "Neuigkeit, Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nyheten",
+    "indefPl": "nyheter",
+    "defPl": "nyhetene"
+   },
+   "example": "Jeg har en god nyhet!",
+   "exampleTranslation": "Ich habe eine gute Neuigkeit!"
+  },
+  {
+   "word": "ulykke",
+   "gender": "f",
+   "translation": "Unfall",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulykka",
+    "indefPl": "ulykker",
+    "defPl": "ulykkene"
+   },
+   "example": "Det skjedde en ulykke.",
+   "exampleTranslation": "Es ist ein Unfall passiert."
+  },
+  {
+   "word": "denne uka",
+   "translation": "diese Woche",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har jobbet mye denne uka.",
+   "exampleTranslation": "Ich habe diese Woche viel gearbeitet."
+  },
+  {
+   "word": "heldigvis",
+   "translation": "zum Glück",
+   "partOfSpeech": "adverb",
+   "example": "Heldigvis gikk det bra.",
+   "exampleTranslation": "Zum Glück ist es gut gegangen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva har skjedd? – Ole har skadet foten.",
+   "de": "Was ist passiert? – Ole hat sich den Fuß verletzt."
+  },
+  {
+   "no": "Han falt på isen i går kveld.",
+   "de": "Er ist gestern Abend auf dem Eis gestürzt."
+  },
+  {
+   "no": "Heldigvis var det ikke brukket.",
+   "de": "Zum Glück war er nicht gebrochen."
+  },
+  {
+   "no": "Har du hørt nyheten? Lise har fått barn!",
+   "de": "Hast du die Neuigkeit gehört? Lise hat ein Kind bekommen!"
+  },
+  {
+   "no": "Hun fikk en jente på tirsdag.",
+   "de": "Sie hat am Dienstag ein Mädchen bekommen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Har du hørt?",
+   "situation": "Zwei Nachbarn treffen sich im Treppenhaus.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Bjørn",
+    "B": "Gunn"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du hørt at Ole har skadet seg?",
+     "translation": "Hast du gehört, dass Ole sich verletzt hat?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei! Hva har skjedd?",
+     "translation": "Nein! Was ist passiert?"
+    },
+    {
+     "speaker": "A",
+     "text": "Han falt på isen i går kveld og skadet foten.",
+     "translation": "Er ist gestern Abend auf dem Eis gestürzt und hat sich den Fuß verletzt."
+    },
+    {
+     "speaker": "B",
+     "text": "Stakkars! Måtte han på legevakten?",
+     "translation": "Der Arme! Musste er in die Notaufnahme?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, kona kjørte ham dit. Heldigvis var det ikke brukket.",
+     "translation": "Ja, seine Frau hat ihn hingefahren. Zum Glück war nichts gebrochen."
+    },
+    {
+     "speaker": "B",
+     "text": "Så bra. Jeg har bakt boller i dag, jeg tar med noen til ham.",
+     "translation": "Wie gut. Ich habe heute Hefebrötchen gebacken, ich bringe ihm welche."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M04-L02-E01",
+   "type": "choose_word",
+   "sentence": "Hva ___ du i går?",
+   "sentenceTranslation": "Was hast du gestern gemacht?",
+   "options": [
+    "gjorde",
+    "har gjort"
+   ],
+   "answer": "gjorde",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hva ___ du ___ i dag?",
+   "sentenceTranslation": "Was hast du heute gemacht?",
+   "options": [
+    "har … gjort",
+    "gjorde … –"
+   ],
+   "answer": "har … gjort",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E03",
+   "type": "choose_word",
+   "sentence": "Har du hørt? Mona ___ ny jobb!",
+   "sentenceTranslation": "Hast du gehört? Mona hat eine neue Stelle bekommen!",
+   "options": [
+    "har fått",
+    "fikk"
+   ],
+   "answer": "har fått",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hun ___ tilbudet på fredag.",
+   "sentenceTranslation": "Sie hat das Angebot am Freitag bekommen.",
+   "options": [
+    "fikk",
+    "har fått"
+   ],
+   "answer": "fikk",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg ___ mye denne uka.",
+   "sentenceTranslation": "Ich habe diese Woche viel gearbeitet.",
+   "options": [
+    "har jobbet",
+    "jobber"
+   ],
+   "answer": "har jobbet",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E06",
+   "type": "gap_fill",
+   "sentence": "Hva har ___? – Det har vært en ulykke.",
+   "sentenceTranslation": "Was ist passiert? – Es hat einen Unfall gegeben.",
+   "accepted": [
+    "skjedd"
+   ],
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E07",
+   "type": "fix_error",
+   "question": "Hva har du gjort i helga?",
+   "accepted": [
+    "Hva gjorde du i helga?"
+   ],
+   "errorKind": "tense",
+   "explanation": "Das Wochenende ist vorbei → Präteritum.",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E08",
+   "type": "fix_error",
+   "question": "Han har falt på isen i går.",
+   "accepted": [
+    "Han falt på isen i går."
+   ],
+   "errorKind": "tense",
+   "explanation": "«i går» → Präteritum.",
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E09",
+   "type": "translate_to_no",
+   "question": "Was ist passiert?",
+   "accepted": [
+    "Hva har skjedd?"
+   ],
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E10",
+   "type": "translate_to_no",
+   "question": "Er ist gestern Abend gestürzt.",
+   "accepted": [
+    "Han falt i går kveld.",
+    "I går kveld falt han."
+   ],
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E11",
+   "type": "translate_to_no",
+   "question": "Hast du die Neuigkeit gehört?",
+   "accepted": [
+    "Har du hørt nyheten?"
+   ],
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E12",
+   "type": "translate_to_de",
+   "question": "Heldigvis var det ikke brukket.",
+   "accepted": [
+    "Zum Glück war es nicht gebrochen.",
+    "Zum Glück war nichts gebrochen."
+   ],
+   "rule": "A2-fortelling"
+  },
+  {
+   "id": "A2-M04-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Wann ist Ole gestürzt?",
+   "audio": "Han falt på isen i går kveld og skadet foten.",
+   "options": [
+    "Gestern Abend",
+    "Heute Morgen",
+    "Letzte Woche"
+   ],
+   "answer": "Gestern Abend"
+  },
+  {
+   "id": "A2-M04-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Was hat Gunn heute gemacht?",
+   "audio": "Jeg har bakt boller i dag.",
+   "options": [
+    "Hefebrötchen gebacken",
+    "Ole besucht",
+    "Eingekauft"
+   ],
+   "answer": "Hefebrötchen gebacken"
+  },
+  {
+   "id": "A2-M04-L02-E15",
+   "type": "dictation",
+   "audio": "Hva har skjedd? – Ole har skadet foten.",
+   "explanation": "Was ist passiert? – Ole hat sich den Fuß verletzt."
+  },
+  {
+   "id": "A2-M04-L02-E16",
+   "type": "dictation",
+   "audio": "Hun fikk en jente på tirsdag.",
+   "explanation": "Sie hat am Dienstag ein Mädchen bekommen."
+  },
+  {
+   "id": "A2-M04-L02-E17",
+   "type": "dialogue_build",
+   "task": "Schreibe einen kurzen Dialog (6 Zeilen): Person A erzählt eine Neuigkeit im Perfekt, Person B fragt nach, Person A erzählt die Details im Präteritum.",
+   "useWords": [
+    "Har du hørt …?",
+    "Hva har skjedd?",
+    "Når skjedde det?",
+    "i går",
+    "på fredag"
+   ],
+   "sample": "A: Har du hørt at Tom og Lena har kjøpt hus?\nB: Nei! Når skjedde det?\nA: De skrev under kontrakten på fredag.\nB: Hvor ligger huset?\nA: På Nesodden. De så det for to uker siden.\nB: Så spennende!",
+   "criteria": [
+    "Neuigkeit im Perfekt.",
+    "Details mit Zeitpunkt im Präteritum.",
+    "Fragen richtig gebildet."
+   ]
+  },
+  {
+   "id": "A2-M04-L02-E18",
+   "type": "speak_record",
+   "text": "Har du hørt at Ole har skadet seg? Han falt på isen i går.",
+   "translation": "Hast du gehört, dass Ole sich verletzt hat? Er ist gestern auf dem Eis gestürzt."
+  }
+ ]
+}

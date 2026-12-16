@@ -405,25 +405,77 @@
      "id": "A2-M01",
      "number": 1,
      "title": "Wiederholung und Erweiterung der A1-Grammatik",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M01-L01",
+       "title": "Sätze verbinden: og, men, eller, for, så"
+      },
+      {
+       "id": "A2-M01-L02",
+       "title": "Zusammengesetzte Wörter"
+      },
+      {
+       "id": "A2-M01-L03",
+       "title": "Alle, hver, ingen, begge"
+      }
+     ]
     },
     {
      "id": "A2-M02",
      "number": 2,
      "title": "Preteritum und die Gruppen der regelmäßigen Verben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M02-L01",
+       "title": "Die vier Gruppen der regelmäßigen Verben"
+      },
+      {
+       "id": "A2-M02-L02",
+       "title": "Weitere unregelmäßige Verben"
+      },
+      {
+       "id": "A2-M02-L03",
+       "title": "Kunne, måtte, skulle: Modalverben in der Vergangenheit"
+      }
+     ]
     },
     {
      "id": "A2-M03",
      "number": 3,
      "title": "Presens perfektum",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M03-L01",
+       "title": "Presens perfektum: har spist, har gått"
+      },
+      {
+       "id": "A2-M03-L02",
+       "title": "Har du noen gang …? Über Erfahrungen sprechen"
+      },
+      {
+       "id": "A2-M03-L03",
+       "title": "Wie lange schon? Perfekt mit i og siden"
+      }
+     ]
     },
     {
      "id": "A2-M04",
      "number": 4,
      "title": "Preteritum oder Presens perfektum?",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M04-L01",
+       "title": "Preteritum oder Perfekt? Die Grundregel"
+      },
+      {
+       "id": "A2-M04-L02",
+       "title": "Erst Perfekt, dann Präteritum: so erzählt man"
+      },
+      {
+       "id": "A2-M04-L03",
+       "title": "Präsens, Präteritum, Perfekt im Text"
+      }
+     ]
     },
     {
      "id": "A2-M05",

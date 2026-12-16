@@ -1,0 +1,553 @@
+{
+ "id": "A2-M01-L02",
+ "level": "A2",
+ "module": 1,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Zusammengesetzte Wörter",
+ "objectives": [
+  "Zusammengesetzte Substantive verstehen und bilden",
+  "Das Genus aus dem letzten Wortteil ableiten",
+  "Fugen-s und Fugen-e erkennen"
+ ],
+ "prerequisites": [
+  "A2-M01-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-sammensatt",
+   "title": "Zusammensetzungen: das letzte Wort bestimmt",
+   "explanation": [
+    "Wie im Deutschen bildet man im Norwegischen viele neue Wörter, indem man zwei Substantive zusammenschreibt: kjøkken + bord = kjøkkenbord.",
+    "Das letzte Wort bestimmt Genus und Formen: et bord → et kjøkkenbord, kjøkkenbordet, kjøkkenbord, kjøkkenbordene.",
+    "Man schreibt zusammengesetzte Wörter immer zusammen, nie getrennt: «kjøkken bord» ist ein typischer Fehler (særskriving).",
+    "Manchmal steht ein Fugen-s oder Fugen-e dazwischen: arbeidsdag, barnehage, juletre. Das muss man meistens lernen."
+   ],
+   "formula": "Bestimmungswort + Grundwort → Genus und Endungen vom Grundwort",
+   "table": {
+    "head": [
+     "Teile",
+     "Wort",
+     "Genus"
+    ],
+    "rows": [
+     [
+      "en buss + et kort",
+      "et busskort",
+      "Neutrum (kort)"
+     ],
+     [
+      "et hus + en nøkkel",
+      "en husnøkkel",
+      "Maskulin (nøkkel)"
+     ],
+     [
+      "en bok + ei hylle",
+      "ei bokhylle",
+      "Feminin (hylle)"
+     ],
+     [
+      "en arbeid + en dag",
+      "en arbeidsdag",
+      "Maskulin, Fugen-s"
+     ],
+     [
+      "et barn + en hage",
+      "en barnehage",
+      "Maskulin, Fugen-e"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har mistet husnøkkelen.",
+     "de": "Ich habe den Hausschlüssel verloren."
+    },
+    {
+     "no": "Busskortet ligger i lommeboka.",
+     "de": "Die Buskarte liegt im Portemonnaie."
+    },
+    {
+     "no": "Barnehagen åpner klokka sju.",
+     "de": "Der Kindergarten öffnet um sieben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en busskort",
+     "right": "et busskort",
+     "why": "Das Grundwort «kort» ist Neutrum."
+    },
+    {
+     "wrong": "Vi har et nytt kjøkken bord.",
+     "right": "Vi har et nytt kjøkkenbord.",
+     "why": "Zusammengesetzte Wörter schreibt man zusammen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "busskort",
+   "gender": "n",
+   "translation": "Buskarte, Busfahrkarte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "busskortet",
+    "indefPl": "busskort",
+    "defPl": "busskortene"
+   },
+   "example": "Har du busskortet ditt?",
+   "exampleTranslation": "Hast du deine Buskarte?"
+  },
+  {
+   "word": "husnøkkel",
+   "gender": "m",
+   "translation": "Hausschlüssel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "husnøkkelen",
+    "indefPl": "husnøkler",
+    "defPl": "husnøklene"
+   },
+   "example": "Hvor er husnøkkelen?",
+   "exampleTranslation": "Wo ist der Hausschlüssel?"
+  },
+  {
+   "word": "bokhylle",
+   "gender": "f",
+   "translation": "Bücherregal",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bokhylla",
+    "indefPl": "bokhyller",
+    "defPl": "bokhyllene"
+   },
+   "example": "Bokhylla er full.",
+   "exampleTranslation": "Das Bücherregal ist voll."
+  },
+  {
+   "word": "arbeidsdag",
+   "gender": "m",
+   "translation": "Arbeitstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidsdagen",
+    "indefPl": "arbeidsdager",
+    "defPl": "arbeidsdagene"
+   },
+   "example": "Arbeidsdagen begynner klokka åtte.",
+   "exampleTranslation": "Der Arbeitstag beginnt um acht."
+  },
+  {
+   "word": "barnehage",
+   "gender": "m",
+   "translation": "Kindergarten",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barnehagen",
+    "indefPl": "barnehager",
+    "defPl": "barnehagene"
+   },
+   "example": "Sønnen min går i barnehage.",
+   "exampleTranslation": "Mein Sohn geht in den Kindergarten."
+  },
+  {
+   "word": "kjøleskap",
+   "gender": "n",
+   "translation": "Kühlschrank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøleskapet",
+    "indefPl": "kjøleskap",
+    "defPl": "kjøleskapene"
+   },
+   "example": "Melka står i kjøleskapet.",
+   "exampleTranslation": "Die Milch steht im Kühlschrank."
+  },
+  {
+   "word": "lommebok",
+   "gender": "f",
+   "translation": "Portemonnaie, Geldbörse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lommeboka",
+    "indefPl": "lommebøker",
+    "defPl": "lommebøkene"
+   },
+   "example": "Jeg glemte lommeboka hjemme.",
+   "exampleTranslation": "Ich habe das Portemonnaie zu Hause vergessen."
+  },
+  {
+   "word": "fotballkamp",
+   "gender": "m",
+   "translation": "Fußballspiel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fotballkampen",
+    "indefPl": "fotballkamper",
+    "defPl": "fotballkampene"
+   },
+   "example": "Vi så fotballkampen på TV.",
+   "exampleTranslation": "Wir haben das Fußballspiel im Fernsehen gesehen."
+  },
+  {
+   "word": "sykehus",
+   "gender": "n",
+   "translation": "Krankenhaus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykehuset",
+    "indefPl": "sykehus",
+    "defPl": "sykehusene"
+   },
+   "example": "Hun jobber på sykehuset.",
+   "exampleTranslation": "Sie arbeitet im Krankenhaus."
+  },
+  {
+   "word": "tannlege",
+   "gender": "m",
+   "translation": "Zahnarzt, Zahnärztin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tannlegen",
+    "indefPl": "tannleger",
+    "defPl": "tannlegene"
+   },
+   "example": "Jeg skal til tannlegen i morgen.",
+   "exampleTranslation": "Ich gehe morgen zum Zahnarzt."
+  },
+  {
+   "word": "juletre",
+   "gender": "n",
+   "translation": "Weihnachtsbaum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "juletreet",
+    "indefPl": "juletrær",
+    "defPl": "juletrærne"
+   },
+   "example": "Vi pynter juletreet.",
+   "exampleTranslation": "Wir schmücken den Weihnachtsbaum.",
+   "note": "Plural unregelmäßig wie «tre – trær»."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kjøleskapet er tomt.",
+   "de": "Der Kühlschrank ist leer."
+  },
+  {
+   "no": "Hun er tannlege på et sykehus.",
+   "de": "Sie ist Zahnärztin in einem Krankenhaus."
+  },
+  {
+   "no": "Jeg finner ikke busskortet mitt.",
+   "de": "Ich finde meine Buskarte nicht."
+  },
+  {
+   "no": "Vi kjøpte en ny bokhylle.",
+   "de": "Wir haben ein neues Bücherregal gekauft."
+  },
+  {
+   "no": "Barnehagen ligger ved siden av skolen.",
+   "de": "Der Kindergarten liegt neben der Schule."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er nøklene?",
+   "situation": "Morgens in der Wohnung, alle haben es eilig.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Tor",
+    "B": "Lene"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett husnøkkelen min?",
+     "translation": "Hast du meinen Hausschlüssel gesehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den ligger på kjøkkenbordet, ved siden av lommeboka di.",
+     "translation": "Er liegt auf dem Küchentisch, neben deinem Portemonnaie."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk! Og busskortet?",
+     "translation": "Danke! Und die Buskarte?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er i jakkelomma, tror jeg.",
+     "translation": "Die ist in der Jackentasche, glaube ich."
+    },
+    {
+     "speaker": "A",
+     "text": "Supert. Kan du hente Ella i barnehagen i dag?",
+     "translation": "Super. Kannst du Ella heute vom Kindergarten abholen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, arbeidsdagen min slutter tidlig.",
+     "translation": "Ja, mein Arbeitstag endet früh."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M01-L02-E01",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welches Genus hat «busskort»?",
+   "questionLang": "de",
+   "options": [
+    "et busskort",
+    "en busskort",
+    "ei busskort"
+   ],
+   "answer": "et busskort",
+   "rule": "A2-sammensatt",
+   "explanation": "«kort» ist Neutrum."
+  },
+  {
+   "id": "A2-M01-L02-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welches Genus hat «husnøkkel»?",
+   "questionLang": "de",
+   "options": [
+    "en husnøkkel",
+    "et husnøkkel",
+    "ei husnøkkel"
+   ],
+   "answer": "en husnøkkel",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welches Genus hat «kjøleskap»?",
+   "questionLang": "de",
+   "options": [
+    "et kjøleskap",
+    "en kjøleskap",
+    "ei kjøleskap"
+   ],
+   "answer": "et kjøleskap",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E04",
+   "type": "noun_form",
+   "question": "bokhylle",
+   "questionNote": "bestimmt Singular",
+   "accepted": [
+    "bokhylla",
+    "bokhyllen"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E05",
+   "type": "noun_form",
+   "question": "sykehus",
+   "questionNote": "bestimmt Singular",
+   "accepted": [
+    "sykehuset"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E06",
+   "type": "noun_form",
+   "question": "arbeidsdag",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "arbeidsdager"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E07",
+   "type": "noun_form",
+   "question": "juletre",
+   "questionNote": "bestimmt Singular",
+   "accepted": [
+    "juletreet"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E08",
+   "type": "word_input",
+   "question": "Kühlschrank",
+   "questionNote": "ein Wort",
+   "accepted": [
+    "kjøleskap"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E09",
+   "type": "word_input",
+   "question": "Kindergarten",
+   "questionNote": "ein Wort",
+   "accepted": [
+    "barnehage"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E10",
+   "type": "word_input",
+   "question": "Zahnarzt",
+   "accepted": [
+    "tannlege"
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E11",
+   "type": "fix_error",
+   "question": "Melka står i kjøle skapet.",
+   "accepted": [
+    "Melka står i kjøleskapet."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Zusammengesetzte Wörter schreibt man zusammen.",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg har en ny busskort.",
+   "accepted": [
+    "Jeg har et nytt busskort."
+   ],
+   "errorKind": "gender",
+   "explanation": "«kort» ist Neutrum → et nytt busskort.",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E13",
+   "type": "choose_word",
+   "sentence": "Vi har ___ nytt kjøleskap.",
+   "sentenceTranslation": "Wir haben einen neuen Kühlschrank.",
+   "options": [
+    "et",
+    "en",
+    "ei"
+   ],
+   "answer": "et",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E14",
+   "type": "choose_word",
+   "sentence": "Hvor er ___?",
+   "sentenceTranslation": "Wo ist das Bücherregal?",
+   "options": [
+    "bokhylla",
+    "bokhyllet",
+    "bokhyllen"
+   ],
+   "answer": "bokhylla",
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E15",
+   "type": "translate_to_no",
+   "question": "Die Buskarte liegt im Portemonnaie.",
+   "accepted": [
+    "Busskortet ligger i lommeboka.",
+    "Busskortet ligger i lommeboken."
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E16",
+   "type": "translate_to_no",
+   "question": "Ich gehe morgen zum Zahnarzt.",
+   "accepted": [
+    "Jeg skal til tannlegen i morgen.",
+    "I morgen skal jeg til tannlegen.",
+    "Jeg går til tannlegen i morgen."
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E17",
+   "type": "translate_to_de",
+   "question": "Barnehagen åpner klokka sju.",
+   "accepted": [
+    "Der Kindergarten öffnet um sieben.",
+    "Der Kindergarten öffnet um sieben Uhr."
+   ],
+   "rule": "A2-sammensatt"
+  },
+  {
+   "id": "A2-M01-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wo liegt der Hausschlüssel?",
+   "audio": "Den ligger på kjøkkenbordet, ved siden av lommeboka di.",
+   "options": [
+    "Auf dem Küchentisch",
+    "In der Jackentasche",
+    "Im Kindergarten"
+   ],
+   "answer": "Auf dem Küchentisch"
+  },
+  {
+   "id": "A2-M01-L02-E19",
+   "type": "listen_input",
+   "prompt": "Welches Wort hörst du?",
+   "audio": "arbeidsdag",
+   "accepted": [
+    "arbeidsdag"
+   ]
+  },
+  {
+   "id": "A2-M01-L02-E20",
+   "type": "dictation",
+   "audio": "Kjøleskapet er tomt.",
+   "explanation": "Der Kühlschrank ist leer."
+  },
+  {
+   "id": "A2-M01-L02-E21",
+   "type": "dictation",
+   "audio": "Hun jobber på sykehuset.",
+   "explanation": "Sie arbeitet im Krankenhaus."
+  },
+  {
+   "id": "A2-M01-L02-E22",
+   "type": "open_question",
+   "task": "Bilde aus den Wörtern zusammengesetzte Substantive und schreibe mit jedem einen Satz: sove + rom, sykkel + tur, kaffe + kopp, vinter + jakke.",
+   "useWords": [
+    "soverom",
+    "sykkeltur",
+    "kaffekopp",
+    "vinterjakke"
+   ],
+   "sample": "Soverommet mitt er lite. I helga tok vi en lang sykkeltur. Kaffekoppen står på bordet. Jeg trenger en ny vinterjakke.",
+   "criteria": [
+    "Zusammen geschrieben.",
+    "Genus vom letzten Wort: et rom, en tur, en kopp, ei/en jakke."
+   ]
+  },
+  {
+   "id": "A2-M01-L02-E23",
+   "type": "speak_record",
+   "text": "Har du sett husnøkkelen min?",
+   "translation": "Hast du meinen Hausschlüssel gesehen?"
+  }
+ ]
+}

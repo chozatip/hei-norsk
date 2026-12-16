@@ -13,12 +13,24 @@ export function questionIsNo(ex) {
 const NO_INPUT = new Set(['translate_to_no', 'sentence_input', 'fix_error', 'make_question', 'make_negation', 'change_tense']);
 
 // Text, der nach richtiger Antwort vorgelesen wird
+// Setzt die Antwort in die Lücke(n) ein. Mehrere Lücken: Antwort «har … fått». «–» = kein Wort an dieser Stelle.
+export function fillBlanks(sentence, answer) {
+  const parts = sentence.split('___');
+  if (parts.length < 2) return sentence;
+  const fills = parts.length > 2 ? String(answer).split(' … ') : [String(answer)];
+  let out = parts[0];
+  for (let i = 1; i < parts.length; i++) {
+    const f = fills[i - 1] ?? '';
+    out = f === '–' || f === '' ? out.replace(/\s+$/, '') + parts[i] : out + f + parts[i];
+  }
+  return out.replace(/\s+([,.!?])/g, '$1');
+}
+
 export function sayOnCorrect(ex) {
   if (ex.say) return ex.say;
   if (ex.sentence && (ex.answer || ex.accepted)) {
-    const a = ex.answer || ex.accepted[0];
-    // «–» bedeutet: kein Wort an dieser Stelle; Hinweise in Klammern werden nicht vorgelesen.
-    return ex.sentence.replace(a === '–' ? /\s*___/ : '___', a === '–' ? '' : a).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+    // Hinweise in Klammern werden nicht vorgelesen.
+    return fillBlanks(ex.sentence, ex.answer || ex.accepted[0]).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
   }
   if (ex.type === 'build_sentence') return ex.tokens.join(' ');
   if (NO_INPUT.has(ex.type) && ex.accepted) return ex.accepted[0];

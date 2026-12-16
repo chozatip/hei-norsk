@@ -1,0 +1,460 @@
+{
+ "id": "A2-M04-L03",
+ "level": "A2",
+ "module": 4,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Präsens, Präteritum, Perfekt im Text",
+ "objectives": [
+  "Alle drei Zeiten in einem Text richtig mischen",
+  "Eine E-Mail über den Urlaub schreiben",
+  "Zeitformen beim Lesen erkennen"
+ ],
+ "prerequisites": [
+  "A2-M04-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-tre-tider",
+   "title": "Drei Zeiten im Überblick",
+   "explanation": [
+    "Präsens: jetzt, immer, gewohnheitsmäßig, oft auch Zukunft: Jeg jobber på et sykehus. Vi reiser i morgen.",
+    "Präteritum: abgeschlossen, mit Zeitpunkt: I fjor jobbet jeg i en butikk.",
+    "Perfekt: Erfahrung, Ergebnis, Dauer bis jetzt: Jeg har jobbet her i to år. Jeg har aldri jobbet natt.",
+    "In einem Text wechseln die Zeiten oft: Hei! Nå er vi hjemme igjen (Präsens). Ferien var fantastisk (Präteritum). Jeg har aldri sett så mye snø (Perfekt)."
+   ],
+   "table": {
+    "head": [
+     "Zeit",
+     "Form von «reise»",
+     "Gebrauch"
+    ],
+    "rows": [
+     [
+      "Präsens",
+      "reiser",
+      "jetzt, Gewohnheit, Zukunft"
+     ],
+     [
+      "Präteritum",
+      "reiste",
+      "abgeschlossen + Zeitpunkt"
+     ],
+     [
+      "Perfekt",
+      "har reist",
+      "Erfahrung, Ergebnis, Dauer bis jetzt"
+     ],
+     [
+      "Plusquamperfekt",
+      "hadde reist",
+      "vor einem anderen Ereignis"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Nå er vi hjemme igjen etter ferien.",
+     "de": "Jetzt sind wir nach dem Urlaub wieder zu Hause."
+    },
+    {
+     "no": "Vi var i Lofoten i to uker.",
+     "de": "Wir waren zwei Wochen auf den Lofoten."
+    },
+    {
+     "no": "Jeg har aldri sett så vakker natur.",
+     "de": "Ich habe nie so schöne Natur gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi har vært i Lofoten i juli.",
+     "right": "Vi var i Lofoten i juli.",
+     "why": "«i juli» (letzter) → Präteritum."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hytte",
+   "gender": "f",
+   "translation": "Hütte, Ferienhaus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hytta",
+    "indefPl": "hytter",
+    "defPl": "hyttene"
+   },
+   "example": "Vi leide en hytte ved sjøen.",
+   "exampleTranslation": "Wir haben eine Hütte am Meer gemietet."
+  },
+  {
+   "word": "fjelltur",
+   "gender": "m",
+   "translation": "Bergwanderung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjellturen",
+    "indefPl": "fjellturer",
+    "defPl": "fjellturene"
+   },
+   "example": "Vi gikk mange fjellturer.",
+   "exampleTranslation": "Wir haben viele Bergwanderungen gemacht."
+  },
+  {
+   "word": "utsikt",
+   "gender": "m",
+   "translation": "Aussicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utsikten",
+    "indefPl": "utsikter",
+    "defPl": "utsiktene"
+   },
+   "example": "Utsikten var fantastisk.",
+   "exampleTranslation": "Die Aussicht war fantastisch."
+  },
+  {
+   "word": "vær",
+   "gender": "n",
+   "translation": "Wetter",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Været var fint hele uka.",
+   "exampleTranslation": "Das Wetter war die ganze Woche schön."
+  },
+  {
+   "word": "fiske",
+   "translation": "angeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fisker",
+    "preteritum": "fisket",
+    "perfektum": "har fisket"
+   },
+   "example": "Vi fisket torsk.",
+   "exampleTranslation": "Wir haben Kabeljau geangelt."
+  },
+  {
+   "word": "slappe av",
+   "translation": "sich entspannen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slapper av",
+    "preteritum": "slappet av",
+    "perfektum": "har slappet av"
+   },
+   "example": "Vi slappet av på hytta.",
+   "exampleTranslation": "Wir haben uns in der Hütte entspannt."
+  },
+  {
+   "word": "savne",
+   "translation": "vermissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "savner",
+    "preteritum": "savnet",
+    "perfektum": "har savnet"
+   },
+   "example": "Jeg savner allerede fjellet.",
+   "exampleTranslation": "Ich vermisse die Berge schon."
+  },
+  {
+   "word": "vakker",
+   "translation": "schön",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vakkert",
+    "plural": "vakre"
+   },
+   "example": "Naturen er vakker.",
+   "exampleTranslation": "Die Natur ist schön."
+  },
+  {
+   "word": "hjemme igjen",
+   "translation": "wieder zu Hause",
+   "partOfSpeech": "adverb",
+   "example": "Nå er vi hjemme igjen.",
+   "exampleTranslation": "Jetzt sind wir wieder zu Hause."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi leide en hytte ved sjøen i to uker.",
+   "de": "Wir haben für zwei Wochen eine Hütte am Meer gemietet."
+  },
+  {
+   "no": "Været var fint nesten hele tiden.",
+   "de": "Das Wetter war fast die ganze Zeit schön."
+  },
+  {
+   "no": "Jeg har aldri fisket så mye før.",
+   "de": "Ich habe vorher nie so viel geangelt."
+  },
+  {
+   "no": "Nå savner jeg allerede utsikten.",
+   "de": "Jetzt vermisse ich schon die Aussicht."
+  },
+  {
+   "no": "Neste år skal vi tilbake.",
+   "de": "Nächstes Jahr fahren wir wieder hin."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M04-L03-E01",
+   "type": "reading",
+   "title": "E-post fra Lofoten",
+   "text": [
+    {
+     "no": "Hei Anne!",
+     "de": "Hallo Anne!"
+    },
+    {
+     "no": "Nå er vi hjemme igjen etter tre uker i Lofoten.",
+     "de": "Jetzt sind wir nach drei Wochen auf den Lofoten wieder zu Hause."
+    },
+    {
+     "no": "Vi leide en gammel rorbu i Reine, og utsikten var helt fantastisk.",
+     "de": "Wir haben eine alte Fischerhütte in Reine gemietet, und die Aussicht war einfach fantastisch."
+    },
+    {
+     "no": "Den første uka regnet det mye, men etterpå var været fint.",
+     "de": "In der ersten Woche hat es viel geregnet, aber danach war das Wetter schön."
+    },
+    {
+     "no": "Vi gikk på Reinebringen og fisket torsk hver kveld.",
+     "de": "Wir sind auf den Reinebringen gestiegen und haben jeden Abend Kabeljau geangelt."
+    },
+    {
+     "no": "Jeg har aldri spist så mye fisk i hele mitt liv!",
+     "de": "Ich habe in meinem ganzen Leben noch nie so viel Fisch gegessen!"
+    },
+    {
+     "no": "Har du noen gang vært der? Du må reise dit!",
+     "de": "Warst du jemals dort? Du musst hinfahren!"
+    },
+    {
+     "no": "Hilsen Tone",
+     "de": "Gruß, Tone"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange war Tone auf den Lofoten?",
+     "options": [
+      "Drei Wochen",
+      "Eine Woche",
+      "Zwei Wochen"
+     ],
+     "answer": "Drei Wochen"
+    },
+    {
+     "q": "Wie war das Wetter in der ersten Woche?",
+     "options": [
+      "Es hat viel geregnet",
+      "Schön",
+      "Sehr kalt"
+     ],
+     "answer": "Es hat viel geregnet"
+    },
+    {
+     "q": "Warum steht «har aldri spist» im Perfekt?",
+     "options": [
+      "Lebenserfahrung bis jetzt",
+      "Bestimmter Zeitpunkt",
+      "Zukunft"
+     ],
+     "answer": "Lebenserfahrung bis jetzt"
+    }
+   ]
+  },
+  {
+   "id": "A2-M04-L03-E02",
+   "type": "choose_word",
+   "sentence": "Nå ___ vi hjemme igjen.",
+   "sentenceTranslation": "Jetzt sind wir wieder zu Hause.",
+   "options": [
+    "er",
+    "var",
+    "har vært"
+   ],
+   "answer": "er",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ en hytte i to uker i juli.",
+   "sentenceTranslation": "Wir haben im Juli zwei Wochen eine Hütte gemietet.",
+   "options": [
+    "leide",
+    "har leid",
+    "leier"
+   ],
+   "answer": "leide",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ aldri ___ så mye fisk.",
+   "sentenceTranslation": "Ich habe nie so viel Fisch gegessen.",
+   "options": [
+    "har … spist",
+    "spiste … –"
+   ],
+   "answer": "har … spist",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E05",
+   "type": "choose_word",
+   "sentence": "Neste sommer ___ vi til Island.",
+   "sentenceTranslation": "Nächsten Sommer fahren wir nach Island.",
+   "options": [
+    "reiser",
+    "reiste",
+    "har reist"
+   ],
+   "answer": "reiser",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E06",
+   "type": "choose_word",
+   "sentence": "Da vi kom til hytta, ___ det allerede ___ mørkt.",
+   "sentenceTranslation": "Als wir zur Hütte kamen, war es schon dunkel geworden.",
+   "options": [
+    "hadde … blitt",
+    "har … blitt"
+   ],
+   "answer": "hadde … blitt",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E07",
+   "type": "change_tense",
+   "question": "Vi slapper av på hytta.",
+   "questionNote": "Präteritum (i fjor)",
+   "accepted": [
+    "Vi slappet av på hytta.",
+    "I fjor slappet vi av på hytta."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E08",
+   "type": "change_tense",
+   "question": "Jeg savner fjellet.",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Jeg har savnet fjellet."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E09",
+   "type": "fix_error",
+   "question": "I sommer har vi fisket hver dag (der Sommer ist vorbei).",
+   "accepted": [
+    "I sommer fisket vi hver dag."
+   ],
+   "errorKind": "tense",
+   "explanation": "Abgeschlossener Zeitraum → Präteritum.",
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E10",
+   "type": "translate_to_no",
+   "question": "Wir waren zwei Wochen auf den Lofoten.",
+   "accepted": [
+    "Vi var i Lofoten i to uker.",
+    "Vi var to uker i Lofoten."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E11",
+   "type": "translate_to_no",
+   "question": "Ich habe nie so schöne Natur gesehen.",
+   "accepted": [
+    "Jeg har aldri sett så vakker natur."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E12",
+   "type": "translate_to_no",
+   "question": "Jetzt vermisse ich schon die Aussicht.",
+   "accepted": [
+    "Nå savner jeg allerede utsikten.",
+    "Jeg savner allerede utsikten nå."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E13",
+   "type": "translate_to_de",
+   "question": "Den første uka regnet det mye.",
+   "accepted": [
+    "In der ersten Woche hat es viel geregnet.",
+    "Die erste Woche hat es viel geregnet."
+   ],
+   "rule": "A2-tre-tider"
+  },
+  {
+   "id": "A2-M04-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Was haben sie jeden Abend gemacht?",
+   "audio": "Vi gikk på Reinebringen og fisket torsk hver kveld.",
+   "options": [
+    "Kabeljau geangelt",
+    "Gewandert",
+    "Gegrillt"
+   ],
+   "answer": "Kabeljau geangelt"
+  },
+  {
+   "id": "A2-M04-L03-E15",
+   "type": "dictation",
+   "audio": "Været var fint nesten hele tiden.",
+   "explanation": "Das Wetter war fast die ganze Zeit schön."
+  },
+  {
+   "id": "A2-M04-L03-E16",
+   "type": "dictation",
+   "audio": "Neste år skal vi tilbake.",
+   "explanation": "Nächstes Jahr fahren wir wieder hin."
+  },
+  {
+   "id": "A2-M04-L03-E17",
+   "type": "write_letter",
+   "task": "Schreibe eine E-Mail an einen Freund über deinen letzten Urlaub (60–80 Wörter). Benutze alle drei Zeiten: wo du jetzt bist (Präsens), was du gemacht hast (Präteritum), eine Erfahrung (Perfekt).",
+   "useWords": [
+    "nå er jeg",
+    "vi reiste",
+    "været var",
+    "jeg har aldri",
+    "neste år"
+   ],
+   "sample": "Hei Jonas!\nNå er jeg hjemme igjen etter ferien. Vi reiste til Bergen og var der i ti dager. Været var overraskende fint, det regnet bare to dager. Vi gikk på Fløyen og spiste fiskesuppe på Bryggen. Jeg har aldri sett så mange turister på et sted! Neste år vil jeg reise til Nord-Norge. Hvordan har du hatt det?\nHilsen Mia",
+   "criteria": [
+    "Alle drei Zeiten richtig.",
+    "Präteritum mit Zeitpunkt, Perfekt ohne.",
+    "Anrede und Gruß."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M04-L03-E18",
+   "type": "speak_record",
+   "text": "Nå er vi hjemme igjen. Vi var i Lofoten i tre uker, og jeg har aldri sett så vakker natur.",
+   "translation": "Jetzt sind wir wieder zu Hause. Wir waren drei Wochen auf den Lofoten, und ich habe nie so schöne Natur gesehen."
+  }
+ ]
+}

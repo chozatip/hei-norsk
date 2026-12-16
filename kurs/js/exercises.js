@@ -3,7 +3,7 @@ import { h, icon, speakBtn, player, letterKeys, shuffle, seeded, sheet } from '.
 import { checkAnswer, KINDS, kindHelp, nearlyRight, normalize, rawTokens } from './check.js';
 import * as audio from './audio.js';
 import { recorder } from './audio.js';
-import { isNo, questionIsNo, sayOnCorrect } from './texts.js';
+import { isNo, questionIsNo, sayOnCorrect, fillBlanks } from './texts.js';
 import { store } from './store.js';
 
 export const TITLES = {
@@ -92,8 +92,9 @@ function questionBlock(ex) {
     parts.push(h('div.qcard' + (no ? '.no' : ''), {}, h('div.q', {}, q), no ? speakBtn(q) : null, ex.questionNote ? h('div.qnote', {}, ex.questionNote) : null));
   }
   if (ex.sentence) {
-    const [a, b] = ex.sentence.split('___');
-    parts.push(h('div.qcard.no', {}, h('div.q', {}, a, h('span.gap', {}, '   '), b ?? ''), ex.sentenceTranslation ? h('div.qnote', {}, ex.sentenceTranslation) : null));
+    const segs = ex.sentence.split('___');
+    const q = segs.flatMap((s, i) => i ? [h('span.gap', {}, '   '), s] : [s]);
+    parts.push(h('div.qcard.no', {}, h('div.q', {}, ...q), ex.sentenceTranslation ? h('div.qnote', {}, ex.sentenceTranslation) : null));
   }
   return parts;
 }
@@ -305,7 +306,7 @@ function feedback(ex, r, ctx) {
     if (ex.accepted && ex.accepted.length > 1 && ex.type !== 'gap_fill') out.append(h('p.sub', {}, 'Auch richtig: ' + ex.accepted.filter(a => a !== r.best).slice(0, 3).join(' · ')));
   } else if (r.user != null && r.best && !r.score) {
     const say = sayOnCorrect(ex) || (ex.type === 'dialogue_continue' ? ex.answer : null);
-    out.append(h('div.fb-row', {}, h('small', {}, 'Richtig'), h('p.fb-correct', {}, ex.sentence ? ex.sentence.replace('___', r.best) : r.best, ' ', say ? speakBtn(say) : null)));
+    out.append(h('div.fb-row', {}, h('small', {}, 'Richtig'), h('p.fb-correct', {}, ex.sentence ? fillBlanks(ex.sentence, r.best) : r.best, ' ', say ? speakBtn(say) : null)));
   }
   const help = r.hint || ex.explanation || (r.unchanged ? 'Im Satz steckt ein Fehler – ändere ihn.' : null);
   if (help) out.append(h('p.fb-expl', {}, help));

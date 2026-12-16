@@ -1,0 +1,484 @@
+{
+ "id": "A2-M04-L01",
+ "level": "A2",
+ "module": 4,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Preteritum oder Perfekt? Die Grundregel",
+ "objectives": [
+  "Den Unterschied zwischen Präteritum und Perfekt verstehen",
+  "Signalwörter für beide Zeiten erkennen",
+  "Anders als im Deutschen die Zeit bewusst wählen"
+ ],
+ "prerequisites": [
+  "A2-M03-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-pret-perf",
+   "title": "Bestimmte Zeit → Präteritum, offene Zeit → Perfekt",
+   "explanation": [
+    "Im Deutschen benutzt man beim Sprechen fast immer das Perfekt. Im Norwegischen ist die Wahl streng geregelt.",
+    "Präteritum: Die Handlung ist abgeschlossen und es gibt einen bestimmten Zeitpunkt in der Vergangenheit (genannt oder klar aus dem Kontext): I går spiste jeg fisk. I 2019 flyttet vi. Da jeg var barn, bodde vi på landet.",
+    "Perfekt: Es gibt keinen bestimmten Zeitpunkt, das Ergebnis ist jetzt wichtig, oder die Handlung dauert bis jetzt: Jeg har spist (= ich bin satt). Har du vært i Roma? Jeg har bodd her i tre år.",
+    "Mit Zeitangaben wie i går, i fjor, forrige uke, for to år siden, da … steht NIE das Perfekt. «Jeg har spist fisk i går» ist falsch."
+   ],
+   "table": {
+    "head": [
+     "Präteritum (Zeitpunkt)",
+     "Perfekt (offen / bis jetzt)"
+    ],
+    "rows": [
+     [
+      "i går, i forgårs",
+      "noen gang, aldri"
+     ],
+     [
+      "i fjor, forrige uke",
+      "allerede, ennå ikke"
+     ],
+     [
+      "for to år siden",
+      "nettopp"
+     ],
+     [
+      "i 2018, på mandag",
+      "i tre år (bis jetzt), siden …"
+     ],
+     [
+      "da jeg var liten",
+      "mange ganger"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har vært i Roma. Jeg var der i 2019.",
+     "de": "Ich war schon in Rom. Ich war 2019 dort."
+    },
+    {
+     "no": "Har du sett filmen? – Ja, jeg så den i går.",
+     "de": "Hast du den Film gesehen? – Ja, ich habe ihn gestern gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har kjøpt bilen i fjor.",
+     "right": "Jeg kjøpte bilen i fjor.",
+     "why": "«i fjor» = bestimmter Zeitpunkt → Präteritum."
+    },
+    {
+     "wrong": "Jeg bodde her i tre år (und wohne noch hier).",
+     "right": "Jeg har bodd her i tre år.",
+     "why": "Dauer bis jetzt → Perfekt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "i forgårs",
+   "translation": "vorgestern",
+   "partOfSpeech": "adverb",
+   "example": "Jeg kom hjem i forgårs.",
+   "exampleTranslation": "Ich bin vorgestern nach Hause gekommen."
+  },
+  {
+   "word": "forrige uke",
+   "translation": "letzte Woche",
+   "partOfSpeech": "adverb",
+   "example": "Forrige uke var jeg syk.",
+   "exampleTranslation": "Letzte Woche war ich krank."
+  },
+  {
+   "word": "for … siden",
+   "translation": "vor … (zeitlich)",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kom til Norge for fem år siden.",
+   "exampleTranslation": "Ich bin vor fünf Jahren nach Norwegen gekommen."
+  },
+  {
+   "word": "i fjor sommer",
+   "translation": "letzten Sommer",
+   "partOfSpeech": "adverb",
+   "example": "I fjor sommer var vi i Hellas.",
+   "exampleTranslation": "Letzten Sommer waren wir in Griechenland."
+  },
+  {
+   "word": "møte",
+   "translation": "treffen, begegnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "møter",
+    "preteritum": "møtte",
+    "perfektum": "har møtt"
+   },
+   "example": "Jeg møtte henne i 2015.",
+   "exampleTranslation": "Ich habe sie 2015 kennengelernt."
+  },
+  {
+   "word": "bygge",
+   "translation": "bauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bygger",
+    "preteritum": "bygde",
+    "perfektum": "har bygd"
+   },
+   "example": "Huset ble bygd i 1950.",
+   "exampleTranslation": "Das Haus wurde 1950 gebaut."
+  },
+  {
+   "word": "vokse opp",
+   "translation": "aufwachsen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vokser opp",
+    "preteritum": "vokste opp",
+    "perfektum": "har vokst opp"
+   },
+   "example": "Jeg vokste opp i Wien.",
+   "exampleTranslation": "Ich bin in Wien aufgewachsen."
+  },
+  {
+   "word": "født",
+   "translation": "geboren",
+   "partOfSpeech": "adjective",
+   "example": "Jeg ble født i 1990.",
+   "exampleTranslation": "Ich bin 1990 geboren.",
+   "note": "Geburt: «Jeg er født i …» oder «Jeg ble født i …»."
+  },
+  {
+   "word": "ferie",
+   "gender": "m",
+   "translation": "Urlaub, Ferien",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ferien",
+    "indefPl": "ferier",
+    "defPl": "feriene"
+   },
+   "example": "Hvor var du i ferien?",
+   "exampleTranslation": "Wo warst du im Urlaub?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vokste opp i Wien, men nå har jeg bodd i Norge i ti år.",
+   "de": "Ich bin in Wien aufgewachsen, aber jetzt wohne ich seit zehn Jahren in Norwegen."
+  },
+  {
+   "no": "Har du spist? – Ja, jeg spiste for en time siden.",
+   "de": "Hast du gegessen? – Ja, ich habe vor einer Stunde gegessen."
+  },
+  {
+   "no": "Vi møttes på et kurs i 2018.",
+   "de": "Wir haben uns 2018 auf einem Kurs kennengelernt."
+  },
+  {
+   "no": "Jeg har aldri vært i Island.",
+   "de": "Ich war noch nie auf Island."
+  },
+  {
+   "no": "Forrige uke regnet det hver dag.",
+   "de": "Letzte Woche hat es jeden Tag geregnet."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Har du vært i Roma?",
+   "situation": "Zwei Freunde planen eine Reise.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lars",
+    "B": "Eva"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du noen gang vært i Roma?",
+     "translation": "Warst du jemals in Rom?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg har vært der to ganger. Sist var jeg der i fjor høst.",
+     "translation": "Ja, ich war zweimal dort. Das letzte Mal war ich letzten Herbst dort."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvordan var det?",
+     "translation": "Wie war es?"
+    },
+    {
+     "speaker": "B",
+     "text": "Fantastisk! Vi spiste god mat og så Colosseum.",
+     "translation": "Fantastisch! Wir haben gut gegessen und das Kolosseum gesehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg har aldri vært i Italia. Jeg har lyst til å reise dit i sommer.",
+     "translation": "Ich war nie in Italien. Ich habe Lust, im Sommer hinzufahren."
+    },
+    {
+     "speaker": "B",
+     "text": "Gjør det! Jeg kan gi deg noen tips.",
+     "translation": "Mach das! Ich kann dir ein paar Tipps geben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M04-L01-E01",
+   "type": "choose_word",
+   "sentence": "I går ___ jeg på kino.",
+   "sentenceTranslation": "Gestern war ich im Kino.",
+   "options": [
+    "var",
+    "har vært"
+   ],
+   "answer": "var",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ du noen gang smakt lutefisk?",
+   "sentenceTranslation": "Hast du jemals Lutefisk probiert?",
+   "options": [
+    "Har",
+    "Smakte"
+   ],
+   "answer": "Har",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ til Norge for fem år siden.",
+   "sentenceTranslation": "Wir sind vor fünf Jahren nach Norwegen gezogen.",
+   "options": [
+    "flyttet",
+    "har flyttet"
+   ],
+   "answer": "flyttet",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ her i tre år nå.",
+   "sentenceTranslation": "Ich wohne jetzt seit drei Jahren hier.",
+   "options": [
+    "har bodd",
+    "bodde"
+   ],
+   "answer": "har bodd",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hun ___ i 1995.",
+   "sentenceTranslation": "Sie ist 1995 geboren.",
+   "options": [
+    "ble født",
+    "har blitt født"
+   ],
+   "answer": "ble født",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ___ nettopp ___ en e-post fra sjefen.",
+   "sentenceTranslation": "Ich habe gerade eine E-Mail vom Chef bekommen.",
+   "options": [
+    "har … fått",
+    "fikk … –"
+   ],
+   "answer": "har … fått",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E07",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe das Auto letztes Jahr gekauft.",
+   "questionLang": "de",
+   "options": [
+    "Jeg kjøpte bilen i fjor.",
+    "Jeg har kjøpt bilen i fjor.",
+    "Jeg kjøper bilen i fjor."
+   ],
+   "answer": "Jeg kjøpte bilen i fjor.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E08",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ich habe meine Schlüssel verloren (und finde sie nicht).",
+   "questionLang": "de",
+   "options": [
+    "Jeg har mistet nøklene mine.",
+    "Jeg mistet nøklene mine i går.",
+    "Jeg mister nøklene mine."
+   ],
+   "answer": "Jeg har mistet nøklene mine.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg har sett ham i går.",
+   "accepted": [
+    "Jeg så ham i går."
+   ],
+   "errorKind": "tense",
+   "explanation": "«i går» → Präteritum.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E10",
+   "type": "fix_error",
+   "question": "Vi har møttes i 2018.",
+   "accepted": [
+    "Vi møttes i 2018."
+   ],
+   "errorKind": "tense",
+   "explanation": "Jahreszahl = Zeitpunkt → Präteritum.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg bor i Norge siden 2019.",
+   "accepted": [
+    "Jeg har bodd i Norge siden 2019."
+   ],
+   "errorKind": "tense",
+   "explanation": "Dauer bis jetzt → Perfekt.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich bin in Wien aufgewachsen.",
+   "accepted": [
+    "Jeg vokste opp i Wien."
+   ],
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E13",
+   "type": "translate_to_no",
+   "question": "Hast du gegessen? – Ja, ich habe vor einer Stunde gegessen.",
+   "accepted": [
+    "Har du spist? – Ja, jeg spiste for en time siden."
+   ],
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E14",
+   "type": "translate_to_no",
+   "question": "Letzte Woche war ich krank.",
+   "accepted": [
+    "Forrige uke var jeg syk.",
+    "Jeg var syk forrige uke."
+   ],
+   "rule": "A2-pret-perf",
+   "hints": [
+    {
+     "match": "har vært",
+     "kind": "tense",
+     "explanation": "«forrige uke» → Präteritum: var."
+    }
+   ]
+  },
+  {
+   "id": "A2-M04-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich war noch nie auf Island.",
+   "accepted": [
+    "Jeg har aldri vært på Island."
+   ],
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E16",
+   "type": "translate_to_de",
+   "question": "Vi møttes på et kurs i 2018.",
+   "accepted": [
+    "Wir haben uns 2018 auf einem Kurs kennengelernt.",
+    "Wir haben uns 2018 in einem Kurs kennengelernt."
+   ],
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E17",
+   "type": "listen_choice",
+   "prompt": "Wann war Eva zuletzt in Rom?",
+   "audio": "Sist var jeg der i fjor høst.",
+   "options": [
+    "Letzten Herbst",
+    "Letzten Sommer",
+    "Noch nie"
+   ],
+   "answer": "Letzten Herbst"
+  },
+  {
+   "id": "A2-M04-L01-E18",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett den nye filmen?",
+     "translation": "Hast du den neuen Film gesehen?"
+    }
+   ],
+   "options": [
+    "Ja, jeg så den på lørdag.",
+    "Ja, jeg har sett den på lørdag.",
+    "Ja, jeg ser den på lørdag i går."
+   ],
+   "answer": "Ja, jeg så den på lørdag.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M04-L01-E19",
+   "type": "dictation",
+   "audio": "Jeg vokste opp i Wien, men nå har jeg bodd i Norge i ti år.",
+   "explanation": "Ich bin in Wien aufgewachsen, aber jetzt wohne ich seit zehn Jahren in Norwegen."
+  },
+  {
+   "id": "A2-M04-L01-E20",
+   "type": "open_question",
+   "task": "Schreibe 3 Paare: zuerst eine Erfahrung im Perfekt, dann ein Detail mit Zeitpunkt im Präteritum. (Jeg har vært i … – Jeg var der i …)",
+   "useWords": [
+    "har vært",
+    "var",
+    "har sett",
+    "så",
+    "har prøvd",
+    "prøvde"
+   ],
+   "sample": "Jeg har vært i Paris. Jeg var der i 2017. Jeg har sett nordlyset. Jeg så det i Tromsø i fjor. Jeg har prøvd å gå på ski. Jeg prøvde det for to år siden.",
+   "criteria": [
+    "Perfekt ohne Zeitpunkt.",
+    "Präteritum mit Zeitpunkt.",
+    "Partizip/Präteritum richtig gebildet."
+   ]
+  },
+  {
+   "id": "A2-M04-L01-E21",
+   "type": "speak_record",
+   "text": "Jeg har vært i Roma. Jeg var der i fjor høst.",
+   "translation": "Ich war schon in Rom. Ich war letzten Herbst dort."
+  }
+ ]
+}

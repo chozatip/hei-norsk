@@ -1,0 +1,584 @@
+{
+ "id": "A2-M02-L03",
+ "level": "A2",
+ "module": 2,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Kunne, måtte, skulle: Modalverben in der Vergangenheit",
+ "objectives": [
+  "Modalverben im Präteritum benutzen",
+  "Über Pläne und Pflichten in der Vergangenheit sprechen",
+  "«ble» als Präteritum von «bli» sicher verwenden"
+ ],
+ "prerequisites": [
+  "A2-M02-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-pret-modal",
+   "title": "Modalverben im Präteritum",
+   "explanation": [
+    "Die Präteritumformen der Modalverben sehen aus wie der Infinitiv: kan → kunne, vil → ville, skal → skulle, må → måtte, bør → burde.",
+    "Danach steht wie im Präsens der Infinitiv ohne «å»: Jeg måtte jobbe. Vi kunne ikke komme.",
+    "«skulle» drückt einen Plan in der Vergangenheit aus: Vi skulle reise i går, men flyet ble kansellert (Wir wollten gestern fahren …).",
+    "«ville» bedeutet «wollte»: Hun ville ikke spise."
+   ],
+   "table": {
+    "head": [
+     "Präsens",
+     "Präteritum",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "kan",
+      "kunne",
+      "Jeg kunne ikke sove."
+     ],
+     [
+      "vil",
+      "ville",
+      "Hun ville bli lege."
+     ],
+     [
+      "skal",
+      "skulle",
+      "Vi skulle møtes klokka tre."
+     ],
+     [
+      "må",
+      "måtte",
+      "Han måtte gå tidlig."
+     ],
+     [
+      "bør",
+      "burde",
+      "Du burde ha ringt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg kunne ikke komme, for jeg var syk.",
+     "de": "Ich konnte nicht kommen, denn ich war krank."
+    },
+    {
+     "no": "Vi måtte vente i en time.",
+     "de": "Wir mussten eine Stunde warten."
+    },
+    {
+     "no": "Hva skulle du si?",
+     "de": "Was wolltest du sagen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg måtte å jobbe.",
+     "right": "Jeg måtte jobbe.",
+     "why": "Nach Modalverb kein «å»."
+    },
+    {
+     "wrong": "Jeg kan ikke komme i går.",
+     "right": "Jeg kunne ikke komme i går.",
+     "why": "«i går» → Präteritum kunne."
+    }
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-ble",
+   "title": "bli – ble – har blitt",
+   "explanation": [
+    "bli bedeutet «werden» oder «bleiben». Das Präteritum ist «ble»: Hun ble lege. Vi ble hjemme.",
+    "Häufig bei Gefühlen und Zuständen: Jeg ble glad. Han ble syk. Det ble kaldt.",
+    "Achtung: «ble» ist nicht «blieb» im Sinne von «übrig bleiben» (det er igjen)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg ble så glad!",
+     "de": "Ich habe mich so gefreut!"
+    },
+    {
+     "no": "Det ble sent i går.",
+     "de": "Es wurde gestern spät."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han blitt syk.",
+     "right": "Han ble syk.",
+     "why": "Präteritum: ble."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kunne",
+   "translation": "können (Präteritum: konnte)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kan",
+    "preteritum": "kunne",
+    "perfektum": "har kunnet"
+   },
+   "example": "Jeg kunne ikke sove.",
+   "exampleTranslation": "Ich konnte nicht schlafen."
+  },
+  {
+   "word": "ville",
+   "translation": "wollen (Präteritum: wollte)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vil",
+    "preteritum": "ville",
+    "perfektum": "har villet"
+   },
+   "example": "Barna ville ikke legge seg.",
+   "exampleTranslation": "Die Kinder wollten nicht ins Bett gehen."
+  },
+  {
+   "word": "skulle",
+   "translation": "sollen, vorhaben (Präteritum: sollte, wollte)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skal",
+    "preteritum": "skulle",
+    "perfektum": "har skullet"
+   },
+   "example": "Vi skulle reise i går.",
+   "exampleTranslation": "Wir wollten gestern fahren."
+  },
+  {
+   "word": "måtte",
+   "translation": "müssen (Präteritum: musste)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "må",
+    "preteritum": "måtte",
+    "perfektum": "har måttet"
+   },
+   "example": "Jeg måtte jobbe overtid.",
+   "exampleTranslation": "Ich musste Überstunden machen."
+  },
+  {
+   "word": "burde",
+   "translation": "sollen (Ratschlag; Präteritum: sollte)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bør",
+    "preteritum": "burde",
+    "perfektum": "har burdet"
+   },
+   "example": "Du burde sove mer.",
+   "exampleTranslation": "Du solltest mehr schlafen."
+  },
+  {
+   "word": "vente",
+   "translation": "warten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "venter",
+    "preteritum": "ventet",
+    "perfektum": "har ventet"
+   },
+   "example": "Vi ventet på bussen.",
+   "exampleTranslation": "Wir haben auf den Bus gewartet."
+  },
+  {
+   "word": "avlyse",
+   "translation": "absagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avlyser",
+    "preteritum": "avlyste",
+    "perfektum": "har avlyst"
+   },
+   "example": "Konserten ble avlyst.",
+   "exampleTranslation": "Das Konzert wurde abgesagt."
+  },
+  {
+   "word": "forsinket",
+   "translation": "verspätet",
+   "partOfSpeech": "adjective",
+   "example": "Toget var forsinket.",
+   "exampleTranslation": "Der Zug hatte Verspätung."
+  },
+  {
+   "word": "overtid",
+   "gender": "m",
+   "translation": "Überstunden",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Han jobbet overtid hele uka.",
+   "exampleTranslation": "Er hat die ganze Woche Überstunden gemacht."
+  },
+  {
+   "word": "plan",
+   "gender": "m",
+   "translation": "Plan",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "planen",
+    "indefPl": "planer",
+    "defPl": "planene"
+   },
+   "example": "Vi hadde andre planer.",
+   "exampleTranslation": "Wir hatten andere Pläne."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi skulle gå på tur, men det regnet.",
+   "de": "Wir wollten wandern gehen, aber es hat geregnet."
+  },
+  {
+   "no": "Jeg måtte ta taxi, for bussen var forsinket.",
+   "de": "Ich musste ein Taxi nehmen, denn der Bus hatte Verspätung."
+  },
+  {
+   "no": "Hun ville bli lege da hun var liten.",
+   "de": "Sie wollte Ärztin werden, als sie klein war."
+  },
+  {
+   "no": "Han ble syk og kunne ikke komme.",
+   "de": "Er wurde krank und konnte nicht kommen."
+  },
+  {
+   "no": "Det ble en fin kveld.",
+   "de": "Es wurde ein schöner Abend."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvorfor kom du ikke?",
+   "situation": "Ein Freund fragt am Montag nach der verpassten Feier.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Erik",
+    "B": "Anna"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi ventet på deg på lørdag! Hvorfor kom du ikke?",
+     "translation": "Wir haben am Samstag auf dich gewartet! Warum bist du nicht gekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Unnskyld! Jeg skulle komme, men jeg måtte jobbe overtid.",
+     "translation": "Entschuldige! Ich wollte kommen, aber ich musste Überstunden machen."
+    },
+    {
+     "speaker": "A",
+     "text": "Kunne du ikke komme etterpå?",
+     "translation": "Konntest du nicht danach kommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg ville, men det ble veldig sent, og jeg var helt sliten.",
+     "translation": "Ich wollte, aber es wurde sehr spät, und ich war völlig erschöpft."
+    },
+    {
+     "speaker": "A",
+     "text": "Du burde ha sendt en melding.",
+     "translation": "Du hättest eine Nachricht schicken sollen."
+    },
+    {
+     "speaker": "B",
+     "text": "Du har rett. Det skal jeg gjøre neste gang.",
+     "translation": "Du hast recht. Das mache ich nächstes Mal."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M02-L03-E01",
+   "type": "verb_conjugation",
+   "question": "kan → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "kunne"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E02",
+   "type": "verb_conjugation",
+   "question": "vil → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "ville"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E03",
+   "type": "verb_conjugation",
+   "question": "skal → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "skulle"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E04",
+   "type": "verb_conjugation",
+   "question": "må → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "måtte"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E05",
+   "type": "verb_conjugation",
+   "question": "bør → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "burde"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E06",
+   "type": "verb_conjugation",
+   "question": "blir → Präteritum",
+   "questionLang": "de",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "ble"
+   ],
+   "rule": "A2-ble"
+  },
+  {
+   "id": "A2-M02-L03-E07",
+   "type": "choose_word",
+   "sentence": "I går ___ jeg jobbe til ni.",
+   "sentenceTranslation": "Gestern musste ich bis neun arbeiten.",
+   "options": [
+    "måtte",
+    "må",
+    "måttet"
+   ],
+   "answer": "måtte",
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E08",
+   "type": "choose_word",
+   "sentence": "Vi ___ reise i går, men flyet ble kansellert.",
+   "sentenceTranslation": "Wir wollten gestern fahren, aber der Flug wurde gestrichen.",
+   "options": [
+    "skulle",
+    "skal",
+    "skullet"
+   ],
+   "answer": "skulle",
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E09",
+   "type": "choose_word",
+   "sentence": "Hun ___ veldig glad for gaven.",
+   "sentenceTranslation": "Sie hat sich sehr über das Geschenk gefreut.",
+   "options": [
+    "ble",
+    "blir",
+    "blitt"
+   ],
+   "answer": "ble",
+   "rule": "A2-ble"
+  },
+  {
+   "id": "A2-M02-L03-E10",
+   "type": "gap_fill",
+   "sentence": "Jeg ___ ikke sove i natt.",
+   "sentenceTranslation": "Ich konnte heute Nacht nicht schlafen.",
+   "accepted": [
+    "kunne"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E11",
+   "type": "gap_fill",
+   "sentence": "Barna ___ ikke spise fisk.",
+   "sentenceTranslation": "Die Kinder wollten keinen Fisch essen.",
+   "accepted": [
+    "ville"
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E12",
+   "type": "change_tense",
+   "question": "Jeg må vente lenge.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Jeg måtte vente lenge."
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E13",
+   "type": "change_tense",
+   "question": "Vi kan ikke komme.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi kunne ikke komme."
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E14",
+   "type": "change_tense",
+   "question": "Han blir syk.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Han ble syk."
+   ],
+   "rule": "A2-ble"
+  },
+  {
+   "id": "A2-M02-L03-E15",
+   "type": "fix_error",
+   "question": "Vi måtte å vente på bussen.",
+   "accepted": [
+    "Vi måtte vente på bussen."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Modalverb kein «å».",
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E16",
+   "type": "fix_error",
+   "question": "I går jeg kunne ikke komme.",
+   "accepted": [
+    "I går kunne jeg ikke komme."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: I går kunne jeg …",
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E17",
+   "type": "translate_to_no",
+   "question": "Ich musste ein Taxi nehmen.",
+   "accepted": [
+    "Jeg måtte ta taxi."
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E18",
+   "type": "translate_to_no",
+   "question": "Wir wollten wandern gehen, aber es hat geregnet.",
+   "accepted": [
+    "Vi skulle gå på tur, men det regnet.",
+    "Vi ville gå på tur, men det regnet."
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E19",
+   "type": "translate_to_no",
+   "question": "Es wurde spät.",
+   "accepted": [
+    "Det ble sent."
+   ],
+   "rule": "A2-ble"
+  },
+  {
+   "id": "A2-M02-L03-E20",
+   "type": "translate_to_de",
+   "question": "Hun ville bli lege da hun var liten.",
+   "accepted": [
+    "Sie wollte Ärztin werden, als sie klein war.",
+    "Sie wollte Ärztin werden, als sie ein Kind war."
+   ],
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Warum ist Anna nicht gekommen?",
+   "audio": "Jeg skulle komme, men jeg måtte jobbe overtid.",
+   "options": [
+    "Sie musste Überstunden machen.",
+    "Sie war krank.",
+    "Sie hatte keine Lust."
+   ],
+   "answer": "Sie musste Überstunden machen."
+  },
+  {
+   "id": "A2-M02-L03-E22",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvorfor kom du ikke i går?",
+     "translation": "Warum bist du gestern nicht gekommen?"
+    }
+   ],
+   "options": [
+    "Jeg måtte passe barna.",
+    "Jeg må passe barna i går.",
+    "Jeg kunne å passe barna."
+   ],
+   "answer": "Jeg måtte passe barna.",
+   "rule": "A2-pret-modal"
+  },
+  {
+   "id": "A2-M02-L03-E23",
+   "type": "dictation",
+   "audio": "Jeg måtte ta taxi, for bussen var forsinket.",
+   "explanation": "Ich musste ein Taxi nehmen, denn der Bus hatte Verspätung."
+  },
+  {
+   "id": "A2-M02-L03-E24",
+   "type": "dictation",
+   "audio": "Det ble en fin kveld.",
+   "explanation": "Es wurde ein schöner Abend."
+  },
+  {
+   "id": "A2-M02-L03-E25",
+   "type": "write_message",
+   "task": "Du konntest gestern nicht zum Geburtstag einer Freundin kommen. Schreibe ihr eine Nachricht: Entschuldige dich und erkläre, was passiert ist (skulle, måtte, kunne ikke, ble).",
+   "useWords": [
+    "skulle",
+    "måtte",
+    "kunne ikke",
+    "ble",
+    "unnskyld"
+   ],
+   "sample": "Hei Line! Unnskyld at jeg ikke kom i går. Jeg skulle komme, men jeg måtte jobbe til ti. Etterpå ble jeg syk og kunne ikke gå ut. Jeg håper dere hadde en fin kveld! Klem, Sofie",
+   "criteria": [
+    "Modalverben im Präteritum ohne «å».",
+    "Grund mit for oder så.",
+    "Gruß und Abschluss."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M02-L03-E26",
+   "type": "speak_record",
+   "text": "Jeg skulle komme, men jeg måtte jobbe overtid.",
+   "translation": "Ich wollte kommen, aber ich musste Überstunden machen."
+  }
+ ]
+}
