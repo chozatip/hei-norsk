@@ -1,0 +1,562 @@
+{
+ "id": "B1-M21-L01",
+ "level": "B1",
+ "module": 21,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Banken, Vipps og regninger",
+ "objectives": [
+  "Bankgeschäfte und Zahlungen im Alltag erledigen",
+  "Beträge, Dezimalzahlen und Prozente richtig sagen und schreiben",
+  "Rechnungen und Kontoauszüge verstehen"
+ ],
+ "prerequisites": [
+  "B1-M20-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-belop",
+   "title": "Beträge, Dezimalzahlen, Prozent",
+   "explanation": [
+    "Dezimalzahlen mit Komma: 2,5 = to komma fem. Tausender mit Leerzeichen oder Punkt: 12 500 / 12.500 kr.",
+    "Geld: 149,50 kr = hundre og førtini kroner og femti øre (oder: hundreogførtini femti). Kurz: kr 149,50.",
+    "prosent: Renten er 5,2 prosent (fem komma to prosent). – Prisen steg med ti prosent. – en prosent / to prosent (ohne Plural-s).",
+    "Brüche: en halv, en tredjedel, en firedel/fjerdedel, tre firedeler; halvparten av (die Hälfte von).",
+    "Große Zahlen: tusen, en million, to millioner, en milliard. – 1,5 millioner = halvannen million.",
+    "Verben: betale (bezahlen), overføre (überweisen), ta ut (abheben), sette inn (einzahlen), låne (leihen), skylde (schulden)."
+   ],
+   "table": {
+    "head": [
+     "Schrift",
+     "Gesprochen"
+    ],
+    "rows": [
+     [
+      "2,5 %",
+      "to komma fem prosent"
+     ],
+     [
+      "kr 149,50",
+      "hundre og førtini kroner og femti øre"
+     ],
+     [
+      "1 500",
+      "ett tusen fem hundre / femten hundre"
+     ],
+     [
+      "½",
+      "en halv"
+     ],
+     [
+      "¼",
+      "en firedel / en kvart"
+     ],
+     [
+      "1,5 mill.",
+      "halvannen million"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg overførte 2 500 kroner til kontoen din.",
+     "de": "Ich habe 2 500 Kronen auf dein Konto überwiesen."
+    },
+    {
+     "no": "Renten har økt til 5,5 prosent.",
+     "de": "Der Zinssatz ist auf 5,5 Prozent gestiegen."
+    },
+    {
+     "no": "Halvparten av lønna går til husleie.",
+     "de": "Die Hälfte des Gehalts geht für die Miete drauf."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "2.5 prosent",
+     "right": "2,5 prosent",
+     "why": "Dezimalkomma."
+    },
+    {
+     "wrong": "fem prosents",
+     "right": "fem prosent",
+     "why": "Kein Plural-s."
+    },
+    {
+     "wrong": "en og en halv million",
+     "right": "halvannen million",
+     "why": "Norwegisch: halvannen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "konto",
+   "gender": "m",
+   "translation": "Konto",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontoen",
+    "indefPl": "kontoer",
+    "defPl": "kontoene"
+   },
+   "example": "Pengene står på kontoen.",
+   "exampleTranslation": "Das Geld ist auf dem Konto."
+  },
+  {
+   "word": "regning",
+   "gender": "m",
+   "translation": "Rechnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "regningen",
+    "indefPl": "regninger",
+    "defPl": "regningene"
+   },
+   "example": "Har du betalt strømregningen?",
+   "exampleTranslation": "Hast du die Stromrechnung bezahlt?"
+  },
+  {
+   "word": "rente",
+   "gender": "m",
+   "translation": "Zins(satz)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "renten",
+    "indefPl": "renter",
+    "defPl": "rentene"
+   },
+   "example": "Rentene er høye nå.",
+   "exampleTranslation": "Die Zinsen sind jetzt hoch."
+  },
+  {
+   "word": "lån",
+   "gender": "n",
+   "translation": "Kredit, Darlehen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lånet",
+    "indefPl": "lån",
+    "defPl": "lånene"
+   },
+   "example": "Vi har tatt opp lån i banken.",
+   "exampleTranslation": "Wir haben bei der Bank einen Kredit aufgenommen."
+  },
+  {
+   "word": "kontonummer",
+   "gender": "n",
+   "translation": "Kontonummer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontonummeret",
+    "indefPl": "kontonummer",
+    "defPl": "kontonumrene"
+   },
+   "example": "Hva er kontonummeret ditt?",
+   "exampleTranslation": "Was ist deine Kontonummer?"
+  },
+  {
+   "word": "prosent",
+   "gender": "m",
+   "translation": "Prozent",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "prosenten",
+    "indefPl": "prosent",
+    "defPl": "prosentene"
+   },
+   "example": "Prisen økte med tre prosent.",
+   "exampleTranslation": "Der Preis stieg um drei Prozent."
+  },
+  {
+   "word": "halvpart",
+   "gender": "m",
+   "translation": "Hälfte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "halvparten",
+    "indefPl": "halvparter",
+    "defPl": "halvpartene"
+   },
+   "example": "Halvparten av klassen var syk.",
+   "exampleTranslation": "Die Hälfte der Klasse war krank."
+  },
+  {
+   "word": "overføre",
+   "translation": "überweisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overfører",
+    "preteritum": "overførte",
+    "perfektum": "har overført"
+   },
+   "example": "Jeg overfører pengene i kveld.",
+   "exampleTranslation": "Ich überweise das Geld heute Abend."
+  },
+  {
+   "word": "skylde",
+   "translation": "schulden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skylder",
+    "preteritum": "skyldte",
+    "perfektum": "har skyldt"
+   },
+   "example": "Du skylder meg 200 kroner.",
+   "exampleTranslation": "Du schuldest mir 200 Kronen."
+  },
+  {
+   "word": "vippse",
+   "translation": "per Vipps bezahlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vippser",
+    "preteritum": "vippset",
+    "perfektum": "har vippset"
+   },
+   "example": "Jeg vippser deg for pizzaen.",
+   "exampleTranslation": "Ich schicke dir das Geld für die Pizza per Vipps."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kan du vippse meg 150 kroner?",
+   "de": "Kannst du mir 150 Kronen per Vipps schicken?"
+  },
+  {
+   "no": "Regningen forfaller 20. mai.",
+   "de": "Die Rechnung ist am 20. Mai fällig."
+  },
+  {
+   "no": "Lånet har en rente på 5,1 prosent.",
+   "de": "Der Kredit hat einen Zinssatz von 5,1 Prozent."
+  },
+  {
+   "no": "En tredjedel av lønna går til skatt.",
+   "de": "Ein Drittel des Gehalts geht an die Steuer."
+  },
+  {
+   "no": "Huset kostet halvannen million kroner.",
+   "de": "Das Haus kostete anderthalb Millionen Kronen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I banken",
+   "situation": "Ein Kunde spricht mit der Bankberaterin.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Rådgiver",
+    "B": "Mehmet"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva kan jeg hjelpe deg med i dag?",
+     "translation": "Womit kann ich dir heute helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vil gjerne opprette en sparekonto. Hva er renten?",
+     "translation": "Ich möchte gern ein Sparkonto eröffnen. Wie hoch ist der Zinssatz?"
+    },
+    {
+     "speaker": "A",
+     "text": "Akkurat nå er den 4,2 prosent hvis du ikke tar ut penger mer enn tre ganger i året.",
+     "translation": "Im Moment sind es 4,2 Prozent, wenn du nicht mehr als dreimal im Jahr Geld abhebst."
+    },
+    {
+     "speaker": "B",
+     "text": "Fint. Kan jeg sette opp en fast overføring fra lønnskontoen?",
+     "translation": "Gut. Kann ich einen Dauerauftrag vom Gehaltskonto einrichten?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Hvor mye vil du spare i måneden?",
+     "translation": "Selbstverständlich. Wie viel willst du pro Monat sparen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Omtrent en tidel av lønna, altså 3 500 kroner.",
+     "translation": "Etwa ein Zehntel des Gehalts, also 3 500 Kronen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M21-L01-E01",
+   "type": "choose_word",
+   "sentence": "Renten er fem ___ to prosent.",
+   "sentenceTranslation": "Der Zinssatz ist fünf Komma zwei Prozent.",
+   "options": [
+    "komma",
+    "punkt",
+    "og"
+   ],
+   "answer": "komma",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ av lønna går til husleie.",
+   "sentenceTranslation": "Die Hälfte des Gehalts geht für die Miete drauf.",
+   "options": [
+    "Halvparten",
+    "Halve",
+    "Halv"
+   ],
+   "answer": "Halvparten",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E03",
+   "type": "choose_word",
+   "sentence": "Huset koster ___ million.",
+   "sentenceTranslation": "Das Haus kostet anderthalb Millionen.",
+   "options": [
+    "halvannen",
+    "en og halv",
+    "halv to"
+   ],
+   "answer": "halvannen",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ pengene til kontoen din i går.",
+   "sentenceTranslation": "Ich habe das Geld gestern auf dein Konto überwiesen.",
+   "options": [
+    "overførte",
+    "overfører",
+    "overført"
+   ],
+   "answer": "overførte",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E05",
+   "type": "choose_word",
+   "sentence": "Du ___ meg 200 kroner.",
+   "sentenceTranslation": "Du schuldest mir 200 Kronen.",
+   "options": [
+    "skylder",
+    "låner",
+    "betaler"
+   ],
+   "answer": "skylder",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E06",
+   "type": "choose_word",
+   "sentence": "Prisen økte med tre ___.",
+   "sentenceTranslation": "Der Preis stieg um drei Prozent.",
+   "options": [
+    "prosent",
+    "prosenter",
+    "prosents"
+   ],
+   "answer": "prosent",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E07",
+   "type": "listen_input",
+   "prompt": "Schreibe den Betrag als Zahl (z. B. 149,50).",
+   "audio": "Hundre og førtini kroner og femti øre.",
+   "accepted": [
+    "149,50",
+    "149,50 kr",
+    "kr 149,50"
+   ]
+  },
+  {
+   "id": "B1-M21-L01-E08",
+   "type": "listen_input",
+   "prompt": "Schreibe den Prozentsatz als Zahl (z. B. 2,5).",
+   "audio": "Fem komma fem prosent.",
+   "accepted": [
+    "5,5",
+    "5,5 %",
+    "5,5 prosent"
+   ]
+  },
+  {
+   "id": "B1-M21-L01-E09",
+   "type": "listen_input",
+   "prompt": "Schreibe die Zahl.",
+   "audio": "Tolv tusen fem hundre.",
+   "accepted": [
+    "12500",
+    "12 500",
+    "12.500"
+   ]
+  },
+  {
+   "id": "B1-M21-L01-E10",
+   "type": "fix_error",
+   "question": "Renten er 4.5 prosent.",
+   "accepted": [
+    "Renten er 4,5 prosent."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Dezimalkomma.",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E11",
+   "type": "fix_error",
+   "question": "Prisen steg med ti prosents.",
+   "accepted": [
+    "Prisen steg med ti prosent."
+   ],
+   "errorKind": "form",
+   "explanation": "Kein Plural-s.",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E12",
+   "type": "fix_error",
+   "question": "Det kostet en og en halv million.",
+   "accepted": [
+    "Det kostet halvannen million."
+   ],
+   "errorKind": "word",
+   "explanation": "halvannen.",
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E13",
+   "type": "translate_to_no",
+   "question": "Kannst du mir 100 Kronen per Vipps schicken?",
+   "accepted": [
+    "Kan du vippse meg 100 kroner?",
+    "Kan du vippse meg hundre kroner?"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E14",
+   "type": "translate_to_no",
+   "question": "Hast du die Stromrechnung bezahlt?",
+   "accepted": [
+    "Har du betalt strømregningen?"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E15",
+   "type": "translate_to_no",
+   "question": "Was ist deine Kontonummer?",
+   "accepted": [
+    "Hva er kontonummeret ditt?"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E16",
+   "type": "translate_to_de",
+   "question": "En tredjedel av lønna går til skatt.",
+   "accepted": [
+    "Ein Drittel des Gehalts geht an die Steuer.",
+    "Ein Drittel des Lohns geht an die Steuer."
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E17",
+   "type": "word_input",
+   "question": "Zins(satz)",
+   "accepted": [
+    "rente"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E18",
+   "type": "word_input",
+   "question": "Kredit, Darlehen",
+   "accepted": [
+    "lån"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E19",
+   "type": "word_input",
+   "question": "überweisen",
+   "accepted": [
+    "overføre"
+   ],
+   "rule": "B1-belop"
+  },
+  {
+   "id": "B1-M21-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie hoch ist der Zinssatz?",
+   "audio": "Akkurat nå er den 4,2 prosent.",
+   "options": [
+    "4,2 %",
+    "2,4 %",
+    "4,5 %"
+   ],
+   "answer": "4,2 %"
+  },
+  {
+   "id": "B1-M21-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie viel will Mehmet sparen?",
+   "audio": "Omtrent en tidel av lønna, altså 3 500 kroner.",
+   "options": [
+    "3 500 Kronen",
+    "35 000 Kronen",
+    "350 Kronen"
+   ],
+   "answer": "3 500 Kronen"
+  },
+  {
+   "id": "B1-M21-L01-E22",
+   "type": "dictation",
+   "audio": "Lånet har en rente på fem komma en prosent.",
+   "explanation": "Der Kredit hat einen Zinssatz von fünf Komma eins Prozent."
+  },
+  {
+   "id": "B1-M21-L01-E23",
+   "type": "dictation",
+   "audio": "Kan du vippse meg hundre og femti kroner?",
+   "explanation": "Kannst du mir 150 Kronen per Vipps schicken?"
+  },
+  {
+   "id": "B1-M21-L01-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe in 6–8 Sätzen, wie du deine Finanzen im Alltag organisierst: Wie bezahlst du Rechnungen? Wie viel Prozent sparst du ungefähr? Welcher Anteil geht für Miete und Essen drauf? Benutze Prozente, Brüche und die Verben der Lektion.",
+   "useWords": [
+    "prosent",
+    "halvparten",
+    "en tredjedel",
+    "overføre",
+    "regning",
+    "konto"
+   ],
+   "sample": "Jeg får lønn den tolvte hver måned. Nesten halvparten går til husleie og strøm. Omtrent en firedel bruker jeg på mat og transport. Jeg har avtalegiro for de faste regningene, så jeg slipper å tenke på dem. Hver måned overfører jeg ti prosent av lønna til en sparekonto. Renten der er rundt fire prosent. Når jeg spiser ute med venner, vippser vi hverandre. Jeg prøver å ikke skylde noen penger.",
+   "criteria": [
+    "Zahlen korrekt gesagt/geschrieben.",
+    "Wortschatz Bank."
+   ]
+  },
+  {
+   "id": "B1-M21-L01-E25",
+   "type": "speak_record",
+   "text": "Renten er fire komma to prosent, og halvparten av lønna går til husleie.",
+   "translation": "Der Zinssatz ist vier Komma zwei Prozent, und die Hälfte des Gehalts geht für die Miete drauf."
+  }
+ ]
+}

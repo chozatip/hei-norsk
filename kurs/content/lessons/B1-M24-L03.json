@@ -1,0 +1,534 @@
+{
+ "id": "B1-M24-L03",
+ "level": "B1",
+ "module": 24,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Søknadsbrevet",
+ "objectives": [
+  "Ein Bewerbungsschreiben (søknadsbrev) aufbauen",
+  "Eigene Kompetenzen überzeugend beschreiben",
+  "Formelle und informelle Sprache bewusst wählen"
+ ],
+ "prerequisites": [
+  "B1-M24-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-soknad",
+   "title": "Bewerbungsschreiben",
+   "explanation": [
+    "Einleitung mit Bezug: Jeg viser til annonsen på finn.no og søker herved på stillingen som …",
+    "Motivation: Jeg søker fordi … – Stillingen passer godt til min bakgrunn.",
+    "Kompetenz mit Beispielen: Jeg har god erfaring med … – I min nåværende jobb har jeg ansvar for … – Jeg er vant til å … (Ich bin es gewohnt …)",
+    "Persönliche Eigenschaften knapp und belegt: Jeg er strukturert og løsningsorientert, noe som … (was …).",
+    "«noe som» bezieht sich auf den ganzen vorigen Satz: Jeg snakker fem språk, noe som er nyttig i turistbransjen.",
+    "Schluss: Jeg ser frem til å høre fra dere og stiller gjerne til intervju. – Med vennlig hilsen. Länge: max. eine Seite. Norwegisch: eher bescheiden, keine Übertreibungen."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Formulierung"
+    ],
+    "rows": [
+     [
+      "Bezug",
+      "Jeg viser til annonsen …"
+     ],
+     [
+      "Bewerbung",
+      "… og søker herved på stillingen som …"
+     ],
+     [
+      "Erfahrung",
+      "Jeg har god erfaring med …"
+     ],
+     [
+      "Gewohnheit",
+      "Jeg er vant til å …"
+     ],
+     [
+      "Relativ auf Satz",
+      "…, noe som …"
+     ],
+     [
+      "Schluss",
+      "Jeg stiller gjerne til intervju."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg viser til annonsen i Adresseavisen og søker herved på stillingen som sykepleier.",
+     "de": "Ich beziehe mich auf die Anzeige in der Adresseavisen und bewerbe mich hiermit auf die Stelle als Krankenpflegerin."
+    },
+    {
+     "no": "Jeg er vant til å jobbe under press.",
+     "de": "Ich bin es gewohnt, unter Druck zu arbeiten."
+    },
+    {
+     "no": "Jeg har bodd i tre land, noe som har gjort meg fleksibel.",
+     "de": "Ich habe in drei Ländern gewohnt, was mich flexibel gemacht hat."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er vant med å jobbe.",
+     "right": "Jeg er vant til å jobbe.",
+     "why": "vant til."
+    },
+    {
+     "wrong": "…, som er nyttig (auf ganzen Satz)",
+     "right": "…, noe som er nyttig",
+     "why": "Bezug auf ganzen Satz: noe som."
+    },
+    {
+     "wrong": "Jeg er den beste kandidaten i verden!",
+     "right": "Jeg tror jeg kan bidra med …",
+     "why": "Norwegisch: bescheiden."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "annonse",
+   "gender": "m",
+   "translation": "Anzeige",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "annonsen",
+    "indefPl": "annonser",
+    "defPl": "annonsene"
+   },
+   "example": "Jeg så annonsen på finn.no.",
+   "exampleTranslation": "Ich habe die Anzeige auf finn.no gesehen."
+  },
+  {
+   "word": "bakgrunn",
+   "gender": "m",
+   "translation": "Hintergrund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bakgrunnen",
+    "indefPl": "bakgrunner",
+    "defPl": "bakgrunnene"
+   },
+   "example": "Jeg har bakgrunn fra hotellbransjen.",
+   "exampleTranslation": "Ich komme aus der Hotelbranche."
+  },
+  {
+   "word": "kompetanse",
+   "gender": "m",
+   "translation": "Kompetenz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kompetansen",
+    "indefPl": "kompetanser",
+    "defPl": "kompetansene"
+   },
+   "example": "Hvilken kompetanse kan du bidra med?",
+   "exampleTranslation": "Welche Kompetenz kannst du einbringen?"
+  },
+  {
+   "word": "attest",
+   "gender": "m",
+   "translation": "Arbeitszeugnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "attesten",
+    "indefPl": "attester",
+    "defPl": "attestene"
+   },
+   "example": "Attester ettersendes.",
+   "exampleTranslation": "Zeugnisse werden nachgereicht."
+  },
+  {
+   "word": "referanse",
+   "gender": "m",
+   "translation": "Referenz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "referansen",
+    "indefPl": "referanser",
+    "defPl": "referansene"
+   },
+   "example": "Kan du oppgi to referanser?",
+   "exampleTranslation": "Kannst du zwei Referenzen angeben?"
+  },
+  {
+   "word": "bidra",
+   "translation": "beitragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bidrar",
+    "preteritum": "bidro",
+    "perfektum": "har bidratt"
+   },
+   "example": "Jeg vil gjerne bidra til teamet.",
+   "exampleTranslation": "Ich möchte gern zum Team beitragen."
+  },
+  {
+   "word": "vant",
+   "translation": "gewohnt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vant",
+    "plural": "vante"
+   },
+   "example": "Jeg er vant til kulde.",
+   "exampleTranslation": "Ich bin Kälte gewohnt."
+  },
+  {
+   "word": "løsningsorientert",
+   "translation": "lösungsorientiert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "løsningsorientert",
+    "plural": "løsningsorienterte"
+   },
+   "example": "Hun er rask og løsningsorientert.",
+   "exampleTranslation": "Sie ist schnell und lösungsorientiert."
+  },
+  {
+   "word": "nåværende",
+   "translation": "derzeitig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nåværende",
+    "plural": "nåværende"
+   },
+   "example": "Min nåværende arbeidsgiver er Posten.",
+   "exampleTranslation": "Mein derzeitiger Arbeitgeber ist die Post."
+  },
+  {
+   "word": "herved",
+   "translation": "hiermit",
+   "partOfSpeech": "adv",
+   "example": "Jeg søker herved på stillingen.",
+   "exampleTranslation": "Ich bewerbe mich hiermit auf die Stelle."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I min nåværende jobb har jeg ansvar for tolv ansatte.",
+   "de": "In meiner derzeitigen Stelle bin ich für zwölf Angestellte verantwortlich."
+  },
+  {
+   "no": "Jeg snakker tysk, engelsk og norsk, noe som er nyttig i jobben.",
+   "de": "Ich spreche Deutsch, Englisch und Norwegisch, was in der Arbeit nützlich ist."
+  },
+  {
+   "no": "Jeg tror jeg kan bidra med erfaring og godt humør.",
+   "de": "Ich glaube, ich kann Erfahrung und gute Laune einbringen."
+  },
+  {
+   "no": "Referanser oppgis på forespørsel.",
+   "de": "Referenzen auf Anfrage."
+  },
+  {
+   "no": "Jeg stiller gjerne til intervju.",
+   "de": "Ich komme gern zu einem Vorstellungsgespräch."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Tips til søknaden",
+   "situation": "Eine Freundin liest Marcos Bewerbung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hilde",
+    "B": "Marco"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Søknaden din er fin, men litt lang. Den bør ikke være mer enn én side.",
+     "translation": "Deine Bewerbung ist gut, aber etwas lang. Sie sollte nicht mehr als eine Seite sein."
+    },
+    {
+     "speaker": "B",
+     "text": "Ok. Og hva med setningen «Jeg er den beste kokken i byen»?",
+     "translation": "Okay. Und was ist mit dem Satz «Ich bin der beste Koch der Stadt»?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det er litt for mye for nordmenn. Skriv heller hva du har gjort.",
+     "translation": "Das ist für Norweger etwas zu viel. Schreib lieber, was du gemacht hast."
+    },
+    {
+     "speaker": "B",
+     "text": "For eksempel: «Jeg har ledet kjøkkenet på en restaurant med 80 plasser»?",
+     "translation": "Zum Beispiel: «Ich habe die Küche eines Restaurants mit 80 Plätzen geleitet»?"
+    },
+    {
+     "speaker": "A",
+     "text": "Akkurat! Og skriv at du er vant til å jobbe raskt, noe som er viktig i en travel restaurant.",
+     "translation": "Genau! Und schreib, dass du es gewohnt bist, schnell zu arbeiten, was in einem vollen Restaurant wichtig ist."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk, det setter jeg stor pris på!",
+     "translation": "Danke, das weiß ich sehr zu schätzen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M24-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg viser til ___ på finn.no.",
+   "sentenceTranslation": "Ich beziehe mich auf die Anzeige auf finn.no.",
+   "options": [
+    "annonsen",
+    "attesten",
+    "referansen"
+   ],
+   "answer": "annonsen",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg søker ___ på stillingen som lærer.",
+   "sentenceTranslation": "Ich bewerbe mich hiermit auf die Stelle als Lehrer.",
+   "options": [
+    "herved",
+    "derfor",
+    "hermed"
+   ],
+   "answer": "herved",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg er vant ___ å jobbe i team.",
+   "sentenceTranslation": "Ich bin es gewohnt, im Team zu arbeiten.",
+   "options": [
+    "til",
+    "med",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg snakker fire språk, ___ er nyttig i jobben.",
+   "sentenceTranslation": "Ich spreche vier Sprachen, was in der Arbeit nützlich ist.",
+   "options": [
+    "noe som",
+    "som",
+    "hva"
+   ],
+   "answer": "noe som",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E05",
+   "type": "choose_word",
+   "sentence": "Jeg vil gjerne ___ til teamet.",
+   "sentenceTranslation": "Ich möchte gern zum Team beitragen.",
+   "options": [
+    "bidra",
+    "bidrar",
+    "bidro"
+   ],
+   "answer": "bidra",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E06",
+   "type": "choose_word",
+   "sentence": "Min ___ arbeidsgiver er kommunen.",
+   "sentenceTranslation": "Mein derzeitiger Arbeitgeber ist die Gemeinde.",
+   "options": [
+    "nåværende",
+    "tidligere",
+    "nylig"
+   ],
+   "answer": "nåværende",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E07",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welcher Satz passt am besten in ein norwegisches Bewerbungsschreiben?",
+   "questionLang": "de",
+   "options": [
+    "Jeg har fem års erfaring som regnskapsfører.",
+    "Jeg er uten tvil den beste regnskapsføreren i Norge.",
+    "Dere må ansette meg!"
+   ],
+   "answer": "Jeg har fem års erfaring som regnskapsfører.",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E08",
+   "type": "fix_error",
+   "question": "Jeg er vant med å jobbe skift.",
+   "accepted": [
+    "Jeg er vant til å jobbe skift."
+   ],
+   "errorKind": "preposition",
+   "explanation": "vant til.",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg har bodd i mange land, som har gjort meg åpen.",
+   "accepted": [
+    "Jeg har bodd i mange land, noe som har gjort meg åpen."
+   ],
+   "errorKind": "word",
+   "explanation": "Bezug auf den ganzen Satz: noe som.",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg ser frem til å høre fra Dem.",
+   "accepted": [
+    "Jeg ser frem til å høre fra dere."
+   ],
+   "errorKind": "style",
+   "explanation": "An eine Firma: dere.",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E11",
+   "type": "translate_to_no",
+   "question": "Ich bin es gewohnt, unter Druck zu arbeiten.",
+   "accepted": [
+    "Jeg er vant til å jobbe under press."
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich komme gern zu einem Vorstellungsgespräch.",
+   "accepted": [
+    "Jeg stiller gjerne til intervju."
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E13",
+   "type": "translate_to_no",
+   "question": "Zeugnisse werden nachgereicht.",
+   "accepted": [
+    "Attester ettersendes.",
+    "Attestene ettersendes."
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E14",
+   "type": "translate_to_de",
+   "question": "Jeg tror jeg kan bidra med erfaring og godt humør.",
+   "accepted": [
+    "Ich glaube, ich kann Erfahrung und gute Laune einbringen."
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E15",
+   "type": "word_input",
+   "question": "Anzeige",
+   "accepted": [
+    "annonse"
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E16",
+   "type": "word_input",
+   "question": "Kompetenz",
+   "accepted": [
+    "kompetanse"
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E17",
+   "type": "word_input",
+   "question": "Arbeitszeugnis",
+   "accepted": [
+    "attest"
+   ],
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M24-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Wie lang sollte die Bewerbung sein?",
+   "audio": "Den bør ikke være mer enn én side.",
+   "options": [
+    "Höchstens eine Seite",
+    "Zwei Seiten",
+    "Egal"
+   ],
+   "answer": "Höchstens eine Seite"
+  },
+  {
+   "id": "B1-M24-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was hat Marco geleitet?",
+   "audio": "Jeg har ledet kjøkkenet på en restaurant med 80 plasser.",
+   "options": [
+    "Eine Restaurantküche",
+    "Ein Hotel",
+    "Eine Kantine"
+   ],
+   "answer": "Eine Restaurantküche"
+  },
+  {
+   "id": "B1-M24-L03-E20",
+   "type": "dictation",
+   "audio": "Jeg er vant til å jobbe under press.",
+   "explanation": "Ich bin es gewohnt, unter Druck zu arbeiten."
+  },
+  {
+   "id": "B1-M24-L03-E21",
+   "type": "dictation",
+   "audio": "Jeg stiller gjerne til intervju.",
+   "explanation": "Ich komme gern zu einem Vorstellungsgespräch."
+  },
+  {
+   "id": "B1-M24-L03-E22",
+   "type": "write_letter",
+   "task": "Bewirb dich auf diese Anzeige: «Butikkmedarbeider i sportsbutikk, 80 %. Vi søker en serviceinnstilt person med interesse for friluftsliv.» Schreibe ein Bewerbungsschreiben (120–150 Wörter).",
+   "useWords": [
+    "jeg viser til",
+    "søker herved",
+    "jeg har erfaring med",
+    "jeg er vant til",
+    "noe som",
+    "jeg stiller gjerne til intervju"
+   ],
+   "sample": "Søknad på stilling som butikkmedarbeider\n\nJeg viser til annonsen på finn.no og søker herved på stillingen som butikkmedarbeider i 80 prosent.\n\nJeg er 29 år og kommer fra Østerrike. De siste tre årene har jeg jobbet i en klesbutikk i Trondheim, der jeg har ansvar for kundeservice og varebestilling. Jeg er vant til å jobbe i et travelt miljø og liker å gi kundene gode råd.\n\nFriluftsliv er min store hobby. Jeg går på ski hele vinteren og har gått på mange fjellturer i Norge, noe som gjør at jeg kjenner utstyret godt. Jeg snakker tysk, engelsk og norsk, noe som er nyttig med mange turister i byen.\n\nJeg tror jeg kan bidra med erfaring og godt humør. Jeg ser frem til å høre fra dere og stiller gjerne til intervju.\n\nMed vennlig hilsen\nLena Gruber",
+   "criteria": [
+    "Aufbau vollständig.",
+    "Kompetenzen mit Beispielen.",
+    "Bescheidener Ton."
+   ],
+   "minWords": 120
+  },
+  {
+   "id": "B1-M24-L03-E23",
+   "type": "speak_record",
+   "text": "Jeg er vant til å jobbe i team, noe som er viktig i denne stillingen.",
+   "translation": "Ich bin es gewohnt, im Team zu arbeiten, was in dieser Stelle wichtig ist."
+  }
+ ]
+}

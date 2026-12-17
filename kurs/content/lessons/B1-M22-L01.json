@@ -1,0 +1,570 @@
+{
+ "id": "B1-M22-L01",
+ "level": "B1",
+ "module": 22,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jul, påske og 17. mai",
+ "objectives": [
+  "Die wichtigsten norwegischen Feiertage beschreiben",
+  "Zeitpräpositionen bei Festen und Jahreszeiten (i jula, til jul, på julaften) korrekt benutzen",
+  "Über eigene Traditionen erzählen"
+ ],
+ "prerequisites": [
+  "B1-M21-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-tid-prep",
+   "title": "Zeitpräpositionen bei Festen",
+   "explanation": [
+    "i + bestimmte Form = in dieser Zeit (jetzt/allgemein): i jula, i påsken, i sommer (diesen Sommer), i helga.",
+    "til + unbestimmt = zum Fest hin (Ziel, Zukunft): Hva ønsker du deg til jul? – Vi reiser hjem til påske.",
+    "på + Tag: på julaften, på nyttårsaften, på 17. mai, på mandag, på bursdagen min.",
+    "om + bestimmte Form = jedes Mal (regelmäßig): om sommeren, om vinteren, om morgenen, om kvelden.",
+    "i fjor / i år / neste år – i fjor sommer (letzten Sommer), til sommeren (kommenden Sommer).",
+    "Vergleiche: I jula spiser vi ribbe. (dieses/jedes Weihnachten) – Til jul får barna gaver. – På julaften kommer nissen."
+   ],
+   "table": {
+    "head": [
+     "Präposition",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "i (best.)",
+      "während",
+      "i jula, i påsken"
+     ],
+     [
+      "til",
+      "zu, bis zu (Ziel)",
+      "til jul, til påske"
+     ],
+     [
+      "på",
+      "an (Tag)",
+      "på julaften, på 17. mai"
+     ],
+     [
+      "om (best.)",
+      "immer wenn",
+      "om sommeren"
+     ],
+     [
+      "i (Jahreszeit)",
+      "diese(r/s)",
+      "i sommer, i vinter"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hva gjør dere i påsken?",
+     "de": "Was macht ihr an Ostern?"
+    },
+    {
+     "no": "På 17. mai går barna i tog.",
+     "de": "Am 17. Mai gehen die Kinder im Umzug."
+    },
+    {
+     "no": "Om vinteren går vi på ski hver helg.",
+     "de": "Im Winter gehen wir jedes Wochenende Ski fahren."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "på jul",
+     "right": "i jula / til jul",
+     "why": "Fest-Zeitraum: i jula."
+    },
+    {
+     "wrong": "i julaften",
+     "right": "på julaften",
+     "why": "Tag → på."
+    },
+    {
+     "wrong": "i sommeren (immer)",
+     "right": "om sommeren",
+     "why": "Regelmäßig → om."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "høytid",
+   "gender": "m",
+   "translation": "Fest(zeit), Feiertag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "høytiden",
+    "indefPl": "høytider",
+    "defPl": "høytidene"
+   },
+   "example": "Jul er den viktigste høytiden i Norge.",
+   "exampleTranslation": "Weihnachten ist das wichtigste Fest in Norwegen."
+  },
+  {
+   "word": "julaften",
+   "gender": "m",
+   "translation": "Heiligabend",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "julaftenen",
+    "indefPl": "julaftener",
+    "defPl": "julaftenene"
+   },
+   "example": "På julaften åpner vi gavene.",
+   "exampleTranslation": "An Heiligabend öffnen wir die Geschenke."
+  },
+  {
+   "word": "påske",
+   "gender": "m",
+   "translation": "Ostern",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "påsken",
+    "indefPl": "påsker",
+    "defPl": "påskene"
+   },
+   "example": "I påsken drar mange på fjellet.",
+   "exampleTranslation": "An Ostern fahren viele ins Gebirge."
+  },
+  {
+   "word": "grunnlovsdag",
+   "gender": "m",
+   "translation": "Verfassungstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "grunnlovsdagen",
+    "indefPl": "grunnlovsdager",
+    "defPl": "grunnlovsdagene"
+   },
+   "example": "17. mai er Norges grunnlovsdag.",
+   "exampleTranslation": "Der 17. Mai ist Norwegens Verfassungstag."
+  },
+  {
+   "word": "barnetog",
+   "gender": "n",
+   "translation": "Kinderumzug",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barnetoget",
+    "indefPl": "barnetog",
+    "defPl": "barnetogene"
+   },
+   "example": "Barnetoget går forbi slottet.",
+   "exampleTranslation": "Der Kinderumzug geht am Schloss vorbei."
+  },
+  {
+   "word": "bunad",
+   "gender": "m",
+   "translation": "Tracht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bunaden",
+    "indefPl": "bunader",
+    "defPl": "bunadene"
+   },
+   "example": "Hun har på seg bunad på 17. mai.",
+   "exampleTranslation": "Sie trägt am 17. Mai Tracht."
+  },
+  {
+   "word": "nisse",
+   "gender": "m",
+   "translation": "Weihnachtswichtel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nissen",
+    "indefPl": "nisser",
+    "defPl": "nissene"
+   },
+   "example": "Barna setter ut grøt til nissen.",
+   "exampleTranslation": "Die Kinder stellen dem Wichtel Brei hin."
+  },
+  {
+   "word": "ribbe",
+   "gender": "m",
+   "translation": "Schweinerippe (Weihnachtsessen)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi spiser ribbe i jula.",
+   "exampleTranslation": "Wir essen an Weihnachten Schweinerippe."
+  },
+  {
+   "word": "feire",
+   "translation": "feiern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "feirer",
+    "preteritum": "feiret",
+    "perfektum": "har feiret"
+   },
+   "example": "Hvordan feirer dere jul?",
+   "exampleTranslation": "Wie feiert ihr Weihnachten?"
+  },
+  {
+   "word": "påskekrim",
+   "gender": "m",
+   "translation": "Osterkrimi",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "påskekrimen",
+    "indefPl": "påskekrimer",
+    "defPl": "påskekrimene"
+   },
+   "example": "Jeg leser alltid en påskekrim.",
+   "exampleTranslation": "Ich lese immer einen Osterkrimi."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva ønsker du deg til jul?",
+   "de": "Was wünschst du dir zu Weihnachten?"
+  },
+  {
+   "no": "På nyttårsaften ser vi på fyrverkeriet.",
+   "de": "An Silvester schauen wir uns das Feuerwerk an."
+  },
+  {
+   "no": "I påsken leser mange nordmenn krim.",
+   "de": "An Ostern lesen viele Norweger Krimis."
+  },
+  {
+   "no": "Om sommeren er det lyst hele natta i Nord-Norge.",
+   "de": "Im Sommer ist es in Nordnorwegen die ganze Nacht hell."
+  },
+  {
+   "no": "I fjor jul var vi i Tyskland.",
+   "de": "Letztes Weihnachten waren wir in Deutschland."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M22-L01-E01",
+   "type": "reading",
+   "title": "Nasjonaldagen",
+   "text": [
+    {
+     "no": "17. mai feirer Norge grunnloven fra 1814.",
+     "de": "Am 17. Mai feiert Norwegen die Verfassung von 1814."
+    },
+    {
+     "no": "Om morgenen spiser mange familier frokost sammen med venner og naboer.",
+     "de": "Am Morgen frühstücken viele Familien zusammen mit Freunden und Nachbarn."
+    },
+    {
+     "no": "Deretter går barna i barnetog med flagg og skolekorps.",
+     "de": "Danach gehen die Kinder mit Flaggen und Schulorchestern im Kinderumzug."
+    },
+    {
+     "no": "I Oslo går toget forbi slottet, der kongefamilien vinker fra balkongen.",
+     "de": "In Oslo geht der Umzug am Schloss vorbei, wo die Königsfamilie vom Balkon winkt."
+    },
+    {
+     "no": "Mange har på seg bunad, og barna spiser så mye is og pølser de vil.",
+     "de": "Viele tragen Tracht, und die Kinder essen so viel Eis und Würstchen, wie sie wollen."
+    },
+    {
+     "no": "Det er ikke en militær feiring, men en fest for barna.",
+     "de": "Es ist keine militärische Feier, sondern ein Fest für die Kinder."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was wird am 17. Mai gefeiert?",
+     "options": [
+      "Die Verfassung von 1814",
+      "Die Unabhängigkeit 1905",
+      "Der König"
+     ],
+     "answer": "Die Verfassung von 1814"
+    },
+    {
+     "q": "Wo winkt die Königsfamilie?",
+     "options": [
+      "Vom Schlossbalkon",
+      "Vom Rathaus",
+      "Vom Parlament"
+     ],
+     "answer": "Vom Schlossbalkon"
+    },
+    {
+     "q": "Für wen ist das Fest vor allem?",
+     "options": [
+      "Für die Kinder",
+      "Für das Militär",
+      "Für Touristen"
+     ],
+     "answer": "Für die Kinder"
+    }
+   ]
+  },
+  {
+   "id": "B1-M22-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hva gjør dere ___ påsken?",
+   "sentenceTranslation": "Was macht ihr an Ostern?",
+   "options": [
+    "i",
+    "på",
+    "til"
+   ],
+   "answer": "i",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hva ønsker du deg ___ jul?",
+   "sentenceTranslation": "Was wünschst du dir zu Weihnachten?",
+   "options": [
+    "til",
+    "i",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ julaften åpner vi gavene.",
+   "sentenceTranslation": "An Heiligabend öffnen wir die Geschenke.",
+   "options": [
+    "På",
+    "I",
+    "Om"
+   ],
+   "answer": "På",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ vinteren går vi på ski.",
+   "sentenceTranslation": "Im Winter (immer) gehen wir Ski fahren.",
+   "options": [
+    "Om",
+    "På",
+    "Til"
+   ],
+   "answer": "Om",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vi reiser til Spania ___ sommer.",
+   "sentenceTranslation": "Wir fahren diesen Sommer nach Spanien.",
+   "options": [
+    "i",
+    "om",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hun har på seg ___ på 17. mai.",
+   "sentenceTranslation": "Sie trägt am 17. Mai Tracht.",
+   "options": [
+    "bunad",
+    "nisse",
+    "ribbe"
+   ],
+   "answer": "bunad",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E08",
+   "type": "choose_preposition",
+   "sentence": "Barna setter ut grøt til nissen ___ julaften.",
+   "sentenceTranslation": "Die Kinder stellen an Heiligabend dem Wichtel Brei hin.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E09",
+   "type": "choose_preposition",
+   "sentence": "___ morgenen drikker jeg alltid kaffe.",
+   "sentenceTranslation": "Morgens trinke ich immer Kaffee.",
+   "options": [
+    "Om",
+    "På",
+    "I"
+   ],
+   "answer": "Om",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E10",
+   "type": "fix_error",
+   "question": "Hva gjør du på jul?",
+   "accepted": [
+    "Hva gjør du i jula?",
+    "Hva gjør du i julen?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "Festzeit: i jula.",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E11",
+   "type": "fix_error",
+   "question": "I julaften spiser vi ribbe.",
+   "accepted": [
+    "På julaften spiser vi ribbe."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Tag → på.",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E12",
+   "type": "fix_error",
+   "question": "I sommeren bader vi hver dag. (immer)",
+   "accepted": [
+    "Om sommeren bader vi hver dag."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Regelmäßig → om.",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E13",
+   "type": "translate_to_no",
+   "question": "Was macht ihr an Ostern?",
+   "accepted": [
+    "Hva gjør dere i påsken?"
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E14",
+   "type": "translate_to_no",
+   "question": "Wie feiert ihr Weihnachten?",
+   "accepted": [
+    "Hvordan feirer dere jul?",
+    "Hvordan feirer dere julen?"
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E15",
+   "type": "translate_to_no",
+   "question": "Letzten Sommer waren wir in Bergen.",
+   "accepted": [
+    "I fjor sommer var vi i Bergen."
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E16",
+   "type": "translate_to_de",
+   "question": "I påsken leser mange nordmenn krim.",
+   "accepted": [
+    "An Ostern lesen viele Norweger Krimis."
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E17",
+   "type": "word_input",
+   "question": "Tracht",
+   "accepted": [
+    "bunad"
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E18",
+   "type": "word_input",
+   "question": "Heiligabend",
+   "accepted": [
+    "julaften"
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E19",
+   "type": "word_input",
+   "question": "feiern",
+   "accepted": [
+    "feire"
+   ],
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M22-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was passiert am Morgen des 17. Mai?",
+   "audio": "Om morgenen spiser mange familier frokost sammen med venner og naboer.",
+   "options": [
+    "Gemeinsames Frühstück",
+    "Ein Gottesdienst",
+    "Eine Parade"
+   ],
+   "answer": "Gemeinsames Frühstück"
+  },
+  {
+   "id": "B1-M22-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was essen die Kinder?",
+   "audio": "Barna spiser så mye is og pølser de vil.",
+   "options": [
+    "Eis und Würstchen",
+    "Kuchen und Saft",
+    "Fisch"
+   ],
+   "answer": "Eis und Würstchen"
+  },
+  {
+   "id": "B1-M22-L01-E22",
+   "type": "dictation",
+   "audio": "På 17. mai går barna i tog.",
+   "explanation": "Am 17. Mai gehen die Kinder im Umzug."
+  },
+  {
+   "id": "B1-M22-L01-E23",
+   "type": "dictation",
+   "audio": "Hva ønsker du deg til jul?",
+   "explanation": "Was wünschst du dir zu Weihnachten?"
+  },
+  {
+   "id": "B1-M22-L01-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe ein wichtiges Fest aus deinem Heimatland und vergleiche es mit einem norwegischen Fest (7–9 Sätze). Benutze i, til, på und om korrekt.",
+   "useWords": [
+    "i jula",
+    "til jul",
+    "på julaften",
+    "om vinteren",
+    "feire"
+   ],
+   "sample": "I Tyskland feirer vi også jul, men litt annerledes. Allerede i adventstida går vi på julemarked og drikker gløgg. På julaften går mange i kirken om ettermiddagen, og om kvelden åpner vi gavene – akkurat som i Norge. Men vi spiser ofte pølser og potetsalat, ikke ribbe. Til jul får barna gaver fra «Christkind», ikke fra nissen. I jula besøker vi besteforeldrene. Om vinteren er det sjelden snø der jeg kommer fra, så jeg elsker den hvite jula i Norge.",
+   "criteria": [
+    "Präpositionen korrekt.",
+    "Vergleich."
+   ]
+  },
+  {
+   "id": "B1-M22-L01-E25",
+   "type": "speak_record",
+   "text": "I jula spiser vi ribbe, og på julaften åpner vi gavene.",
+   "translation": "An Weihnachten essen wir Schweinerippe, und an Heiligabend öffnen wir die Geschenke."
+  }
+ ]
+}

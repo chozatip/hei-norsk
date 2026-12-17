@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T02:59:46.295Z",
- "lessons": 201,
- "uniqueWords": 1552,
- "handExercises": 4181,
+ "generatedAt": "2026-12-17T03:20:55.572Z",
+ "lessons": 216,
+ "uniqueWords": 1673,
+ "handExercises": 4560,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 359,
-  "choose_word": 965,
-  "listen_input": 34,
-  "speak_record": 210,
-  "open_question": 81,
-  "word_input": 236,
-  "fix_error": 402,
+  "listen_choice": 391,
+  "choose_word": 1060,
+  "listen_input": 37,
+  "speak_record": 225,
+  "open_question": 85,
+  "word_input": 279,
+  "fix_error": 441,
   "choose_translation": 8,
-  "dictation": 379,
-  "translate_to_de": 148,
-  "translate_to_no": 625,
-  "build_sentence": 87,
-  "dialogue_continue": 52,
-  "dialogue_build": 16,
-  "write_message": 27,
-  "describe_situation": 33,
-  "choose_preposition": 48,
+  "dictation": 409,
+  "translate_to_de": 164,
+  "translate_to_no": 669,
+  "build_sentence": 94,
+  "dialogue_continue": 58,
+  "dialogue_build": 17,
+  "write_message": 28,
+  "describe_situation": 36,
+  "choose_preposition": 50,
   "gap_fill": 21,
-  "reading": 58,
-  "verb_conjugation": 111,
+  "reading": 66,
+  "verb_conjugation": 121,
   "noun_form": 37,
-  "retell": 9,
-  "make_question": 115,
+  "retell": 10,
+  "make_question": 129,
   "make_negation": 10,
   "adjective_agreement": 49,
   "change_tense": 31,
-  "write_essay": 18,
-  "write_letter": 12
+  "write_essay": 21,
+  "write_letter": 14
  },
  "byLevel": {
   "A1": {
@@ -89,7 +89,7 @@
    "exercises": 1523
   },
   "B1": {
-   "lessons": 60,
+   "lessons": 75,
    "modules": [
     1,
     2,
@@ -110,10 +110,15 @@
     17,
     18,
     19,
-    20
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
    ],
-   "words": 524,
-   "exercises": 1491
+   "words": 661,
+   "exercises": 1870
   }
  },
  "lessonList": [
@@ -1523,6 +1528,111 @@
    "words": 10,
    "exercises": 25,
    "dialogues": 0
+  },
+  {
+   "id": "B1-M21-L01",
+   "title": "Banken, Vipps og regninger",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M21-L02",
+   "title": "Jo mer man sparer …: Budget",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M21-L03",
+   "title": "Boligmarkedet: uansett hva det koster",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M22-L01",
+   "title": "Jul, påske og 17. mai",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M22-L02",
+   "title": "Matpakke og dugnad: Bräuche",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M22-L03",
+   "title": "Ibsen, Munch og Grieg",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M23-L01",
+   "title": "Nyhetene: ifølge politiet",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M23-L02",
+   "title": "Å google, å dele, å laste ned",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M23-L03",
+   "title": "Overskrifter og avisartikler",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M24-L01",
+   "title": "Gratulerer og kondolerer: private Nachrichten",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M24-L02",
+   "title": "Et klagebrev",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M24-L03",
+   "title": "Søknadsbrevet",
+   "words": 10,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M25-L01",
+   "title": "Liksom, altså, sånn: Umgangssprache",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M25-L02",
+   "title": "Da, jo, vel, nå: kleine Wörter",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M25-L03",
+   "title": "Hæ? Unnskyld, hva sa du?",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 1
   }
  ]
 }

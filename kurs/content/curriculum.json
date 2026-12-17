@@ -1250,31 +1250,96 @@
      "id": "B1-M21",
      "number": 21,
      "title": "Finanzen und Alltagsökonomie",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M21-L01",
+       "title": "Banken, Vipps og regninger"
+      },
+      {
+       "id": "B1-M21-L02",
+       "title": "Jo mer man sparer …: Budget"
+      },
+      {
+       "id": "B1-M21-L03",
+       "title": "Boligmarkedet: uansett hva det koster"
+      }
+     ]
     },
     {
      "id": "B1-M22",
      "number": 22,
      "title": "Kultur und Traditionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M22-L01",
+       "title": "Jul, påske og 17. mai"
+      },
+      {
+       "id": "B1-M22-L02",
+       "title": "Matpakke og dugnad: Bräuche"
+      },
+      {
+       "id": "B1-M22-L03",
+       "title": "Ibsen, Munch og Grieg"
+      }
+     ]
     },
     {
      "id": "B1-M23",
      "number": 23,
      "title": "Nachrichten und Medien",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M23-L01",
+       "title": "Nyhetene: ifølge politiet"
+      },
+      {
+       "id": "B1-M23-L02",
+       "title": "Å google, å dele, å laste ned"
+      },
+      {
+       "id": "B1-M23-L03",
+       "title": "Overskrifter og avisartikler"
+      }
+     ]
     },
     {
      "id": "B1-M24",
      "number": 24,
      "title": "Formelle und informelle Korrespondenz",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M24-L01",
+       "title": "Gratulerer og kondolerer: private Nachrichten"
+      },
+      {
+       "id": "B1-M24-L02",
+       "title": "Et klagebrev"
+      },
+      {
+       "id": "B1-M24-L03",
+       "title": "Søknadsbrevet"
+      }
+     ]
     },
     {
      "id": "B1-M25",
      "number": 25,
      "title": "Natürliche gesprochene Sprache verstehen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M25-L01",
+       "title": "Liksom, altså, sånn: Umgangssprache"
+      },
+      {
+       "id": "B1-M25-L02",
+       "title": "Da, jo, vel, nå: kleine Wörter"
+      },
+      {
+       "id": "B1-M25-L03",
+       "title": "Hæ? Unnskyld, hva sa du?"
+      }
+     ]
     },
     {
      "id": "B1-M26",

@@ -1,0 +1,578 @@
+{
+ "id": "B1-M24-L02",
+ "level": "B1",
+ "module": 24,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Et klagebrev",
+ "objectives": [
+  "Eine schriftliche Beschwerde sachlich aufbauen",
+  "Forderungen höflich, aber bestimmt formulieren",
+  "Rechte als Kunde (reklamasjon, angrerett) kennen"
+ ],
+ "prerequisites": [
+  "B1-M24-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-klage",
+   "title": "Sich schriftlich beschweren",
+   "explanation": [
+    "Aufbau: 1. Bezug (Jeg kjøpte … den …, ordrenummer …). 2. Problem (Dessverre viste det seg at …). 3. Was du schon getan hast. 4. Forderung. 5. Frist. 6. Gruß.",
+    "Problem sachlich: Dessverre fungerer ikke … – Varen var skadet da jeg mottok den. – Jeg er ikke fornøyd med …",
+    "Forderung höflich: Jeg ber om at … (Ich bitte darum, dass …) – Jeg forventer at … – Jeg ville satt pris på om dere kunne …",
+    "Bestimmt: Jeg krever pengene tilbake. – I henhold til forbrukerkjøpsloven har jeg rett til …",
+    "Frist: Jeg ber om svar innen 14 dager.",
+    "Rechte: reklamasjon (Mängelrüge, bis 2–5 Jahre), angrerett (Widerrufsrecht 14 Tage beim Onlinekauf), heve kjøpet (vom Kauf zurücktreten)."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Formulierung"
+    ],
+    "rows": [
+     [
+      "Bezug",
+      "Jeg viser til ordre nr. 12345."
+     ],
+     [
+      "Problem",
+      "Dessverre viste det seg at …"
+     ],
+     [
+      "Bitte",
+      "Jeg ber om at dere …"
+     ],
+     [
+      "Forderung",
+      "Jeg krever å få pengene tilbake."
+     ],
+     [
+      "Höflich",
+      "Jeg ville satt pris på om …"
+     ],
+     [
+      "Frist",
+      "Jeg ber om svar innen 14 dager."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Dessverre viste det seg at jakken hadde et hull.",
+     "de": "Leider stellte sich heraus, dass die Jacke ein Loch hatte."
+    },
+    {
+     "no": "Jeg ber om at dere sender en ny vare.",
+     "de": "Ich bitte darum, dass Sie eine neue Ware schicken."
+    },
+    {
+     "no": "Jeg ville satt pris på et raskt svar.",
+     "de": "Ich würde mich über eine schnelle Antwort freuen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg ber om at dere sender ikke …",
+     "right": "Jeg ber om at dere ikke sender …",
+     "why": "Nebensatz: ikke vor dem Verb."
+    },
+    {
+     "wrong": "Jeg krever pengene mine tilbake nå!!!",
+     "right": "Jeg krever å få pengene tilbake.",
+     "why": "Sachlich bleiben."
+    },
+    {
+     "wrong": "Jeg ville sette pris på …",
+     "right": "Jeg ville satt pris på …",
+     "why": "Konditional: ville + Partizip."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "reklamasjon",
+   "gender": "m",
+   "translation": "Mängelrüge, Reklamation",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "reklamasjonen",
+    "indefPl": "reklamasjoner",
+    "defPl": "reklamasjonene"
+   },
+   "example": "Jeg har sendt en reklamasjon.",
+   "exampleTranslation": "Ich habe eine Reklamation geschickt."
+  },
+  {
+   "word": "angrerett",
+   "gender": "m",
+   "translation": "Widerrufsrecht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "angreretten",
+    "indefPl": "angreretter",
+    "defPl": "angrerettene"
+   },
+   "example": "Du har 14 dagers angrerett.",
+   "exampleTranslation": "Du hast 14 Tage Widerrufsrecht."
+  },
+  {
+   "word": "vare",
+   "gender": "m",
+   "translation": "Ware",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "varen",
+    "indefPl": "varer",
+    "defPl": "varene"
+   },
+   "example": "Varen kom i ødelagt emballasje.",
+   "exampleTranslation": "Die Ware kam in beschädigter Verpackung."
+  },
+  {
+   "word": "kvittering",
+   "gender": "m",
+   "translation": "Quittung, Kassenbon",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvitteringen",
+    "indefPl": "kvitteringer",
+    "defPl": "kvitteringene"
+   },
+   "example": "Ta vare på kvitteringen.",
+   "exampleTranslation": "Bewahre die Quittung auf."
+  },
+  {
+   "word": "erstatning",
+   "gender": "m",
+   "translation": "Ersatz, Entschädigung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "erstatningen",
+    "indefPl": "erstatninger",
+    "defPl": "erstatningene"
+   },
+   "example": "Jeg ber om erstatning.",
+   "exampleTranslation": "Ich bitte um Entschädigung."
+  },
+  {
+   "word": "kundeservice",
+   "gender": "m",
+   "translation": "Kundenservice",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kundeservicen",
+    "indefPl": "kundeservicer",
+    "defPl": "kundeservicene"
+   },
+   "example": "Kundeservice svarer ikke.",
+   "exampleTranslation": "Der Kundenservice antwortet nicht."
+  },
+  {
+   "word": "kreve",
+   "translation": "fordern, verlangen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krever",
+    "preteritum": "krevde",
+    "perfektum": "har krevd"
+   },
+   "example": "Jeg krever å få pengene tilbake.",
+   "exampleTranslation": "Ich verlange, das Geld zurückzubekommen."
+  },
+  {
+   "word": "be om",
+   "translation": "bitten um",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ber om",
+    "preteritum": "ba om",
+    "perfektum": "har bedt om"
+   },
+   "example": "Jeg ba om en ny vare.",
+   "exampleTranslation": "Ich bat um eine neue Ware."
+  },
+  {
+   "word": "forvente",
+   "translation": "erwarten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forventer",
+    "preteritum": "forventet",
+    "perfektum": "har forventet"
+   },
+   "example": "Jeg forventer et svar innen fredag.",
+   "exampleTranslation": "Ich erwarte eine Antwort bis Freitag."
+  },
+  {
+   "word": "mangelfull",
+   "translation": "mangelhaft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mangelfullt",
+    "plural": "mangelfulle"
+   },
+   "example": "Varen var mangelfull.",
+   "exampleTranslation": "Die Ware war mangelhaft."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg viser til ordre nr. 48211 fra 3. februar.",
+   "de": "Ich beziehe mich auf Bestellung Nr. 48211 vom 3. Februar."
+  },
+  {
+   "no": "Jeg har allerede kontaktet kundeservice to ganger.",
+   "de": "Ich habe den Kundenservice bereits zweimal kontaktiert."
+  },
+  {
+   "no": "Jeg ber om å få en ny vare eller pengene tilbake.",
+   "de": "Ich bitte darum, eine neue Ware oder das Geld zurückzubekommen."
+  },
+  {
+   "no": "Vedlagt følger kopi av kvitteringen og bilder av skaden.",
+   "de": "Anbei eine Kopie der Quittung und Fotos des Schadens."
+  },
+  {
+   "no": "Jeg forventer svar innen 14 dager.",
+   "de": "Ich erwarte eine Antwort innerhalb von 14 Tagen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M24-L02-E01",
+   "type": "reading",
+   "title": "Klage på hotellopphold",
+   "text": [
+    {
+     "no": "Emne: Klage på opphold 12.–14. juli, bestillingsnummer 7731",
+     "de": "Betreff: Beschwerde über den Aufenthalt 12.–14. Juli, Buchungsnummer 7731"
+    },
+    {
+     "no": "Hei, jeg viser til oppholdet mitt på hotellet deres i juli.",
+     "de": "Hallo, ich beziehe mich auf meinen Aufenthalt in Ihrem Hotel im Juli."
+    },
+    {
+     "no": "Jeg hadde bestilt et rom med havutsikt, men fikk et rom mot parkeringsplassen.",
+     "de": "Ich hatte ein Zimmer mit Meerblick gebucht, bekam aber ein Zimmer zum Parkplatz."
+    },
+    {
+     "no": "Dessuten fungerte ikke dusjen, og resepsjonen gjorde ingenting selv om jeg klaget to ganger.",
+     "de": "Außerdem funktionierte die Dusche nicht, und die Rezeption tat nichts, obwohl ich mich zweimal beschwert habe."
+    },
+    {
+     "no": "Jeg ber derfor om å få tilbake prisforskjellen og en rabatt for dusjen, totalt 1 200 kroner.",
+     "de": "Ich bitte daher um Erstattung der Preisdifferenz und einen Rabatt für die Dusche, insgesamt 1 200 Kronen."
+    },
+    {
+     "no": "Jeg ber om svar innen 14 dager. Med vennlig hilsen, Klaus Becker",
+     "de": "Ich bitte um Antwort innerhalb von 14 Tagen. Mit freundlichen Grüßen, Klaus Becker"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was hatte Klaus gebucht?",
+     "options": [
+      "Ein Zimmer mit Meerblick",
+      "Ein Zimmer zum Parkplatz",
+      "Eine Suite"
+     ],
+     "answer": "Ein Zimmer mit Meerblick"
+    },
+    {
+     "q": "Was funktionierte nicht?",
+     "options": [
+      "Die Dusche",
+      "Das WLAN",
+      "Die Heizung"
+     ],
+     "answer": "Die Dusche"
+    },
+    {
+     "q": "Wie viel fordert er?",
+     "options": [
+      "1 200 Kronen",
+      "12 000 Kronen",
+      "Den ganzen Preis"
+     ],
+     "answer": "1 200 Kronen"
+    }
+   ]
+  },
+  {
+   "id": "B1-M24-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ viste det seg at varen var skadet.",
+   "sentenceTranslation": "Leider stellte sich heraus, dass die Ware beschädigt war.",
+   "options": [
+    "Dessverre",
+    "Heldigvis",
+    "Derfor"
+   ],
+   "answer": "Dessverre",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ om at dere sender en ny.",
+   "sentenceTranslation": "Ich bitte darum, dass Sie eine neue schicken.",
+   "options": [
+    "ber",
+    "spør",
+    "krever"
+   ],
+   "answer": "ber",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ville ___ pris på et raskt svar.",
+   "sentenceTranslation": "Ich würde mich über eine schnelle Antwort freuen.",
+   "options": [
+    "satt",
+    "sette",
+    "satte"
+   ],
+   "answer": "satt",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E05",
+   "type": "choose_word",
+   "sentence": "Du har 14 dagers ___.",
+   "sentenceTranslation": "Du hast 14 Tage Widerrufsrecht.",
+   "options": [
+    "angrerett",
+    "reklamasjon",
+    "erstatning"
+   ],
+   "answer": "angrerett",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E06",
+   "type": "choose_word",
+   "sentence": "Ta vare på ___.",
+   "sentenceTranslation": "Bewahre die Quittung auf.",
+   "options": [
+    "kvitteringen",
+    "varen",
+    "kundeservice"
+   ],
+   "answer": "kvitteringen",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E07",
+   "type": "choose_word",
+   "sentence": "Jeg ___ et svar innen fredag.",
+   "sentenceTranslation": "Ich erwarte eine Antwort bis Freitag.",
+   "options": [
+    "forventer",
+    "ber",
+    "venter"
+   ],
+   "answer": "forventer",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E08",
+   "type": "verb_conjugation",
+   "question": "be – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "ba"
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E09",
+   "type": "verb_conjugation",
+   "question": "be – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har bedt"
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg ber om at dere ringer ikke etter klokka åtte.",
+   "accepted": [
+    "Jeg ber om at dere ikke ringer etter klokka åtte."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor dem Verb.",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg ville sette pris på et svar.",
+   "accepted": [
+    "Jeg ville satt pris på et svar."
+   ],
+   "errorKind": "form",
+   "explanation": "ville + Partizip (satt).",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg krevde å fått pengene tilbake.",
+   "accepted": [
+    "Jeg krevde å få pengene tilbake."
+   ],
+   "errorKind": "form",
+   "explanation": "å + Infinitiv.",
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E13",
+   "type": "make_question",
+   "prompt": "Höflichkeit",
+   "question": "Send meg pengene tilbake!",
+   "questionNote": "Formuliere höflich und sachlich.",
+   "accepted": [
+    "Jeg ber om å få pengene tilbake.",
+    "Jeg ber om at dere sender pengene tilbake.",
+    "Jeg ville satt pris på om dere sendte pengene tilbake."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ich bitte um Entschädigung.",
+   "accepted": [
+    "Jeg ber om erstatning."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E15",
+   "type": "translate_to_no",
+   "question": "Die Ware war mangelhaft.",
+   "accepted": [
+    "Varen var mangelfull."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E16",
+   "type": "translate_to_no",
+   "question": "Ich habe den Kundenservice zweimal kontaktiert.",
+   "accepted": [
+    "Jeg har kontaktet kundeservice to ganger."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E17",
+   "type": "translate_to_de",
+   "question": "Vedlagt følger kopi av kvitteringen og bilder av skaden.",
+   "accepted": [
+    "Anbei eine Kopie der Quittung und Fotos des Schadens.",
+    "Anbei finden Sie eine Kopie der Quittung und Bilder des Schadens."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E18",
+   "type": "word_input",
+   "question": "Ware",
+   "accepted": [
+    "vare"
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E19",
+   "type": "word_input",
+   "question": "Reklamation",
+   "accepted": [
+    "reklamasjon"
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E20",
+   "type": "word_input",
+   "question": "fordern, verlangen",
+   "accepted": [
+    "kreve"
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M24-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was für ein Zimmer bekam Klaus?",
+   "audio": "Jeg fikk et rom mot parkeringsplassen.",
+   "options": [
+    "Zum Parkplatz",
+    "Mit Meerblick",
+    "Ohne Fenster"
+   ],
+   "answer": "Zum Parkplatz"
+  },
+  {
+   "id": "B1-M24-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wie oft hat er sich beschwert?",
+   "audio": "Selv om jeg klaget to ganger.",
+   "options": [
+    "Zweimal",
+    "Einmal",
+    "Nie"
+   ],
+   "answer": "Zweimal"
+  },
+  {
+   "id": "B1-M24-L02-E23",
+   "type": "dictation",
+   "audio": "Dessverre viste det seg at jakken hadde et hull.",
+   "explanation": "Leider stellte sich heraus, dass die Jacke ein Loch hatte."
+  },
+  {
+   "id": "B1-M24-L02-E24",
+   "type": "dictation",
+   "audio": "Jeg ber om svar innen fjorten dager.",
+   "explanation": "Ich bitte um Antwort innerhalb von vierzehn Tagen."
+  },
+  {
+   "id": "B1-M24-L02-E25",
+   "type": "write_letter",
+   "task": "Du hast online einen Staubsauger (støvsuger) gekauft. Nach drei Wochen funktioniert er nicht mehr, und der Kundenservice antwortet nicht. Schreibe eine Beschwerde (100–120 Wörter) mit allen Teilen: Bezug, Problem, was du getan hast, Forderung, Frist, Gruß.",
+   "useWords": [
+    "jeg viser til",
+    "dessverre",
+    "jeg ber om",
+    "reklamasjon",
+    "innen",
+    "vedlagt følger"
+   ],
+   "sample": "Emne: Reklamasjon – ordre nr. 55102\n\nHei,\n\njeg viser til ordre nr. 55102 fra 2. mars, der jeg kjøpte en støvsuger av merket CleanMax for 2 499 kroner. Dessverre sluttet støvsugeren å fungere etter bare tre uker. Den starter ikke, selv om den er fulladet. Jeg har sendt to e-poster til kundeservice, men har ikke fått noe svar. I henhold til forbrukerkjøpsloven har jeg rett til reklamasjon. Jeg ber derfor om at dere sender meg en ny støvsuger eller betaler tilbake hele beløpet. Vedlagt følger kopi av kvitteringen. Jeg ber om svar innen 14 dager.\n\nMed vennlig hilsen\nSabine Wolf",
+   "criteria": [
+    "Vollständiger Aufbau.",
+    "Sachlicher Ton.",
+    "Wortstellung im Nebensatz."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M24-L02-E26",
+   "type": "speak_record",
+   "text": "Dessverre fungerer ikke varen. Jeg ber om å få pengene tilbake.",
+   "translation": "Leider funktioniert die Ware nicht. Ich bitte darum, das Geld zurückzubekommen."
+  }
+ ]
+}

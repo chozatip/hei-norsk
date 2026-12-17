@@ -1,0 +1,531 @@
+{
+ "id": "B1-M25-L02",
+ "level": "B1",
+ "module": 25,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Da, jo, vel, nå: kleine Wörter",
+ "objectives": [
+  "Die Modalpartikeln da, jo, vel und nå verstehen",
+  "Mit Partikeln freundlicher und natürlicher klingen",
+  "Die Bedeutungsnuancen im Kontext erkennen"
+ ],
+ "prerequisites": [
+  "B1-M25-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-partikler",
+   "title": "Modalpartikeln",
+   "explanation": [
+    "jo = doch, ja (bekannt): Det vet du jo. (Das weißt du doch.)",
+    "vel = wohl, doch (Vermutung, Bitte um Bestätigung): Du kommer vel? (Du kommst doch, oder?) – Det går vel bra. (Das wird schon gut gehen.)",
+    "da = am Satzende: macht Fragen/Aufforderungen weicher oder drückt Ungeduld aus: Kom igjen, da! (Na komm schon!) – Hva skal vi gjøre, da? (Was machen wir denn?) – Takk, da! (Na dann danke!)",
+    "nå = verstärkt, oft am Anfang: Nå må du slutte! – Det er nå engang sånn. (So ist es nun mal.)",
+    "altså = also, nämlich (Erklärung, Betonung): Jeg mener altså at … – Nei, altså!",
+    "Stellung im Hauptsatz: jo, vel nach dem Verb (vor ikke): Det er jo ikke sant. – Du har vel ikke glemt det?"
+   ],
+   "table": {
+    "head": [
+     "Partikel",
+     "Funktion",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "jo",
+      "bekannt, «doch»",
+      "Vi har jo tid."
+     ],
+     [
+      "vel",
+      "Vermutung, «wohl»",
+      "Hun er vel hjemme nå."
+     ],
+     [
+      "da (Ende)",
+      "weicher / ungeduldig",
+      "Kom igjen, da!"
+     ],
+     [
+      "nå",
+      "Betonung",
+      "Nå holder det!"
+     ],
+     [
+      "altså",
+      "Erklärung",
+      "Det er altså ikke så lett."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du har jo nøkkel, har du ikke?",
+     "de": "Du hast doch einen Schlüssel, oder nicht?"
+    },
+    {
+     "no": "Det går vel bra.",
+     "de": "Das wird schon gut gehen."
+    },
+    {
+     "no": "Hva gjør vi nå, da?",
+     "de": "Was machen wir denn jetzt?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er ikke jo sant.",
+     "right": "Det er jo ikke sant.",
+     "why": "jo vor ikke."
+    },
+    {
+     "wrong": "Vel du kommer?",
+     "right": "Du kommer vel?",
+     "why": "vel nach dem Verb."
+    },
+    {
+     "wrong": "Da kom igjen!",
+     "right": "Kom igjen, da!",
+     "why": "da als Partikel am Ende."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "jo",
+   "translation": "doch, ja (Partikel)",
+   "partOfSpeech": "adv",
+   "example": "Vi har jo god tid.",
+   "exampleTranslation": "Wir haben doch viel Zeit."
+  },
+  {
+   "word": "vel",
+   "translation": "wohl, doch (Partikel)",
+   "partOfSpeech": "adv",
+   "example": "Du har vel spist?",
+   "exampleTranslation": "Du hast doch gegessen, oder?"
+  },
+  {
+   "word": "altså",
+   "translation": "also, nämlich",
+   "partOfSpeech": "adv",
+   "example": "Nei, altså, det går ikke.",
+   "exampleTranslation": "Nein, also, das geht nicht."
+  },
+  {
+   "word": "kom igjen",
+   "translation": "komm schon, los",
+   "partOfSpeech": "phrase",
+   "example": "Kom igjen, vi er sent ute!",
+   "exampleTranslation": "Komm schon, wir sind spät dran!"
+  },
+  {
+   "word": "det er nå engang sånn",
+   "translation": "so ist es nun mal",
+   "partOfSpeech": "phrase",
+   "example": "Det er nå engang sånn i Norge.",
+   "exampleTranslation": "So ist es in Norwegen nun mal."
+  },
+  {
+   "word": "det går vel bra",
+   "translation": "das wird schon gut gehen",
+   "partOfSpeech": "phrase",
+   "example": "Ikke vær nervøs, det går vel bra.",
+   "exampleTranslation": "Sei nicht nervös, das wird schon gut gehen."
+  },
+  {
+   "word": "nå holder det",
+   "translation": "jetzt reicht es",
+   "partOfSpeech": "phrase",
+   "example": "Nå holder det! Slutt å krangle!",
+   "exampleTranslation": "Jetzt reicht es! Hört auf zu streiten!"
+  },
+  {
+   "word": "krangle",
+   "translation": "streiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krangler",
+    "preteritum": "kranglet",
+    "perfektum": "har kranglet"
+   },
+   "example": "Barna krangler hele tiden.",
+   "exampleTranslation": "Die Kinder streiten die ganze Zeit."
+  },
+  {
+   "word": "mase",
+   "translation": "nerven, quengeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "maser",
+    "preteritum": "maset",
+    "perfektum": "har maset"
+   },
+   "example": "Ikke mas!",
+   "exampleTranslation": "Quengel nicht!"
+  },
+  {
+   "word": "nervøs",
+   "translation": "nervös",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nervøst",
+    "plural": "nervøse"
+   },
+   "example": "Jeg er så nervøs før eksamen.",
+   "exampleTranslation": "Ich bin vor der Prüfung so nervös."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Du kommer vel på festen?",
+   "de": "Du kommst doch zur Party, oder?"
+  },
+  {
+   "no": "Det sa jeg jo!",
+   "de": "Das habe ich doch gesagt!"
+  },
+  {
+   "no": "Slutt å mase, da!",
+   "de": "Hör doch auf zu quengeln!"
+  },
+  {
+   "no": "Det er nå engang sånn.",
+   "de": "So ist es nun mal."
+  },
+  {
+   "no": "Jeg mener altså ikke at det er feil.",
+   "de": "Ich meine also nicht, dass es falsch ist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Før eksamen",
+   "situation": "Ein Vater spricht mit seiner Tochter.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Far",
+    "B": "Nora"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er du klar? Du har vel pakket sekken?",
+     "translation": "Bist du bereit? Du hast doch den Rucksack gepackt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja da. Men jeg er så nervøs.",
+     "translation": "Ja, ja. Aber ich bin so nervös."
+    },
+    {
+     "speaker": "A",
+     "text": "Du har jo lest masse. Det går vel bra.",
+     "translation": "Du hast doch viel gelernt. Das wird schon gut gehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Hva om jeg glemmer alt, da?",
+     "translation": "Und was, wenn ich alles vergesse?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det gjør du ikke. Kom igjen, da, bussen går om fem minutter!",
+     "translation": "Das tust du nicht. Komm schon, der Bus fährt in fünf Minuten!"
+    },
+    {
+     "speaker": "B",
+     "text": "Ok, ok, ikke mas! Ha det!",
+     "translation": "Okay, okay, nerv nicht! Tschüss!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M25-L02-E01",
+   "type": "choose_word",
+   "sentence": "Det vet du ___!",
+   "sentenceTranslation": "Das weißt du doch!",
+   "options": [
+    "jo",
+    "da",
+    "vel at"
+   ],
+   "answer": "jo",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E02",
+   "type": "choose_word",
+   "sentence": "Du kommer ___? (Vermutung)",
+   "sentenceTranslation": "Du kommst doch, oder?",
+   "options": [
+    "vel",
+    "jo",
+    "altså"
+   ],
+   "answer": "vel",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E03",
+   "type": "choose_word",
+   "sentence": "Kom igjen, ___!",
+   "sentenceTranslation": "Na komm schon!",
+   "options": [
+    "da",
+    "jo",
+    "vel"
+   ],
+   "answer": "da",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ holder det!",
+   "sentenceTranslation": "Jetzt reicht es!",
+   "options": [
+    "Nå",
+    "Da",
+    "Jo"
+   ],
+   "answer": "Nå",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er ___ ikke sant!",
+   "sentenceTranslation": "Das ist doch nicht wahr!",
+   "options": [
+    "jo",
+    "vel da",
+    "altså at"
+   ],
+   "answer": "jo",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E06",
+   "type": "choose_word",
+   "sentence": "Barna ___ hele tiden.",
+   "sentenceTranslation": "Die Kinder streiten die ganze Zeit.",
+   "options": [
+    "krangler",
+    "maser seg",
+    "kranglet seg"
+   ],
+   "answer": "krangler",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was drückt «Det går vel bra» aus?",
+   "questionLang": "de",
+   "options": [
+    "Beruhigung: Das wird schon gut gehen.",
+    "Sicherheit: Das geht garantiert gut.",
+    "Angst: Das geht schief."
+   ],
+   "answer": "Beruhigung: Das wird schon gut gehen.",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Wie klingt «Hva skal vi gjøre, da?»",
+   "questionLang": "de",
+   "options": [
+    "Weicher, wie «Was machen wir denn?»",
+    "Sehr formell",
+    "Wie ein Befehl"
+   ],
+   "answer": "Weicher, wie «Was machen wir denn?»",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E09",
+   "type": "build_sentence",
+   "question": "Das ist doch nicht wahr.",
+   "tokens": [
+    "Det",
+    "er",
+    "jo",
+    "ikke",
+    "sant",
+    "."
+   ],
+   "distractors": [
+    "ikke jo"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E10",
+   "type": "build_sentence",
+   "question": "Du hast es doch nicht vergessen?",
+   "tokens": [
+    "Du",
+    "har",
+    "vel",
+    "ikke",
+    "glemt",
+    "det",
+    "?"
+   ],
+   "distractors": [
+    "ikke vel"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E11",
+   "type": "fix_error",
+   "question": "Det er ikke jo så farlig.",
+   "accepted": [
+    "Det er jo ikke så farlig."
+   ],
+   "errorKind": "order",
+   "explanation": "jo vor ikke.",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E12",
+   "type": "fix_error",
+   "question": "Vel du har spist?",
+   "accepted": [
+    "Du har vel spist?"
+   ],
+   "errorKind": "order",
+   "explanation": "vel nach dem Verb.",
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E13",
+   "type": "translate_to_no",
+   "question": "Das habe ich doch gesagt!",
+   "accepted": [
+    "Det sa jeg jo!",
+    "Jeg sa jo det!"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E14",
+   "type": "translate_to_no",
+   "question": "So ist es nun mal.",
+   "accepted": [
+    "Det er nå engang sånn.",
+    "Sånn er det nå engang."
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich bin so nervös.",
+   "accepted": [
+    "Jeg er så nervøs."
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E16",
+   "type": "translate_to_de",
+   "question": "Slutt å mase, da!",
+   "accepted": [
+    "Hör doch auf zu quengeln!",
+    "Hör doch auf zu nerven!"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E17",
+   "type": "word_input",
+   "question": "streiten",
+   "accepted": [
+    "krangle"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E18",
+   "type": "word_input",
+   "question": "nervös",
+   "accepted": [
+    "nervøs"
+   ],
+   "rule": "B1-partikler"
+  },
+  {
+   "id": "B1-M25-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was glaubt der Vater?",
+   "audio": "Du har jo lest masse. Det går vel bra.",
+   "options": [
+    "Es wird gut gehen.",
+    "Sie hat zu wenig gelernt.",
+    "Sie sollte zu Hause bleiben."
+   ],
+   "answer": "Es wird gut gehen."
+  },
+  {
+   "id": "B1-M25-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Bus?",
+   "audio": "Bussen går om fem minutter!",
+   "options": [
+    "In fünf Minuten",
+    "In fünfzehn Minuten",
+    "Jetzt"
+   ],
+   "answer": "In fünf Minuten"
+  },
+  {
+   "id": "B1-M25-L02-E21",
+   "type": "dictation",
+   "audio": "Du har jo nøkkel, har du ikke?",
+   "explanation": "Du hast doch einen Schlüssel, oder nicht?"
+  },
+  {
+   "id": "B1-M25-L02-E22",
+   "type": "dictation",
+   "audio": "Det går vel bra.",
+   "explanation": "Das wird schon gut gehen."
+  },
+  {
+   "id": "B1-M25-L02-E23",
+   "type": "dialogue_build",
+   "task": "Schreibe einen kurzen Alltagsdialog (6–8 Zeilen), z. B. zwei Mitbewohner, die zu spät zum Konzert kommen. Benutze jo, vel, da und nå mindestens je einmal.",
+   "useWords": [
+    "jo",
+    "vel",
+    "da",
+    "nå",
+    "kom igjen"
+   ],
+   "sample": "A: Er du ferdig snart? Konserten starter jo klokka åtte!\nB: Ja da, jeg må bare finne skoene.\nA: Du har vel ikke mistet billettene også?\nB: Nei, de er på mobilen. Slapp av, da!\nA: Nå er klokka halv åtte. Kom igjen!\nB: Ok, ok. Vi rekker det vel, det er jo bare ti minutter å gå.",
+   "criteria": [
+    "Partikeln natürlich eingesetzt.",
+    "Stellung korrekt."
+   ]
+  },
+  {
+   "id": "B1-M25-L02-E24",
+   "type": "speak_record",
+   "text": "Du har jo lest masse, det går vel bra. Kom igjen, da!",
+   "translation": "Du hast doch viel gelernt, das wird schon gut gehen. Komm schon!"
+  }
+ ]
+}

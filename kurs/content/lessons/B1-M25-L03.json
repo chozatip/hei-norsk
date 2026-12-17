@@ -1,0 +1,560 @@
+{
+ "id": "B1-M25-L03",
+ "level": "B1",
+ "module": 25,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hæ? Unnskyld, hva sa du?",
+ "objectives": [
+  "Bei schnellem Sprechen höflich nachfragen",
+  "Typische Zusammenziehungen im gesprochenen Norwegisch verstehen",
+  "Zeit gewinnen und das Gespräch aufrechterhalten"
+ ],
+ "prerequisites": [
+  "B1-M25-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-oppklaring",
+   "title": "Nachfragen und Zeit gewinnen",
+   "explanation": [
+    "Nachfragen: Unnskyld, hva sa du? – Kan du gjenta det? – Kan du snakke litt saktere? – Hva betyr «…»? – Hæ? (sehr informell)",
+    "Verständnis prüfen: Mener du at …? – Så du sier at …? – Har jeg forstått det riktig?",
+    "Zeit gewinnen: Hmm, la meg se … – Hva skal jeg si … – Det er et godt spørsmål. – Vent litt …",
+    "Wort fehlt: Hva heter det igjen …? – Jeg kommer ikke på ordet. – Det er sånn … som man bruker til å …",
+    "Schnelles Sprechen: «har du» → «ha’ru», «skal vi» → «ska’vi», «hva er det» → «hæ’re», «vet du» → «veit’u», «ikke sant» → «ikke sant / kesant»."
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "nicht verstanden",
+      "Unnskyld, hva sa du?"
+     ],
+     [
+      "zu schnell",
+      "Kan du snakke litt saktere?"
+     ],
+     [
+      "Wort unbekannt",
+      "Hva betyr «dugnad»?"
+     ],
+     [
+      "prüfen",
+      "Mener du at …?"
+     ],
+     [
+      "Zeit gewinnen",
+      "La meg se …"
+     ],
+     [
+      "Wort fehlt",
+      "Jeg kommer ikke på ordet."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Unnskyld, kan du snakke litt saktere?",
+     "de": "Entschuldigung, kannst du etwas langsamer sprechen?"
+    },
+    {
+     "no": "Mener du at vi skal møtes i morgen i stedet?",
+     "de": "Meinst du, dass wir uns stattdessen morgen treffen sollen?"
+    },
+    {
+     "no": "Jeg kommer ikke på ordet – det er sånn man åpner flasker med.",
+     "de": "Mir fällt das Wort nicht ein – das ist so ein Ding, mit dem man Flaschen öffnet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kan du snakke mer sakte?",
+     "right": "Kan du snakke litt saktere?",
+     "why": "Üblich: litt saktere."
+    },
+    {
+     "wrong": "Hva mener «dugnad»?",
+     "right": "Hva betyr «dugnad»?",
+     "why": "Wort → betyr; Person → mener."
+    },
+    {
+     "wrong": "Jeg kommer ikke til ordet.",
+     "right": "Jeg kommer ikke på ordet.",
+     "why": "komme på = einfallen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hva sa du",
+   "translation": "was hast du gesagt",
+   "partOfSpeech": "phrase",
+   "example": "Unnskyld, hva sa du?",
+   "exampleTranslation": "Entschuldigung, was hast du gesagt?"
+  },
+  {
+   "word": "litt saktere",
+   "translation": "etwas langsamer",
+   "partOfSpeech": "phrase",
+   "example": "Kan du snakke litt saktere?",
+   "exampleTranslation": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "word": "gjenta",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjentar",
+    "preteritum": "gjentok",
+    "perfektum": "har gjentatt"
+   },
+   "example": "Kan du gjenta spørsmålet?",
+   "exampleTranslation": "Kannst du die Frage wiederholen?"
+  },
+  {
+   "word": "komme på",
+   "translation": "einfallen; sich erinnern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer på",
+    "preteritum": "kom på",
+    "perfektum": "har kommet på"
+   },
+   "example": "Jeg kommer ikke på navnet hennes.",
+   "exampleTranslation": "Mir fällt ihr Name nicht ein."
+  },
+  {
+   "word": "bety",
+   "translation": "bedeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betyr",
+    "preteritum": "betydde",
+    "perfektum": "har betydd"
+   },
+   "example": "Hva betyr dette ordet?",
+   "exampleTranslation": "Was bedeutet dieses Wort?"
+  },
+  {
+   "word": "la meg se",
+   "translation": "lass mich sehen / mal sehen",
+   "partOfSpeech": "phrase",
+   "example": "La meg se … jeg tror det var i mai.",
+   "exampleTranslation": "Lass mich überlegen … ich glaube, es war im Mai."
+  },
+  {
+   "word": "hæ",
+   "translation": "hä? (sehr informell)",
+   "partOfSpeech": "phrase",
+   "example": "Hæ? Hva sa du?",
+   "exampleTranslation": "Hä? Was hast du gesagt?"
+  },
+  {
+   "word": "uttale",
+   "gender": "m",
+   "translation": "Aussprache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttalen",
+    "indefPl": "uttaler",
+    "defPl": "uttalene"
+   },
+   "example": "Uttalen er det vanskeligste.",
+   "exampleTranslation": "Die Aussprache ist das Schwierigste."
+  },
+  {
+   "word": "misforståelse",
+   "gender": "m",
+   "translation": "Missverständnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "misforståelsen",
+    "indefPl": "misforståelser",
+    "defPl": "misforståelsene"
+   },
+   "example": "Det må være en misforståelse.",
+   "exampleTranslation": "Das muss ein Missverständnis sein."
+  },
+  {
+   "word": "korketrekker",
+   "gender": "m",
+   "translation": "Korkenzieher",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "korketrekkeren",
+    "indefPl": "korketrekkere",
+    "defPl": "korketrekkerne"
+   },
+   "example": "Har du en korketrekker?",
+   "exampleTranslation": "Hast du einen Korkenzieher?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har jeg forstått det riktig at butikken er stengt?",
+   "de": "Habe ich richtig verstanden, dass das Geschäft geschlossen ist?"
+  },
+  {
+   "no": "Det er et godt spørsmål. La meg tenke litt.",
+   "de": "Das ist eine gute Frage. Lass mich kurz nachdenken."
+  },
+  {
+   "no": "Hva heter det igjen … korketrekker!",
+   "de": "Wie heißt das noch mal … Korkenzieher!"
+  },
+  {
+   "no": "Det var nok en misforståelse.",
+   "de": "Das war wohl ein Missverständnis."
+  },
+  {
+   "no": "Han snakket så fort at jeg ikke forsto noe.",
+   "de": "Er sprach so schnell, dass ich nichts verstand."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Telefonen fra legekontoret",
+   "situation": "Ein Patient versteht die Sekretärin nicht sofort.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sekretær",
+    "B": "Ali"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, det er fra legekontoret – vi må dessverre flytte timen din til torsdag kvart over ni.",
+     "translation": "Hallo, hier ist die Arztpraxis – wir müssen deinen Termin leider auf Donnerstag Viertel nach neun verlegen."
+    },
+    {
+     "speaker": "B",
+     "text": "Unnskyld, kan du snakke litt saktere? Hvilken dag sa du?",
+     "translation": "Entschuldigung, kannst du etwas langsamer sprechen? Welchen Tag hast du gesagt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Torsdag. Kvart over ni.",
+     "translation": "Donnerstag. Viertel nach neun."
+    },
+    {
+     "speaker": "B",
+     "text": "Så du mener at timen på tirsdag er avlyst?",
+     "translation": "Du meinst also, dass der Termin am Dienstag abgesagt ist?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, legen er dessverre syk på tirsdag.",
+     "translation": "Ja, der Arzt ist am Dienstag leider krank."
+    },
+    {
+     "speaker": "B",
+     "text": "Greit, da har jeg forstått det riktig. Torsdag passer fint.",
+     "translation": "In Ordnung, dann habe ich es richtig verstanden. Donnerstag passt gut."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M25-L03-E01",
+   "type": "choose_word",
+   "sentence": "Unnskyld, hva ___ du?",
+   "sentenceTranslation": "Entschuldigung, was hast du gesagt?",
+   "options": [
+    "sa",
+    "sier",
+    "sagt"
+   ],
+   "answer": "sa",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E02",
+   "type": "choose_word",
+   "sentence": "Kan du snakke litt ___?",
+   "sentenceTranslation": "Kannst du etwas langsamer sprechen?",
+   "options": [
+    "saktere",
+    "sakte",
+    "saktest"
+   ],
+   "answer": "saktere",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hva ___ «dugnad»?",
+   "sentenceTranslation": "Was bedeutet «dugnad»?",
+   "options": [
+    "betyr",
+    "mener",
+    "sier"
+   ],
+   "answer": "betyr",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg kommer ikke ___ ordet.",
+   "sentenceTranslation": "Mir fällt das Wort nicht ein.",
+   "options": [
+    "på",
+    "til",
+    "fra"
+   ],
+   "answer": "på",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E05",
+   "type": "choose_word",
+   "sentence": "Kan du ___ spørsmålet?",
+   "sentenceTranslation": "Kannst du die Frage wiederholen?",
+   "options": [
+    "gjenta",
+    "gjør",
+    "svare"
+   ],
+   "answer": "gjenta",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det må være en ___.",
+   "sentenceTranslation": "Das muss ein Missverständnis sein.",
+   "options": [
+    "misforståelse",
+    "misforstått",
+    "feilforståelse"
+   ],
+   "answer": "misforståelse",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi må flytte timen din til torsdag kvart over ni.",
+     "translation": "Wir müssen deinen Termin auf Donnerstag Viertel nach neun verlegen."
+    }
+   ],
+   "options": [
+    "Unnskyld, hvilken dag sa du?",
+    "Hva betyr du?",
+    "Jeg kommer ikke til."
+   ],
+   "answer": "Unnskyld, hvilken dag sa du?",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi har dugnad på lørdag.",
+     "translation": "Wir haben am Samstag Arbeitseinsatz."
+    }
+   ],
+   "options": [
+    "Hva betyr «dugnad»?",
+    "Hva mener «dugnad»?",
+    "Gjenta, da!"
+   ],
+   "answer": "Hva betyr «dugnad»?",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E09",
+   "type": "fix_error",
+   "question": "Hva mener dette ordet?",
+   "accepted": [
+    "Hva betyr dette ordet?"
+   ],
+   "errorKind": "word",
+   "explanation": "Wort → betyr.",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg kommer ikke til navnet.",
+   "accepted": [
+    "Jeg kommer ikke på navnet."
+   ],
+   "errorKind": "preposition",
+   "explanation": "komme på = einfallen.",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E11",
+   "type": "fix_error",
+   "question": "Kan du snakke mer sakte?",
+   "accepted": [
+    "Kan du snakke litt saktere?"
+   ],
+   "errorKind": "style",
+   "explanation": "Üblich: litt saktere.",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E12",
+   "type": "verb_conjugation",
+   "question": "gjenta – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "gjentok"
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E13",
+   "type": "translate_to_no",
+   "question": "Habe ich das richtig verstanden?",
+   "accepted": [
+    "Har jeg forstått det riktig?"
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E14",
+   "type": "translate_to_no",
+   "question": "Mir fällt ihr Name nicht ein.",
+   "accepted": [
+    "Jeg kommer ikke på navnet hennes."
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E15",
+   "type": "translate_to_no",
+   "question": "Das ist eine gute Frage.",
+   "accepted": [
+    "Det er et godt spørsmål."
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E16",
+   "type": "translate_to_de",
+   "question": "Han snakket så fort at jeg ikke forsto noe.",
+   "accepted": [
+    "Er sprach so schnell, dass ich nichts verstand."
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E17",
+   "type": "word_input",
+   "question": "Aussprache",
+   "accepted": [
+    "uttale"
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E18",
+   "type": "word_input",
+   "question": "wiederholen",
+   "accepted": [
+    "gjenta"
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E19",
+   "type": "word_input",
+   "question": "Korkenzieher",
+   "accepted": [
+    "korketrekker"
+   ],
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M25-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Auf welchen Tag wird der Termin verlegt?",
+   "audio": "Vi må dessverre flytte timen din til torsdag kvart over ni.",
+   "options": [
+    "Donnerstag",
+    "Dienstag",
+    "Dienstag und Donnerstag"
+   ],
+   "answer": "Donnerstag"
+  },
+  {
+   "id": "B1-M25-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Warum wird verlegt?",
+   "audio": "Legen er dessverre syk på tirsdag.",
+   "options": [
+    "Der Arzt ist krank.",
+    "Die Praxis ist voll.",
+    "Ali hat abgesagt."
+   ],
+   "answer": "Der Arzt ist krank."
+  },
+  {
+   "id": "B1-M25-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was fragt die Person?",
+   "audio": "Hæ? Hva sa du?",
+   "options": [
+    "Was hast du gesagt?",
+    "Wie spät ist es?",
+    "Wer bist du?"
+   ],
+   "answer": "Was hast du gesagt?"
+  },
+  {
+   "id": "B1-M25-L03-E23",
+   "type": "dictation",
+   "audio": "Unnskyld, kan du snakke litt saktere?",
+   "explanation": "Entschuldigung, kannst du etwas langsamer sprechen?"
+  },
+  {
+   "id": "B1-M25-L03-E24",
+   "type": "dictation",
+   "audio": "Har jeg forstått det riktig at butikken er stengt?",
+   "explanation": "Habe ich richtig verstanden, dass das Geschäft geschlossen ist?"
+  },
+  {
+   "id": "B1-M25-L03-E25",
+   "type": "open_question",
+   "task": "Was sagst du in diesen Situationen? Schreibe je einen Satz: 1. Der Busfahrer sagt etwas, du hast es nicht gehört. 2. Deine Kollegin benutzt das Wort «sjefsjef». 3. Du willst prüfen, ob das Treffen verschoben ist. 4. Dir fällt das Wort «Dosenöffner» nicht ein. 5. Jemand stellt dir eine schwierige Frage.",
+   "useWords": [
+    "hva sa du",
+    "hva betyr",
+    "mener du at",
+    "jeg kommer ikke på ordet",
+    "la meg se"
+   ],
+   "sample": "1. Unnskyld, hva sa du? 2. Hva betyr «sjefsjef»? 3. Mener du at møtet er flyttet til i morgen? 4. Jeg kommer ikke på ordet – det er sånn man åpner bokser med. 5. Det er et godt spørsmål. La meg tenke litt.",
+   "criteria": [
+    "Passende Redemittel.",
+    "Korrekte Präpositionen."
+   ]
+  },
+  {
+   "id": "B1-M25-L03-E26",
+   "type": "speak_record",
+   "text": "Unnskyld, kan du gjenta det? Jeg kommer ikke på ordet.",
+   "translation": "Entschuldigung, kannst du das wiederholen? Mir fällt das Wort nicht ein."
+  }
+ ]
+}

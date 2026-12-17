@@ -1,0 +1,510 @@
+{
+ "id": "B1-M25-L01",
+ "level": "B1",
+ "module": 25,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Liksom, altså, sånn: Umgangssprache",
+ "objectives": [
+  "Typische Füllwörter der gesprochenen Sprache erkennen",
+  "Umgangssprachliche Kurzformen verstehen",
+  "Zwischen geschriebener und gesprochener Sprache unterscheiden"
+ ],
+ "prerequisites": [
+  "B1-M24-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-muntlig",
+   "title": "Gesprochenes Norwegisch",
+   "explanation": [
+    "Füllwörter: liksom (irgendwie, sozusagen), altså (also), sånn (so), ass (= altså, Oslo-Jugend), egentlig, på en måte, typ (so etwa, jugendlich).",
+    "«sånn» ersetzt oft «slik»: Sånn er det. – en sånn bil (so ein Auto). – sånn ca. (so ungefähr).",
+    "Kurzformen beim Sprechen: ikke → «ikke/ikkje/’kke», hva er det → «hæ ’re», det er → «de’ e», jeg har → «jeg ha», har du → «ha’ru».",
+    "In vielen Dialekten: ikke → ikkje, jeg → eg/æ/je, hva → ka/kva, hvordan → koss/korleis.",
+    "Bestätigungsfragen am Satzende: …, ikke sant? / …, eller? / …, da?",
+    "Diese Wörter benutzt man NUR gesprochen oder in Chats, nicht in formellen Texten."
+   ],
+   "table": {
+    "head": [
+     "Gesprochen",
+     "Geschrieben/Standard",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "liksom",
+      "(ohne)",
+      "irgendwie, so"
+     ],
+     [
+      "sånn",
+      "slik",
+      "so"
+     ],
+     [
+      "typ",
+      "omtrent / for eksempel",
+      "so etwa"
+     ],
+     [
+      "ass",
+      "altså",
+      "echt, also"
+     ],
+     [
+      "ka / kva",
+      "hva",
+      "was"
+     ],
+     [
+      "eg / æ",
+      "jeg",
+      "ich"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var liksom ikke så morsomt.",
+     "de": "Es war irgendwie nicht so lustig."
+    },
+    {
+     "no": "Vi kommer sånn ca. klokka åtte.",
+     "de": "Wir kommen so ungefähr um acht."
+    },
+    {
+     "no": "Det var kjempebra, ass!",
+     "de": "Das war echt super!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "(Bewerbung) Jeg er liksom flink med tall.",
+     "right": "Jeg er flink med tall.",
+     "why": "Füllwörter nicht in formellen Texten."
+    },
+    {
+     "wrong": "en slik bil (im Gespräch steif)",
+     "right": "en sånn bil",
+     "why": "Gesprochen: sånn."
+    },
+    {
+     "wrong": "Ka heiter du? (im Bokmål-Text)",
+     "right": "Hva heter du?",
+     "why": "Dialekt verstehen, Bokmål schreiben."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "liksom",
+   "translation": "irgendwie, sozusagen",
+   "partOfSpeech": "adv",
+   "example": "Hun var liksom litt sur.",
+   "exampleTranslation": "Sie war irgendwie ein bisschen schlecht gelaunt."
+  },
+  {
+   "word": "sånn",
+   "translation": "so, solch",
+   "partOfSpeech": "adv",
+   "example": "Sånn er det bare.",
+   "exampleTranslation": "So ist es eben."
+  },
+  {
+   "word": "typ",
+   "translation": "so etwa, quasi (jugendlich)",
+   "partOfSpeech": "adv",
+   "example": "Det tok typ to timer.",
+   "exampleTranslation": "Es dauerte so etwa zwei Stunden."
+  },
+  {
+   "word": "ass",
+   "translation": "echt, also (jugendlich, Oslo)",
+   "partOfSpeech": "adv",
+   "example": "Den filmen var bra, ass.",
+   "exampleTranslation": "Der Film war echt gut."
+  },
+  {
+   "word": "sånn ca.",
+   "translation": "so ungefähr",
+   "partOfSpeech": "phrase",
+   "example": "Det koster sånn ca. hundre kroner.",
+   "exampleTranslation": "Es kostet so ungefähr hundert Kronen."
+  },
+  {
+   "word": "på en måte",
+   "translation": "irgendwie, in gewisser Weise",
+   "partOfSpeech": "phrase",
+   "example": "Det er på en måte forståelig.",
+   "exampleTranslation": "Das ist irgendwie verständlich."
+  },
+  {
+   "word": "eller?",
+   "translation": "oder? (Bestätigungsfrage)",
+   "partOfSpeech": "phrase",
+   "example": "Du kommer i kveld, eller?",
+   "exampleTranslation": "Du kommst heute Abend, oder?"
+  },
+  {
+   "word": "ikkje",
+   "translation": "nicht (Nynorsk/Westnorwegen)",
+   "partOfSpeech": "adv",
+   "example": "Eg veit ikkje.",
+   "exampleTranslation": "Ich weiß nicht."
+  },
+  {
+   "word": "kva",
+   "translation": "was (Nynorsk/Dialekt)",
+   "partOfSpeech": "pron",
+   "example": "Kva gjer du?",
+   "exampleTranslation": "Was machst du?"
+  },
+  {
+   "word": "eg",
+   "translation": "ich (Nynorsk/Dialekt)",
+   "partOfSpeech": "pron",
+   "example": "Eg kjem frå Bergen.",
+   "exampleTranslation": "Ich komme aus Bergen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg var liksom helt ferdig etter turen.",
+   "de": "Ich war nach der Tour irgendwie völlig fertig."
+  },
+  {
+   "no": "Har du sett en sånn jakke før?",
+   "de": "Hast du so eine Jacke schon mal gesehen?"
+  },
+  {
+   "no": "Det var typ hundre folk der.",
+   "de": "Da waren so etwa hundert Leute."
+  },
+  {
+   "no": "Eg veit ikkje kva eg skal gjere.",
+   "de": "Ich weiß nicht, was ich machen soll."
+  },
+  {
+   "no": "Vi ses i morgen, eller?",
+   "de": "Wir sehen uns morgen, oder?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På bussen",
+   "situation": "Zwei Jugendliche unterhalten sich.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Emma",
+    "B": "Sofie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett den nye serien på NRK?",
+     "translation": "Hast du die neue Serie auf NRK gesehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, den var liksom helt sjukt bra, ass!",
+     "translation": "Ja, die war irgendwie total krass gut, echt!"
+    },
+    {
+     "speaker": "A",
+     "text": "Ikke sant? Jeg så typ fem episoder i går.",
+     "translation": "Nicht wahr? Ich habe gestern so etwa fünf Folgen gesehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Fem? Sånn på én kveld?",
+     "translation": "Fünf? So an einem Abend?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, altså, jeg hadde ikke noe lekser, så …",
+     "translation": "Ja, also, ich hatte keine Hausaufgaben, also …"
+    },
+    {
+     "speaker": "B",
+     "text": "Du er så heldig. Vi ses på trening i kveld, eller?",
+     "translation": "Du hast so ein Glück. Wir sehen uns heute Abend beim Training, oder?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M25-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det tok ___ to timer.",
+   "sentenceTranslation": "Es dauerte so etwa zwei Stunden.",
+   "options": [
+    "typ",
+    "type",
+    "typisk"
+   ],
+   "answer": "typ",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E02",
+   "type": "choose_word",
+   "sentence": "Vi kommer ___ ca. klokka åtte.",
+   "sentenceTranslation": "Wir kommen so ungefähr um acht.",
+   "options": [
+    "sånn",
+    "slik at",
+    "som"
+   ],
+   "answer": "sånn",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E03",
+   "type": "choose_word",
+   "sentence": "Du kommer i kveld, ___?",
+   "sentenceTranslation": "Du kommst heute Abend, oder?",
+   "options": [
+    "eller",
+    "ikke",
+    "da sant"
+   ],
+   "answer": "eller",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E04",
+   "type": "choose_word",
+   "sentence": "Har du sett en ___ bil før?",
+   "sentenceTranslation": "Hast du so ein Auto schon mal gesehen?",
+   "options": [
+    "sånn",
+    "sånt",
+    "sånne"
+   ],
+   "answer": "sånn",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E05",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "Was bedeutet «Eg veit ikkje»?",
+   "questionLang": "de",
+   "options": [
+    "Ich weiß nicht.",
+    "Ich will nicht.",
+    "Ich gehe nicht."
+   ],
+   "answer": "Ich weiß nicht.",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E06",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "Was bedeutet «Kva gjer du?»",
+   "questionLang": "de",
+   "options": [
+    "Was machst du?",
+    "Wann kommst du?",
+    "Wie geht es dir?"
+   ],
+   "answer": "Was machst du?",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E07",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Wo passt «liksom» NICHT?",
+   "questionLang": "de",
+   "options": [
+    "In einem Bewerbungsschreiben",
+    "Im Gespräch mit Freunden",
+    "In einer Chatnachricht"
+   ],
+   "answer": "In einem Bewerbungsschreiben",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E08",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Eg kjem frå Bergen.",
+   "questionNote": "Schreibe in Standard-Bokmål.",
+   "accepted": [
+    "Jeg kommer fra Bergen."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E09",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Kva heiter du?",
+   "questionNote": "Schreibe in Standard-Bokmål.",
+   "accepted": [
+    "Hva heter du?"
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E10",
+   "type": "make_question",
+   "prompt": "Register",
+   "question": "Den var liksom sjukt bra, ass.",
+   "questionNote": "Formuliere neutral ohne Jugendsprache.",
+   "accepted": [
+    "Den var veldig bra.",
+    "Den var kjempebra.",
+    "Den var svært god."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg er liksom veldig strukturert. (Bewerbung)",
+   "accepted": [
+    "Jeg er veldig strukturert."
+   ],
+   "errorKind": "style",
+   "explanation": "Kein Füllwort in formellen Texten.",
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E12",
+   "type": "translate_to_no",
+   "question": "So ist es eben.",
+   "accepted": [
+    "Sånn er det bare.",
+    "Slik er det bare."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E13",
+   "type": "translate_to_no",
+   "question": "Es kostet so ungefähr hundert Kronen.",
+   "accepted": [
+    "Det koster sånn ca. hundre kroner.",
+    "Det koster cirka hundre kroner.",
+    "Det koster omtrent hundre kroner."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E14",
+   "type": "translate_to_de",
+   "question": "Det var liksom ikke så morsomt.",
+   "accepted": [
+    "Es war irgendwie nicht so lustig."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E15",
+   "type": "translate_to_de",
+   "question": "Vi ses i morgen, eller?",
+   "accepted": [
+    "Wir sehen uns morgen, oder?"
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E16",
+   "type": "word_input",
+   "question": "irgendwie (Füllwort)",
+   "accepted": [
+    "liksom"
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E17",
+   "type": "word_input",
+   "question": "so ungefähr",
+   "accepted": [
+    "sånn ca."
+   ],
+   "rule": "B1-muntlig"
+  },
+  {
+   "id": "B1-M25-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Wie viele Folgen hat Emma gesehen?",
+   "audio": "Jeg så typ fem episoder i går.",
+   "options": [
+    "Etwa fünf",
+    "Eine",
+    "Zehn"
+   ],
+   "answer": "Etwa fünf"
+  },
+  {
+   "id": "B1-M25-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Wo sehen sie sich heute Abend?",
+   "audio": "Vi ses på trening i kveld, eller?",
+   "options": [
+    "Beim Training",
+    "In der Schule",
+    "Im Kino"
+   ],
+   "answer": "Beim Training"
+  },
+  {
+   "id": "B1-M25-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Person?",
+   "audio": "Eg veit ikkje kva eg skal gjere.",
+   "options": [
+    "Ich weiß nicht, was ich machen soll.",
+    "Ich weiß, was ich machen soll.",
+    "Ich will nichts machen."
+   ],
+   "answer": "Ich weiß nicht, was ich machen soll."
+  },
+  {
+   "id": "B1-M25-L01-E21",
+   "type": "dictation",
+   "audio": "Vi kommer sånn ca. klokka åtte.",
+   "explanation": "Wir kommen so ungefähr um acht."
+  },
+  {
+   "id": "B1-M25-L01-E22",
+   "type": "dictation",
+   "audio": "Har du sett en sånn jakke før?",
+   "explanation": "Hast du so eine Jacke schon mal gesehen?"
+  },
+  {
+   "id": "B1-M25-L01-E23",
+   "type": "open_question",
+   "task": "Schreibe den Dialog «På bussen» in neutrales, schriftliches Norwegisch um (ohne liksom, ass, typ, sjukt), so als würdest du ihn für ein Lehrbuch schreiben.",
+   "useWords": [
+    "veldig",
+    "omtrent",
+    "altså → derfor",
+    "ikke sant → ja"
+   ],
+   "sample": "A: Har du sett den nye serien på NRK?\nB: Ja, den var veldig god!\nA: Ja, jeg er enig. Jeg så omtrent fem episoder i går.\nB: Fem episoder på én kveld?\nA: Ja, jeg hadde ingen lekser, så jeg hadde god tid.\nB: Så heldig du er. Ses vi på treningen i kveld?",
+   "criteria": [
+    "Neutrales Register.",
+    "Inhalt erhalten."
+   ]
+  },
+  {
+   "id": "B1-M25-L01-E24",
+   "type": "speak_record",
+   "text": "Det var liksom helt sjukt bra, ass!",
+   "translation": "Das war irgendwie total krass gut, echt!"
+  }
+ ]
+}

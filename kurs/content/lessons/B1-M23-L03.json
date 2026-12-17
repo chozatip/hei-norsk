@@ -1,0 +1,560 @@
+{
+ "id": "B1-M23-L03",
+ "level": "B1",
+ "module": 23,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Overskrifter og avisartikler",
+ "objectives": [
+  "Schlagzeilen verstehen und selbst formulieren",
+  "Den Aufbau eines Zeitungsartikels erkennen",
+  "Einen Artikel kurz zusammenfassen"
+ ],
+ "prerequisites": [
+  "B1-M23-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-overskrift",
+   "title": "Die Sprache der Schlagzeilen",
+   "explanation": [
+    "Schlagzeilen sind kurz: oft ohne Artikel und Hilfsverb: «Mann arrestert etter ran» (= En mann er arrestert …).",
+    "Präsens statt Perfekt für aktuelle Ereignisse: «Statsministeren går av» (tritt zurück).",
+    "Doppelpunkt nennt die Quelle oder Person: «Lege: – Sov mer!» / «NAV: Flere får jobb».",
+    "Passivpartizip allein: «Vei stengt», «Tyv tatt», «Skole lagt ned».",
+    "Artikelaufbau: Overskrift – ingress (fett gedruckter Einleitungssatz mit dem Wichtigsten) – brødtekst (Details) – Zitate mit Gedankenstrich: – Vi er glade, sier ordføreren.",
+    "Zitate werden im Norwegischen oft mit Gedankenstrich (–) statt Anführungszeichen eingeleitet."
+   ],
+   "table": {
+    "head": [
+     "Schlagzeile",
+     "Ganzer Satz"
+    ],
+    "rows": [
+     [
+      "Mann arrestert etter ran",
+      "En mann er arrestert etter et ran."
+     ],
+     [
+      "Vei stengt",
+      "Veien er stengt."
+     ],
+     [
+      "Ordfører går av",
+      "Ordføreren går av."
+     ],
+     [
+      "Lege: – Sov mer!",
+      "En lege sier: Sov mer!"
+     ],
+     [
+      "Rekordvarme i Oslo",
+      "Det er rekordvarme i Oslo."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "«Tyv tatt på fersken» betyr at tyven ble tatt mens han stjal.",
+     "de": "«Dieb auf frischer Tat ertappt» bedeutet, dass der Dieb beim Stehlen erwischt wurde."
+    },
+    {
+     "no": "– Dette er en stor dag for byen, sier ordføreren.",
+     "de": "– Das ist ein großer Tag für die Stadt, sagt der Bürgermeister."
+    },
+    {
+     "no": "Ingressen forteller det viktigste i én eller to setninger.",
+     "de": "Der Vorspann erzählt das Wichtigste in ein oder zwei Sätzen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Skole er blitt lagt ned i går (Schlagzeile)",
+     "right": "Skole lagt ned",
+     "why": "Schlagzeile: kurz, ohne Hilfsverb."
+    },
+    {
+     "wrong": "«Vi er glade» sier han.",
+     "right": "– Vi er glade, sier han.",
+     "why": "Zitat mit Gedankenstrich und Komma."
+    },
+    {
+     "wrong": "Ordføreren gikk av i dag (Schlagzeile)",
+     "right": "Ordfører går av",
+     "why": "Schlagzeile im Präsens."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "overskrift",
+   "gender": "m",
+   "translation": "Überschrift, Schlagzeile",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "overskriften",
+    "indefPl": "overskrifter",
+    "defPl": "overskriftene"
+   },
+   "example": "Overskriften var helt misvisende.",
+   "exampleTranslation": "Die Schlagzeile war völlig irreführend."
+  },
+  {
+   "word": "ingress",
+   "gender": "m",
+   "translation": "Vorspann (Lead)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ingressen",
+    "indefPl": "ingresser",
+    "defPl": "ingressene"
+   },
+   "example": "Les ingressen først.",
+   "exampleTranslation": "Lies zuerst den Vorspann."
+  },
+  {
+   "word": "artikkel",
+   "gender": "m",
+   "translation": "Artikel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "artikkelen",
+    "indefPl": "artikler",
+    "defPl": "artiklene"
+   },
+   "example": "Har du lest artikkelen om skolen?",
+   "exampleTranslation": "Hast du den Artikel über die Schule gelesen?"
+  },
+  {
+   "word": "avis",
+   "gender": "m",
+   "translation": "Zeitung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avisen",
+    "indefPl": "aviser",
+    "defPl": "avisene",
+    "defSgAlt": "avisa"
+   },
+   "example": "Jeg leser avisa på mobilen.",
+   "exampleTranslation": "Ich lese die Zeitung auf dem Handy."
+  },
+  {
+   "word": "ordfører",
+   "gender": "m",
+   "translation": "Bürgermeister(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordføreren",
+    "indefPl": "ordførere",
+    "defPl": "ordførerne"
+   },
+   "example": "Ordføreren åpnet den nye brua.",
+   "exampleTranslation": "Der Bürgermeister eröffnete die neue Brücke."
+  },
+  {
+   "word": "journalist",
+   "gender": "m",
+   "translation": "Journalist(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "journalisten",
+    "indefPl": "journalister",
+    "defPl": "journalistene"
+   },
+   "example": "Journalisten intervjuet naboene.",
+   "exampleTranslation": "Die Journalistin interviewte die Nachbarn."
+  },
+  {
+   "word": "ran",
+   "gender": "n",
+   "translation": "Raub(überfall)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ranet",
+    "indefPl": "ran",
+    "defPl": "ranene"
+   },
+   "example": "Ranet skjedde i går kveld.",
+   "exampleTranslation": "Der Raub geschah gestern Abend."
+  },
+  {
+   "word": "gå av",
+   "translation": "zurücktreten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går av",
+    "preteritum": "gikk av",
+    "perfektum": "har gått av"
+   },
+   "example": "Ministeren gikk av etter skandalen.",
+   "exampleTranslation": "Der Minister trat nach dem Skandal zurück."
+  },
+  {
+   "word": "misvisende",
+   "translation": "irreführend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "misvisende",
+    "plural": "misvisende"
+   },
+   "example": "Tittelen er misvisende.",
+   "exampleTranslation": "Der Titel ist irreführend."
+  },
+  {
+   "word": "på fersken",
+   "translation": "auf frischer Tat",
+   "partOfSpeech": "phrase",
+   "example": "Hun ble tatt på fersken.",
+   "exampleTranslation": "Sie wurde auf frischer Tat ertappt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Overskriften lover mer enn artikkelen holder.",
+   "de": "Die Schlagzeile verspricht mehr, als der Artikel hält."
+  },
+  {
+   "no": "– Vi har ventet på dette i ti år, sier en fornøyd ordfører.",
+   "de": "– Wir haben zehn Jahre darauf gewartet, sagt ein zufriedener Bürgermeister."
+  },
+  {
+   "no": "Lokalavisa skrev om dugnaden vår.",
+   "de": "Die Lokalzeitung schrieb über unseren Arbeitseinsatz."
+  },
+  {
+   "no": "Ranerne ble tatt på fersken.",
+   "de": "Die Räuber wurden auf frischer Tat ertappt."
+  },
+  {
+   "no": "Journalisten har snakket med flere vitner.",
+   "de": "Der Journalist hat mit mehreren Zeugen gesprochen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M23-L03-E01",
+   "type": "reading",
+   "title": "Avisartikkel: Ny bybro åpnet",
+   "text": [
+    {
+     "no": "Ny bybro åpnet – syklister jubler",
+     "de": "Neue Stadtbrücke eröffnet – Radfahrer jubeln"
+    },
+    {
+     "no": "Etter tre års bygging ble den nye gang- og sykkelbrua over elva åpnet i går.",
+     "de": "Nach drei Jahren Bauzeit wurde gestern die neue Fußgänger- und Fahrradbrücke über den Fluss eröffnet."
+    },
+    {
+     "no": "Brua kostet 120 millioner kroner og skal gjøre det tryggere å sykle til sentrum.",
+     "de": "Die Brücke kostete 120 Millionen Kronen und soll das Radfahren ins Zentrum sicherer machen."
+    },
+    {
+     "no": "– Dette er en stor dag for alle som sykler i byen, sa ordføreren da hun klippet snoren.",
+     "de": "– Das ist ein großer Tag für alle, die in der Stadt Rad fahren, sagte die Bürgermeisterin, als sie das Band durchschnitt."
+    },
+    {
+     "no": "Ikke alle er fornøyde. Ifølge noen naboer er brua for stygg og for dyr.",
+     "de": "Nicht alle sind zufrieden. Laut einigen Nachbarn ist die Brücke zu hässlich und zu teuer."
+    },
+    {
+     "no": "– Pengene kunne vært brukt på skolene, sier Arne Lie (67).",
+     "de": "– Das Geld hätte für die Schulen verwendet werden können, sagt Arne Lie (67)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange wurde gebaut?",
+     "options": [
+      "Drei Jahre",
+      "Ein Jahr",
+      "Zehn Jahre"
+     ],
+     "answer": "Drei Jahre"
+    },
+    {
+     "q": "Was kostete die Brücke?",
+     "options": [
+      "120 Millionen Kronen",
+      "12 Millionen Kronen",
+      "1,2 Milliarden Kronen"
+     ],
+     "answer": "120 Millionen Kronen"
+    },
+    {
+     "q": "Was kritisiert Arne Lie?",
+     "options": [
+      "Das Geld hätte den Schulen gehört.",
+      "Die Brücke ist zu schmal.",
+      "Die Eröffnung war zu spät."
+     ],
+     "answer": "Das Geld hätte den Schulen gehört."
+    }
+   ]
+  },
+  {
+   "id": "B1-M23-L03-E02",
+   "type": "choose_word",
+   "sentence": "Les ___ først – den forteller det viktigste.",
+   "sentenceTranslation": "Lies zuerst den Vorspann – er erzählt das Wichtigste.",
+   "options": [
+    "ingressen",
+    "overskriften",
+    "avisen"
+   ],
+   "answer": "ingressen",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E03",
+   "type": "choose_word",
+   "sentence": "Ministeren ___ av etter skandalen.",
+   "sentenceTranslation": "Der Minister trat nach dem Skandal zurück.",
+   "options": [
+    "gikk",
+    "gått",
+    "går"
+   ],
+   "answer": "gikk",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E04",
+   "type": "choose_word",
+   "sentence": "Tyven ble tatt på ___.",
+   "sentenceTranslation": "Der Dieb wurde auf frischer Tat ertappt.",
+   "options": [
+    "fersken",
+    "fakta",
+    "friske"
+   ],
+   "answer": "fersken",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E05",
+   "type": "choose_word",
+   "sentence": "Overskriften er ___.",
+   "sentenceTranslation": "Die Schlagzeile ist irreführend.",
+   "options": [
+    "misvisende",
+    "misforstått",
+    "misfornøyd"
+   ],
+   "answer": "misvisende",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ åpnet den nye brua.",
+   "sentenceTranslation": "Der Bürgermeister eröffnete die neue Brücke.",
+   "options": [
+    "Ordføreren",
+    "Ordførere",
+    "Ordføreret"
+   ],
+   "answer": "Ordføreren",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E07",
+   "type": "choose_word",
+   "prompt": "Schlagzeile",
+   "question": "Welche Schlagzeile passt zu: «Veien over fjellet er stengt på grunn av snø»?",
+   "questionLang": "de",
+   "options": [
+    "Fjellovergang stengt av snø",
+    "Fjellovergangen er blitt stengt i går på grunn av snø",
+    "Snø!"
+   ],
+   "answer": "Fjellovergang stengt av snø",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Statsministeren går av»?",
+   "questionLang": "de",
+   "options": [
+    "Der Ministerpräsident tritt zurück.",
+    "Der Ministerpräsident geht spazieren.",
+    "Der Ministerpräsident steigt aus dem Bus."
+   ],
+   "answer": "Der Ministerpräsident tritt zurück.",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E09",
+   "type": "make_question",
+   "prompt": "Schlagzeile",
+   "question": "En mann er arrestert etter et ran i Bergen.",
+   "questionNote": "Mache daraus eine Schlagzeile (ohne Artikel und Hilfsverb).",
+   "accepted": [
+    "Mann arrestert etter ran i Bergen"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E10",
+   "type": "make_question",
+   "prompt": "Schlagzeile",
+   "question": "Skolen på Bakken er lagt ned.",
+   "questionNote": "Mache daraus eine Schlagzeile.",
+   "accepted": [
+    "Skole lagt ned på Bakken",
+    "Bakken skole lagt ned"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E11",
+   "type": "make_question",
+   "prompt": "Vollständiger Satz",
+   "question": "Vei stengt",
+   "questionNote": "Schreibe die Schlagzeile als ganzen Satz.",
+   "accepted": [
+    "Veien er stengt."
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E12",
+   "type": "fix_error",
+   "question": "«Vi er glade» sier ordføreren.",
+   "accepted": [
+    "– Vi er glade, sier ordføreren."
+   ],
+   "errorKind": "style",
+   "explanation": "Norwegisches Zitat: Gedankenstrich und Komma.",
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E13",
+   "type": "translate_to_no",
+   "question": "Hast du den Artikel gelesen?",
+   "accepted": [
+    "Har du lest artikkelen?"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E14",
+   "type": "translate_to_no",
+   "question": "Ich lese die Zeitung auf dem Handy.",
+   "accepted": [
+    "Jeg leser avisa på mobilen.",
+    "Jeg leser avisen på mobilen."
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E15",
+   "type": "translate_to_no",
+   "question": "Die Journalistin interviewte die Nachbarn.",
+   "accepted": [
+    "Journalisten intervjuet naboene."
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E16",
+   "type": "translate_to_de",
+   "question": "Overskriften lover mer enn artikkelen holder.",
+   "accepted": [
+    "Die Schlagzeile verspricht mehr, als der Artikel hält."
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E17",
+   "type": "word_input",
+   "question": "Raub(überfall)",
+   "accepted": [
+    "ran"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E18",
+   "type": "word_input",
+   "question": "Bürgermeister",
+   "accepted": [
+    "ordfører"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E19",
+   "type": "word_input",
+   "question": "Zeitung",
+   "accepted": [
+    "avis"
+   ],
+   "rule": "B1-overskrift"
+  },
+  {
+   "id": "B1-M23-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie reagieren die Radfahrer?",
+   "audio": "Ny bybro åpnet – syklister jubler.",
+   "options": [
+    "Sie jubeln.",
+    "Sie protestieren.",
+    "Sie sind gleichgültig."
+   ],
+   "answer": "Sie jubeln."
+  },
+  {
+   "id": "B1-M23-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was sagen einige Nachbarn?",
+   "audio": "Ifølge noen naboer er brua for stygg og for dyr.",
+   "options": [
+    "Zu hässlich und zu teuer",
+    "Zu klein",
+    "Sehr schön"
+   ],
+   "answer": "Zu hässlich und zu teuer"
+  },
+  {
+   "id": "B1-M23-L03-E22",
+   "type": "dictation",
+   "audio": "Dette er en stor dag for byen, sier ordføreren.",
+   "explanation": "Das ist ein großer Tag für die Stadt, sagt der Bürgermeister."
+  },
+  {
+   "id": "B1-M23-L03-E23",
+   "type": "dictation",
+   "audio": "Ingressen forteller det viktigste i én eller to setninger.",
+   "explanation": "Der Vorspann erzählt das Wichtigste in ein oder zwei Sätzen."
+  },
+  {
+   "id": "B1-M23-L03-E24",
+   "type": "retell",
+   "task": "Fasse den Artikel über die neue Brücke in 5–6 Sätzen zusammen (wer, was, wann, Kosten, Reaktionen). Schreibe dann eine eigene, alternative Schlagzeile.",
+   "useWords": [
+    "ifølge",
+    "ordføreren",
+    "kostet",
+    "noen naboer",
+    "overskrift"
+   ],
+   "sample": "I går ble en ny gang- og sykkelbru over elva åpnet. Den har tatt tre år å bygge og kostet 120 millioner kroner. Ordføreren klippet snoren og sa at det var en stor dag for syklistene. Brua skal gjøre det tryggere å sykle til sentrum. Men noen naboer er misfornøyde. De mener at brua er stygg og for dyr, og at pengene heller burde gått til skolene. – Min overskrift: «Dyr bru deler byen».",
+   "criteria": [
+    "Vollständige Zusammenfassung.",
+    "Passende Schlagzeile."
+   ]
+  },
+  {
+   "id": "B1-M23-L03-E25",
+   "type": "speak_record",
+   "text": "Vei stengt, mann arrestert, rekordvarme i Oslo.",
+   "translation": "Straße gesperrt, Mann festgenommen, Rekordhitze in Oslo."
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "id": "B1-M24-L01",
+ "level": "B1",
+ "module": 24,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Gratulerer og kondolerer: private Nachrichten",
+ "objectives": [
+  "Glückwünsche, Dank und Beileid passend formulieren",
+  "Informelle Anreden, Grüße und Abkürzungen kennen",
+  "Den Ton einer privaten Nachricht treffen"
+ ],
+ "prerequisites": [
+  "B1-M23-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-hilsen",
+   "title": "Private Nachrichten: Formeln",
+   "explanation": [
+    "Glückwunsch: Gratulerer med dagen! (Geburtstag) – Gratulerer med nytt barn / med ny jobb / med bryllupet! – Hjertelig til lykke! (feierlich)",
+    "Dank: Tusen takk for sist! (Danke für das letzte Treffen – sehr norwegisch!) – Takk for gaven / for hjelpen. – Det setter jeg stor pris på.",
+    "Beileid: Jeg er så lei for det. – Mine dypeste kondolanser. – Jeg tenker på deg/dere. – Vi deler sorgen.",
+    "Gute Besserung: God bedring! – Viel Glück: Lykke til! – Gute Reise: God tur! – Frohe Weihnachten: God jul!",
+    "Gruß am Ende: Klem (Umarmung, vertraut), Hilsen (neutral), Mvh (formell), Ha det fint! – Abkürzungen: mvh, ift. (i forhold til), evt. (eventuelt), btw.",
+    "Anrede: Hei! / Hei Kari! / Kjære Kari (herzlich, z. B. Beileid)."
+   ],
+   "table": {
+    "head": [
+     "Anlass",
+     "Formel"
+    ],
+    "rows": [
+     [
+      "Geburtstag",
+      "Gratulerer med dagen!"
+     ],
+     [
+      "Nach einem Treffen",
+      "Takk for sist!"
+     ],
+     [
+      "Krankheit",
+      "God bedring!"
+     ],
+     [
+      "Prüfung",
+      "Lykke til!"
+     ],
+     [
+      "Todesfall",
+      "Jeg er så lei for det. Jeg tenker på deg."
+     ],
+     [
+      "Schluss vertraut",
+      "Klem fra …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Gratulerer med 40-årsdagen! Håper du får en fin dag.",
+     "de": "Herzlichen Glückwunsch zum 40.! Ich hoffe, du hast einen schönen Tag."
+    },
+    {
+     "no": "Takk for sist! Det var så hyggelig å se dere.",
+     "de": "Danke für den schönen Abend! Es war so nett, euch zu sehen."
+    },
+    {
+     "no": "Kjære Ola, jeg er så lei for at faren din er død.",
+     "de": "Lieber Ola, es tut mir so leid, dass dein Vater gestorben ist."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Gratulerer til bursdagen!",
+     "right": "Gratulerer med bursdagen!",
+     "why": "gratulere MED."
+    },
+    {
+     "wrong": "God bedrning!",
+     "right": "God bedring!",
+     "why": "Schreibung."
+    },
+    {
+     "wrong": "Jeg er lei deg.",
+     "right": "Jeg er lei for det.",
+     "why": "være lei for = bedauern; lei av = satt haben!"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gratulere",
+   "translation": "gratulieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gratulerer",
+    "preteritum": "gratulerte",
+    "perfektum": "har gratulert"
+   },
+   "example": "Vi gratulerer med bryllupet!",
+   "exampleTranslation": "Wir gratulieren zur Hochzeit!"
+  },
+  {
+   "word": "kondolere",
+   "translation": "kondolieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kondolerer",
+    "preteritum": "kondolerte",
+    "perfektum": "har kondolert"
+   },
+   "example": "Jeg vil kondolere.",
+   "exampleTranslation": "Ich möchte mein Beileid aussprechen."
+  },
+  {
+   "word": "takk for sist",
+   "translation": "danke für das letzte Mal",
+   "partOfSpeech": "phrase",
+   "example": "Hei, og takk for sist!",
+   "exampleTranslation": "Hallo, und danke für das letzte Treffen!"
+  },
+  {
+   "word": "god bedring",
+   "translation": "gute Besserung",
+   "partOfSpeech": "phrase",
+   "example": "God bedring – håper du blir frisk snart!",
+   "exampleTranslation": "Gute Besserung – ich hoffe, du wirst bald gesund!"
+  },
+  {
+   "word": "lykke til",
+   "translation": "viel Glück",
+   "partOfSpeech": "phrase",
+   "example": "Lykke til på eksamen!",
+   "exampleTranslation": "Viel Glück bei der Prüfung!"
+  },
+  {
+   "word": "være lei for",
+   "translation": "bedauern, leidtun",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er lei for at jeg glemte det.",
+   "exampleTranslation": "Es tut mir leid, dass ich es vergessen habe."
+  },
+  {
+   "word": "sette pris på",
+   "translation": "schätzen, zu schätzen wissen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg setter stor pris på hjelpen.",
+   "exampleTranslation": "Ich weiß die Hilfe sehr zu schätzen."
+  },
+  {
+   "word": "klem",
+   "gender": "m",
+   "translation": "Umarmung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klemmen",
+    "indefPl": "klemmer",
+    "defPl": "klemmene"
+   },
+   "example": "Stor klem fra oss alle!",
+   "exampleTranslation": "Eine große Umarmung von uns allen!"
+  },
+  {
+   "word": "sorg",
+   "gender": "m",
+   "translation": "Trauer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sorgen",
+    "indefPl": "sorger",
+    "defPl": "sorgene"
+   },
+   "example": "Vi deler sorgen med dere.",
+   "exampleTranslation": "Wir teilen eure Trauer."
+  },
+  {
+   "word": "bryllup",
+   "gender": "n",
+   "translation": "Hochzeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bryllupet",
+    "indefPl": "bryllup",
+    "defPl": "bryllupene"
+   },
+   "example": "Bryllupet er i august.",
+   "exampleTranslation": "Die Hochzeit ist im August."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Lykke til med den nye jobben!",
+   "de": "Viel Glück mit der neuen Stelle!"
+  },
+  {
+   "no": "Jeg setter stor pris på at du kom.",
+   "de": "Ich schätze es sehr, dass du gekommen bist."
+  },
+  {
+   "no": "Vi tenker på dere i denne tunge tiden.",
+   "de": "Wir denken in dieser schweren Zeit an euch."
+  },
+  {
+   "no": "Tusen takk for den fine gaven!",
+   "de": "Tausend Dank für das schöne Geschenk!"
+  },
+  {
+   "no": "Ha en fin helg! Klem, Ida",
+   "de": "Hab ein schönes Wochenende! Umarmung, Ida"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M24-L01-E01",
+   "type": "reading",
+   "title": "Tre meldinger",
+   "text": [
+    {
+     "no": "Hei Mari! Gratulerer så mye med dagen! Håper du blir feiret skikkelig. Klem fra Tone",
+     "de": "Hallo Mari! Herzlichen Glückwunsch zum Geburtstag! Ich hoffe, du wirst richtig gefeiert. Umarmung, Tone"
+    },
+    {
+     "no": "Hei alle sammen, takk for sist! Det var en kjempefin kveld. Neste gang er det hos oss. Hilsen Jonas",
+     "de": "Hallo zusammen, danke für den letzten Abend! Es war ein super Abend. Nächstes Mal bei uns. Gruß, Jonas"
+    },
+    {
+     "no": "Kjære Liv, jeg ble så lei meg da jeg hørte at moren din er død.",
+     "de": "Liebe Liv, ich war so traurig, als ich hörte, dass deine Mutter gestorben ist."
+    },
+    {
+     "no": "Hun var en varm og morsom person, og jeg husker godt alle kakene hennes.",
+     "de": "Sie war ein warmherziger und lustiger Mensch, und ich erinnere mich gut an all ihre Kuchen."
+    },
+    {
+     "no": "Jeg tenker på deg og familien. Si fra hvis jeg kan hjelpe med noe.",
+     "de": "Ich denke an dich und die Familie. Sag Bescheid, wenn ich bei etwas helfen kann."
+    },
+    {
+     "no": "Varme hilsener fra Eva",
+     "de": "Herzliche Grüße von Eva"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum schreibt Tone?",
+     "options": [
+      "Geburtstag",
+      "Hochzeit",
+      "Neue Stelle"
+     ],
+     "answer": "Geburtstag"
+    },
+    {
+     "q": "Wofür bedankt sich Jonas?",
+     "options": [
+      "Für einen schönen Abend",
+      "Für ein Geschenk",
+      "Für Hilfe beim Umzug"
+     ],
+     "answer": "Für einen schönen Abend"
+    },
+    {
+     "q": "Was bietet Eva an?",
+     "options": [
+      "Hilfe",
+      "Geld",
+      "Ein Treffen"
+     ],
+     "answer": "Hilfe"
+    }
+   ]
+  },
+  {
+   "id": "B1-M24-L01-E02",
+   "type": "choose_word",
+   "sentence": "Gratulerer ___ dagen!",
+   "sentenceTranslation": "Herzlichen Glückwunsch zum Geburtstag!",
+   "options": [
+    "med",
+    "til",
+    "for"
+   ],
+   "answer": "med",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E03",
+   "type": "choose_word",
+   "sentence": "Takk for ___!",
+   "sentenceTranslation": "Danke für das letzte Treffen!",
+   "options": [
+    "sist",
+    "siste",
+    "sist gang"
+   ],
+   "answer": "sist",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E04",
+   "type": "choose_word",
+   "sentence": "God ___!",
+   "sentenceTranslation": "Gute Besserung!",
+   "options": [
+    "bedring",
+    "bedre",
+    "helse"
+   ],
+   "answer": "bedring",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ til på eksamen!",
+   "sentenceTranslation": "Viel Glück bei der Prüfung!",
+   "options": [
+    "Lykke",
+    "Hell",
+    "Glede"
+   ],
+   "answer": "Lykke",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg er så lei ___ det.",
+   "sentenceTranslation": "Es tut mir so leid.",
+   "options": [
+    "for",
+    "av",
+    "med"
+   ],
+   "answer": "for",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg setter stor pris ___ hjelpen.",
+   "sentenceTranslation": "Ich weiß die Hilfe sehr zu schätzen.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har eksamen i morgen.",
+     "translation": "Ich habe morgen Prüfung."
+    }
+   ],
+   "options": [
+    "Lykke til!",
+    "God bedring!",
+    "Takk for sist!"
+   ],
+   "answer": "Lykke til!",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg ligger hjemme med influensa.",
+     "translation": "Ich liege mit Grippe zu Hause."
+    }
+   ],
+   "options": [
+    "God bedring!",
+    "Gratulerer!",
+    "God tur!"
+   ],
+   "answer": "God bedring!",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Bestefaren min døde i helgen.",
+     "translation": "Mein Großvater ist am Wochenende gestorben."
+    }
+   ],
+   "options": [
+    "Å, jeg er så lei for det.",
+    "Gratulerer med det!",
+    "Lykke til!"
+   ],
+   "answer": "Å, jeg er så lei for det.",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi har fått en liten gutt!",
+     "translation": "Wir haben einen kleinen Jungen bekommen!"
+    }
+   ],
+   "options": [
+    "Gratulerer så mye!",
+    "God bedring!",
+    "Mine kondolanser."
+   ],
+   "answer": "Gratulerer så mye!",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E12",
+   "type": "fix_error",
+   "question": "Gratulerer til bryllupet!",
+   "accepted": [
+    "Gratulerer med bryllupet!"
+   ],
+   "errorKind": "preposition",
+   "explanation": "gratulere med.",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E13",
+   "type": "fix_error",
+   "question": "Jeg er lei av at faren din døde.",
+   "accepted": [
+    "Jeg er lei for at faren din døde."
+   ],
+   "errorKind": "preposition",
+   "explanation": "lei av = genug haben; lei for = bedauern.",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E14",
+   "type": "translate_to_no",
+   "question": "Viel Glück mit der neuen Stelle!",
+   "accepted": [
+    "Lykke til med den nye jobben!",
+    "Lykke til med ny jobb!"
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E15",
+   "type": "translate_to_no",
+   "question": "Tausend Dank für das Geschenk!",
+   "accepted": [
+    "Tusen takk for gaven!"
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E16",
+   "type": "translate_to_no",
+   "question": "Wir denken an euch.",
+   "accepted": [
+    "Vi tenker på dere."
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E17",
+   "type": "translate_to_de",
+   "question": "Si fra hvis jeg kan hjelpe med noe.",
+   "accepted": [
+    "Sag Bescheid, wenn ich bei etwas helfen kann."
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E18",
+   "type": "word_input",
+   "question": "Hochzeit",
+   "accepted": [
+    "bryllup"
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E19",
+   "type": "word_input",
+   "question": "Trauer",
+   "accepted": [
+    "sorg"
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E20",
+   "type": "word_input",
+   "question": "Umarmung",
+   "accepted": [
+    "klem"
+   ],
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M24-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was wünscht Tone?",
+   "audio": "Håper du blir feiret skikkelig.",
+   "options": [
+    "Dass Mari richtig gefeiert wird",
+    "Gute Besserung",
+    "Eine gute Reise"
+   ],
+   "answer": "Dass Mari richtig gefeiert wird"
+  },
+  {
+   "id": "B1-M24-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wo ist das nächste Treffen?",
+   "audio": "Neste gang er det hos oss.",
+   "options": [
+    "Bei Jonas",
+    "Bei Mari",
+    "Im Restaurant"
+   ],
+   "answer": "Bei Jonas"
+  },
+  {
+   "id": "B1-M24-L01-E23",
+   "type": "dictation",
+   "audio": "Takk for sist! Det var så hyggelig å se dere.",
+   "explanation": "Danke für das letzte Treffen! Es war so nett, euch zu sehen."
+  },
+  {
+   "id": "B1-M24-L01-E24",
+   "type": "dictation",
+   "audio": "Jeg setter stor pris på at du kom.",
+   "explanation": "Ich schätze es sehr, dass du gekommen bist."
+  },
+  {
+   "id": "B1-M24-L01-E25",
+   "type": "write_message",
+   "task": "Schreibe drei kurze Nachrichten (je 2–3 Sätze): 1. Glückwunsch an eine Kollegin, die ein Baby bekommen hat. 2. Dank an Freunde für ein Abendessen am Samstag. 3. Gute Besserung an einen Nachbarn im Krankenhaus.",
+   "useWords": [
+    "gratulerer med",
+    "takk for sist",
+    "god bedring",
+    "klem / hilsen"
+   ],
+   "sample": "1. Hei Silje! Gratulerer så mye med den lille jenta! Håper dere har det fint og får sove litt. Klem fra Anna\n2. Hei Per og Kari, takk for sist! Maten var nydelig, og det var en veldig hyggelig kveld. Neste gang inviterer vi. Hilsen Anna og Mark\n3. Hei Olav, jeg hørte at du er på sykehuset. God bedring! Si fra hvis jeg skal vanne blomstene dine. Hilsen Anna i 2. etasje",
+   "criteria": [
+    "Formeln korrekt.",
+    "Passender Ton."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B1-M24-L01-E26",
+   "type": "speak_record",
+   "text": "Gratulerer med dagen, og takk for sist!",
+   "translation": "Herzlichen Glückwunsch zum Geburtstag, und danke für das letzte Treffen!"
+  }
+ ]
+}
