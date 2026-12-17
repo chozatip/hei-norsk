@@ -1,6 +1,7 @@
 // App-Gerüst: Navigation und alle Bereiche (Start, Kurs, Wörterbuch, Mehr …)
 import { h, icon, speakBtn, player, progressBar, toggle, toast, sheet, shuffle, seeded, rateSelect } from './ui.js';
-import { store } from './store.js';
+import { store, dayKey } from './store.js';
+import { tile, pick, BGS, shortTitle, fill } from './art.js';
 import * as C from './content.js';
 import * as srs from './srs.js';
 import * as audio from './audio.js';
@@ -16,7 +17,7 @@ function applySettings() {
   const dark = s.theme === 'dark' || (s.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   document.documentElement.dataset.size = s.textSize;
-  document.querySelector('meta[name=theme-color]').content = dark ? '#0f1514' : '#f5f7f7';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#121417' : '#f1f4f7';
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
 
@@ -68,26 +69,59 @@ function currentLesson() {
 }
 
 // ---------- Start ----------
+const WD = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
+const DAY_FULL = 20; // so viele beantwortete Übungen füllen einen Tageskreis ganz
+function weekStrip() {
+  const now = new Date(); const wd = (now.getDay() + 6) % 7;
+  const mon = new Date(now); mon.setDate(now.getDate() - wd);
+  return h('div.week', {}, WD.map((d, i) => {
+    const t = new Date(mon); t.setDate(mon.getDate() + i);
+    const n = store.s.days[dayKey(t)] || 0;
+    const fill = Math.min(1, n / DAY_FULL);
+    return h('div.wday' + (i === wd ? '.today' : '') + (i > wd ? '.future' : ''), { title: n ? `${n} Übungen` : 'Keine Übungen' },
+      h('small', {}, i === wd ? 'Heute' : d),
+      h('span.wc', { style: `--f:${Math.round(fill * 100)}%` }, h('b', {}, String(t.getDate()))));
+  }));
+}
+function lessonTiles(level, m, { curId } = {}) {
+  const tiles = m.lessons.map((l, k) => {
+    const st = store.s.lessons[l.id];
+    return tile({ href: '#/lesson/' + l.id, title: shortTitle(l.title), artName: pick(l.title, m.title, k, m.number), bg: BGS[(m.number + k) % BGS.length],
+      done: st?.status === 'done', started: !!st, cur: l.id === curId, tag: l.id === curId ? 'Jetzt' : null,
+      sub: l.kind && l.kind !== 'regular' ? { phonetics: 'Aussprache', review: 'Wiederholung', test: 'Test' }[l.kind] : null });
+  });
+  const last = store.s.tests[m.id]?.at(-1);
+  tiles.push(tile({ href: '#/test/module/' + m.id, title: 'Modultest', artName: 'exam', bg: '#ffffff', mark: 'lines',
+    done: !!last && last.score / last.total >= .8, tag: last ? `${Math.round(100 * last.score / last.total)} %` : null }));
+  return h('div.tiles', {}, fill(tiles));
+}
+const sqBtn = (href, label, ic) => h('a.sq', { href, 'aria-label': label, title: label }, ic);
+
 route(/^\/home$/, async () => {
   const cl = currentLesson();
   const mod = cl && C.moduleOf(cl.id);
   const due = srs.dueKeys().length;
   const mistakes = Object.keys(store.s.mistakes).length;
   const p = page();
-  p.append(h('div.bar', {}, h('div.logo', {}, logoSvg(), h('span', {}, 'Norsk')), h('a.icon-btn', { href: '#/settings', 'aria-label': 'Einstellungen' }, icon('gear'))));
-  p.append(h('h1.big', {}, 'Mein Lernweg'));
-  p.append(h('div.hero', { html: heroSvg() }));
+  const today = new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
+  p.append(h('p.date', {}, today), h('h1.display', {}, 'Mein Norsk', h('a.display-ic', { href: '#/kurs', 'aria-label': 'Kurs' }, icon('book'))));
+  p.append(weekStrip());
   if (cl && mod) {
-    const idx = mod.module.lessons.findIndex(l => l.id === cl.id);
-    p.append(h('p.crumb.accent', {}, `${mod.level.id}  /  Modul ${mod.module.number}`), h('h2.lesson-name', {}, cl.title),
-      h('div.lprog', {}, h('span', {}, `Lektion ${idx + 1} von ${mod.module.lessons.length}`), progressBar((idx + (store.lessonDone(cl.id) ? 1 : 0)) / mod.module.lessons.length)),
-      h('a.btn.primary.wide.big', { href: '#/lesson/' + cl.id }, h('span', {}, store.s.lessons[cl.id] ? 'Weiter' : 'Beginnen'), icon('arrow')));
+    const pr = lessonProgress(mod.module);
+    p.append(h('div.counter', {}, h('span.cnt', {}, icon('check', 'box'), `${pr.done} / ${pr.total}`),
+      h('span.sqs', {}, sqBtn('#/about', 'Hilfe', h('b', {}, '?')), sqBtn('#/settings', 'Einstellungen', icon('gear')))));
+    p.append(h('a.modhead', { href: '#/kurs/' + mod.level.id }, h('span', {}, `${mod.level.id} · Modul ${mod.module.number}`), h('b', {}, mod.module.title), icon('next', 'chev')));
+    p.append(lessonTiles(mod.level, mod.module, { curId: cl.id }));
+    p.append(h('a.btn.primary.wide.big', { href: '#/lesson/' + cl.id }, h('span', {}, (store.s.lessons[cl.id] ? 'Weiter: ' : 'Beginnen: ') + cl.title), icon('arrow')));
   }
-  p.append(h('h3.h-sec', {}, 'Üben'), h('div.list', {},
-    listRow('repeat', 'Wiederholung', '#/review', due ? `${due} fällig` : null),
-    listRow('headphones', 'Hörverstehen', '#/listen'),
-    listRow('chat', 'Dialoge', '#/speak'),
-    mistakes ? listRow('alert', 'Fehler wiederholen', '#/review/mistakes', String(mistakes)) : null));
+  p.append(h('h3.h-sec', {}, 'Üben'), h('div.tiles', {},
+    tile({ href: '#/review', title: 'Wieder\u00ADholung', artName: 'repeat', bg: BGS[4], tag: due ? `${due} fällig` : null }),
+    tile({ href: '#/listen', title: 'Hören', artName: 'ear', bg: BGS[2] }),
+    tile({ href: '#/speak', title: 'Dialoge', artName: 'chat', bg: BGS[0] }),
+    tile({ href: '#/grammar', title: 'Grammatik', artName: 'book', bg: BGS[1] }),
+    tile({ href: '#/dict', title: 'Wörterbuch', artName: 'letters', bg: BGS[5] }),
+    mistakes ? tile({ href: '#/review/mistakes', title: 'Fehler wiederholen', artName: 'pencil', bg: BGS[3], tag: String(mistakes) })
+      : tile({ href: '#/stats', title: 'Statistik', artName: 'numbers', bg: BGS[3] })));
 }, 'home');
 
 // ---------- Kurs ----------
@@ -95,24 +129,22 @@ route(/^\/kurs(?:\/(A1|A2|B1|B2))?$/, async (lv) => {
   const cur = C.cur();
   lv = lv || (currentLesson()?.level) || 'A1';
   const level = cur.levels.find(l => l.id === lv);
-  const p = page(topbar('Kurs', { back: false }));
-  p.append(h('div.seg', {}, cur.levels.map(l => h('a' + (l.id === lv ? '.on' : ''), { href: '#/kurs/' + l.id, onclick: e => { e.preventDefault(); history.replaceState(null, '', '#/kurs/' + l.id); router(); } }, l.id))));
-  const ready = level.modules.filter(m => m.lessons.length).length;
-  p.append(h('p.sub', {}, `${lv} – ${level.name}. ${level.modules.length} Module, davon ${ready} mit fertigen Lektionen.`));
+  const p = page();
+  const all = level.modules.flatMap(m => m.lessons);
+  const done = all.filter(l => store.lessonDone(l.id)).length;
+  p.append(h('p.date', {}, `${level.name}`), h('h1.display', {}, 'Kurs ' + lv));
+  p.append(h('div.lvtabs', {}, cur.levels.map(l => h('a' + (l.id === lv ? '.on' : ''), { href: '#/kurs/' + l.id, onclick: e => { e.preventDefault(); history.replaceState(null, '', '#/kurs/' + l.id); router(); } }, l.id))));
+  p.append(h('div.counter', {}, h('span.cnt', {}, icon('check', 'box'), `${done} / ${all.length} Lektionen`), h('span.sqs', {}, sqBtn('#/test/level/' + lv, 'Niveauprüfung ' + lv, icon('test')))));
+  const curId = currentLesson()?.id;
   for (const m of level.modules) {
     const pr = lessonProgress(m);
-    const open = m.lessons.some(l => l.id === currentLesson()?.id);
-    const det = h('details.module' + (m.lessons.length ? '' : '.empty'), { open: open || null },
-      h('summary', {}, h('span.mno', {}, String(m.number).padStart(2, '0')), h('span.mt', {}, m.title, h('small', {}, m.lessons.length ? `${pr.done}/${pr.total} Lektionen` : 'In Vorbereitung')), m.lessons.length && pr.done === pr.total ? icon('check', 'done') : null));
-    if (m.lessons.length) {
-      det.append(h('div.lessons', {}, m.lessons.map((l, k) => {
-        const st = store.s.lessons[l.id];
-        return h('a.lrow', { href: '#/lesson/' + l.id }, h('span.lst' + (st?.status === 'done' ? '.done' : st ? '.started' : ''), {}, st?.status === 'done' ? icon('check') : String(k + 1)), h('span', {}, l.title, l.kind && l.kind !== 'regular' ? h('small', {}, { phonetics: 'Aussprache', review: 'Wiederholung', test: 'Test' }[l.kind] || '') : null), icon('next', 'chev'));
-      })), h('a.lrow.test', { href: '#/test/module/' + m.id }, h('span.lst', {}, icon('test')), h('span', {}, 'Modultest', store.s.tests[m.id] ? h('small', {}, `Zuletzt: ${Math.round(100 * store.s.tests[m.id].at(-1).score / store.s.tests[m.id].at(-1).total)} %`) : null), icon('next', 'chev')));
-    } else det.append(h('p.sub.pad', {}, 'Die Lektionen dieses Moduls sind noch nicht geschrieben. Sie werden nicht als fertig angezeigt, bevor sie vollständig sind.'));
+    const open = m.lessons.some(l => l.id === curId);
+    const det = h('details.mod', { open: open || null },
+      h('summary', {}, h('span.mno', {}, String(m.number).padStart(2, '0')), h('span.mt', {}, m.title), h('span.mpr' + (pr.done === pr.total ? '.all' : ''), {}, pr.done === pr.total ? icon('check') : `${pr.done}/${pr.total}`), icon('next', 'chev')),
+      lessonTiles(level, m, { curId }));
     p.append(det);
   }
-  if (ready) p.append(h('a.row.exam', { href: '#/test/level/' + lv }, icon('test'), h('span', {}, `Niveauprüfung ${lv} (aus den vorhandenen Lektionen)`), icon('next', 'chev')));
+  p.append(h('a.btn.primary.wide.big.exam', { href: '#/test/level/' + lv }, h('span', {}, `Niveauprüfung ${lv}`), icon('arrow')));
 }, 'kurs');
 
 route(/^\/lesson\/([\w-]+)$/, async id => {
@@ -513,36 +545,6 @@ route(/^\/about$/, async () => {
     h('p', {}, `Stand: ${metas.length} fertige Lektionen in ${cur.levels.flatMap(l => l.modules).filter(m => m.lessons.length).length} Modulen. Module ohne Lektionen sind als «In Vorbereitung» markiert.`),
     h('p.sub', {}, 'Tests und Prüfungen sind interne Lernkontrollen und keine offiziellen CEFR-Zertifikate. Aufnahmen: synthetische Stimme (Piper, «talesyntese», ostnorwegisch).')));
 }, 'more');
-
-// ---------- Grafiken ----------
-function logoSvg() {
-  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  s.setAttribute('viewBox', '0 0 80 32'); s.setAttribute('class', 'logo-mark');
-  s.innerHTML = '<path d="M2 28 L20 12 L28 19 L42 4 L56 18 L64 12 L78 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>';
-  return s;
-}
-function heroSvg() {
-  return `<svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Fjordlandschaft">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d6db"/><stop offset="1" stop-color="#e9eef0"/></linearGradient>
-<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3b6"/><stop offset="1" stop-color="#6f8a8c"/></linearGradient>
-<filter id="blur"><feGaussianBlur stdDeviation="5"/></filter></defs>
-<rect width="400" height="180" fill="url(#sky)"/>
-<path d="M120 105 L175 40 L190 50 L205 32 L240 70 L262 55 L300 105Z" fill="#8b9da3"/>
-<path d="M175 40 L190 50 L205 32 L214 42 L200 44 L190 56 L182 48Z" fill="#f4f7f8"/>
-<path d="M0 120 L0 30 L30 18 L60 40 L95 60 L130 98 L150 120Z" fill="#4c6159"/>
-<path d="M0 60 L20 50 L50 62 L80 80 L120 110 L0 120Z" fill="#3c5148"/>
-<path d="M400 120 L400 25 L370 15 L340 35 L300 70 L270 100 L250 120Z" fill="#45594f"/>
-<ellipse cx="200" cy="95" rx="170" ry="14" fill="#fff" opacity=".55" filter="url(#blur)"/>
-<ellipse cx="90" cy="70" rx="70" ry="10" fill="#fff" opacity=".45" filter="url(#blur)"/>
-<rect y="118" width="400" height="62" fill="url(#wat)"/>
-<path d="M120 118 L175 150 L205 140 L240 152 L300 118Z" fill="#8b9da3" opacity=".35"/>
-<path d="M0 118 L0 175 L60 150 L130 118Z" fill="#33463e" opacity=".45"/>
-<path d="M260 122 C290 108 340 104 400 102 L400 130 C350 128 300 128 260 122Z" fill="#3a4b40"/>
-<g fill="#2e4a3a">${[300, 318, 333, 352, 371, 389].map((x, i) => `<path d="M${x} ${112 - (i % 2) * 6} l7 -${26 + (i % 3) * 6} l7 ${26 + (i % 3) * 6}z"/>`).join('')}</g>
-<rect x="318" y="104" width="22" height="13" fill="#a8322d"/><path d="M315 105 L329 95 L343 105Z" fill="#5a2a26"/><rect x="326" y="109" width="5" height="8" fill="#f2efe6"/>
-<path d="M318 128 h22 v10 h-22z" fill="#a8322d" opacity=".35"/>
-</svg>`;
-}
 
 // ---------- Start ----------
 (async function init() {

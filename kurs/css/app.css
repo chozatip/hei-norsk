@@ -1,16 +1,18 @@
-/* Norsk – ruhiges, minimalistisches Design nach dem Entwurf (Tannengrün, viel Weißraum) */
+/* Norsk – helles, grafisches Design: hellgrauer Grund, kräftige schwarze Titel, Kacheln mit feinen schwarzen Linien */
 :root {
-  --bg: #f5f7f7; --card: #ffffff; --text: #14191b; --muted: #687175; --line: #e3e7e8;
-  --accent: #1d6b5b; --accent-ink: #ffffff; --accent-soft: #e2f0eb; --accent-soft2: #cfe6de;
-  --chip: #e3f0eb; --bad: #b3362f; --bad-soft: #fbeceb; --ok: #1d7a4e; --ok-soft: #e5f4ec; --near: #a8650b; --near-soft: #fdf3e2;
-  --radius: 16px; --shadow: 0 1px 2px rgba(16, 30, 28, .05), 0 4px 16px rgba(16, 30, 28, .05);
+  --bg: #f1f4f7; --card: #ffffff; --text: #141414; --muted: #707780; --line: #dfe3e8; --ink: #1b1b1b;
+  --accent: #1b1b1b; --accent-ink: #ffffff; --accent-soft: #eef1f4; --accent-soft2: #dfe4e9;
+  --green: #2ccf6c; --green-soft: #e3f8eb;
+  --chip: #e9edf1; --bad: #d8443a; --bad-soft: #fdecea; --ok: #17a653; --ok-soft: #e3f8eb; --near: #b0700b; --near-soft: #fdf3e2;
+  --radius: 14px; --shadow: none;
   --fs: 17px;
   color-scheme: light;
 }
 [data-theme=dark] {
-  --bg: #0f1514; --card: #172020; --text: #e9eeed; --muted: #97a3a1; --line: #26302f;
-  --accent: #3fa48b; --accent-ink: #06140f; --accent-soft: #1b2f2a; --accent-soft2: #23403a;
-  --chip: #1f3530; --bad: #ef7a70; --bad-soft: #3a2020; --ok: #57c48f; --ok-soft: #173126; --near: #e6ad55; --near-soft: #352a17;
+  --bg: #121417; --card: #1c1f23; --text: #f1f3f5; --muted: #9aa2ab; --line: #2c3137; --ink: #e8eaed;
+  --accent: #f1f3f5; --accent-ink: #121417; --accent-soft: #23282e; --accent-soft2: #2e343b;
+  --green: #2ccf6c; --green-soft: #173126;
+  --chip: #2a3037; --bad: #ef7a70; --bad-soft: #3a2020; --ok: #4fd486; --ok-soft: #173126; --near: #e6ad55; --near-soft: #352a17;
   --shadow: none; color-scheme: dark;
 }
 [data-size=s] { --fs: 15px; } [data-size=l] { --fs: 19px; } [data-size=xl] { --fs: 21px; }
@@ -116,6 +118,7 @@ details.module.empty { opacity: .62; }
 .section { color: var(--muted); margin: 0 0 14px; font-size: .95rem; }
 .footer { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 20px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 75%, transparent); display: flex; gap: 10px; max-width: 640px; margin: 0 auto; z-index: 10; }
 .footer .btn.primary { min-height: 56px; font-size: 1.08rem; }
+.footer .btn { white-space: nowrap; }
 .card { background: var(--card); border-radius: var(--radius); padding: 18px; margin: 12px 0; box-shadow: var(--shadow); border: 1px solid var(--line); }
 .card h3 { margin: 0 0 10px; font-size: 1.15rem; }
 .card.center { text-align: center; }
@@ -284,4 +287,74 @@ hr.sep { border: 0; border-top: 1px solid var(--line); margin: 6px 0 14px; }
 .toast { position: fixed; left: 50%; bottom: 100px; transform: translate(-50%, 20px); background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; opacity: 0; transition: .25s; z-index: 60; max-width: 90vw; font-size: .92rem; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+/* ---------- Neues Design: Startseite und Kurs ---------- */
+.date { margin: 14px 0 0; font-weight: 600; font-size: .9rem; color: var(--text); }
+h1.display { display: flex; align-items: center; gap: 10px; margin: 2px 0 18px; font-size: 2.15rem; line-height: 1.05; font-weight: 900; letter-spacing: -.035em; text-transform: uppercase; font-family: "Arial Black", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.display-ic { display: inline-flex; color: var(--text); } .display-ic .ic { width: 28px; height: 28px; stroke-width: 2; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 0 -4px 22px; }
+.wday { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.wday small { font-size: .78rem; color: var(--muted); }
+.wday.today small { color: var(--text); font-weight: 700; }
+.wc { position: relative; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--ink); display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(to top, var(--green) var(--f), var(--card) var(--f)); }
+.wc b { font-weight: 500; font-size: .95rem; position: relative; }
+.wday.future .wc { border-color: var(--line); }
+.wday.today .wc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 4.5px var(--ink); }
+.counter { display: flex; align-items: center; justify-content: space-between; margin: 0 0 12px; }
+.cnt { display: inline-flex; align-items: center; gap: 8px; font-size: 1.05rem; }
+.ic.box { width: 22px; height: 22px; border: 1.5px solid var(--ink); border-radius: 6px; padding: 2px; stroke-width: 2.4; }
+.sqs { display: flex; gap: 8px; }
+.sq { width: 46px; height: 42px; border-radius: 9px; background: var(--chip); display: inline-flex; align-items: center; justify-content: center; color: var(--muted); font-size: 1.2rem; }
+.sq b { font-weight: 500; } .sq .ic { width: 24px; height: 24px; }
+.modhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 6px 0 10px; }
+.modhead span { font-size: .8rem; color: var(--muted); width: 100%; } .modhead b { flex: 1; font-size: 1.1rem; } .modhead .chev { width: 18px; height: 18px; color: var(--muted); align-self: center; }
+
+/* Kachelraster: Kacheln teilen sich die feinen schwarzen Linien */
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border: 1.5px solid #1b1b1b; border-radius: 12px; overflow: hidden; background: #1b1b1b; gap: 1.5px; margin: 0 0 14px; }
+.tile { position: relative; min-height: clamp(118px, 31vw, 200px); background: var(--tbg, #fff); color: #161616; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 16px 4px 0; text-align: center; border: 0; font: inherit; cursor: pointer; min-width: 0; }
+.tile:active { filter: brightness(.96); }
+.ttitle { font-size: .86rem; line-height: 1.25; font-weight: 500; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow-wrap: anywhere; hyphens: manual; padding: 4px 2px 0; }
+.tile.empty { background: var(--bg); cursor: default; }
+.ttitle small { display: block; font-size: .72rem; color: #6c737b; margin-top: 2px; }
+.art { display: block; width: 72%; max-width: 96px; color: #161616; }
+.art svg { display: block; width: 100%; height: auto; }
+.tcheck { position: absolute; left: 50%; top: 66%; width: 38px; height: 38px; margin: -19px 0 0 -19px; background: #2b2b2b; border-radius: 9px; transform: rotate(-9deg); display: flex; align-items: center; justify-content: center; box-shadow: 2px 2px 0 rgba(0,0,0,.18); }
+.tcheck svg { width: 22px; height: 22px; }
+.tile.done .art { opacity: .9; }
+.tmark { position: absolute; top: 6px; right: 6px; width: 18px; height: 18px; color: #3a3a3a; } .tmark svg { width: 100%; height: 100%; }
+.ttag { position: absolute; top: 0; left: 0; font-size: .72rem; font-weight: 600; padding: 2px 7px; border: 1.5px solid #1b1b1b; border-width: 0 1.5px 1.5px 0; border-radius: 0 0 8px 0; background: #fff; color: #161616; }
+.tile.cur .ttag { background: var(--green); }
+.lvtabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 16px; }
+.lvtabs a { text-align: center; padding: 5px 0; font-size: .95rem; border: 1.5px solid var(--ink); border-radius: 99px; font-weight: 700; background: var(--card); }
+.lvtabs a.on { background: var(--ink); color: var(--bg); }
+details.mod { margin: 0 0 8px; }
+details.mod summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 12px 4px; cursor: pointer; border-bottom: 1px solid var(--line); }
+details.mod[open] summary { border-bottom: 0; }
+details.mod summary::-webkit-details-marker { display: none; }
+details.mod .mno { font-weight: 800; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.6em; }
+details.mod .mt { flex: 1; font-weight: 600; }
+.mpr { font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mpr.all { width: 24px; height: 24px; border-radius: 6px; background: #2b2b2b; display: inline-flex; align-items: center; justify-content: center; }
+.mpr.all .ic { width: 16px; height: 16px; color: #fff; stroke-width: 3; }
+details.mod summary .chev { width: 18px; height: 18px; color: var(--muted); transform: rotate(90deg); transition: transform .2s; }
+details.mod[open] summary .chev { transform: rotate(-90deg); }
+.btn.exam { margin-top: 14px; }
+.h-sec { font-weight: 800; letter-spacing: -.01em; }
+.page > .bar .bar-title { font-weight: 800; }
+
+/* Allgemeine Elemente im neuen Stil */
+.card, .reading, .qcard, details.module { border: 1.5px solid var(--ink); }
+.qcard.no, .qcard.listen { border: 1.5px solid var(--ink); background: var(--accent-soft); }
+.opt { border-color: var(--line); } .opt.sel { border-color: var(--ink); }
+.btn.primary { box-shadow: none; }
+.pbar i { background: var(--green); }
+.lst.done { background: #2b2b2b; color: #fff; }
+.phrase { border: 1.5px solid var(--ink); background: var(--card); }
+#tabbar { border-top: 1.5px solid var(--ink); }
+#tabbar a.on { color: var(--text); }
+#tabbar a.on .ic { fill: var(--text); stroke: var(--text); }
+.wave i { background: var(--text); }
+.pbtn { background: var(--ink); color: var(--bg); }
+
+@media (max-width: 360px) { .wc { width: 38px; height: 38px; } h1.display { font-size: 1.8rem; } .ttitle { font-size: .8rem; } }
 @media (min-width: 700px) { .page { padding: 12px 28px 28px; } }
