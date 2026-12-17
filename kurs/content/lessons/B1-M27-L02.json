@@ -1,0 +1,549 @@
+{
+ "id": "B1-M27-L02",
+ "level": "B1",
+ "module": 27,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Så kjekt! Det mener du ikke!",
+ "objectives": [
+  "Aktiv zuhören und passend reagieren",
+  "Überraschung, Mitgefühl, Freude und Zweifel ausdrücken",
+  "Ausrufe mit «så», «for en» und «hvor» bilden"
+ ],
+ "prerequisites": [
+  "B1-M27-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-utrop",
+   "title": "Reagieren und Ausrufe",
+   "explanation": [
+    "Freude: Så kjekt! (Westen) / Så gøy! / Så fint! – Det var godt å høre!",
+    "Überraschung: Det mener du ikke! (Das ist nicht dein Ernst!) – Seriøst? – Er det sant? – Nei, nå tuller du! (Du machst Witze!)",
+    "Mitgefühl: Å nei! – Så kjipt! (So doof!) – Det var leit å høre. – Stakkars deg! (Du Armer!)",
+    "Zweifel: Tror du det? – Jeg vet ikke jeg … – Hmm, det høres litt rart ut.",
+    "Ausrufe: Så + Adjektiv: Så flott! – For en/et + Substantiv: For en dag! For et vær! – Hvor + Adjektiv + Satz: Hvor flink du er! (Wie tüchtig du bist!)",
+    "Zuhörsignale: Mm. – Ja vel? – Akkurat. – Å ja? – Og så? (Und dann?)"
+   ],
+   "table": {
+    "head": [
+     "Gefühl",
+     "Reaktion"
+    ],
+    "rows": [
+     [
+      "Freude",
+      "Så kjekt! / Så gøy!"
+     ],
+     [
+      "Überraschung",
+      "Det mener du ikke!"
+     ],
+     [
+      "Mitgefühl",
+      "Det var leit å høre."
+     ],
+     [
+      "Ärger",
+      "Så kjipt!"
+     ],
+     [
+      "Interesse",
+      "Og så? / Å ja?"
+     ],
+     [
+      "Bewunderung",
+      "Hvor flink du er!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Jeg har fått jobben! – Så kjekt! Gratulerer!",
+     "de": "– Ich habe die Stelle bekommen! – Wie toll! Glückwunsch!"
+    },
+    {
+     "no": "– Vi skal flytte til Svalbard. – Det mener du ikke!",
+     "de": "– Wir ziehen nach Spitzbergen. – Das ist nicht dein Ernst!"
+    },
+    {
+     "no": "For en utsikt!",
+     "de": "Was für eine Aussicht!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "For en vær!",
+     "right": "For et vær!",
+     "why": "vær ist Neutrum → for et."
+    },
+    {
+     "wrong": "Hvor flink er du!",
+     "right": "Hvor flink du er!",
+     "why": "Ausruf mit hvor: Nebensatzstellung."
+    },
+    {
+     "wrong": "Det er leit å høre. (Vergangenes)",
+     "right": "Det var leit å høre.",
+     "why": "Feste Form mit var."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "så kjekt",
+   "translation": "wie schön, toll",
+   "partOfSpeech": "phrase",
+   "example": "Så kjekt at du kom!",
+   "exampleTranslation": "Wie schön, dass du gekommen bist!"
+  },
+  {
+   "word": "det mener du ikke",
+   "translation": "das ist nicht dein Ernst",
+   "partOfSpeech": "phrase",
+   "example": "– Jeg har vunnet! – Det mener du ikke!",
+   "exampleTranslation": "– Ich habe gewonnen! – Das ist nicht dein Ernst!"
+  },
+  {
+   "word": "det var leit å høre",
+   "translation": "das tut mir leid zu hören",
+   "partOfSpeech": "phrase",
+   "example": "Det var leit å høre at du er syk.",
+   "exampleTranslation": "Es tut mir leid zu hören, dass du krank bist."
+  },
+  {
+   "word": "stakkars deg",
+   "translation": "du Arme(r)",
+   "partOfSpeech": "phrase",
+   "example": "Stakkars deg, det høres vondt ut.",
+   "exampleTranslation": "Du Arme, das klingt schmerzhaft."
+  },
+  {
+   "word": "nå tuller du",
+   "translation": "du machst Witze",
+   "partOfSpeech": "phrase",
+   "example": "Nå tuller du! Har du virkelig gjort det?",
+   "exampleTranslation": "Du machst Witze! Hast du das wirklich gemacht?"
+  },
+  {
+   "word": "kjip",
+   "translation": "doof, blöd",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjipt",
+    "plural": "kjipe"
+   },
+   "example": "Så kjipt at det regner.",
+   "exampleTranslation": "So blöd, dass es regnet."
+  },
+  {
+   "word": "gøy",
+   "translation": "lustig, toll",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gøy",
+    "plural": "gøye"
+   },
+   "example": "Det var kjempegøy!",
+   "exampleTranslation": "Das war total lustig!"
+  },
+  {
+   "word": "leit",
+   "translation": "schade, traurig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "leit",
+    "plural": "leite"
+   },
+   "example": "Det er leit at du må gå.",
+   "exampleTranslation": "Es ist schade, dass du gehen musst."
+  },
+  {
+   "word": "tulle",
+   "translation": "scherzen, Unsinn machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tuller",
+    "preteritum": "tullet",
+    "perfektum": "har tullet"
+   },
+   "example": "Jeg bare tuller!",
+   "exampleTranslation": "Ich mache nur Spaß!"
+  },
+  {
+   "word": "vinne",
+   "translation": "gewinnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vinner",
+    "preteritum": "vant",
+    "perfektum": "har vunnet"
+   },
+   "example": "Hvem vant kampen?",
+   "exampleTranslation": "Wer hat das Spiel gewonnen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor fint dere har det her!",
+   "de": "Wie schön ihr es hier habt!"
+  },
+  {
+   "no": "For en overraskelse!",
+   "de": "Was für eine Überraschung!"
+  },
+  {
+   "no": "– Bilen min ble stjålet. – Å nei, så kjipt!",
+   "de": "– Mein Auto wurde gestohlen. – Oh nein, wie blöd!"
+  },
+  {
+   "no": "– Og så? Hva sa hun da?",
+   "de": "– Und dann? Was hat sie dann gesagt?"
+  },
+  {
+   "no": "Det var leit å høre at bestemoren din er syk.",
+   "de": "Es tut mir leid zu hören, dass deine Großmutter krank ist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Nyheter fra helga",
+   "situation": "Zwei Freundinnen treffen sich am Montag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siri",
+    "B": "Hanne"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du, jeg må fortelle deg noe. Jeg har vunnet 50 000 kroner i Lotto!",
+     "translation": "Du, ich muss dir was erzählen. Ich habe 50 000 Kronen im Lotto gewonnen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, nå tuller du! Det mener du ikke!",
+     "translation": "Nein, du machst Witze! Das ist nicht dein Ernst!"
+    },
+    {
+     "speaker": "A",
+     "text": "Jo, seriøst! Men samme dag ble sykkelen min stjålet.",
+     "translation": "Doch, ehrlich! Aber am selben Tag wurde mein Fahrrad gestohlen."
+    },
+    {
+     "speaker": "B",
+     "text": "Å nei, så kjipt! Og så?",
+     "translation": "Oh nein, wie blöd! Und dann?"
+    },
+    {
+     "speaker": "A",
+     "text": "Så kjøpte jeg en ny el-sykkel for gevinsten.",
+     "translation": "Dann habe ich mir von dem Gewinn ein neues E-Bike gekauft."
+    },
+    {
+     "speaker": "B",
+     "text": "For en helg! Hvor heldig du er!",
+     "translation": "Was für ein Wochenende! Was für ein Glück du hast!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M27-L02-E01",
+   "type": "choose_word",
+   "sentence": "For ___ vær!",
+   "sentenceTranslation": "Was für ein Wetter!",
+   "options": [
+    "et",
+    "en",
+    "ei"
+   ],
+   "answer": "et",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E02",
+   "type": "choose_word",
+   "sentence": "For ___ dag!",
+   "sentenceTranslation": "Was für ein Tag!",
+   "options": [
+    "en",
+    "et",
+    "ei"
+   ],
+   "answer": "en",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hvor flink du ___!",
+   "sentenceTranslation": "Wie tüchtig du bist!",
+   "options": [
+    "er",
+    "være",
+    "ble"
+   ],
+   "answer": "er",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det var ___ å høre.",
+   "sentenceTranslation": "Das tut mir leid zu hören.",
+   "options": [
+    "leit",
+    "kjekt",
+    "gøy"
+   ],
+   "answer": "leit",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E05",
+   "type": "choose_word",
+   "sentence": "Nå ___ du!",
+   "sentenceTranslation": "Du machst Witze!",
+   "options": [
+    "tuller",
+    "mener",
+    "tenker"
+   ],
+   "answer": "tuller",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hvem ___ kampen i går?",
+   "sentenceTranslation": "Wer hat gestern das Spiel gewonnen?",
+   "options": [
+    "vant",
+    "vinnet",
+    "vunnet"
+   ],
+   "answer": "vant",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har fått fast jobb!",
+     "translation": "Ich habe eine feste Stelle bekommen!"
+    }
+   ],
+   "options": [
+    "Så kjekt! Gratulerer!",
+    "Stakkars deg!",
+    "Det var leit å høre."
+   ],
+   "answer": "Så kjekt! Gratulerer!",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg brakk foten på skitur.",
+     "translation": "Ich habe mir beim Skifahren den Fuß gebrochen."
+    }
+   ],
+   "options": [
+    "Å nei, stakkars deg!",
+    "Så gøy!",
+    "For en utsikt!"
+   ],
+   "answer": "Å nei, stakkars deg!",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi skal gifte oss i Las Vegas i morgen!",
+     "translation": "Wir heiraten morgen in Las Vegas!"
+    }
+   ],
+   "options": [
+    "Det mener du ikke!",
+    "Det var leit å høre.",
+    "Så kjipt!"
+   ],
+   "answer": "Det mener du ikke!",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E10",
+   "type": "fix_error",
+   "question": "For en vær det er i dag!",
+   "accepted": [
+    "For et vær det er i dag!"
+   ],
+   "errorKind": "gender",
+   "explanation": "et vær.",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E11",
+   "type": "fix_error",
+   "question": "Hvor fin er utsikten!",
+   "accepted": [
+    "Hvor fin utsikten er!"
+   ],
+   "errorKind": "order",
+   "explanation": "Ausruf mit hvor: Subjekt vor Verb.",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E12",
+   "type": "verb_conjugation",
+   "question": "vinne – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "vant"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E13",
+   "type": "verb_conjugation",
+   "question": "vinne – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har vunnet"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E14",
+   "type": "translate_to_no",
+   "question": "Was für eine Überraschung!",
+   "accepted": [
+    "For en overraskelse!"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E15",
+   "type": "translate_to_no",
+   "question": "Wie schön ihr es habt!",
+   "accepted": [
+    "Hvor fint dere har det!",
+    "Så fint dere har det!"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E16",
+   "type": "translate_to_no",
+   "question": "Ich mache nur Spaß!",
+   "accepted": [
+    "Jeg bare tuller!",
+    "Jeg tuller bare!"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E17",
+   "type": "translate_to_de",
+   "question": "Det var leit å høre at bestemoren din er syk.",
+   "accepted": [
+    "Es tut mir leid zu hören, dass deine Großmutter krank ist."
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E18",
+   "type": "word_input",
+   "question": "doof, blöd",
+   "accepted": [
+    "kjip"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E19",
+   "type": "word_input",
+   "question": "gewinnen",
+   "accepted": [
+    "vinne"
+   ],
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M27-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was hat Siri gewonnen?",
+   "audio": "Jeg har vunnet 50 000 kroner i Lotto!",
+   "options": [
+    "50 000 Kronen",
+    "5 000 Kronen",
+    "Ein Fahrrad"
+   ],
+   "answer": "50 000 Kronen"
+  },
+  {
+   "id": "B1-M27-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was hat sie gekauft?",
+   "audio": "Så kjøpte jeg en ny el-sykkel for gevinsten.",
+   "options": [
+    "Ein E-Bike",
+    "Ein Auto",
+    "Eine Reise"
+   ],
+   "answer": "Ein E-Bike"
+  },
+  {
+   "id": "B1-M27-L02-E22",
+   "type": "dictation",
+   "audio": "For en overraskelse!",
+   "explanation": "Was für eine Überraschung!"
+  },
+  {
+   "id": "B1-M27-L02-E23",
+   "type": "dictation",
+   "audio": "Det var leit å høre at du er syk.",
+   "explanation": "Es tut mir leid zu hören, dass du krank bist."
+  },
+  {
+   "id": "B1-M27-L02-E24",
+   "type": "open_question",
+   "task": "Reagiere auf jede Nachricht mit einer passenden Reaktion und einer Nachfrage: 1. «Vi skal ha baby i mai!» 2. «Jeg mistet lommeboka på bussen.» 3. «Jeg har sagt opp jobben og skal seile jorda rundt.» 4. «Jeg bestod førerprøven!»",
+   "useWords": [
+    "så kjekt",
+    "å nei",
+    "det mener du ikke",
+    "og så?",
+    "hvor …!"
+   ],
+   "sample": "1. Så kjekt! Gratulerer! Vet dere om det blir gutt eller jente? 2. Å nei, så kjipt! Har du ringt til busselskapet? 3. Det mener du ikke! Hvor lenge skal du være borte? 4. Så flott! Hvor flink du er! Skal du kjøpe bil nå?",
+   "criteria": [
+    "Passende Reaktionen.",
+    "Nachfragen."
+   ]
+  },
+  {
+   "id": "B1-M27-L02-E25",
+   "type": "speak_record",
+   "text": "Det mener du ikke! For en overraskelse!",
+   "translation": "Das ist nicht dein Ernst! Was für eine Überraschung!"
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "id": "B1-M26-L03",
+ "level": "B1",
+ "module": 26,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Boka eller boken? Varianten im Bokmål",
+ "objectives": [
+  "Die Wahlformen im Bokmål (a-Formen, -et/-a) kennen",
+  "Radikales und konservatives Bokmål unterscheiden",
+  "Konsequent eine Variante verwenden"
+ ],
+ "prerequisites": [
+  "B1-M26-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-valgfrie",
+   "title": "Wahlformen im Bokmål",
+   "explanation": [
+    "Bokmål erlaubt viele Varianten. Beide sind richtig – aber man sollte im selben Text konsequent sein.",
+    "Feminine Substantive: ei bok – boka (radikaler) / en bok – boken (konservativer). Auch: jenta/jenten, sola/solen, avisa/avisen.",
+    "Präteritum schwacher Verben: kastet / kasta, snakket / snakka (beide korrekt).",
+    "Andere Paare: hjem/heim, nå/no (Nynorsk!), mellom/imellom, sne/snø (sne ist veraltet), efter (veraltet) → etter.",
+    "Oslo-Sprache und viele junge Leute benutzen a-Formen (boka, jenta); Presse und Behörden oft -en (boken).",
+    "In diesem Kurs verwenden wir beide Formen; die Übungen akzeptieren beide, wo es möglich ist."
+   ],
+   "table": {
+    "head": [
+     "Konservativ",
+     "Radikal",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "boken",
+      "boka",
+      "das Buch"
+     ],
+     [
+      "jenten",
+      "jenta",
+      "das Mädchen"
+     ],
+     [
+      "solen",
+      "sola",
+      "die Sonne"
+     ],
+     [
+      "kastet",
+      "kasta",
+      "warf"
+     ],
+     [
+      "snakket",
+      "snakka",
+      "sprach"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jenta leste boka. = Jenten leste boken.",
+     "de": "Das Mädchen las das Buch."
+    },
+    {
+     "no": "Vi snakket/snakka lenge.",
+     "de": "Wir sprachen lange."
+    },
+    {
+     "no": "Sola skinner. = Solen skinner.",
+     "de": "Die Sonne scheint."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jenta leste boken. (gemischt)",
+     "right": "Jenta leste boka. / Jenten leste boken.",
+     "why": "Im selben Text konsequent bleiben."
+    },
+    {
+     "wrong": "et bok",
+     "right": "ei bok / en bok",
+     "why": "Feminin oder maskulin, nie Neutrum."
+    },
+    {
+     "wrong": "efter",
+     "right": "etter",
+     "why": "efter ist veraltet."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "variant",
+   "gender": "m",
+   "translation": "Variante",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "varianten",
+    "indefPl": "varianter",
+    "defPl": "variantene"
+   },
+   "example": "Begge variantene er riktige.",
+   "exampleTranslation": "Beide Varianten sind richtig."
+  },
+  {
+   "word": "rettskriving",
+   "gender": "m",
+   "translation": "Rechtschreibung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rettskrivingen",
+    "indefPl": "rettskrivinger",
+    "defPl": "rettskrivingene"
+   },
+   "example": "Rettskrivingen ble endret i 2005.",
+   "exampleTranslation": "Die Rechtschreibung wurde 2005 geändert."
+  },
+  {
+   "word": "ordbok",
+   "gender": "f",
+   "translation": "Wörterbuch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordboka",
+    "indefPl": "ordbøker",
+    "defPl": "ordbøkene",
+    "defSgAlt": "ordboken"
+   },
+   "example": "Sjekk i ordboka.",
+   "exampleTranslation": "Schau im Wörterbuch nach."
+  },
+  {
+   "word": "jente",
+   "gender": "f",
+   "translation": "Mädchen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jenta",
+    "indefPl": "jenter",
+    "defPl": "jentene",
+    "defSgAlt": "jenten"
+   },
+   "example": "Jenta heter Ida.",
+   "exampleTranslation": "Das Mädchen heißt Ida."
+  },
+  {
+   "word": "sol",
+   "gender": "f",
+   "translation": "Sonne",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sola",
+    "indefPl": "soler",
+    "defPl": "solene",
+    "defSgAlt": "solen"
+   },
+   "example": "Sola går ned klokka ti.",
+   "exampleTranslation": "Die Sonne geht um zehn unter."
+  },
+  {
+   "word": "konsekvent",
+   "translation": "konsequent",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "konsekvent",
+    "plural": "konsekvente"
+   },
+   "example": "Vær konsekvent i teksten.",
+   "exampleTranslation": "Sei im Text konsequent."
+  },
+  {
+   "word": "valgfri",
+   "translation": "wahlfrei, frei wählbar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "valgfritt",
+    "plural": "valgfrie"
+   },
+   "example": "Formen er valgfri.",
+   "exampleTranslation": "Die Form ist frei wählbar."
+  },
+  {
+   "word": "kaste",
+   "translation": "werfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kaster",
+    "preteritum": "kastet",
+    "perfektum": "har kastet"
+   },
+   "example": "Han kastet ballen.",
+   "exampleTranslation": "Er warf den Ball."
+  },
+  {
+   "word": "Språkrådet",
+   "translation": "der Norwegische Sprachrat",
+   "partOfSpeech": "phrase",
+   "example": "Språkrådet bestemmer rettskrivingen.",
+   "exampleTranslation": "Der Sprachrat bestimmt die Rechtschreibung."
+  },
+  {
+   "word": "Bokmålsordboka",
+   "translation": "das offizielle Bokmål-Wörterbuch",
+   "partOfSpeech": "phrase",
+   "example": "I Bokmålsordboka ser du alle formene.",
+   "exampleTranslation": "Im Bokmål-Wörterbuch siehst du alle Formen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Både «boka» og «boken» er riktig bokmål.",
+   "de": "Sowohl «boka» als auch «boken» ist korrektes Bokmål."
+  },
+  {
+   "no": "Avisa skriver «solen», men jeg sier «sola».",
+   "de": "Die Zeitung schreibt «solen», aber ich sage «sola»."
+  },
+  {
+   "no": "I Bokmålsordboka kan du se hvilke former som er tillatt.",
+   "de": "Im Bokmål-Wörterbuch kannst du sehen, welche Formen erlaubt sind."
+  },
+  {
+   "no": "Vær konsekvent: Velg én form og bruk den i hele teksten.",
+   "de": "Sei konsequent: Wähle eine Form und benutze sie im ganzen Text."
+  },
+  {
+   "no": "Hun kasta/kastet alle de gamle avisene.",
+   "de": "Sie warf alle alten Zeitungen weg."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M26-L03-E01",
+   "type": "reading",
+   "title": "Hvorfor så mange former?",
+   "text": [
+    {
+     "no": "Bokmål har flere valgfrie former enn de fleste andre skriftspråk.",
+     "de": "Bokmål hat mehr Wahlformen als die meisten anderen Schriftsprachen."
+    },
+    {
+     "no": "Grunnen er historisk: Politikerne ønsket på 1900-tallet å bringe bokmål og nynorsk nærmere hverandre.",
+     "de": "Der Grund ist historisch: Die Politiker wollten im 20. Jahrhundert Bokmål und Nynorsk einander näherbringen."
+    },
+    {
+     "no": "Derfor ble mange former fra dialektene tatt inn i bokmål, for eksempel a-endinger.",
+     "de": "Deshalb wurden viele Formen aus den Dialekten ins Bokmål aufgenommen, zum Beispiel a-Endungen."
+    },
+    {
+     "no": "Planen om ett felles språk, «samnorsk», ble aldri gjennomført.",
+     "de": "Der Plan einer gemeinsamen Sprache, «Samnorsk», wurde nie umgesetzt."
+    },
+    {
+     "no": "I dag velger hver skribent selv, men Språkrådet anbefaler å være konsekvent.",
+     "de": "Heute wählt jeder Schreiber selbst, aber der Sprachrat empfiehlt, konsequent zu sein."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum gibt es viele Wahlformen?",
+     "options": [
+      "Aus historischen Gründen",
+      "Wegen Fehlern",
+      "Wegen des Internets"
+     ],
+     "answer": "Aus historischen Gründen"
+    },
+    {
+     "q": "Was war «Samnorsk»?",
+     "options": [
+      "Ein Plan für eine gemeinsame Sprache",
+      "Ein Dialekt",
+      "Ein Wörterbuch"
+     ],
+     "answer": "Ein Plan für eine gemeinsame Sprache"
+    },
+    {
+     "q": "Was empfiehlt der Sprachrat?",
+     "options": [
+      "Konsequent zu sein",
+      "Nur a-Formen",
+      "Nur Nynorsk"
+     ],
+     "answer": "Konsequent zu sein"
+    }
+   ]
+  },
+  {
+   "id": "B1-M26-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jenta leste ___. (passend zu «jenta»)",
+   "sentenceTranslation": "Das Mädchen las das Buch.",
+   "options": [
+    "boka",
+    "boken",
+    "bokene"
+   ],
+   "answer": "boka",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jenten leste ___. (passend zu «jenten»)",
+   "sentenceTranslation": "Das Mädchen las das Buch.",
+   "options": [
+    "boken",
+    "boka",
+    "bokka"
+   ],
+   "answer": "boken",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E04",
+   "type": "choose_word",
+   "sentence": "Sjekk i ___ .",
+   "sentenceTranslation": "Schau im Wörterbuch nach.",
+   "options": [
+    "ordboka",
+    "ordbokket",
+    "ordboket"
+   ],
+   "answer": "ordboka",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vær ___ i teksten.",
+   "sentenceTranslation": "Sei im Text konsequent.",
+   "options": [
+    "konsekvent",
+    "konsekvens",
+    "konsekvente"
+   ],
+   "answer": "konsekvent",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E06",
+   "type": "gap_fill",
+   "sentence": "___ skinner i dag. (sol, bestimmt)",
+   "sentenceTranslation": "Heute scheint die Sonne.",
+   "accepted": [
+    "Sola",
+    "Solen"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E07",
+   "type": "gap_fill",
+   "sentence": "Han ___ ballen. (kaste, Präteritum)",
+   "sentenceTranslation": "Er warf den Ball.",
+   "accepted": [
+    "kastet",
+    "kasta"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E08",
+   "type": "noun_form",
+   "question": "avis",
+   "questionNote": "bestimmt Singular",
+   "accepted": [
+    "avisa",
+    "avisen"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E09",
+   "type": "noun_form",
+   "question": "jente",
+   "questionNote": "bestimmt Singular",
+   "accepted": [
+    "jenta",
+    "jenten"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E10",
+   "type": "choose_word",
+   "prompt": "Konsequenz",
+   "question": "Welcher Satz ist konsequent?",
+   "questionLang": "de",
+   "options": [
+    "Jenta leste boka i sola.",
+    "Jenta leste boken i sola.",
+    "Jenten leste boka i solen."
+   ],
+   "answer": "Jenta leste boka i sola.",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E11",
+   "type": "fix_error",
+   "question": "Jenten åpnet boka og la den i sola.",
+   "accepted": [
+    "Jenta åpnet boka og la den i sola.",
+    "Jenten åpnet boken og la den i solen."
+   ],
+   "errorKind": "style",
+   "explanation": "Nicht mischen.",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E12",
+   "type": "fix_error",
+   "question": "Han sa det efter middagen.",
+   "accepted": [
+    "Han sa det etter middagen."
+   ],
+   "errorKind": "spelling",
+   "explanation": "efter ist veraltet.",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E13",
+   "type": "fix_error",
+   "question": "Jeg har et ny ordbok.",
+   "accepted": [
+    "Jeg har ei ny ordbok.",
+    "Jeg har en ny ordbok."
+   ],
+   "errorKind": "gender",
+   "explanation": "Feminin/Maskulin, nie Neutrum.",
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E14",
+   "type": "translate_to_no",
+   "question": "Die Sonne geht um zehn unter.",
+   "accepted": [
+    "Sola går ned klokka ti.",
+    "Solen går ned klokka ti.",
+    "Sola går ned klokken ti.",
+    "Solen går ned klokken ti."
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E15",
+   "type": "translate_to_no",
+   "question": "Beide Varianten sind richtig.",
+   "accepted": [
+    "Begge variantene er riktige.",
+    "Begge variantene er riktig.",
+    "Begge formene er riktige."
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E16",
+   "type": "translate_to_de",
+   "question": "Vær konsekvent: Velg én form og bruk den i hele teksten.",
+   "accepted": [
+    "Sei konsequent: Wähle eine Form und benutze sie im ganzen Text."
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E17",
+   "type": "word_input",
+   "question": "Rechtschreibung",
+   "accepted": [
+    "rettskriving"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E18",
+   "type": "word_input",
+   "question": "Variante",
+   "accepted": [
+    "variant"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E19",
+   "type": "word_input",
+   "question": "konsequent",
+   "accepted": [
+    "konsekvent"
+   ],
+   "rule": "B1-valgfrie"
+  },
+  {
+   "id": "B1-M26-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was wollten die Politiker?",
+   "audio": "Politikerne ønsket å bringe bokmål og nynorsk nærmere hverandre.",
+   "options": [
+    "Bokmål und Nynorsk annähern",
+    "Nynorsk abschaffen",
+    "Dänisch einführen"
+   ],
+   "answer": "Bokmål und Nynorsk annähern"
+  },
+  {
+   "id": "B1-M26-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was empfiehlt der Sprachrat?",
+   "audio": "Språkrådet anbefaler å være konsekvent.",
+   "options": [
+    "Konsequent zu sein",
+    "Viel zu mischen",
+    "Nur Dialekt zu schreiben"
+   ],
+   "answer": "Konsequent zu sein"
+  },
+  {
+   "id": "B1-M26-L03-E22",
+   "type": "dictation",
+   "audio": "Både boka og boken er riktig bokmål.",
+   "explanation": "Sowohl «boka» als auch «boken» ist korrektes Bokmål."
+  },
+  {
+   "id": "B1-M26-L03-E23",
+   "type": "dictation",
+   "audio": "Sola går ned klokka ti.",
+   "explanation": "Die Sonne geht um zehn unter."
+  },
+  {
+   "id": "B1-M26-L03-E24",
+   "type": "open_question",
+   "task": "Schreibe diesen Text konsequent in a-Formen um: «Jenten tok boken og avisen og gikk ut i solen. Hun kastet en ball til hunden og snakket lenge med naboen.»",
+   "useWords": [
+    "jenta",
+    "boka",
+    "avisa",
+    "sola",
+    "kasta",
+    "snakka"
+   ],
+   "sample": "Jenta tok boka og avisa og gikk ut i sola. Hun kasta en ball til hunden og snakka lenge med naboen.",
+   "criteria": [
+    "Alle Formen konsequent.",
+    "Inhalt erhalten."
+   ]
+  },
+  {
+   "id": "B1-M26-L03-E25",
+   "type": "speak_record",
+   "text": "Jenta leste boka i sola.",
+   "translation": "Das Mädchen las das Buch in der Sonne."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "B1-M29-L01",
+ "level": "B1",
+ "module": 29,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Wiederholung: Zeiten, Konjunktiv, Passiv",
+ "objectives": [
+  "Zeiten, Irrealis und Passiv auf B1-Niveau wiederholen",
+  "Typische Fehler in diesen Bereichen erkennen und korrigieren"
+ ],
+ "prerequisites": [
+  "B1-M28-L03"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Verben auf B1-Niveau – Überblick",
+   "text": [
+    "Präteritum vs. Perfekt: Zeitpunkt in der Vergangenheit → Präteritum (I fjor flyttet vi). Erfahrung/Dauer bis jetzt → Perfekt (Jeg har bodd her i fem år). Plusquamperfekt für die Vorvergangenheit: Da vi kom, hadde filmen begynt.",
+    "Zukunft in der Vergangenheit: Han sa at han skulle komme. – Det kom til å bli en lang natt.",
+    "Bedingung und Irrealis: Hvis jeg har tid, kommer jeg (real). Hvis jeg hadde tid, ville jeg kommet (irreal Gegenwart). Hvis jeg hadde hatt tid, ville jeg ha kommet (irreal Vergangenheit).",
+    "Passiv: bli-Passiv für Vorgänge (Huset ble bygget i 1950), s-Passiv nach Modalverben und für Regeln (Skjemaet må fylles ut; Det selges is her). Mit Handelndem: av (Boka ble skrevet av Ibsen).",
+    "«skal ha» + Partizip = angeblich: Han skal ha vunnet. – ifølge = laut.",
+    "Partizipien als Adjektive: spennende (wirkt so) vs. spent (fühlt sich so); skuffet – skuffede."
+   ],
+   "examples": [
+    {
+     "no": "Hvis jeg hadde visst det, ville jeg ha ringt deg.",
+     "de": "Wenn ich das gewusst hätte, hätte ich dich angerufen."
+    },
+    {
+     "no": "Brua ble åpnet i går av ordføreren.",
+     "de": "Die Brücke wurde gestern vom Bürgermeister eröffnet."
+    },
+    {
+     "no": "Søknaden må sendes innen fredag.",
+     "de": "Der Antrag muss bis Freitag geschickt werden."
+    },
+    {
+     "no": "Da jeg kom hjem, hadde alle allerede spist.",
+     "de": "Als ich nach Hause kam, hatten alle schon gegessen."
+    },
+    {
+     "no": "Hun sa at hun skulle ringe senere.",
+     "de": "Sie sagte, dass sie später anrufen würde."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "repetere",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "repeterer",
+    "preteritum": "repeterte",
+    "perfektum": "har repetert"
+   },
+   "example": "Vi repeterer B1-grammatikken.",
+   "exampleTranslation": "Wir wiederholen die B1-Grammatik."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M29-L01-E01",
+   "type": "choose_word",
+   "sentence": "I fjor ___ vi til Tromsø.",
+   "sentenceTranslation": "Letztes Jahr sind wir nach Tromsø gezogen.",
+   "options": [
+    "flyttet",
+    "har flyttet",
+    "hadde flyttet"
+   ],
+   "answer": "flyttet",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M29-L01-E02",
+   "type": "choose_word",
+   "sentence": "Da vi kom, ___ filmen allerede begynt.",
+   "sentenceTranslation": "Als wir kamen, hatte der Film schon begonnen.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M29-L01-E03",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ komme klokka fem.",
+   "sentenceTranslation": "Er sagte, dass er um fünf kommen würde.",
+   "options": [
+    "skulle",
+    "skal",
+    "ville ha"
+   ],
+   "answer": "skulle",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M29-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ rik, ville jeg kjøpt en hytte.",
+   "sentenceTranslation": "Wenn ich reich wäre, würde ich eine Hütte kaufen.",
+   "options": [
+    "var",
+    "er",
+    "hadde vært"
+   ],
+   "answer": "var",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M29-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hvis du hadde spurt, ville jeg ___ hjulpet deg.",
+   "sentenceTranslation": "Wenn du gefragt hättest, hätte ich dir geholfen.",
+   "options": [
+    "ha",
+    "har",
+    "hadde"
+   ],
+   "answer": "ha",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M29-L01-E06",
+   "type": "choose_word",
+   "sentence": "Huset ___ bygget i 1920.",
+   "sentenceTranslation": "Das Haus wurde 1920 gebaut.",
+   "options": [
+    "ble",
+    "var blitt",
+    "har"
+   ],
+   "answer": "ble",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E07",
+   "type": "choose_word",
+   "sentence": "Skjemaet må ___ ut.",
+   "sentenceTranslation": "Das Formular muss ausgefüllt werden.",
+   "options": [
+    "fylles",
+    "fylle",
+    "fylt"
+   ],
+   "answer": "fylles",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M29-L01-E08",
+   "type": "choose_word",
+   "sentence": "Boka ble skrevet ___ Ibsen.",
+   "sentenceTranslation": "Das Buch wurde von Ibsen geschrieben.",
+   "options": [
+    "av",
+    "fra",
+    "med"
+   ],
+   "answer": "av",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E09",
+   "type": "choose_word",
+   "sentence": "Tyven skal ___ kommet gjennom vinduet.",
+   "sentenceTranslation": "Der Dieb soll durchs Fenster gekommen sein.",
+   "options": [
+    "ha",
+    "har",
+    "være"
+   ],
+   "answer": "ha",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M29-L01-E10",
+   "type": "choose_word",
+   "sentence": "Filmen var veldig ___.",
+   "sentenceTranslation": "Der Film war sehr spannend.",
+   "options": [
+    "spennende",
+    "spent",
+    "spennet"
+   ],
+   "answer": "spennende",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M29-L01-E11",
+   "type": "choose_word",
+   "sentence": "Vi var ___ over resultatet.",
+   "sentenceTranslation": "Wir waren vom Ergebnis enttäuscht.",
+   "options": [
+    "skuffede",
+    "skuffende",
+    "skuffet seg"
+   ],
+   "answer": "skuffede",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M29-L01-E12",
+   "type": "choose_word",
+   "sentence": "Det ___ å bli regn i morgen.",
+   "sentenceTranslation": "Es wird morgen regnen (Vorhersage).",
+   "options": [
+    "kommer til",
+    "skal",
+    "vil ha"
+   ],
+   "answer": "kommer til",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M29-L01-E13",
+   "type": "fix_error",
+   "question": "Jeg har flyttet til Norge i 2019.",
+   "accepted": [
+    "Jeg flyttet til Norge i 2019."
+   ],
+   "errorKind": "form",
+   "explanation": "Zeitpunkt → Präteritum.",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M29-L01-E14",
+   "type": "fix_error",
+   "question": "Hvis jeg hadde tid, jeg ville hjelpe deg.",
+   "accepted": [
+    "Hvis jeg hadde tid, ville jeg hjelpe deg."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach Nebensatz: Verb zuerst.",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M29-L01-E15",
+   "type": "fix_error",
+   "question": "Hvis jeg visste det, ville jeg ha ringt. (gestern)",
+   "accepted": [
+    "Hvis jeg hadde visst det, ville jeg ha ringt."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreal Vergangenheit: hadde + Partizip.",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M29-L01-E16",
+   "type": "fix_error",
+   "question": "Skjemaet må fylle ut.",
+   "accepted": [
+    "Skjemaet må fylles ut."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Modalverb: s-Passiv.",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M29-L01-E17",
+   "type": "fix_error",
+   "question": "Huset ble bygget fra en kjent arkitekt.",
+   "accepted": [
+    "Huset ble bygget av en kjent arkitekt."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Handelnder: av.",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E18",
+   "type": "fix_error",
+   "question": "Han skal har stjålet en bil.",
+   "accepted": [
+    "Han skal ha stjålet en bil."
+   ],
+   "errorKind": "form",
+   "explanation": "skal + ha.",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M29-L01-E19",
+   "type": "fix_error",
+   "question": "Jeg var veldig spennende før eksamen.",
+   "accepted": [
+    "Jeg var veldig spent før eksamen."
+   ],
+   "errorKind": "form",
+   "explanation": "Gefühl → spent.",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M29-L01-E20",
+   "type": "change_tense",
+   "question": "Vi bygger et nytt hus.",
+   "questionNote": "Passiv Präteritum (bli)",
+   "accepted": [
+    "Et nytt hus ble bygget.",
+    "Et nytt hus ble bygd."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E21",
+   "type": "change_tense",
+   "question": "Hvis jeg har penger, reiser jeg.",
+   "questionNote": "irreal Gegenwart",
+   "accepted": [
+    "Hvis jeg hadde penger, ville jeg reist.",
+    "Hvis jeg hadde penger, ville jeg reise.",
+    "Hvis jeg hadde penger, ville jeg ha reist."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M29-L01-E22",
+   "type": "change_tense",
+   "question": "Vi spiser. Så går vi.",
+   "questionNote": "Plusquamperfekt mit «etter at»",
+   "accepted": [
+    "Etter at vi hadde spist, gikk vi."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M29-L01-E23",
+   "type": "translate_to_no",
+   "question": "Wenn ich du wäre, würde ich die Stelle annehmen.",
+   "accepted": [
+    "Hvis jeg var deg, ville jeg tatt jobben.",
+    "Hvis jeg var deg, ville jeg ta jobben.",
+    "Hvis jeg var deg, ville jeg takket ja til jobben."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M29-L01-E24",
+   "type": "translate_to_no",
+   "question": "Die Brücke wurde gestern eröffnet.",
+   "accepted": [
+    "Brua ble åpnet i går.",
+    "Broen ble åpnet i går."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E25",
+   "type": "translate_to_no",
+   "question": "Hier werden Fahrräder verkauft.",
+   "accepted": [
+    "Her selges sykler.",
+    "Det selges sykler her."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M29-L01-E26",
+   "type": "translate_to_no",
+   "question": "Er soll krank sein.",
+   "accepted": [
+    "Han skal være syk."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M29-L01-E27",
+   "type": "translate_to_de",
+   "question": "Hvis jeg hadde visst det, ville jeg ha ringt deg.",
+   "accepted": [
+    "Wenn ich das gewusst hätte, hätte ich dich angerufen."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M29-L01-E28",
+   "type": "translate_to_de",
+   "question": "Hun sa at hun skulle ringe senere.",
+   "accepted": [
+    "Sie sagte, dass sie später anrufen würde.",
+    "Sie sagte, sie werde später anrufen."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M29-L01-E29",
+   "type": "dictation",
+   "audio": "Søknaden må sendes innen fredag.",
+   "explanation": "Der Antrag muss bis Freitag geschickt werden."
+  },
+  {
+   "id": "B1-M29-L01-E30",
+   "type": "speak_record",
+   "text": "Hvis jeg hadde hatt mer tid, ville jeg ha lært norsk raskere.",
+   "translation": "Wenn ich mehr Zeit gehabt hätte, hätte ich schneller Norwegisch gelernt."
+  }
+ ]
+}

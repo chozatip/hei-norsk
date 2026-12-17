@@ -1,0 +1,389 @@
+{
+ "id": "B1-M29-L02",
+ "level": "B1",
+ "module": 29,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Wiederholung: Satzbau und Textbindung",
+ "objectives": [
+  "Wortstellung, Nebensätze und Konnektoren auf B1-Niveau wiederholen",
+  "Adverbstellung und indirekte Rede sicher anwenden"
+ ],
+ "prerequisites": [
+  "B1-M29-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Satzbau auf B1-Niveau – Überblick",
+   "text": [
+    "V2 immer im Hauptsatz: Heldigvis HADDE vi kart. – Dessuten ER det billig. – Den dagen GLEMMER jeg aldri.",
+    "Nebensatz: Satzadverbien (ikke, aldri, egentlig, kanskje, nok) VOR dem Verb: … fordi jeg ikke har tid; … at hun egentlig ikke vil.",
+    "for (denn) = Hauptsatz: …, for jeg har ikke tid. fordi/siden/ettersom = Nebensatz. nemlig steht nach dem Verb: Jeg er nemlig syk.",
+    "Indirekte Rede: Han sa at han var trøtt. – Hun spurte om jeg kom. – Hun spurte hvor jeg bodde. (Keine Inversion in der indirekten Frage!) – Hva som / hvem som als Subjekt.",
+    "Relativsätze: som (Subjekt und Objekt; als Objekt weglassbar), der (Ort), da (Zeit). «noe som» bezieht sich auf den ganzen Satz.",
+    "Konnektoren: selv om, likevel, derimot, mens, i stedet for å, uansett hva, jo … jo/desto."
+   ],
+   "examples": [
+    {
+     "no": "Selv om det regnet, gikk vi tur.",
+     "de": "Obwohl es regnete, gingen wir spazieren."
+    },
+    {
+     "no": "Hun spurte hvor jeg kom fra.",
+     "de": "Sie fragte, woher ich komme."
+    },
+    {
+     "no": "Jeg kan ikke komme, for jeg har ikke tid.",
+     "de": "Ich kann nicht kommen, denn ich habe keine Zeit."
+    },
+    {
+     "no": "Jo mer du øver, jo bedre blir du.",
+     "de": "Je mehr du übst, desto besser wirst du."
+    },
+    {
+     "no": "Han snakker fire språk, noe som er nyttig.",
+     "de": "Er spricht vier Sprachen, was nützlich ist."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M29-L02-E01",
+   "type": "choose_word",
+   "sentence": "Dessuten ___ det billig.",
+   "sentenceTranslation": "Außerdem ist es billig.",
+   "options": [
+    "er",
+    "det er",
+    "være"
+   ],
+   "answer": "er",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M29-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg tror at hun ___ ikke kommer.",
+   "sentenceTranslation": "Ich glaube, dass sie eigentlich nicht kommt.",
+   "options": [
+    "egentlig",
+    "kommer",
+    "er"
+   ],
+   "answer": "egentlig",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M29-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi blir hjemme, ___ vi har ikke bil.",
+   "sentenceTranslation": "Wir bleiben zu Hause, denn wir haben kein Auto.",
+   "options": [
+    "for",
+    "fordi",
+    "siden"
+   ],
+   "answer": "for",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M29-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hun spurte ___ jeg ville ha kaffe.",
+   "sentenceTranslation": "Sie fragte, ob ich Kaffee wollte.",
+   "options": [
+    "om",
+    "hvis",
+    "at"
+   ],
+   "answer": "om",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M29-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg vet ikke hva ___ skjedde.",
+   "sentenceTranslation": "Ich weiß nicht, was passiert ist.",
+   "options": [
+    "som",
+    "at",
+    "det"
+   ],
+   "answer": "som",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M29-L02-E06",
+   "type": "choose_word",
+   "sentence": "Byen ___ jeg ble født, er liten.",
+   "sentenceTranslation": "Die Stadt, in der ich geboren wurde, ist klein.",
+   "options": [
+    "der",
+    "da",
+    "hvor som"
+   ],
+   "answer": "der",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M29-L02-E07",
+   "type": "choose_word",
+   "sentence": "___ det var dyrt, kjøpte vi det.",
+   "sentenceTranslation": "Obwohl es teuer war, kauften wir es.",
+   "options": [
+    "Selv om",
+    "Likevel",
+    "Derfor"
+   ],
+   "answer": "Selv om",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M29-L02-E08",
+   "type": "choose_word",
+   "sentence": "Jo eldre jeg blir, ___ mer forstår jeg.",
+   "sentenceTranslation": "Je älter ich werde, desto mehr verstehe ich.",
+   "options": [
+    "jo",
+    "så",
+    "enn"
+   ],
+   "answer": "jo",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M29-L02-E09",
+   "type": "choose_word",
+   "sentence": "Uansett hva ___ skjer, ringer jeg.",
+   "sentenceTranslation": "Egal was passiert, ich rufe an.",
+   "options": [
+    "som",
+    "det",
+    "at"
+   ],
+   "answer": "som",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M29-L02-E10",
+   "type": "choose_word",
+   "sentence": "Jeg snakker tre språk, ___ er nyttig.",
+   "sentenceTranslation": "Ich spreche drei Sprachen, was nützlich ist.",
+   "options": [
+    "noe som",
+    "som",
+    "hva"
+   ],
+   "answer": "noe som",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M29-L02-E11",
+   "type": "build_sentence",
+   "question": "Sie fragte, wo ich wohne.",
+   "tokens": [
+    "Hun",
+    "spurte",
+    "hvor",
+    "jeg",
+    "bodde",
+    "."
+   ],
+   "distractors": [
+    "bodde jeg"
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M29-L02-E12",
+   "type": "build_sentence",
+   "question": "…, weil ich keine Zeit habe.",
+   "tokens": [
+    "fordi",
+    "jeg",
+    "ikke",
+    "har",
+    "tid"
+   ],
+   "distractors": [
+    "har ikke"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M29-L02-E13",
+   "type": "build_sentence",
+   "question": "Zum Glück hatten wir eine Karte.",
+   "tokens": [
+    "Heldigvis",
+    "hadde",
+    "vi",
+    "kart",
+    "."
+   ],
+   "distractors": [
+    "vi hadde"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M29-L02-E14",
+   "type": "fix_error",
+   "question": "Hun spurte hvor bodde jeg.",
+   "accepted": [
+    "Hun spurte hvor jeg bodde."
+   ],
+   "errorKind": "order",
+   "explanation": "Indirekte Frage: keine Inversion.",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M29-L02-E15",
+   "type": "fix_error",
+   "question": "Jeg vet ikke hvem kommer.",
+   "accepted": [
+    "Jeg vet ikke hvem som kommer."
+   ],
+   "errorKind": "missing",
+   "explanation": "hvem als Subjekt: hvem som.",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M29-L02-E16",
+   "type": "fix_error",
+   "question": "Vi kom for sent, fordi bussen kom ikke.",
+   "accepted": [
+    "Vi kom for sent, fordi bussen ikke kom."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor dem Verb.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M29-L02-E17",
+   "type": "fix_error",
+   "question": "Selv om det regnet, vi gikk tur.",
+   "accepted": [
+    "Selv om det regnet, gikk vi tur."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach Nebensatz: Verb zuerst.",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M29-L02-E18",
+   "type": "fix_error",
+   "question": "Nemlig jeg er syk.",
+   "accepted": [
+    "Jeg er nemlig syk."
+   ],
+   "errorKind": "order",
+   "explanation": "nemlig nach dem Verb.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M29-L02-E19",
+   "type": "fix_error",
+   "question": "I går sa han at han er trøtt.",
+   "accepted": [
+    "I går sa han at han var trøtt."
+   ],
+   "errorKind": "form",
+   "explanation": "Indirekte Rede: Zeitverschiebung.",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M29-L02-E20",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "«Kommer du i morgen?» spurte hun.",
+   "questionNote": "Indirekte Rede.",
+   "accepted": [
+    "Hun spurte om jeg kom i morgen.",
+    "Hun spurte om jeg kommer i morgen.",
+    "Hun spurte om jeg kom dagen etter."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M29-L02-E21",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "«Ring meg!» sa hun.",
+   "questionNote": "Indirekte Aufforderung.",
+   "accepted": [
+    "Hun ba meg ringe henne.",
+    "Hun ba meg om å ringe henne.",
+    "Hun sa at jeg skulle ringe henne."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M29-L02-E22",
+   "type": "translate_to_no",
+   "question": "Obwohl ich müde war, ging ich zur Arbeit.",
+   "accepted": [
+    "Selv om jeg var trøtt, gikk jeg på jobb.",
+    "Selv om jeg var sliten, gikk jeg på jobb.",
+    "Selv om jeg var trøtt, gikk jeg på jobben."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M29-L02-E23",
+   "type": "translate_to_no",
+   "question": "Ich weiß nicht, was passiert ist.",
+   "accepted": [
+    "Jeg vet ikke hva som skjedde.",
+    "Jeg vet ikke hva som har skjedd."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M29-L02-E24",
+   "type": "translate_to_no",
+   "question": "Die Stadt, in der ich wohne, ist schön.",
+   "accepted": [
+    "Byen der jeg bor, er fin.",
+    "Byen jeg bor i, er fin.",
+    "Byen hvor jeg bor, er fin."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M29-L02-E25",
+   "type": "translate_to_de",
+   "question": "Jo mer du øver, jo bedre blir du.",
+   "accepted": [
+    "Je mehr du übst, desto besser wirst du."
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M29-L02-E26",
+   "type": "translate_to_de",
+   "question": "Han ba meg om å komme tidlig.",
+   "accepted": [
+    "Er bat mich, früh zu kommen."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M29-L02-E27",
+   "type": "dictation",
+   "audio": "Selv om det regnet, gikk vi tur.",
+   "explanation": "Obwohl es regnete, gingen wir spazieren."
+  },
+  {
+   "id": "B1-M29-L02-E28",
+   "type": "speak_record",
+   "text": "Hun spurte hvor jeg kom fra, og jeg sa at jeg egentlig er fra Wien.",
+   "translation": "Sie fragte, woher ich komme, und ich sagte, dass ich eigentlich aus Wien bin."
+  }
+ ]
+}

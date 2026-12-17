@@ -1,0 +1,417 @@
+{
+ "id": "B1-M29-L03",
+ "level": "B1",
+ "module": 29,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Wiederholung: Wortschatz und Kommunikation B1",
+ "objectives": [
+  "Wichtige Redemittel und Wortfelder aus B1 wiederholen",
+  "Situationsgerecht reagieren (Meinung, Zustimmung, Beschwerde, Smalltalk)"
+ ],
+ "prerequisites": [
+  "B1-M29-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Kommunikation auf B1-Niveau – Überblick",
+   "text": [
+    "Meinung: Jeg synes (Eindruck) – Jeg tror (Vermutung) – Jeg mener at (begründete Meinung) – Etter min mening …",
+    "Zustimmen/Widersprechen: Det er jeg enig i. – Det har du rett i. – Jeg ser det litt annerledes. – Jo (auf verneinte Fragen). – Tvert imot!",
+    "Argumentieren: For det første … Dessuten … På den ene siden … på den andre siden … Alt i alt …",
+    "Höflich bitten und klagen: Kunne du …? – Jeg ber om at … – Jeg ville satt pris på om … – Jeg viser til …",
+    "Smalltalk: …, er det ikke? / …, gjør du ikke? – Enn du? – Forresten … – Nå må jeg komme meg av gårde.",
+    "Wortbildung: u- (uhøflig), mis- (misforstå), -het (frihet), -ing (løsning), Komposita (arbeidsplass – Genus nach dem letzten Teil).",
+    "Feste Wendungen: Takk for sist! – Det lønner seg. – Det kommer an på. – Ta det med ro!"
+   ],
+   "examples": [
+    {
+     "no": "Det er jeg helt enig i.",
+     "de": "Da stimme ich völlig zu."
+    },
+    {
+     "no": "Jeg ser det litt annerledes.",
+     "de": "Ich sehe das etwas anders."
+    },
+    {
+     "no": "Takk for sist!",
+     "de": "Danke für das letzte Treffen!"
+    },
+    {
+     "no": "Det lønner seg å bestille tidlig.",
+     "de": "Es lohnt sich, früh zu buchen."
+    },
+    {
+     "no": "Jeg ville satt pris på et raskt svar.",
+     "de": "Ich würde mich über eine schnelle Antwort freuen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M29-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg ___ det blir regn i morgen.",
+   "sentenceTranslation": "Ich glaube, es regnet morgen.",
+   "options": [
+    "tror",
+    "synes",
+    "mener"
+   ],
+   "answer": "tror",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M29-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det er jeg enig ___.",
+   "sentenceTranslation": "Da stimme ich zu.",
+   "options": [
+    "i",
+    "med",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M29-L03-E03",
+   "type": "choose_word",
+   "sentence": "– Du liker ikke fisk? – ___, jeg elsker fisk!",
+   "sentenceTranslation": "– Du magst keinen Fisch? – Doch, ich liebe Fisch!",
+   "options": [
+    "Jo",
+    "Ja",
+    "Nei"
+   ],
+   "answer": "Jo",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M29-L03-E04",
+   "type": "choose_word",
+   "sentence": "På den ene siden er det dyrt, på den ___ siden er det praktisk.",
+   "sentenceTranslation": "Einerseits ist es teuer, andererseits praktisch.",
+   "options": [
+    "andre",
+    "annen",
+    "neste"
+   ],
+   "answer": "andre",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M29-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det ___ seg å kjøpe årskort.",
+   "sentenceTranslation": "Es lohnt sich, eine Jahreskarte zu kaufen.",
+   "options": [
+    "lønner",
+    "betaler",
+    "koster"
+   ],
+   "answer": "lønner",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M29-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var ___ å avbryte.",
+   "sentenceTranslation": "Es war unhöflich zu unterbrechen.",
+   "options": [
+    "uhøflig",
+    "mishøflig",
+    "ikkehøflig"
+   ],
+   "answer": "uhøflig",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M29-L03-E07",
+   "type": "choose_word",
+   "sentence": "Vi fant en god ___.",
+   "sentenceTranslation": "Wir fanden eine gute Lösung.",
+   "options": [
+    "løsning",
+    "løshet",
+    "løselse"
+   ],
+   "answer": "løsning",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M29-L03-E08",
+   "type": "choose_word",
+   "sentence": "Hun jobber på et ___.",
+   "sentenceTranslation": "Sie arbeitet in einem Krankenhaus.",
+   "options": [
+    "sykehus",
+    "syke hus",
+    "sykhus"
+   ],
+   "answer": "sykehus",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M29-L03-E09",
+   "type": "choose_word",
+   "sentence": "Du bor i Bergen, ___ du ikke?",
+   "sentenceTranslation": "Du wohnst in Bergen, oder nicht?",
+   "options": [
+    "gjør",
+    "bor",
+    "er"
+   ],
+   "answer": "gjør",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M29-L03-E10",
+   "type": "choose_word",
+   "sentence": "Takk for ___!",
+   "sentenceTranslation": "Danke für das letzte Treffen!",
+   "options": [
+    "sist",
+    "siste",
+    "sidst"
+   ],
+   "answer": "sist",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M29-L03-E11",
+   "type": "choose_word",
+   "sentence": "Jeg har jobbet her ___ fem år.",
+   "sentenceTranslation": "Ich arbeite seit fünf Jahren hier.",
+   "options": [
+    "i",
+    "siden",
+    "for"
+   ],
+   "answer": "i",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M29-L03-E12",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke komme før ni. (musst nicht)",
+   "sentenceTranslation": "Du musst nicht vor neun kommen.",
+   "options": [
+    "trenger",
+    "må",
+    "har lov"
+   ],
+   "answer": "trenger",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M29-L03-E13",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg synes vi burde ha flere sykkelveier.",
+     "translation": "Ich finde, wir sollten mehr Radwege haben."
+    }
+   ],
+   "options": [
+    "Det er jeg helt enig i!",
+    "Gratulerer med dagen!",
+    "God bedring!"
+   ],
+   "answer": "Det er jeg helt enig i!",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M29-L03-E14",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har fått jobben i Tromsø!",
+     "translation": "Ich habe die Stelle in Tromsø bekommen!"
+    }
+   ],
+   "options": [
+    "Så kjekt! Gratulerer!",
+    "Det var leit å høre.",
+    "Tvert imot!"
+   ],
+   "answer": "Så kjekt! Gratulerer!",
+   "rule": "B1-utrop"
+  },
+  {
+   "id": "B1-M29-L03-E15",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Unnskyld, hva betyr «dugnad»?",
+     "translation": "Entschuldigung, was bedeutet «dugnad»?"
+    }
+   ],
+   "options": [
+    "Det er når naboer jobber sammen frivillig.",
+    "Det er jeg enig i.",
+    "Lykke til!"
+   ],
+   "answer": "Det er når naboer jobber sammen frivillig.",
+   "rule": "B1-oppklaring"
+  },
+  {
+   "id": "B1-M29-L03-E16",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi har ikke mottatt betaling for fakturaen.",
+     "translation": "Wir haben keine Zahlung für die Rechnung erhalten."
+    }
+   ],
+   "options": [
+    "Beklager, jeg betaler i dag.",
+    "For et vær!",
+    "Det er nå engang sånn."
+   ],
+   "answer": "Beklager, jeg betaler i dag.",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M29-L03-E17",
+   "type": "fix_error",
+   "question": "Jeg tenker at det er en god idé.",
+   "accepted": [
+    "Jeg synes at det er en god idé.",
+    "Jeg synes det er en god idé.",
+    "Jeg mener at det er en god idé."
+   ],
+   "errorKind": "word",
+   "explanation": "tenke nicht für Meinungen.",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M29-L03-E18",
+   "type": "fix_error",
+   "question": "Gratulerer til bursdagen!",
+   "accepted": [
+    "Gratulerer med bursdagen!"
+   ],
+   "errorKind": "preposition",
+   "explanation": "gratulere med.",
+   "rule": "B1-hilsen"
+  },
+  {
+   "id": "B1-M29-L03-E19",
+   "type": "fix_error",
+   "question": "En sykehus ligger i sentrum.",
+   "accepted": [
+    "Et sykehus ligger i sentrum."
+   ],
+   "errorKind": "gender",
+   "explanation": "Genus nach dem letzten Teil (et hus).",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M29-L03-E20",
+   "type": "fix_error",
+   "question": "Du må ikke komme i morgen. (= musst nicht)",
+   "accepted": [
+    "Du trenger ikke komme i morgen.",
+    "Du trenger ikke å komme i morgen.",
+    "Du slipper å komme i morgen."
+   ],
+   "errorKind": "word",
+   "explanation": "må ikke = darf nicht.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M29-L03-E21",
+   "type": "translate_to_no",
+   "question": "Ich sehe das etwas anders.",
+   "accepted": [
+    "Jeg ser det litt annerledes."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M29-L03-E22",
+   "type": "translate_to_no",
+   "question": "Was meinst du damit?",
+   "accepted": [
+    "Hva mener du med det?"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M29-L03-E23",
+   "type": "translate_to_no",
+   "question": "Ich würde mich über eine schnelle Antwort freuen.",
+   "accepted": [
+    "Jeg ville satt pris på et raskt svar."
+   ],
+   "rule": "B1-klage"
+  },
+  {
+   "id": "B1-M29-L03-E24",
+   "type": "translate_to_de",
+   "question": "Det kommer an på været.",
+   "accepted": [
+    "Es kommt auf das Wetter an."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M29-L03-E25",
+   "type": "word_input",
+   "question": "Vorschlag",
+   "accepted": [
+    "forslag"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M29-L03-E26",
+   "type": "word_input",
+   "question": "Erfahrung",
+   "accepted": [
+    "erfaring"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M29-L03-E27",
+   "type": "word_input",
+   "question": "Bescheid (Behörde)",
+   "accepted": [
+    "vedtak"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M29-L03-E28",
+   "type": "word_input",
+   "question": "Gewohnheit",
+   "accepted": [
+    "vane"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M29-L03-E29",
+   "type": "dictation",
+   "audio": "Jeg ser det litt annerledes, men jeg skjønner hva du mener.",
+   "explanation": "Ich sehe das etwas anders, aber ich verstehe, was du meinst."
+  },
+  {
+   "id": "B1-M29-L03-E30",
+   "type": "speak_record",
+   "text": "Det har du rett i, men på den andre siden er det ganske dyrt.",
+   "translation": "Da hast du recht, aber andererseits ist es ziemlich teuer."
+  }
+ ]
+}

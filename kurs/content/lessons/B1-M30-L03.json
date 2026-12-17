@@ -1,0 +1,127 @@
+{
+ "id": "B1-M30-L03",
+ "level": "B1",
+ "module": 30,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Abschlussprüfung B1: Skriving og muntlig",
+ "objectives": [
+  "Schreiben und Sprechen auf B1-Niveau üben und selbst bewerten",
+  "Den eigenen Stand vor B2 einschätzen"
+ ],
+ "prerequisites": [
+  "B1-M30-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Teil 3: Schreiben und Sprechen",
+   "text": [
+    "Schreibe die Texte ohne Hilfsmittel. Vergleiche danach mit der Musterlösung und prüfe die Kriterien ehrlich.",
+    "Für das Sprechen: Nimm dich mit dem Handy auf (ca. 2–3 Minuten pro Aufgabe) und höre dir die Aufnahme an. Achte auf Wortstellung (V2, ikke im Nebensatz), Zeiten und Aussprache.",
+    "Wenn du in allen Teilen mindestens 80 % erreichst, bist du gut auf B2 vorbereitet. Das ist eine Selbsteinschätzung, kein offizielles Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M30-L03-E01",
+   "type": "write_letter",
+   "task": "Schreiben 1 (formell): Du hast in einem Online-Shop eine Jacke bestellt. Sie ist nach zwei Wochen noch nicht angekommen, und der Kundenservice antwortet nicht. Schreibe eine Beschwerde (100–130 Wörter).",
+   "useWords": [
+    "jeg viser til",
+    "dessverre",
+    "jeg ber om",
+    "innen",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Ordre nr. 78120 – varen har ikke kommet\n\nHei,\n\njeg viser til ordre nr. 78120 fra 4. mars, der jeg bestilte en vinterjakke til 1 899 kroner. Ifølge bekreftelsen skulle jakken leveres innen fem dager. Nå har det gått to uker, og jeg har dessverre ikke mottatt noe. Jeg har sendt to e-poster til kundeservice uten å få svar. Dette er svært frustrerende, siden jeg trenger jakken til en tur neste uke.\n\nJeg ber derfor om at dere sender jakken med ekspresspost umiddelbart, eller at dere betaler tilbake hele beløpet. Jeg ber om svar innen tre dager.\n\nMed vennlig hilsen\nPetra Hoffmann",
+   "criteria": [
+    "Formeller Aufbau.",
+    "Problem und Forderung klar.",
+    "Grammatik und Wortstellung korrekt."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M30-L03-E02",
+   "type": "write_essay",
+   "task": "Schreiben 2 (Meinung): «Sollten Supermärkte am Sonntag geöffnet haben?» Schreibe einen argumentierenden Text (150–180 Wörter) mit Einleitung, Argumenten für und gegen und einem Schluss mit deiner Meinung.",
+   "useWords": [
+    "i dag er … et aktuelt tema",
+    "på den ene siden",
+    "på den andre siden",
+    "dessuten",
+    "noen vil kanskje si",
+    "alt i alt"
+   ],
+   "sample": "I Norge er de fleste butikker stengt på søndager. Mange mener at dette bør endres. Er det en god idé?\n\nPå den ene siden er søndagsåpne butikker praktiske. Mange jobber lange dager i uka og har lite tid til å handle. Dessuten kan butikkene tjene mer penger, og det kan skape flere arbeidsplasser, særlig for studenter.\n\nPå den andre siden er søndagen en viktig hviledag. Hvis butikkene er åpne, må mange ansatte jobbe, og de får mindre tid med familien. For det andre er det fare for at små butikker ikke klarer konkurransen med store kjeder. Noen vil kanskje si at de ansatte kan få bedre betalt på søndager. Det er riktig, men penger erstatter ikke fritid.\n\nAlt i alt mener jeg at dagens ordning er god. Det er fint at samfunnet tar en pause én dag i uka, og de fleste klarer fint å handle på lørdag.",
+   "criteria": [
+    "Klare Gliederung.",
+    "Pro und Contra.",
+    "Konnektoren und V2.",
+    "Eigene Meinung begründet."
+   ],
+   "minWords": 150
+  },
+  {
+   "id": "B1-M30-L03-E03",
+   "type": "describe_situation",
+   "task": "Sprechen 1: Erzähle (2–3 Minuten) von einer Erfahrung, die dein Leben verändert hat (Umzug, neue Arbeit, Reise, Familie). Was ist passiert? Wie hast du dich gefühlt? Was hast du gelernt?",
+   "useWords": [
+    "da jeg …",
+    "etter at jeg hadde …",
+    "jeg var overrasket/skuffet",
+    "hvis jeg ikke hadde …, ville jeg …",
+    "i dag …"
+   ],
+   "sample": [
+    "For fire år siden bestemte jeg meg for å flytte til Norge.",
+    "Da jeg kom hit, kjente jeg nesten ingen, og jeg kunne bare litt norsk.",
+    "I begynnelsen var jeg ofte ensom, og jeg var overrasket over hvor stille folk var på bussen.",
+    "Etter at jeg hadde begynt på norskkurs og i et kor, fikk jeg mange nye venner.",
+    "Hvis jeg ikke hadde tatt sjansen, ville jeg aldri ha opplevd nordlyset eller lært et nytt språk.",
+    "I dag føler jeg meg hjemme her, og jeg har lært at det lønner seg å være modig."
+   ],
+   "criteria": [
+    "Zusammenhängend erzählt.",
+    "Verschiedene Zeiten und Irrealis.",
+    "Gefühle beschrieben."
+   ]
+  },
+  {
+   "id": "B1-M30-L03-E04",
+   "type": "describe_situation",
+   "task": "Sprechen 2: Diskutiere (2–3 Minuten): «Sollte öffentlicher Verkehr kostenlos sein?» Nenne Argumente für und gegen, reagiere auf ein Gegenargument und komme zu einem Schluss.",
+   "useWords": [
+    "jeg mener at",
+    "for det første",
+    "jeg ser det litt annerledes",
+    "det kommer an på",
+    "alt i alt"
+   ],
+   "sample": [
+    "Jeg mener at gratis kollektivtrafikk er en god idé, i hvert fall i byene.",
+    "For det første ville flere la bilen stå, noe som er bra for miljøet.",
+    "For det andre er det rettferdig, fordi alle får lik tilgang til transport.",
+    "Noen vil kanskje si at det blir for dyrt for kommunen. Det har de et poeng i.",
+    "Men jeg ser det litt annerledes: Færre biler betyr mindre kø og mindre utgifter til veier.",
+    "Alt i alt tror jeg at fordelene er større enn ulempene, men det kommer an på hvordan det finansieres."
+   ],
+   "criteria": [
+    "Klare Meinung.",
+    "Argument und Gegenargument.",
+    "Redemittel für Diskussion."
+   ]
+  },
+  {
+   "id": "B1-M30-L03-E05",
+   "type": "speak_record",
+   "text": "Alt i alt mener jeg at fordelene er større enn ulempene.",
+   "translation": "Alles in allem bin ich der Meinung, dass die Vorteile größer sind als die Nachteile."
+  }
+ ]
+}

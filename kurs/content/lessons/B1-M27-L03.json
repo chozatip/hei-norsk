@@ -1,0 +1,540 @@
+{
+ "id": "B1-M27-L03",
+ "level": "B1",
+ "module": 27,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Apropos …: ein Gespräch lenken",
+ "objectives": [
+  "Das Thema wechseln und zum Thema zurückkehren",
+  "Ein Gespräch höflich beenden",
+  "Sich verabreden und verabschieden"
+ ],
+ "prerequisites": [
+  "B1-M27-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-samtalestyring",
+   "title": "Gespräche lenken",
+   "explanation": [
+    "Themenwechsel: Apropos … (Apropos …) – Forresten … (Übrigens …) – Det minner meg om … (Das erinnert mich an …) – Noe helt annet: …",
+    "Zurück zum Thema: For å komme tilbake til … – Hvor var vi? – Som jeg sa …",
+    "Beenden: Nei, nå må jeg komme meg av gårde. – Jeg må dessverre stikke. – Det var hyggelig å prate med deg! – Vi snakkes!",
+    "Verabreden: Skal vi ta en kaffe en dag? – Vi får ta det en annen gang. – Jeg sender deg en melding.",
+    "Wortstellung: forresten und apropos am Satzanfang → Inversion: Forresten HAR jeg fått ny jobb."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Themenwechsel",
+      "Forresten … / Apropos …"
+     ],
+     [
+      "Assoziation",
+      "Det minner meg om …"
+     ],
+     [
+      "Zurück",
+      "For å komme tilbake til …"
+     ],
+     [
+      "Beenden",
+      "Nå må jeg komme meg av gårde."
+     ],
+     [
+      "Verabschieden",
+      "Det var hyggelig å prate med deg!"
+     ],
+     [
+      "Später",
+      "Vi får ta det en annen gang."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Forresten, har du hørt at Kari skal flytte?",
+     "de": "Übrigens, hast du gehört, dass Kari umzieht?"
+    },
+    {
+     "no": "Apropos ferie – hvor skal dere i sommer?",
+     "de": "Apropos Urlaub – wohin fahrt ihr im Sommer?"
+    },
+    {
+     "no": "Nei, nå må jeg komme meg av gårde. Vi snakkes!",
+     "de": "So, jetzt muss ich los. Bis bald!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Forresten jeg har fått ny jobb.",
+     "right": "Forresten har jeg fått ny jobb.",
+     "why": "Inversion nach forresten."
+    },
+    {
+     "wrong": "Jeg må gå av gårde.",
+     "right": "Jeg må komme meg av gårde.",
+     "why": "Feste Wendung."
+    },
+    {
+     "wrong": "Det minner meg av …",
+     "right": "Det minner meg om …",
+     "why": "minne om."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "forresten",
+   "translation": "übrigens",
+   "partOfSpeech": "adv",
+   "example": "Forresten, jeg så broren din i går.",
+   "exampleTranslation": "Übrigens, ich habe gestern deinen Bruder gesehen."
+  },
+  {
+   "word": "apropos",
+   "translation": "apropos, was … betrifft",
+   "partOfSpeech": "adv",
+   "example": "Apropos mat – har du spist?",
+   "exampleTranslation": "Apropos Essen – hast du gegessen?"
+  },
+  {
+   "word": "minne om",
+   "translation": "erinnern an",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "minner om",
+    "preteritum": "minnet om",
+    "perfektum": "har minnet om"
+   },
+   "example": "Det minner meg om barndommen.",
+   "exampleTranslation": "Das erinnert mich an meine Kindheit."
+  },
+  {
+   "word": "prate",
+   "translation": "plaudern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "prater",
+    "preteritum": "pratet",
+    "perfektum": "har pratet"
+   },
+   "example": "Vi pratet i flere timer.",
+   "exampleTranslation": "Wir plauderten mehrere Stunden."
+  },
+  {
+   "word": "stikke",
+   "translation": "abhauen, schnell gehen (ugs.)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stikker",
+    "preteritum": "stakk",
+    "perfektum": "har stukket"
+   },
+   "example": "Jeg må stikke nå.",
+   "exampleTranslation": "Ich muss jetzt los."
+  },
+  {
+   "word": "komme seg av gårde",
+   "translation": "losgehen, sich auf den Weg machen",
+   "partOfSpeech": "phrase",
+   "example": "Nå må vi komme oss av gårde.",
+   "exampleTranslation": "Jetzt müssen wir los."
+  },
+  {
+   "word": "vi snakkes",
+   "translation": "bis bald, wir hören voneinander",
+   "partOfSpeech": "phrase",
+   "example": "Ha det, vi snakkes!",
+   "exampleTranslation": "Tschüss, bis bald!"
+  },
+  {
+   "word": "en annen gang",
+   "translation": "ein andermal",
+   "partOfSpeech": "phrase",
+   "example": "Vi får ta det en annen gang.",
+   "exampleTranslation": "Das machen wir ein andermal."
+  },
+  {
+   "word": "hvor var vi",
+   "translation": "wo waren wir",
+   "partOfSpeech": "phrase",
+   "example": "Unnskyld, hvor var vi?",
+   "exampleTranslation": "Entschuldigung, wo waren wir?"
+  },
+  {
+   "word": "avtale",
+   "gender": "m",
+   "translation": "Verabredung, Vereinbarung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avtalen",
+    "indefPl": "avtaler",
+    "defPl": "avtalene"
+   },
+   "example": "Da er det en avtale!",
+   "exampleTranslation": "Dann ist das abgemacht!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det minner meg om da vi var på Kreta.",
+   "de": "Das erinnert mich an damals, als wir auf Kreta waren."
+  },
+  {
+   "no": "For å komme tilbake til det du sa om jobben …",
+   "de": "Um auf das zurückzukommen, was du über die Arbeit gesagt hast …"
+  },
+  {
+   "no": "Skal vi ta en kaffe en dag?",
+   "de": "Sollen wir mal einen Kaffee trinken?"
+  },
+  {
+   "no": "Jeg må dessverre stikke, bussen går snart.",
+   "de": "Ich muss leider los, der Bus fährt gleich."
+  },
+  {
+   "no": "Det var hyggelig å prate med deg!",
+   "de": "Es war schön, mit dir zu plaudern!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Møtet på butikken",
+   "situation": "Zwei alte Bekannte treffen sich zufällig.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Geir",
+    "B": "Marta"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Nei, er det deg, Marta! Lenge siden!",
+     "translation": "Nein, bist du es, Marta! Lange nicht gesehen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Hei, Geir! Ja, det må være to år siden. Hvordan går det med jobben?",
+     "translation": "Hallo, Geir! Ja, das muss zwei Jahre her sein. Wie läuft es mit der Arbeit?"
+    },
+    {
+     "speaker": "A",
+     "text": "Bra, jeg har begynt i et nytt firma. Forresten, har du hørt at Lise skal gifte seg?",
+     "translation": "Gut, ich habe in einer neuen Firma angefangen. Übrigens, hast du gehört, dass Lise heiratet?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei! Apropos bryllup – vi var i et bryllup i Hellas i sommer. Det minner meg om at jeg må vise deg bildene.",
+     "translation": "Nein! Apropos Hochzeit – wir waren im Sommer auf einer Hochzeit in Griechenland. Da fällt mir ein, dass ich dir die Bilder zeigen muss."
+    },
+    {
+     "speaker": "A",
+     "text": "Gjerne! Men nå må jeg dessverre komme meg av gårde. Skal vi ta en kaffe en dag?",
+     "translation": "Gern! Aber jetzt muss ich leider los. Sollen wir mal einen Kaffee trinken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, gjerne! Jeg sender deg en melding. Det var hyggelig å prate med deg. Vi snakkes!",
+     "translation": "Ja, gern! Ich schicke dir eine Nachricht. Es war schön, mit dir zu plaudern. Bis bald!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M27-L03-E01",
+   "type": "choose_word",
+   "sentence": "___, har du hørt at Kari skal flytte?",
+   "sentenceTranslation": "Übrigens, hast du gehört, dass Kari umzieht?",
+   "options": [
+    "Forresten",
+    "Apropos at",
+    "Dessuten"
+   ],
+   "answer": "Forresten",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det minner meg ___ barndommen.",
+   "sentenceTranslation": "Das erinnert mich an die Kindheit.",
+   "options": [
+    "om",
+    "på",
+    "av"
+   ],
+   "answer": "om",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E03",
+   "type": "choose_word",
+   "sentence": "Nå må jeg komme meg av ___.",
+   "sentenceTranslation": "Jetzt muss ich los.",
+   "options": [
+    "gårde",
+    "garde",
+    "gang"
+   ],
+   "answer": "gårde",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vi får ta det en annen ___.",
+   "sentenceTranslation": "Das machen wir ein andermal.",
+   "options": [
+    "gang",
+    "tid",
+    "dag"
+   ],
+   "answer": "gang",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det var hyggelig å ___ med deg!",
+   "sentenceTranslation": "Es war schön, mit dir zu plaudern!",
+   "options": [
+    "prate",
+    "tulle",
+    "stikke"
+   ],
+   "answer": "prate",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E06",
+   "type": "choose_word",
+   "sentence": "Ha det, vi ___!",
+   "sentenceTranslation": "Tschüss, bis bald!",
+   "options": [
+    "snakkes",
+    "snakker",
+    "snakket"
+   ],
+   "answer": "snakkes",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E07",
+   "type": "build_sentence",
+   "question": "Übrigens habe ich eine neue Stelle bekommen.",
+   "tokens": [
+    "Forresten",
+    "har",
+    "jeg",
+    "fått",
+    "ny",
+    "jobb",
+    "."
+   ],
+   "distractors": [
+    "jeg har"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E08",
+   "type": "build_sentence",
+   "question": "Das erinnert mich an den Urlaub.",
+   "tokens": [
+    "Det",
+    "minner",
+    "meg",
+    "om",
+    "ferien",
+    "."
+   ],
+   "distractors": [
+    "på"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E09",
+   "type": "fix_error",
+   "question": "Forresten jeg så Per i går.",
+   "accepted": [
+    "Forresten så jeg Per i går."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach forresten.",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E10",
+   "type": "fix_error",
+   "question": "Det minner meg på sommeren.",
+   "accepted": [
+    "Det minner meg om sommeren."
+   ],
+   "errorKind": "preposition",
+   "explanation": "minne om.",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E11",
+   "type": "fix_error",
+   "question": "Nå må jeg gå meg av gårde.",
+   "accepted": [
+    "Nå må jeg komme meg av gårde."
+   ],
+   "errorKind": "word",
+   "explanation": "komme seg av gårde.",
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E12",
+   "type": "verb_conjugation",
+   "question": "stikke – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "stakk"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E13",
+   "type": "translate_to_no",
+   "question": "Sollen wir mal einen Kaffee trinken?",
+   "accepted": [
+    "Skal vi ta en kaffe en dag?",
+    "Skal vi ta en kaffe snart?"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E14",
+   "type": "translate_to_no",
+   "question": "Entschuldigung, wo waren wir?",
+   "accepted": [
+    "Unnskyld, hvor var vi?"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E15",
+   "type": "translate_to_no",
+   "question": "Ich muss leider los.",
+   "accepted": [
+    "Jeg må dessverre stikke.",
+    "Jeg må dessverre gå.",
+    "Jeg må dessverre komme meg av gårde."
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E16",
+   "type": "translate_to_de",
+   "question": "For å komme tilbake til det du sa om jobben …",
+   "accepted": [
+    "Um auf das zurückzukommen, was du über die Arbeit gesagt hast …"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E17",
+   "type": "word_input",
+   "question": "übrigens",
+   "accepted": [
+    "forresten"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E18",
+   "type": "word_input",
+   "question": "plaudern",
+   "accepted": [
+    "prate"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E19",
+   "type": "word_input",
+   "question": "Verabredung",
+   "accepted": [
+    "avtale"
+   ],
+   "rule": "B1-samtalestyring"
+  },
+  {
+   "id": "B1-M27-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie lange haben sich Geir und Marta nicht gesehen?",
+   "audio": "Ja, det må være to år siden.",
+   "options": [
+    "Etwa zwei Jahre",
+    "Zwei Monate",
+    "Zehn Jahre"
+   ],
+   "answer": "Etwa zwei Jahre"
+  },
+  {
+   "id": "B1-M27-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wo war Marta auf einer Hochzeit?",
+   "audio": "Vi var i et bryllup i Hellas i sommer.",
+   "options": [
+    "In Griechenland",
+    "In Italien",
+    "In Norwegen"
+   ],
+   "answer": "In Griechenland"
+  },
+  {
+   "id": "B1-M27-L03-E22",
+   "type": "dictation",
+   "audio": "Forresten, har du hørt at Kari skal flytte?",
+   "explanation": "Übrigens, hast du gehört, dass Kari umzieht?"
+  },
+  {
+   "id": "B1-M27-L03-E23",
+   "type": "dictation",
+   "audio": "Nei, nå må jeg komme meg av gårde. Vi snakkes!",
+   "explanation": "So, jetzt muss ich los. Bis bald!"
+  },
+  {
+   "id": "B1-M27-L03-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Gespräch (8–10 Zeilen) zwischen zwei Nachbarn im Treppenhaus. Es soll begrüßen, Smalltalk, einen Themenwechsel mit «forresten» oder «apropos», eine Verabredung und einen höflichen Abschluss enthalten.",
+   "useWords": [
+    "forresten",
+    "apropos",
+    "det minner meg om",
+    "skal vi …",
+    "nå må jeg komme meg av gårde",
+    "vi snakkes"
+   ],
+   "sample": "A: Hei, Tor! Fint å se deg.\nB: Hei! Så varmt det er i dag, er det ikke?\nA: Jo, endelig sommer. Skal dere noe i ferien?\nB: Vi skal til Lofoten. Det minner meg om at jeg må kjøpe nytt telt.\nA: Apropos telt – vi har et som vi ikke bruker. Du kan låne det.\nB: Så snilt! Forresten, kommer du på grillfesten i gården på lørdag?\nA: Ja, gjerne. Skal vi ta med salat?\nB: Supert. Nei, nå må jeg komme meg av gårde. Vi snakkes!\nA: Ha det bra!",
+   "criteria": [
+    "Themenwechsel.",
+    "Höflicher Abschluss.",
+    "Inversion korrekt."
+   ]
+  },
+  {
+   "id": "B1-M27-L03-E25",
+   "type": "speak_record",
+   "text": "Forresten har jeg fått ny jobb. Nå må jeg komme meg av gårde – vi snakkes!",
+   "translation": "Übrigens habe ich eine neue Stelle. Jetzt muss ich los – bis bald!"
+  }
+ ]
+}

@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T03:20:55.572Z",
- "lessons": 216,
- "uniqueWords": 1673,
- "handExercises": 4560,
+ "generatedAt": "2026-12-17T03:41:44.815Z",
+ "lessons": 231,
+ "uniqueWords": 1751,
+ "handExercises": 4937,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 391,
-  "choose_word": 1060,
-  "listen_input": 37,
-  "speak_record": 225,
-  "open_question": 85,
-  "word_input": 279,
-  "fix_error": 441,
+  "listen_choice": 415,
+  "choose_word": 1171,
+  "listen_input": 40,
+  "speak_record": 240,
+  "open_question": 88,
+  "word_input": 316,
+  "fix_error": 485,
   "choose_translation": 8,
-  "dictation": 409,
-  "translate_to_de": 164,
-  "translate_to_no": 669,
-  "build_sentence": 94,
-  "dialogue_continue": 58,
-  "dialogue_build": 17,
+  "dictation": 432,
+  "translate_to_de": 182,
+  "translate_to_no": 704,
+  "build_sentence": 102,
+  "dialogue_continue": 65,
+  "dialogue_build": 19,
   "write_message": 28,
-  "describe_situation": 36,
+  "describe_situation": 38,
   "choose_preposition": 50,
-  "gap_fill": 21,
-  "reading": 66,
-  "verb_conjugation": 121,
-  "noun_form": 37,
+  "gap_fill": 27,
+  "reading": 73,
+  "verb_conjugation": 127,
+  "noun_form": 39,
   "retell": 10,
-  "make_question": 129,
+  "make_question": 144,
   "make_negation": 10,
   "adjective_agreement": 49,
-  "change_tense": 31,
-  "write_essay": 21,
-  "write_letter": 14
+  "change_tense": 34,
+  "write_essay": 26,
+  "write_letter": 15
  },
  "byLevel": {
   "A1": {
@@ -89,7 +89,7 @@
    "exercises": 1523
   },
   "B1": {
-   "lessons": 75,
+   "lessons": 90,
    "modules": [
     1,
     2,
@@ -115,10 +115,15 @@
     22,
     23,
     24,
-    25
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
    ],
-   "words": 661,
-   "exercises": 1870
+   "words": 746,
+   "exercises": 2247
   }
  },
  "lessonList": [
@@ -1633,6 +1638,111 @@
    "words": 10,
    "exercises": 26,
    "dialogues": 1
+  },
+  {
+   "id": "B1-M26-L01",
+   "title": "Bokmål og nynorsk",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M26-L02",
+   "title": "Ka sa du? Dialekter i Norge",
+   "words": 10,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M26-L03",
+   "title": "Boka eller boken? Varianten im Bokmål",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M27-L01",
+   "title": "Småprat: …, gjør du ikke?",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M27-L02",
+   "title": "Så kjekt! Det mener du ikke!",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M27-L03",
+   "title": "Apropos …: ein Gespräch lenken",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M28-L01",
+   "title": "Innledning, hoveddel, avslutning",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M28-L02",
+   "title": "Variert språk: lebendig erzählen",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M28-L03",
+   "title": "Tall og statistikk: en rapport",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M29-L01",
+   "title": "Wiederholung: Zeiten, Konjunktiv, Passiv",
+   "words": 1,
+   "exercises": 30,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M29-L02",
+   "title": "Wiederholung: Satzbau und Textbindung",
+   "words": 0,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M29-L03",
+   "title": "Wiederholung: Wortschatz und Kommunikation B1",
+   "words": 0,
+   "exercises": 30,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M30-L01",
+   "title": "Abschlussprüfung B1: Lesen og lytting",
+   "words": 0,
+   "exercises": 13,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M30-L02",
+   "title": "Abschlussprüfung B1: Grammatikk og ordforråd",
+   "words": 0,
+   "exercises": 42,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M30-L03",
+   "title": "Abschlussprüfung B1: Skriving og muntlig",
+   "words": 0,
+   "exercises": 5,
+   "dialogues": 0
   }
  ]
 }

@@ -1,0 +1,530 @@
+{
+ "id": "B1-M27-L01",
+ "level": "B1",
+ "module": 27,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Småprat: …, gjør du ikke?",
+ "objectives": [
+  "Smalltalk beginnen und am Laufen halten",
+  "Bestätigungsfragen (…, er det ikke? / …, gjør du?) bilden",
+  "Gegenfragen stellen und Interesse zeigen"
+ ],
+ "prerequisites": [
+  "B1-M26-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-halesporsmal",
+   "title": "Bestätigungsfragen (Anhängsel-Fragen)",
+   "explanation": [
+    "Am Satzende wiederholt man das Verb (oder «gjøre») mit Pronomen: Det er kaldt i dag, er det ikke? – Du bor i Oslo, gjør du ikke?",
+    "Positiver Satz → verneinte Frage: Du kan svømme, kan du ikke? – Verneinter Satz → positive Frage: Du har ikke bil, har du?",
+    "Vollverb (bor, liker, jobber) → «gjør»: Du liker kaffe, gjør du ikke? Hilfs-/Modalverb bleibt: Hun har vært her, har hun ikke?",
+    "Einfacher und sehr häufig: …, ikke sant? / …, eller?",
+    "Gegenfragen: Og du? – Hva med deg? – Enn du? (Und du?)",
+    "Smalltalk-Themen: været, helga, ferie, jobb, hytta, sport. Tabu bei Fremden: Gehalt, Religion, sehr persönliche Fragen."
+   ],
+   "table": {
+    "head": [
+     "Satz",
+     "Anhängsel"
+    ],
+    "rows": [
+     [
+      "Det er kaldt,",
+      "er det ikke?"
+     ],
+     [
+      "Du bor her,",
+      "gjør du ikke?"
+     ],
+     [
+      "Hun kan kjøre bil,",
+      "kan hun ikke?"
+     ],
+     [
+      "Du har ikke barn,",
+      "har du?"
+     ],
+     [
+      "Vi var der i fjor,",
+      "var vi ikke?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det er et fint vær i dag, er det ikke?",
+     "de": "Schönes Wetter heute, nicht wahr?"
+    },
+    {
+     "no": "Du jobber på sykehuset, gjør du ikke?",
+     "de": "Du arbeitest im Krankenhaus, oder nicht?"
+    },
+    {
+     "no": "Du har ikke sett filmen, har du?",
+     "de": "Du hast den Film nicht gesehen, oder?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du bor her, bor du ikke?",
+     "right": "Du bor her, gjør du ikke?",
+     "why": "Vollverb → gjør."
+    },
+    {
+     "wrong": "Du har ikke bil, har du ikke?",
+     "right": "Du har ikke bil, har du?",
+     "why": "Verneinter Satz → positive Frage."
+    },
+    {
+     "wrong": "Det er kaldt, ikke det er?",
+     "right": "Det er kaldt, er det ikke?",
+     "why": "Verb – Pronomen – ikke."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "småprat",
+   "gender": "m",
+   "translation": "Smalltalk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "småpraten",
+    "indefPl": "småprater",
+    "defPl": "småpratene"
+   },
+   "example": "Nordmenn er ikke så glad i småprat.",
+   "exampleTranslation": "Norweger mögen Smalltalk nicht so sehr."
+  },
+  {
+   "word": "samtale",
+   "gender": "m",
+   "translation": "Gespräch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "samtalen",
+    "indefPl": "samtaler",
+    "defPl": "samtalene"
+   },
+   "example": "Det var en hyggelig samtale.",
+   "exampleTranslation": "Das war ein nettes Gespräch."
+  },
+  {
+   "word": "tema",
+   "gender": "n",
+   "translation": "Thema",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "temaet",
+    "indefPl": "temaer",
+    "defPl": "temaene"
+   },
+   "example": "Været er et trygt tema.",
+   "exampleTranslation": "Das Wetter ist ein sicheres Thema."
+  },
+  {
+   "word": "enn du?",
+   "translation": "und du?",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kommer fra Polen. Enn du?",
+   "exampleTranslation": "Ich komme aus Polen. Und du?"
+  },
+  {
+   "word": "hva med deg?",
+   "translation": "und was ist mit dir?",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har ferie neste uke. Hva med deg?",
+   "exampleTranslation": "Ich habe nächste Woche Urlaub. Und du?"
+  },
+  {
+   "word": "er det ikke?",
+   "translation": "nicht wahr? (bei er)",
+   "partOfSpeech": "phrase",
+   "example": "Det er fint her, er det ikke?",
+   "exampleTranslation": "Es ist schön hier, nicht wahr?"
+  },
+  {
+   "word": "gjør du ikke?",
+   "translation": "oder nicht? (bei Vollverben)",
+   "partOfSpeech": "phrase",
+   "example": "Du liker fisk, gjør du ikke?",
+   "exampleTranslation": "Du magst Fisch, oder nicht?"
+  },
+  {
+   "word": "pinlig",
+   "translation": "peinlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "pinlig",
+    "plural": "pinlige"
+   },
+   "example": "Det var litt pinlig.",
+   "exampleTranslation": "Das war etwas peinlich."
+  },
+  {
+   "word": "trygg",
+   "translation": "sicher",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "trygt",
+    "plural": "trygge"
+   },
+   "example": "Det er et trygt tema.",
+   "exampleTranslation": "Das ist ein sicheres Thema."
+  },
+  {
+   "word": "stillhet",
+   "gender": "m",
+   "translation": "Stille",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stillheten",
+    "indefPl": "stillheter",
+    "defPl": "stillhetene"
+   },
+   "example": "Stillhet er ikke pinlig i Norge.",
+   "exampleTranslation": "Stille ist in Norwegen nicht peinlich."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det har vært en lang vinter, har det ikke?",
+   "de": "Es war ein langer Winter, nicht wahr?"
+  },
+  {
+   "no": "Du har vært i Lofoten, har du ikke?",
+   "de": "Du warst schon auf den Lofoten, oder nicht?"
+  },
+  {
+   "no": "Du spiser ikke kjøtt, gjør du?",
+   "de": "Du isst kein Fleisch, oder?"
+  },
+  {
+   "no": "Jeg skal på hytta i helga. Enn du?",
+   "de": "Ich fahre am Wochenende auf die Hütte. Und du?"
+  },
+  {
+   "no": "I Norge er stillhet i en samtale ikke pinlig.",
+   "de": "In Norwegen ist Stille in einem Gespräch nicht peinlich."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ved kaffemaskinen",
+   "situation": "Zwei Kollegen aus verschiedenen Abteilungen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Bjørn",
+    "B": "Amira"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "For et vær, da! Det har regnet hele uka, har det ikke?",
+     "translation": "Was für ein Wetter! Es hat die ganze Woche geregnet, nicht wahr?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jo, det er typisk Bergen. Du er ikke herfra, er du?",
+     "translation": "Ja, das ist typisch Bergen. Du bist nicht von hier, oder?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, jeg kommer fra Trondheim. Enn du?",
+     "translation": "Nein, ich komme aus Trondheim. Und du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg er fra Kairo, men har bodd her i seks år. Du jobber på IT, gjør du ikke?",
+     "translation": "Ich bin aus Kairo, wohne aber seit sechs Jahren hier. Du arbeitest in der IT, oder?"
+    },
+    {
+     "speaker": "A",
+     "text": "Stemmer. Skal du gjøre noe spesielt i helga?",
+     "translation": "Stimmt. Machst du am Wochenende etwas Besonderes?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi skal på konsert. Hva med deg?",
+     "translation": "Wir gehen auf ein Konzert. Und du?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M27-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det er kaldt i dag, ___ det ikke?",
+   "sentenceTranslation": "Es ist kalt heute, nicht wahr?",
+   "options": [
+    "er",
+    "gjør",
+    "har"
+   ],
+   "answer": "er",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E02",
+   "type": "choose_word",
+   "sentence": "Du bor i Oslo, ___ du ikke?",
+   "sentenceTranslation": "Du wohnst in Oslo, oder nicht?",
+   "options": [
+    "gjør",
+    "bor",
+    "er"
+   ],
+   "answer": "gjør",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E03",
+   "type": "choose_word",
+   "sentence": "Du har ikke bil, ___ du?",
+   "sentenceTranslation": "Du hast kein Auto, oder?",
+   "options": [
+    "har",
+    "gjør",
+    "er"
+   ],
+   "answer": "har",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun kan kjøre bil, kan hun ___?",
+   "sentenceTranslation": "Sie kann Auto fahren, oder nicht?",
+   "options": [
+    "ikke",
+    "da",
+    "jo"
+   ],
+   "answer": "ikke",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E05",
+   "type": "choose_word",
+   "sentence": "Jeg kommer fra Polen. ___ du?",
+   "sentenceTranslation": "Ich komme aus Polen. Und du?",
+   "options": [
+    "Enn",
+    "Men",
+    "Og hva"
+   ],
+   "answer": "Enn",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E06",
+   "type": "choose_word",
+   "sentence": "Været er et trygt ___.",
+   "sentenceTranslation": "Das Wetter ist ein sicheres Thema.",
+   "options": [
+    "tema",
+    "samtale",
+    "småprat"
+   ],
+   "answer": "tema",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E07",
+   "type": "gap_fill",
+   "sentence": "Du liker kaffe, ___ du ikke?",
+   "sentenceTranslation": "Du magst Kaffee, oder nicht?",
+   "accepted": [
+    "gjør"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E08",
+   "type": "gap_fill",
+   "sentence": "Dere har vært i Bergen, ___ dere ikke?",
+   "sentenceTranslation": "Ihr wart schon in Bergen, oder nicht?",
+   "accepted": [
+    "har"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E09",
+   "type": "gap_fill",
+   "sentence": "Han spiser ikke fisk, ___ han?",
+   "sentenceTranslation": "Er isst keinen Fisch, oder?",
+   "accepted": [
+    "gjør"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E10",
+   "type": "gap_fill",
+   "sentence": "Det var en fin fest, ___ det ikke?",
+   "sentenceTranslation": "Das war ein schönes Fest, nicht wahr?",
+   "accepted": [
+    "var"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E11",
+   "type": "fix_error",
+   "question": "Du jobber her, jobber du ikke?",
+   "accepted": [
+    "Du jobber her, gjør du ikke?"
+   ],
+   "errorKind": "word",
+   "explanation": "Vollverb → gjør.",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E12",
+   "type": "fix_error",
+   "question": "Du har ikke tid, har du ikke?",
+   "accepted": [
+    "Du har ikke tid, har du?"
+   ],
+   "errorKind": "extra",
+   "explanation": "Verneinter Satz → positive Frage.",
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E13",
+   "type": "translate_to_no",
+   "question": "Du warst schon in Tromsø, oder nicht?",
+   "accepted": [
+    "Du har vært i Tromsø, har du ikke?"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E14",
+   "type": "translate_to_no",
+   "question": "Schönes Wetter heute, nicht wahr?",
+   "accepted": [
+    "Det er fint vær i dag, er det ikke?",
+    "Det er et fint vær i dag, er det ikke?",
+    "Fint vær i dag, ikke sant?"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich fahre auf die Hütte. Und du?",
+   "accepted": [
+    "Jeg skal på hytta. Enn du?",
+    "Jeg skal på hytta. Hva med deg?",
+    "Jeg drar på hytta. Enn du?"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E16",
+   "type": "translate_to_de",
+   "question": "I Norge er stillhet i en samtale ikke pinlig.",
+   "accepted": [
+    "In Norwegen ist Stille in einem Gespräch nicht peinlich."
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E17",
+   "type": "word_input",
+   "question": "Gespräch",
+   "accepted": [
+    "samtale"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E18",
+   "type": "word_input",
+   "question": "peinlich",
+   "accepted": [
+    "pinlig"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E19",
+   "type": "word_input",
+   "question": "Smalltalk",
+   "accepted": [
+    "småprat"
+   ],
+   "rule": "B1-halesporsmal"
+  },
+  {
+   "id": "B1-M27-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Woher kommt Bjørn?",
+   "audio": "Nei, jeg kommer fra Trondheim. Enn du?",
+   "options": [
+    "Aus Trondheim",
+    "Aus Bergen",
+    "Aus Kairo"
+   ],
+   "answer": "Aus Trondheim"
+  },
+  {
+   "id": "B1-M27-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was macht Amira am Wochenende?",
+   "audio": "Vi skal på konsert.",
+   "options": [
+    "Ein Konzert besuchen",
+    "Wandern",
+    "Arbeiten"
+   ],
+   "answer": "Ein Konzert besuchen"
+  },
+  {
+   "id": "B1-M27-L01-E22",
+   "type": "dictation",
+   "audio": "Det er et fint vær i dag, er det ikke?",
+   "explanation": "Schönes Wetter heute, nicht wahr?"
+  },
+  {
+   "id": "B1-M27-L01-E23",
+   "type": "dictation",
+   "audio": "Du jobber på sykehuset, gjør du ikke?",
+   "explanation": "Du arbeitest im Krankenhaus, oder nicht?"
+  },
+  {
+   "id": "B1-M27-L01-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Smalltalk (8 Zeilen) zwischen zwei Eltern beim Abholen im Kindergarten. Benutze mindestens drei Bestätigungsfragen (er det ikke?, gjør du ikke?, har du?) und zwei Gegenfragen.",
+   "useWords": [
+    "er det ikke?",
+    "gjør du ikke?",
+    "har du?",
+    "enn du?",
+    "hva med deg?"
+   ],
+   "sample": "A: Så kaldt det har blitt, er det ikke?\nB: Ja, minus ti i morges! Du er mora til Emil, er du ikke?\nA: Jo, det stemmer. Og du er faren til Ida?\nB: Ja. Du bor i Storgata, gjør du ikke?\nA: Nei, vi har flyttet til Lia. Enn du?\nB: Vi bor fortsatt i sentrum. Dere har ikke vært på foreldremøtet ennå, har dere?\nA: Nei, ikke ennå. Skal du gå på torsdag?\nB: Ja, det tror jeg. Hva med deg?",
+   "criteria": [
+    "Anhängsel-Fragen korrekt.",
+    "Natürlicher Gesprächsfluss."
+   ]
+  },
+  {
+   "id": "B1-M27-L01-E25",
+   "type": "speak_record",
+   "text": "Det er kaldt i dag, er det ikke? Du bor her, gjør du ikke?",
+   "translation": "Es ist kalt heute, nicht wahr? Du wohnst hier, oder nicht?"
+  }
+ ]
+}

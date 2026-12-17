@@ -1,0 +1,525 @@
+{
+ "id": "B1-M26-L02",
+ "level": "B1",
+ "module": 26,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ka sa du? Dialekter i Norge",
+ "objectives": [
+  "Die vier großen Dialektgebiete kennen",
+  "Typische Merkmale (Pronomen, Fragewörter, r-Laut) erkennen",
+  "Die Einstellung der Norweger zu Dialekten verstehen"
+ ],
+ "prerequisites": [
+  "B1-M26-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-dialekt",
+   "title": "Die norwegischen Dialekte",
+   "explanation": [
+    "In Norwegen spricht man überall Dialekt – auch im Fernsehen, in der Politik und an der Uni. Dialekt ist kein Zeichen niedriger Bildung.",
+    "Vier Hauptgebiete: Østnorsk (Oslo, Osten), Vestnorsk (Bergen, Westen), Trøndersk (Trondheim), Nordnorsk (Norden).",
+    "Pronomen «ich»: jeg/je (Osten), eg (Westen), æ (Trøndelag, Norden). «nicht»: ikke (Osten), ikkje (Westen), ikkje/itj (Trøndelag), ikkje (Norden).",
+    "Fragewörter: hva/hvem (Osten), ka/kven (Westen), ka/kæm (Norden, Trøndelag).",
+    "r-Laut: gerollt (Zungen-r) in den meisten Gebieten; Zäpfchen-r (wie im Deutschen) in Bergen, Stavanger und Kristiansand.",
+    "Trøndersk: Endungen fallen oft weg (Apokope): å kast (å kaste), å snakk (å snakke)."
+   ],
+   "table": {
+    "head": [
+     "Gebiet",
+     "ich",
+     "nicht",
+     "was"
+    ],
+    "rows": [
+     [
+      "Oslo/Østlandet",
+      "jeg / je",
+      "ikke",
+      "hva"
+     ],
+     [
+      "Bergen/Vestlandet",
+      "eg",
+      "ikkje",
+      "ka / kva"
+     ],
+     [
+      "Trøndelag",
+      "æ / eg",
+      "itj / ikkje",
+      "ka"
+     ],
+     [
+      "Nord-Norge",
+      "æ",
+      "ikkje",
+      "ka"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Æ e fra Tromsø. (= Jeg er fra Tromsø.)",
+     "de": "Ich bin aus Tromsø."
+    },
+    {
+     "no": "Ka du sei? (= Hva sier du?)",
+     "de": "Was sagst du?"
+    },
+    {
+     "no": "Eg har ikkje sett han. (Bergen)",
+     "de": "Ich habe ihn nicht gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dialekt = schlechtes Norwegisch",
+     "right": "Dialekt ist normal und respektiert",
+     "why": "Kulturelles Missverständnis."
+    },
+    {
+     "wrong": "Man muss sofort Dialekt sprechen.",
+     "right": "Lerner sprechen meist eine Variante nahe Bokmål.",
+     "why": "Verstehen ist das Ziel."
+    },
+    {
+     "wrong": "Alle sprechen wie in Oslo.",
+     "right": "Jede Region hat ihren Dialekt.",
+     "why": "Große Vielfalt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dialekt",
+   "gender": "m",
+   "translation": "Dialekt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dialekten",
+    "indefPl": "dialekter",
+    "defPl": "dialektene"
+   },
+   "example": "Hvilken dialekt snakker du?",
+   "exampleTranslation": "Welchen Dialekt sprichst du?"
+  },
+  {
+   "word": "uttrykk",
+   "gender": "n",
+   "translation": "Ausdruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttrykket",
+    "indefPl": "uttrykk",
+    "defPl": "uttrykkene"
+   },
+   "example": "Det er et typisk bergensk uttrykk.",
+   "exampleTranslation": "Das ist ein typischer Bergener Ausdruck."
+  },
+  {
+   "word": "landsdel",
+   "gender": "m",
+   "translation": "Landesteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "landsdelen",
+    "indefPl": "landsdeler",
+    "defPl": "landsdelene"
+   },
+   "example": "Norge har fem landsdeler.",
+   "exampleTranslation": "Norwegen hat fünf Landesteile."
+  },
+  {
+   "word": "bergensk",
+   "translation": "bergensisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bergensk",
+    "plural": "bergenske"
+   },
+   "example": "Hun snakker bergensk.",
+   "exampleTranslation": "Sie spricht Bergener Dialekt."
+  },
+  {
+   "word": "trøndersk",
+   "translation": "aus Trøndelag",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "trøndersk",
+    "plural": "trønderske"
+   },
+   "example": "Trøndersk er lett å kjenne igjen.",
+   "exampleTranslation": "Der Trøndelag-Dialekt ist leicht wiederzuerkennen."
+  },
+  {
+   "word": "nordnorsk",
+   "translation": "nordnorwegisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nordnorsk",
+    "plural": "nordnorske"
+   },
+   "example": "Nordnorsk høres melodisk ut.",
+   "exampleTranslation": "Nordnorwegisch klingt melodisch."
+  },
+  {
+   "word": "kjenne igjen",
+   "translation": "wiedererkennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner igjen",
+    "preteritum": "kjente igjen",
+    "perfektum": "har kjent igjen"
+   },
+   "example": "Jeg kjente igjen dialekten hans.",
+   "exampleTranslation": "Ich erkannte seinen Dialekt wieder."
+  },
+  {
+   "word": "æ",
+   "translation": "ich (Nord-/Mittelnorwegen)",
+   "partOfSpeech": "pron",
+   "example": "Æ e trøtt.",
+   "exampleTranslation": "Ich bin müde."
+  },
+  {
+   "word": "ka",
+   "translation": "was (Dialekt)",
+   "partOfSpeech": "pron",
+   "example": "Ka e det?",
+   "exampleTranslation": "Was ist das?"
+  },
+  {
+   "word": "itj",
+   "translation": "nicht (Trøndelag)",
+   "partOfSpeech": "adv",
+   "example": "Æ veit itj.",
+   "exampleTranslation": "Ich weiß nicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun kommer fra Stavanger – det hører man på r-en.",
+   "de": "Sie kommt aus Stavanger – das hört man am r."
+  },
+  {
+   "no": "Det tok meg et år å forstå trøndersk.",
+   "de": "Ich brauchte ein Jahr, um Trøndersk zu verstehen."
+  },
+  {
+   "no": "På TV snakker programlederne sin egen dialekt.",
+   "de": "Im Fernsehen sprechen die Moderatoren ihren eigenen Dialekt."
+  },
+  {
+   "no": "Æ e så glad i Lofoten!",
+   "de": "Ich liebe die Lofoten so sehr!"
+  },
+  {
+   "no": "Hvilken landsdel kommer du fra?",
+   "de": "Aus welchem Landesteil kommst du?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor kommer du fra?",
+   "situation": "Zwei neue Kollegen aus verschiedenen Regionen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ståle",
+    "B": "Lena"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Ka du heite? Æ e Ståle, fra Bodø.",
+     "translation": "Wie heißt du? Ich bin Ståle, aus Bodø."
+    },
+    {
+     "speaker": "B",
+     "text": "Unnskyld, kan du si det igjen? Jeg har bare lært bokmål.",
+     "translation": "Entschuldigung, kannst du das noch mal sagen? Ich habe nur Bokmål gelernt."
+    },
+    {
+     "speaker": "A",
+     "text": "Haha, selvfølgelig. Hva heter du? Jeg er Ståle, fra Bodø.",
+     "translation": "Haha, natürlich. Wie heißt du? Ich bin Ståle, aus Bodø."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg heter Lena og kommer fra Wien. Er det nordnorsk du snakker?",
+     "translation": "Ich heiße Lena und komme aus Wien. Ist das Nordnorwegisch, was du sprichst?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, «æ» i stedet for «jeg» og «ka» i stedet for «hva».",
+     "translation": "Ja, «æ» statt «jeg» und «ka» statt «hva»."
+    },
+    {
+     "speaker": "B",
+     "text": "Det høres veldig melodisk ut. Jeg skal prøve å kjenne det igjen!",
+     "translation": "Das klingt sehr melodisch. Ich werde versuchen, es wiederzuerkennen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M26-L02-E01",
+   "type": "choose_word",
+   "sentence": "Hvilken ___ snakker du?",
+   "sentenceTranslation": "Welchen Dialekt sprichst du?",
+   "options": [
+    "dialekt",
+    "språk",
+    "uttale"
+   ],
+   "answer": "dialekt",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E02",
+   "type": "choose_word",
+   "sentence": "I Nord-Norge sier mange «___» for «jeg».",
+   "sentenceTranslation": "In Nordnorwegen sagen viele «æ» für «jeg».",
+   "options": [
+    "æ",
+    "eg",
+    "je"
+   ],
+   "answer": "æ",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E03",
+   "type": "choose_word",
+   "sentence": "I Bergen sier mange «___» for «jeg».",
+   "sentenceTranslation": "In Bergen sagen viele «eg» für «jeg».",
+   "options": [
+    "eg",
+    "æ",
+    "jæ"
+   ],
+   "answer": "eg",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ igjen dialekten hans.",
+   "sentenceTranslation": "Ich erkannte seinen Dialekt wieder.",
+   "options": [
+    "kjente",
+    "kjenner",
+    "kjent"
+   ],
+   "answer": "kjente",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E05",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Wo spricht man mit Zäpfchen-r (wie im Deutschen)?",
+   "questionLang": "de",
+   "options": [
+    "In Bergen und Stavanger",
+    "In Oslo",
+    "In Tromsø"
+   ],
+   "answer": "In Bergen und Stavanger",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E06",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "Was bedeutet «Æ veit itj»?",
+   "questionLang": "de",
+   "options": [
+    "Ich weiß nicht.",
+    "Ich will nicht.",
+    "Ich gehe nicht."
+   ],
+   "answer": "Ich weiß nicht.",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E07",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "Was bedeutet «Ka e det?»",
+   "questionLang": "de",
+   "options": [
+    "Was ist das?",
+    "Wo ist das?",
+    "Wer ist das?"
+   ],
+   "answer": "Was ist das?",
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E08",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Æ e fra Tromsø.",
+   "questionNote": "Schreibe in Bokmål.",
+   "accepted": [
+    "Jeg er fra Tromsø."
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E09",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Ka du heite?",
+   "questionNote": "Schreibe in Bokmål.",
+   "accepted": [
+    "Hva heter du?"
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E10",
+   "type": "translate_to_no",
+   "question": "Aus welchem Landesteil kommst du?",
+   "accepted": [
+    "Hvilken landsdel kommer du fra?"
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E11",
+   "type": "translate_to_no",
+   "question": "Das ist ein typischer Ausdruck.",
+   "accepted": [
+    "Det er et typisk uttrykk."
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E12",
+   "type": "translate_to_de",
+   "question": "På TV snakker programlederne sin egen dialekt.",
+   "accepted": [
+    "Im Fernsehen sprechen die Moderatoren ihren eigenen Dialekt."
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E13",
+   "type": "translate_to_de",
+   "question": "Det tok meg et år å forstå trøndersk.",
+   "accepted": [
+    "Ich brauchte ein Jahr, um Trøndersk zu verstehen.",
+    "Es hat ein Jahr gedauert, bis ich Trøndersk verstanden habe."
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E14",
+   "type": "word_input",
+   "question": "Ausdruck",
+   "accepted": [
+    "uttrykk"
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E15",
+   "type": "word_input",
+   "question": "Landesteil",
+   "accepted": [
+    "landsdel"
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E16",
+   "type": "word_input",
+   "question": "wiedererkennen",
+   "accepted": [
+    "kjenne igjen"
+   ],
+   "rule": "B1-dialekt"
+  },
+  {
+   "id": "B1-M26-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Woher kommt Ståle?",
+   "audio": "Æ e Ståle, fra Bodø.",
+   "options": [
+    "Aus Bodø",
+    "Aus Bergen",
+    "Aus Oslo"
+   ],
+   "answer": "Aus Bodø"
+  },
+  {
+   "id": "B1-M26-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wie klingt Nordnorwegisch für Lena?",
+   "audio": "Det høres veldig melodisk ut.",
+   "options": [
+    "Melodisch",
+    "Hart",
+    "Langsam"
+   ],
+   "answer": "Melodisch"
+  },
+  {
+   "id": "B1-M26-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Person?",
+   "audio": "Æ veit itj.",
+   "options": [
+    "Ich weiß nicht.",
+    "Ich komme nicht.",
+    "Ich will nicht."
+   ],
+   "answer": "Ich weiß nicht."
+  },
+  {
+   "id": "B1-M26-L02-E20",
+   "type": "dictation",
+   "audio": "Hvilken dialekt snakker du?",
+   "explanation": "Welchen Dialekt sprichst du?"
+  },
+  {
+   "id": "B1-M26-L02-E21",
+   "type": "dictation",
+   "audio": "På TV snakker programlederne sin egen dialekt.",
+   "explanation": "Im Fernsehen sprechen die Moderatoren ihren eigenen Dialekt."
+  },
+  {
+   "id": "B1-M26-L02-E22",
+   "type": "write_essay",
+   "task": "Vergleiche die Rolle von Dialekten in deinem Land und in Norwegen (90–110 Wörter). Spricht man im Fernsehen, in der Schule, im Beruf Dialekt? Welchen norwegischen Dialekt findest du schön oder schwer?",
+   "useWords": [
+    "dialekt",
+    "i motsetning til",
+    "kjenne igjen",
+    "uttale",
+    "synes"
+   ],
+   "sample": "I Tyskland snakker mange dialekt hjemme, men på jobben og på TV bruker de fleste standardtysk. I Norge er det annerledes. Her snakker folk dialekt overalt – også statsministeren og nyhetsoppleserne. Jeg synes det er fint, fordi dialekten viser hvor man kommer fra. Men for meg som lærer norsk, er det vanskelig. Trøndersk forstår jeg nesten ikke, fordi de kutter så mange endelser. Bergensk liker jeg godt, og det er lett å kjenne igjen på r-en. Nordnorsk høres melodisk ut. Jeg håper at jeg en dag kan forstå alle dialektene.",
+   "criteria": [
+    "Vergleich klar.",
+    "Dialektwissen korrekt."
+   ],
+   "minWords": 90
+  },
+  {
+   "id": "B1-M26-L02-E23",
+   "type": "speak_record",
+   "text": "Æ e fra Tromsø, og eg bur i Bergen.",
+   "translation": "Ich bin aus Tromsø, und ich wohne in Bergen."
+  }
+ ]
+}
