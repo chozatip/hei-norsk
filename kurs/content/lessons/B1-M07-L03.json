@@ -1,0 +1,546 @@
+{
+ "id": "B1-M07-L03",
+ "level": "B1",
+ "module": 7,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Røyking forbudt: Regeln und Anleitungen",
+ "objectives": [
+  "Schilder, Regeln und Gebrauchsanweisungen verstehen",
+  "Anweisungen im s-Passiv und im Imperativ formulieren",
+  "Partizipien als Adjektive auf Schildern erkennen"
+ ],
+ "prerequisites": [
+  "B1-M07-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-instruks",
+   "title": "Unpersönliche Sprache in Regeln und Anleitungen",
+   "explanation": [
+    "s-Passiv für allgemeine Regeln: Hunder må holdes i bånd. Det må ikke røykes her. Varer kan ikke byttes.",
+    "Partizip als Adjektiv auf Schildern: Røyking forbudt. Parkering forbudt. Stengt. Utsolgt. Reservert.",
+    "Imperativ in Anleitungen: Trykk på knappen. Vent til lyset blinker. Ikke åpne døra!",
+    "Unpersönliches «det»: Det er ikke tillatt å … / Det er forbudt å … / Det anbefales å … (Es wird empfohlen, …)",
+    "Infinitiv auf Verpackungen: Ristes før bruk. (Vor Gebrauch schütteln.) Oppbevares utilgjengelig for barn."
+   ],
+   "table": {
+    "head": [
+     "Typ",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "s-Passiv",
+      "Billetten må vises fram."
+     ],
+     [
+      "Partizip",
+      "Inngang forbudt"
+     ],
+     [
+      "Imperativ",
+      "Hold avstand!"
+     ],
+     [
+      "det + s-Passiv",
+      "Det anbefales å bestille bord."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hunder må holdes i bånd i hele parken.",
+     "de": "Hunde müssen im ganzen Park an der Leine geführt werden."
+    },
+    {
+     "no": "Ristes godt før bruk.",
+     "de": "Vor Gebrauch gut schütteln."
+    },
+    {
+     "no": "Det anbefales å bestille billett på forhånd.",
+     "de": "Es wird empfohlen, die Karte im Voraus zu kaufen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Røyking forby.",
+     "right": "Røyking forbudt.",
+     "why": "Partizip als Adjektiv."
+    },
+    {
+     "wrong": "Det anbefaler å bestille.",
+     "right": "Det anbefales å bestille.",
+     "why": "Unpersönlich: s-Passiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "forbudt",
+   "translation": "verboten",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forbudt",
+    "plural": "forbudte"
+   },
+   "example": "Parkering forbudt.",
+   "exampleTranslation": "Parken verboten."
+  },
+  {
+   "word": "tillatt",
+   "translation": "erlaubt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tillatt",
+    "plural": "tillatte"
+   },
+   "example": "Det er ikke tillatt å bade her.",
+   "exampleTranslation": "Baden ist hier nicht erlaubt."
+  },
+  {
+   "word": "reservert",
+   "translation": "reserviert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "reservert",
+    "plural": "reserverte"
+   },
+   "example": "Bordet er reservert.",
+   "exampleTranslation": "Der Tisch ist reserviert."
+  },
+  {
+   "word": "utilgjengelig",
+   "translation": "unzugänglich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utilgjengelig",
+    "plural": "utilgjengelige"
+   },
+   "example": "Oppbevares utilgjengelig for barn.",
+   "exampleTranslation": "Für Kinder unzugänglich aufbewahren."
+  },
+  {
+   "word": "riste",
+   "translation": "schütteln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rister",
+    "preteritum": "ristet",
+    "perfektum": "har ristet"
+   },
+   "example": "Ristes før bruk.",
+   "exampleTranslation": "Vor Gebrauch schütteln."
+  },
+  {
+   "word": "anbefale",
+   "translation": "empfehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anbefaler",
+    "preteritum": "anbefalte",
+    "perfektum": "har anbefalt"
+   },
+   "example": "Det anbefales å bruke hjelm.",
+   "exampleTranslation": "Es wird empfohlen, einen Helm zu tragen."
+  },
+  {
+   "word": "bytte",
+   "translation": "tauschen, umtauschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bytter",
+    "preteritum": "byttet",
+    "perfektum": "har byttet"
+   },
+   "example": "Varer på salg kan ikke byttes.",
+   "exampleTranslation": "Reduzierte Waren können nicht umgetauscht werden."
+  },
+  {
+   "word": "trykke",
+   "translation": "drücken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trykker",
+    "preteritum": "trykket",
+    "perfektum": "har trykket"
+   },
+   "example": "Trykk på den grønne knappen.",
+   "exampleTranslation": "Drück auf den grünen Knopf."
+  },
+  {
+   "word": "bånd",
+   "gender": "n",
+   "translation": "Band, Leine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "båndet",
+    "indefPl": "bånd",
+    "defPl": "båndene"
+   },
+   "example": "Hunder må holdes i bånd.",
+   "exampleTranslation": "Hunde müssen an der Leine geführt werden."
+  },
+  {
+   "word": "bruksanvisning",
+   "gender": "m",
+   "translation": "Gebrauchsanweisung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bruksanvisningen",
+    "indefPl": "bruksanvisninger",
+    "defPl": "bruksanvisningene"
+   },
+   "example": "Les bruksanvisningen først.",
+   "exampleTranslation": "Lies zuerst die Gebrauchsanweisung."
+  },
+  {
+   "word": "knapp",
+   "gender": "m",
+   "translation": "Knopf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "knappen",
+    "indefPl": "knapper",
+    "defPl": "knappene"
+   },
+   "example": "Hold knappen inne i tre sekunder.",
+   "exampleTranslation": "Halte den Knopf drei Sekunden gedrückt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Billetten må vises fram ved inngangen.",
+   "de": "Die Karte muss am Eingang vorgezeigt werden."
+  },
+  {
+   "no": "Det er forbudt å mate dyrene.",
+   "de": "Es ist verboten, die Tiere zu füttern."
+  },
+  {
+   "no": "Hold knappen inne til lyset blinker.",
+   "de": "Halte den Knopf gedrückt, bis das Licht blinkt."
+  },
+  {
+   "no": "Medisinen skal tas med mat.",
+   "de": "Das Medikament soll mit dem Essen eingenommen werden."
+  },
+  {
+   "no": "Oppbevares utilgjengelig for barn.",
+   "de": "Für Kinder unzugänglich aufbewahren."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M07-L03-E01",
+   "type": "reading",
+   "title": "Regler for badeplassen",
+   "text": [
+    {
+     "no": "Velkommen til Sognsvann! For at alle skal trives, gjelder disse reglene:",
+     "de": "Willkommen am Sognsvann! Damit sich alle wohlfühlen, gelten diese Regeln:"
+    },
+    {
+     "no": "Hunder må holdes i bånd fra 1. april til 20. august.",
+     "de": "Hunde müssen vom 1. April bis 20. August an der Leine geführt werden."
+    },
+    {
+     "no": "Det er forbudt å tenne bål. Engangsgrill kan brukes på anviste plasser.",
+     "de": "Feuer machen ist verboten. Einweggrills dürfen an ausgewiesenen Plätzen benutzt werden."
+    },
+    {
+     "no": "Søppel må tas med hjem eller kastes i søppeldunkene.",
+     "de": "Müll muss mit nach Hause genommen oder in die Mülltonnen geworfen werden."
+    },
+    {
+     "no": "Det anbefales ikke å bade alene etter mørkets frembrudd.",
+     "de": "Es wird nicht empfohlen, nach Einbruch der Dunkelheit allein zu baden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann müssen Hunde an die Leine?",
+     "options": [
+      "Vom 1. April bis 20. August",
+      "Immer",
+      "Nur im Winter"
+     ],
+     "answer": "Vom 1. April bis 20. August"
+    },
+    {
+     "q": "Was ist erlaubt?",
+     "options": [
+      "Einweggrills an bestimmten Plätzen",
+      "Lagerfeuer",
+      "Grillen überall"
+     ],
+     "answer": "Einweggrills an bestimmten Plätzen"
+    },
+    {
+     "q": "Was wird nicht empfohlen?",
+     "options": [
+      "Im Dunkeln allein zu baden",
+      "Mit Hund zu baden",
+      "Müll mitzunehmen"
+     ],
+     "answer": "Im Dunkeln allein zu baden"
+    }
+   ]
+  },
+  {
+   "id": "B1-M07-L03-E02",
+   "type": "choose_word",
+   "sentence": "Røyking ___.",
+   "sentenceTranslation": "Rauchen verboten.",
+   "options": [
+    "forbudt",
+    "forby",
+    "forbys"
+   ],
+   "answer": "forbudt",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hunder må ___ i bånd.",
+   "sentenceTranslation": "Hunde müssen an der Leine geführt werden.",
+   "options": [
+    "holdes",
+    "holde",
+    "holder"
+   ],
+   "answer": "holdes",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E04",
+   "type": "choose_word",
+   "sentence": "___ godt før bruk.",
+   "sentenceTranslation": "Vor Gebrauch gut schütteln.",
+   "options": [
+    "Ristes",
+    "Rister",
+    "Ristet"
+   ],
+   "answer": "Ristes",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det ___ å bestille bord.",
+   "sentenceTranslation": "Es wird empfohlen, einen Tisch zu reservieren.",
+   "options": [
+    "anbefales",
+    "anbefaler",
+    "anbefalt"
+   ],
+   "answer": "anbefales",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det er ikke ___ å bade her.",
+   "sentenceTranslation": "Baden ist hier nicht erlaubt.",
+   "options": [
+    "tillatt",
+    "tillate",
+    "tillates"
+   ],
+   "answer": "tillatt",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E07",
+   "type": "choose_word",
+   "sentence": "___ på den grønne knappen.",
+   "sentenceTranslation": "Drück auf den grünen Knopf.",
+   "options": [
+    "Trykk",
+    "Trykke",
+    "Trykkes"
+   ],
+   "answer": "Trykk",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E08",
+   "type": "fix_error",
+   "question": "Det anbefaler å bruke hjelm.",
+   "accepted": [
+    "Det anbefales å bruke hjelm."
+   ],
+   "errorKind": "form",
+   "explanation": "Unpersönlich: s-Passiv.",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E09",
+   "type": "fix_error",
+   "question": "Varer på salg kan ikke bytte.",
+   "accepted": [
+    "Varer på salg kan ikke byttes."
+   ],
+   "errorKind": "form",
+   "explanation": "s-Passiv nach Modalverb.",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E10",
+   "type": "choose_word",
+   "prompt": "Verpackung",
+   "question": "Was bedeutet «Oppbevares utilgjengelig for barn»?",
+   "questionLang": "de",
+   "options": [
+    "Für Kinder unzugänglich aufbewahren",
+    "Nicht für Kinder geeignet",
+    "Kinder dürfen es benutzen"
+   ],
+   "answer": "Für Kinder unzugänglich aufbewahren",
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E11",
+   "type": "make_question",
+   "prompt": "Regel",
+   "question": "Man må vise billetten.",
+   "questionNote": "Forme ins s-Passiv um.",
+   "accepted": [
+    "Billetten må vises.",
+    "Billetten må vises fram."
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E12",
+   "type": "translate_to_no",
+   "question": "Es ist verboten, die Tiere zu füttern.",
+   "accepted": [
+    "Det er forbudt å mate dyrene.",
+    "Det er ikke tillatt å mate dyrene."
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E13",
+   "type": "translate_to_no",
+   "question": "Lies zuerst die Gebrauchsanweisung.",
+   "accepted": [
+    "Les bruksanvisningen først.",
+    "Les først bruksanvisningen."
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E14",
+   "type": "translate_to_no",
+   "question": "Das Medikament soll mit dem Essen eingenommen werden.",
+   "accepted": [
+    "Medisinen skal tas med mat.",
+    "Medisinen skal tas sammen med mat."
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E15",
+   "type": "translate_to_de",
+   "question": "Hold knappen inne til lyset blinker.",
+   "accepted": [
+    "Halte den Knopf gedrückt, bis das Licht blinkt.",
+    "Halte die Taste gedrückt, bis das Licht blinkt."
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E16",
+   "type": "word_input",
+   "question": "Gebrauchsanweisung",
+   "accepted": [
+    "bruksanvisning"
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E17",
+   "type": "word_input",
+   "question": "verboten",
+   "accepted": [
+    "forbudt"
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E18",
+   "type": "word_input",
+   "question": "erlaubt",
+   "accepted": [
+    "tillatt"
+   ],
+   "rule": "B1-instruks"
+  },
+  {
+   "id": "B1-M07-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was gilt für Müll?",
+   "audio": "Søppel må tas med hjem eller kastes i søppeldunkene.",
+   "options": [
+    "Mitnehmen oder in die Tonnen werfen",
+    "Im Wald vergraben",
+    "Am Strand lassen"
+   ],
+   "answer": "Mitnehmen oder in die Tonnen werfen"
+  },
+  {
+   "id": "B1-M07-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was ist verboten?",
+   "audio": "Det er forbudt å tenne bål.",
+   "options": [
+    "Feuer machen",
+    "Grillen mit Einweggrill",
+    "Baden"
+   ],
+   "answer": "Feuer machen"
+  },
+  {
+   "id": "B1-M07-L03-E21",
+   "type": "dictation",
+   "audio": "Hunder må holdes i bånd i hele parken.",
+   "explanation": "Hunde müssen im ganzen Park an der Leine geführt werden."
+  },
+  {
+   "id": "B1-M07-L03-E22",
+   "type": "dictation",
+   "audio": "Det anbefales å bestille billett på forhånd.",
+   "explanation": "Es wird empfohlen, die Karte im Voraus zu kaufen."
+  },
+  {
+   "id": "B1-M07-L03-E23",
+   "type": "open_question",
+   "task": "Schreibe eine Gebrauchsanweisung (6–8 Schritte) für ein Gerät, das du gut kennst (Kaffeemaschine, Waschmaschine …). Benutze Imperativ und s-Passiv, mindestens eine Warnung.",
+   "useWords": [
+    "først",
+    "trykk på",
+    "må",
+    "det anbefales",
+    "ikke"
+   ],
+   "sample": "Slik bruker du kaffetrakteren: Først fylles tanken med kaldt vann. Legg et filter i holderen og ha i seks skjeer kaffe. Sett kanna på plass. Trykk på startknappen. Vent til lampen slukker – det tar omtrent fem minutter. Ikke ta ut kanna mens kaffen renner! Maskinen bør avkalkes en gang i måneden. Det anbefales å bruke eddik.",
+   "criteria": [
+    "Imperativ und s-Passiv gemischt.",
+    "Klare Reihenfolge."
+   ]
+  },
+  {
+   "id": "B1-M07-L03-E24",
+   "type": "speak_record",
+   "text": "Hunder må holdes i bånd, og det er forbudt å tenne bål.",
+   "translation": "Hunde müssen an der Leine geführt werden, und Feuer machen ist verboten."
+  }
+ ]
+}

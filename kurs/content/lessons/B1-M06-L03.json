@@ -1,0 +1,509 @@
+{
+ "id": "B1-M06-L03",
+ "level": "B1",
+ "module": 6,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Slik blir brunost laget: Prozesse beschreiben",
+ "objectives": [
+  "Herstellungsprozesse im Passiv beschreiben",
+  "Entscheiden, wann Aktiv und wann Passiv besser klingt",
+  "Reihenfolgewörter in Sachtexten einsetzen"
+ ],
+ "prerequisites": [
+  "B1-M06-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-passiv-prosess",
+   "title": "Passiv in Sachtexten",
+   "explanation": [
+    "In Beschreibungen von Prozessen ist das Passiv typisch, weil die Handlung wichtiger ist als der Handelnde: Melken blir kokt i mange timer.",
+    "Reihenfolge: først, deretter, så, etter det, når … er ferdig, til slutt.",
+    "Aktiv ist oft natürlicher, wenn eine Person wichtig ist: Bonden koker myse. – Mit «man» auch unpersönlich: Man koker mysen.",
+    "Gute Texte mischen Aktiv, Passiv und «man». Zu viele Passivsätze hintereinander wirken schwer."
+   ],
+   "examples": [
+    {
+     "no": "Først blir melken varmet opp.",
+     "de": "Zuerst wird die Milch erhitzt."
+    },
+    {
+     "no": "Deretter blir osten presset.",
+     "de": "Danach wird der Käse gepresst."
+    },
+    {
+     "no": "Til slutt blir den pakket og sendt til butikkene.",
+     "de": "Zum Schluss wird er verpackt und an die Geschäfte geschickt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Først melken blir varmet.",
+     "right": "Først blir melken varmet.",
+     "why": "V2: Verb an zweiter Stelle."
+    },
+    {
+     "wrong": "Etter det blir den pakke.",
+     "right": "Etter det blir den pakket.",
+     "why": "Partizip."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "brunost",
+   "gender": "m",
+   "translation": "Braunkäse",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Brunost er søt og brun.",
+   "exampleTranslation": "Braunkäse ist süß und braun."
+  },
+  {
+   "word": "myse",
+   "gender": "m",
+   "translation": "Molke",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Brunost lages av myse.",
+   "exampleTranslation": "Braunkäse wird aus Molke hergestellt."
+  },
+  {
+   "word": "fløte",
+   "gender": "m",
+   "translation": "Sahne",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Man tilsetter fløte.",
+   "exampleTranslation": "Man fügt Sahne hinzu."
+  },
+  {
+   "word": "koke",
+   "translation": "kochen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "koker",
+    "preteritum": "kokte",
+    "perfektum": "har kokt"
+   },
+   "example": "Mysen blir kokt i mange timer.",
+   "exampleTranslation": "Die Molke wird viele Stunden gekocht."
+  },
+  {
+   "word": "røre",
+   "translation": "rühren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rører",
+    "preteritum": "rørte",
+    "perfektum": "har rørt"
+   },
+   "example": "Massen må røres hele tiden.",
+   "exampleTranslation": "Die Masse muss ständig gerührt werden."
+  },
+  {
+   "word": "tilsette",
+   "translation": "hinzufügen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tilsetter",
+    "preteritum": "tilsatte",
+    "perfektum": "har tilsatt"
+   },
+   "example": "Det blir tilsatt fløte og melk.",
+   "exampleTranslation": "Es werden Sahne und Milch hinzugefügt."
+  },
+  {
+   "word": "helle",
+   "translation": "gießen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "heller",
+    "preteritum": "helte",
+    "perfektum": "har helt"
+   },
+   "example": "Massen blir helt i former.",
+   "exampleTranslation": "Die Masse wird in Formen gegossen."
+  },
+  {
+   "word": "avkjøle",
+   "translation": "abkühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avkjøler",
+    "preteritum": "avkjølte",
+    "perfektum": "har avkjølt"
+   },
+   "example": "Osten blir avkjølt over natta.",
+   "exampleTranslation": "Der Käse wird über Nacht abgekühlt."
+  },
+  {
+   "word": "pakke",
+   "translation": "verpacken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pakker",
+    "preteritum": "pakket",
+    "perfektum": "har pakket"
+   },
+   "example": "Til slutt blir osten pakket.",
+   "exampleTranslation": "Zum Schluss wird der Käse verpackt."
+  },
+  {
+   "word": "produsere",
+   "translation": "produzieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "produserer",
+    "preteritum": "produserte",
+    "perfektum": "har produsert"
+   },
+   "example": "Det blir produsert 12 000 tonn brunost i året.",
+   "exampleTranslation": "Es werden jährlich 12 000 Tonnen Braunkäse produziert."
+  },
+  {
+   "word": "form",
+   "gender": "m",
+   "translation": "Form",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "formen",
+    "indefPl": "former",
+    "defPl": "formene"
+   },
+   "example": "Hell røren i formen.",
+   "exampleTranslation": "Gieß den Teig in die Form."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Brunost blir laget av myse, melk og fløte.",
+   "de": "Braunkäse wird aus Molke, Milch und Sahne hergestellt."
+  },
+  {
+   "no": "Mysen blir kokt til vannet har fordampet.",
+   "de": "Die Molke wird gekocht, bis das Wasser verdampft ist."
+  },
+  {
+   "no": "Massen må røres hele tiden, ellers svir den seg.",
+   "de": "Die Masse muss ständig gerührt werden, sonst brennt sie an."
+  },
+  {
+   "no": "Etter det blir osten helt i former og avkjølt.",
+   "de": "Danach wird der Käse in Formen gegossen und abgekühlt."
+  },
+  {
+   "no": "Hvert år blir det produsert tusenvis av tonn.",
+   "de": "Jedes Jahr werden Tausende Tonnen produziert."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M06-L03-E01",
+   "type": "reading",
+   "title": "Slik lages brunost",
+   "text": [
+    {
+     "no": "Brunost er ikke egentlig en ost, men et melkeprodukt laget av myse.",
+     "de": "Braunkäse ist eigentlich kein Käse, sondern ein Milchprodukt aus Molke."
+    },
+    {
+     "no": "Mysen er det som blir igjen når man lager vanlig ost.",
+     "de": "Molke ist das, was übrig bleibt, wenn man normalen Käse herstellt."
+    },
+    {
+     "no": "Først blir mysen kokt i flere timer. Etter hvert blir den tykk og brun, fordi sukkeret karamelliserer.",
+     "de": "Zuerst wird die Molke mehrere Stunden gekocht. Nach und nach wird sie dick und braun, weil der Zucker karamellisiert."
+    },
+    {
+     "no": "Så blir det tilsatt fløte eller geitmelk, og massen blir rørt hele tiden.",
+     "de": "Dann werden Sahne oder Ziegenmilch hinzugefügt, und die Masse wird ständig gerührt."
+    },
+    {
+     "no": "Når massen er ferdig, blir den helt i former og avkjølt. Til slutt blir osten pakket og sendt ut.",
+     "de": "Wenn die Masse fertig ist, wird sie in Formen gegossen und abgekühlt. Zum Schluss wird der Käse verpackt und verschickt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Woraus wird Braunkäse hauptsächlich gemacht?",
+     "options": [
+      "Aus Molke",
+      "Aus Butter",
+      "Aus Joghurt"
+     ],
+     "answer": "Aus Molke"
+    },
+    {
+     "q": "Warum wird er braun?",
+     "options": [
+      "Der Zucker karamellisiert.",
+      "Man fügt Kakao hinzu.",
+      "Er wird geräuchert."
+     ],
+     "answer": "Der Zucker karamellisiert."
+    },
+    {
+     "q": "Was passiert direkt nach dem Gießen in Formen?",
+     "options": [
+      "Er wird abgekühlt.",
+      "Er wird gekocht.",
+      "Er wird gesalzen."
+     ],
+     "answer": "Er wird abgekühlt."
+    }
+   ]
+  },
+  {
+   "id": "B1-M06-L03-E02",
+   "type": "choose_word",
+   "sentence": "Først ___ melken varmet opp.",
+   "sentenceTranslation": "Zuerst wird die Milch erhitzt.",
+   "options": [
+    "blir",
+    "melken blir",
+    "ble blitt"
+   ],
+   "answer": "blir",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E03",
+   "type": "choose_word",
+   "sentence": "Brunost blir laget ___ myse.",
+   "sentenceTranslation": "Braunkäse wird aus Molke gemacht.",
+   "options": [
+    "av",
+    "fra",
+    "med"
+   ],
+   "answer": "av",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E04",
+   "type": "choose_word",
+   "sentence": "Massen må ___ hele tiden.",
+   "sentenceTranslation": "Die Masse muss ständig gerührt werden.",
+   "options": [
+    "røres",
+    "røre",
+    "rører"
+   ],
+   "answer": "røres",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det blir ___ fløte.",
+   "sentenceTranslation": "Es wird Sahne hinzugefügt.",
+   "options": [
+    "tilsatt",
+    "tilsette",
+    "tilsatte"
+   ],
+   "answer": "tilsatt",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E06",
+   "type": "choose_word",
+   "sentence": "Til ___ blir osten pakket.",
+   "sentenceTranslation": "Zum Schluss wird der Käse verpackt.",
+   "options": [
+    "slutt",
+    "sist",
+    "siste"
+   ],
+   "answer": "slutt",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E07",
+   "type": "fix_error",
+   "question": "Deretter osten blir presset.",
+   "accepted": [
+    "Deretter blir osten presset."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «Deretter».",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E08",
+   "type": "fix_error",
+   "question": "Brunost blir laget fra myse.",
+   "accepted": [
+    "Brunost blir laget av myse."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Material: av.",
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E09",
+   "type": "build_sentence",
+   "question": "Danach wird die Masse in Formen gegossen.",
+   "tokens": [
+    "Etter",
+    "det",
+    "blir",
+    "massen",
+    "helt",
+    "i",
+    "former",
+    "."
+   ],
+   "distractors": [
+    "massen blir",
+    "av"
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E10",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Man pakker osten og sender den til butikkene.",
+   "questionNote": "Forme ins bli-Passiv um.",
+   "accepted": [
+    "Osten blir pakket og sendt til butikkene."
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E11",
+   "type": "translate_to_no",
+   "question": "Zuerst wird die Molke gekocht.",
+   "accepted": [
+    "Først blir mysen kokt."
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E12",
+   "type": "translate_to_no",
+   "question": "Jedes Jahr werden Tausende Tonnen produziert.",
+   "accepted": [
+    "Hvert år blir det produsert tusenvis av tonn.",
+    "Hvert år blir tusenvis av tonn produsert."
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E13",
+   "type": "translate_to_no",
+   "question": "Der Käse wird über Nacht abgekühlt.",
+   "accepted": [
+    "Osten blir avkjølt over natta.",
+    "Osten blir avkjølt over natten."
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E14",
+   "type": "translate_to_de",
+   "question": "Massen må røres hele tiden, ellers svir den seg.",
+   "accepted": [
+    "Die Masse muss ständig gerührt werden, sonst brennt sie an."
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E15",
+   "type": "word_input",
+   "question": "Molke",
+   "accepted": [
+    "myse"
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E16",
+   "type": "word_input",
+   "question": "Sahne",
+   "accepted": [
+    "fløte"
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E17",
+   "type": "word_input",
+   "question": "hinzufügen",
+   "accepted": [
+    "tilsette"
+   ],
+   "rule": "B1-passiv-prosess"
+  },
+  {
+   "id": "B1-M06-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was ist Molke?",
+   "audio": "Mysen er det som blir igjen når man lager vanlig ost.",
+   "options": [
+    "Was bei der Käseherstellung übrig bleibt",
+    "Eine Art Sahne",
+    "Ziegenmilch"
+   ],
+   "answer": "Was bei der Käseherstellung übrig bleibt"
+  },
+  {
+   "id": "B1-M06-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was wird zur Molke hinzugefügt?",
+   "audio": "Så blir det tilsatt fløte eller geitmelk.",
+   "options": [
+    "Sahne oder Ziegenmilch",
+    "Zucker",
+    "Salz"
+   ],
+   "answer": "Sahne oder Ziegenmilch"
+  },
+  {
+   "id": "B1-M06-L03-E20",
+   "type": "dictation",
+   "audio": "Brunost blir laget av myse, melk og fløte.",
+   "explanation": "Braunkäse wird aus Molke, Milch und Sahne hergestellt."
+  },
+  {
+   "id": "B1-M06-L03-E21",
+   "type": "dictation",
+   "audio": "Til slutt blir osten pakket og sendt ut.",
+   "explanation": "Zum Schluss wird der Käse verpackt und verschickt."
+  },
+  {
+   "id": "B1-M06-L03-E22",
+   "type": "write_essay",
+   "task": "Beschreibe, wie ein typisches Produkt oder Gericht aus deinem Land hergestellt wird (z. B. Brot, Bier, Brezel, Schokolade). 80–100 Wörter, mit Reihenfolgewörtern; mische Passiv, Aktiv und «man».",
+   "useWords": [
+    "først blir",
+    "deretter",
+    "man",
+    "når … er ferdig",
+    "til slutt"
+   ],
+   "sample": "Brezel er et typisk bakverk fra Sør-Tyskland. Først blir mel, vann, gjær og salt blandet til en deig. Deigen må hvile i omtrent en time. Deretter blir den rullet ut til lange pølser, og man former dem til den typiske brezel-formen. Så blir brezlene dyppet kort i lut. Det gir den brune fargen. Etter det strør man grovt salt på toppen. Når ovnen er varm, blir de stekt i femten minutter. Til slutt blir de spist – helst varme, med smør!",
+   "criteria": [
+    "Klare Reihenfolge.",
+    "Mischung aus Passiv, Aktiv und «man».",
+    "V2 nach Reihenfolgewörtern."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M06-L03-E23",
+   "type": "speak_record",
+   "text": "Først blir mysen kokt, og så blir det tilsatt fløte.",
+   "translation": "Zuerst wird die Molke gekocht, und dann wird Sahne hinzugefügt."
+  }
+ ]
+}

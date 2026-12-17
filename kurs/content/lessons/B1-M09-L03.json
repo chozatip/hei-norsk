@@ -1,0 +1,530 @@
+{
+ "id": "B1-M09-L03",
+ "level": "B1",
+ "module": 9,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hun ba meg om å vente: Bitten und Aufforderungen",
+ "objectives": [
+  "Bitten und Aufforderungen indirekt wiedergeben",
+  "«be om å», «be … om å», «si at … skulle» verwenden",
+  "Vorschläge und Ratschläge indirekt wiedergeben"
+ ],
+ "prerequisites": [
+  "B1-M09-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-indirekte-oppfordring",
+   "title": "Indirekte Aufforderungen und Vorschläge",
+   "explanation": [
+    "Bitte: be (noen) om å + Infinitiv: «Vent litt!» → Hun ba meg (om) å vente. – be om + Substantiv: Han ba om hjelp.",
+    "Befehl/Anweisung: si at … skulle: «Ring meg!» → Hun sa at jeg skulle ringe henne. – auch: si til noen at …",
+    "Vorschlag: foreslå at …: «Skal vi gå på kino?» → Han foreslo at vi skulle gå på kino. / Han foreslo å gå på kino.",
+    "Rat: anbefale / råde noen til å: Legen rådet meg til å slutte å røyke.",
+    "Verbot: be noen om ikke å / be noen la være å: Hun ba oss om ikke å forstyrre. (auch: Hun ba oss la være å forstyrre.)"
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Indirekt"
+    ],
+    "rows": [
+     [
+      "«Vent!»",
+      "Hun ba meg (om) å vente."
+     ],
+     [
+      "«Ring meg!»",
+      "Hun sa at jeg skulle ringe henne."
+     ],
+     [
+      "«Skal vi spise ute?»",
+      "Han foreslo at vi skulle spise ute."
+     ],
+     [
+      "«Du bør trene mer.»",
+      "Legen rådet meg til å trene mer."
+     ],
+     [
+      "«Ikke rør!»",
+      "Han ba meg om ikke å røre."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Sjefen ba meg om å skrive en rapport.",
+     "de": "Der Chef bat mich, einen Bericht zu schreiben."
+    },
+    {
+     "no": "Hun foreslo at vi skulle ta toget.",
+     "de": "Sie schlug vor, dass wir den Zug nehmen."
+    },
+    {
+     "no": "Læreren sa at vi skulle lese kapittel fem.",
+     "de": "Die Lehrerin sagte, wir sollten Kapitel fünf lesen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun ba meg vente å.",
+     "right": "Hun ba meg (om) å vente.",
+     "why": "be (om) å + Infinitiv."
+    },
+    {
+     "wrong": "Han spurte meg å hjelpe.",
+     "right": "Han ba meg om å hjelpe.",
+     "why": "Bitten = be, nicht spørre."
+    },
+    {
+     "wrong": "Legen rådet meg å trene.",
+     "right": "Legen rådet meg til å trene.",
+     "why": "råde til å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "be",
+   "translation": "bitten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ber",
+    "preteritum": "ba",
+    "perfektum": "har bedt"
+   },
+   "example": "Hun ba meg om å vente.",
+   "exampleTranslation": "Sie bat mich zu warten."
+  },
+  {
+   "word": "foreslå",
+   "translation": "vorschlagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "foreslår",
+    "preteritum": "foreslo",
+    "perfektum": "har foreslått"
+   },
+   "example": "Han foreslo en pause.",
+   "exampleTranslation": "Er schlug eine Pause vor."
+  },
+  {
+   "word": "råde",
+   "translation": "raten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "råder",
+    "preteritum": "rådet",
+    "perfektum": "har rådet"
+   },
+   "example": "Hun rådet meg til å søke.",
+   "exampleTranslation": "Sie riet mir, mich zu bewerben."
+  },
+  {
+   "word": "oppfordre",
+   "translation": "auffordern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppfordrer",
+    "preteritum": "oppfordret",
+    "perfektum": "har oppfordret"
+   },
+   "example": "Politiet oppfordrer folk til å holde seg hjemme.",
+   "exampleTranslation": "Die Polizei fordert die Leute auf, zu Hause zu bleiben."
+  },
+  {
+   "word": "advare",
+   "translation": "warnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "advarer",
+    "preteritum": "advarte",
+    "perfektum": "har advart"
+   },
+   "example": "De advarte oss mot isen.",
+   "exampleTranslation": "Sie warnten uns vor dem Eis."
+  },
+  {
+   "word": "la være å",
+   "translation": "es lassen, nicht tun",
+   "partOfSpeech": "phrase",
+   "example": "La være å røre!",
+   "exampleTranslation": "Lass das Anfassen!"
+  },
+  {
+   "word": "forslag",
+   "gender": "n",
+   "translation": "Vorschlag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forslaget",
+    "indefPl": "forslag",
+    "defPl": "forslagene"
+   },
+   "example": "Har du et bedre forslag?",
+   "exampleTranslation": "Hast du einen besseren Vorschlag?"
+  },
+  {
+   "word": "oppfordring",
+   "gender": "m",
+   "translation": "Aufforderung, Appell",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "oppfordringen",
+    "indefPl": "oppfordringer",
+    "defPl": "oppfordringene"
+   },
+   "example": "Etter oppfordring fra politiet …",
+   "exampleTranslation": "Auf Aufforderung der Polizei …"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun ba oss om ikke å forstyrre.",
+   "de": "Sie bat uns, nicht zu stören."
+  },
+  {
+   "no": "Legen rådet meg til å ta det med ro.",
+   "de": "Der Arzt riet mir, es ruhig angehen zu lassen."
+  },
+  {
+   "no": "Politiet oppfordrer bilister til å kjøre forsiktig.",
+   "de": "Die Polizei fordert Autofahrer auf, vorsichtig zu fahren."
+  },
+  {
+   "no": "Han foreslo å utsette møtet.",
+   "de": "Er schlug vor, die Besprechung zu verschieben."
+  },
+  {
+   "no": "Meteorologene advarer mot sterk vind.",
+   "de": "Die Meteorologen warnen vor starkem Wind."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Beskjeder fra sjefen",
+   "situation": "Nina kommt aus einer Besprechung zurück.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ole",
+    "B": "Nina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva sa sjefen på møtet?",
+     "translation": "Was hat der Chef in der Besprechung gesagt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hun ba oss om å levere rapportene innen fredag.",
+     "translation": "Sie bat uns, die Berichte bis Freitag abzugeben."
+    },
+    {
+     "speaker": "A",
+     "text": "Fredag? Det rekker jeg ikke.",
+     "translation": "Freitag? Das schaffe ich nicht."
+    },
+    {
+     "speaker": "B",
+     "text": "Hun sa at vi skulle si fra hvis det ble et problem. Og hun foreslo at vi skulle jobbe sammen på din.",
+     "translation": "Sie sagte, wir sollten Bescheid sagen, wenn es ein Problem gibt. Und sie schlug vor, dass wir zusammen an deinem arbeiten."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er et godt forslag. Noe mer?",
+     "translation": "Das ist ein guter Vorschlag. Noch etwas?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, hun ba oss om ikke å parkere i gården lenger.",
+     "translation": "Ja, sie bat uns, nicht mehr im Hof zu parken."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M09-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hun ba meg om ___ vente.",
+   "sentenceTranslation": "Sie bat mich zu warten.",
+   "options": [
+    "å",
+    "–",
+    "at"
+   ],
+   "answer": "å",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E02",
+   "type": "choose_word",
+   "sentence": "Han ___ at vi skulle ta toget.",
+   "sentenceTranslation": "Er schlug vor, dass wir den Zug nehmen.",
+   "options": [
+    "foreslo",
+    "foreslår",
+    "ba"
+   ],
+   "answer": "foreslo",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E03",
+   "type": "choose_word",
+   "sentence": "Læreren sa at vi ___ lese kapittel fem.",
+   "sentenceTranslation": "Die Lehrerin sagte, wir sollten Kapitel fünf lesen.",
+   "options": [
+    "skulle",
+    "skal",
+    "måtte å"
+   ],
+   "answer": "skulle",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E04",
+   "type": "choose_word",
+   "sentence": "Legen rådet meg ___ å slutte å røyke.",
+   "sentenceTranslation": "Der Arzt riet mir, mit dem Rauchen aufzuhören.",
+   "options": [
+    "til",
+    "om",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hun ba oss om ___ å forstyrre.",
+   "sentenceTranslation": "Sie bat uns, nicht zu stören.",
+   "options": [
+    "ikke",
+    "ingen",
+    "ikke å ikke"
+   ],
+   "answer": "ikke",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E06",
+   "type": "choose_word",
+   "sentence": "De advarte oss ___ isen.",
+   "sentenceTranslation": "Sie warnten uns vor dem Eis.",
+   "options": [
+    "mot",
+    "for",
+    "om"
+   ],
+   "answer": "mot",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E07",
+   "type": "fix_error",
+   "question": "Han spurte meg å hjelpe ham.",
+   "accepted": [
+    "Han ba meg om å hjelpe ham."
+   ],
+   "errorKind": "word",
+   "explanation": "Bitten = be (om).",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E08",
+   "type": "fix_error",
+   "question": "Legen rådet meg å trene mer.",
+   "accepted": [
+    "Legen rådet meg til å trene mer."
+   ],
+   "errorKind": "missing",
+   "explanation": "råde til å.",
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E09",
+   "type": "make_question",
+   "prompt": "Indirekt",
+   "question": "Mamma sa: «Rydd rommet ditt!»",
+   "questionNote": "Gib die Aufforderung indirekt wieder.",
+   "accepted": [
+    "Mamma sa at jeg skulle rydde rommet mitt.",
+    "Mamma ba meg om å rydde rommet mitt.",
+    "Mamma ba meg rydde rommet mitt."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E10",
+   "type": "make_question",
+   "prompt": "Indirekt",
+   "question": "Kari sa: «Skal vi grille i kveld?»",
+   "questionNote": "Gib den Vorschlag indirekt wieder.",
+   "accepted": [
+    "Kari foreslo at vi skulle grille i kveld.",
+    "Kari foreslo å grille i kveld."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E11",
+   "type": "make_question",
+   "prompt": "Indirekt",
+   "question": "Vakten sa: «Ikke ta bilder!»",
+   "questionNote": "Gib das Verbot indirekt wieder.",
+   "accepted": [
+    "Vakten ba oss om ikke å ta bilder.",
+    "Vakten sa at vi ikke skulle ta bilder.",
+    "Vakten ba meg om ikke å ta bilder.",
+    "Vakten sa at jeg ikke skulle ta bilder."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E12",
+   "type": "translate_to_no",
+   "question": "Der Chef bat mich, einen Bericht zu schreiben.",
+   "accepted": [
+    "Sjefen ba meg om å skrive en rapport.",
+    "Sjefen ba meg skrive en rapport."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E13",
+   "type": "translate_to_no",
+   "question": "Er schlug vor, die Besprechung zu verschieben.",
+   "accepted": [
+    "Han foreslo å utsette møtet.",
+    "Han foreslo at vi skulle utsette møtet.",
+    "Han foreslo å flytte møtet."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E14",
+   "type": "translate_to_no",
+   "question": "Die Meteorologen warnen vor starkem Wind.",
+   "accepted": [
+    "Meteorologene advarer mot sterk vind."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E15",
+   "type": "translate_to_de",
+   "question": "Politiet oppfordrer bilister til å kjøre forsiktig.",
+   "accepted": [
+    "Die Polizei fordert Autofahrer auf, vorsichtig zu fahren."
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E16",
+   "type": "verb_conjugation",
+   "question": "be – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har bedt"
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E17",
+   "type": "word_input",
+   "question": "Vorschlag",
+   "accepted": [
+    "forslag"
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E18",
+   "type": "word_input",
+   "question": "warnen",
+   "accepted": [
+    "advare"
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E19",
+   "type": "word_input",
+   "question": "vorschlagen",
+   "accepted": [
+    "foreslå"
+   ],
+   "rule": "B1-indirekte-oppfordring"
+  },
+  {
+   "id": "B1-M09-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Bis wann sollen die Berichte fertig sein?",
+   "audio": "Hun ba oss om å levere rapportene innen fredag.",
+   "options": [
+    "Bis Freitag",
+    "Bis Montag",
+    "Bis morgen"
+   ],
+   "answer": "Bis Freitag"
+  },
+  {
+   "id": "B1-M09-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was sollen sie nicht mehr tun?",
+   "audio": "Hun ba oss om ikke å parkere i gården lenger.",
+   "options": [
+    "Im Hof parken",
+    "Zu spät kommen",
+    "Von zu Hause arbeiten"
+   ],
+   "answer": "Im Hof parken"
+  },
+  {
+   "id": "B1-M09-L03-E22",
+   "type": "dictation",
+   "audio": "Sjefen ba meg om å skrive en rapport.",
+   "explanation": "Der Chef bat mich, einen Bericht zu schreiben."
+  },
+  {
+   "id": "B1-M09-L03-E23",
+   "type": "dictation",
+   "audio": "Legen rådet meg til å ta det med ro.",
+   "explanation": "Der Arzt riet mir, es ruhig angehen zu lassen."
+  },
+  {
+   "id": "B1-M09-L03-E24",
+   "type": "write_message",
+   "task": "Du warst bei einer Elternversammlung, dein Partner nicht. Schreibe ihm/ihr eine Nachricht, was die Lehrerin gesagt, gefragt, vorgeschlagen und worum sie gebeten hat (indirekte Rede, 5–7 Sätze).",
+   "useWords": [
+    "hun sa at",
+    "hun ba oss om å",
+    "hun foreslo at",
+    "hun spurte om",
+    "hun rådet"
+   ],
+   "sample": "Hei! Møtet var nyttig. Læreren sa at Emil er flink i matte, men at han snakker for mye i timene. Hun ba oss om å lese med ham hver kveld. Hun foreslo at klassen skulle dra på tur til Bygdøy i mai, og hun spurte om noen foreldre kunne bli med. Jeg sa at jeg kunne. Til slutt rådet hun alle til å sende barna med varme klær. Klem",
+   "criteria": [
+    "Verschiedene Redeeinleitungen.",
+    "Zeitverschiebung, Infinitiv mit å."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B1-M09-L03-E25",
+   "type": "speak_record",
+   "text": "Sjefen ba oss om å levere rapportene innen fredag.",
+   "translation": "Der Chef bat uns, die Berichte bis Freitag abzugeben."
+  }
+ ]
+}

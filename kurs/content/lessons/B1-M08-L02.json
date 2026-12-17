@@ -1,0 +1,509 @@
+{
+ "id": "B1-M08-L02",
+ "level": "B1",
+ "module": 8,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Stedet der vi møttes: der, da, hvis",
+ "objectives": [
+  "Relativsätze für Ort (der/hvor) und Zeit (da/når) bilden",
+  "Besitz in Relativsätzen ausdrücken (hvis / som … sin)",
+  "Formelle und informelle Varianten unterscheiden"
+ ],
+ "prerequisites": [
+  "B1-M08-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-relativ-der-da",
+   "title": "Relativ: der/hvor (Ort), da (Zeit), hvis (Besitz)",
+   "explanation": [
+    "Ort: der oder hvor (wo): Byen der jeg vokste opp. = Byen (som) jeg vokste opp i. Alle drei Varianten sind korrekt.",
+    "Zeit: da (als/an dem) für Vergangenheit: Den dagen da vi møttes, regnet det. Auch: Den dagen (som) vi møttes. – når für Zukunft/allgemein: Neste gang når du kommer …",
+    "Besitz (dessen/deren): hvis – sehr formell: Forfatteren, hvis bok vant prisen, … Im Alltag umschreibt man: Forfatteren som skrev boka som vant prisen …, oder: Mannen som har bilen …",
+    "Zusammenfassung: «som» deckt fast alles ab und klingt immer natürlich."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "formell",
+     "alltäglich"
+    ],
+    "rows": [
+     [
+      "Ort",
+      "byen hvor/der jeg bor",
+      "byen jeg bor i"
+     ],
+     [
+      "Zeit",
+      "dagen da vi møttes",
+      "dagen vi møttes"
+     ],
+     [
+      "Besitz",
+      "mannen hvis bil står her",
+      "mannen som eier bilen her"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det er kafeen der vi møttes første gang.",
+     "de": "Das ist das Café, in dem wir uns zum ersten Mal trafen."
+    },
+    {
+     "no": "Jeg husker godt dagen da hun ble født.",
+     "de": "Ich erinnere mich gut an den Tag, an dem sie geboren wurde."
+    },
+    {
+     "no": "Forfatteren, hvis roman ble filmatisert, holder foredrag i kveld.",
+     "de": "Der Autor, dessen Roman verfilmt wurde, hält heute Abend einen Vortrag."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Byen hvor jeg bor i.",
+     "right": "Byen hvor jeg bor. / Byen jeg bor i.",
+     "why": "Nicht beides: hvor UND Präposition."
+    },
+    {
+     "wrong": "Dagen når vi giftet oss …",
+     "right": "Dagen da vi giftet oss …",
+     "why": "Vergangenheit: da."
+    },
+    {
+     "wrong": "Mannen som sin bil står her …",
+     "right": "Mannen som eier bilen her … / Mannen hvis bil står her …",
+     "why": "«som sin» geht nicht."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "der",
+   "translation": "wo (relativ); dort",
+   "partOfSpeech": "adverb",
+   "example": "Hytta der vi bodde, var liten.",
+   "exampleTranslation": "Die Hütte, in der wir wohnten, war klein."
+  },
+  {
+   "word": "hvis",
+   "translation": "dessen, deren (formell)",
+   "partOfSpeech": "pronoun",
+   "example": "Kunstneren, hvis bilder henger her, er fra Bergen.",
+   "exampleTranslation": "Der Künstler, dessen Bilder hier hängen, ist aus Bergen."
+  },
+  {
+   "word": "eie",
+   "translation": "besitzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "eier",
+    "preteritum": "eide",
+    "perfektum": "har eid"
+   },
+   "example": "Mannen som eier huset, bor i Spania.",
+   "exampleTranslation": "Der Mann, dem das Haus gehört, wohnt in Spanien."
+  },
+  {
+   "word": "filmatisere",
+   "translation": "verfilmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "filmatiserer",
+    "preteritum": "filmatiserte",
+    "perfektum": "har filmatisert"
+   },
+   "example": "Boka ble filmatisert i 2010.",
+   "exampleTranslation": "Das Buch wurde 2010 verfilmt."
+  },
+  {
+   "word": "forfatter",
+   "gender": "m",
+   "translation": "Autor(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forfatteren",
+    "indefPl": "forfattere",
+    "defPl": "forfatterne"
+   },
+   "example": "Forfatteren kommer fra Tromsø.",
+   "exampleTranslation": "Die Autorin kommt aus Tromsø."
+  },
+  {
+   "word": "foredrag",
+   "gender": "n",
+   "translation": "Vortrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "foredraget",
+    "indefPl": "foredrag",
+    "defPl": "foredragene"
+   },
+   "example": "Foredraget begynner klokka sju.",
+   "exampleTranslation": "Der Vortrag beginnt um sieben."
+  },
+  {
+   "word": "øyeblikk",
+   "gender": "n",
+   "translation": "Augenblick",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "øyeblikket",
+    "indefPl": "øyeblikk",
+    "defPl": "øyeblikkene"
+   },
+   "example": "Det var øyeblikket da alt forandret seg.",
+   "exampleTranslation": "Das war der Augenblick, in dem sich alles veränderte."
+  },
+  {
+   "word": "eier",
+   "gender": "m",
+   "translation": "Besitzer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eieren",
+    "indefPl": "eiere",
+    "defPl": "eierne"
+   },
+   "example": "Eieren av hunden må betale.",
+   "exampleTranslation": "Der Besitzer des Hundes muss zahlen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vil vise deg stedet der jeg fridde til henne.",
+   "de": "Ich will dir den Ort zeigen, an dem ich ihr einen Antrag gemacht habe."
+  },
+  {
+   "no": "Året da jeg kom til Norge, var det rekordmye snø.",
+   "de": "In dem Jahr, als ich nach Norwegen kam, gab es Rekordschnee."
+  },
+  {
+   "no": "Eieren av bilen som står i innkjørselen, må flytte den.",
+   "de": "Der Besitzer des Autos, das in der Einfahrt steht, muss es wegfahren."
+  },
+  {
+   "no": "Det var øyeblikket da alt forandret seg.",
+   "de": "Das war der Augenblick, in dem sich alles veränderte."
+  },
+  {
+   "no": "Landet hvor hun er født, ligger i Sør-Amerika.",
+   "de": "Das Land, in dem sie geboren ist, liegt in Südamerika."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Gamle minner",
+   "situation": "Ein Paar fährt durch die Stadt, in der sie sich kennengelernt haben.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kjersti",
+    "B": "Pål"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Se, der er kafeen der vi møttes første gang!",
+     "translation": "Schau, da ist das Café, in dem wir uns zum ersten Mal getroffen haben!"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg husker dagen da jeg sølte kaffe på jakka di.",
+     "translation": "Ich erinnere mich an den Tag, an dem ich Kaffee auf deine Jacke geschüttet habe."
+    },
+    {
+     "speaker": "A",
+     "text": "Og du betalte for rensingen. Det var øyeblikket da jeg skjønte at du var snill.",
+     "translation": "Und du hast die Reinigung bezahlt. Das war der Moment, in dem mir klar wurde, dass du nett bist."
+    },
+    {
+     "speaker": "B",
+     "text": "Og der borte er leiligheten hvor jeg bodde som student.",
+     "translation": "Und da drüben ist die Wohnung, in der ich als Student gewohnt habe."
+    },
+    {
+     "speaker": "A",
+     "text": "Den med den sure huseieren, hvis katt alltid satt i vinduet?",
+     "translation": "Die mit dem mürrischen Hausbesitzer, dessen Katze immer im Fenster saß?"
+    },
+    {
+     "speaker": "B",
+     "text": "Akkurat den! Tenk at det er tjue år siden.",
+     "translation": "Genau die! Stell dir vor, das ist zwanzig Jahre her."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M08-L02-E01",
+   "type": "choose_word",
+   "sentence": "Det er kafeen ___ vi møttes.",
+   "sentenceTranslation": "Das ist das Café, in dem wir uns trafen.",
+   "options": [
+    "der",
+    "da",
+    "hvis"
+   ],
+   "answer": "der",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg husker dagen ___ hun ble født.",
+   "sentenceTranslation": "Ich erinnere mich an den Tag, an dem sie geboren wurde.",
+   "options": [
+    "da",
+    "der",
+    "når"
+   ],
+   "answer": "da",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E03",
+   "type": "choose_word",
+   "sentence": "Forfatteren, ___ bok vant prisen, kommer fra Bodø.",
+   "sentenceTranslation": "Der Autor, dessen Buch den Preis gewann, kommt aus Bodø.",
+   "options": [
+    "hvis",
+    "som",
+    "sin"
+   ],
+   "answer": "hvis",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E04",
+   "type": "choose_word",
+   "sentence": "Byen ___ jeg bor, er fin.",
+   "sentenceTranslation": "Die Stadt, in der ich wohne, ist schön.",
+   "options": [
+    "hvor",
+    "hva",
+    "hvis"
+   ],
+   "answer": "hvor",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E05",
+   "type": "choose_word",
+   "sentence": "Mannen som ___ huset, bor i Spania.",
+   "sentenceTranslation": "Der Mann, dem das Haus gehört, wohnt in Spanien.",
+   "options": [
+    "eier",
+    "eie",
+    "eid"
+   ],
+   "answer": "eier",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E06",
+   "type": "choose_word",
+   "sentence": "Det var øyeblikket ___ alt forandret seg.",
+   "sentenceTranslation": "Das war der Augenblick, in dem sich alles veränderte.",
+   "options": [
+    "da",
+    "der",
+    "hvor"
+   ],
+   "answer": "da",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E07",
+   "type": "fix_error",
+   "question": "Huset hvor jeg bor i er gammelt.",
+   "accepted": [
+    "Huset hvor jeg bor, er gammelt."
+   ],
+   "errorKind": "extra",
+   "explanation": "Bei «hvor» keine zusätzliche Präposition.",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E08",
+   "type": "fix_error",
+   "question": "Jeg husker året når vi flyttet.",
+   "accepted": [
+    "Jeg husker året da vi flyttet."
+   ],
+   "errorKind": "word",
+   "explanation": "Vergangenheit: da.",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E09",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welcher Satz klingt am natürlichsten im Alltag?",
+   "questionLang": "de",
+   "options": [
+    "Huset jeg bor i, er gammelt.",
+    "Huset, hvis eier jeg er, er gammelt.",
+    "Huset i hvilket jeg bor, er gammelt."
+   ],
+   "answer": "Huset jeg bor i, er gammelt.",
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E10",
+   "type": "make_question",
+   "prompt": "Ort",
+   "question": "Byen jeg bor i, er liten. (hvor)",
+   "questionNote": "Formuliere mit «hvor».",
+   "accepted": [
+    "Byen hvor jeg bor, er liten."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E11",
+   "type": "make_question",
+   "prompt": "Zeit",
+   "question": "Vi møttes på en fest. Det var i 2015.",
+   "questionNote": "Formuliere mit «Året da …».",
+   "accepted": [
+    "Året da vi møttes, var 2015.",
+    "Året vi møttes, var 2015."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E12",
+   "type": "translate_to_no",
+   "question": "Das ist der Ort, an dem wir uns kennengelernt haben.",
+   "accepted": [
+    "Det er stedet der vi møttes.",
+    "Det er stedet hvor vi møttes.",
+    "Det er stedet vi møttes.",
+    "Det er stedet der vi traff hverandre."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich erinnere mich an den Tag, an dem du geboren wurdest.",
+   "accepted": [
+    "Jeg husker dagen da du ble født.",
+    "Jeg husker dagen du ble født."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E14",
+   "type": "translate_to_no",
+   "question": "Der Besitzer des Hundes muss zahlen.",
+   "accepted": [
+    "Eieren av hunden må betale."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E15",
+   "type": "translate_to_de",
+   "question": "Året da jeg kom til Norge, var det rekordmye snø.",
+   "accepted": [
+    "In dem Jahr, als ich nach Norwegen kam, gab es Rekordschnee.",
+    "In dem Jahr, in dem ich nach Norwegen kam, gab es Rekordschnee."
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E16",
+   "type": "word_input",
+   "question": "Autor",
+   "accepted": [
+    "forfatter"
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E17",
+   "type": "word_input",
+   "question": "Vortrag",
+   "accepted": [
+    "foredrag"
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E18",
+   "type": "word_input",
+   "question": "besitzen",
+   "accepted": [
+    "eie"
+   ],
+   "rule": "B1-relativ-der-da"
+  },
+  {
+   "id": "B1-M08-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was passierte im Café?",
+   "audio": "Jeg husker dagen da jeg sølte kaffe på jakka di.",
+   "options": [
+    "Er schüttete Kaffee auf ihre Jacke.",
+    "Sie verlor ihre Jacke.",
+    "Er bezahlte nicht."
+   ],
+   "answer": "Er schüttete Kaffee auf ihre Jacke."
+  },
+  {
+   "id": "B1-M08-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie lange ist das her?",
+   "audio": "Tenk at det er tjue år siden.",
+   "options": [
+    "Zwanzig Jahre",
+    "Zwölf Jahre",
+    "Zwei Jahre"
+   ],
+   "answer": "Zwanzig Jahre"
+  },
+  {
+   "id": "B1-M08-L02-E21",
+   "type": "dictation",
+   "audio": "Det er kafeen der vi møttes første gang.",
+   "explanation": "Das ist das Café, in dem wir uns zum ersten Mal trafen."
+  },
+  {
+   "id": "B1-M08-L02-E22",
+   "type": "dictation",
+   "audio": "Jeg husker godt dagen da hun ble født.",
+   "explanation": "Ich erinnere mich gut an den Tag, an dem sie geboren wurde."
+  },
+  {
+   "id": "B1-M08-L02-E23",
+   "type": "open_question",
+   "task": "Beschreibe einen Ort, der dir wichtig ist, und einen besonderen Tag dort (5–7 Sätze). Benutze «der/hvor», «da» und mindestens einen Relativsatz mit «som».",
+   "useWords": [
+    "stedet der",
+    "dagen da",
+    "som",
+    "øyeblikket da"
+   ],
+   "sample": "Det finnes en liten strand på Sørlandet der vi har feriert hver sommer i ti år. Det er stedet hvor barna lærte å svømme. Jeg husker spesielt dagen da sønnen min svømte alene for første gang. Det var et øyeblikk da jeg var veldig stolt. Hytta som vi leier, ligger rett ved vannet.",
+   "criteria": [
+    "der/hvor, da, som korrekt.",
+    "Keine doppelte Präposition."
+   ]
+  },
+  {
+   "id": "B1-M08-L02-E24",
+   "type": "speak_record",
+   "text": "Det er kafeen der vi møttes, og jeg husker dagen da det skjedde.",
+   "translation": "Das ist das Café, in dem wir uns trafen, und ich erinnere mich an den Tag, an dem es passierte."
+  }
+ ]
+}

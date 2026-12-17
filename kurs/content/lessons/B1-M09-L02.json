@@ -1,0 +1,552 @@
+{
+ "id": "B1-M09-L02",
+ "level": "B1",
+ "module": 9,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Han spurte om jeg var gift: indirekte Fragen",
+ "objectives": [
+  "Ja/Nein-Fragen indirekt mit «om» wiedergeben",
+  "W-Fragen indirekt wiedergeben (hvor, når, hvorfor …)",
+  "«hvem som / hva som» bei Subjektfragen verwenden"
+ ],
+ "prerequisites": [
+  "B1-M09-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-indirekte-sporsmal",
+   "title": "Indirekte Fragen",
+   "explanation": [
+    "Ja/Nein-Frage → om: «Er du gift?» → Han spurte om jeg var gift.",
+    "W-Frage → Fragewort bleibt: «Hvor bor du?» → Hun spurte hvor jeg bodde.",
+    "Wortstellung wie im Nebensatz: Subjekt vor Verb, «ikke» vor dem Verb: Hun lurte på hvorfor jeg ikke kom.",
+    "Ist das Fragewort selbst Subjekt, kommt «som» dazu: «Hvem ringte?» → Han spurte hvem som hadde ringt. «Hva skjedde?» → Hun spurte hva som hadde skjedd.",
+    "Einleitungen: spørre (om), lure på (om), ville vite (om), lure på hvorfor …, Jeg vet ikke om …"
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Indirekt"
+    ],
+    "rows": [
+     [
+      "«Kommer du?»",
+      "om du kom"
+     ],
+     [
+      "«Hvor bor du?»",
+      "hvor du bodde"
+     ],
+     [
+      "«Hvorfor kom du ikke?»",
+      "hvorfor du ikke kom"
+     ],
+     [
+      "«Hvem ringte?»",
+      "hvem som hadde ringt"
+     ],
+     [
+      "«Hva skjedde?»",
+      "hva som hadde skjedd"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun spurte om jeg ville ha kaffe.",
+     "de": "Sie fragte, ob ich Kaffee wolle."
+    },
+    {
+     "no": "Jeg lurer på hvorfor han ikke svarer.",
+     "de": "Ich frage mich, warum er nicht antwortet."
+    },
+    {
+     "no": "Politiet ville vite hvem som hadde sett ulykken.",
+     "de": "Die Polizei wollte wissen, wer den Unfall gesehen hatte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han spurte hvor bodde jeg.",
+     "right": "Han spurte hvor jeg bodde.",
+     "why": "Keine Inversion in indirekten Fragen."
+    },
+    {
+     "wrong": "Hun spurte hvem hadde ringt.",
+     "right": "Hun spurte hvem som hadde ringt.",
+     "why": "Subjektfrage: hvem som."
+    },
+    {
+     "wrong": "Han spurte hvis jeg var gift.",
+     "right": "Han spurte om jeg var gift.",
+     "why": "ob = om (nicht hvis)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "spørre",
+   "translation": "fragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spør",
+    "preteritum": "spurte",
+    "perfektum": "har spurt"
+   },
+   "example": "Hun spurte om jeg var sulten.",
+   "exampleTranslation": "Sie fragte, ob ich hungrig sei."
+  },
+  {
+   "word": "lure på",
+   "translation": "sich fragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer på",
+    "preteritum": "lurte på",
+    "perfektum": "har lurt på"
+   },
+   "example": "Jeg lurer på om det blir regn.",
+   "exampleTranslation": "Ich frage mich, ob es regnen wird."
+  },
+  {
+   "word": "ville vite",
+   "translation": "wissen wollen",
+   "partOfSpeech": "phrase",
+   "example": "Hun ville vite hva det kostet.",
+   "exampleTranslation": "Sie wollte wissen, was es kostet."
+  },
+  {
+   "word": "intervju",
+   "gender": "n",
+   "translation": "Interview, Vorstellungsgespräch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "intervjuet",
+    "indefPl": "intervjuer",
+    "defPl": "intervjuene"
+   },
+   "example": "Hvordan gikk intervjuet?",
+   "exampleTranslation": "Wie lief das Vorstellungsgespräch?"
+  },
+  {
+   "word": "arbeidsgiver",
+   "gender": "m",
+   "translation": "Arbeitgeber(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidsgiveren",
+    "indefPl": "arbeidsgivere",
+    "defPl": "arbeidsgiverne"
+   },
+   "example": "Arbeidsgiveren spurte om erfaring.",
+   "exampleTranslation": "Der Arbeitgeber fragte nach Erfahrung."
+  },
+  {
+   "word": "erfaring",
+   "gender": "m",
+   "translation": "Erfahrung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "erfaringen",
+    "indefPl": "erfaringer",
+    "defPl": "erfaringene"
+   },
+   "example": "Har du erfaring med salg?",
+   "exampleTranslation": "Hast du Erfahrung im Verkauf?"
+  },
+  {
+   "word": "styrke",
+   "gender": "m",
+   "translation": "Stärke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "styrken",
+    "indefPl": "styrker",
+    "defPl": "styrkene"
+   },
+   "example": "Hva er dine styrker?",
+   "exampleTranslation": "Was sind deine Stärken?"
+  },
+  {
+   "word": "svakhet",
+   "gender": "m",
+   "translation": "Schwäche",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "svakheten",
+    "indefPl": "svakheter",
+    "defPl": "svakhetene"
+   },
+   "example": "De spurte om svakhetene mine.",
+   "exampleTranslation": "Sie fragten nach meinen Schwächen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "De spurte hvor lenge jeg hadde bodd i Norge.",
+   "de": "Sie fragten, wie lange ich schon in Norwegen wohne."
+  },
+  {
+   "no": "Jeg vet ikke om jeg har tid i morgen.",
+   "de": "Ich weiß nicht, ob ich morgen Zeit habe."
+  },
+  {
+   "no": "Hun lurte på hva som var galt.",
+   "de": "Sie fragte sich, was los sei."
+  },
+  {
+   "no": "Kan du si meg hvor toalettet er?",
+   "de": "Kannst du mir sagen, wo die Toilette ist?"
+  },
+  {
+   "no": "Han spurte hvorfor jeg ikke hadde søkt tidligere.",
+   "de": "Er fragte, warum ich mich nicht früher beworben hätte."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M09-L02-E01",
+   "type": "reading",
+   "title": "Jobbintervjuet",
+   "text": [
+    {
+     "no": "I går hadde Amira jobbintervju i en bank. Hun forteller:",
+     "de": "Gestern hatte Amira ein Vorstellungsgespräch in einer Bank. Sie erzählt:"
+    },
+    {
+     "no": "«Først spurte de hvor lenge jeg hadde bodd i Norge, og om jeg hadde norsk utdanning.»",
+     "de": "«Zuerst fragten sie, wie lange ich schon in Norwegen wohne und ob ich eine norwegische Ausbildung habe.»"
+    },
+    {
+     "no": "«Så ville de vite hvorfor jeg hadde sluttet i forrige jobb.»",
+     "de": "«Dann wollten sie wissen, warum ich meine letzte Stelle gekündigt hatte.»"
+    },
+    {
+     "no": "«Det vanskeligste spørsmålet var hva som var min største svakhet.»",
+     "de": "«Die schwierigste Frage war, was meine größte Schwäche sei.»"
+    },
+    {
+     "no": "«Til slutt spurte jeg om jeg kunne jobbe hjemmefra noen dager i uka. De sa at det var mulig.»",
+     "de": "«Zum Schluss fragte ich, ob ich ein paar Tage pro Woche von zu Hause arbeiten könne. Sie sagten, das sei möglich.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was fragten sie zuerst?",
+     "options": [
+      "Wie lange sie in Norwegen wohnt",
+      "Was sie verdienen will",
+      "Wann sie anfangen kann"
+     ],
+     "answer": "Wie lange sie in Norwegen wohnt"
+    },
+    {
+     "q": "Was war die schwierigste Frage?",
+     "options": [
+      "Nach ihrer größten Schwäche",
+      "Nach ihrer Ausbildung",
+      "Nach dem Gehalt"
+     ],
+     "answer": "Nach ihrer größten Schwäche"
+    },
+    {
+     "q": "Was fragte Amira selbst?",
+     "options": [
+      "Ob sie teilweise von zu Hause arbeiten kann",
+      "Wie viel sie verdient",
+      "Wann sie Urlaub hat"
+     ],
+     "answer": "Ob sie teilweise von zu Hause arbeiten kann"
+    }
+   ]
+  },
+  {
+   "id": "B1-M09-L02-E02",
+   "type": "choose_word",
+   "sentence": "Han spurte ___ jeg var gift.",
+   "sentenceTranslation": "Er fragte, ob ich verheiratet sei.",
+   "options": [
+    "om",
+    "hvis",
+    "at"
+   ],
+   "answer": "om",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun spurte hvor jeg ___.",
+   "sentenceTranslation": "Sie fragte, wo ich wohne.",
+   "options": [
+    "bodde",
+    "bodde jeg",
+    "bor jeg"
+   ],
+   "answer": "bodde",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E04",
+   "type": "choose_word",
+   "sentence": "Politiet ville vite hvem ___ hadde sett ulykken.",
+   "sentenceTranslation": "Die Polizei wollte wissen, wer den Unfall gesehen hatte.",
+   "options": [
+    "som",
+    "at",
+    "om"
+   ],
+   "answer": "som",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg lurer på hvorfor han ___ svarer.",
+   "sentenceTranslation": "Ich frage mich, warum er nicht antwortet.",
+   "options": [
+    "ikke",
+    "svarer ikke",
+    "ikke ikke"
+   ],
+   "answer": "ikke",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun lurte på hva ___ var galt.",
+   "sentenceTranslation": "Sie fragte sich, was los sei.",
+   "options": [
+    "som",
+    "det",
+    "at"
+   ],
+   "answer": "som",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E07",
+   "type": "choose_word",
+   "sentence": "Kan du si meg hvor toalettet ___?",
+   "sentenceTranslation": "Kannst du mir sagen, wo die Toilette ist?",
+   "options": [
+    "er",
+    "er det",
+    "var"
+   ],
+   "answer": "er",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E08",
+   "type": "fix_error",
+   "question": "Han spurte hvor bodde jeg.",
+   "accepted": [
+    "Han spurte hvor jeg bodde."
+   ],
+   "errorKind": "order",
+   "explanation": "Keine Inversion.",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E09",
+   "type": "fix_error",
+   "question": "Hun spurte hvem hadde spist kaken.",
+   "accepted": [
+    "Hun spurte hvem som hadde spist kaken."
+   ],
+   "errorKind": "missing",
+   "explanation": "Subjektfrage: hvem som.",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg vet ikke hvis han kommer.",
+   "accepted": [
+    "Jeg vet ikke om han kommer."
+   ],
+   "errorKind": "word",
+   "explanation": "«ob» = om.",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E11",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "Hun spurte: «Har du barn?»",
+   "questionNote": "Gib die Frage indirekt wieder.",
+   "accepted": [
+    "Hun spurte om jeg hadde barn."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E12",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "Han spurte: «Når begynner kurset?»",
+   "questionNote": "Gib die Frage indirekt wieder.",
+   "accepted": [
+    "Han spurte når kurset begynte."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E13",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "De spurte: «Hvem har skrevet brevet?»",
+   "questionNote": "Gib die Frage indirekt wieder.",
+   "accepted": [
+    "De spurte hvem som hadde skrevet brevet."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E14",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "Jeg spurte: «Hvorfor kom du ikke?»",
+   "questionNote": "Gib die Frage indirekt wieder.",
+   "accepted": [
+    "Jeg spurte hvorfor han ikke kom.",
+    "Jeg spurte hvorfor hun ikke kom.",
+    "Jeg spurte hvorfor du ikke kom.",
+    "Jeg spurte hvorfor han ikke hadde kommet.",
+    "Jeg spurte hvorfor hun ikke hadde kommet."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich weiß nicht, ob ich morgen Zeit habe.",
+   "accepted": [
+    "Jeg vet ikke om jeg har tid i morgen."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E16",
+   "type": "translate_to_no",
+   "question": "Sie wollte wissen, was es kostet.",
+   "accepted": [
+    "Hun ville vite hva det kostet.",
+    "Hun ville vite hva det koster."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E17",
+   "type": "translate_to_no",
+   "question": "Kannst du mir sagen, wann der Zug fährt?",
+   "accepted": [
+    "Kan du si meg når toget går?"
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E18",
+   "type": "translate_to_de",
+   "question": "Han spurte hvorfor jeg ikke hadde søkt tidligere.",
+   "accepted": [
+    "Er fragte, warum ich mich nicht früher beworben hätte.",
+    "Er fragte, warum ich mich nicht früher beworben hatte."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E19",
+   "type": "word_input",
+   "question": "Erfahrung",
+   "accepted": [
+    "erfaring"
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E20",
+   "type": "word_input",
+   "question": "Schwäche",
+   "accepted": [
+    "svakhet"
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E21",
+   "type": "word_input",
+   "question": "Stärke",
+   "accepted": [
+    "styrke"
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M09-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was wollten sie über die letzte Stelle wissen?",
+   "audio": "Så ville de vite hvorfor jeg hadde sluttet i forrige jobb.",
+   "options": [
+    "Warum sie gekündigt hatte",
+    "Was sie verdient hatte",
+    "Wo die Firma war"
+   ],
+   "answer": "Warum sie gekündigt hatte"
+  },
+  {
+   "id": "B1-M09-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Was antworteten sie auf Amiras Frage?",
+   "audio": "De sa at det var mulig.",
+   "options": [
+    "Dass es möglich sei",
+    "Dass es nicht gehe",
+    "Dass sie es später entscheiden"
+   ],
+   "answer": "Dass es möglich sei"
+  },
+  {
+   "id": "B1-M09-L02-E24",
+   "type": "dictation",
+   "audio": "Hun spurte om jeg ville ha kaffe.",
+   "explanation": "Sie fragte, ob ich Kaffee wolle."
+  },
+  {
+   "id": "B1-M09-L02-E25",
+   "type": "dictation",
+   "audio": "Politiet ville vite hvem som hadde sett ulykken.",
+   "explanation": "Die Polizei wollte wissen, wer den Unfall gesehen hatte."
+  },
+  {
+   "id": "B1-M09-L02-E26",
+   "type": "open_question",
+   "task": "Du hattest ein Gespräch (Vorstellungsgespräch, Arzt, Behörde). Erzähle, welche fünf Fragen man dir gestellt hat – alle indirekt (om / hvor / hvorfor / hva som …).",
+   "useWords": [
+    "de spurte om",
+    "hun ville vite",
+    "han lurte på",
+    "hva som",
+    "hvorfor jeg ikke"
+   ],
+   "sample": "Hos legen i går spurte legen først hva som var problemet. Hun ville vite hvor lenge jeg hadde hatt vondt i ryggen. Så spurte hun om jeg trente regelmessig. Hun lurte også på hvorfor jeg ikke hadde kommet tidligere. Til slutt spurte hun om jeg tok noen medisiner.",
+   "criteria": [
+    "Keine Inversion.",
+    "om / som korrekt.",
+    "Zeitverschiebung."
+   ]
+  },
+  {
+   "id": "B1-M09-L02-E27",
+   "type": "speak_record",
+   "text": "De spurte hvor lenge jeg hadde bodd i Norge, og om jeg snakket norsk.",
+   "translation": "Sie fragten, wie lange ich schon in Norwegen wohne und ob ich Norwegisch spreche."
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "id": "B1-M07-L01",
+ "level": "B1",
+ "module": 7,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Huset selges: s-passiv",
+ "objectives": [
+  "Das s-Passiv bilden (Infinitiv und Präsens)",
+  "Wissen, wann s-Passiv und wann bli-Passiv benutzt wird",
+  "Das s-Passiv mit Modalverben verwenden"
+ ],
+ "prerequisites": [
+  "B1-M06-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-s-passiv",
+   "title": "s-Passiv: Form und Gebrauch",
+   "explanation": [
+    "Infinitiv + s: å selge → selges, å lage → lages, å bygge → bygges.",
+    "Präsens: Endung -r fällt weg, -s kommt dazu: selger → selges, vasker → vaskes. Verben auf Vokal: bo → bos (selten), sy → sys.",
+    "Mit Modalverben sehr häufig: Dette må gjøres. Billetter kan kjøpes på nett. Søknaden skal sendes innen fredag.",
+    "Präteritum (lagdes, byggedes) ist sehr formell und selten – im Präteritum nimmt man fast immer bli: Huset ble bygd.",
+    "Bedeutung: s-Passiv klingt oft allgemein, regelhaft, wiederholt: Melk selges i alle butikker. bli-Passiv betont eher den einzelnen Vorgang: Huset blir solgt i morgen."
+   ],
+   "formula": "Infinitiv + s  |  Modalverb + Infinitiv-s",
+   "table": {
+    "head": [
+     "Aktiv",
+     "s-Passiv"
+    ],
+    "rows": [
+     [
+      "Man selger huset.",
+      "Huset selges."
+     ],
+     [
+      "Vi vasker bilen.",
+      "Bilen vaskes."
+     ],
+     [
+      "Du må fylle ut skjemaet.",
+      "Skjemaet må fylles ut."
+     ],
+     [
+      "Man kan kjøpe billetter på nett.",
+      "Billetter kan kjøpes på nett."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Huset selges for 4,5 millioner.",
+     "de": "Das Haus wird für 4,5 Millionen verkauft."
+    },
+    {
+     "no": "Billetter kan kjøpes i appen.",
+     "de": "Tickets können in der App gekauft werden."
+    },
+    {
+     "no": "Skjemaet må fylles ut og sendes inn.",
+     "de": "Das Formular muss ausgefüllt und eingereicht werden."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Huset selgers.",
+     "right": "Huset selges.",
+     "why": "-r fällt weg vor -s."
+    },
+    {
+     "wrong": "Skjemaet må fylle ut s.",
+     "right": "Skjemaet må fylles ut.",
+     "why": "Partikel nach dem s-Verb."
+    },
+    {
+     "wrong": "Huset byggedes i 1900. (Alltag)",
+     "right": "Huset ble bygd i 1900.",
+     "why": "Präteritum: lieber bli-Passiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "selge",
+   "translation": "verkaufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "selger",
+    "preteritum": "solgte",
+    "perfektum": "har solgt"
+   },
+   "example": "Huset selges nå.",
+   "exampleTranslation": "Das Haus wird jetzt verkauft."
+  },
+  {
+   "word": "fylle ut",
+   "translation": "ausfüllen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fyller ut",
+    "preteritum": "fylte ut",
+    "perfektum": "har fylt ut"
+   },
+   "example": "Skjemaet må fylles ut.",
+   "exampleTranslation": "Das Formular muss ausgefüllt werden."
+  },
+  {
+   "word": "sende inn",
+   "translation": "einreichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sender inn",
+    "preteritum": "sendte inn",
+    "perfektum": "har sendt inn"
+   },
+   "example": "Søknaden må sendes inn innen 1. mars.",
+   "exampleTranslation": "Der Antrag muss bis 1. März eingereicht werden."
+  },
+  {
+   "word": "bestille",
+   "translation": "bestellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestiller",
+    "preteritum": "bestilte",
+    "perfektum": "har bestilt"
+   },
+   "example": "Bord kan bestilles på telefon.",
+   "exampleTranslation": "Tische können telefonisch reserviert werden."
+  },
+  {
+   "word": "oppbevare",
+   "translation": "aufbewahren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppbevarer",
+    "preteritum": "oppbevarte",
+    "perfektum": "har oppbevart"
+   },
+   "example": "Oppbevares kjølig.",
+   "exampleTranslation": "Kühl aufbewahren."
+  },
+  {
+   "word": "bruke",
+   "translation": "benutzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bruker",
+    "preteritum": "brukte",
+    "perfektum": "har brukt"
+   },
+   "example": "Ordet brukes mye i Nord-Norge.",
+   "exampleTranslation": "Das Wort wird in Nordnorwegen viel benutzt."
+  },
+  {
+   "word": "uttale",
+   "translation": "aussprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "uttaler",
+    "preteritum": "uttalte",
+    "perfektum": "har uttalt"
+   },
+   "example": "Hvordan uttales dette ordet?",
+   "exampleTranslation": "Wie wird dieses Wort ausgesprochen?"
+  },
+  {
+   "word": "skrive",
+   "translation": "schreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skriver",
+    "preteritum": "skrev",
+    "perfektum": "har skrevet"
+   },
+   "example": "Hvordan skrives navnet ditt?",
+   "exampleTranslation": "Wie schreibt man deinen Namen?"
+  },
+  {
+   "word": "bolig",
+   "gender": "m",
+   "translation": "Wohnung, Wohnobjekt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "boligen",
+    "indefPl": "boliger",
+    "defPl": "boligene"
+   },
+   "example": "Boligen selges med full møblering.",
+   "exampleTranslation": "Die Wohnung wird voll möbliert verkauft."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvordan uttales «kjøkken»?",
+   "de": "Wie wird «kjøkken» ausgesprochen?"
+  },
+  {
+   "no": "Ordet brukes mest i muntlig språk.",
+   "de": "Das Wort wird vor allem in der gesprochenen Sprache benutzt."
+  },
+  {
+   "no": "Oppbevares kjølig og tørt.",
+   "de": "Kühl und trocken aufbewahren."
+  },
+  {
+   "no": "Bord kan bestilles på telefon eller nett.",
+   "de": "Tische können telefonisch oder online reserviert werden."
+  },
+  {
+   "no": "Alle søknader må sendes inn elektronisk.",
+   "de": "Alle Anträge müssen elektronisch eingereicht werden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M07-L01-E01",
+   "type": "reading",
+   "title": "Boligannonse",
+   "text": [
+    {
+     "no": "Selges: Sjarmerende enebolig fra 1925 på Nordstrand.",
+     "de": "Zu verkaufen: Charmantes Einfamilienhaus von 1925 in Nordstrand."
+    },
+    {
+     "no": "Huset ble totalrenovert i 2019 og selges med nytt kjøkken og bad.",
+     "de": "Das Haus wurde 2019 komplett renoviert und wird mit neuer Küche und neuem Bad verkauft."
+    },
+    {
+     "no": "Visning søndag kl. 13–14. Visning kan også avtales på telefon.",
+     "de": "Besichtigung Sonntag 13–14 Uhr. Besichtigungen können auch telefonisch vereinbart werden."
+    },
+    {
+     "no": "Bud må gis skriftlig via megler og kan ikke trekkes tilbake.",
+     "de": "Gebote müssen schriftlich über den Makler abgegeben werden und können nicht zurückgezogen werden."
+    },
+    {
+     "no": "Prisantydning: 8 900 000 kr.",
+     "de": "Preisvorstellung: 8 900 000 Kronen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann wurde das Haus renoviert?",
+     "options": [
+      "2019",
+      "1925",
+      "2009"
+     ],
+     "answer": "2019"
+    },
+    {
+     "q": "Wie muss man ein Gebot abgeben?",
+     "options": [
+      "Schriftlich über den Makler",
+      "Mündlich bei der Besichtigung",
+      "Per Post an den Besitzer"
+     ],
+     "answer": "Schriftlich über den Makler"
+    },
+    {
+     "q": "Kann man ein Gebot zurückziehen?",
+     "options": [
+      "Nein",
+      "Ja, innerhalb eines Tages",
+      "Ja, jederzeit"
+     ],
+     "answer": "Nein"
+    }
+   ]
+  },
+  {
+   "id": "B1-M07-L01-E02",
+   "type": "choose_word",
+   "sentence": "Huset ___ for fire millioner.",
+   "sentenceTranslation": "Das Haus wird für vier Millionen verkauft.",
+   "options": [
+    "selges",
+    "selgers",
+    "selgs"
+   ],
+   "answer": "selges",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E03",
+   "type": "choose_word",
+   "sentence": "Billetter kan ___ på nett.",
+   "sentenceTranslation": "Tickets können online gekauft werden.",
+   "options": [
+    "kjøpes",
+    "kjøper",
+    "kjøpe"
+   ],
+   "answer": "kjøpes",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E04",
+   "type": "choose_word",
+   "sentence": "Skjemaet må ___ ut.",
+   "sentenceTranslation": "Das Formular muss ausgefüllt werden.",
+   "options": [
+    "fylles",
+    "fylle",
+    "fyller"
+   ],
+   "answer": "fylles",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hvordan ___ dette ordet?",
+   "sentenceTranslation": "Wie wird dieses Wort ausgesprochen?",
+   "options": [
+    "uttales",
+    "uttaler",
+    "uttale"
+   ],
+   "answer": "uttales",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ kjølig.",
+   "sentenceTranslation": "Kühl aufbewahren.",
+   "options": [
+    "Oppbevares",
+    "Oppbevarer",
+    "Oppbevare"
+   ],
+   "answer": "Oppbevares",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E07",
+   "type": "choose_word",
+   "sentence": "Huset ___ bygd i 1925.",
+   "sentenceTranslation": "Das Haus wurde 1925 gebaut.",
+   "options": [
+    "ble",
+    "byggedes",
+    "bygges"
+   ],
+   "answer": "ble",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E08",
+   "type": "fix_error",
+   "question": "Bilen vaskers hver uke.",
+   "accepted": [
+    "Bilen vaskes hver uke."
+   ],
+   "errorKind": "form",
+   "explanation": "s-Passiv: vaskes.",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E09",
+   "type": "fix_error",
+   "question": "Søknaden må sende inns.",
+   "accepted": [
+    "Søknaden må sendes inn."
+   ],
+   "errorKind": "form",
+   "explanation": "Das -s gehört ans Verb, nicht an die Partikel.",
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E10",
+   "type": "make_question",
+   "prompt": "s-Passiv",
+   "question": "Man selger frukt på torget.",
+   "questionNote": "Forme ins s-Passiv um.",
+   "accepted": [
+    "Frukt selges på torget."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E11",
+   "type": "make_question",
+   "prompt": "s-Passiv",
+   "question": "Du må betale regningen innen fredag.",
+   "questionNote": "Forme ins s-Passiv um.",
+   "accepted": [
+    "Regningen må betales innen fredag."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E12",
+   "type": "make_question",
+   "prompt": "s-Passiv",
+   "question": "Man kan bestille bord på nett.",
+   "questionNote": "Forme ins s-Passiv um.",
+   "accepted": [
+    "Bord kan bestilles på nett."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E13",
+   "type": "translate_to_no",
+   "question": "Wie wird dein Name geschrieben?",
+   "accepted": [
+    "Hvordan skrives navnet ditt?"
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E14",
+   "type": "translate_to_no",
+   "question": "Das Wort wird viel benutzt.",
+   "accepted": [
+    "Ordet brukes mye."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E15",
+   "type": "translate_to_no",
+   "question": "Der Antrag muss elektronisch eingereicht werden.",
+   "accepted": [
+    "Søknaden må sendes inn elektronisk.",
+    "Søknaden må sendes elektronisk."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E16",
+   "type": "translate_to_de",
+   "question": "Bud må gis skriftlig og kan ikke trekkes tilbake.",
+   "accepted": [
+    "Gebote müssen schriftlich abgegeben werden und können nicht zurückgezogen werden."
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E17",
+   "type": "word_input",
+   "question": "aussprechen",
+   "accepted": [
+    "uttale"
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E18",
+   "type": "word_input",
+   "question": "aufbewahren",
+   "accepted": [
+    "oppbevare"
+   ],
+   "rule": "B1-s-passiv"
+  },
+  {
+   "id": "B1-M07-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Wann ist die Besichtigung?",
+   "audio": "Visning søndag kl. 13–14.",
+   "options": [
+    "Sonntag 13–14 Uhr",
+    "Samstag 13–14 Uhr",
+    "Sonntag 15–16 Uhr"
+   ],
+   "answer": "Sonntag 13–14 Uhr"
+  },
+  {
+   "id": "B1-M07-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie hoch ist die Preisvorstellung?",
+   "audio": "Prisantydning: 8 900 000 kr.",
+   "options": [
+    "8,9 Millionen Kronen",
+    "9,8 Millionen Kronen",
+    "890 000 Kronen"
+   ],
+   "answer": "8,9 Millionen Kronen"
+  },
+  {
+   "id": "B1-M07-L01-E21",
+   "type": "dictation",
+   "audio": "Billetter kan kjøpes i appen.",
+   "explanation": "Tickets können in der App gekauft werden."
+  },
+  {
+   "id": "B1-M07-L01-E22",
+   "type": "dictation",
+   "audio": "Skjemaet må fylles ut og sendes inn.",
+   "explanation": "Das Formular muss ausgefüllt und eingereicht werden."
+  },
+  {
+   "id": "B1-M07-L01-E23",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Anzeige auf Finn.no: Du verkaufst ein gebrauchtes Fahrrad oder Sofa. Benutze das s-Passiv (selges, kan hentes, må betales …).",
+   "useWords": [
+    "selges",
+    "kan hentes",
+    "må betales",
+    "kan sendes"
+   ],
+   "sample": "Selges: Blå sofa fra IKEA, tre år gammel. Sofaen er i god stand og selges fordi vi flytter. Pris: 1 500 kroner. Den må hentes i Bergen sentrum innen 1. juni. Betaling skjer med Vipps. Flere bilder kan sendes på forespørsel.",
+   "criteria": [
+    "s-Passiv korrekt.",
+    "Typische Anzeigensprache."
+   ],
+   "minWords": 35
+  },
+  {
+   "id": "B1-M07-L01-E24",
+   "type": "speak_record",
+   "text": "Huset selges, og visning kan avtales på telefon.",
+   "translation": "Das Haus wird verkauft, und Besichtigungen können telefonisch vereinbart werden."
+  }
+ ]
+}

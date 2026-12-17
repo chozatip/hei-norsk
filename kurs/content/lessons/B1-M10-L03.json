@@ -1,0 +1,532 @@
+{
+ "id": "B1-M10-L03",
+ "level": "B1",
+ "module": 10,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hun fikk meg til å le: la, få, se, høre",
+ "objectives": [
+  "Konstruktionen «la / se / høre + Objekt + Infinitiv» (ohne å) benutzen",
+  "«få noen til å» (jemanden dazu bringen) verwenden",
+  "«hjelpe noen (med å)» und «be noen (om å)» richtig bilden"
+ ],
+ "prerequisites": [
+  "B1-M10-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-objekt-infinitiv",
+   "title": "Verb + Objekt + Infinitiv",
+   "explanation": [
+    "OHNE å: la (lassen), se (sehen), høre (hören), kjenne (spüren) + Objekt + Infinitiv: La meg hjelpe deg! Jeg så ham gå. Vi hørte henne synge.",
+    "MIT til å: få noen til å (jdn. dazu bringen): Hun fikk meg til å le. Filmen fikk meg til å tenke.",
+    "hjelpe noen (med å): Kan du hjelpe meg (med å) bære? – beides möglich.",
+    "be noen (om å): Hun ba meg (om å) vente.",
+    "få + Partizip = (sich) etwas machen lassen: Jeg må få reparert bilen. (Ich muss das Auto reparieren lassen.)"
+   ],
+   "table": {
+    "head": [
+     "Konstruktion",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "la + Obj. + Inf.",
+      "La barna leke!",
+      "Lass die Kinder spielen!"
+     ],
+     [
+      "se + Obj. + Inf.",
+      "Jeg så ham falle.",
+      "Ich sah ihn fallen."
+     ],
+     [
+      "få + Obj. + til å",
+      "Hun fikk meg til å le.",
+      "Sie brachte mich zum Lachen."
+     ],
+     [
+      "få + Partizip",
+      "Jeg fikk klipt håret.",
+      "Ich habe mir die Haare schneiden lassen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "La meg tenke litt.",
+     "de": "Lass mich ein bisschen nachdenken."
+    },
+    {
+     "no": "Vi hørte noen rope om hjelp.",
+     "de": "Wir hörten jemanden um Hilfe rufen."
+    },
+    {
+     "no": "Hva fikk deg til å flytte til Norge?",
+     "de": "Was hat dich dazu gebracht, nach Norwegen zu ziehen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "La meg å hjelpe.",
+     "right": "La meg hjelpe.",
+     "why": "Nach «la» kein å."
+    },
+    {
+     "wrong": "Jeg så ham å komme.",
+     "right": "Jeg så ham komme.",
+     "why": "Nach «se» kein å."
+    },
+    {
+     "wrong": "Hun fikk meg å le.",
+     "right": "Hun fikk meg til å le.",
+     "why": "få noen til å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "la",
+   "translation": "lassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lar",
+    "preteritum": "lot",
+    "perfektum": "har latt"
+   },
+   "example": "La meg prøve!",
+   "exampleTranslation": "Lass mich versuchen!"
+  },
+  {
+   "word": "få til",
+   "translation": "schaffen, hinbekommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "får til",
+    "preteritum": "fikk til",
+    "perfektum": "har fått til"
+   },
+   "example": "Jeg fikk det ikke til.",
+   "exampleTranslation": "Ich habe es nicht hinbekommen."
+  },
+  {
+   "word": "le",
+   "translation": "lachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ler",
+    "preteritum": "lo",
+    "perfektum": "har ledd"
+   },
+   "example": "Hun fikk alle til å le.",
+   "exampleTranslation": "Sie brachte alle zum Lachen."
+  },
+  {
+   "word": "rope",
+   "translation": "rufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "roper",
+    "preteritum": "ropte",
+    "perfektum": "har ropt"
+   },
+   "example": "Noen ropte om hjelp.",
+   "exampleTranslation": "Jemand rief um Hilfe."
+  },
+  {
+   "word": "bære",
+   "translation": "tragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bærer",
+    "preteritum": "bar",
+    "perfektum": "har båret"
+   },
+   "example": "Kan du hjelpe meg å bære sofaen?",
+   "exampleTranslation": "Kannst du mir helfen, das Sofa zu tragen?"
+  },
+  {
+   "word": "klippe",
+   "translation": "schneiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klipper",
+    "preteritum": "klipte",
+    "perfektum": "har klipt"
+   },
+   "example": "Jeg må få klipt håret.",
+   "exampleTranslation": "Ich muss mir die Haare schneiden lassen."
+  },
+  {
+   "word": "overtale",
+   "translation": "überreden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overtaler",
+    "preteritum": "overtalte",
+    "perfektum": "har overtalt"
+   },
+   "example": "Hun overtalte meg til å bli med.",
+   "exampleTranslation": "Sie überredete mich mitzukommen."
+  },
+  {
+   "word": "tvinge",
+   "translation": "zwingen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tvinger",
+    "preteritum": "tvang",
+    "perfektum": "har tvunget"
+   },
+   "example": "Ingen kan tvinge deg til å gjøre det.",
+   "exampleTranslation": "Niemand kann dich zwingen, das zu tun."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Foreldrene lot oss være oppe til midnatt.",
+   "de": "Die Eltern ließen uns bis Mitternacht aufbleiben."
+  },
+  {
+   "no": "Jeg så toget kjøre fra meg.",
+   "de": "Ich sah den Zug vor meiner Nase abfahren."
+  },
+  {
+   "no": "Hva fikk deg til å begynne å lære norsk?",
+   "de": "Was hat dich dazu gebracht, Norwegisch zu lernen?"
+  },
+  {
+   "no": "Vi må få malt huset før vinteren.",
+   "de": "Wir müssen das Haus vor dem Winter streichen lassen."
+  },
+  {
+   "no": "Hun overtalte meg til å bli med på tur.",
+   "de": "Sie überredete mich, mit auf Tour zu kommen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvorfor Norge?",
+   "situation": "Eine Journalistin interviewt einen Zugezogenen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Journalist",
+    "B": "Diego"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva fikk deg til å flytte fra Spania til Bodø?",
+     "translation": "Was hat dich dazu gebracht, von Spanien nach Bodø zu ziehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Kjærligheten! Kona mi overtalte meg til å prøve et år.",
+     "translation": "Die Liebe! Meine Frau hat mich überredet, es ein Jahr zu probieren."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hva syntes du om mørketida?",
+     "translation": "Und was hieltest du von der Polarnacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det første året fikk den meg nesten til å reise hjem. Men så så jeg nordlyset danse over byen.",
+     "translation": "Im ersten Jahr hat sie mich fast dazu gebracht, nach Hause zu fahren. Aber dann sah ich das Nordlicht über der Stadt tanzen."
+    },
+    {
+     "speaker": "A",
+     "text": "Og da ble du?",
+     "translation": "Und dann bist du geblieben?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja. La meg si det sånn: Nå ville ingen fått meg til å flytte herfra.",
+     "translation": "Ja. Lass es mich so sagen: Jetzt würde mich niemand dazu bringen, von hier wegzuziehen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M10-L03-E01",
+   "type": "choose_word",
+   "sentence": "La meg ___ deg!",
+   "sentenceTranslation": "Lass mich dir helfen!",
+   "options": [
+    "hjelpe",
+    "å hjelpe",
+    "hjelper"
+   ],
+   "answer": "hjelpe",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg så ham ___.",
+   "sentenceTranslation": "Ich sah ihn fallen.",
+   "options": [
+    "falle",
+    "å falle",
+    "falt"
+   ],
+   "answer": "falle",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hun fikk meg ___ å le.",
+   "sentenceTranslation": "Sie brachte mich zum Lachen.",
+   "options": [
+    "til",
+    "for",
+    "om"
+   ],
+   "answer": "til",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg må få ___ bilen.",
+   "sentenceTranslation": "Ich muss das Auto reparieren lassen.",
+   "options": [
+    "reparert",
+    "reparere",
+    "å reparere"
+   ],
+   "answer": "reparert",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi hørte noen ___ om hjelp.",
+   "sentenceTranslation": "Wir hörten jemanden um Hilfe rufen.",
+   "options": [
+    "rope",
+    "å rope",
+    "ropte"
+   ],
+   "answer": "rope",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E06",
+   "type": "choose_word",
+   "sentence": "Ingen kan tvinge deg ___ å gjøre det.",
+   "sentenceTranslation": "Niemand kann dich zwingen, das zu tun.",
+   "options": [
+    "til",
+    "for",
+    "med"
+   ],
+   "answer": "til",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E07",
+   "type": "choose_word",
+   "sentence": "Foreldrene ___ oss være oppe lenge.",
+   "sentenceTranslation": "Die Eltern ließen uns lange aufbleiben.",
+   "options": [
+    "lot",
+    "lar",
+    "latt"
+   ],
+   "answer": "lot",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E08",
+   "type": "fix_error",
+   "question": "La meg å tenke.",
+   "accepted": [
+    "La meg tenke."
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach «la» kein å.",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E09",
+   "type": "fix_error",
+   "question": "Filmen fikk meg å gråte.",
+   "accepted": [
+    "Filmen fikk meg til å gråte."
+   ],
+   "errorKind": "missing",
+   "explanation": "få noen til å.",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg hørte henne å synge.",
+   "accepted": [
+    "Jeg hørte henne synge."
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach «høre» kein å.",
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E11",
+   "type": "make_question",
+   "prompt": "machen lassen",
+   "question": "Frisøren klipte håret mitt. (få)",
+   "questionNote": "Formuliere mit «få + Partizip».",
+   "accepted": [
+    "Jeg fikk klipt håret.",
+    "Jeg fikk klipt håret mitt."
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E12",
+   "type": "translate_to_no",
+   "question": "Was hat dich dazu gebracht, Norwegisch zu lernen?",
+   "accepted": [
+    "Hva fikk deg til å lære norsk?",
+    "Hva fikk deg til å begynne å lære norsk?"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E13",
+   "type": "translate_to_no",
+   "question": "Lass die Kinder spielen!",
+   "accepted": [
+    "La barna leke!"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E14",
+   "type": "translate_to_no",
+   "question": "Sie überredete mich mitzukommen.",
+   "accepted": [
+    "Hun overtalte meg til å bli med.",
+    "Hun overtalte meg til å komme med."
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E15",
+   "type": "translate_to_de",
+   "question": "Jeg så toget kjøre fra meg.",
+   "accepted": [
+    "Ich sah den Zug vor meiner Nase abfahren.",
+    "Ich sah den Zug ohne mich abfahren."
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E16",
+   "type": "verb_conjugation",
+   "question": "le – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "lo"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E17",
+   "type": "verb_conjugation",
+   "question": "la – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "lot"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E18",
+   "type": "word_input",
+   "question": "überreden",
+   "accepted": [
+    "overtale"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E19",
+   "type": "word_input",
+   "question": "zwingen",
+   "accepted": [
+    "tvinge"
+   ],
+   "rule": "B1-objekt-infinitiv"
+  },
+  {
+   "id": "B1-M10-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wer überredete Diego?",
+   "audio": "Kona mi overtalte meg til å prøve et år.",
+   "options": [
+    "Seine Frau",
+    "Sein Chef",
+    "Seine Mutter"
+   ],
+   "answer": "Seine Frau"
+  },
+  {
+   "id": "B1-M10-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was hielt ihn in Bodø?",
+   "audio": "Men så så jeg nordlyset danse over byen.",
+   "options": [
+    "Das Nordlicht",
+    "Die Arbeit",
+    "Das Wetter"
+   ],
+   "answer": "Das Nordlicht"
+  },
+  {
+   "id": "B1-M10-L03-E22",
+   "type": "dictation",
+   "audio": "Hva fikk deg til å flytte til Norge?",
+   "explanation": "Was hat dich dazu gebracht, nach Norwegen zu ziehen?"
+  },
+  {
+   "id": "B1-M10-L03-E23",
+   "type": "dictation",
+   "audio": "Vi må få malt huset før vinteren.",
+   "explanation": "Wir müssen das Haus vor dem Winter streichen lassen."
+  },
+  {
+   "id": "B1-M10-L03-E24",
+   "type": "open_question",
+   "task": "«Hva fikk deg til å …?» Beantworte die Frage zu einer wichtigen Entscheidung (Umzug, Beruf, Norwegisch lernen). 5–7 Sätze mit «få … til å», «la», «se/høre … + Infinitiv» und «overtale».",
+   "useWords": [
+    "det som fikk meg til å",
+    "la meg",
+    "jeg så",
+    "overtalte meg til å",
+    "ingen kunne få meg til å"
+   ],
+   "sample": "Det som fikk meg til å lære norsk, var en reise til Lofoten. Jeg så fiskerne jobbe i den kalde vinden og hørte dem snakke en dialekt jeg ikke forsto. Jeg ville forstå dem! Vennen min overtalte meg til å ta et kurs. Lærerne lot oss snakke mye fra første time. Nå kan ingen få meg til å slutte.",
+   "criteria": [
+    "Kein å nach la/se/høre.",
+    "få … til å korrekt."
+   ]
+  },
+  {
+   "id": "B1-M10-L03-E25",
+   "type": "speak_record",
+   "text": "Hva fikk deg til å flytte til Norge?",
+   "translation": "Was hat dich dazu gebracht, nach Norwegen zu ziehen?"
+  }
+ ]
+}

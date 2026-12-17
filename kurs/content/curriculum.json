@@ -965,31 +965,96 @@
      "id": "B1-M06",
      "number": 6,
      "title": "Passiv mit bli",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M06-L01",
+       "title": "Huset ble bygd i 1890: bli-passiv"
+      },
+      {
+       "id": "B1-M06-L02",
+       "title": "Det må bli gjort: Passiv mit Modalverben"
+      },
+      {
+       "id": "B1-M06-L03",
+       "title": "Slik blir brunost laget: Prozesse beschreiben"
+      }
+     ]
     },
     {
      "id": "B1-M07",
      "number": 7,
      "title": "S-Passiv",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M07-L01",
+       "title": "Huset selges: s-passiv"
+      },
+      {
+       "id": "B1-M07-L02",
+       "title": "Vi ses! Verben mit -s ohne Passiv"
+      },
+      {
+       "id": "B1-M07-L03",
+       "title": "Røyking forbudt: Regeln und Anleitungen"
+      }
+     ]
     },
     {
      "id": "B1-M08",
      "number": 8,
      "title": "Relativsätze mit som",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M08-L01",
+       "title": "Huset (som) jeg bor i"
+      },
+      {
+       "id": "B1-M08-L02",
+       "title": "Stedet der vi møttes: der, da, hvis"
+      },
+      {
+       "id": "B1-M08-L03",
+       "title": "Alt som skjedde: det som, noe som, hva"
+      }
+     ]
     },
     {
      "id": "B1-M09",
      "number": 9,
      "title": "Indirekte Rede",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M09-L01",
+       "title": "Hun sa at hun var syk: Aussagen wiedergeben"
+      },
+      {
+       "id": "B1-M09-L02",
+       "title": "Han spurte om jeg var gift: indirekte Fragen"
+      },
+      {
+       "id": "B1-M09-L03",
+       "title": "Hun ba meg om å vente: Bitten und Aufforderungen"
+      }
+     ]
     },
     {
      "id": "B1-M10",
      "number": 10,
      "title": "Infinitivkonstruktionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M10-L01",
+       "title": "Det er vanskelig å …"
+      },
+      {
+       "id": "B1-M10-L02",
+       "title": "For å, uten å, i stedet for å"
+      },
+      {
+       "id": "B1-M10-L03",
+       "title": "Hun fikk meg til å le: la, få, se, høre"
+      }
+     ]
     },
     {
      "id": "B1-M11",
