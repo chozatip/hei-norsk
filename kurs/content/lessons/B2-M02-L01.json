@@ -1,0 +1,568 @@
+{
+ "id": "B2-M02-L01",
+ "level": "B2",
+ "module": 2,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jo, nok, vel, ikke: Adverbien in Reihe",
+ "objectives": [
+  "Mehrere Satzadverbien in der richtigen Reihenfolge verwenden",
+  "Die Position von ikke relativ zu anderen Adverbien kennen",
+  "Feine Bedeutungsunterschiede durch Adverbien ausdrücken"
+ ],
+ "prerequisites": [
+  "B2-M01-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-adverbrekkefolge",
+   "title": "Reihenfolge der Satzadverbien",
+   "explanation": [
+    "Mehrere Satzadverbien stehen im Mittelfeld in fester Reihenfolge: 1. jo / vel / nok / da (Modalpartikeln) – 2. dessverre, heldigvis, faktisk, egentlig, kanskje, sikkert – 3. ikke / aldri / alltid / ofte / sjelden.",
+    "Beispiele: Han kommer jo ikke. – Det er nok dessverre for sent. – Hun har vel egentlig aldri likt ham.",
+    "Hauptsatz: Verb – (Subjekt bei Inversion) – Adverbien: I dag kommer han nok ikke.",
+    "Nebensatz: Subjekt – Adverbien – Verb: … fordi han nok ikke kommer.",
+    "«også» und «bare» stehen meist vor «ikke»: Hun kan også ikke … ist selten; besser: Hun kan heller ikke … (auch nicht).",
+    "heller ikke = auch nicht: Jeg har heller ikke tid. – Ikke jeg heller. (Ich auch nicht.)"
+   ],
+   "table": {
+    "head": [
+     "Position 1",
+     "Position 2",
+     "Position 3",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "jo",
+      "faktisk",
+      "ikke",
+      "Det er jo faktisk ikke så dumt."
+     ],
+     [
+      "nok",
+      "dessverre",
+      "ikke",
+      "Vi rekker det nok dessverre ikke."
+     ],
+     [
+      "vel",
+      "egentlig",
+      "aldri",
+      "Han har vel egentlig aldri vært der."
+     ],
+     [
+      "–",
+      "heller",
+      "ikke",
+      "Jeg vet heller ikke."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det er jo egentlig ikke så viktig.",
+     "de": "Das ist ja eigentlich nicht so wichtig."
+    },
+    {
+     "no": "Vi rekker nok dessverre ikke toget.",
+     "de": "Wir schaffen den Zug leider wohl nicht."
+    },
+    {
+     "no": "Jeg forstår heller ikke hvorfor.",
+     "de": "Ich verstehe auch nicht, warum."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er ikke jo så viktig.",
+     "right": "Det er jo ikke så viktig.",
+     "why": "jo vor ikke."
+    },
+    {
+     "wrong": "Han kommer ikke nok.",
+     "right": "Han kommer nok ikke.",
+     "why": "nok vor ikke."
+    },
+    {
+     "wrong": "Jeg har også ikke tid.",
+     "right": "Jeg har heller ikke tid.",
+     "why": "auch nicht = heller ikke."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "heller ikke",
+   "translation": "auch nicht",
+   "partOfSpeech": "adv",
+   "example": "Jeg liker heller ikke kaffe.",
+   "exampleTranslation": "Ich mag auch keinen Kaffee."
+  },
+  {
+   "word": "sikkert",
+   "translation": "sicher(lich), bestimmt",
+   "partOfSpeech": "adv",
+   "example": "Hun kommer sikkert snart.",
+   "exampleTranslation": "Sie kommt bestimmt bald."
+  },
+  {
+   "word": "neppe",
+   "translation": "kaum, schwerlich",
+   "partOfSpeech": "adv",
+   "example": "Det blir neppe bedre.",
+   "exampleTranslation": "Es wird kaum besser."
+  },
+  {
+   "word": "trolig",
+   "translation": "wahrscheinlich",
+   "partOfSpeech": "adv",
+   "example": "Møtet blir trolig utsatt.",
+   "exampleTranslation": "Die Besprechung wird wahrscheinlich verschoben."
+  },
+  {
+   "word": "visst",
+   "translation": "anscheinend, wohl",
+   "partOfSpeech": "adv",
+   "example": "Han har visst flyttet.",
+   "exampleTranslation": "Er ist anscheinend umgezogen."
+  },
+  {
+   "word": "likevel",
+   "translation": "trotzdem",
+   "partOfSpeech": "adv",
+   "example": "Det regnet, men vi gikk likevel.",
+   "exampleTranslation": "Es regnete, aber wir gingen trotzdem."
+  },
+  {
+   "word": "dessuten",
+   "translation": "außerdem",
+   "partOfSpeech": "adv",
+   "example": "Det er dessuten for dyrt.",
+   "exampleTranslation": "Es ist außerdem zu teuer."
+  },
+  {
+   "word": "ikke jeg heller",
+   "translation": "ich auch nicht",
+   "partOfSpeech": "phrase",
+   "example": "– Jeg forstår ikke dette. – Ikke jeg heller.",
+   "exampleTranslation": "– Ich verstehe das nicht. – Ich auch nicht."
+  },
+  {
+   "word": "sannsynlig",
+   "translation": "wahrscheinlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sannsynlig",
+    "plural": "sannsynlige"
+   },
+   "example": "Det er lite sannsynlig.",
+   "exampleTranslation": "Das ist wenig wahrscheinlich."
+  },
+  {
+   "word": "tvil",
+   "gender": "m",
+   "translation": "Zweifel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tvilen",
+    "indefPl": "tviler",
+    "defPl": "tvilene"
+   },
+   "example": "Det er ingen tvil om det.",
+   "exampleTranslation": "Daran gibt es keinen Zweifel."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Han har visst aldri vært i Nord-Norge.",
+   "de": "Er war anscheinend nie in Nordnorwegen."
+  },
+  {
+   "no": "Det blir neppe sol i morgen heller.",
+   "de": "Morgen gibt es wohl auch kaum Sonne."
+  },
+  {
+   "no": "Jeg tror at hun nok egentlig ikke vil.",
+   "de": "Ich glaube, dass sie wohl eigentlich nicht will."
+  },
+  {
+   "no": "Møtet blir trolig ikke holdt før i mars.",
+   "de": "Die Besprechung findet wahrscheinlich nicht vor März statt."
+  },
+  {
+   "no": "– Jeg har ikke spist. – Ikke jeg heller.",
+   "de": "– Ich habe nicht gegessen. – Ich auch nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Skal vi gå på kino?",
+   "situation": "Zwei Freunde planen den Abend.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Even",
+    "B": "Linn"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi se den nye filmen i kveld?",
+     "translation": "Sollen wir heute Abend den neuen Film sehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den er nok dessverre utsolgt. Det er jo premiere.",
+     "translation": "Der ist wohl leider ausverkauft. Es ist ja Premiere."
+    },
+    {
+     "speaker": "A",
+     "text": "Hmm. Vi får vel egentlig ikke billetter i morgen heller.",
+     "translation": "Hmm. Morgen kriegen wir eigentlich wohl auch keine Karten."
+    },
+    {
+     "speaker": "B",
+     "text": "Neppe. Men vi kan jo se den neste uke.",
+     "translation": "Kaum. Aber wir können ihn ja nächste Woche sehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Ok. Jeg har faktisk ikke så lyst til å gå ut i dag uansett.",
+     "translation": "Okay. Ich habe heute eigentlich sowieso keine große Lust auszugehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ikke jeg heller. Pizza og sofa?",
+     "translation": "Ich auch nicht. Pizza und Sofa?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M02-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det er ___ ikke så viktig.",
+   "sentenceTranslation": "Das ist ja nicht so wichtig.",
+   "options": [
+    "jo",
+    "ikke jo",
+    "heller"
+   ],
+   "answer": "jo",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E02",
+   "type": "choose_word",
+   "sentence": "Han kommer nok ___.",
+   "sentenceTranslation": "Er kommt wohl nicht.",
+   "options": [
+    "ikke",
+    "heller",
+    "jo"
+   ],
+   "answer": "ikke",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ ikke tid.",
+   "sentenceTranslation": "Ich habe auch keine Zeit.",
+   "options": [
+    "heller",
+    "også",
+    "jo"
+   ],
+   "answer": "heller",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E04",
+   "type": "choose_word",
+   "sentence": "– Jeg forstår ikke. – Ikke jeg ___.",
+   "sentenceTranslation": "– Ich verstehe nicht. – Ich auch nicht.",
+   "options": [
+    "heller",
+    "også",
+    "ikke"
+   ],
+   "answer": "heller",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det blir ___ bedre i morgen.",
+   "sentenceTranslation": "Es wird morgen kaum besser.",
+   "options": [
+    "neppe",
+    "nok",
+    "visst"
+   ],
+   "answer": "neppe",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E06",
+   "type": "choose_word",
+   "sentence": "Han har ___ flyttet til Bergen.",
+   "sentenceTranslation": "Er ist anscheinend nach Bergen gezogen.",
+   "options": [
+    "visst",
+    "neppe",
+    "heller"
+   ],
+   "answer": "visst",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E07",
+   "type": "build_sentence",
+   "question": "Wir schaffen den Zug leider wohl nicht.",
+   "tokens": [
+    "Vi",
+    "rekker",
+    "nok",
+    "dessverre",
+    "ikke",
+    "toget",
+    "."
+   ],
+   "distractors": [
+    "ikke nok",
+    "dessverre nok"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E08",
+   "type": "build_sentence",
+   "question": "Das ist ja eigentlich nicht so dumm.",
+   "tokens": [
+    "Det",
+    "er",
+    "jo",
+    "egentlig",
+    "ikke",
+    "så",
+    "dumt",
+    "."
+   ],
+   "distractors": [
+    "ikke jo",
+    "egentlig jo"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E09",
+   "type": "build_sentence",
+   "question": "…, weil er wohl nicht kommt.",
+   "tokens": [
+    "fordi",
+    "han",
+    "nok",
+    "ikke",
+    "kommer"
+   ],
+   "distractors": [
+    "kommer nok",
+    "ikke nok"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E10",
+   "type": "build_sentence",
+   "question": "Er war wohl eigentlich nie dort.",
+   "tokens": [
+    "Han",
+    "har",
+    "vel",
+    "egentlig",
+    "aldri",
+    "vært",
+    "der",
+    "."
+   ],
+   "distractors": [
+    "aldri vel"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E11",
+   "type": "fix_error",
+   "question": "Det er ikke jo så farlig.",
+   "accepted": [
+    "Det er jo ikke så farlig."
+   ],
+   "errorKind": "order",
+   "explanation": "jo vor ikke.",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E12",
+   "type": "fix_error",
+   "question": "Vi kommer ikke nok i tide.",
+   "accepted": [
+    "Vi kommer nok ikke i tide."
+   ],
+   "errorKind": "order",
+   "explanation": "nok vor ikke.",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E13",
+   "type": "fix_error",
+   "question": "Jeg vet også ikke.",
+   "accepted": [
+    "Jeg vet heller ikke."
+   ],
+   "errorKind": "word",
+   "explanation": "auch nicht = heller ikke.",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E14",
+   "type": "fix_error",
+   "question": "Jeg tror at han kommer nok ikke.",
+   "accepted": [
+    "Jeg tror at han nok ikke kommer."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Adverbien vor dem Verb.",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich mag auch keinen Fisch.",
+   "accepted": [
+    "Jeg liker heller ikke fisk."
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E16",
+   "type": "translate_to_no",
+   "question": "Das ist wenig wahrscheinlich.",
+   "accepted": [
+    "Det er lite sannsynlig."
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E17",
+   "type": "translate_to_no",
+   "question": "Sie kommt bestimmt bald.",
+   "accepted": [
+    "Hun kommer sikkert snart."
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E18",
+   "type": "translate_to_de",
+   "question": "Møtet blir trolig ikke holdt før i mars.",
+   "accepted": [
+    "Die Besprechung findet wahrscheinlich nicht vor März statt."
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E19",
+   "type": "word_input",
+   "question": "kaum",
+   "accepted": [
+    "neppe"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E20",
+   "type": "word_input",
+   "question": "wahrscheinlich (Adverb)",
+   "accepted": [
+    "trolig",
+    "sannsynligvis"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E21",
+   "type": "word_input",
+   "question": "auch nicht",
+   "accepted": [
+    "heller ikke"
+   ],
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M02-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Warum gibt es wohl keine Karten?",
+   "audio": "Den er nok dessverre utsolgt. Det er jo premiere.",
+   "options": [
+    "Es ist Premiere.",
+    "Das Kino ist zu.",
+    "Der Film ist alt."
+   ],
+   "answer": "Es ist Premiere."
+  },
+  {
+   "id": "B2-M02-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was machen sie am Ende?",
+   "audio": "Pizza og sofa?",
+   "options": [
+    "Pizza und Sofa",
+    "Kino",
+    "Restaurant"
+   ],
+   "answer": "Pizza und Sofa"
+  },
+  {
+   "id": "B2-M02-L01-E24",
+   "type": "dictation",
+   "audio": "Vi rekker nok dessverre ikke toget.",
+   "explanation": "Wir schaffen den Zug leider wohl nicht."
+  },
+  {
+   "id": "B2-M02-L01-E25",
+   "type": "dictation",
+   "audio": "Det er jo egentlig ikke så viktig.",
+   "explanation": "Das ist ja eigentlich nicht so wichtig."
+  },
+  {
+   "id": "B2-M02-L01-E26",
+   "type": "open_question",
+   "task": "Füge in jeden Satz die Adverbien in Klammern an der richtigen Stelle ein: 1. Han kommer ikke. (nok) 2. Det er ikke så lett. (jo, egentlig) 3. Jeg har tid. (heller ikke) 4. … fordi hun har vært der. (vel, aldri) 5. Vi rekker det ikke. (dessverre, nok)",
+   "useWords": [
+    "nok ikke",
+    "jo egentlig ikke",
+    "heller ikke",
+    "vel aldri",
+    "nok dessverre ikke"
+   ],
+   "sample": "1. Han kommer nok ikke. 2. Det er jo egentlig ikke så lett. 3. Jeg har heller ikke tid. 4. … fordi hun vel aldri har vært der. 5. Vi rekker det nok dessverre ikke.",
+   "criteria": [
+    "Reihenfolge korrekt.",
+    "Nebensatzstellung."
+   ]
+  },
+  {
+   "id": "B2-M02-L01-E27",
+   "type": "speak_record",
+   "text": "Det er jo egentlig ikke så viktig, og jeg har heller ikke tid.",
+   "translation": "Das ist ja eigentlich nicht so wichtig, und ich habe auch keine Zeit."
+  }
+ ]
+}

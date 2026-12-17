@@ -1,0 +1,569 @@
+{
+ "id": "B2-M05-L02",
+ "level": "B2",
+ "module": 5,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Du må gjerne! Die vielen Gesichter von «må»",
+ "objectives": [
+  "«må gjerne» (darf gern) und «må ikke» (darf nicht) sicher verwenden",
+  "«måtte» als Wunsch und als Vergangenheit unterscheiden",
+  "«bør/burde» für Ratschläge und Erwartungen nutzen"
+ ],
+ "prerequisites": [
+  "B2-M05-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-maa-nyanser",
+   "title": "Nuancen von må, måtte, bør, burde",
+   "explanation": [
+    "Falscher Freund: «må ikke» = darf nicht (Verbot!), nicht «muss nicht». Du må ikke røyke her. = Du darfst hier nicht rauchen.",
+    "«muss nicht» = trenger ikke / behøver ikke: Du trenger ikke komme.",
+    "«må gjerne» = darf gern, kann gern: Du må gjerne låne boka. (Du kannst gern das Buch leihen.) – Ta gjerne kontakt!",
+    "måtte als Wunsch (gehoben): Måtte dere få mange lykkelige år sammen! (Mögt ihr viele glückliche Jahre haben!) – auch in Reden und Glückwünschen.",
+    "måtte als Vergangenheit: Vi måtte gå hjem. – Jeg har måttet jobbe mye.",
+    "bør (sollte, Präsens) / burde (sollte, Konjunktiv): Du bør hvile. – Du burde ha hvilt. – Pakken bør være fremme nå (Erwartung)."
+   ],
+   "table": {
+    "head": [
+     "Form",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "må ikke",
+      "darf nicht",
+      "Du må ikke parkere her."
+     ],
+     [
+      "trenger ikke",
+      "muss nicht",
+      "Du trenger ikke betale."
+     ],
+     [
+      "må gjerne",
+      "darf gern",
+      "Du må gjerne sitte her."
+     ],
+     [
+      "måtte (Wunsch)",
+      "möge",
+      "Måtte du bli frisk snart!"
+     ],
+     [
+      "bør",
+      "sollte",
+      "Du bør gå til legen."
+     ],
+     [
+      "burde ha",
+      "hätte … sollen",
+      "Vi burde ha dratt tidligere."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du må gjerne ta en kopp kaffe.",
+     "de": "Du kannst dir gern eine Tasse Kaffee nehmen."
+    },
+    {
+     "no": "Barn må ikke leke ved veien.",
+     "de": "Kinder dürfen nicht an der Straße spielen."
+    },
+    {
+     "no": "Måtte det nye året bringe fred.",
+     "de": "Möge das neue Jahr Frieden bringen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du må ikke komme i morgen. (gemeint: muss nicht)",
+     "right": "Du trenger ikke komme i morgen.",
+     "why": "muss nicht = trenger ikke."
+    },
+    {
+     "wrong": "Du bør ha ringt i går.",
+     "right": "Du burde ha ringt i går.",
+     "why": "Vergangenheit: burde ha."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "behøve",
+   "translation": "brauchen, müssen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "behøver",
+    "preteritum": "behøvde",
+    "perfektum": "har behøvd"
+   },
+   "example": "Du behøver ikke svare nå.",
+   "exampleTranslation": "Du musst nicht jetzt antworten."
+  },
+  {
+   "word": "hvile",
+   "translation": "ruhen, sich ausruhen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hviler",
+    "preteritum": "hvilte",
+    "perfektum": "har hvilt"
+   },
+   "example": "Du bør hvile litt.",
+   "exampleTranslation": "Du solltest dich etwas ausruhen."
+  },
+  {
+   "word": "forsyne seg",
+   "translation": "sich bedienen (beim Essen)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsyner seg",
+    "preteritum": "forsynte seg",
+    "perfektum": "har forsynt seg"
+   },
+   "example": "Forsyn dere!",
+   "exampleTranslation": "Bedient euch!"
+  },
+  {
+   "word": "bringe",
+   "translation": "bringen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bringer",
+    "preteritum": "brakte",
+    "perfektum": "har brakt"
+   },
+   "example": "Hva vil fremtiden bringe?",
+   "exampleTranslation": "Was wird die Zukunft bringen?"
+  },
+  {
+   "word": "forbud",
+   "gender": "n",
+   "translation": "Verbot",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forbudet",
+    "indefPl": "forbud",
+    "defPl": "forbudene"
+   },
+   "example": "Det er forbud mot røyking her.",
+   "exampleTranslation": "Hier gilt Rauchverbot."
+  },
+  {
+   "word": "tillatelse",
+   "gender": "m",
+   "translation": "Erlaubnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tillatelsen",
+    "indefPl": "tillatelser",
+    "defPl": "tillatelsene"
+   },
+   "example": "Har du tillatelse til å fiske her?",
+   "exampleTranslation": "Hast du eine Erlaubnis, hier zu angeln?"
+  },
+  {
+   "word": "ønske",
+   "gender": "n",
+   "translation": "Wunsch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ønsket",
+    "indefPl": "ønsker",
+    "defPl": "ønskene"
+   },
+   "example": "Mitt største ønske er å reise.",
+   "exampleTranslation": "Mein größter Wunsch ist zu reisen."
+  },
+  {
+   "word": "tale",
+   "gender": "m",
+   "translation": "Rede",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "talen",
+    "indefPl": "taler",
+    "defPl": "talene"
+   },
+   "example": "Hun holdt en fin tale i bryllupet.",
+   "exampleTranslation": "Sie hielt eine schöne Rede bei der Hochzeit."
+  },
+  {
+   "word": "lykkelig",
+   "translation": "glücklich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lykkelig",
+    "plural": "lykkelige"
+   },
+   "example": "De er et lykkelig par.",
+   "exampleTranslation": "Sie sind ein glückliches Paar."
+  },
+  {
+   "word": "gå i oppfyllelse",
+   "translation": "in Erfüllung gehen",
+   "partOfSpeech": "phrase",
+   "example": "Måtte alle ønskene dine gå i oppfyllelse!",
+   "exampleTranslation": "Mögen all deine Wünsche in Erfüllung gehen!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Dere må gjerne forsyne dere!",
+   "de": "Bedient euch gern!"
+  },
+  {
+   "no": "Du må ikke glemme å låse døra.",
+   "de": "Du darfst nicht vergessen, die Tür abzuschließen."
+  },
+  {
+   "no": "Du trenger ikke ta med noe.",
+   "de": "Du musst nichts mitbringen."
+  },
+  {
+   "no": "Pakken bør være fremme i morgen.",
+   "de": "Das Paket sollte morgen ankommen."
+  },
+  {
+   "no": "Vi burde ha tatt med mer vann.",
+   "de": "Wir hätten mehr Wasser mitnehmen sollen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M05-L02-E01",
+   "type": "reading",
+   "title": "Tale i bryllupet",
+   "text": [
+    {
+     "no": "Kjære Ingrid og Tore!",
+     "de": "Liebe Ingrid, lieber Tore!"
+    },
+    {
+     "no": "I dag er en stor dag, og dere må gjerne være litt stolte av dere selv.",
+     "de": "Heute ist ein großer Tag, und ihr dürft gern ein bisschen stolz auf euch sein."
+    },
+    {
+     "no": "Et godt råd fra en som har vært gift i tretti år: Dere må aldri legge dere sinte.",
+     "de": "Ein guter Rat von jemandem, der seit dreißig Jahren verheiratet ist: Ihr dürft nie wütend ins Bett gehen."
+    },
+    {
+     "no": "Dere trenger ikke være enige om alt, men dere bør alltid snakke sammen.",
+     "de": "Ihr müsst nicht in allem einig sein, aber ihr solltet immer miteinander reden."
+    },
+    {
+     "no": "Måtte dere få mange lykkelige år sammen, og måtte alle ønskene deres gå i oppfyllelse!",
+     "de": "Mögt ihr viele glückliche Jahre zusammen haben, und mögen all eure Wünsche in Erfüllung gehen!"
+    },
+    {
+     "no": "Skål for brudeparet!",
+     "de": "Ein Prost auf das Brautpaar!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was dürfen Ingrid und Tore nie tun?",
+     "options": [
+      "Wütend ins Bett gehen",
+      "Sich streiten",
+      "Allein reisen"
+     ],
+     "answer": "Wütend ins Bett gehen"
+    },
+    {
+     "q": "Was müssen sie nicht?",
+     "options": [
+      "In allem einig sein",
+      "Miteinander reden",
+      "Stolz sein"
+     ],
+     "answer": "In allem einig sein"
+    },
+    {
+     "q": "Welche Funktion hat «Måtte dere få …»?",
+     "options": [
+      "Ein feierlicher Wunsch",
+      "Eine Pflicht",
+      "Eine Vergangenheit"
+     ],
+     "answer": "Ein feierlicher Wunsch"
+    }
+   ]
+  },
+  {
+   "id": "B2-M05-L02-E02",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke røyke her.",
+   "sentenceTranslation": "Du darfst hier nicht rauchen.",
+   "options": [
+    "må",
+    "trenger",
+    "bør"
+   ],
+   "answer": "må",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E03",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke komme hvis du er sliten.",
+   "sentenceTranslation": "Du musst nicht kommen, wenn du müde bist.",
+   "options": [
+    "trenger",
+    "må",
+    "får"
+   ],
+   "answer": "trenger",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E04",
+   "type": "choose_word",
+   "sentence": "Du må ___ låne sykkelen min.",
+   "sentenceTranslation": "Du kannst gern mein Fahrrad leihen.",
+   "options": [
+    "gjerne",
+    "ikke",
+    "heller"
+   ],
+   "answer": "gjerne",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ dere få mange lykkelige år!",
+   "sentenceTranslation": "Mögt ihr viele glückliche Jahre haben!",
+   "options": [
+    "Måtte",
+    "Må",
+    "Bør"
+   ],
+   "answer": "Måtte",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vi ___ ha dratt tidligere.",
+   "sentenceTranslation": "Wir hätten früher losfahren sollen.",
+   "options": [
+    "burde",
+    "bør",
+    "må"
+   ],
+   "answer": "burde",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E07",
+   "type": "choose_word",
+   "sentence": "Pakken ___ være fremme nå.",
+   "sentenceTranslation": "Das Paket sollte jetzt angekommen sein.",
+   "options": [
+    "bør",
+    "burde ha",
+    "må ikke"
+   ],
+   "answer": "bør",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Du må ikke vente på meg»?",
+   "questionLang": "de",
+   "options": [
+    "Du darfst nicht auf mich warten.",
+    "Du musst nicht auf mich warten.",
+    "Du sollst auf mich warten."
+   ],
+   "answer": "Du darfst nicht auf mich warten.",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E09",
+   "type": "choose_word",
+   "prompt": "Höflichkeit",
+   "question": "Wie sagt man höflich «Bedient euch gern»?",
+   "questionLang": "de",
+   "options": [
+    "Dere må gjerne forsyne dere!",
+    "Dere må forsyne dere!",
+    "Dere trenger ikke forsyne dere."
+   ],
+   "answer": "Dere må gjerne forsyne dere!",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E10",
+   "type": "fix_error",
+   "question": "Du må ikke betale, det er gratis.",
+   "accepted": [
+    "Du trenger ikke betale, det er gratis."
+   ],
+   "errorKind": "meaning",
+   "explanation": "muss nicht = trenger ikke.",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E11",
+   "type": "fix_error",
+   "question": "Vi bør ha sjekket været i går.",
+   "accepted": [
+    "Vi burde ha sjekket været i går."
+   ],
+   "errorKind": "form",
+   "explanation": "Vergangenheit: burde ha.",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E12",
+   "type": "fix_error",
+   "question": "Måtte alle ønskene dine går i oppfyllelse!",
+   "accepted": [
+    "Måtte alle ønskene dine gå i oppfyllelse!"
+   ],
+   "errorKind": "form",
+   "explanation": "Nach måtte: Infinitiv.",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E13",
+   "type": "translate_to_no",
+   "question": "Du musst nichts mitbringen.",
+   "accepted": [
+    "Du trenger ikke ta med noe.",
+    "Du behøver ikke ta med noe.",
+    "Du trenger ikke å ta med noe."
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E14",
+   "type": "translate_to_no",
+   "question": "Du darfst nicht vergessen, die Tür abzuschließen.",
+   "accepted": [
+    "Du må ikke glemme å låse døra.",
+    "Du må ikke glemme å låse døren."
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E15",
+   "type": "translate_to_no",
+   "question": "Du kannst dich gern hierhin setzen.",
+   "accepted": [
+    "Du må gjerne sette deg her.",
+    "Du kan gjerne sette deg her."
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E16",
+   "type": "translate_to_de",
+   "question": "Måtte alle ønskene deres gå i oppfyllelse!",
+   "accepted": [
+    "Mögen all eure Wünsche in Erfüllung gehen!",
+    "Mögen alle eure Wünsche in Erfüllung gehen!"
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E17",
+   "type": "word_input",
+   "question": "Verbot",
+   "accepted": [
+    "forbud"
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E18",
+   "type": "word_input",
+   "question": "Erlaubnis",
+   "accepted": [
+    "tillatelse"
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E19",
+   "type": "word_input",
+   "question": "Rede",
+   "accepted": [
+    "tale"
+   ],
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M05-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Welcher Rat wird gegeben?",
+   "audio": "Dere må aldri legge dere sinte.",
+   "options": [
+    "Nie wütend ins Bett gehen",
+    "Nie lügen",
+    "Immer früh aufstehen"
+   ],
+   "answer": "Nie wütend ins Bett gehen"
+  },
+  {
+   "id": "B2-M05-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was müssen sie nicht?",
+   "audio": "Dere trenger ikke være enige om alt.",
+   "options": [
+    "In allem einig sein",
+    "Zusammen reisen",
+    "Viel Geld haben"
+   ],
+   "answer": "In allem einig sein"
+  },
+  {
+   "id": "B2-M05-L02-E22",
+   "type": "dictation",
+   "audio": "Du må gjerne låne boka mi.",
+   "explanation": "Du kannst gern mein Buch leihen."
+  },
+  {
+   "id": "B2-M05-L02-E23",
+   "type": "dictation",
+   "audio": "Du trenger ikke komme hvis du er syk.",
+   "explanation": "Du musst nicht kommen, wenn du krank bist."
+  },
+  {
+   "id": "B2-M05-L02-E24",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Rede oder Karte (60–80 Wörter) für eine Hochzeit, einen runden Geburtstag oder einen Abschied in Rente. Benutze «måtte» als Wunsch, «må gjerne», «trenger ikke» und «bør».",
+   "useWords": [
+    "måtte (Wunsch)",
+    "må gjerne",
+    "trenger ikke",
+    "bør",
+    "gå i oppfyllelse"
+   ],
+   "sample": "Kjære Bjørn! I dag tar du farvel med jobben etter trettifem år. Du må gjerne være stolt av alt du har fått til. Fra i morgen trenger du ikke stå opp klokka seks lenger, men du bør fortsatt komme innom på fredagskaffen! Vi kommer til å savne humoren din. Måtte du få mange gode år med båten og barnebarna, og måtte alle drømmene dine gå i oppfyllelse. Skål for Bjørn!",
+   "criteria": [
+    "måtte als Wunsch.",
+    "må gjerne / trenger ikke korrekt.",
+    "Feierlicher Ton."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M05-L02-E25",
+   "type": "speak_record",
+   "text": "Du må gjerne låne den, men du må ikke miste den.",
+   "translation": "Du kannst ihn gern leihen, aber du darfst ihn nicht verlieren."
+  }
+ ]
+}

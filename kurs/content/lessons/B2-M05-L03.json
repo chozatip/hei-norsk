@@ -1,0 +1,531 @@
+{
+ "id": "B2-M05-L03",
+ "level": "B2",
+ "module": 5,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Åpenbart, angivelig, muligens: Gewissheit abstufen",
+ "objectives": [
+  "Den Grad der Gewissheit mit Adverbien fein abstufen",
+  "Distanz zu Quellen (angivelig, visstnok) ausdrücken",
+  "Modale Adverbien in Sachtexten erkennen und selbst verwenden"
+ ],
+ "prerequisites": [
+  "B2-M05-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-modaladverb",
+   "title": "Modale Adverbien: Skala der Gewissheit",
+   "explanation": [
+    "Sicher: utvilsomt, uten tvil, åpenbart, tydeligvis, selvsagt. – Han har utvilsomt rett.",
+    "Wahrscheinlich: sannsynligvis, trolig, antakelig, nok. – Møtet blir antakelig utsatt.",
+    "Möglich: kanskje, muligens, eventuelt. – Muligens kommer han i morgen. «eventuelt» heißt oft «gegebenenfalls, ggf.», nicht «eventuell»!",
+    "Unwahrscheinlich: neppe, knapt, lite sannsynlig. – Det skjer neppe.",
+    "Distanz zur Quelle (man hat es gehört/gelesen): angivelig, visstnok, etter sigende. – Han er angivelig millionær.",
+    "Wortstellung: Diese Adverbien stehen im Mittelfeld wie ikke: Han kommer sannsynligvis ikke. Am Satzanfang folgt Inversion: Sannsynligvis kommer han ikke."
+   ],
+   "table": {
+    "head": [
+     "Gewissheit",
+     "Adverbien"
+    ],
+    "rows": [
+     [
+      "100 %",
+      "utvilsomt, åpenbart, selvsagt"
+     ],
+     [
+      "ca. 80 %",
+      "sannsynligvis, trolig, antakelig"
+     ],
+     [
+      "ca. 50 %",
+      "kanskje, muligens"
+     ],
+     [
+      "ca. 10 %",
+      "neppe, knapt"
+     ],
+     [
+      "Quelle",
+      "angivelig, visstnok, etter sigende"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun er utvilsomt den beste kandidaten.",
+     "de": "Sie ist zweifellos die beste Kandidatin."
+    },
+    {
+     "no": "Huset ble angivelig solgt for 20 millioner.",
+     "de": "Das Haus wurde angeblich für 20 Millionen verkauft."
+    },
+    {
+     "no": "Send meg eventuelt en e-post.",
+     "de": "Schick mir gegebenenfalls eine E-Mail."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kommer eventuelt. (gemeint: vielleicht)",
+     "right": "Jeg kommer kanskje.",
+     "why": "eventuelt = gegebenenfalls."
+    },
+    {
+     "wrong": "Sannsynligvis han kommer ikke.",
+     "right": "Sannsynligvis kommer han ikke.",
+     "why": "Adverb vorn → Inversion."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "utvilsomt",
+   "translation": "zweifellos",
+   "partOfSpeech": "adv",
+   "example": "Det er utvilsomt et problem.",
+   "exampleTranslation": "Das ist zweifellos ein Problem."
+  },
+  {
+   "word": "åpenbart",
+   "translation": "offensichtlich",
+   "partOfSpeech": "adv",
+   "example": "Han har åpenbart ikke lest e-posten.",
+   "exampleTranslation": "Er hat offensichtlich die E-Mail nicht gelesen."
+  },
+  {
+   "word": "tydeligvis",
+   "translation": "offenbar",
+   "partOfSpeech": "adv",
+   "example": "De har tydeligvis glemt oss.",
+   "exampleTranslation": "Sie haben uns offenbar vergessen."
+  },
+  {
+   "word": "antakelig",
+   "translation": "vermutlich",
+   "partOfSpeech": "adv",
+   "example": "Det blir antakelig regn.",
+   "exampleTranslation": "Es wird vermutlich regnen."
+  },
+  {
+   "word": "muligens",
+   "translation": "möglicherweise",
+   "partOfSpeech": "adv",
+   "example": "Muligens er det en feil.",
+   "exampleTranslation": "Möglicherweise ist es ein Fehler."
+  },
+  {
+   "word": "eventuelt",
+   "translation": "gegebenenfalls, ggf.",
+   "partOfSpeech": "adv",
+   "example": "Ring meg eventuelt i kveld.",
+   "exampleTranslation": "Ruf mich ggf. heute Abend an."
+  },
+  {
+   "word": "angivelig",
+   "translation": "angeblich",
+   "partOfSpeech": "adv",
+   "example": "Han er angivelig syk.",
+   "exampleTranslation": "Er ist angeblich krank."
+  },
+  {
+   "word": "visstnok",
+   "translation": "angeblich, wie man hört",
+   "partOfSpeech": "adv",
+   "example": "Restauranten skal visstnok stenge.",
+   "exampleTranslation": "Das Restaurant soll angeblich schließen."
+  },
+  {
+   "word": "knapt",
+   "translation": "kaum",
+   "partOfSpeech": "adv",
+   "example": "Det er knapt noen igjen.",
+   "exampleTranslation": "Es ist kaum jemand übrig."
+  },
+  {
+   "word": "etter sigende",
+   "translation": "wie man sagt, angeblich",
+   "partOfSpeech": "phrase",
+   "example": "Etter sigende er det fullt hver kveld.",
+   "exampleTranslation": "Angeblich ist es jeden Abend voll."
+  },
+  {
+   "word": "åpenbar",
+   "translation": "offensichtlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "åpenbart",
+    "plural": "åpenbare"
+   },
+   "example": "Feilen er åpenbar.",
+   "exampleTranslation": "Der Fehler ist offensichtlich."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Prosjektet blir trolig forsinket.",
+   "de": "Das Projekt wird wahrscheinlich verzögert."
+  },
+  {
+   "no": "Hun har tydeligvis jobbet hele natta.",
+   "de": "Sie hat offenbar die ganze Nacht gearbeitet."
+  },
+  {
+   "no": "Det er neppe noen hjemme nå.",
+   "de": "Es ist jetzt kaum jemand zu Hause."
+  },
+  {
+   "no": "Bandet skal visstnok spille i Oslo i sommer.",
+   "de": "Die Band soll angeblich diesen Sommer in Oslo spielen."
+  },
+  {
+   "no": "Ta med eventuelle spørsmål til møtet.",
+   "de": "Bringt eventuelle Fragen zur Besprechung mit."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M05-L03-E01",
+   "type": "reading",
+   "title": "Rykter om nytt kjøpesenter",
+   "text": [
+    {
+     "no": "Et stort kjøpesenter skal angivelig bygges ved E6 utenfor Hamar.",
+     "de": "An der E6 außerhalb von Hamar soll angeblich ein großes Einkaufszentrum gebaut werden."
+    },
+    {
+     "no": "Ifølge lokalavisen er investoren visstnok en svensk kjede.",
+     "de": "Laut Lokalzeitung ist der Investor angeblich eine schwedische Kette."
+    },
+    {
+     "no": "Kommunen har ennå ikke fått noen søknad, men det kommer sannsynligvis en før sommeren.",
+     "de": "Die Gemeinde hat noch keinen Antrag erhalten, aber vermutlich kommt einer vor dem Sommer."
+    },
+    {
+     "no": "Butikkene i sentrum er åpenbart bekymret.",
+     "de": "Die Geschäfte in der Innenstadt sind offensichtlich besorgt."
+    },
+    {
+     "no": "– Et slikt senter vil utvilsomt ta kunder fra oss, sier en butikkeier.",
+     "de": "– Ein solches Zentrum wird uns zweifellos Kunden wegnehmen, sagt ein Ladenbesitzer."
+    },
+    {
+     "no": "Om senteret faktisk blir bygget, er likevel høyst usikkert.",
+     "de": "Ob das Zentrum tatsächlich gebaut wird, ist dennoch höchst unsicher."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Woher stammt die Information über den Investor?",
+     "options": [
+      "Aus der Lokalzeitung",
+      "Von der Gemeinde",
+      "Vom Investor selbst"
+     ],
+     "answer": "Aus der Lokalzeitung"
+    },
+    {
+     "q": "Hat die Gemeinde schon einen Antrag?",
+     "options": [
+      "Nein, noch nicht",
+      "Ja, seit gestern",
+      "Ja, seit einem Jahr"
+     ],
+     "answer": "Nein, noch nicht"
+    },
+    {
+     "q": "Warum steht «angivelig» im ersten Satz?",
+     "options": [
+      "Es ist nur ein Gerücht.",
+      "Es ist sicher.",
+      "Es ist schon gebaut."
+     ],
+     "answer": "Es ist nur ein Gerücht."
+    }
+   ]
+  },
+  {
+   "id": "B2-M05-L03-E02",
+   "type": "choose_word",
+   "sentence": "Han er ___ syk, men jeg så ham på kafé.",
+   "sentenceTranslation": "Er ist angeblich krank, aber ich habe ihn im Café gesehen.",
+   "options": [
+    "angivelig",
+    "utvilsomt",
+    "eventuelt"
+   ],
+   "answer": "angivelig",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E03",
+   "type": "choose_word",
+   "sentence": "Ring meg ___ i kveld.",
+   "sentenceTranslation": "Ruf mich ggf. heute Abend an.",
+   "options": [
+    "eventuelt",
+    "utvilsomt",
+    "neppe"
+   ],
+   "answer": "eventuelt",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det skjer ___ – det er nesten umulig.",
+   "sentenceTranslation": "Das passiert kaum – es ist fast unmöglich.",
+   "options": [
+    "neppe",
+    "trolig",
+    "åpenbart"
+   ],
+   "answer": "neppe",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hun er ___ den beste kandidaten.",
+   "sentenceTranslation": "Sie ist zweifellos die beste Kandidatin.",
+   "options": [
+    "utvilsomt",
+    "muligens",
+    "visstnok"
+   ],
+   "answer": "utvilsomt",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E06",
+   "type": "choose_word",
+   "sentence": "Sannsynligvis ___ han ikke.",
+   "sentenceTranslation": "Wahrscheinlich kommt er nicht.",
+   "options": [
+    "kommer",
+    "han kommer",
+    "komme"
+   ],
+   "answer": "kommer",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det er ___ noen igjen.",
+   "sentenceTranslation": "Es ist kaum jemand übrig.",
+   "options": [
+    "knapt",
+    "knapp",
+    "knappe"
+   ],
+   "answer": "knapt",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E08",
+   "type": "choose_word",
+   "prompt": "Skala",
+   "question": "Welches Adverb drückt die größte Gewissheit aus?",
+   "questionLang": "de",
+   "options": [
+    "utvilsomt",
+    "antakelig",
+    "muligens"
+   ],
+   "answer": "utvilsomt",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E09",
+   "type": "choose_word",
+   "prompt": "Quelle",
+   "question": "Welches Adverb zeigt, dass man es nur gehört hat?",
+   "questionLang": "de",
+   "options": [
+    "visstnok",
+    "åpenbart",
+    "sannsynligvis"
+   ],
+   "answer": "visstnok",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg kommer eventuelt, men jeg vet ikke ennå. (gemeint: vielleicht)",
+   "accepted": [
+    "Jeg kommer kanskje, men jeg vet ikke ennå."
+   ],
+   "errorKind": "meaning",
+   "explanation": "eventuelt ≠ vielleicht.",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E11",
+   "type": "fix_error",
+   "question": "Trolig møtet blir utsatt.",
+   "accepted": [
+    "Trolig blir møtet utsatt."
+   ],
+   "errorKind": "order",
+   "explanation": "Adverb vorn → Inversion.",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E12",
+   "type": "fix_error",
+   "question": "Han kommer ikke sannsynligvis.",
+   "accepted": [
+    "Han kommer sannsynligvis ikke."
+   ],
+   "errorKind": "order",
+   "explanation": "Modaladverb vor ikke.",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E13",
+   "type": "translate_to_no",
+   "question": "Er hat offensichtlich die E-Mail nicht gelesen.",
+   "accepted": [
+    "Han har åpenbart ikke lest e-posten.",
+    "Han har tydeligvis ikke lest e-posten."
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E14",
+   "type": "translate_to_no",
+   "question": "Es wird vermutlich regnen.",
+   "accepted": [
+    "Det blir antakelig regn.",
+    "Det kommer antakelig til å regne.",
+    "Det blir sannsynligvis regn.",
+    "Det blir trolig regn."
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E15",
+   "type": "translate_to_no",
+   "question": "Möglicherweise ist es ein Fehler.",
+   "accepted": [
+    "Muligens er det en feil.",
+    "Det er muligens en feil."
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E16",
+   "type": "translate_to_de",
+   "question": "Om senteret faktisk blir bygget, er likevel høyst usikkert.",
+   "accepted": [
+    "Ob das Zentrum tatsächlich gebaut wird, ist dennoch höchst unsicher.",
+    "Ob das Zentrum wirklich gebaut wird, ist trotzdem höchst unsicher."
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E17",
+   "type": "word_input",
+   "question": "zweifellos",
+   "accepted": [
+    "utvilsomt",
+    "uten tvil"
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E18",
+   "type": "word_input",
+   "question": "angeblich",
+   "accepted": [
+    "angivelig",
+    "visstnok"
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E19",
+   "type": "word_input",
+   "question": "gegebenenfalls",
+   "accepted": [
+    "eventuelt"
+   ],
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M05-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was soll gebaut werden?",
+   "audio": "Et stort kjøpesenter skal angivelig bygges ved E6 utenfor Hamar.",
+   "options": [
+    "Ein Einkaufszentrum",
+    "Eine Schule",
+    "Ein Krankenhaus"
+   ],
+   "answer": "Ein Einkaufszentrum"
+  },
+  {
+   "id": "B2-M05-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wer ist besorgt?",
+   "audio": "Butikkene i sentrum er åpenbart bekymret.",
+   "options": [
+    "Die Geschäfte in der Innenstadt",
+    "Die Gemeinde",
+    "Die Schweden"
+   ],
+   "answer": "Die Geschäfte in der Innenstadt"
+  },
+  {
+   "id": "B2-M05-L03-E22",
+   "type": "dictation",
+   "audio": "Møtet blir antakelig utsatt til neste uke.",
+   "explanation": "Die Besprechung wird vermutlich auf nächste Woche verschoben."
+  },
+  {
+   "id": "B2-M05-L03-E23",
+   "type": "dictation",
+   "audio": "Han er angivelig millionær.",
+   "explanation": "Er ist angeblich Millionär."
+  },
+  {
+   "id": "B2-M05-L03-E24",
+   "type": "retell",
+   "task": "Fasse den Text über das Einkaufszentrum in 5–6 Sätzen zusammen. Achte darauf, den Grad der Gewissheit genau wiederzugeben (angivelig, visstnok, sannsynligvis, utvilsomt).",
+   "useWords": [
+    "angivelig",
+    "visstnok",
+    "sannsynligvis",
+    "åpenbart",
+    "usikkert"
+   ],
+   "sample": "Utenfor Hamar skal det angivelig bygges et stort kjøpesenter. Investoren er visstnok en svensk kjede, men det er ikke bekreftet. Kommunen har ikke fått noen søknad ennå, men den kommer sannsynligvis før sommeren. Butikkeierne i sentrum er åpenbart bekymret og mener at senteret utvilsomt vil ta kunder fra dem. Det er likevel høyst usikkert om senteret faktisk blir bygget.",
+   "criteria": [
+    "Gewissheitsgrad korrekt wiedergegeben.",
+    "Vollständig.",
+    "Wortstellung der Adverbien."
+   ],
+   "text": [
+    "Et stort kjøpesenter skal angivelig bygges ved E6 utenfor Hamar.",
+    "Ifølge lokalavisen er investoren visstnok en svensk kjede.",
+    "Kommunen har ennå ikke fått noen søknad, men det kommer sannsynligvis en før sommeren.",
+    "Butikkene i sentrum er åpenbart bekymret.",
+    "– Et slikt senter vil utvilsomt ta kunder fra oss, sier en butikkeier.",
+    "Om senteret faktisk blir bygget, er likevel høyst usikkert."
+   ]
+  },
+  {
+   "id": "B2-M05-L03-E25",
+   "type": "speak_record",
+   "text": "Han er angivelig syk, men han kommer sannsynligvis i morgen.",
+   "translation": "Er ist angeblich krank, aber er kommt wahrscheinlich morgen."
+  }
+ ]
+}

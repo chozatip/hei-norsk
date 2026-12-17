@@ -1452,31 +1452,96 @@
      "id": "B2-M01",
      "number": 1,
      "title": "Komplexe grammatische Konstruktionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M01-L01",
+       "title": "Setninger i setninger: komplexe Satzgefüge"
+      },
+      {
+       "id": "B2-M01-L02",
+       "title": "Uten å ha sett: erweiterte Infinitive"
+      },
+      {
+       "id": "B2-M01-L03",
+       "title": "Det var hun som …: Spaltsätze"
+      }
+     ]
     },
     {
      "id": "B2-M02",
      "number": 2,
      "title": "Wortstellung vertieft",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M02-L01",
+       "title": "Jo, nok, vel, ikke: Adverbien in Reihe"
+      },
+      {
+       "id": "B2-M02-L02",
+       "title": "Jeg så ham ikke: Pronomen vor ikke"
+      },
+      {
+       "id": "B2-M02-L03",
+       "title": "Det står en mann ute: Informationsstruktur"
+      }
+     ]
     },
     {
      "id": "B2-M03",
      "number": 3,
      "title": "Stilistische Unterschiede der Zeitformen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M03-L01",
+       "title": "Har skjedd eller skjedde? Zeiten in Nachrichten"
+      },
+      {
+       "id": "B2-M03-L02",
+       "title": "Så kommer det en bjørn: lebendig erzählen"
+      },
+      {
+       "id": "B2-M03-L03",
+       "title": "Det var hyggelig! Präteritum mit Gegenwartsbezug"
+      }
+     ]
     },
     {
      "id": "B2-M04",
      "number": 4,
      "title": "Erweiterte Bedingungssätze",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M04-L01",
+       "title": "Kommer du, så kommer jeg: Bedingung ohne hvis"
+      },
+      {
+       "id": "B2-M04-L02",
+       "title": "Med mindre, i tilfelle, forutsatt at"
+      },
+      {
+       "id": "B2-M04-L03",
+       "title": "Hadde jeg lært det før … gemischte Zeitebenen"
+      }
+     ]
     },
     {
      "id": "B2-M05",
      "number": 5,
      "title": "Modalität und Bedeutungsnuancen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M05-L01",
+       "title": "Det kunne vært en idé: vorsichtig formulieren"
+      },
+      {
+       "id": "B2-M05-L02",
+       "title": "Du må gjerne! Die vielen Gesichter von «må»"
+      },
+      {
+       "id": "B2-M05-L03",
+       "title": "Åpenbart, angivelig, muligens: Gewissheit abstufen"
+      }
+     ]
     },
     {
      "id": "B2-M06",

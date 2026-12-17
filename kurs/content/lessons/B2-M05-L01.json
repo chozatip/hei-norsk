@@ -1,0 +1,540 @@
+{
+ "id": "B2-M05-L01",
+ "level": "B2",
+ "module": 5,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Det kunne vært en idé: vorsichtig formulieren",
+ "objectives": [
+  "Vorschläge und Meinungen mit kunne, ville, skulle abschwächen",
+  "Feste Wendungen wie «Det skulle bare mangle» verstehen",
+  "Diplomatisch statt direkt formulieren"
+ ],
+ "prerequisites": [
+  "B2-M04-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-modal-forsiktighet",
+   "title": "Abschwächung mit Modalverben im Präteritum",
+   "explanation": [
+    "Das Präteritum der Modalverben macht Aussagen vorsichtiger und höflicher – ähnlich wie der deutsche Konjunktiv II.",
+    "kunne + (ha) Partizip: Vorschlag: Det kunne vært en idé å spørre sjefen. (Es wäre vielleicht eine Idee, …) – Vi kunne jo prøve. (Wir könnten es ja versuchen.)",
+    "ville + tro/si/anta: vorsichtige Meinung: Jeg ville tro at det tar en uke. (Ich würde meinen, …) – Jeg ville ikke si at det er feil, men …",
+    "skulle: Det skulle ikke forundre meg. (Es würde mich nicht wundern.) – Det skulle bare mangle! (Das ist doch selbstverständlich!)",
+    "Kurzform ohne «ha»: Det kunne vært = Det kunne ha vært. Beide sind korrekt; die kurze Form ist im Alltag häufiger.",
+    "Vergleich: «Du må spørre sjefen.» (direkt) → «Det kunne kanskje vært lurt å spørre sjefen.» (diplomatisch)."
+   ],
+   "table": {
+    "head": [
+     "direkt",
+     "vorsichtig"
+    ],
+    "rows": [
+     [
+      "Vi må endre planen.",
+      "Vi kunne kanskje endre planen litt."
+     ],
+     [
+      "Det tar en uke.",
+      "Jeg ville tro at det tar en uke."
+     ],
+     [
+      "Det er feil.",
+      "Jeg ville ikke si at det er helt riktig."
+     ],
+     [
+      "Selvfølgelig!",
+      "Det skulle bare mangle!"
+     ],
+     [
+      "Jeg tror han slutter.",
+      "Det skulle ikke forundre meg om han slutter."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det kunne vært lurt å bestille billetter i dag.",
+     "de": "Es wäre vielleicht klug, heute Karten zu bestellen."
+    },
+    {
+     "no": "Jeg ville anta at prisen stiger.",
+     "de": "Ich würde annehmen, dass der Preis steigt."
+    },
+    {
+     "no": "– Takk for hjelpen! – Det skulle bare mangle!",
+     "de": "– Danke für die Hilfe! – Aber selbstverständlich!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg ville tror at …",
+     "right": "Jeg ville tro at …",
+     "why": "Nach ville: Infinitiv."
+    },
+    {
+     "wrong": "Det kunne være vært en idé.",
+     "right": "Det kunne vært en idé.",
+     "why": "Entweder kunne vært oder kunne ha vært."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "anta",
+   "translation": "annehmen, vermuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "antar",
+    "preteritum": "antok",
+    "perfektum": "har antatt"
+   },
+   "example": "Jeg antar at du er sulten.",
+   "exampleTranslation": "Ich nehme an, dass du Hunger hast."
+  },
+  {
+   "word": "forundre",
+   "translation": "wundern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forundrer",
+    "preteritum": "forundret",
+    "perfektum": "har forundret"
+   },
+   "example": "Det forundrer meg ikke.",
+   "exampleTranslation": "Das wundert mich nicht."
+  },
+  {
+   "word": "foreslå",
+   "translation": "vorschlagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "foreslår",
+    "preteritum": "foreslo",
+    "perfektum": "har foreslått"
+   },
+   "example": "Jeg foreslår at vi tar en pause.",
+   "exampleTranslation": "Ich schlage vor, dass wir eine Pause machen."
+  },
+  {
+   "word": "vurdere",
+   "translation": "erwägen, beurteilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vurderer",
+    "preteritum": "vurderte",
+    "perfektum": "har vurdert"
+   },
+   "example": "Vi vurderer å flytte.",
+   "exampleTranslation": "Wir erwägen umzuziehen."
+  },
+  {
+   "word": "lur",
+   "translation": "klug, schlau",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lurt",
+    "plural": "lure"
+   },
+   "example": "Det er lurt å ta med regntøy.",
+   "exampleTranslation": "Es ist klug, Regenkleidung mitzunehmen."
+  },
+  {
+   "word": "diplomatisk",
+   "translation": "diplomatisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "diplomatisk",
+    "plural": "diplomatiske"
+   },
+   "example": "Hun svarte veldig diplomatisk.",
+   "exampleTranslation": "Sie antwortete sehr diplomatisch."
+  },
+  {
+   "word": "forslag",
+   "gender": "n",
+   "translation": "Vorschlag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forslaget",
+    "indefPl": "forslag",
+    "defPl": "forslagene"
+   },
+   "example": "Har du et bedre forslag?",
+   "exampleTranslation": "Hast du einen besseren Vorschlag?"
+  },
+  {
+   "word": "innvending",
+   "gender": "m",
+   "translation": "Einwand",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innvendingen",
+    "indefPl": "innvendinger",
+    "defPl": "innvendingene"
+   },
+   "example": "Jeg har én innvending.",
+   "exampleTranslation": "Ich habe einen Einwand."
+  },
+  {
+   "word": "det skulle bare mangle",
+   "translation": "das ist doch selbstverständlich",
+   "partOfSpeech": "phrase",
+   "example": "– Kan du hjelpe meg? – Det skulle bare mangle!",
+   "exampleTranslation": "– Kannst du mir helfen? – Selbstverständlich!"
+  },
+  {
+   "word": "det skulle ikke forundre meg",
+   "translation": "es würde mich nicht wundern",
+   "partOfSpeech": "phrase",
+   "example": "Det skulle ikke forundre meg om det snør i morgen.",
+   "exampleTranslation": "Es würde mich nicht wundern, wenn es morgen schneit."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi kunne jo ta toget i stedet.",
+   "de": "Wir könnten ja stattdessen den Zug nehmen."
+  },
+  {
+   "no": "Jeg ville ikke si at det er umulig, men det blir vanskelig.",
+   "de": "Ich würde nicht sagen, dass es unmöglich ist, aber es wird schwierig."
+  },
+  {
+   "no": "Det kunne kanskje vært en idé å vente til våren.",
+   "de": "Es wäre vielleicht eine Idee, bis zum Frühjahr zu warten."
+  },
+  {
+   "no": "Det skulle ikke forundre meg om han kommer for sent igjen.",
+   "de": "Es würde mich nicht wundern, wenn er wieder zu spät kommt."
+  },
+  {
+   "no": "Jeg ville tro at de fleste er enige.",
+   "de": "Ich würde meinen, dass die meisten einverstanden sind."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På avdelingsmøtet",
+   "situation": "Ein Team bespricht einen Zeitplan.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Leder",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kan vi bli ferdige med prosjektet innen mars?",
+     "translation": "Können wir das Projekt bis März abschließen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg ville ikke si at det er umulig, men det blir stramt.",
+     "translation": "Ich würde nicht sagen, dass es unmöglich ist, aber es wird knapp."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva foreslår du?",
+     "translation": "Was schlägst du vor?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det kunne kanskje vært en idé å leie inn en konsulent.",
+     "translation": "Es wäre vielleicht eine Idee, einen Berater hinzuzuziehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Det har vi ikke budsjett til, er jeg redd.",
+     "translation": "Dafür haben wir leider kein Budget, fürchte ich."
+    },
+    {
+     "speaker": "B",
+     "text": "Da kunne vi jo utsette fristen med to uker?",
+     "translation": "Dann könnten wir ja die Frist um zwei Wochen verschieben?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det skal jeg vurdere. Takk for innspillet!",
+     "translation": "Das werde ich prüfen. Danke für den Input!"
+    },
+    {
+     "speaker": "B",
+     "text": "Det skulle bare mangle.",
+     "translation": "Selbstverständlich."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M05-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det ___ vært en idé å spørre.",
+   "sentenceTranslation": "Es wäre vielleicht eine Idee zu fragen.",
+   "options": [
+    "kunne",
+    "kan",
+    "skal"
+   ],
+   "answer": "kunne",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ville ___ at det tar en uke.",
+   "sentenceTranslation": "Ich würde meinen, dass es eine Woche dauert.",
+   "options": [
+    "tro",
+    "tror",
+    "trodde"
+   ],
+   "answer": "tro",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E03",
+   "type": "choose_word",
+   "sentence": "– Takk! – Det skulle bare ___!",
+   "sentenceTranslation": "– Danke! – Selbstverständlich!",
+   "options": [
+    "mangle",
+    "mangler",
+    "manglet"
+   ],
+   "answer": "mangle",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det skulle ikke ___ meg.",
+   "sentenceTranslation": "Es würde mich nicht wundern.",
+   "options": [
+    "forundre",
+    "forandre",
+    "forundret"
+   ],
+   "answer": "forundre",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi ___ jo ta toget.",
+   "sentenceTranslation": "Wir könnten ja den Zug nehmen.",
+   "options": [
+    "kunne",
+    "kan ikke",
+    "skulle ha"
+   ],
+   "answer": "kunne",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det er ___ å bestille tidlig.",
+   "sentenceTranslation": "Es ist klug, früh zu bestellen.",
+   "options": [
+    "lurt",
+    "lur",
+    "lure"
+   ],
+   "answer": "lurt",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E07",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welcher Satz ist am diplomatischsten?",
+   "questionLang": "de",
+   "options": [
+    "Det kunne kanskje vært lurt å vente.",
+    "Vi må vente.",
+    "Vent!"
+   ],
+   "answer": "Det kunne kanskje vært lurt å vente.",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Det skulle bare mangle»?",
+   "questionLang": "de",
+   "options": [
+    "Das ist doch selbstverständlich.",
+    "Es fehlt nur noch etwas.",
+    "Das sollte fehlen."
+   ],
+   "answer": "Das ist doch selbstverständlich.",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg ville tror at det går bra.",
+   "accepted": [
+    "Jeg ville tro at det går bra."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach ville: Infinitiv.",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E10",
+   "type": "fix_error",
+   "question": "Det kunne være vært lurt.",
+   "accepted": [
+    "Det kunne vært lurt.",
+    "Det kunne ha vært lurt."
+   ],
+   "errorKind": "extra",
+   "explanation": "kunne (ha) vært.",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E11",
+   "type": "fix_error",
+   "question": "Det skulle ikke forundre meg hvis at han slutter.",
+   "accepted": [
+    "Det skulle ikke forundre meg om han slutter."
+   ],
+   "errorKind": "extra",
+   "explanation": "om/hvis ohne at.",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wir könnten ja den Bus nehmen.",
+   "accepted": [
+    "Vi kunne jo ta bussen."
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich würde annehmen, dass der Preis steigt.",
+   "accepted": [
+    "Jeg ville anta at prisen stiger.",
+    "Jeg ville tro at prisen stiger."
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E14",
+   "type": "translate_to_no",
+   "question": "Hast du einen besseren Vorschlag?",
+   "accepted": [
+    "Har du et bedre forslag?"
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E15",
+   "type": "translate_to_de",
+   "question": "Jeg ville ikke si at det er umulig, men det blir vanskelig.",
+   "accepted": [
+    "Ich würde nicht sagen, dass es unmöglich ist, aber es wird schwierig."
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E16",
+   "type": "word_input",
+   "question": "Einwand",
+   "accepted": [
+    "innvending"
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E17",
+   "type": "word_input",
+   "question": "erwägen",
+   "accepted": [
+    "vurdere"
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E18",
+   "type": "word_input",
+   "question": "vorschlagen",
+   "accepted": [
+    "foreslå"
+   ],
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M05-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was schlägt der Mitarbeiter zuerst vor?",
+   "audio": "Det kunne kanskje vært en idé å leie inn en konsulent.",
+   "options": [
+    "Einen Berater hinzuzuziehen",
+    "Das Projekt abzubrechen",
+    "Mehr Überstunden"
+   ],
+   "answer": "Einen Berater hinzuzuziehen"
+  },
+  {
+   "id": "B2-M05-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Um wie viel soll die Frist verschoben werden?",
+   "audio": "Da kunne vi jo utsette fristen med to uker?",
+   "options": [
+    "Zwei Wochen",
+    "Zwei Monate",
+    "Zwei Tage"
+   ],
+   "answer": "Zwei Wochen"
+  },
+  {
+   "id": "B2-M05-L01-E21",
+   "type": "dictation",
+   "audio": "Det kunne vært lurt å bestille billetter i dag.",
+   "explanation": "Es wäre vielleicht klug, heute Karten zu bestellen."
+  },
+  {
+   "id": "B2-M05-L01-E22",
+   "type": "dictation",
+   "audio": "Det skulle ikke forundre meg om det snør i morgen.",
+   "explanation": "Es würde mich nicht wundern, wenn es morgen schneit."
+  },
+  {
+   "id": "B2-M05-L01-E23",
+   "type": "open_question",
+   "task": "Formuliere diese direkten Sätze diplomatisch um: 1. Vi må endre planen. 2. Det tar minst en måned. 3. Ideen din er dårlig. 4. Du må ringe kunden. 5. Han kommer sikkert for sent.",
+   "useWords": [
+    "kunne kanskje",
+    "Jeg ville tro",
+    "Jeg ville ikke si",
+    "Det kunne vært lurt",
+    "Det skulle ikke forundre meg"
+   ],
+   "sample": "1. Vi kunne kanskje endre planen litt. 2. Jeg ville tro at det tar minst en måned. 3. Jeg ville ikke si at ideen er dårlig, men jeg har en innvending. 4. Det kunne vært lurt å ringe kunden. 5. Det skulle ikke forundre meg om han kommer for sent.",
+   "criteria": [
+    "Alle fünf abgeschwächt.",
+    "Korrekte Modalformen."
+   ]
+  },
+  {
+   "id": "B2-M05-L01-E24",
+   "type": "speak_record",
+   "text": "Jeg ville ikke si at det er umulig, men det kunne vært lurt å vente.",
+   "translation": "Ich würde nicht sagen, dass es unmöglich ist, aber es wäre klug zu warten."
+  }
+ ]
+}

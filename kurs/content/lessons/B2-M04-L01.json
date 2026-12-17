@@ -1,0 +1,560 @@
+{
+ "id": "B2-M04-L01",
+ "level": "B2",
+ "module": 4,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Kommer du, så kommer jeg: Bedingung ohne hvis",
+ "objectives": [
+  "Bedingungssätze mit Verb an erster Stelle bilden",
+  "«Skulle det …» für unwahrscheinliche Bedingungen verwenden",
+  "Hadde/Var-Inversion bei irrealen Bedingungen erkennen"
+ ],
+ "prerequisites": [
+  "B2-M03-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-betingelse-inversjon",
+   "title": "Bedingung durch Inversion",
+   "explanation": [
+    "Statt «hvis» kann das Verb an den Satzanfang treten – wie im Deutschen «Kommst du, (dann) komme ich»: Kommer du, så kommer jeg.",
+    "Im Hauptsatz danach steht oft «så»: Regner det, så blir vi hjemme. «så» kann auch wegfallen: Regner det, blir vi hjemme.",
+    "Unwahrscheinliche Bedingung mit «skulle»: Skulle det oppstå problemer, kan du ringe meg. (Sollten Probleme auftreten, …) – typisch in formellen Texten und E-Mails.",
+    "Irreale Bedingung mit «hadde» oder «var»: Hadde jeg visst det, ville jeg ha hjulpet deg. – Var jeg deg, ville jeg sagt ja.",
+    "Mit Inversion steht kein «hvis» und keine Nebensatzstellung: Hadde jeg ikke vært syk … (nicht: *Hadde ikke jeg …, wenn das Subjekt ein Pronomen ist, steht es direkt nach dem Verb)."
+   ],
+   "table": {
+    "head": [
+     "mit hvis",
+     "mit Inversion"
+    ],
+    "rows": [
+     [
+      "Hvis du kommer, så kommer jeg.",
+      "Kommer du, så kommer jeg."
+     ],
+     [
+      "Hvis det skulle regne, …",
+      "Skulle det regne, …"
+     ],
+     [
+      "Hvis jeg hadde visst det, …",
+      "Hadde jeg visst det, …"
+     ],
+     [
+      "Hvis jeg var deg, …",
+      "Var jeg deg, …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Skulle du ha spørsmål, er det bare å ta kontakt.",
+     "de": "Sollten Sie Fragen haben, melden Sie sich einfach."
+    },
+    {
+     "no": "Hadde vi dratt tidligere, hadde vi rukket ferja.",
+     "de": "Wären wir früher losgefahren, hätten wir die Fähre erreicht."
+    },
+    {
+     "no": "Var jeg deg, ville jeg tatt jobben.",
+     "de": "Wäre ich du, würde ich den Job nehmen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Skulle du har spørsmål, …",
+     "right": "Skulle du ha spørsmål, …",
+     "why": "Nach skulle: Infinitiv."
+    },
+    {
+     "wrong": "Hvis hadde jeg visst det, …",
+     "right": "Hadde jeg visst det, …",
+     "why": "Inversion ohne hvis."
+    },
+    {
+     "wrong": "Hadde jeg visst det, jeg ville ha kommet.",
+     "right": "Hadde jeg visst det, ville jeg ha kommet.",
+     "why": "Hauptsatz nach Nebensatz: Verb zuerst."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "oppstå",
+   "translation": "entstehen, auftreten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppstår",
+    "preteritum": "oppsto",
+    "perfektum": "har oppstått"
+   },
+   "example": "Det har oppstått en feil.",
+   "exampleTranslation": "Es ist ein Fehler aufgetreten."
+  },
+  {
+   "word": "rekke",
+   "translation": "erreichen, schaffen (zeitlich)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rekker",
+    "preteritum": "rakk",
+    "perfektum": "har rukket"
+   },
+   "example": "Vi rakk ikke bussen.",
+   "exampleTranslation": "Wir haben den Bus nicht erwischt."
+  },
+  {
+   "word": "ta kontakt",
+   "translation": "Kontakt aufnehmen, sich melden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar kontakt",
+    "preteritum": "tok kontakt",
+    "perfektum": "har tatt kontakt"
+   },
+   "example": "Ta gjerne kontakt hvis du lurer på noe.",
+   "exampleTranslation": "Melde dich gern, wenn du Fragen hast."
+  },
+  {
+   "word": "angre",
+   "translation": "bereuen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "angrer",
+    "preteritum": "angret",
+    "perfektum": "har angret"
+   },
+   "example": "Jeg angrer ikke på noe.",
+   "exampleTranslation": "Ich bereue nichts."
+  },
+  {
+   "word": "forsinkelse",
+   "gender": "m",
+   "translation": "Verspätung, Verzögerung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forsinkelsen",
+    "indefPl": "forsinkelser",
+    "defPl": "forsinkelsene"
+   },
+   "example": "Vi beklager forsinkelsen.",
+   "exampleTranslation": "Wir bedauern die Verspätung."
+  },
+  {
+   "word": "ferje",
+   "gender": "m",
+   "translation": "Fähre",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ferjen",
+    "indefPl": "ferjer",
+    "defPl": "ferjene",
+    "defSgAlt": "ferja"
+   },
+   "example": "Ferja går hver halvtime.",
+   "exampleTranslation": "Die Fähre fährt jede halbe Stunde."
+  },
+  {
+   "word": "vilkår",
+   "gender": "n",
+   "translation": "Bedingung, Voraussetzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vilkåret",
+    "indefPl": "vilkår",
+    "defPl": "vilkårene"
+   },
+   "example": "Les vilkårene nøye.",
+   "exampleTranslation": "Lies die Bedingungen genau."
+  },
+  {
+   "word": "ubeleilig",
+   "translation": "ungelegen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ubeleilig",
+    "plural": "ubeleilige"
+   },
+   "example": "Beklager at jeg ringer på et ubeleilig tidspunkt.",
+   "exampleTranslation": "Entschuldigung, dass ich zu einem ungünstigen Zeitpunkt anrufe."
+  },
+  {
+   "word": "det er bare å",
+   "translation": "man muss nur …, einfach …",
+   "partOfSpeech": "phrase",
+   "example": "Er det noe, er det bare å si fra.",
+   "exampleTranslation": "Wenn etwas ist, sag einfach Bescheid."
+  },
+  {
+   "word": "si fra",
+   "translation": "Bescheid sagen",
+   "partOfSpeech": "phrase",
+   "example": "Si fra hvis du trenger hjelp.",
+   "exampleTranslation": "Sag Bescheid, wenn du Hilfe brauchst."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Blir det fint vær, griller vi.",
+   "de": "Wird das Wetter schön, grillen wir."
+  },
+  {
+   "no": "Skulle det oppstå forsinkelser, vil du få en SMS.",
+   "de": "Sollte es zu Verspätungen kommen, bekommst du eine SMS."
+  },
+  {
+   "no": "Hadde du sagt fra, kunne jeg ha hentet deg.",
+   "de": "Hättest du Bescheid gesagt, hätte ich dich abholen können."
+  },
+  {
+   "no": "Var det ikke for deg, hadde jeg gitt opp.",
+   "de": "Wärst du nicht gewesen, hätte ich aufgegeben."
+  },
+  {
+   "no": "Har du tid, så stikk innom!",
+   "de": "Wenn du Zeit hast, schau vorbei!"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M04-L01-E01",
+   "type": "reading",
+   "title": "E-post fra utleieren",
+   "text": [
+    {
+     "no": "Hei, og velkommen til hytta!",
+     "de": "Hallo und willkommen in der Hütte!"
+    },
+    {
+     "no": "Nøkkelen ligger i nøkkelboksen ved døra. Koden får du på SMS.",
+     "de": "Der Schlüssel liegt im Schlüsselkasten an der Tür. Den Code bekommst du per SMS."
+    },
+    {
+     "no": "Skulle strømmen gå, finner du sikringsskapet i gangen.",
+     "de": "Sollte der Strom ausfallen, findest du den Sicherungskasten im Flur."
+    },
+    {
+     "no": "Blir det kaldt, er det ved i boden.",
+     "de": "Wird es kalt, ist Holz im Schuppen."
+    },
+    {
+     "no": "Skulle det oppstå andre problemer, er det bare å ringe meg.",
+     "de": "Sollten andere Probleme auftreten, ruf mich einfach an."
+    },
+    {
+     "no": "Hadde jeg vært hjemme, ville jeg ha møtt dere selv, men jeg er dessverre i Bergen denne uka.",
+     "de": "Wäre ich zu Hause, hätte ich euch selbst empfangen, aber ich bin diese Woche leider in Bergen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wo ist der Schlüssel?",
+     "options": [
+      "Im Schlüsselkasten an der Tür",
+      "Unter der Matte",
+      "Beim Nachbarn"
+     ],
+     "answer": "Im Schlüsselkasten an der Tür"
+    },
+    {
+     "q": "Was tun, wenn es kalt wird?",
+     "options": [
+      "Holz aus dem Schuppen holen",
+      "Den Vermieter anrufen",
+      "Die Heizung reparieren"
+     ],
+     "answer": "Holz aus dem Schuppen holen"
+    },
+    {
+     "q": "Warum empfängt der Vermieter die Gäste nicht selbst?",
+     "options": [
+      "Er ist in Bergen.",
+      "Er ist krank.",
+      "Er hat keine Zeit."
+     ],
+     "answer": "Er ist in Bergen."
+    }
+   ]
+  },
+  {
+   "id": "B2-M04-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ du tid, så stikk innom!",
+   "sentenceTranslation": "Hast du Zeit, schau vorbei!",
+   "options": [
+    "Har",
+    "Hvis",
+    "Hadde"
+   ],
+   "answer": "Har",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E03",
+   "type": "choose_word",
+   "sentence": "Skulle du ___ spørsmål, ta kontakt.",
+   "sentenceTranslation": "Solltest du Fragen haben, melde dich.",
+   "options": [
+    "ha",
+    "har",
+    "hatt"
+   ],
+   "answer": "ha",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ jeg visst det, ville jeg ha hjulpet deg.",
+   "sentenceTranslation": "Hätte ich das gewusst, hätte ich dir geholfen.",
+   "options": [
+    "Hadde",
+    "Har",
+    "Hvis"
+   ],
+   "answer": "Hadde",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ jeg deg, ville jeg tatt jobben.",
+   "sentenceTranslation": "Wäre ich du, würde ich den Job nehmen.",
+   "options": [
+    "Var",
+    "Er",
+    "Blir"
+   ],
+   "answer": "Var",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E06",
+   "type": "choose_word",
+   "sentence": "Regner det, ___ blir vi hjemme.",
+   "sentenceTranslation": "Regnet es, bleiben wir zu Hause.",
+   "options": [
+    "så",
+    "da så",
+    "hvis"
+   ],
+   "answer": "så",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E07",
+   "type": "choose_word",
+   "sentence": "Vi ___ ikke ferja.",
+   "sentenceTranslation": "Wir haben die Fähre nicht erreicht.",
+   "options": [
+    "rakk",
+    "rekket",
+    "rukket"
+   ],
+   "answer": "rakk",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E08",
+   "type": "make_question",
+   "prompt": "Inversion",
+   "question": "Hvis du kommer, så kommer jeg.",
+   "questionNote": "Ohne hvis, mit Inversion.",
+   "accepted": [
+    "Kommer du, så kommer jeg.",
+    "Kommer du, kommer jeg."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E09",
+   "type": "make_question",
+   "prompt": "Inversion",
+   "question": "Hvis det skulle regne, avlyser vi.",
+   "questionNote": "Ohne hvis, mit Inversion.",
+   "accepted": [
+    "Skulle det regne, avlyser vi.",
+    "Skulle det regne, så avlyser vi."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E10",
+   "type": "make_question",
+   "prompt": "Inversion",
+   "question": "Hvis jeg hadde visst det, hadde jeg ikke kommet.",
+   "questionNote": "Ohne hvis, mit Inversion.",
+   "accepted": [
+    "Hadde jeg visst det, hadde jeg ikke kommet."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E11",
+   "type": "fix_error",
+   "question": "Hvis hadde vi dratt tidligere, hadde vi rukket det.",
+   "accepted": [
+    "Hadde vi dratt tidligere, hadde vi rukket det."
+   ],
+   "errorKind": "extra",
+   "explanation": "Inversion ohne hvis.",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E12",
+   "type": "fix_error",
+   "question": "Skulle du trenger hjelp, si fra.",
+   "accepted": [
+    "Skulle du trenge hjelp, si fra."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach skulle: Infinitiv.",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E13",
+   "type": "fix_error",
+   "question": "Var jeg deg, jeg ville sagt ja.",
+   "accepted": [
+    "Var jeg deg, ville jeg sagt ja."
+   ],
+   "errorKind": "order",
+   "explanation": "Hauptsatz: Verb vor Subjekt.",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E14",
+   "type": "translate_to_no",
+   "question": "Sollten Sie Fragen haben, melden Sie sich einfach.",
+   "accepted": [
+    "Skulle du ha spørsmål, er det bare å ta kontakt.",
+    "Skulle dere ha spørsmål, er det bare å ta kontakt.",
+    "Skulle du ha spørsmål, ta kontakt."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E15",
+   "type": "translate_to_no",
+   "question": "Wird das Wetter schön, grillen wir.",
+   "accepted": [
+    "Blir det fint vær, griller vi.",
+    "Blir det fint vær, så griller vi."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E16",
+   "type": "translate_to_no",
+   "question": "Wäre ich du, würde ich Ja sagen.",
+   "accepted": [
+    "Var jeg deg, ville jeg sagt ja.",
+    "Var jeg deg, ville jeg ha sagt ja."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E17",
+   "type": "translate_to_de",
+   "question": "Hadde du sagt fra, kunne jeg ha hentet deg.",
+   "accepted": [
+    "Hättest du Bescheid gesagt, hätte ich dich abholen können."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E18",
+   "type": "word_input",
+   "question": "Verspätung",
+   "accepted": [
+    "forsinkelse"
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E19",
+   "type": "word_input",
+   "question": "bereuen",
+   "accepted": [
+    "angre"
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E20",
+   "type": "word_input",
+   "question": "Bescheid sagen",
+   "accepted": [
+    "si fra",
+    "si ifra"
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M04-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was tun, wenn der Strom ausfällt?",
+   "audio": "Skulle strømmen gå, finner du sikringsskapet i gangen.",
+   "options": [
+    "Den Sicherungskasten im Flur suchen",
+    "Den Vermieter anrufen",
+    "Kerzen anzünden"
+   ],
+   "answer": "Den Sicherungskasten im Flur suchen"
+  },
+  {
+   "id": "B2-M04-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was wäre passiert?",
+   "audio": "Hadde vi dratt tidligere, hadde vi rukket ferja.",
+   "options": [
+    "Sie hätten die Fähre erreicht.",
+    "Sie hätten das Auto verkauft.",
+    "Sie wären zu Hause geblieben."
+   ],
+   "answer": "Sie hätten die Fähre erreicht."
+  },
+  {
+   "id": "B2-M04-L01-E23",
+   "type": "dictation",
+   "audio": "Skulle det oppstå problemer, er det bare å ringe meg.",
+   "explanation": "Sollten Probleme auftreten, ruf mich einfach an."
+  },
+  {
+   "id": "B2-M04-L01-E24",
+   "type": "dictation",
+   "audio": "Hadde jeg visst det, ville jeg ha hjulpet deg.",
+   "explanation": "Hätte ich das gewusst, hätte ich dir geholfen."
+  },
+  {
+   "id": "B2-M04-L01-E25",
+   "type": "write_message",
+   "task": "Du vermietest deine Wohnung für eine Woche. Schreibe den Gästen eine Nachricht (60–80 Wörter) mit praktischen Hinweisen. Benutze mindestens drei Bedingungen ohne «hvis» (Skulle …, Blir …, Har …).",
+   "useWords": [
+    "Skulle …",
+    "Blir det …",
+    "Er det …",
+    "det er bare å",
+    "si fra"
+   ],
+   "sample": "Hei og velkommen! Nøkkelen henger på kroken bak døra. Blir det kaldt, kan dere skru opp varmen med termostaten i stua. Skulle vaskemaskinen ikke starte, må dere trykke to ganger på startknappen. Er dere sultne den første kvelden, ligger det en god pizzarestaurant rett rundt hjørnet. Skulle det oppstå andre problemer, er det bare å sende meg en melding. Ha et fint opphold!",
+   "criteria": [
+    "Mindestens drei Inversions-Bedingungen.",
+    "Praktische Hinweise.",
+    "Freundlicher Ton."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M04-L01-E26",
+   "type": "speak_record",
+   "text": "Skulle det oppstå problemer, er det bare å si fra.",
+   "translation": "Sollten Probleme auftreten, sag einfach Bescheid."
+  }
+ ]
+}

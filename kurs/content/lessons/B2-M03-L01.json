@@ -1,0 +1,577 @@
+{
+ "id": "B2-M03-L01",
+ "level": "B2",
+ "module": 3,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Har skjedd eller skjedde? Zeiten in Nachrichten",
+ "objectives": [
+  "Den Wechsel von Perfekt zu Präteritum in Nachrichtentexten verstehen",
+  "Perfekt für Ergebnis und Neuigkeit, Präteritum für abgeschlossene Ereignisse bewusst einsetzen",
+  "Typische Zeitfehler deutschsprachiger Lernender vermeiden"
+ ],
+ "prerequisites": [
+  "B2-M02-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-perf-pret-stil",
+   "title": "Perfekt und Präteritum stilistisch",
+   "explanation": [
+    "Im Norwegischen ist der Unterschied strenger als im Deutschen: Präteritum, sobald ein Zeitpunkt in der Vergangenheit genannt oder mitgedacht wird (i går, i 2019, da jeg var liten).",
+    "Perfekt, wenn das Ergebnis jetzt wichtig ist oder kein Zeitpunkt genannt wird: Det har skjedd en ulykke. – Jeg har mistet nøkkelen.",
+    "Nachrichten beginnen typisch mit Perfekt (die Neuigkeit) und wechseln dann ins Präteritum (die Details): «Det har brent i Bergen sentrum. Brannen startet rundt klokka tre i natt.»",
+    "Perfekt auch für Erfahrungen im Leben: Har du vært i Tromsø? – Ja, jeg var der i fjor.",
+    "Mit «siden» (seit) und «i + Zeitraum» bis jetzt steht Perfekt: Jeg har bodd her i fem år (und wohne noch hier). Präteritum: Jeg bodde der i fem år (vorbei).",
+    "Deutsche Lernende sagen oft «Jeg har vært der i går» – falsch: Jeg var der i går."
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Zeit",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Neuigkeit, Ergebnis",
+      "Perfekt",
+      "Regjeringen har gått av."
+     ],
+     [
+      "Details, Zeitpunkt",
+      "Präteritum",
+      "Statsministeren ga beskjed i går kveld."
+     ],
+     [
+      "Erfahrung",
+      "Perfekt",
+      "Jeg har aldri sett nordlys."
+     ],
+     [
+      "bis jetzt",
+      "Perfekt",
+      "Vi har vært gift i ti år."
+     ],
+     [
+      "abgeschlossen",
+      "Präteritum",
+      "Vi var gift i ti år."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det har vært et jordskjelv i Japan. Skjelvet skjedde like etter midnatt.",
+     "de": "In Japan hat es ein Erdbeben gegeben. Das Beben ereignete sich kurz nach Mitternacht."
+    },
+    {
+     "no": "Jeg har bodd i Norge siden 2020.",
+     "de": "Ich wohne seit 2020 in Norwegen."
+    },
+    {
+     "no": "Hun jobbet i banken i tolv år.",
+     "de": "Sie hat zwölf Jahre in der Bank gearbeitet (jetzt nicht mehr)."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har vært der i går.",
+     "right": "Jeg var der i går.",
+     "why": "Zeitpunkt → Präteritum."
+    },
+    {
+     "wrong": "Jeg bor her siden 2020.",
+     "right": "Jeg har bodd her siden 2020.",
+     "why": "seit + bis jetzt → Perfekt."
+    },
+    {
+     "wrong": "Brannen har startet klokka tre i natt.",
+     "right": "Brannen startet klokka tre i natt.",
+     "why": "Detail mit Zeitpunkt → Präteritum."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "brenne",
+   "translation": "brennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "brenner",
+    "preteritum": "brant",
+    "perfektum": "har brent"
+   },
+   "example": "Det brant i et hus på Grünerløkka.",
+   "exampleTranslation": "In einem Haus in Grünerløkka hat es gebrannt."
+  },
+  {
+   "word": "melde",
+   "translation": "melden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "melder",
+    "preteritum": "meldte",
+    "perfektum": "har meldt"
+   },
+   "example": "Politiet melder om glatte veier.",
+   "exampleTranslation": "Die Polizei meldet glatte Straßen."
+  },
+  {
+   "word": "evakuere",
+   "translation": "evakuieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "evakuerer",
+    "preteritum": "evakuerte",
+    "perfektum": "har evakuert"
+   },
+   "example": "Femti beboere ble evakuert.",
+   "exampleTranslation": "Fünfzig Bewohner wurden evakuiert."
+  },
+  {
+   "word": "omkomme",
+   "translation": "ums Leben kommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "omkommer",
+    "preteritum": "omkom",
+    "perfektum": "har omkommet"
+   },
+   "example": "Ingen omkom i ulykken.",
+   "exampleTranslation": "Niemand kam bei dem Unfall ums Leben."
+  },
+  {
+   "word": "skade",
+   "translation": "verletzen, beschädigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skader",
+    "preteritum": "skadet",
+    "perfektum": "har skadet"
+   },
+   "example": "To personer ble lettere skadet.",
+   "exampleTranslation": "Zwei Personen wurden leicht verletzt."
+  },
+  {
+   "word": "brann",
+   "gender": "m",
+   "translation": "Brand, Feuer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "brannen",
+    "indefPl": "branner",
+    "defPl": "brannene"
+   },
+   "example": "Brannen ble slukket etter to timer.",
+   "exampleTranslation": "Der Brand wurde nach zwei Stunden gelöscht."
+  },
+  {
+   "word": "beboer",
+   "gender": "m",
+   "translation": "Bewohner(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beboeren",
+    "indefPl": "beboere",
+    "defPl": "beboerne"
+   },
+   "example": "Beboerne fikk ikke dra hjem.",
+   "exampleTranslation": "Die Bewohner durften nicht nach Hause."
+  },
+  {
+   "word": "jordskjelv",
+   "gender": "n",
+   "translation": "Erdbeben",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jordskjelvet",
+    "indefPl": "jordskjelv",
+    "defPl": "jordskjelvene"
+   },
+   "example": "Jordskjelvet var kraftig.",
+   "exampleTranslation": "Das Erdbeben war stark."
+  },
+  {
+   "word": "nødetat",
+   "gender": "m",
+   "translation": "Rettungsdienst (Polizei, Feuerwehr, Notarzt)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nødetaten",
+    "indefPl": "nødetater",
+    "defPl": "nødetatene"
+   },
+   "example": "Alle nødetatene rykket ut.",
+   "exampleTranslation": "Alle Rettungsdienste rückten aus."
+  },
+  {
+   "word": "rykke ut",
+   "translation": "ausrücken (Einsatzkräfte)",
+   "partOfSpeech": "phrase",
+   "example": "Brannvesenet rykket ut klokka 03.10.",
+   "exampleTranslation": "Die Feuerwehr rückte um 03.10 Uhr aus."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det har gått et snøras i Lyngen. Raset gikk i tolvtiden.",
+   "de": "In Lyngen ist eine Lawine abgegangen. Die Lawine ging gegen zwölf Uhr ab."
+  },
+  {
+   "no": "Har du noen gang vært på Svalbard?",
+   "de": "Warst du schon einmal auf Spitzbergen?"
+  },
+  {
+   "no": "Ja, jeg var der i 2018.",
+   "de": "Ja, ich war 2018 dort."
+  },
+  {
+   "no": "Vi har kjent hverandre i tjue år.",
+   "de": "Wir kennen uns seit zwanzig Jahren."
+  },
+  {
+   "no": "Han bodde i Paris i tre år før han flyttet hjem.",
+   "de": "Er wohnte drei Jahre in Paris, bevor er nach Hause zog."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M03-L01-E01",
+   "type": "reading",
+   "title": "Brann i sentrum",
+   "text": [
+    {
+     "no": "Det har brent i en bygård i Trondheim sentrum i natt.",
+     "de": "In der Nacht hat es in einem Mietshaus in der Innenstadt von Trondheim gebrannt."
+    },
+    {
+     "no": "Nødetatene fikk melding om brannen klokka 02.40.",
+     "de": "Die Rettungsdienste erhielten die Meldung über den Brand um 02.40 Uhr."
+    },
+    {
+     "no": "Femten beboere ble evakuert, og to personer ble sendt til legevakten med lettere skader.",
+     "de": "Fünfzehn Bewohner wurden evakuiert, und zwei Personen wurden mit leichten Verletzungen in die Notaufnahme gebracht."
+    },
+    {
+     "no": "Brannvesenet hadde kontroll over brannen etter halvannen time.",
+     "de": "Die Feuerwehr hatte den Brand nach anderthalb Stunden unter Kontrolle."
+    },
+    {
+     "no": "Politiet vet ennå ikke hva som har forårsaket brannen.",
+     "de": "Die Polizei weiß noch nicht, was den Brand verursacht hat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann kam die Meldung?",
+     "options": [
+      "Um 02.40 Uhr",
+      "Um 12.40 Uhr",
+      "Am Morgen"
+     ],
+     "answer": "Um 02.40 Uhr"
+    },
+    {
+     "q": "Wie viele Bewohner wurden evakuiert?",
+     "options": [
+      "Fünfzehn",
+      "Fünfzig",
+      "Zwei"
+     ],
+     "answer": "Fünfzehn"
+    },
+    {
+     "q": "Warum steht im letzten Satz Perfekt (har forårsaket)?",
+     "options": [
+      "Es gibt keinen Zeitpunkt; das Ergebnis ist jetzt wichtig.",
+      "Weil es die Zukunft ist.",
+      "Weil es ein Nebensatz ist."
+     ],
+     "answer": "Es gibt keinen Zeitpunkt; das Ergebnis ist jetzt wichtig."
+    }
+   ]
+  },
+  {
+   "id": "B2-M03-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ___ i Bergen i går.",
+   "sentenceTranslation": "Ich war gestern in Bergen.",
+   "options": [
+    "var",
+    "har vært",
+    "er"
+   ],
+   "answer": "var",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ her siden 2015.",
+   "sentenceTranslation": "Wir wohnen seit 2015 hier.",
+   "options": [
+    "har bodd",
+    "bor",
+    "bodde"
+   ],
+   "answer": "har bodd",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ en ulykke på E39.",
+   "sentenceTranslation": "Auf der E39 hat sich ein Unfall ereignet.",
+   "options": [
+    "har skjedd",
+    "skjer",
+    "skjedde i morgen"
+   ],
+   "answer": "har skjedd",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E05",
+   "type": "choose_word",
+   "sentence": "Ulykken ___ like etter klokka sju.",
+   "sentenceTranslation": "Der Unfall passierte kurz nach sieben Uhr.",
+   "options": [
+    "skjedde",
+    "har skjedd",
+    "skjer"
+   ],
+   "answer": "skjedde",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ du noen gang sett nordlys?",
+   "sentenceTranslation": "Hast du je Nordlicht gesehen?",
+   "options": [
+    "Har",
+    "Så",
+    "Er"
+   ],
+   "answer": "Har",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hun ___ i banken i tolv år, men nå er hun pensjonist.",
+   "sentenceTranslation": "Sie arbeitete zwölf Jahre in der Bank, jetzt ist sie Rentnerin.",
+   "options": [
+    "jobbet",
+    "har jobbet",
+    "jobber"
+   ],
+   "answer": "jobbet",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E08",
+   "type": "change_tense",
+   "question": "Jeg mister nøkkelen. (Ergebnis jetzt wichtig)",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Jeg har mistet nøkkelen."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E09",
+   "type": "change_tense",
+   "question": "Vi flytter hit i 2019. (Zeitpunkt)",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi flyttet hit i 2019."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E10",
+   "type": "change_tense",
+   "question": "Brannvesenet rykker ut klokka tre. (Detail im Bericht)",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Brannvesenet rykket ut klokka tre."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg har vært på kino i går.",
+   "accepted": [
+    "Jeg var på kino i går."
+   ],
+   "errorKind": "form",
+   "explanation": "i går → Präteritum.",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E12",
+   "type": "fix_error",
+   "question": "Jeg kjenner ham siden skolen.",
+   "accepted": [
+    "Jeg har kjent ham siden skolen."
+   ],
+   "errorKind": "form",
+   "explanation": "siden + bis jetzt → Perfekt.",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E13",
+   "type": "fix_error",
+   "question": "Da jeg har vært liten, bodde vi i Bodø.",
+   "accepted": [
+    "Da jeg var liten, bodde vi i Bodø."
+   ],
+   "errorKind": "form",
+   "explanation": "da + Vergangenheit → Präteritum.",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E14",
+   "type": "fix_error",
+   "question": "Brannen har startet klokka tre i natt.",
+   "accepted": [
+    "Brannen startet klokka tre i natt."
+   ],
+   "errorKind": "form",
+   "explanation": "Detail mit Zeitpunkt → Präteritum.",
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich wohne seit drei Jahren in Oslo.",
+   "accepted": [
+    "Jeg har bodd i Oslo i tre år.",
+    "Jeg har bodd i Oslo i tre år nå."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E16",
+   "type": "translate_to_no",
+   "question": "Ich war letzten Sommer in Lofoten.",
+   "accepted": [
+    "Jeg var i Lofoten i fjor sommer.",
+    "Jeg var i Lofoten forrige sommer."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E17",
+   "type": "translate_to_no",
+   "question": "Niemand kam ums Leben.",
+   "accepted": [
+    "Ingen omkom."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E18",
+   "type": "translate_to_de",
+   "question": "Det har gått et snøras i Lyngen. Raset gikk i tolvtiden.",
+   "accepted": [
+    "In Lyngen ist eine Lawine abgegangen. Die Lawine ging gegen zwölf Uhr ab.",
+    "In Lyngen ging eine Lawine ab. Die Lawine ging gegen zwölf Uhr ab."
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E19",
+   "type": "word_input",
+   "question": "Bewohner",
+   "accepted": [
+    "beboer"
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E20",
+   "type": "word_input",
+   "question": "Erdbeben",
+   "accepted": [
+    "jordskjelv"
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E21",
+   "type": "word_input",
+   "question": "ums Leben kommen",
+   "accepted": [
+    "omkomme"
+   ],
+   "rule": "B2-perf-pret-stil"
+  },
+  {
+   "id": "B2-M03-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was ist passiert?",
+   "audio": "Det har brent i en bygård i Trondheim sentrum i natt.",
+   "options": [
+    "Ein Brand in Trondheim",
+    "Ein Unfall in Bergen",
+    "Ein Erdbeben"
+   ],
+   "answer": "Ein Brand in Trondheim"
+  },
+  {
+   "id": "B2-M03-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauerte es, bis das Feuer unter Kontrolle war?",
+   "audio": "Brannvesenet hadde kontroll over brannen etter halvannen time.",
+   "options": [
+    "Anderthalb Stunden",
+    "Eine halbe Stunde",
+    "Zwei Stunden"
+   ],
+   "answer": "Anderthalb Stunden"
+  },
+  {
+   "id": "B2-M03-L01-E24",
+   "type": "dictation",
+   "audio": "Jeg har bodd i Norge siden 2020.",
+   "explanation": "Ich wohne seit 2020 in Norwegen."
+  },
+  {
+   "id": "B2-M03-L01-E25",
+   "type": "dictation",
+   "audio": "Brannen startet rundt klokka tre i natt.",
+   "explanation": "Der Brand brach gegen drei Uhr in der Nacht aus."
+  },
+  {
+   "id": "B2-M03-L01-E26",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Nachrichtenmeldung (60–80 Wörter) über ein erfundenes Ereignis (Unfall, Unwetter, Brand). Beginne mit einem Satz im Perfekt (die Neuigkeit) und gib die Details im Präteritum.",
+   "useWords": [
+    "har skjedd",
+    "Perfekt am Anfang",
+    "Präteritum für Details",
+    "ble evakuert",
+    "skadet"
+   ],
+   "sample": "Det har gått et jordras over riksvei 13 i Hardanger. Raset gikk like etter klokka sju i morges. En bil ble truffet av steiner, men sjåføren kom seg ut uten store skader. Vegvesenet stengte veien umiddelbart, og fire hus ble evakuert. Geologer var på stedet i hele dag. Det er ennå uklart når veien kan åpnes igjen.",
+   "criteria": [
+    "Perfekt für die Neuigkeit.",
+    "Präteritum für die Details.",
+    "Nachrichtenstil."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M03-L01-E27",
+   "type": "speak_record",
+   "text": "Det har skjedd en ulykke på E18. Ulykken skjedde like etter klokka sju.",
+   "translation": "Auf der E18 hat sich ein Unfall ereignet. Der Unfall passierte kurz nach sieben Uhr."
+  }
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "id": "B2-M01-L01",
+ "level": "B2",
+ "module": 1,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Setninger i setninger: komplexe Satzgefüge",
+ "objectives": [
+  "Sätze mit mehreren Nebensätzen bauen und verstehen",
+  "Die Wortstellung in verschachtelten Sätzen beherrschen",
+  "Lange Sätze in Fachtexten zerlegen"
+ ],
+ "prerequisites": [
+  "B1-M30-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-satsgefuge",
+   "title": "Verschachtelte Sätze",
+   "explanation": [
+    "Ein Nebensatz kann einen weiteren Nebensatz enthalten: Jeg tror [at hun sa [at hun ikke kunne komme [fordi hun var syk]]].",
+    "In JEDEM Nebensatz gilt: Subjekt – Satzadverb (ikke, aldri, kanskje) – Verb. Der Hauptsatz behält V2.",
+    "Steht ein langer Nebensatz am Anfang, ist er das erste Satzglied: Om det var fordi hun var syk, vet jeg ikke. → danach Verb (vet).",
+    "Eingeschobene Relativsätze trennt man meist mit Komma ab: Mannen, som vi møtte i går da vi var i byen, er lege.",
+    "Zum Verstehen: Finde zuerst das finite Verb des Hauptsatzes, dann ordne die Nebensätze zu.",
+    "Stil: Mehr als zwei Ebenen machen Texte schwer lesbar. In guter norwegischer Sachprosa teilt man lieber in zwei Sätze."
+   ],
+   "table": {
+    "head": [
+     "Ebene",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Hauptsatz",
+      "Jeg vet"
+     ],
+     [
+      "Nebensatz 1",
+      "at hun ikke kom"
+     ],
+     [
+      "Nebensatz 2",
+      "fordi bussen som hun skulle ta,"
+     ],
+     [
+      "Nebensatz 3 (Relativ)",
+      "som hun skulle ta"
+     ],
+     [
+      "Rest NS 2",
+      "var innstilt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg vet at hun ikke kom fordi bussen som hun skulle ta, var innstilt.",
+     "de": "Ich weiß, dass sie nicht kam, weil der Bus, den sie nehmen sollte, ausgefallen war."
+    },
+    {
+     "no": "Om han virkelig har sagt det, er det ingen som vet.",
+     "de": "Ob er das wirklich gesagt hat, weiß niemand."
+    },
+    {
+     "no": "At hun ikke har svart, tyder på at hun ikke har lest e-posten.",
+     "de": "Dass sie nicht geantwortet hat, deutet darauf hin, dass sie die E-Mail nicht gelesen hat."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "… fordi bussen var ikke kommet",
+     "right": "… fordi bussen ikke var kommet",
+     "why": "Jede Nebensatzebene: ikke vor dem Verb."
+    },
+    {
+     "wrong": "Om han kommer, jeg vet ikke.",
+     "right": "Om han kommer, vet jeg ikke.",
+     "why": "Nebensatz = 1. Satzglied → V2."
+    },
+    {
+     "wrong": "At hun har ikke svart …",
+     "right": "At hun ikke har svart …",
+     "why": "Auch der Subjektsatz ist ein Nebensatz."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tyde på",
+   "translation": "darauf hindeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tyder på",
+    "preteritum": "tydet på",
+    "perfektum": "har tydet på"
+   },
+   "example": "Alt tyder på at han har rett.",
+   "exampleTranslation": "Alles deutet darauf hin, dass er recht hat."
+  },
+  {
+   "word": "innstille",
+   "translation": "einstellen, streichen (Verkehr)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innstiller",
+    "preteritum": "innstilte",
+    "perfektum": "har innstilt"
+   },
+   "example": "Flyet ble innstilt på grunn av tåke.",
+   "exampleTranslation": "Der Flug wurde wegen Nebel gestrichen."
+  },
+  {
+   "word": "påstå",
+   "translation": "behaupten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påstår",
+    "preteritum": "påstod",
+    "perfektum": "har påstått"
+   },
+   "example": "Han påstår at han var hjemme.",
+   "exampleTranslation": "Er behauptet, dass er zu Hause war."
+  },
+  {
+   "word": "innse",
+   "translation": "einsehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innser",
+    "preteritum": "innså",
+    "perfektum": "har innsett"
+   },
+   "example": "Jeg innså at jeg hadde tatt feil.",
+   "exampleTranslation": "Ich sah ein, dass ich mich geirrt hatte."
+  },
+  {
+   "word": "påstand",
+   "gender": "m",
+   "translation": "Behauptung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "påstanden",
+    "indefPl": "påstander",
+    "defPl": "påstandene"
+   },
+   "example": "Påstanden er ikke dokumentert.",
+   "exampleTranslation": "Die Behauptung ist nicht belegt."
+  },
+  {
+   "word": "sammenheng",
+   "gender": "m",
+   "translation": "Zusammenhang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sammenhengen",
+    "indefPl": "sammenhenger",
+    "defPl": "sammenhengene"
+   },
+   "example": "Det er en klar sammenheng mellom søvn og helse.",
+   "exampleTranslation": "Es gibt einen klaren Zusammenhang zwischen Schlaf und Gesundheit."
+  },
+  {
+   "word": "forutsetning",
+   "gender": "m",
+   "translation": "Voraussetzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forutsetningen",
+    "indefPl": "forutsetninger",
+    "defPl": "forutsetningene"
+   },
+   "example": "God norsk er en forutsetning for jobben.",
+   "exampleTranslation": "Gutes Norwegisch ist eine Voraussetzung für die Stelle."
+  },
+  {
+   "word": "innviklet",
+   "translation": "verwickelt, kompliziert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "innviklet",
+    "plural": "innviklede"
+   },
+   "example": "Setningen er altfor innviklet.",
+   "exampleTranslation": "Der Satz ist viel zu verschachtelt."
+  },
+  {
+   "word": "tvetydig",
+   "translation": "mehrdeutig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tvetydig",
+    "plural": "tvetydige"
+   },
+   "example": "Formuleringen er tvetydig.",
+   "exampleTranslation": "Die Formulierung ist mehrdeutig."
+  },
+  {
+   "word": "det er ingen som vet",
+   "translation": "niemand weiß",
+   "partOfSpeech": "phrase",
+   "example": "Hva som skjedde, er det ingen som vet.",
+   "exampleTranslation": "Was passiert ist, weiß niemand."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun påstod at hun ikke visste at møtet som var planlagt, var avlyst.",
+   "de": "Sie behauptete, dass sie nicht wusste, dass die geplante Besprechung abgesagt war."
+  },
+  {
+   "no": "Hvorfor han sluttet, har han aldri forklart.",
+   "de": "Warum er gekündigt hat, hat er nie erklärt."
+  },
+  {
+   "no": "Alt tyder på at prosjektet blir forsinket fordi leverandøren ikke har levert.",
+   "de": "Alles deutet darauf hin, dass das Projekt sich verzögert, weil der Lieferant nicht geliefert hat."
+  },
+  {
+   "no": "Jeg innså for sent at jeg hadde glemt passet.",
+   "de": "Ich merkte zu spät, dass ich den Pass vergessen hatte."
+  },
+  {
+   "no": "Det er en klar sammenheng mellom hvor mye man leser, og hvor godt man skriver.",
+   "de": "Es gibt einen klaren Zusammenhang zwischen dem, wie viel man liest, und wie gut man schreibt."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M01-L01-E01",
+   "type": "reading",
+   "title": "Fra en forskningsrapport",
+   "text": [
+    {
+     "no": "Undersøkelsen viser at elever som leser bøker på fritiden, i gjennomsnitt får bedre karakterer enn elever som ikke gjør det.",
+     "de": "Die Untersuchung zeigt, dass Schüler, die in ihrer Freizeit Bücher lesen, im Durchschnitt bessere Noten bekommen als Schüler, die das nicht tun."
+    },
+    {
+     "no": "Om dette skyldes lesingen i seg selv, eller om det henger sammen med familiebakgrunn, er imidlertid uklart.",
+     "de": "Ob dies am Lesen selbst liegt oder ob es mit dem familiären Hintergrund zusammenhängt, ist jedoch unklar."
+    },
+    {
+     "no": "Forskerne påpeker at foreldre som selv leser mye, ofte har høyere utdanning.",
+     "de": "Die Forscher weisen darauf hin, dass Eltern, die selbst viel lesen, oft eine höhere Bildung haben."
+    },
+    {
+     "no": "At det finnes en sammenheng, betyr altså ikke nødvendigvis at det ene fører til det andre.",
+     "de": "Dass es einen Zusammenhang gibt, bedeutet also nicht unbedingt, dass das eine zum anderen führt."
+    },
+    {
+     "no": "Rapporten anbefaler likevel at skolene legger til rette for mer lesing.",
+     "de": "Der Bericht empfiehlt dennoch, dass die Schulen mehr Lesen ermöglichen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was zeigt die Untersuchung?",
+     "options": [
+      "Lesende Schüler haben im Schnitt bessere Noten.",
+      "Lesen schadet den Noten.",
+      "Es gibt keinen Unterschied."
+     ],
+     "answer": "Lesende Schüler haben im Schnitt bessere Noten."
+    },
+    {
+     "q": "Was ist unklar?",
+     "options": [
+      "Ob das Lesen selbst die Ursache ist",
+      "Wie viele Schüler lesen",
+      "Welche Bücher gelesen werden"
+     ],
+     "answer": "Ob das Lesen selbst die Ursache ist"
+    },
+    {
+     "q": "Was bedeutet ein Zusammenhang laut Text?",
+     "options": [
+      "Nicht unbedingt Ursache und Wirkung",
+      "Immer eine Ursache",
+      "Gar nichts"
+     ],
+     "answer": "Nicht unbedingt Ursache und Wirkung"
+    }
+   ]
+  },
+  {
+   "id": "B2-M01-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg vet at hun ikke kom fordi bussen ___ innstilt.",
+   "sentenceTranslation": "Ich weiß, dass sie nicht kam, weil der Bus gestrichen war.",
+   "options": [
+    "var",
+    "ikke var",
+    "var blitt ikke"
+   ],
+   "answer": "var",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E03",
+   "type": "choose_word",
+   "sentence": "Om han kommer, ___ jeg ikke.",
+   "sentenceTranslation": "Ob er kommt, weiß ich nicht.",
+   "options": [
+    "vet",
+    "jeg vet",
+    "veit jeg ikke"
+   ],
+   "answer": "vet",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E04",
+   "type": "choose_word",
+   "sentence": "At hun ___ har svart, er rart.",
+   "sentenceTranslation": "Dass sie nicht geantwortet hat, ist seltsam.",
+   "options": [
+    "ikke",
+    "har ikke",
+    "aldri ikke"
+   ],
+   "answer": "ikke",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E05",
+   "type": "choose_word",
+   "sentence": "Alt ___ på at han har rett.",
+   "sentenceTranslation": "Alles deutet darauf hin, dass er recht hat.",
+   "options": [
+    "tyder",
+    "viser",
+    "peker seg"
+   ],
+   "answer": "tyder",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E06",
+   "type": "choose_word",
+   "sentence": "Han ___ at han var hjemme hele kvelden.",
+   "sentenceTranslation": "Er behauptet, dass er den ganzen Abend zu Hause war.",
+   "options": [
+    "påstår",
+    "innser",
+    "tyder"
+   ],
+   "answer": "påstår",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E07",
+   "type": "choose_word",
+   "sentence": "God norsk er en ___ for jobben.",
+   "sentenceTranslation": "Gutes Norwegisch ist eine Voraussetzung für die Stelle.",
+   "options": [
+    "forutsetning",
+    "sammenheng",
+    "påstand"
+   ],
+   "answer": "forutsetning",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E08",
+   "type": "build_sentence",
+   "question": "Warum er gekündigt hat, hat er nie erklärt.",
+   "tokens": [
+    "Hvorfor",
+    "han",
+    "sluttet",
+    ",",
+    "har",
+    "han",
+    "aldri",
+    "forklart",
+    "."
+   ],
+   "distractors": [
+    "han har"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E09",
+   "type": "build_sentence",
+   "question": "…, weil der Bus, den sie nehmen sollte, nicht kam.",
+   "tokens": [
+    "fordi",
+    "bussen",
+    "som",
+    "hun",
+    "skulle",
+    "ta",
+    ",",
+    "ikke",
+    "kom"
+   ],
+   "distractors": [
+    "kom ikke"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E10",
+   "type": "build_sentence",
+   "question": "Dass er nicht kommt, überrascht mich nicht.",
+   "tokens": [
+    "At",
+    "han",
+    "ikke",
+    "kommer",
+    ",",
+    "overrasker",
+    "meg",
+    "ikke",
+    "."
+   ],
+   "distractors": [
+    "kommer ikke"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg tror at han sa at han kunne ikke komme.",
+   "accepted": [
+    "Jeg tror at han sa at han ikke kunne komme."
+   ],
+   "errorKind": "order",
+   "explanation": "Jede Nebensatzebene: ikke vor dem Verb.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E12",
+   "type": "fix_error",
+   "question": "Hva som skjedde, jeg vet ikke.",
+   "accepted": [
+    "Hva som skjedde, vet jeg ikke."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz als 1. Satzglied → V2.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E13",
+   "type": "fix_error",
+   "question": "At hun har aldri vært der, er rart.",
+   "accepted": [
+    "At hun aldri har vært der, er rart."
+   ],
+   "errorKind": "order",
+   "explanation": "Subjektsatz: aldri vor dem Verb.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E14",
+   "type": "fix_error",
+   "question": "Hun påstod at hun hadde ikke visst det.",
+   "accepted": [
+    "Hun påstod at hun ikke hadde visst det."
+   ],
+   "errorKind": "order",
+   "explanation": "ikke vor dem finiten Verb.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E15",
+   "type": "verb_conjugation",
+   "question": "påstå – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "påstod",
+    "påsto"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E16",
+   "type": "verb_conjugation",
+   "question": "innse – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "innså"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E17",
+   "type": "translate_to_no",
+   "question": "Ob das stimmt, weiß niemand.",
+   "accepted": [
+    "Om det stemmer, er det ingen som vet.",
+    "Om det stemmer, vet ingen."
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E18",
+   "type": "translate_to_no",
+   "question": "Ich sah ein, dass ich mich geirrt hatte.",
+   "accepted": [
+    "Jeg innså at jeg hadde tatt feil."
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E19",
+   "type": "translate_to_no",
+   "question": "Die Formulierung ist mehrdeutig.",
+   "accepted": [
+    "Formuleringen er tvetydig."
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E20",
+   "type": "translate_to_de",
+   "question": "At det finnes en sammenheng, betyr ikke nødvendigvis at det ene fører til det andre.",
+   "accepted": [
+    "Dass es einen Zusammenhang gibt, bedeutet nicht unbedingt, dass das eine zum anderen führt."
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E21",
+   "type": "word_input",
+   "question": "Behauptung",
+   "accepted": [
+    "påstand"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E22",
+   "type": "word_input",
+   "question": "Zusammenhang",
+   "accepted": [
+    "sammenheng"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E23",
+   "type": "word_input",
+   "question": "verwickelt, kompliziert",
+   "accepted": [
+    "innviklet"
+   ],
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M01-L01-E24",
+   "type": "listen_choice",
+   "prompt": "Was ist laut Forschern unklar?",
+   "audio": "Om dette skyldes lesingen i seg selv, eller om det henger sammen med familiebakgrunn, er imidlertid uklart.",
+   "options": [
+    "Die Ursache des Unterschieds",
+    "Die Zahl der Schüler",
+    "Die Methode"
+   ],
+   "answer": "Die Ursache des Unterschieds"
+  },
+  {
+   "id": "B2-M01-L01-E25",
+   "type": "listen_choice",
+   "prompt": "Was empfiehlt der Bericht?",
+   "audio": "Rapporten anbefaler likevel at skolene legger til rette for mer lesing.",
+   "options": [
+    "Mehr Lesen in Schulen ermöglichen",
+    "Weniger Hausaufgaben",
+    "Mehr Mathematik"
+   ],
+   "answer": "Mehr Lesen in Schulen ermöglichen"
+  },
+  {
+   "id": "B2-M01-L01-E26",
+   "type": "dictation",
+   "audio": "Om han virkelig har sagt det, er det ingen som vet.",
+   "explanation": "Ob er das wirklich gesagt hat, weiß niemand."
+  },
+  {
+   "id": "B2-M01-L01-E27",
+   "type": "dictation",
+   "audio": "Alt tyder på at prosjektet blir forsinket.",
+   "explanation": "Alles deutet darauf hin, dass das Projekt sich verzögert."
+  },
+  {
+   "id": "B2-M01-L01-E28",
+   "type": "open_question",
+   "task": "Zerlege diesen Satz in drei kurze, klare Sätze und erkläre die Struktur: «Forskerne, som har fulgt elevene i ti år, mener at det at mange unge leser mindre enn før, kan skyldes at mobilen, som de fleste fikk da de var ti, tar mye av tiden som tidligere ble brukt på bøker.»",
+   "useWords": [
+    "Hauptsatz finden",
+    "som-Sätze",
+    "at-Satz"
+   ],
+   "sample": "Forskerne har fulgt elevene i ti år. De mener at mange unge leser mindre enn før. Grunnen kan være at mobilen tar mye av tiden som tidligere ble brukt på bøker – de fleste fikk mobil da de var ti år. (Hauptsatz: «Forskerne mener at …»; eingeschoben: «som har fulgt elevene i ti år»; Subjekt des at-Satzes: «det at mange unge leser mindre».)",
+   "criteria": [
+    "Inhalt vollständig.",
+    "Struktur erkannt."
+   ]
+  },
+  {
+   "id": "B2-M01-L01-E29",
+   "type": "speak_record",
+   "text": "Om han virkelig har sagt det, vet jeg ikke, men alt tyder på det.",
+   "translation": "Ob er das wirklich gesagt hat, weiß ich nicht, aber alles deutet darauf hin."
+  }
+ ]
+}
