@@ -1,0 +1,583 @@
+{
+ "id": "B1-M06-L01",
+ "level": "B1",
+ "module": 6,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Huset ble bygd i 1890: bli-passiv",
+ "objectives": [
+  "Das Passiv mit «bli» in Präsens und Präteritum bilden",
+  "Den Handelnden mit «av» angeben",
+  "Aktiv- in Passivsätze umformen"
+ ],
+ "prerequisites": [
+  "B1-M05-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-bli-passiv",
+   "title": "Passiv mit bli + Perfektpartizip",
+   "explanation": [
+    "Form: bli (blir / ble / har blitt) + Perfektpartizip: Huset blir malt. Huset ble malt. Huset har blitt malt.",
+    "Wer etwas tut, steht mit «av»: Boka ble skrevet av Jo Nesbø. Oft lässt man den Handelnden weg.",
+    "Aktiv → Passiv: Objekt wird Subjekt. Aktiv: Politiet stoppet bilen. → Passiv: Bilen ble stoppet (av politiet).",
+    "Deutsch «werden» = bli: Das Haus wurde 1890 gebaut = Huset ble bygd i 1890.",
+    "Partizip bei «bli» im Plural: In der Regel unverändert (Husene ble solgt). Bei starken Verben ist auch -e möglich (Brevene ble skrevne), das ist aber selten."
+   ],
+   "formula": "Subjekt + bli (blir/ble/har blitt) + Partizip (+ av …)",
+   "table": {
+    "head": [
+     "Zeit",
+     "Passiv"
+    ],
+    "rows": [
+     [
+      "Präsens",
+      "Bilen blir reparert."
+     ],
+     [
+      "Präteritum",
+      "Bilen ble reparert."
+     ],
+     [
+      "Perfekt",
+      "Bilen har blitt reparert."
+     ],
+     [
+      "Plusquamperfekt",
+      "Bilen hadde blitt reparert."
+     ],
+     [
+      "Futur",
+      "Bilen skal bli reparert."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kirken ble bygd på 1200-tallet.",
+     "de": "Die Kirche wurde im 13. Jahrhundert gebaut."
+    },
+    {
+     "no": "Pakken blir levert i morgen.",
+     "de": "Das Paket wird morgen geliefert."
+    },
+    {
+     "no": "Romanen ble oversatt til femti språk.",
+     "de": "Der Roman wurde in fünfzig Sprachen übersetzt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Huset ble bygget av 1890.",
+     "right": "Huset ble bygget i 1890.",
+     "why": "«av» nur für den Handelnden."
+    },
+    {
+     "wrong": "Bilen blir reparere.",
+     "right": "Bilen blir reparert.",
+     "why": "bli + Partizip."
+    },
+    {
+     "wrong": "Boka ble skrevet fra Ibsen.",
+     "right": "Boka ble skrevet av Ibsen.",
+     "why": "Handelnder: av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "bygge",
+   "translation": "bauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bygger",
+    "preteritum": "bygde",
+    "perfektum": "har bygd"
+   },
+   "example": "Huset ble bygd i 1890.",
+   "exampleTranslation": "Das Haus wurde 1890 gebaut."
+  },
+  {
+   "word": "oversette",
+   "translation": "übersetzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oversetter",
+    "preteritum": "oversatte",
+    "perfektum": "har oversatt"
+   },
+   "example": "Boka er oversatt til norsk.",
+   "exampleTranslation": "Das Buch ist ins Norwegische übersetzt."
+  },
+  {
+   "word": "levere",
+   "translation": "liefern, abgeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leverer",
+    "preteritum": "leverte",
+    "perfektum": "har levert"
+   },
+   "example": "Pakken ble levert i går.",
+   "exampleTranslation": "Das Paket wurde gestern geliefert."
+  },
+  {
+   "word": "reparere",
+   "translation": "reparieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reparerer",
+    "preteritum": "reparerte",
+    "perfektum": "har reparert"
+   },
+   "example": "Taket må repareres.",
+   "exampleTranslation": "Das Dach muss repariert werden."
+  },
+  {
+   "word": "oppfinne",
+   "translation": "erfinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppfinner",
+    "preteritum": "oppfant",
+    "perfektum": "har oppfunnet"
+   },
+   "example": "Ostehøvelen ble oppfunnet i Norge.",
+   "exampleTranslation": "Der Käsehobel wurde in Norwegen erfunden."
+  },
+  {
+   "word": "grunnlegge",
+   "translation": "gründen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "grunnlegger",
+    "preteritum": "grunnla",
+    "perfektum": "har grunnlagt"
+   },
+   "example": "Byen ble grunnlagt i 1070.",
+   "exampleTranslation": "Die Stadt wurde 1070 gegründet."
+  },
+  {
+   "word": "velge",
+   "translation": "wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "velger",
+    "preteritum": "valgte",
+    "perfektum": "har valgt"
+   },
+   "example": "Hun ble valgt til leder.",
+   "exampleTranslation": "Sie wurde zur Vorsitzenden gewählt."
+  },
+  {
+   "word": "ostehøvel",
+   "gender": "m",
+   "translation": "Käsehobel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ostehøvelen",
+    "indefPl": "ostehøvler",
+    "defPl": "ostehøvlene"
+   },
+   "example": "Ostehøvelen er en norsk oppfinnelse.",
+   "exampleTranslation": "Der Käsehobel ist eine norwegische Erfindung."
+  },
+  {
+   "word": "oppfinnelse",
+   "gender": "m",
+   "translation": "Erfindung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "oppfinnelsen",
+    "indefPl": "oppfinnelser",
+    "defPl": "oppfinnelsene"
+   },
+   "example": "Binders er også en norsk oppfinnelse.",
+   "exampleTranslation": "Die Büroklammer ist auch eine norwegische Erfindung."
+  },
+  {
+   "word": "århundre",
+   "gender": "n",
+   "translation": "Jahrhundert",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "århundret",
+    "indefPl": "århundrer",
+    "defPl": "århundrene"
+   },
+   "example": "i det 19. århundre",
+   "exampleTranslation": "im 19. Jahrhundert"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ostehøvelen ble oppfunnet av Thor Bjørklund i 1925.",
+   "de": "Der Käsehobel wurde 1925 von Thor Bjørklund erfunden."
+  },
+  {
+   "no": "Oslo ble grunnlagt rundt år 1000.",
+   "de": "Oslo wurde um das Jahr 1000 gegründet."
+  },
+  {
+   "no": "Vinneren blir annonsert i kveld.",
+   "de": "Der Gewinner wird heute Abend bekanntgegeben."
+  },
+  {
+   "no": "Møtet ble avlyst på grunn av sykdom.",
+   "de": "Die Besprechung wurde wegen Krankheit abgesagt."
+  },
+  {
+   "no": "Alle søknadene blir lest nøye.",
+   "de": "Alle Bewerbungen werden sorgfältig gelesen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M06-L01-E01",
+   "type": "reading",
+   "title": "Norske oppfinnelser",
+   "text": [
+    {
+     "no": "Mange tror at binders ble oppfunnet i Norge. Det stemmer bare delvis.",
+     "de": "Viele glauben, dass die Büroklammer in Norwegen erfunden wurde. Das stimmt nur teilweise."
+    },
+    {
+     "no": "Johan Vaaler fikk patent på en binders i 1901, men lignende modeller ble laget i USA og England samtidig.",
+     "de": "Johan Vaaler bekam 1901 ein Patent auf eine Büroklammer, aber ähnliche Modelle wurden gleichzeitig in den USA und England hergestellt."
+    },
+    {
+     "no": "Ostehøvelen derimot er helt norsk. Den ble oppfunnet av snekkeren Thor Bjørklund på Lillehammer.",
+     "de": "Der Käsehobel dagegen ist ganz norwegisch. Er wurde vom Tischler Thor Bjørklund in Lillehammer erfunden."
+    },
+    {
+     "no": "Også aerosolboksen ble utviklet av en nordmann, Erik Rotheim, i 1926.",
+     "de": "Auch die Spraydose wurde von einem Norweger, Erik Rotheim, 1926 entwickelt."
+    },
+    {
+     "no": "I dag blir slike oppfinnelser brukt over hele verden.",
+     "de": "Heute werden solche Erfindungen auf der ganzen Welt benutzt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer erfand den Käsehobel?",
+     "options": [
+      "Thor Bjørklund",
+      "Johan Vaaler",
+      "Erik Rotheim"
+     ],
+     "answer": "Thor Bjørklund"
+    },
+    {
+     "q": "Warum ist die Büroklammer nur «teilweise» norwegisch?",
+     "options": [
+      "Ähnliche Modelle gab es gleichzeitig in anderen Ländern.",
+      "Sie wurde in Schweden erfunden.",
+      "Vaaler bekam kein Patent."
+     ],
+     "answer": "Ähnliche Modelle gab es gleichzeitig in anderen Ländern."
+    },
+    {
+     "q": "Was wurde 1926 entwickelt?",
+     "options": [
+      "Die Spraydose",
+      "Der Käsehobel",
+      "Die Büroklammer"
+     ],
+     "answer": "Die Spraydose"
+    }
+   ]
+  },
+  {
+   "id": "B1-M06-L01-E02",
+   "type": "choose_word",
+   "sentence": "Huset ___ bygd i 1890.",
+   "sentenceTranslation": "Das Haus wurde 1890 gebaut.",
+   "options": [
+    "ble",
+    "blir",
+    "var blitt"
+   ],
+   "answer": "ble",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E03",
+   "type": "choose_word",
+   "sentence": "Pakken blir ___ i morgen.",
+   "sentenceTranslation": "Das Paket wird morgen geliefert.",
+   "options": [
+    "levert",
+    "levere",
+    "leverte"
+   ],
+   "answer": "levert",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E04",
+   "type": "choose_word",
+   "sentence": "Boka ble skrevet ___ Knut Hamsun.",
+   "sentenceTranslation": "Das Buch wurde von Knut Hamsun geschrieben.",
+   "options": [
+    "av",
+    "fra",
+    "med"
+   ],
+   "answer": "av",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E05",
+   "type": "choose_word",
+   "sentence": "Byen ble ___ i 1070.",
+   "sentenceTranslation": "Die Stadt wurde 1070 gegründet.",
+   "options": [
+    "grunnlagt",
+    "grunnla",
+    "grunnlegge"
+   ],
+   "answer": "grunnlagt",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E06",
+   "type": "choose_word",
+   "sentence": "Bilen har ___ reparert.",
+   "sentenceTranslation": "Das Auto ist repariert worden.",
+   "options": [
+    "blitt",
+    "bli",
+    "ble"
+   ],
+   "answer": "blitt",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hun ble ___ til leder.",
+   "sentenceTranslation": "Sie wurde zur Vorsitzenden gewählt.",
+   "options": [
+    "valgt",
+    "valgte",
+    "velge"
+   ],
+   "answer": "valgt",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E08",
+   "type": "fix_error",
+   "question": "Boka ble skrevet fra Ibsen.",
+   "accepted": [
+    "Boka ble skrevet av Ibsen."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Handelnder im Passiv: av.",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E09",
+   "type": "fix_error",
+   "question": "Taket blir reparere neste uke.",
+   "accepted": [
+    "Taket blir reparert neste uke."
+   ],
+   "errorKind": "form",
+   "explanation": "bli + Partizip.",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E10",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Politiet stoppet bilen.",
+   "questionNote": "Forme ins Passiv um.",
+   "accepted": [
+    "Bilen ble stoppet av politiet.",
+    "Bilen ble stoppet."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E11",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Ibsen skrev «Et dukkehjem».",
+   "questionNote": "Forme ins Passiv um.",
+   "accepted": [
+    "«Et dukkehjem» ble skrevet av Ibsen.",
+    "Et dukkehjem ble skrevet av Ibsen."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E12",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Naboen maler huset.",
+   "questionNote": "Forme ins Passiv um (Präsens).",
+   "accepted": [
+    "Huset blir malt av naboen.",
+    "Huset blir malt."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E13",
+   "type": "build_sentence",
+   "question": "Die Kirche wurde im 13. Jahrhundert gebaut.",
+   "tokens": [
+    "Kirken",
+    "ble",
+    "bygd",
+    "på",
+    "1200-tallet",
+    "."
+   ],
+   "distractors": [
+    "blir",
+    "av"
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E14",
+   "type": "translate_to_no",
+   "question": "Das Paket wurde gestern geliefert.",
+   "accepted": [
+    "Pakken ble levert i går."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Besprechung wurde abgesagt.",
+   "accepted": [
+    "Møtet ble avlyst."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E16",
+   "type": "translate_to_no",
+   "question": "Der Roman wurde ins Deutsche übersetzt.",
+   "accepted": [
+    "Romanen ble oversatt til tysk."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E17",
+   "type": "translate_to_de",
+   "question": "Alle søknadene blir lest nøye.",
+   "accepted": [
+    "Alle Bewerbungen werden sorgfältig gelesen."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E18",
+   "type": "verb_conjugation",
+   "question": "oppfinne – Perfektpartizip",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "oppfunnet"
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E19",
+   "type": "word_input",
+   "question": "Erfindung",
+   "accepted": [
+    "oppfinnelse"
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E20",
+   "type": "word_input",
+   "question": "gründen",
+   "accepted": [
+    "grunnlegge"
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E21",
+   "type": "word_input",
+   "question": "übersetzen",
+   "accepted": [
+    "oversette"
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M06-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wann bekam Vaaler sein Patent?",
+   "audio": "Johan Vaaler fikk patent på en binders i 1901.",
+   "options": [
+    "1901",
+    "1925",
+    "1926"
+   ],
+   "answer": "1901"
+  },
+  {
+   "id": "B1-M06-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was passiert heute mit den Erfindungen?",
+   "audio": "I dag blir slike oppfinnelser brukt over hele verden.",
+   "options": [
+    "Sie werden weltweit benutzt.",
+    "Sie sind vergessen.",
+    "Sie stehen im Museum."
+   ],
+   "answer": "Sie werden weltweit benutzt."
+  },
+  {
+   "id": "B1-M06-L01-E24",
+   "type": "dictation",
+   "audio": "Ostehøvelen ble oppfunnet av Thor Bjørklund.",
+   "explanation": "Der Käsehobel wurde von Thor Bjørklund erfunden."
+  },
+  {
+   "id": "B1-M06-L01-E25",
+   "type": "dictation",
+   "audio": "Vinneren blir annonsert i kveld.",
+   "explanation": "Der Gewinner wird heute Abend bekanntgegeben."
+  },
+  {
+   "id": "B1-M06-L01-E26",
+   "type": "open_question",
+   "task": "Beschreibe ein Gebäude, eine Stadt oder eine Erfindung aus deinem Heimatland im Passiv (5–6 Sätze): Wann wurde es gebaut/erfunden/gegründet, von wem, wofür wird es heute benutzt?",
+   "useWords": [
+    "ble bygd",
+    "ble grunnlagt",
+    "ble oppfunnet av",
+    "blir brukt",
+    "har blitt"
+   ],
+   "sample": "Kölner Dom er en stor katedral i Tyskland. Byggingen ble startet i 1248, men kirken ble ikke ferdig før i 1880. Den ble nesten ødelagt under andre verdenskrig, men den ble reparert. I dag blir kirken besøkt av seks millioner turister hvert år. Den har blitt et symbol for byen.",
+   "criteria": [
+    "bli-Passiv in verschiedenen Zeiten.",
+    "av für den Handelnden."
+   ]
+  },
+  {
+   "id": "B1-M06-L01-E27",
+   "type": "speak_record",
+   "text": "Ostehøvelen ble oppfunnet i Norge i 1925.",
+   "translation": "Der Käsehobel wurde 1925 in Norwegen erfunden."
+  }
+ ]
+}

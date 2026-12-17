@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-17T02:00:59.726Z",
- "lessons": 156,
- "uniqueWords": 1240,
- "handExercises": 3043,
+ "generatedAt": "2026-12-17T02:17:57.090Z",
+ "lessons": 171,
+ "uniqueWords": 1342,
+ "handExercises": 3418,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 269,
-  "choose_word": 674,
+  "listen_choice": 299,
+  "choose_word": 771,
   "listen_input": 32,
-  "speak_record": 165,
-  "open_question": 64,
-  "word_input": 111,
-  "fix_error": 284,
+  "speak_record": 180,
+  "open_question": 72,
+  "word_input": 152,
+  "fix_error": 319,
   "choose_translation": 8,
-  "dictation": 289,
-  "translate_to_de": 103,
-  "translate_to_no": 484,
-  "build_sentence": 64,
+  "dictation": 319,
+  "translate_to_de": 118,
+  "translate_to_no": 529,
+  "build_sentence": 67,
   "dialogue_continue": 42,
   "dialogue_build": 12,
-  "write_message": 24,
-  "describe_situation": 29,
+  "write_message": 26,
+  "describe_situation": 30,
   "choose_preposition": 48,
   "gap_fill": 19,
-  "reading": 32,
-  "verb_conjugation": 90,
+  "reading": 41,
+  "verb_conjugation": 98,
   "noun_form": 35,
-  "retell": 6,
-  "make_question": 60,
+  "retell": 7,
+  "make_question": 92,
   "make_negation": 9,
   "adjective_agreement": 46,
   "change_tense": 28,
-  "write_essay": 9,
+  "write_essay": 12,
   "write_letter": 7
  },
  "byLevel": {
@@ -89,16 +89,21 @@
    "exercises": 1523
   },
   "B1": {
-   "lessons": 15,
+   "lessons": 30,
    "modules": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ],
-   "words": 132,
-   "exercises": 353
+   "words": 265,
+   "exercises": 728
   }
  },
  "lessonList": [
@@ -1192,6 +1197,111 @@
    "title": "Ville det vært mulig …? Höfliche Anfragen",
    "words": 8,
    "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M06-L01",
+   "title": "Huset ble bygd i 1890: bli-passiv",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M06-L02",
+   "title": "Det må bli gjort: Passiv mit Modalverben",
+   "words": 9,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M06-L03",
+   "title": "Slik blir brunost laget: Prozesse beschreiben",
+   "words": 11,
+   "exercises": 23,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M07-L01",
+   "title": "Huset selges: s-passiv",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M07-L02",
+   "title": "Vi ses! Verben mit -s ohne Passiv",
+   "words": 9,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M07-L03",
+   "title": "Røyking forbudt: Regeln und Anleitungen",
+   "words": 11,
+   "exercises": 24,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M08-L01",
+   "title": "Huset (som) jeg bor i",
+   "words": 8,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M08-L02",
+   "title": "Stedet der vi møttes: der, da, hvis",
+   "words": 8,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M08-L03",
+   "title": "Alt som skjedde: det som, noe som, hva",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M09-L01",
+   "title": "Hun sa at hun var syk: Aussagen wiedergeben",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M09-L02",
+   "title": "Han spurte om jeg var gift: indirekte Fragen",
+   "words": 8,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M09-L03",
+   "title": "Hun ba meg om å vente: Bitten und Aufforderungen",
+   "words": 8,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M10-L01",
+   "title": "Det er vanskelig å …",
+   "words": 9,
+   "exercises": 23,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M10-L02",
+   "title": "For å, uten å, i stedet for å",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M10-L03",
+   "title": "Hun fikk meg til å le: la, få, se, høre",
+   "words": 8,
+   "exercises": 25,
    "dialogues": 1
   }
  ]

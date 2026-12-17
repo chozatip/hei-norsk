@@ -1,0 +1,511 @@
+{
+ "id": "B1-M08-L03",
+ "level": "B1",
+ "module": 8,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Alt som skjedde: det som, noe som, hva",
+ "objectives": [
+  "«det som», «alt som», «noe som» richtig verwenden",
+  "Mit «noe som» einen ganzen Satz kommentieren",
+  "«hva» und «det som» unterscheiden"
+ ],
+ "prerequisites": [
+  "B1-M08-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-det-som",
+   "title": "det som / alt som / noe som / hva",
+   "explanation": [
+    "det som = das, was: Det som skjedde, var trist. Jeg forstår ikke det (som) du sier.",
+    "alt (som) = alles, was: Alt (som) hun sa, var sant.",
+    "noe som = was (bezieht sich auf den ganzen vorigen Satz): Han kom for sent, noe som irriterte sjefen. (…, was den Chef ärgerte.)",
+    "hva = was – nur in (indirekten) Fragen: Jeg vet ikke hva han vil. (Ich weiß nicht, was er will.) Aber Relativ: Jeg skjønner det (som) han sier. NICHT: Jeg skjønner hva han sier (gesprochen möglich, schriftlich vermeiden).",
+    "det eneste (som) = das Einzige, was; det beste (som) = das Beste, was."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "das, was passierte",
+      "det som skjedde"
+     ],
+     [
+      "alles, was sie sagte",
+      "alt (som) hun sa"
+     ],
+     [
+      "…, was mich freut",
+      "…, noe som gleder meg"
+     ],
+     [
+      "das Einzige, was ich will",
+      "det eneste jeg vil"
+     ],
+     [
+      "Ich weiß nicht, was er will.",
+      "Jeg vet ikke hva han vil."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det som overrasket meg mest, var vennligheten.",
+     "de": "Was mich am meisten überraschte, war die Freundlichkeit."
+    },
+    {
+     "no": "Toget var i rute, noe som er sjeldent.",
+     "de": "Der Zug war pünktlich, was selten ist."
+    },
+    {
+     "no": "Alt du trenger, finner du i skapet.",
+     "de": "Alles, was du brauchst, findest du im Schrank."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hva som skjedde, var trist.",
+     "right": "Det som skjedde, var trist.",
+     "why": "Relativ: det som."
+    },
+    {
+     "wrong": "Han kom sent, som irriterte meg.",
+     "right": "Han kom sent, noe som irriterte meg.",
+     "why": "Bezug auf ganzen Satz: noe som."
+    },
+    {
+     "wrong": "Jeg vet ikke det han vil.",
+     "right": "Jeg vet ikke hva han vil.",
+     "why": "Indirekte Frage: hva."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "det som",
+   "translation": "das, was",
+   "partOfSpeech": "phrase",
+   "example": "Det som er viktig, er helsa.",
+   "exampleTranslation": "Was wichtig ist, ist die Gesundheit."
+  },
+  {
+   "word": "noe som",
+   "translation": "was (bezogen auf den ganzen Satz)",
+   "partOfSpeech": "phrase",
+   "example": "Det regnet, noe som var bra for hagen.",
+   "exampleTranslation": "Es regnete, was gut für den Garten war."
+  },
+  {
+   "word": "det eneste",
+   "translation": "das Einzige",
+   "partOfSpeech": "phrase",
+   "example": "Det eneste jeg vil, er å sove.",
+   "exampleTranslation": "Das Einzige, was ich will, ist schlafen."
+  },
+  {
+   "word": "overraske",
+   "translation": "überraschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overrasker",
+    "preteritum": "overrasket",
+    "perfektum": "har overrasket"
+   },
+   "example": "Det overrasket meg.",
+   "exampleTranslation": "Das hat mich überrascht."
+  },
+  {
+   "word": "irritere",
+   "translation": "ärgern, irritieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "irriterer",
+    "preteritum": "irriterte",
+    "perfektum": "har irritert"
+   },
+   "example": "Bråket irriterer naboene.",
+   "exampleTranslation": "Der Lärm ärgert die Nachbarn."
+  },
+  {
+   "word": "glede",
+   "translation": "freuen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gleder",
+    "preteritum": "gledet",
+    "perfektum": "har gledet"
+   },
+   "example": "Det gleder meg å høre.",
+   "exampleTranslation": "Es freut mich, das zu hören."
+  },
+  {
+   "word": "vennlighet",
+   "gender": "m",
+   "translation": "Freundlichkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vennligheten",
+    "indefPl": "vennligheter",
+    "defPl": "vennlighetene"
+   },
+   "example": "Vennligheten overrasket meg.",
+   "exampleTranslation": "Die Freundlichkeit überraschte mich."
+  },
+  {
+   "word": "sjelden",
+   "translation": "selten",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sjeldent",
+    "plural": "sjeldne"
+   },
+   "example": "Det er sjeldent at toget er i rute.",
+   "exampleTranslation": "Es ist selten, dass der Zug pünktlich ist."
+  },
+  {
+   "word": "sann",
+   "translation": "wahr",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sant",
+    "plural": "sanne"
+   },
+   "example": "Alt hun sa, var sant.",
+   "exampleTranslation": "Alles, was sie sagte, war wahr."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det jeg liker best med Norge, er naturen.",
+   "de": "Was mir an Norwegen am besten gefällt, ist die Natur."
+  },
+  {
+   "no": "Han fikk jobben, noe som gledet hele familien.",
+   "de": "Er bekam die Stelle, was die ganze Familie freute."
+  },
+  {
+   "no": "Gjør alt du kan!",
+   "de": "Tu alles, was du kannst!"
+  },
+  {
+   "no": "Jeg forstår ikke hva du mener.",
+   "de": "Ich verstehe nicht, was du meinst."
+  },
+  {
+   "no": "Det eneste vi trenger nå, er litt flaks.",
+   "de": "Das Einzige, was wir jetzt brauchen, ist ein bisschen Glück."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M08-L03-E01",
+   "type": "reading",
+   "title": "Mitt første år i Norge",
+   "text": [
+    {
+     "no": "Det som overrasket meg mest i Norge, var hvor stille det er på bussen.",
+     "de": "Was mich in Norwegen am meisten überraschte, war, wie still es im Bus ist."
+    },
+    {
+     "no": "Ingen snakker med fremmede, noe som først virket kaldt på meg.",
+     "de": "Niemand spricht mit Fremden, was auf mich zuerst kalt wirkte."
+    },
+    {
+     "no": "Men alt jeg hadde hørt om norsk uvennlighet, viste seg å være feil.",
+     "de": "Aber alles, was ich über norwegische Unfreundlichkeit gehört hatte, stellte sich als falsch heraus."
+    },
+    {
+     "no": "Når man først blir kjent med nordmenn, er de veldig lojale venner.",
+     "de": "Wenn man Norweger erst einmal kennenlernt, sind sie sehr treue Freunde."
+    },
+    {
+     "no": "Det eneste jeg fortsatt ikke har vent meg til, er prisene på øl!",
+     "de": "Das Einzige, woran ich mich immer noch nicht gewöhnt habe, sind die Bierpreise!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was überraschte die Person am meisten?",
+     "options": [
+      "Wie still es im Bus ist",
+      "Das Wetter",
+      "Das Essen"
+     ],
+     "answer": "Wie still es im Bus ist"
+    },
+    {
+     "q": "Wie wirkte das zuerst?",
+     "options": [
+      "Kalt",
+      "Lustig",
+      "Normal"
+     ],
+     "answer": "Kalt"
+    },
+    {
+     "q": "Woran hat sie sich nicht gewöhnt?",
+     "options": [
+      "An die Bierpreise",
+      "An die Dunkelheit",
+      "An die Sprache"
+     ],
+     "answer": "An die Bierpreise"
+    }
+   ]
+  },
+  {
+   "id": "B1-M08-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det ___ skjedde, var trist.",
+   "sentenceTranslation": "Was passiert ist, war traurig.",
+   "options": [
+    "som",
+    "hva",
+    "noe"
+   ],
+   "answer": "som",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E03",
+   "type": "choose_word",
+   "sentence": "Han kom for sent, ___ som irriterte sjefen.",
+   "sentenceTranslation": "Er kam zu spät, was den Chef ärgerte.",
+   "options": [
+    "noe",
+    "det",
+    "hva"
+   ],
+   "answer": "noe",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg vet ikke ___ han vil.",
+   "sentenceTranslation": "Ich weiß nicht, was er will.",
+   "options": [
+    "hva",
+    "det som",
+    "noe som"
+   ],
+   "answer": "hva",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E05",
+   "type": "choose_word",
+   "sentence": "___ du trenger, finner du i skapet.",
+   "sentenceTranslation": "Alles, was du brauchst, findest du im Schrank.",
+   "options": [
+    "Alt",
+    "Hva",
+    "Noe"
+   ],
+   "answer": "Alt",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det ___ jeg vil, er å sove.",
+   "sentenceTranslation": "Das Einzige, was ich will, ist schlafen.",
+   "options": [
+    "eneste",
+    "ene",
+    "enkelt"
+   ],
+   "answer": "eneste",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E07",
+   "type": "choose_word",
+   "sentence": "Toget var i rute, noe som er ___.",
+   "sentenceTranslation": "Der Zug war pünktlich, was selten ist.",
+   "options": [
+    "sjeldent",
+    "sjelden",
+    "sjeldne"
+   ],
+   "answer": "sjeldent",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E08",
+   "type": "fix_error",
+   "question": "Hva som skjedde i går, var rart.",
+   "accepted": [
+    "Det som skjedde i går, var rart."
+   ],
+   "errorKind": "word",
+   "explanation": "Relativ: det som.",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E09",
+   "type": "fix_error",
+   "question": "Hun bestod eksamen, som gledet foreldrene.",
+   "accepted": [
+    "Hun bestod eksamen, noe som gledet foreldrene."
+   ],
+   "errorKind": "missing",
+   "explanation": "Bezug auf den ganzen Satz: noe som.",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg forstår ikke det du mener? (Frage)",
+   "accepted": [
+    "Jeg forstår ikke hva du mener."
+   ],
+   "errorKind": "word",
+   "explanation": "Indirekte Frage: hva.",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E11",
+   "type": "make_question",
+   "prompt": "noe som",
+   "question": "Bussen var gratis. Det var fint.",
+   "questionNote": "Verbinde mit «noe som».",
+   "accepted": [
+    "Bussen var gratis, noe som var fint."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E12",
+   "type": "translate_to_no",
+   "question": "Was mich überraschte, war die Freundlichkeit.",
+   "accepted": [
+    "Det som overrasket meg, var vennligheten."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E13",
+   "type": "translate_to_no",
+   "question": "Alles, was sie sagte, war wahr.",
+   "accepted": [
+    "Alt hun sa, var sant.",
+    "Alt som hun sa, var sant."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E14",
+   "type": "translate_to_no",
+   "question": "Es regnete, was gut für den Garten war.",
+   "accepted": [
+    "Det regnet, noe som var bra for hagen.",
+    "Det regnet, noe som var godt for hagen."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E15",
+   "type": "translate_to_de",
+   "question": "Det eneste vi trenger nå, er litt flaks.",
+   "accepted": [
+    "Das Einzige, was wir jetzt brauchen, ist ein bisschen Glück."
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E16",
+   "type": "word_input",
+   "question": "überraschen",
+   "accepted": [
+    "overraske"
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E17",
+   "type": "word_input",
+   "question": "selten",
+   "accepted": [
+    "sjelden"
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E18",
+   "type": "word_input",
+   "question": "Freundlichkeit",
+   "accepted": [
+    "vennlighet"
+   ],
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M08-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was stellte sich als falsch heraus?",
+   "audio": "Men alt jeg hadde hørt om norsk uvennlighet, viste seg å være feil.",
+   "options": [
+    "Was sie über norwegische Unfreundlichkeit gehört hatte",
+    "Was sie über das Wetter gelesen hatte",
+    "Die Busfahrpläne"
+   ],
+   "answer": "Was sie über norwegische Unfreundlichkeit gehört hatte"
+  },
+  {
+   "id": "B1-M08-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie sind Norweger als Freunde?",
+   "audio": "Når man først blir kjent med nordmenn, er de veldig lojale venner.",
+   "options": [
+    "Sehr treu",
+    "Oberflächlich",
+    "Kompliziert"
+   ],
+   "answer": "Sehr treu"
+  },
+  {
+   "id": "B1-M08-L03-E21",
+   "type": "dictation",
+   "audio": "Det som overrasket meg mest, var vennligheten.",
+   "explanation": "Was mich am meisten überraschte, war die Freundlichkeit."
+  },
+  {
+   "id": "B1-M08-L03-E22",
+   "type": "dictation",
+   "audio": "Han fikk jobben, noe som gledet hele familien.",
+   "explanation": "Er bekam die Stelle, was die ganze Familie freute."
+  },
+  {
+   "id": "B1-M08-L03-E23",
+   "type": "write_essay",
+   "task": "«Det som overrasket meg mest …» – Schreibe über Überraschungen in einem neuen Land, einer neuen Stadt oder einem neuen Job (80–100 Wörter). Benutze «det som», «alt (som)», «noe som» und «det eneste».",
+   "useWords": [
+    "det som overrasket meg",
+    "noe som",
+    "alt jeg",
+    "det eneste",
+    "hva"
+   ],
+   "sample": "Det som overrasket meg mest da jeg begynte i ny jobb, var hvor flat strukturen er. Alle sier «du» til sjefen, noe som var uvant for meg. Alt jeg hadde lært om hierarki i Tyskland, gjaldt ikke her. Møtene starter presis, men slutter også presis, noe som jeg setter stor pris på. Det eneste jeg fortsatt ikke forstår, er hva folk snakker om i lunsjen når de bruker dialekt.",
+   "criteria": [
+    "det som / noe som / alt richtig.",
+    "hva nur in indirekten Fragen."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M08-L03-E24",
+   "type": "speak_record",
+   "text": "Det som overrasket meg mest, var hvor stille det er på bussen.",
+   "translation": "Was mich am meisten überraschte, war, wie still es im Bus ist."
+  }
+ ]
+}

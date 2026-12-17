@@ -1,0 +1,539 @@
+{
+ "id": "B1-M06-L02",
+ "level": "B1",
+ "module": 6,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Det må bli gjort: Passiv mit Modalverben",
+ "objectives": [
+  "Passiv mit Modalverben (må, kan, skal, bør) bilden",
+  "Passiv im Perfekt und Plusquamperfekt verwenden",
+  "Aufgaben und Regeln unpersönlich formulieren"
+ ],
+ "prerequisites": [
+  "B1-M06-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-passiv-modal",
+   "title": "Passiv mit Modalverben und in allen Zeiten",
+   "explanation": [
+    "Modalverb + bli + Partizip: Dette må bli gjort i dag. Søknaden skal bli behandlet raskt. Det kan bli vanskelig å … (Achtung: hier «bli» = werden, kein Passiv).",
+    "Häufig auch mit s-Passiv (nächstes Modul): Dette må gjøres i dag. Beide Formen sind korrekt.",
+    "Perfekt: har blitt + Partizip: Saken har blitt diskutert lenge.",
+    "Plusquamperfekt: hadde blitt + Partizip: Da vi kom, hadde maten allerede blitt servert.",
+    "Ergebnis/Zustand mit «være»: Døra er låst. (Zustand) – Døra ble låst. (Vorgang)"
+   ],
+   "table": {
+    "head": [
+     "Vorgang (bli)",
+     "Zustand (være)"
+    ],
+    "rows": [
+     [
+      "Butikken ble stengt klokka seks.",
+      "Butikken er stengt."
+     ],
+     [
+      "Billettene ble solgt på en time.",
+      "Billettene er utsolgt."
+     ],
+     [
+      "Rommet blir malt.",
+      "Rommet er malt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Oppgaven må bli levert innen fredag.",
+     "de": "Die Aufgabe muss bis Freitag abgegeben werden."
+    },
+    {
+     "no": "Saken har blitt diskutert i flere år.",
+     "de": "Die Sache wird seit mehreren Jahren diskutiert."
+    },
+    {
+     "no": "Døra er låst – den ble låst klokka ti.",
+     "de": "Die Tür ist abgeschlossen – sie wurde um zehn abgeschlossen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det må blir gjort.",
+     "right": "Det må bli gjort.",
+     "why": "Nach Modalverb Infinitiv «bli»."
+    },
+    {
+     "wrong": "Saken har blitt diskuterer.",
+     "right": "Saken har blitt diskutert.",
+     "why": "Partizip."
+    },
+    {
+     "wrong": "Butikken blir stengt nå. (Zustand gemeint)",
+     "right": "Butikken er stengt nå.",
+     "why": "Zustand: være."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "behandle",
+   "translation": "behandeln, bearbeiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "behandler",
+    "preteritum": "behandlet",
+    "perfektum": "har behandlet"
+   },
+   "example": "Søknaden din blir behandlet.",
+   "exampleTranslation": "Dein Antrag wird bearbeitet."
+  },
+  {
+   "word": "diskutere",
+   "translation": "diskutieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "diskuterer",
+    "preteritum": "diskuterte",
+    "perfektum": "har diskutert"
+   },
+   "example": "Saken ble diskutert på møtet.",
+   "exampleTranslation": "Die Sache wurde in der Besprechung diskutiert."
+  },
+  {
+   "word": "godkjenne",
+   "translation": "genehmigen, anerkennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "godkjenner",
+    "preteritum": "godkjente",
+    "perfektum": "har godkjent"
+   },
+   "example": "Utdanningen min ble godkjent.",
+   "exampleTranslation": "Meine Ausbildung wurde anerkannt."
+  },
+  {
+   "word": "servere",
+   "translation": "servieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "serverer",
+    "preteritum": "serverte",
+    "perfektum": "har servert"
+   },
+   "example": "Middagen blir servert klokka sju.",
+   "exampleTranslation": "Das Abendessen wird um sieben serviert."
+  },
+  {
+   "word": "stenge",
+   "translation": "schließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stenger",
+    "preteritum": "stengte",
+    "perfektum": "har stengt"
+   },
+   "example": "Veien ble stengt på grunn av ras.",
+   "exampleTranslation": "Die Straße wurde wegen eines Erdrutschs gesperrt."
+  },
+  {
+   "word": "utsolgt",
+   "translation": "ausverkauft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utsolgt",
+    "plural": "utsolgte"
+   },
+   "example": "Konserten er utsolgt.",
+   "exampleTranslation": "Das Konzert ist ausverkauft."
+  },
+  {
+   "word": "sak",
+   "gender": "m",
+   "translation": "Sache, Angelegenheit, Fall",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saken",
+    "indefPl": "saker",
+    "defPl": "sakene"
+   },
+   "example": "Saken er ikke avgjort ennå.",
+   "exampleTranslation": "Die Sache ist noch nicht entschieden."
+  },
+  {
+   "word": "søknad",
+   "gender": "m",
+   "translation": "Antrag, Bewerbung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søknaden",
+    "indefPl": "søknader",
+    "defPl": "søknadene"
+   },
+   "example": "Søknaden må sendes elektronisk.",
+   "exampleTranslation": "Der Antrag muss elektronisch geschickt werden."
+  },
+  {
+   "word": "saksbehandlingstid",
+   "gender": "m",
+   "translation": "Bearbeitungszeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saksbehandlingstiden",
+    "indefPl": "saksbehandlingstider",
+    "defPl": "saksbehandlingstidene"
+   },
+   "example": "Saksbehandlingstiden er tre måneder.",
+   "exampleTranslation": "Die Bearbeitungszeit beträgt drei Monate."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Søknaden din har blitt mottatt og vil bli behandlet innen fire uker.",
+   "de": "Dein Antrag ist eingegangen und wird innerhalb von vier Wochen bearbeitet."
+  },
+  {
+   "no": "Veien ble stengt etter ulykken.",
+   "de": "Die Straße wurde nach dem Unfall gesperrt."
+  },
+  {
+   "no": "Huset bør bli malt før vinteren.",
+   "de": "Das Haus sollte vor dem Winter gestrichen werden."
+  },
+  {
+   "no": "Da vi kom, hadde alle billettene blitt solgt.",
+   "de": "Als wir kamen, waren alle Tickets verkauft worden."
+  },
+  {
+   "no": "Er utdanningen din godkjent i Norge?",
+   "de": "Ist deine Ausbildung in Norwegen anerkannt?"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M06-L02-E01",
+   "type": "reading",
+   "title": "Svar fra UDI",
+   "text": [
+    {
+     "no": "Vi bekrefter at søknaden din om familiegjenforening har blitt mottatt.",
+     "de": "Wir bestätigen, dass dein Antrag auf Familienzusammenführung eingegangen ist."
+    },
+    {
+     "no": "Søknaden vil bli behandlet i den rekkefølgen den kom inn.",
+     "de": "Der Antrag wird in der Reihenfolge seines Eingangs bearbeitet."
+    },
+    {
+     "no": "Saksbehandlingstiden er for tiden omtrent ti måneder.",
+     "de": "Die Bearbeitungszeit beträgt derzeit etwa zehn Monate."
+    },
+    {
+     "no": "Dersom det mangler dokumenter, vil du bli kontaktet per e-post.",
+     "de": "Falls Dokumente fehlen, wirst du per E-Mail kontaktiert."
+    },
+    {
+     "no": "Alle dokumenter må bli lastet opp i PDF-format.",
+     "de": "Alle Dokumente müssen im PDF-Format hochgeladen werden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was bestätigt UDI?",
+     "options": [
+      "Dass der Antrag eingegangen ist",
+      "Dass der Antrag genehmigt ist",
+      "Dass Dokumente fehlen"
+     ],
+     "answer": "Dass der Antrag eingegangen ist"
+    },
+    {
+     "q": "Wie lange dauert die Bearbeitung ungefähr?",
+     "options": [
+      "Zehn Monate",
+      "Vier Wochen",
+      "Ein Jahr"
+     ],
+     "answer": "Zehn Monate"
+    },
+    {
+     "q": "Was passiert, wenn Dokumente fehlen?",
+     "options": [
+      "Man wird per E-Mail kontaktiert.",
+      "Der Antrag wird abgelehnt.",
+      "Man muss anrufen."
+     ],
+     "answer": "Man wird per E-Mail kontaktiert."
+    }
+   ]
+  },
+  {
+   "id": "B1-M06-L02-E02",
+   "type": "choose_word",
+   "sentence": "Oppgaven må ___ levert innen fredag.",
+   "sentenceTranslation": "Die Aufgabe muss bis Freitag abgegeben werden.",
+   "options": [
+    "bli",
+    "blir",
+    "blitt"
+   ],
+   "answer": "bli",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E03",
+   "type": "choose_word",
+   "sentence": "Saken har ___ diskutert lenge.",
+   "sentenceTranslation": "Die Sache wird schon lange diskutiert.",
+   "options": [
+    "blitt",
+    "bli",
+    "blir"
+   ],
+   "answer": "blitt",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E04",
+   "type": "choose_word",
+   "sentence": "Da vi kom, ___ maten blitt servert.",
+   "sentenceTranslation": "Als wir kamen, war das Essen serviert worden.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E05",
+   "type": "choose_word",
+   "sentence": "Konserten er ___.",
+   "sentenceTranslation": "Das Konzert ist ausverkauft.",
+   "options": [
+    "utsolgt",
+    "blitt solgt",
+    "solgte"
+   ],
+   "answer": "utsolgt",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E06",
+   "type": "choose_word",
+   "sentence": "Butikken ___ stengt nå.",
+   "sentenceTranslation": "Das Geschäft ist jetzt geschlossen.",
+   "options": [
+    "er",
+    "blir",
+    "ble"
+   ],
+   "answer": "er",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E07",
+   "type": "choose_word",
+   "sentence": "Søknaden din vil bli ___ innen fire uker.",
+   "sentenceTranslation": "Dein Antrag wird innerhalb von vier Wochen bearbeitet.",
+   "options": [
+    "behandlet",
+    "behandle",
+    "behandler"
+   ],
+   "answer": "behandlet",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E08",
+   "type": "fix_error",
+   "question": "Rommet må blir ryddet.",
+   "accepted": [
+    "Rommet må bli ryddet."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach Modalverb: bli.",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E09",
+   "type": "fix_error",
+   "question": "Utdanningen min har blitt godkjenne.",
+   "accepted": [
+    "Utdanningen min har blitt godkjent."
+   ],
+   "errorKind": "form",
+   "explanation": "Partizip: godkjent.",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E10",
+   "type": "choose_word",
+   "prompt": "Zustand oder Vorgang?",
+   "question": "Welcher Satz beschreibt einen Zustand?",
+   "questionLang": "de",
+   "options": [
+    "Døra er låst.",
+    "Døra ble låst.",
+    "Døra blir låst."
+   ],
+   "answer": "Døra er låst.",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E11",
+   "type": "make_question",
+   "prompt": "Passiv mit Modalverb",
+   "question": "Noen må vaske bilen.",
+   "questionNote": "Forme ins Passiv um.",
+   "accepted": [
+    "Bilen må bli vasket.",
+    "Bilen må vaskes."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E12",
+   "type": "make_question",
+   "prompt": "Passiv mit Modalverb",
+   "question": "Vi bør male huset.",
+   "questionNote": "Forme ins Passiv um.",
+   "accepted": [
+    "Huset bør bli malt.",
+    "Huset bør males."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E13",
+   "type": "translate_to_no",
+   "question": "Die Straße wurde gesperrt.",
+   "accepted": [
+    "Veien ble stengt."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E14",
+   "type": "translate_to_no",
+   "question": "Meine Ausbildung wurde anerkannt.",
+   "accepted": [
+    "Utdanningen min ble godkjent.",
+    "Utdanningen min har blitt godkjent."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das muss heute gemacht werden.",
+   "accepted": [
+    "Dette må bli gjort i dag.",
+    "Det må bli gjort i dag.",
+    "Dette må gjøres i dag.",
+    "Det må gjøres i dag."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E16",
+   "type": "translate_to_de",
+   "question": "Da vi kom, hadde alle billettene blitt solgt.",
+   "accepted": [
+    "Als wir kamen, waren alle Tickets verkauft worden.",
+    "Als wir ankamen, waren alle Karten schon verkauft."
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E17",
+   "type": "word_input",
+   "question": "Antrag",
+   "accepted": [
+    "søknad"
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E18",
+   "type": "word_input",
+   "question": "ausverkauft",
+   "accepted": [
+    "utsolgt"
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E19",
+   "type": "word_input",
+   "question": "genehmigen, anerkennen",
+   "accepted": [
+    "godkjenne"
+   ],
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M06-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauert die Bearbeitung?",
+   "audio": "Saksbehandlingstiden er for tiden omtrent ti måneder.",
+   "options": [
+    "Etwa zehn Monate",
+    "Etwa zwei Monate",
+    "Genau ein Jahr"
+   ],
+   "answer": "Etwa zehn Monate"
+  },
+  {
+   "id": "B1-M06-L02-E21",
+   "type": "listen_choice",
+   "prompt": "In welchem Format müssen Dokumente sein?",
+   "audio": "Alle dokumenter må bli lastet opp i PDF-format.",
+   "options": [
+    "PDF",
+    "Word",
+    "Papier"
+   ],
+   "answer": "PDF"
+  },
+  {
+   "id": "B1-M06-L02-E22",
+   "type": "dictation",
+   "audio": "Søknaden din vil bli behandlet innen fire uker.",
+   "explanation": "Dein Antrag wird innerhalb von vier Wochen bearbeitet."
+  },
+  {
+   "id": "B1-M06-L02-E23",
+   "type": "dictation",
+   "audio": "Huset bør bli malt før vinteren.",
+   "explanation": "Das Haus sollte vor dem Winter gestrichen werden."
+  },
+  {
+   "id": "B1-M06-L02-E24",
+   "type": "open_question",
+   "task": "Du organisierst ein Fest. Schreibe eine Aufgabenliste im Passiv (6 Punkte): Was muss / soll / kann noch gemacht werden, was ist schon erledigt?",
+   "useWords": [
+    "må bli",
+    "skal bli",
+    "har blitt",
+    "er allerede",
+    "kan bli"
+   ],
+   "sample": "Invitasjonene har allerede blitt sendt. Lokalet er booket. Maten må bli bestilt innen tirsdag. Kaken skal bli bakt av tante Ruth. Bordene kan bli dekket på lørdag formiddag. Musikken bør bli testet før gjestene kommer.",
+   "criteria": [
+    "Passiv mit Modalverben.",
+    "Zustand vs. Vorgang."
+   ]
+  },
+  {
+   "id": "B1-M06-L02-E25",
+   "type": "speak_record",
+   "text": "Søknaden din har blitt mottatt og vil bli behandlet snart.",
+   "translation": "Dein Antrag ist eingegangen und wird bald bearbeitet."
+  }
+ ]
+}

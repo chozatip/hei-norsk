@@ -1,0 +1,552 @@
+{
+ "id": "B1-M07-L02",
+ "level": "B1",
+ "module": 7,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Vi ses! Verben mit -s ohne Passiv",
+ "objectives": [
+  "Verben kennen, die immer auf -s enden (synes, trives, finnes …)",
+  "Gegenseitige Handlungen mit -s ausdrücken (møtes, ses, krangles)",
+  "Bedeutungsunterschiede zwischen Formen mit und ohne -s erkennen"
+ ],
+ "prerequisites": [
+  "B1-M07-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-s-verb",
+   "title": "s-Verben: deponent und reziprok",
+   "explanation": [
+    "Manche Verben haben nur die s-Form, aber aktive Bedeutung (Deponentien): synes (meinen, finden), trives (sich wohlfühlen), lykkes (gelingen), minnes (gedenken, sich erinnern), finnes (existieren, es gibt), mislykkes (misslingen), skyldes (zurückzuführen sein auf).",
+    "Formen: synes – syntes – har syntes; trives – trivdes – har trivdes; finnes – fantes – har funnes; lykkes – lyktes – har lyktes.",
+    "Gegenseitigkeit (einander): møtes (sich treffen), ses (sich sehen), treffes, krangles (sich streiten), slåss (sich prügeln), følges (zusammen gehen). Vi ses i morgen = Vi ser hverandre i morgen.",
+    "Bedeutungsunterschied: finne (finden) – finnes (existieren); møte (jdn. treffen) – møtes (sich treffen); minne (erinnern an) – minnes (gedenken)."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präsens",
+     "Präteritum",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "synes",
+      "synes",
+      "syntes",
+      "har syntes"
+     ],
+     [
+      "trives",
+      "trives",
+      "trivdes",
+      "har trivdes"
+     ],
+     [
+      "finnes",
+      "finnes",
+      "fantes",
+      "har funnes"
+     ],
+     [
+      "lykkes",
+      "lykkes",
+      "lyktes",
+      "har lyktes"
+     ],
+     [
+      "møtes",
+      "møtes",
+      "møttes",
+      "har møttes"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg trives godt i Norge.",
+     "de": "Ich fühle mich in Norwegen wohl."
+    },
+    {
+     "no": "Det finnes mange elger i skogen.",
+     "de": "Es gibt viele Elche im Wald."
+    },
+    {
+     "no": "Vi møttes på et kurs i 2018.",
+     "de": "Wir haben uns 2018 bei einem Kurs kennengelernt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg trives meg godt.",
+     "right": "Jeg trives godt.",
+     "why": "trives ist nicht reflexiv."
+    },
+    {
+     "wrong": "Det fantes ikke noe problem. → Det finnet ikke …",
+     "right": "Det fantes ikke noe problem.",
+     "why": "finnes – fantes."
+    },
+    {
+     "wrong": "Vi møter oss i morgen.",
+     "right": "Vi møtes i morgen. / Vi treffes i morgen.",
+     "why": "Gegenseitig: -s statt «oss»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "trives",
+   "translation": "sich wohlfühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "trives",
+    "preteritum": "trivdes",
+    "perfektum": "har trivdes"
+   },
+   "example": "Trives du på den nye jobben?",
+   "exampleTranslation": "Fühlst du dich in der neuen Arbeit wohl?"
+  },
+  {
+   "word": "lykkes",
+   "translation": "gelingen, Erfolg haben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lykkes",
+    "preteritum": "lyktes",
+    "perfektum": "har lyktes"
+   },
+   "example": "Hun lyktes med prosjektet.",
+   "exampleTranslation": "Ihr ist das Projekt gelungen."
+  },
+  {
+   "word": "finnes",
+   "translation": "existieren, es gibt",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finnes",
+    "preteritum": "fantes",
+    "perfektum": "har funnes"
+   },
+   "example": "Det finnes ingen enkel løsning.",
+   "exampleTranslation": "Es gibt keine einfache Lösung."
+  },
+  {
+   "word": "møtes",
+   "translation": "sich treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "møtes",
+    "preteritum": "møttes",
+    "perfektum": "har møttes"
+   },
+   "example": "Skal vi møtes klokka fem?",
+   "exampleTranslation": "Sollen wir uns um fünf treffen?"
+  },
+  {
+   "word": "krangle",
+   "translation": "streiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krangler",
+    "preteritum": "kranglet",
+    "perfektum": "har kranglet"
+   },
+   "example": "Barna krangles om leker.",
+   "exampleTranslation": "Die Kinder streiten sich um Spielzeug."
+  },
+  {
+   "word": "minnes",
+   "translation": "gedenken, sich erinnern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "minnes",
+    "preteritum": "mintes",
+    "perfektum": "har minnes"
+   },
+   "example": "Vi minnes ofrene.",
+   "exampleTranslation": "Wir gedenken der Opfer."
+  },
+  {
+   "word": "skyldes",
+   "translation": "zurückzuführen sein auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skyldes",
+    "preteritum": "skyldtes",
+    "perfektum": "har skyldtes"
+   },
+   "example": "Forsinkelsen skyldes snø.",
+   "exampleTranslation": "Die Verspätung ist auf Schnee zurückzuführen."
+  },
+  {
+   "word": "slåss",
+   "translation": "sich prügeln, kämpfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slåss",
+    "preteritum": "sloss",
+    "perfektum": "har slåss"
+   },
+   "example": "To menn sloss utenfor baren.",
+   "exampleTranslation": "Zwei Männer prügelten sich vor der Bar."
+  },
+  {
+   "word": "vi ses",
+   "translation": "bis bald, wir sehen uns",
+   "partOfSpeech": "phrase",
+   "example": "Ha det, vi ses!",
+   "exampleTranslation": "Tschüss, bis bald!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det fantes ikke internett da jeg var barn.",
+   "de": "Es gab kein Internet, als ich ein Kind war."
+  },
+  {
+   "no": "Vi har trivdes veldig godt her.",
+   "de": "Wir haben uns hier sehr wohlgefühlt."
+  },
+  {
+   "no": "Forsinkelsen skyldes en signalfeil.",
+   "de": "Die Verspätung ist auf einen Signalfehler zurückzuführen."
+  },
+  {
+   "no": "Endelig lyktes det oss å finne en leilighet.",
+   "de": "Endlich ist es uns gelungen, eine Wohnung zu finden."
+  },
+  {
+   "no": "De ses bare i ferien.",
+   "de": "Sie sehen sich nur in den Ferien."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Trives du?",
+   "situation": "Zwei Bekannte treffen sich nach einem Jahr wieder.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Arne",
+    "B": "Laila"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei Laila! Det er lenge siden vi så hverandre. Trives du i Tromsø?",
+     "translation": "Hallo Laila! Es ist lange her, dass wir uns gesehen haben. Fühlst du dich in Tromsø wohl?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, veldig! Den første vinteren var tøff, men nå trives jeg godt.",
+     "translation": "Ja, sehr! Der erste Winter war hart, aber jetzt fühle ich mich wohl."
+    },
+    {
+     "speaker": "A",
+     "text": "Lyktes du med å finne leilighet?",
+     "translation": "Ist es dir gelungen, eine Wohnung zu finden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, til slutt. Det fantes nesten ingen ledige leiligheter i sentrum.",
+     "translation": "Ja, schließlich. Es gab fast keine freien Wohnungen im Zentrum."
+    },
+    {
+     "speaker": "A",
+     "text": "Skal vi møtes for en kaffe mens du er her?",
+     "translation": "Sollen wir uns auf einen Kaffee treffen, während du hier bist?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne! Vi ses på torsdag?",
+     "translation": "Gern! Sehen wir uns am Donnerstag?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M07-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg ___ godt på jobben.",
+   "sentenceTranslation": "Ich fühle mich bei der Arbeit wohl.",
+   "options": [
+    "trives",
+    "trives meg",
+    "triver"
+   ],
+   "answer": "trives",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det ___ ikke internett for femti år siden.",
+   "sentenceTranslation": "Vor fünfzig Jahren gab es kein Internet.",
+   "options": [
+    "fantes",
+    "finnes",
+    "fant"
+   ],
+   "answer": "fantes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E03",
+   "type": "choose_word",
+   "sentence": "Skal vi ___ klokka fem?",
+   "sentenceTranslation": "Sollen wir uns um fünf treffen?",
+   "options": [
+    "møtes",
+    "møte oss",
+    "møter"
+   ],
+   "answer": "møtes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E04",
+   "type": "choose_word",
+   "sentence": "Forsinkelsen ___ snø på sporet.",
+   "sentenceTranslation": "Die Verspätung ist auf Schnee auf den Gleisen zurückzuführen.",
+   "options": [
+    "skyldes",
+    "skylder",
+    "skyld"
+   ],
+   "answer": "skyldes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hun ___ med prosjektet.",
+   "sentenceTranslation": "Ihr ist das Projekt gelungen.",
+   "options": [
+    "lyktes",
+    "lykket",
+    "lykkes seg"
+   ],
+   "answer": "lyktes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ godt i Bergen.",
+   "sentenceTranslation": "Ich habe mich in Bergen wohlgefühlt.",
+   "options": [
+    "trivdes",
+    "trives",
+    "trivet"
+   ],
+   "answer": "trivdes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hva ___ du om filmen?",
+   "sentenceTranslation": "Was hältst du von dem Film?",
+   "options": [
+    "synes",
+    "syns deg",
+    "syner"
+   ],
+   "answer": "synes",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E08",
+   "type": "fix_error",
+   "question": "Vi treffer oss i morgen.",
+   "accepted": [
+    "Vi treffes i morgen."
+   ],
+   "errorKind": "form",
+   "explanation": "Gegenseitig: s-Form.",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg trives meg her.",
+   "accepted": [
+    "Jeg trives her."
+   ],
+   "errorKind": "extra",
+   "explanation": "«trives» ist nicht reflexiv.",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E10",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Det finnes mange elger i Norge»?",
+   "questionLang": "de",
+   "options": [
+    "Es gibt viele Elche in Norwegen.",
+    "Man findet viele Elche in Norwegen.",
+    "Viele Elche wurden in Norwegen gefunden."
+   ],
+   "answer": "Es gibt viele Elche in Norwegen.",
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E11",
+   "type": "verb_conjugation",
+   "question": "trives – Präteritum",
+   "questionLang": "de",
+   "questionNote": "deponent",
+   "accepted": [
+    "trivdes"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E12",
+   "type": "verb_conjugation",
+   "question": "finnes – Präteritum",
+   "questionLang": "de",
+   "questionNote": "deponent",
+   "accepted": [
+    "fantes"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E13",
+   "type": "verb_conjugation",
+   "question": "lykkes – Perfekt",
+   "questionLang": "de",
+   "questionNote": "deponent",
+   "accepted": [
+    "har lyktes"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E14",
+   "type": "translate_to_no",
+   "question": "Fühlst du dich in Norwegen wohl?",
+   "accepted": [
+    "Trives du i Norge?"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E15",
+   "type": "translate_to_no",
+   "question": "Es gibt keine einfache Lösung.",
+   "accepted": [
+    "Det finnes ingen enkel løsning.",
+    "Det finnes ikke noen enkel løsning."
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E16",
+   "type": "translate_to_no",
+   "question": "Wir haben uns bei einem Kurs kennengelernt.",
+   "accepted": [
+    "Vi møttes på et kurs.",
+    "Vi traff hverandre på et kurs.",
+    "Vi møtte hverandre på et kurs."
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E17",
+   "type": "translate_to_de",
+   "question": "Endelig lyktes det oss å finne en leilighet.",
+   "accepted": [
+    "Endlich ist es uns gelungen, eine Wohnung zu finden.",
+    "Endlich gelang es uns, eine Wohnung zu finden."
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E18",
+   "type": "word_input",
+   "question": "sich wohlfühlen",
+   "accepted": [
+    "trives"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E19",
+   "type": "word_input",
+   "question": "gelingen",
+   "accepted": [
+    "lykkes"
+   ],
+   "rule": "B1-s-verb"
+  },
+  {
+   "id": "B1-M07-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie war der erste Winter?",
+   "audio": "Den første vinteren var tøff, men nå trives jeg godt.",
+   "options": [
+    "Hart",
+    "Schön",
+    "Kurz"
+   ],
+   "answer": "Hart"
+  },
+  {
+   "id": "B1-M07-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wann treffen sie sich?",
+   "audio": "Gjerne! Vi ses på torsdag?",
+   "options": [
+    "Am Donnerstag",
+    "Am Dienstag",
+    "Heute"
+   ],
+   "answer": "Am Donnerstag"
+  },
+  {
+   "id": "B1-M07-L02-E22",
+   "type": "dictation",
+   "audio": "Det finnes mange elger i skogen.",
+   "explanation": "Es gibt viele Elche im Wald."
+  },
+  {
+   "id": "B1-M07-L02-E23",
+   "type": "dictation",
+   "audio": "Vi har trivdes veldig godt her.",
+   "explanation": "Wir haben uns hier sehr wohlgefühlt."
+  },
+  {
+   "id": "B1-M07-L02-E24",
+   "type": "open_question",
+   "task": "Schreibe 5–6 Sätze über deinen Wohnort: Fühlst du dich wohl? Was gibt es dort (nicht)? Wo trefft ihr euch mit Freunden? Was gab es früher, was es heute nicht mehr gibt?",
+   "useWords": [
+    "jeg trives",
+    "det finnes",
+    "det fantes",
+    "vi møtes",
+    "jeg synes"
+   ],
+   "sample": "Jeg trives godt i Drammen. Det finnes en fin elvepromenade og mange kafeer. Vennene mine og jeg møtes ofte på en liten bar ved torget. Før fantes det en kino i sentrum, men den ble stengt. Jeg synes det er synd. Til gjengjeld finnes det nå et bibliotek med en flott kafé.",
+   "criteria": [
+    "s-Verben richtig.",
+    "Präteritum fantes."
+   ]
+  },
+  {
+   "id": "B1-M07-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg trives godt her, og vi ses på torsdag!",
+   "translation": "Ich fühle mich hier wohl, und wir sehen uns am Donnerstag!"
+  }
+ ]
+}

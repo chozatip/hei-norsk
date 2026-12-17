@@ -1,0 +1,552 @@
+{
+ "id": "B1-M09-L01",
+ "level": "B1",
+ "module": 9,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hun sa at hun var syk: Aussagen wiedergeben",
+ "objectives": [
+  "Aussagen indirekt mit «at» wiedergeben",
+  "Zeiten, Pronomen und Zeitangaben anpassen",
+  "Verschiedene Redeeinleitungen benutzen (påstå, forklare, innrømme)"
+ ],
+ "prerequisites": [
+  "B1-M08-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-indirekte-utsagn",
+   "title": "Indirekte Aussagen und Zeitverschiebung",
+   "explanation": [
+    "Einleitung + at + Nebensatz: Hun sa at hun var syk. Im Nebensatz: Subjekt vor Verb, ikke vor dem Verb.",
+    "Steht das Einleitungsverb im Präteritum, verschiebt sich die Zeit: Präsens → Präteritum (er → var), Präteritum/Perfekt → Plusquamperfekt (kom / har kommet → hadde kommet), skal → skulle, vil → ville, kan → kunne.",
+    "Steht die Einleitung im Präsens (sier at), bleibt die Zeit: Hun sier at hun er syk.",
+    "Pronomen und Orte anpassen: «Jeg bor her» → Han sa at han bodde der. Zeitangaben: i dag → den dagen, i går → dagen før, i morgen → dagen etter, nå → da.",
+    "Kein Konjunktiv wie im Deutschen («sei», «habe») – einfach Indikativ mit Zeitverschiebung."
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Indirekt (nach «sa»)"
+    ],
+    "rows": [
+     [
+      "«Jeg er trøtt.»",
+      "at hun var trøtt"
+     ],
+     [
+      "«Jeg har ringt.»",
+      "at hun hadde ringt"
+     ],
+     [
+      "«Jeg kan ikke komme.»",
+      "at hun ikke kunne komme"
+     ],
+     [
+      "«Vi skal reise i morgen.»",
+      "at de skulle reise dagen etter"
+     ],
+     [
+      "«Jeg bor her nå.»",
+      "at hun bodde der da"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Han sa at han ikke hadde tid.",
+     "de": "Er sagte, er habe keine Zeit."
+    },
+    {
+     "no": "Hun forklarte at toget hadde vært forsinket.",
+     "de": "Sie erklärte, der Zug sei verspätet gewesen."
+    },
+    {
+     "no": "Sjefen sier at vi kan gå hjem.",
+     "de": "Der Chef sagt, wir können nach Hause gehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han sa at han har ikke tid.",
+     "right": "Han sa at han ikke hadde tid.",
+     "why": "Zeitverschiebung und ikke vor dem Verb."
+    },
+    {
+     "wrong": "Hun sa at jeg er syk. («Jeg er syk», sagte sie)",
+     "right": "Hun sa at hun var syk.",
+     "why": "Pronomen anpassen."
+    },
+    {
+     "wrong": "Han sa, at han kommer.",
+     "right": "Han sa at han kom / skulle komme.",
+     "why": "Im Norwegischen kein Komma vor «at»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "påstå",
+   "translation": "behaupten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påstår",
+    "preteritum": "påsto",
+    "perfektum": "har påstått"
+   },
+   "example": "Han påsto at han var uskyldig.",
+   "exampleTranslation": "Er behauptete, er sei unschuldig."
+  },
+  {
+   "word": "forklare",
+   "translation": "erklären",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forklarer",
+    "preteritum": "forklarte",
+    "perfektum": "har forklart"
+   },
+   "example": "Hun forklarte hva som hadde skjedd.",
+   "exampleTranslation": "Sie erklärte, was passiert war."
+  },
+  {
+   "word": "innrømme",
+   "translation": "zugeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innrømmer",
+    "preteritum": "innrømmet",
+    "perfektum": "har innrømmet"
+   },
+   "example": "Han innrømmet at han hadde løyet.",
+   "exampleTranslation": "Er gab zu, dass er gelogen hatte."
+  },
+  {
+   "word": "nekte",
+   "translation": "leugnen; verweigern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "nekter",
+    "preteritum": "nektet",
+    "perfektum": "har nektet"
+   },
+   "example": "Hun nektet for at hun hadde tatt pengene.",
+   "exampleTranslation": "Sie leugnete, das Geld genommen zu haben."
+  },
+  {
+   "word": "nevne",
+   "translation": "erwähnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "nevner",
+    "preteritum": "nevnte",
+    "perfektum": "har nevnt"
+   },
+   "example": "Han nevnte at han skulle flytte.",
+   "exampleTranslation": "Er erwähnte, dass er umziehen würde."
+  },
+  {
+   "word": "lyve",
+   "translation": "lügen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lyver",
+    "preteritum": "løy",
+    "perfektum": "har løyet"
+   },
+   "example": "Jeg tror han lyver.",
+   "exampleTranslation": "Ich glaube, er lügt."
+  },
+  {
+   "word": "fortelle",
+   "translation": "erzählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forteller",
+    "preteritum": "fortalte",
+    "perfektum": "har fortalt"
+   },
+   "example": "Hun fortalte at hun var gravid.",
+   "exampleTranslation": "Sie erzählte, dass sie schwanger sei."
+  },
+  {
+   "word": "uskyldig",
+   "translation": "unschuldig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uskyldig",
+    "plural": "uskyldige"
+   },
+   "example": "Han påstår at han er uskyldig.",
+   "exampleTranslation": "Er behauptet, er sei unschuldig."
+  },
+  {
+   "word": "gravid",
+   "translation": "schwanger",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gravid",
+    "plural": "gravide"
+   },
+   "example": "Hun er gravid i fjerde måned.",
+   "exampleTranslation": "Sie ist im vierten Monat schwanger."
+  },
+  {
+   "word": "dagen før",
+   "translation": "am Tag davor",
+   "partOfSpeech": "phrase",
+   "example": "Han sa at han hadde kommet dagen før.",
+   "exampleTranslation": "Er sagte, er sei am Tag davor gekommen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun fortalte at hun skulle begynne i ny jobb.",
+   "de": "Sie erzählte, dass sie eine neue Stelle antreten werde."
+  },
+  {
+   "no": "Mekanikeren sa at bilen ville være klar dagen etter.",
+   "de": "Der Mechaniker sagte, das Auto würde am nächsten Tag fertig sein."
+  },
+  {
+   "no": "Han innrømmet at han hadde glemt det.",
+   "de": "Er gab zu, dass er es vergessen hatte."
+  },
+  {
+   "no": "De påsto at de aldri hadde fått regningen.",
+   "de": "Sie behaupteten, sie hätten die Rechnung nie bekommen."
+  },
+  {
+   "no": "Legen sier at det ikke er noe alvorlig.",
+   "de": "Der Arzt sagt, es sei nichts Ernstes."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva sa hun?",
+   "situation": "Tom erzählt seiner Mitbewohnerin von einem Anruf.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Tom"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvem var det som ringte?",
+     "translation": "Wer hat angerufen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det var Lise. Hun sa at hun ikke kunne komme på festen i morgen.",
+     "translation": "Das war Lise. Sie sagte, sie könne morgen nicht zur Party kommen."
+    },
+    {
+     "speaker": "A",
+     "text": "Å nei, hvorfor ikke?",
+     "translation": "Oh nein, warum nicht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hun forklarte at moren hennes hadde blitt syk, og at hun måtte reise hjem til Trondheim.",
+     "translation": "Sie erklärte, ihre Mutter sei krank geworden und sie müsse nach Hause nach Trondheim fahren."
+    },
+    {
+     "speaker": "A",
+     "text": "Så leit. Sa hun noe mer?",
+     "translation": "Wie schade. Hat sie noch etwas gesagt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, hun nevnte at hun hadde kjøpt en gave til deg, og at hun skulle sende den i posten.",
+     "translation": "Ja, sie erwähnte, dass sie ein Geschenk für dich gekauft habe und es per Post schicken werde."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M09-L01-E01",
+   "type": "choose_word",
+   "sentence": "Hun sa at hun ___ syk.",
+   "sentenceTranslation": "Sie sagte, sie sei krank.",
+   "options": [
+    "var",
+    "er",
+    "har vært"
+   ],
+   "answer": "var",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E02",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ hadde tid.",
+   "sentenceTranslation": "Er sagte, er habe keine Zeit.",
+   "options": [
+    "ikke",
+    "hadde ikke",
+    "ikke har"
+   ],
+   "answer": "ikke",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E03",
+   "type": "choose_word",
+   "sentence": "De sa at de ___ reise dagen etter.",
+   "sentenceTranslation": "Sie sagten, sie würden am nächsten Tag abreisen.",
+   "options": [
+    "skulle",
+    "skal",
+    "har"
+   ],
+   "answer": "skulle",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun forklarte at toget ___ vært forsinket.",
+   "sentenceTranslation": "Sie erklärte, der Zug sei verspätet gewesen.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E05",
+   "type": "choose_word",
+   "sentence": "Han ___ at han hadde løyet.",
+   "sentenceTranslation": "Er gab zu, dass er gelogen hatte.",
+   "options": [
+    "innrømmet",
+    "påsto",
+    "nektet"
+   ],
+   "answer": "innrømmet",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E06",
+   "type": "choose_word",
+   "sentence": "Legen sier at det ikke ___ noe alvorlig.",
+   "sentenceTranslation": "Der Arzt sagt, es sei nichts Ernstes.",
+   "options": [
+    "er",
+    "var",
+    "hadde vært"
+   ],
+   "answer": "er",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E07",
+   "type": "fix_error",
+   "question": "Hun sa at hun har ikke sett filmen.",
+   "accepted": [
+    "Hun sa at hun ikke hadde sett filmen."
+   ],
+   "errorKind": "order",
+   "explanation": "Zeitverschiebung und ikke vor dem Verb.",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E08",
+   "type": "fix_error",
+   "question": "Han sa at han skal komme i morgen. (letzte Woche gesagt)",
+   "accepted": [
+    "Han sa at han skulle komme dagen etter."
+   ],
+   "errorKind": "form",
+   "explanation": "skal → skulle, i morgen → dagen etter.",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E09",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Kari sa: «Jeg bor i Bergen.»",
+   "questionNote": "Gib die Aussage indirekt wieder.",
+   "accepted": [
+    "Kari sa at hun bodde i Bergen."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E10",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Per sa: «Jeg har mistet nøklene mine.»",
+   "questionNote": "Gib die Aussage indirekt wieder.",
+   "accepted": [
+    "Per sa at han hadde mistet nøklene sine."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E11",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Hun sa: «Jeg kan ikke komme i dag.»",
+   "questionNote": "Gib die Aussage indirekt wieder.",
+   "accepted": [
+    "Hun sa at hun ikke kunne komme den dagen.",
+    "Hun sa at hun ikke kunne komme."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E12",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "De sa: «Vi skal flytte til Norge.»",
+   "questionNote": "Gib die Aussage indirekt wieder.",
+   "accepted": [
+    "De sa at de skulle flytte til Norge."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E13",
+   "type": "translate_to_no",
+   "question": "Er behauptete, er sei unschuldig.",
+   "accepted": [
+    "Han påsto at han var uskyldig."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E14",
+   "type": "translate_to_no",
+   "question": "Sie erzählte, dass sie schwanger sei.",
+   "accepted": [
+    "Hun fortalte at hun var gravid."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E15",
+   "type": "translate_to_no",
+   "question": "Er erwähnte, dass er umziehen würde.",
+   "accepted": [
+    "Han nevnte at han skulle flytte."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E16",
+   "type": "translate_to_de",
+   "question": "De påsto at de aldri hadde fått regningen.",
+   "accepted": [
+    "Sie behaupteten, sie hätten die Rechnung nie bekommen.",
+    "Sie behaupteten, dass sie die Rechnung nie bekommen hätten."
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E17",
+   "type": "verb_conjugation",
+   "question": "lyve – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "løy"
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E18",
+   "type": "word_input",
+   "question": "behaupten",
+   "accepted": [
+    "påstå"
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E19",
+   "type": "word_input",
+   "question": "zugeben",
+   "accepted": [
+    "innrømme"
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E20",
+   "type": "word_input",
+   "question": "erwähnen",
+   "accepted": [
+    "nevne"
+   ],
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M09-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Warum kann Lise nicht kommen?",
+   "audio": "Hun forklarte at moren hennes hadde blitt syk.",
+   "options": [
+    "Ihre Mutter ist krank geworden.",
+    "Sie muss arbeiten.",
+    "Sie ist selbst krank."
+   ],
+   "answer": "Ihre Mutter ist krank geworden."
+  },
+  {
+   "id": "B1-M09-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was will Lise mit dem Geschenk machen?",
+   "audio": "Hun nevnte at hun hadde kjøpt en gave til deg, og at hun skulle sende den i posten.",
+   "options": [
+    "Es per Post schicken",
+    "Es später vorbeibringen",
+    "Es zurückgeben"
+   ],
+   "answer": "Es per Post schicken"
+  },
+  {
+   "id": "B1-M09-L01-E23",
+   "type": "dictation",
+   "audio": "Han sa at han ikke hadde tid.",
+   "explanation": "Er sagte, er habe keine Zeit."
+  },
+  {
+   "id": "B1-M09-L01-E24",
+   "type": "dictation",
+   "audio": "Hun fortalte at hun skulle begynne i ny jobb.",
+   "explanation": "Sie erzählte, dass sie eine neue Stelle antreten werde."
+  },
+  {
+   "id": "B1-M09-L01-E25",
+   "type": "retell",
+   "task": "Lies den Dialog «Hva sa hun?» noch einmal und schreibe eine kurze Nachricht an einen Freund, in der du erzählst, was Lise gesagt hat (indirekte Rede, 4–6 Sätze).",
+   "useWords": [
+    "Lise ringte og sa at",
+    "hun forklarte at",
+    "hun nevnte at",
+    "dagen etter"
+   ],
+   "sample": "Hei! Lise ringte i går. Hun sa at hun ikke kunne komme på festen dagen etter. Hun forklarte at moren hennes hadde blitt syk, og at hun måtte reise hjem til Trondheim. Hun nevnte også at hun hadde kjøpt en gave til Ingrid, og at hun skulle sende den i posten.",
+   "criteria": [
+    "Zeitverschiebung.",
+    "Pronomen und Zeitangaben angepasst."
+   ]
+  },
+  {
+   "id": "B1-M09-L01-E26",
+   "type": "speak_record",
+   "text": "Hun sa at hun ikke kunne komme, fordi moren var syk.",
+   "translation": "Sie sagte, sie könne nicht kommen, weil die Mutter krank sei."
+  }
+ ]
+}

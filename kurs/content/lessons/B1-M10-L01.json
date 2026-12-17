@@ -1,0 +1,472 @@
+{
+ "id": "B1-M10-L01",
+ "level": "B1",
+ "module": 10,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Det er vanskelig å …",
+ "objectives": [
+  "Infinitiv mit «å» nach Adjektiven und Substantiven benutzen",
+  "Feste Ausdrücke mit Infinitiv kennen (det er på tide å …)",
+  "Den Infinitiv als Subjekt verwenden"
+ ],
+ "prerequisites": [
+  "B1-M09-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-infinitiv-adj",
+   "title": "å + Infinitiv nach Adjektiv, Substantiv und als Subjekt",
+   "explanation": [
+    "Nach «det er + Adjektiv»: Det er vanskelig å lære norsk. Det er viktig å sove nok. Det er lov/forbudt å …",
+    "Nach Substantiven: Jeg har lyst til å … / Jeg har tid til å … / Det er på tide å … (Es ist an der Zeit …) / Det er ingen vits i å … (Es hat keinen Sinn …) / muligheten til å …",
+    "Infinitiv als Subjekt: Å lære et nytt språk tar tid. (Eine neue Sprache zu lernen braucht Zeit.) – meist mit «det»: Det tar tid å lære et nytt språk.",
+    "Achtung: «å» bleibt immer direkt vor dem Verb – auch verneint: Det er viktig ikke å glemme … / Det er viktig å ikke glemme … (beides üblich).",
+    "Deutsch «zu» = å, aber «um … zu» = for å (nächste Lektion)."
+   ],
+   "formula": "Det er + Adjektiv + å + Infinitiv",
+   "examples": [
+    {
+     "no": "Det er på tide å gå hjem.",
+     "de": "Es ist Zeit, nach Hause zu gehen."
+    },
+    {
+     "no": "Å bo i Norge er dyrt.",
+     "de": "In Norwegen zu wohnen ist teuer."
+    },
+    {
+     "no": "Det er ingen vits i å vente lenger.",
+     "de": "Es hat keinen Sinn, länger zu warten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er vanskelig lære norsk.",
+     "right": "Det er vanskelig å lære norsk.",
+     "why": "Nach Adjektiv: å."
+    },
+    {
+     "wrong": "Jeg har lyst å reise.",
+     "right": "Jeg har lyst til å reise.",
+     "why": "lyst til å."
+    },
+    {
+     "wrong": "Det er tid å gå.",
+     "right": "Det er på tide å gå.",
+     "why": "Feste Wendung: på tide."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "det er på tide å",
+   "translation": "es ist an der Zeit zu",
+   "partOfSpeech": "phrase",
+   "example": "Det er på tide å pusse opp.",
+   "exampleTranslation": "Es ist an der Zeit zu renovieren."
+  },
+  {
+   "word": "det er ingen vits i å",
+   "translation": "es hat keinen Sinn zu",
+   "partOfSpeech": "phrase",
+   "example": "Det er ingen vits i å krangle.",
+   "exampleTranslation": "Es hat keinen Sinn zu streiten."
+  },
+  {
+   "word": "ha tid til å",
+   "translation": "Zeit haben zu",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har ikke tid til å lese.",
+   "exampleTranslation": "Ich habe keine Zeit zu lesen."
+  },
+  {
+   "word": "mulighet",
+   "gender": "m",
+   "translation": "Möglichkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "muligheten",
+    "indefPl": "muligheter",
+    "defPl": "mulighetene"
+   },
+   "example": "Jeg fikk muligheten til å studere.",
+   "exampleTranslation": "Ich bekam die Möglichkeit zu studieren."
+  },
+  {
+   "word": "vane",
+   "gender": "m",
+   "translation": "Gewohnheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vanen",
+    "indefPl": "vaner",
+    "defPl": "vanene"
+   },
+   "example": "Det er en dårlig vane å bite negler.",
+   "exampleTranslation": "Es ist eine schlechte Gewohnheit, Nägel zu kauen."
+  },
+  {
+   "word": "nødvendig",
+   "translation": "notwendig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nødvendig",
+    "plural": "nødvendige"
+   },
+   "example": "Er det nødvendig å bestille?",
+   "exampleTranslation": "Ist es notwendig zu reservieren?"
+  },
+  {
+   "word": "frivillig",
+   "translation": "freiwillig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "frivillig",
+    "plural": "frivillige"
+   },
+   "example": "Det er frivillig å delta.",
+   "exampleTranslation": "Die Teilnahme ist freiwillig."
+  },
+  {
+   "word": "uvanlig",
+   "translation": "ungewöhnlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uvanlig",
+    "plural": "uvanlige"
+   },
+   "example": "Det er uvanlig å se elg i byen.",
+   "exampleTranslation": "Es ist ungewöhnlich, in der Stadt Elche zu sehen."
+  },
+  {
+   "word": "delta",
+   "translation": "teilnehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "deltar",
+    "preteritum": "deltok",
+    "perfektum": "har deltatt"
+   },
+   "example": "Alle kan delta.",
+   "exampleTranslation": "Alle können teilnehmen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er lett å glemme at det er mørkt så tidlig.",
+   "de": "Man vergisst leicht, dass es so früh dunkel ist."
+  },
+  {
+   "no": "Er det nødvendig å ha med pass?",
+   "de": "Ist es notwendig, den Pass mitzunehmen?"
+  },
+  {
+   "no": "Å stå opp klokka fem er ikke noe for meg.",
+   "de": "Um fünf aufzustehen ist nichts für mich."
+  },
+  {
+   "no": "Det er viktig å ikke gi opp.",
+   "de": "Es ist wichtig, nicht aufzugeben."
+  },
+  {
+   "no": "Jeg fikk muligheten til å jobbe i Tromsø et år.",
+   "de": "Ich bekam die Möglichkeit, ein Jahr in Tromsø zu arbeiten."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Nyttårsforsetter",
+   "situation": "Zwei Freunde am 1. Januar.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sara",
+    "B": "Viktor"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du noen nyttårsforsetter?",
+     "translation": "Hast du gute Vorsätze fürs neue Jahr?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det er på tide å begynne å trene igjen.",
+     "translation": "Ja, es ist Zeit, wieder mit dem Training anzufangen."
+    },
+    {
+     "speaker": "A",
+     "text": "Det sa du i fjor også.",
+     "translation": "Das hast du letztes Jahr auch gesagt."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vet. Det er vanskelig å finne tid til å trene når man jobber så mye.",
+     "translation": "Ich weiß. Es ist schwer, Zeit zum Trainieren zu finden, wenn man so viel arbeitet."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er ingen vits i å sette for store mål. Begynn med to ganger i uka.",
+     "translation": "Es hat keinen Sinn, zu große Ziele zu setzen. Fang mit zweimal pro Woche an."
+    },
+    {
+     "speaker": "B",
+     "text": "God idé. Å gå til jobben er kanskje en start.",
+     "translation": "Gute Idee. Zu Fuß zur Arbeit zu gehen ist vielleicht ein Anfang."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M10-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det er vanskelig ___ lære norsk.",
+   "sentenceTranslation": "Es ist schwierig, Norwegisch zu lernen.",
+   "options": [
+    "å",
+    "–",
+    "for å"
+   ],
+   "answer": "å",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det er på ___ å gå hjem.",
+   "sentenceTranslation": "Es ist Zeit, nach Hause zu gehen.",
+   "options": [
+    "tide",
+    "tid",
+    "tiden"
+   ],
+   "answer": "tide",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det er ingen ___ i å vente.",
+   "sentenceTranslation": "Es hat keinen Sinn zu warten.",
+   "options": [
+    "vits",
+    "mening",
+    "sans"
+   ],
+   "answer": "vits",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg har ikke tid ___ å lese.",
+   "sentenceTranslation": "Ich habe keine Zeit zu lesen.",
+   "options": [
+    "til",
+    "for",
+    "om"
+   ],
+   "answer": "til",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ bo i Norge er dyrt.",
+   "sentenceTranslation": "In Norwegen zu wohnen ist teuer.",
+   "options": [
+    "Å",
+    "At",
+    "For å"
+   ],
+   "answer": "Å",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det er ___ å delta.",
+   "sentenceTranslation": "Die Teilnahme ist freiwillig.",
+   "options": [
+    "frivillig",
+    "frivillige",
+    "frivilligt"
+   ],
+   "answer": "frivillig",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E07",
+   "type": "fix_error",
+   "question": "Det er viktig sove nok.",
+   "accepted": [
+    "Det er viktig å sove nok."
+   ],
+   "errorKind": "missing",
+   "explanation": "Nach «det er + Adjektiv»: å.",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E08",
+   "type": "fix_error",
+   "question": "Jeg har lyst å se filmen.",
+   "accepted": [
+    "Jeg har lyst til å se filmen."
+   ],
+   "errorKind": "missing",
+   "explanation": "lyst til å.",
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E09",
+   "type": "make_question",
+   "prompt": "det … å",
+   "question": "Å lære et språk tar tid.",
+   "questionNote": "Beginne den Satz mit «Det».",
+   "accepted": [
+    "Det tar tid å lære et språk."
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E10",
+   "type": "make_question",
+   "prompt": "Infinitiv als Subjekt",
+   "question": "Det er dyrt å bo i Oslo.",
+   "questionNote": "Beginne den Satz mit «Å».",
+   "accepted": [
+    "Å bo i Oslo er dyrt."
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E11",
+   "type": "translate_to_no",
+   "question": "Es ist an der Zeit, das Haus zu streichen.",
+   "accepted": [
+    "Det er på tide å male huset."
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ist es notwendig, einen Tisch zu reservieren?",
+   "accepted": [
+    "Er det nødvendig å bestille bord?"
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E13",
+   "type": "translate_to_no",
+   "question": "Es ist wichtig, nicht aufzugeben.",
+   "accepted": [
+    "Det er viktig å ikke gi opp.",
+    "Det er viktig ikke å gi opp."
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E14",
+   "type": "translate_to_de",
+   "question": "Det er lett å glemme at det er mørkt så tidlig.",
+   "accepted": [
+    "Man vergisst leicht, dass es so früh dunkel ist.",
+    "Es ist leicht zu vergessen, dass es so früh dunkel ist."
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E15",
+   "type": "word_input",
+   "question": "Gewohnheit",
+   "accepted": [
+    "vane"
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E16",
+   "type": "word_input",
+   "question": "notwendig",
+   "accepted": [
+    "nødvendig"
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E17",
+   "type": "word_input",
+   "question": "teilnehmen",
+   "accepted": [
+    "delta"
+   ],
+   "rule": "B1-infinitiv-adj"
+  },
+  {
+   "id": "B1-M10-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Was will Viktor anfangen?",
+   "audio": "Det er på tide å begynne å trene igjen.",
+   "options": [
+    "Wieder zu trainieren",
+    "Weniger zu arbeiten",
+    "Norwegisch zu lernen"
+   ],
+   "answer": "Wieder zu trainieren"
+  },
+  {
+   "id": "B1-M10-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was rät Sara?",
+   "audio": "Det er ingen vits i å sette for store mål.",
+   "options": [
+    "Keine zu großen Ziele setzen",
+    "Jeden Tag trainieren",
+    "Einen Trainer nehmen"
+   ],
+   "answer": "Keine zu großen Ziele setzen"
+  },
+  {
+   "id": "B1-M10-L01-E20",
+   "type": "dictation",
+   "audio": "Det er på tide å gå hjem.",
+   "explanation": "Es ist Zeit, nach Hause zu gehen."
+  },
+  {
+   "id": "B1-M10-L01-E21",
+   "type": "dictation",
+   "audio": "Å bo i Norge er dyrt.",
+   "explanation": "In Norwegen zu wohnen ist teuer."
+  },
+  {
+   "id": "B1-M10-L01-E22",
+   "type": "open_question",
+   "task": "Schreibe 6 Sätze über das Leben in deiner Stadt oder in Norwegen: Was ist leicht, schwer, wichtig, teuer, ungewöhnlich? Benutze mindestens einmal «Å …» als Subjekt und einen festen Ausdruck.",
+   "useWords": [
+    "det er lett å",
+    "det er vanskelig å",
+    "å … er",
+    "det er på tide å",
+    "det er ingen vits i å"
+   ],
+   "sample": "Det er lett å komme seg rundt i Oslo med kollektivtransport. Det er vanskelig å finne en billig leilighet. Å spise ute er veldig dyrt. Det er viktig å ha gode klær om vinteren. Det er uvanlig å se folk som går over på rødt lys. Nå er det på tide å lære meg å gå på ski!",
+   "criteria": [
+    "å nach Adjektiven.",
+    "Infinitiv als Subjekt."
+   ]
+  },
+  {
+   "id": "B1-M10-L01-E23",
+   "type": "speak_record",
+   "text": "Det er vanskelig å finne tid til å trene.",
+   "translation": "Es ist schwer, Zeit zum Trainieren zu finden."
+  }
+ ]
+}

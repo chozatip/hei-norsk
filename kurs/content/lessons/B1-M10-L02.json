@@ -1,0 +1,560 @@
+{
+ "id": "B1-M10-L02",
+ "level": "B1",
+ "module": 10,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "For å, uten å, i stedet for å",
+ "objectives": [
+  "Zweck mit «for å» ausdrücken (um … zu)",
+  "«uten å», «i stedet for å», «ved å» und «etter å ha» benutzen",
+  "Präpositionen vor Infinitiven richtig einsetzen"
+ ],
+ "prerequisites": [
+  "B1-M10-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-prep-infinitiv",
+   "title": "Präposition + å + Infinitiv",
+   "explanation": [
+    "for å = um … zu (Zweck): Jeg lærer norsk for å få jobb.",
+    "uten å = ohne … zu: Han gikk uten å si ha det.",
+    "i stedet for å = (an)statt … zu: I stedet for å klage, burde du gjøre noe.",
+    "ved å = indem, dadurch dass: Du sparer penger ved å sykle.",
+    "etter å ha + Partizip = nachdem … (hat/hatte): Etter å ha spist, gikk vi en tur. (Subjekt muss gleich sein!)",
+    "før … : Hier keine Infinitivkonstruktion mit «før å»; man sagt: før du går / før vi spiser.",
+    "Andere Präpositionen: interessert i å, flink til å, redd for å, glad i å, vant til å (gewohnt sein), lei av å."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "for å",
+      "um … zu"
+     ],
+     [
+      "uten å",
+      "ohne … zu"
+     ],
+     [
+      "i stedet for å",
+      "statt … zu"
+     ],
+     [
+      "ved å",
+      "indem"
+     ],
+     [
+      "etter å ha + Partizip",
+      "nachdem"
+     ],
+     [
+      "vant til å",
+      "gewohnt sein zu"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun flyttet til Oslo for å studere.",
+     "de": "Sie zog nach Oslo, um zu studieren."
+    },
+    {
+     "no": "Han forlot festen uten å si ha det.",
+     "de": "Er verließ die Party, ohne sich zu verabschieden."
+    },
+    {
+     "no": "Etter å ha jobbet i ti timer, var jeg helt utslitt.",
+     "de": "Nachdem ich zehn Stunden gearbeitet hatte, war ich völlig erschöpft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kom å hjelpe.",
+     "right": "Jeg kom for å hjelpe.",
+     "why": "Zweck: for å."
+    },
+    {
+     "wrong": "Uten si noe gikk han.",
+     "right": "Uten å si noe gikk han.",
+     "why": "uten å + Infinitiv."
+    },
+    {
+     "wrong": "Etter å spise gikk vi.",
+     "right": "Etter å ha spist gikk vi.",
+     "why": "etter å ha + Partizip."
+    },
+    {
+     "wrong": "Før å gå, …",
+     "right": "Før du går, …",
+     "why": "Kein «før å»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "for å",
+   "translation": "um … zu",
+   "partOfSpeech": "phrase",
+   "example": "Jeg sparer for å kjøpe bil.",
+   "exampleTranslation": "Ich spare, um ein Auto zu kaufen."
+  },
+  {
+   "word": "uten å",
+   "translation": "ohne … zu",
+   "partOfSpeech": "phrase",
+   "example": "Han gikk uten å betale.",
+   "exampleTranslation": "Er ging, ohne zu bezahlen."
+  },
+  {
+   "word": "i stedet for å",
+   "translation": "statt … zu",
+   "partOfSpeech": "phrase",
+   "example": "I stedet for å kjøre, syklet hun.",
+   "exampleTranslation": "Statt zu fahren, radelte sie."
+  },
+  {
+   "word": "ved å",
+   "translation": "indem",
+   "partOfSpeech": "phrase",
+   "example": "Man lærer ved å prøve.",
+   "exampleTranslation": "Man lernt, indem man es ausprobiert."
+  },
+  {
+   "word": "etter å ha",
+   "translation": "nachdem … (hat)",
+   "partOfSpeech": "phrase",
+   "example": "Etter å ha lest boka, så jeg filmen.",
+   "exampleTranslation": "Nachdem ich das Buch gelesen hatte, sah ich den Film."
+  },
+  {
+   "word": "vant",
+   "translation": "gewohnt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vant",
+    "plural": "vante"
+   },
+   "example": "Jeg er vant til å stå opp tidlig.",
+   "exampleTranslation": "Ich bin gewohnt, früh aufzustehen."
+  },
+  {
+   "word": "utslitt",
+   "translation": "erschöpft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utslitt",
+    "plural": "utslitte"
+   },
+   "example": "Jeg er helt utslitt.",
+   "exampleTranslation": "Ich bin völlig erschöpft."
+  },
+  {
+   "word": "spare",
+   "translation": "sparen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sparer",
+    "preteritum": "sparte",
+    "perfektum": "har spart"
+   },
+   "example": "Vi sparer til ferie.",
+   "exampleTranslation": "Wir sparen für den Urlaub."
+  },
+  {
+   "word": "forlate",
+   "translation": "verlassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forlater",
+    "preteritum": "forlot",
+    "perfektum": "har forlatt"
+   },
+   "example": "Han forlot rommet uten å si noe.",
+   "exampleTranslation": "Er verließ den Raum, ohne etwas zu sagen."
+  },
+  {
+   "word": "forbedre",
+   "translation": "verbessern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forbedrer",
+    "preteritum": "forbedret",
+    "perfektum": "har forbedret"
+   },
+   "example": "Jeg ser på serier for å forbedre norsken.",
+   "exampleTranslation": "Ich schaue Serien, um mein Norwegisch zu verbessern."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg hører på podkaster for å forbedre uttalen.",
+   "de": "Ich höre Podcasts, um meine Aussprache zu verbessern."
+  },
+  {
+   "no": "Hun lånte boka uten å spørre.",
+   "de": "Sie lieh sich das Buch, ohne zu fragen."
+  },
+  {
+   "no": "I stedet for å ta fly, tok vi nattoget.",
+   "de": "Statt zu fliegen, nahmen wir den Nachtzug."
+  },
+  {
+   "no": "Du kan spare mye strøm ved å senke temperaturen.",
+   "de": "Du kannst viel Strom sparen, indem du die Temperatur senkst."
+  },
+  {
+   "no": "Etter å ha bodd i Norge i fem år, er jeg vant til mørket.",
+   "de": "Nachdem ich fünf Jahre in Norwegen gewohnt habe, bin ich an die Dunkelheit gewöhnt."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M10-L02-E01",
+   "type": "reading",
+   "title": "Tips for å lære norsk raskere",
+   "text": [
+    {
+     "no": "Mange spør hvordan de kan lære norsk raskere. Her er noen råd:",
+     "de": "Viele fragen, wie sie schneller Norwegisch lernen können. Hier sind einige Tipps:"
+    },
+    {
+     "no": "Bytt språk på telefonen for å se norske ord hver dag.",
+     "de": "Stell die Sprache am Handy um, um jeden Tag norwegische Wörter zu sehen."
+    },
+    {
+     "no": "I stedet for å se serier med engelsk tekst, bruk norsk tekst.",
+     "de": "Statt Serien mit englischen Untertiteln zu schauen, benutze norwegische."
+    },
+    {
+     "no": "Du lærer mest ved å snakke – også uten å være perfekt.",
+     "de": "Du lernst am meisten, indem du sprichst – auch ohne perfekt zu sein."
+    },
+    {
+     "no": "Etter å ha lært et nytt ord, prøv å bruke det i en setning samme dag.",
+     "de": "Nachdem du ein neues Wort gelernt hast, versuche, es am selben Tag in einem Satz zu benutzen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum soll man die Handysprache umstellen?",
+     "options": [
+      "Um täglich norwegische Wörter zu sehen",
+      "Um Akku zu sparen",
+      "Um Apps zu finden"
+     ],
+     "answer": "Um täglich norwegische Wörter zu sehen"
+    },
+    {
+     "q": "Welche Untertitel werden empfohlen?",
+     "options": [
+      "Norwegische",
+      "Englische",
+      "Keine"
+     ],
+     "answer": "Norwegische"
+    },
+    {
+     "q": "Wodurch lernt man laut Text am meisten?",
+     "options": [
+      "Durch Sprechen",
+      "Durch Grammatikbücher",
+      "Durch Radio"
+     ],
+     "answer": "Durch Sprechen"
+    }
+   ]
+  },
+  {
+   "id": "B1-M10-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hun flyttet til Oslo ___ å studere.",
+   "sentenceTranslation": "Sie zog nach Oslo, um zu studieren.",
+   "options": [
+    "for",
+    "til",
+    "om"
+   ],
+   "answer": "for",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E03",
+   "type": "choose_word",
+   "sentence": "Han gikk ___ å si ha det.",
+   "sentenceTranslation": "Er ging, ohne sich zu verabschieden.",
+   "options": [
+    "uten",
+    "for",
+    "ved"
+   ],
+   "answer": "uten",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E04",
+   "type": "choose_word",
+   "sentence": "I stedet ___ å klage, burde du gjøre noe.",
+   "sentenceTranslation": "Statt dich zu beschweren, solltest du etwas tun.",
+   "options": [
+    "for",
+    "av",
+    "til"
+   ],
+   "answer": "for",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E05",
+   "type": "choose_word",
+   "sentence": "Du sparer penger ___ å sykle.",
+   "sentenceTranslation": "Du sparst Geld, indem du Rad fährst.",
+   "options": [
+    "ved",
+    "med",
+    "for"
+   ],
+   "answer": "ved",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E06",
+   "type": "choose_word",
+   "sentence": "Etter å ___ spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "ha",
+    "har",
+    "hadde"
+   ],
+   "answer": "ha",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E07",
+   "type": "choose_word",
+   "sentence": "Jeg er vant ___ å stå opp tidlig.",
+   "sentenceTranslation": "Ich bin gewohnt, früh aufzustehen.",
+   "options": [
+    "til",
+    "med",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E08",
+   "type": "choose_word",
+   "sentence": "Hun er flink ___ å lage mat.",
+   "sentenceTranslation": "Sie kann gut kochen.",
+   "options": [
+    "til",
+    "i",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg kom å hjelpe deg.",
+   "accepted": [
+    "Jeg kom for å hjelpe deg."
+   ],
+   "errorKind": "missing",
+   "explanation": "Zweck: for å.",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E10",
+   "type": "fix_error",
+   "question": "Etter å spise middag, så vi film.",
+   "accepted": [
+    "Etter å ha spist middag, så vi film."
+   ],
+   "errorKind": "form",
+   "explanation": "etter å ha + Partizip.",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E11",
+   "type": "fix_error",
+   "question": "Han lånte bilen uten spørre.",
+   "accepted": [
+    "Han lånte bilen uten å spørre."
+   ],
+   "errorKind": "missing",
+   "explanation": "uten å + Infinitiv.",
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E12",
+   "type": "make_question",
+   "prompt": "for å",
+   "question": "Jeg lærer norsk. Jeg vil få jobb i Norge.",
+   "questionNote": "Verbinde mit «for å».",
+   "accepted": [
+    "Jeg lærer norsk for å få jobb i Norge."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E13",
+   "type": "make_question",
+   "prompt": "uten å",
+   "question": "Han gikk. Han betalte ikke.",
+   "questionNote": "Verbinde mit «uten å».",
+   "accepted": [
+    "Han gikk uten å betale."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E14",
+   "type": "make_question",
+   "prompt": "i stedet for å",
+   "question": "Hun tok ikke bussen. Hun gikk.",
+   "questionNote": "Verbinde mit «i stedet for å».",
+   "accepted": [
+    "I stedet for å ta bussen, gikk hun.",
+    "Hun gikk i stedet for å ta bussen."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich spare, um ein Auto zu kaufen.",
+   "accepted": [
+    "Jeg sparer for å kjøpe bil.",
+    "Jeg sparer for å kjøpe en bil."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E16",
+   "type": "translate_to_no",
+   "question": "Man lernt, indem man spricht.",
+   "accepted": [
+    "Man lærer ved å snakke."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E17",
+   "type": "translate_to_no",
+   "question": "Nachdem ich das Buch gelesen hatte, sah ich den Film.",
+   "accepted": [
+    "Etter å ha lest boka, så jeg filmen.",
+    "Etter å ha lest boken, så jeg filmen."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E18",
+   "type": "translate_to_de",
+   "question": "I stedet for å ta fly, tok vi nattoget.",
+   "accepted": [
+    "Statt zu fliegen, nahmen wir den Nachtzug.",
+    "Anstatt das Flugzeug zu nehmen, nahmen wir den Nachtzug."
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E19",
+   "type": "word_input",
+   "question": "erschöpft",
+   "accepted": [
+    "utslitt"
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E20",
+   "type": "word_input",
+   "question": "verbessern",
+   "accepted": [
+    "forbedre"
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E21",
+   "type": "word_input",
+   "question": "verlassen",
+   "accepted": [
+    "forlate"
+   ],
+   "rule": "B1-prep-infinitiv"
+  },
+  {
+   "id": "B1-M10-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was soll man nach dem Lernen eines Wortes tun?",
+   "audio": "Etter å ha lært et nytt ord, prøv å bruke det i en setning samme dag.",
+   "options": [
+    "Es am selben Tag benutzen",
+    "Es aufschreiben",
+    "Es zehnmal wiederholen"
+   ],
+   "answer": "Es am selben Tag benutzen"
+  },
+  {
+   "id": "B1-M10-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Wie lernt man am meisten?",
+   "audio": "Du lærer mest ved å snakke – også uten å være perfekt.",
+   "options": [
+    "Durch Sprechen, auch wenn es nicht perfekt ist",
+    "Durch Lesen",
+    "Durch perfekte Grammatik"
+   ],
+   "answer": "Durch Sprechen, auch wenn es nicht perfekt ist"
+  },
+  {
+   "id": "B1-M10-L02-E24",
+   "type": "dictation",
+   "audio": "Hun flyttet til Oslo for å studere.",
+   "explanation": "Sie zog nach Oslo, um zu studieren."
+  },
+  {
+   "id": "B1-M10-L02-E25",
+   "type": "dictation",
+   "audio": "Etter å ha jobbet i ti timer, var jeg helt utslitt.",
+   "explanation": "Nachdem ich zehn Stunden gearbeitet hatte, war ich völlig erschöpft."
+  },
+  {
+   "id": "B1-M10-L02-E26",
+   "type": "write_essay",
+   "task": "Gib Tipps zu einem Thema, das du gut kennst (Geld sparen, gesund leben, eine Sprache lernen). 80–100 Wörter mit «for å», «uten å», «i stedet for å», «ved å» und «etter å ha».",
+   "useWords": [
+    "for å",
+    "uten å",
+    "i stedet for å",
+    "ved å",
+    "etter å ha"
+   ],
+   "sample": "Det er lettere enn man tror å spare penger. For å få oversikt bør du skrive ned alt du bruker i en måned. Mange kjøper ting uten å tenke over om de trenger dem. I stedet for å kjøpe kaffe på vei til jobben, kan du ta med termos. Du kan også spare mye ved å lage matpakke. Etter å ha gjort dette i noen måneder, vil du se at kontoen vokser. Og husk: Det er lov å kose seg av og til!",
+   "criteria": [
+    "Präpositionen + å korrekt.",
+    "etter å ha + Partizip."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M10-L02-E27",
+   "type": "speak_record",
+   "text": "Jeg ser på norske serier for å forbedre norsken min.",
+   "translation": "Ich schaue norwegische Serien, um mein Norwegisch zu verbessern."
+  }
+ ]
+}
