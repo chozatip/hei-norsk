@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T06:15:20.335Z",
- "lessons": 276,
- "uniqueWords": 2079,
- "handExercises": 6099,
+ "generatedAt": "2026-12-17T06:32:29.840Z",
+ "lessons": 291,
+ "uniqueWords": 2194,
+ "handExercises": 6482,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 505,
-  "choose_word": 1491,
-  "listen_input": 40,
-  "speak_record": 285,
-  "open_question": 102,
-  "word_input": 455,
-  "fix_error": 622,
+  "listen_choice": 534,
+  "choose_word": 1609,
+  "listen_input": 43,
+  "speak_record": 300,
+  "open_question": 105,
+  "word_input": 500,
+  "fix_error": 665,
   "choose_translation": 8,
-  "dictation": 522,
-  "translate_to_de": 227,
-  "translate_to_no": 839,
+  "dictation": 552,
+  "translate_to_de": 242,
+  "translate_to_no": 884,
   "build_sentence": 120,
-  "dialogue_continue": 82,
-  "dialogue_build": 25,
-  "write_message": 37,
-  "describe_situation": 41,
-  "choose_preposition": 50,
+  "dialogue_continue": 87,
+  "dialogue_build": 26,
+  "write_message": 41,
+  "describe_situation": 42,
+  "choose_preposition": 56,
   "gap_fill": 27,
-  "reading": 104,
+  "reading": 116,
   "verb_conjugation": 134,
   "noun_form": 41,
-  "retell": 14,
-  "make_question": 174,
+  "retell": 18,
+  "make_question": 176,
   "make_negation": 10,
   "adjective_agreement": 57,
   "change_tense": 37,
-  "write_essay": 32,
-  "write_letter": 18
+  "write_essay": 33,
+  "write_letter": 19
  },
  "byLevel": {
   "A1": {
@@ -126,7 +126,7 @@
    "exercises": 2247
   },
   "B2": {
-   "lessons": 45,
+   "lessons": 60,
    "modules": [
     1,
     2,
@@ -142,10 +142,15 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
    ],
-   "words": 448,
-   "exercises": 1162
+   "words": 588,
+   "exercises": 1545
   }
  },
  "lessonList": [
@@ -2079,6 +2084,111 @@
    "title": "Hva mener du konkret? Nachfragen in Debatten",
    "words": 10,
    "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M16-L01",
+   "title": "Kildekritikk: Hvem sier hva – og hvorfor?",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M16-L02",
+   "title": "Fakta eller mening? Textsorten der Presse",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M16-L03",
+   "title": "Halvert og doblet: Zahlen deuten",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M17-L01",
+   "title": "Lange setninger: den Kern finden",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M17-L02",
+   "title": "Førstnevnte og sistnevnte: Verweise im Text",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M17-L03",
+   "title": "Mellom linjene: Ironie und Andeutungen",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M18-L01",
+   "title": "Dagsrevyen: Nachrichtensprache verstehen",
+   "words": 11,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M18-L02",
+   "title": "Hevder, innrømmer, avviser: Wer sagt was?",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M18-L03",
+   "title": "Svarte hun egentlig? Interviews verstehen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M19-L01",
+   "title": "Storting og regjering: das politische System",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M19-L02",
+   "title": "Velferdsstaten: Rechte, Steuern, Gemeinschaft",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M19-L03",
+   "title": "Integrering: Nuanciert über Gruppen sprechen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M20-L01",
+   "title": "Renten og kronekursen: Wirtschaftsnachrichten",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M20-L02",
+   "title": "Boliglån og budsjett: Privatfinanzen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M20-L03",
+   "title": "Trepartssamarbeidet: Arbeitsleben und Unternehmen",
+   "words": 11,
+   "exercises": 25,
    "dialogues": 0
   }
  ]

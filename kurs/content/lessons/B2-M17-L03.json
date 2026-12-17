@@ -1,0 +1,563 @@
+{
+ "id": "B2-M17-L03",
+ "level": "B2",
+ "module": 17,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Mellom linjene: Ironie und Andeutungen",
+ "objectives": [
+  "Ironie und Sarkasmus in Texten und Gesprächen erkennen",
+  "Andeutungen und Untertreibungen richtig deuten",
+  "Die Haltung des Autors aus Wortwahl und Ton erschließen"
+ ],
+ "prerequisites": [
+  "B2-M17-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-implisitt",
+   "title": "Zwischen den Zeilen lesen",
+   "explanation": [
+    "Ironie: Man sagt das Gegenteil dessen, was man meint. Signale: übertriebenes Lob in einer schlechten Situation, Ton, Anführungszeichen. – (Es regnet seit drei Wochen:) «Herlig sommer, dette!»",
+    "Typisch norwegisch ironisch: «Det var jo flott.» / «Ja, takk for den.» / «Supert.» (bei schlechten Nachrichten). «Javel, ja» = skeptisch.",
+    "Andeutung: Man sagt etwas indirekt: «Det er visst noen som ikke har tatt oppvasken.» = Du hast nicht abgewaschen!",
+    "Untertreibung: «Det var ikke helt optimalt.» = Es war eine Katastrophe. – «Han er ikke akkurat den mest punktlige.» = Er ist immer zu spät.",
+    "Anführungszeichen markieren oft Distanz: Den «gratis» appen koster 99 kroner i måneden.",
+    "Strategie: Passt die Aussage zur Situation? Wenn nicht → wahrscheinlich ironisch oder eine Andeutung."
+   ],
+   "table": {
+    "head": [
+     "gesagt",
+     "gemeint"
+    ],
+    "rows": [
+     [
+      "Herlig vær! (bei Sturm)",
+      "Furchtbares Wetter."
+     ],
+     [
+      "Ja, takk for den.",
+      "Das war unangenehm."
+     ],
+     [
+      "ikke akkurat billig",
+      "sehr teuer"
+     ],
+     [
+      "ikke helt optimalt",
+      "ziemlich schlecht"
+     ],
+     [
+      "Det er visst noen som …",
+      "Du hast …"
+     ],
+     [
+      "den «gratis» appen",
+      "nicht wirklich gratis"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Toget er innstilt igjen. – Supert. Akkurat det jeg trengte.",
+     "de": "– Der Zug fällt wieder aus. – Super. Genau das, was ich brauchte."
+    },
+    {
+     "no": "Restauranten var ikke akkurat billig.",
+     "de": "Das Restaurant war nicht gerade billig."
+    },
+    {
+     "no": "Det er visst noen som har spist opp all sjokoladen …",
+     "de": "Da hat wohl jemand die ganze Schokolade aufgegessen …"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "«Herlig vær!» (bei Sturm) → Die Person mag Sturm.",
+     "right": "Die Person ist ironisch.",
+     "why": "Situation beachten."
+    },
+    {
+     "wrong": "«Ikke akkurat billig» → billig",
+     "right": "«Ikke akkurat billig» → teuer",
+     "why": "Untertreibung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ironisk",
+   "translation": "ironisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ironisk",
+    "plural": "ironiske"
+   },
+   "example": "Han mente det ironisk.",
+   "exampleTranslation": "Er meinte es ironisch."
+  },
+  {
+   "word": "sarkastisk",
+   "translation": "sarkastisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sarkastisk",
+    "plural": "sarkastiske"
+   },
+   "example": "Ikke vær så sarkastisk!",
+   "exampleTranslation": "Sei nicht so sarkastisch!"
+  },
+  {
+   "word": "optimal",
+   "translation": "optimal",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "optimalt",
+    "plural": "optimale"
+   },
+   "example": "Det var ikke helt optimalt.",
+   "exampleTranslation": "Das war nicht ganz optimal."
+  },
+  {
+   "word": "punktlig",
+   "translation": "pünktlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "punktlig",
+    "plural": "punktlige"
+   },
+   "example": "Han er ikke akkurat punktlig.",
+   "exampleTranslation": "Er ist nicht gerade pünktlich."
+  },
+  {
+   "word": "ironi",
+   "gender": "m",
+   "translation": "Ironie",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hørte du ironien i stemmen hans?",
+   "exampleTranslation": "Hast du die Ironie in seiner Stimme gehört?"
+  },
+  {
+   "word": "hentydning",
+   "gender": "m",
+   "translation": "Andeutung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hentydningen",
+    "indefPl": "hentydninger",
+    "defPl": "hentydningene"
+   },
+   "example": "Det var en tydelig hentydning.",
+   "exampleTranslation": "Das war eine deutliche Andeutung."
+  },
+  {
+   "word": "undertone",
+   "gender": "m",
+   "translation": "Unterton",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "undertonen",
+    "indefPl": "undertoner",
+    "defPl": "undertonene"
+   },
+   "example": "Det var en kritisk undertone i brevet.",
+   "exampleTranslation": "Im Brief lag ein kritischer Unterton."
+  },
+  {
+   "word": "antyde",
+   "translation": "andeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "antyder",
+    "preteritum": "antydet",
+    "perfektum": "har antydet"
+   },
+   "example": "Hun antydet at hun var misfornøyd.",
+   "exampleTranslation": "Sie deutete an, dass sie unzufrieden war."
+  },
+  {
+   "word": "lese mellom linjene",
+   "translation": "zwischen den Zeilen lesen",
+   "partOfSpeech": "phrase",
+   "example": "Man må lese mellom linjene.",
+   "exampleTranslation": "Man muss zwischen den Zeilen lesen."
+  },
+  {
+   "word": "ikke akkurat",
+   "translation": "nicht gerade",
+   "partOfSpeech": "phrase",
+   "example": "Det var ikke akkurat gøy.",
+   "exampleTranslation": "Das war nicht gerade lustig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "– Jeg har mistet nøklene igjen. – Ja, det var jo flott.",
+   "de": "– Ich habe die Schlüssel wieder verloren. – Na, das ist ja toll."
+  },
+  {
+   "no": "Sjefen antydet at det kan bli kutt.",
+   "de": "Der Chef deutete an, dass es Kürzungen geben könnte."
+  },
+  {
+   "no": "Den «gratis» appen koster 99 kroner i måneden.",
+   "de": "Die «kostenlose» App kostet 99 Kronen im Monat."
+  },
+  {
+   "no": "Det var en kritisk undertone i talen hans.",
+   "de": "In seiner Rede lag ein kritischer Unterton."
+  },
+  {
+   "no": "Hun er ikke akkurat den mest tålmodige personen jeg kjenner.",
+   "de": "Sie ist nicht gerade der geduldigste Mensch, den ich kenne."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M17-L03-E01",
+   "type": "reading",
+   "title": "Kommentar: Ny rekord på jernbanen",
+   "text": [
+    {
+     "no": "Gratulerer, jernbanen! I år har dere satt ny rekord.",
+     "de": "Gratulation, Bahn! Dieses Jahr habt ihr einen neuen Rekord aufgestellt."
+    },
+    {
+     "no": "Aldri før har så mange tog vært forsinket.",
+     "de": "Noch nie waren so viele Züge verspätet."
+    },
+    {
+     "no": "Det «moderne» signalanlegget fra 1970-tallet fungerer omtrent like godt som det alltid har gjort.",
+     "de": "Die «moderne» Signalanlage aus den 1970ern funktioniert ungefähr so gut, wie sie es immer getan hat."
+    },
+    {
+     "no": "Pendlerne er ikke akkurat i jubelstemning.",
+     "de": "Die Pendler sind nicht gerade in Jubelstimmung."
+    },
+    {
+     "no": "Men det er visst noen i departementet som mener at alt går etter planen.",
+     "de": "Aber es gibt wohl jemanden im Ministerium, der meint, dass alles nach Plan läuft."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ist der Text ein Lob für die Bahn?",
+     "options": [
+      "Nein, er ist ironisch.",
+      "Ja, ein ehrliches Lob.",
+      "Er ist neutral."
+     ],
+     "answer": "Nein, er ist ironisch."
+    },
+    {
+     "q": "Was bedeutet «den moderne signalanlegget» in Anführungszeichen?",
+     "options": [
+      "Die Anlage ist eigentlich alt.",
+      "Die Anlage ist neu.",
+      "Die Anlage ist kaputt und neu."
+     ],
+     "answer": "Die Anlage ist eigentlich alt."
+    },
+    {
+     "q": "Wie geht es den Pendlern?",
+     "options": [
+      "Sie sind unzufrieden.",
+      "Sie jubeln.",
+      "Sie sind gleichgültig."
+     ],
+     "answer": "Sie sind unzufrieden."
+    }
+   ]
+  },
+  {
+   "id": "B2-M17-L03-E02",
+   "type": "choose_word",
+   "sentence": "Han mente det ___.",
+   "sentenceTranslation": "Er meinte es ironisch.",
+   "options": [
+    "ironisk",
+    "ironi",
+    "ironiske"
+   ],
+   "answer": "ironisk",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det var ikke ___ billig.",
+   "sentenceTranslation": "Das war nicht gerade billig.",
+   "options": [
+    "akkurat",
+    "akkurate",
+    "nøyaktig"
+   ],
+   "answer": "akkurat",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E04",
+   "type": "choose_word",
+   "sentence": "Man må lese mellom ___.",
+   "sentenceTranslation": "Man muss zwischen den Zeilen lesen.",
+   "options": [
+    "linjene",
+    "linjer",
+    "linjen"
+   ],
+   "answer": "linjene",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hun ___ at hun var misfornøyd.",
+   "sentenceTranslation": "Sie deutete an, dass sie unzufrieden war.",
+   "options": [
+    "antydet",
+    "antydning",
+    "antyde"
+   ],
+   "answer": "antydet",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var en kritisk ___ i brevet.",
+   "sentenceTranslation": "Im Brief lag ein kritischer Unterton.",
+   "options": [
+    "undertone",
+    "undertoner",
+    "undertonen"
+   ],
+   "answer": "undertone",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E07",
+   "type": "choose_word",
+   "sentence": "Ikke vær så ___!",
+   "sentenceTranslation": "Sei nicht so sarkastisch!",
+   "options": [
+    "sarkastisk",
+    "sarkasme",
+    "sarkastiske"
+   ],
+   "answer": "sarkastisk",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E08",
+   "type": "choose_word",
+   "prompt": "Ironie",
+   "question": "Es regnet seit Tagen. Jemand sagt: «Fantastisk sommer!» Was meint die Person?",
+   "questionLang": "de",
+   "options": [
+    "Der Sommer ist schlecht.",
+    "Der Sommer ist wunderbar.",
+    "Sie mag Regen sehr."
+   ],
+   "answer": "Der Sommer ist schlecht.",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E09",
+   "type": "choose_word",
+   "prompt": "Andeutung",
+   "question": "Was meint: «Det er visst noen som ikke har tømt søpla.»?",
+   "questionLang": "de",
+   "options": [
+    "Du hast den Müll nicht rausgebracht!",
+    "Jemand Fremdes war hier.",
+    "Der Müll ist leer."
+   ],
+   "answer": "Du hast den Müll nicht rausgebracht!",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E10",
+   "type": "choose_word",
+   "prompt": "Untertreibung",
+   "question": "Was meint: «Middagen var ikke helt optimal.»?",
+   "questionLang": "de",
+   "options": [
+    "Das Essen war ziemlich schlecht.",
+    "Das Essen war perfekt.",
+    "Es gab kein Essen."
+   ],
+   "answer": "Das Essen war ziemlich schlecht.",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Flyet er forsinket med fem timer.",
+     "translation": "Der Flug hat fünf Stunden Verspätung."
+    }
+   ],
+   "options": [
+    "Supert. Akkurat det jeg trengte.",
+    "Gratulerer med dagen!",
+    "God bedring!"
+   ],
+   "answer": "Supert. Akkurat det jeg trengte.",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E12",
+   "type": "fix_error",
+   "question": "Han er ikke akkurat punktlig, så han kommer alltid tidlig.",
+   "accepted": [
+    "Han er ikke akkurat punktlig, så han kommer alltid for sent."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Untertreibung = unpünktlich.",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E13",
+   "type": "fix_error",
+   "question": "Man må lese mellom linjer.",
+   "accepted": [
+    "Man må lese mellom linjene."
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Wendung.",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E14",
+   "type": "translate_to_no",
+   "question": "Das war nicht gerade lustig.",
+   "accepted": [
+    "Det var ikke akkurat gøy.",
+    "Det var ikke akkurat morsomt."
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E15",
+   "type": "translate_to_no",
+   "question": "Man muss zwischen den Zeilen lesen.",
+   "accepted": [
+    "Man må lese mellom linjene."
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E16",
+   "type": "translate_to_no",
+   "question": "Der Chef deutete an, dass es Kürzungen geben könnte.",
+   "accepted": [
+    "Sjefen antydet at det kan bli kutt.",
+    "Sjefen antydet at det kunne bli kutt."
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E17",
+   "type": "translate_to_de",
+   "question": "Det er visst noen som har spist opp all sjokoladen …",
+   "accepted": [
+    "Da hat wohl jemand die ganze Schokolade aufgegessen …",
+    "Da hat anscheinend jemand die ganze Schokolade aufgegessen …"
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E18",
+   "type": "word_input",
+   "question": "Andeutung",
+   "accepted": [
+    "hentydning"
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E19",
+   "type": "word_input",
+   "question": "andeuten",
+   "accepted": [
+    "antyde"
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E20",
+   "type": "word_input",
+   "question": "Unterton",
+   "accepted": [
+    "undertone"
+   ],
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M17-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Welchen «Rekord» hat die Bahn?",
+   "audio": "Aldri før har så mange tog vært forsinket.",
+   "options": [
+    "Die meisten Verspätungen",
+    "Die meisten Fahrgäste",
+    "Die schnellsten Züge"
+   ],
+   "answer": "Die meisten Verspätungen"
+  },
+  {
+   "id": "B2-M17-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wie sind die Pendler gestimmt?",
+   "audio": "Pendlerne er ikke akkurat i jubelstemning.",
+   "options": [
+    "Unzufrieden",
+    "Begeistert",
+    "Gleichgültig"
+   ],
+   "answer": "Unzufrieden"
+  },
+  {
+   "id": "B2-M17-L03-E23",
+   "type": "dictation",
+   "audio": "Restauranten var ikke akkurat billig.",
+   "explanation": "Das Restaurant war nicht gerade billig."
+  },
+  {
+   "id": "B2-M17-L03-E24",
+   "type": "dictation",
+   "audio": "Man må lese mellom linjene.",
+   "explanation": "Man muss zwischen den Zeilen lesen."
+  },
+  {
+   "id": "B2-M17-L03-E25",
+   "type": "write_message",
+   "task": "Schreibe eine kurze ironische Kolumne (60–80 Wörter) über etwas Alltägliches, das schlecht funktioniert (WLAN, Bus, Wetter, Baustelle). Benutze mindestens drei Mittel: übertriebenes Lob, Anführungszeichen, «ikke akkurat», «det er visst noen som …».",
+   "useWords": [
+    "ironisches Lob",
+    "Anführungszeichen",
+    "ikke akkurat",
+    "det er visst noen som"
+   ],
+   "sample": "For en fantastisk nyhet: Veiarbeidet utenfor huset mitt er forlenget med «bare» seks måneder! Jeg har jo så lyst til å våkne av en gravemaskin klokka sju hver morgen. Den «midlertidige» omkjøringen har nå vart i to år. Naboene er ikke akkurat begeistret. Men det er visst noen i kommunen som mener at prosjektet går etter planen. Gratulerer, så flott!",
+   "criteria": [
+    "Drei ironische Mittel.",
+    "Erkennbar ironischer Ton."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M17-L03-E26",
+   "type": "speak_record",
+   "text": "Restauranten var ikke akkurat billig, og maten var ikke helt optimal.",
+   "translation": "Das Restaurant war nicht gerade billig, und das Essen war nicht ganz optimal."
+  }
+ ]
+}

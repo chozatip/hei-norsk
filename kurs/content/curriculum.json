@@ -1737,31 +1737,96 @@
      "id": "B2-M16",
      "number": 16,
      "title": "Informationen analysieren",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M16-L01",
+       "title": "Kildekritikk: Hvem sier hva – og hvorfor?"
+      },
+      {
+       "id": "B2-M16-L02",
+       "title": "Fakta eller mening? Textsorten der Presse"
+      },
+      {
+       "id": "B2-M16-L03",
+       "title": "Halvert og doblet: Zahlen deuten"
+      }
+     ]
     },
     {
      "id": "B2-M17",
      "number": 17,
      "title": "Komplexe Texte verstehen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M17-L01",
+       "title": "Lange setninger: den Kern finden"
+      },
+      {
+       "id": "B2-M17-L02",
+       "title": "Førstnevnte og sistnevnte: Verweise im Text"
+      },
+      {
+       "id": "B2-M17-L03",
+       "title": "Mellom linjene: Ironie und Andeutungen"
+      }
+     ]
     },
     {
      "id": "B2-M18",
      "number": 18,
      "title": "Nachrichten und Interviews verstehen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M18-L01",
+       "title": "Dagsrevyen: Nachrichtensprache verstehen"
+      },
+      {
+       "id": "B2-M18-L02",
+       "title": "Hevder, innrømmer, avviser: Wer sagt was?"
+      },
+      {
+       "id": "B2-M18-L03",
+       "title": "Svarte hun egentlig? Interviews verstehen"
+      }
+     ]
     },
     {
      "id": "B2-M19",
      "number": 19,
      "title": "Politik und Gesellschaft",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M19-L01",
+       "title": "Storting og regjering: das politische System"
+      },
+      {
+       "id": "B2-M19-L02",
+       "title": "Velferdsstaten: Rechte, Steuern, Gemeinschaft"
+      },
+      {
+       "id": "B2-M19-L03",
+       "title": "Integrering: Nuanciert über Gruppen sprechen"
+      }
+     ]
     },
     {
      "id": "B2-M20",
      "number": 20,
      "title": "Wirtschaft",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M20-L01",
+       "title": "Renten og kronekursen: Wirtschaftsnachrichten"
+      },
+      {
+       "id": "B2-M20-L02",
+       "title": "Boliglån og budsjett: Privatfinanzen"
+      },
+      {
+       "id": "B2-M20-L03",
+       "title": "Trepartssamarbeidet: Arbeitsleben und Unternehmen"
+      }
+     ]
     },
     {
      "id": "B2-M21",

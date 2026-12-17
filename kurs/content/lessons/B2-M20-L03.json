@@ -1,0 +1,589 @@
+{
+ "id": "B2-M20-L03",
+ "level": "B2",
+ "module": 20,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Trepartssamarbeidet: Arbeitsleben und Unternehmen",
+ "objectives": [
+  "Das norwegische Arbeitsmarktmodell erklären",
+  "Über Unternehmenszahlen, Tarifverhandlungen und Kündigungen sprechen",
+  "Fachbegriffe aus Wirtschaftsmeldungen verstehen"
+ ],
+ "prerequisites": [
+  "B2-M20-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-arbeidsmodell",
+   "title": "Die norwegische Arbeitswelt und Unternehmenssprache",
+   "explanation": [
+    "Trepartssamarbeidet: Staat, Arbeitgeber (arbeidsgiverne, z. B. NHO) und Arbeitnehmer (arbeidstakerne, z. B. LO) arbeiten eng zusammen. Etwa die Hälfte der Beschäftigten ist in einer fagforening (Gewerkschaft).",
+    "Lohnverhandlungen: lønnsoppgjøret (die jährliche Tarifrunde) – frontfaget (die Exportindustrie gibt den Rahmen vor) – å forhandle – å bli enige – brudd i forhandlingene → mekling (Schlichtung) → streik.",
+    "Unternehmenszahlen: omsetning (Umsatz) – overskudd / underskudd (Gewinn / Verlust) – resultat – driftskostnader – aksjekurs. «Bedriften gikk med et overskudd på 12 millioner.»",
+    "Personal: ansette (einstellen) – si opp (kündigen) – en oppsigelse – permittere (vorübergehend freistellen; typisch norwegisch) – nedbemanning (Stellenabbau).",
+    "Achtung: si opp kann beides heißen: Arbeitgeber kündigt jemanden (Bedriften sa opp 30 ansatte) oder man kündigt selbst (Jeg har sagt opp jobben min)."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "omsetning",
+      "Umsatz"
+     ],
+     [
+      "overskudd",
+      "Gewinn"
+     ],
+     [
+      "underskudd",
+      "Verlust"
+     ],
+     [
+      "permittere",
+      "vorübergehend freistellen"
+     ],
+     [
+      "nedbemanning",
+      "Stellenabbau"
+     ],
+     [
+      "lønnsoppgjør",
+      "Tarifrunde"
+     ],
+     [
+      "fagforening",
+      "Gewerkschaft"
+     ],
+     [
+      "mekling",
+      "Schlichtung"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Bedriften gikk med et underskudd på 40 millioner i fjor.",
+     "de": "Das Unternehmen machte letztes Jahr einen Verlust von 40 Millionen."
+    },
+    {
+     "no": "På grunn av ordremangel blir 50 ansatte permittert.",
+     "de": "Wegen Auftragsmangels werden 50 Mitarbeiter vorübergehend freigestellt."
+    },
+    {
+     "no": "Partene ble enige i meklingen, og streiken ble avverget.",
+     "de": "Die Parteien einigten sich in der Schlichtung, und der Streik wurde abgewendet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Firmaet hadde en gevinst på 10 millioner.",
+     "right": "Firmaet hadde et overskudd på 10 millioner.",
+     "why": "Unternehmensgewinn = overskudd; gevinst = Lottogewinn."
+    },
+    {
+     "wrong": "Han ble sagt av.",
+     "right": "Han ble sagt opp.",
+     "why": "si opp – ble sagt opp."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "bedrift",
+   "gender": "m",
+   "translation": "Betrieb, Unternehmen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bedriften",
+    "indefPl": "bedrifter",
+    "defPl": "bedriftene"
+   },
+   "example": "Hun startet sin egen bedrift.",
+   "exampleTranslation": "Sie gründete ihr eigenes Unternehmen."
+  },
+  {
+   "word": "omsetning",
+   "gender": "m",
+   "translation": "Umsatz",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Omsetningen økte med 8 prosent.",
+   "exampleTranslation": "Der Umsatz stieg um 8 Prozent."
+  },
+  {
+   "word": "overskudd",
+   "gender": "n",
+   "translation": "Gewinn, Überschuss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "overskuddet",
+    "indefPl": "overskudd",
+    "defPl": "overskuddene"
+   },
+   "example": "Bedriften gikk med overskudd.",
+   "exampleTranslation": "Das Unternehmen machte Gewinn."
+  },
+  {
+   "word": "fagforening",
+   "gender": "m",
+   "translation": "Gewerkschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fagforeningen",
+    "indefPl": "fagforeninger",
+    "defPl": "fagforeningene",
+    "defSgAlt": "fagforeninga"
+   },
+   "example": "Er du medlem av en fagforening?",
+   "exampleTranslation": "Bist du Mitglied einer Gewerkschaft?"
+  },
+  {
+   "word": "lønnsoppgjør",
+   "gender": "n",
+   "translation": "Tarifrunde, Lohnabschluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lønnsoppgjøret",
+    "indefPl": "lønnsoppgjør",
+    "defPl": "lønnsoppgjørene"
+   },
+   "example": "Årets lønnsoppgjør ga 5 prosent.",
+   "exampleTranslation": "Der diesjährige Lohnabschluss brachte 5 Prozent."
+  },
+  {
+   "word": "streik",
+   "gender": "m",
+   "translation": "Streik",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "streiken",
+    "indefPl": "streiker",
+    "defPl": "streikene"
+   },
+   "example": "Streiken varte i to uker.",
+   "exampleTranslation": "Der Streik dauerte zwei Wochen."
+  },
+  {
+   "word": "oppsigelse",
+   "gender": "m",
+   "translation": "Kündigung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "oppsigelsen",
+    "indefPl": "oppsigelser",
+    "defPl": "oppsigelsene"
+   },
+   "example": "Hun fikk oppsigelse etter ti år.",
+   "exampleTranslation": "Sie bekam nach zehn Jahren die Kündigung."
+  },
+  {
+   "word": "ansette",
+   "translation": "einstellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ansetter",
+    "preteritum": "ansatte",
+    "perfektum": "har ansatt"
+   },
+   "example": "Vi skal ansette fem nye.",
+   "exampleTranslation": "Wir werden fünf neue Leute einstellen."
+  },
+  {
+   "word": "si opp",
+   "translation": "kündigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sier opp",
+    "preteritum": "sa opp",
+    "perfektum": "har sagt opp"
+   },
+   "example": "Bedriften sa opp 30 ansatte.",
+   "exampleTranslation": "Das Unternehmen kündigte 30 Mitarbeitern."
+  },
+  {
+   "word": "permittere",
+   "translation": "vorübergehend freistellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "permitterer",
+    "preteritum": "permitterte",
+    "perfektum": "har permittert"
+   },
+   "example": "Fabrikken permitterte alle i tre måneder.",
+   "exampleTranslation": "Die Fabrik stellte alle drei Monate lang frei."
+  },
+  {
+   "word": "forhandle",
+   "translation": "verhandeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forhandler",
+    "preteritum": "forhandlet",
+    "perfektum": "har forhandlet"
+   },
+   "example": "Partene forhandler om lønn.",
+   "exampleTranslation": "Die Parteien verhandeln über den Lohn."
+  }
+ ],
+ "examples": [
+  {
+   "no": "LO og NHO forhandler om årets lønnsoppgjør.",
+   "de": "LO und NHO verhandeln über die diesjährige Tarifrunde."
+  },
+  {
+   "no": "Det ble brudd i forhandlingene, og saken går til mekling.",
+   "de": "Die Verhandlungen scheiterten, und die Sache geht in die Schlichtung."
+  },
+  {
+   "no": "Selskapet varsler nedbemanning av 200 stillinger.",
+   "de": "Das Unternehmen kündigt den Abbau von 200 Stellen an."
+  },
+  {
+   "no": "Omsetningen økte, men overskuddet falt på grunn av høye kostnader.",
+   "de": "Der Umsatz stieg, aber der Gewinn sank wegen hoher Kosten."
+  },
+  {
+   "no": "Jeg har sagt opp jobben min og starter for meg selv.",
+   "de": "Ich habe meinen Job gekündigt und mache mich selbstständig."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M20-L03-E01",
+   "type": "reading",
+   "title": "Kvartalsresultatet",
+   "text": [
+    {
+     "no": "Fiskeoppdrettsselskapet Havbruk AS la i dag fram tallene for tredje kvartal.",
+     "de": "Das Fischzuchtunternehmen Havbruk AS legte heute die Zahlen für das dritte Quartal vor."
+    },
+    {
+     "no": "Omsetningen økte med 12 prosent til 1,8 milliarder kroner.",
+     "de": "Der Umsatz stieg um 12 Prozent auf 1,8 Milliarden Kronen."
+    },
+    {
+     "no": "Likevel falt overskuddet, hovedsakelig som følge av den nye grunnrenteskatten og høye fôrpriser.",
+     "de": "Dennoch sank der Gewinn, hauptsächlich infolge der neuen Grundrentensteuer und hoher Futterpreise."
+    },
+    {
+     "no": "Konsernsjefen varsler nedbemanning, men understreker at ingen blir sagt opp før jul.",
+     "de": "Der Konzernchef kündigt Stellenabbau an, betont aber, dass niemand vor Weihnachten gekündigt wird."
+    },
+    {
+     "no": "Fagforeningen er kritisk og krever at de ansatte blir involvert i prosessen.",
+     "de": "Die Gewerkschaft ist kritisch und fordert, dass die Beschäftigten in den Prozess einbezogen werden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie entwickelte sich der Umsatz?",
+     "options": [
+      "Er stieg um 12 Prozent.",
+      "Er sank um 12 Prozent.",
+      "Er blieb gleich."
+     ],
+     "answer": "Er stieg um 12 Prozent."
+    },
+    {
+     "q": "Warum sank der Gewinn?",
+     "options": [
+      "Neue Steuer und hohe Futterpreise",
+      "Weniger Kunden",
+      "Ein Streik"
+     ],
+     "answer": "Neue Steuer und hohe Futterpreise"
+    },
+    {
+     "q": "Was fordert die Gewerkschaft?",
+     "options": [
+      "Dass die Beschäftigten einbezogen werden",
+      "Höhere Steuern",
+      "Mehr Fisch"
+     ],
+     "answer": "Dass die Beschäftigten einbezogen werden"
+    }
+   ]
+  },
+  {
+   "id": "B2-M20-L03-E02",
+   "type": "choose_word",
+   "sentence": "Bedriften gikk med et ___ på 40 millioner.",
+   "sentenceTranslation": "Das Unternehmen machte einen Verlust von 40 Millionen.",
+   "options": [
+    "underskudd",
+    "overskudd",
+    "utgift"
+   ],
+   "answer": "underskudd",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E03",
+   "type": "choose_word",
+   "sentence": "På grunn av ordremangel blir 50 ansatte ___.",
+   "sentenceTranslation": "Wegen Auftragsmangels werden 50 Mitarbeiter vorübergehend freigestellt.",
+   "options": [
+    "permittert",
+    "permittere",
+    "permitterer"
+   ],
+   "answer": "permittert",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E04",
+   "type": "choose_word",
+   "sentence": "Bedriften sa ___ 30 ansatte.",
+   "sentenceTranslation": "Das Unternehmen kündigte 30 Mitarbeitern.",
+   "options": [
+    "opp",
+    "av",
+    "fra"
+   ],
+   "answer": "opp",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E05",
+   "type": "choose_word",
+   "sentence": "Partene forhandler ___ lønn.",
+   "sentenceTranslation": "Die Parteien verhandeln über den Lohn.",
+   "options": [
+    "om",
+    "over",
+    "for"
+   ],
+   "answer": "om",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ økte med 8 prosent.",
+   "sentenceTranslation": "Der Umsatz stieg um 8 Prozent.",
+   "options": [
+    "Omsetningen",
+    "Overskuddet",
+    "Omsettingen"
+   ],
+   "answer": "Omsetningen",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E07",
+   "type": "choose_word",
+   "sentence": "Er du medlem ___ en fagforening?",
+   "sentenceTranslation": "Bist du Mitglied einer Gewerkschaft?",
+   "options": [
+    "av",
+    "i",
+    "på"
+   ],
+   "answer": "av",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist «trepartssamarbeidet»?",
+   "questionLang": "de",
+   "options": [
+    "Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften",
+    "Eine Koalition aus drei Parteien",
+    "Ein Unternehmen mit drei Eigentümern"
+   ],
+   "answer": "Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E09",
+   "type": "choose_word",
+   "prompt": "Ablauf",
+   "question": "Was kommt in Norwegen nach einem Scheitern der Verhandlungen, vor einem Streik?",
+   "questionLang": "de",
+   "options": [
+    "mekling",
+    "permittering",
+    "ansettelse"
+   ],
+   "answer": "mekling",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E10",
+   "type": "fix_error",
+   "question": "Firmaet hadde en gevinst på 10 millioner.",
+   "accepted": [
+    "Firmaet hadde et overskudd på 10 millioner."
+   ],
+   "errorKind": "word",
+   "explanation": "Unternehmensgewinn = overskudd.",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E11",
+   "type": "fix_error",
+   "question": "Han ble sagt av etter ti år.",
+   "accepted": [
+    "Han ble sagt opp etter ti år."
+   ],
+   "errorKind": "word",
+   "explanation": "si opp.",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E12",
+   "type": "fix_error",
+   "question": "Partene forhandler over lønn.",
+   "accepted": [
+    "Partene forhandler om lønn."
+   ],
+   "errorKind": "preposition",
+   "explanation": "forhandle om.",
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E13",
+   "type": "translate_to_no",
+   "question": "Sie gründete ihr eigenes Unternehmen.",
+   "accepted": [
+    "Hun startet sin egen bedrift.",
+    "Hun startet sitt eget firma.",
+    "Hun startet sitt eget selskap."
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E14",
+   "type": "translate_to_no",
+   "question": "Der Streik dauerte zwei Wochen.",
+   "accepted": [
+    "Streiken varte i to uker."
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wir werden fünf neue Leute einstellen.",
+   "accepted": [
+    "Vi skal ansette fem nye.",
+    "Vi skal ansette fem nye personer.",
+    "Vi kommer til å ansette fem nye."
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E16",
+   "type": "translate_to_de",
+   "question": "Omsetningen økte, men overskuddet falt på grunn av høye kostnader.",
+   "accepted": [
+    "Der Umsatz stieg, aber der Gewinn sank wegen hoher Kosten."
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E17",
+   "type": "word_input",
+   "question": "Gewerkschaft",
+   "accepted": [
+    "fagforening"
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E18",
+   "type": "word_input",
+   "question": "Umsatz",
+   "accepted": [
+    "omsetning"
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E19",
+   "type": "word_input",
+   "question": "Kündigung",
+   "accepted": [
+    "oppsigelse"
+   ],
+   "rule": "B2-arbeidsmodell"
+  },
+  {
+   "id": "B2-M20-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Um wie viel stieg der Umsatz?",
+   "audio": "Omsetningen økte med 12 prosent til 1,8 milliarder kroner.",
+   "options": [
+    "12 Prozent",
+    "18 Prozent",
+    "1,8 Prozent"
+   ],
+   "answer": "12 Prozent"
+  },
+  {
+   "id": "B2-M20-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was verspricht der Konzernchef?",
+   "audio": "Ingen blir sagt opp før jul.",
+   "options": [
+    "Keine Kündigungen vor Weihnachten",
+    "Höhere Löhne",
+    "Neue Stellen"
+   ],
+   "answer": "Keine Kündigungen vor Weihnachten"
+  },
+  {
+   "id": "B2-M20-L03-E22",
+   "type": "dictation",
+   "audio": "Det ble brudd i forhandlingene, og saken går til mekling.",
+   "explanation": "Die Verhandlungen scheiterten, und die Sache geht in die Schlichtung."
+  },
+  {
+   "id": "B2-M20-L03-E23",
+   "type": "dictation",
+   "audio": "Bedriften gikk med et overskudd på tolv millioner.",
+   "explanation": "Das Unternehmen machte einen Gewinn von zwölf Millionen."
+  },
+  {
+   "id": "B2-M20-L03-E24",
+   "type": "retell",
+   "task": "Fasse die Quartalsmeldung von Havbruk AS in 5–6 Sätzen zusammen: Zahlen, Gründe, Folgen, Reaktion der Gewerkschaft.",
+   "useWords": [
+    "omsetning",
+    "overskudd",
+    "som følge av",
+    "nedbemanning",
+    "fagforening"
+   ],
+   "sample": "Havbruk AS har lagt fram tallene for tredje kvartal. Omsetningen økte med 12 prosent til 1,8 milliarder kroner. Overskuddet falt likevel, hovedsakelig som følge av en ny skatt og høye fôrpriser. Selskapet varsler derfor nedbemanning, men ingen blir sagt opp før jul. Fagforeningen er kritisk og krever at de ansatte blir involvert.",
+   "criteria": [
+    "Zahlen korrekt.",
+    "Ursachen und Folgen.",
+    "Fachwortschatz."
+   ],
+   "text": [
+    "Fiskeoppdrettsselskapet Havbruk AS la i dag fram tallene for tredje kvartal.",
+    "Omsetningen økte med 12 prosent til 1,8 milliarder kroner.",
+    "Likevel falt overskuddet, hovedsakelig som følge av den nye grunnrenteskatten og høye fôrpriser.",
+    "Konsernsjefen varsler nedbemanning, men understreker at ingen blir sagt opp før jul.",
+    "Fagforeningen er kritisk og krever at de ansatte blir involvert i prosessen."
+   ]
+  },
+  {
+   "id": "B2-M20-L03-E25",
+   "type": "speak_record",
+   "text": "Omsetningen økte, men overskuddet falt.",
+   "translation": "Der Umsatz stieg, aber der Gewinn sank."
+  }
+ ]
+}

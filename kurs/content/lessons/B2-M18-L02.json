@@ -1,0 +1,657 @@
+{
+ "id": "B2-M18-L02",
+ "level": "B2",
+ "module": 18,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hevder, innrømmer, avviser: Wer sagt was?",
+ "objectives": [
+  "Redeverben mit ihrer Bedeutungsnuance verstehen",
+  "Aussagen anderer neutral oder wertend wiedergeben",
+  "Die Haltung eines Journalisten an seinen Verben erkennen"
+ ],
+ "prerequisites": [
+  "B2-M18-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-referatverb",
+   "title": "Redeverben und ihre Nuancen",
+   "explanation": [
+    "Neutral: si, fortelle, opplyse (mitteilen), uttale (äußern), forklare.",
+    "Distanz / Zweifel: hevde (behaupten), påstå (behaupten, oft: ohne Beweis). Wer «påstår» schreibt, zweifelt oft.",
+    "Zugeben oder bestreiten: innrømme (zugeben), erkjenne (einräumen), benekte (bestreiten, leugnen), avvise (zurückweisen).",
+    "Betonen und warnen: understreke (unterstreichen), presisere (präzisieren, klarstellen), advare mot (warnen vor), varsle (ankündigen; Missstände melden).",
+    "Gefühle: beklage (bedauern), kritisere, rose (loben), true med (drohen mit).",
+    "Konstruktion: Verb + at-Satz (Hun hevder at …) oder Verb + Objekt (Han avviser kritikken). Vorsicht: innrømme noe / benekte noe / beklage noe – ohne Präposition."
+   ],
+   "table": {
+    "head": [
+     "Verb",
+     "Deutsch",
+     "Haltung"
+    ],
+    "rows": [
+     [
+      "opplyse",
+      "mitteilen",
+      "neutral"
+     ],
+     [
+      "hevde",
+      "behaupten",
+      "leichte Distanz"
+     ],
+     [
+      "påstå",
+      "behaupten",
+      "Zweifel"
+     ],
+     [
+      "innrømme",
+      "zugeben",
+      "Schuld"
+     ],
+     [
+      "benekte",
+      "bestreiten",
+      "Abwehr"
+     ],
+     [
+      "avvise",
+      "zurückweisen",
+      "Abwehr"
+     ],
+     [
+      "understreke",
+      "betonen",
+      "Nachdruck"
+     ],
+     [
+      "beklage",
+      "bedauern",
+      "Entschuldigung"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ministeren innrømmer at det ble gjort feil.",
+     "de": "Der Minister gibt zu, dass Fehler gemacht wurden."
+    },
+    {
+     "no": "Selskapet avviser kritikken.",
+     "de": "Das Unternehmen weist die Kritik zurück."
+    },
+    {
+     "no": "Hun understreker at ingen har mistet jobben.",
+     "de": "Sie betont, dass niemand den Job verloren hat."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han innrømmer om feilen.",
+     "right": "Han innrømmer feilen.",
+     "why": "innrømme ohne «om»."
+    },
+    {
+     "wrong": "Hun benekter at hun ikke var der.",
+     "right": "Hun benekter at hun var der.",
+     "why": "benekte enthält schon das Nein."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hevde",
+   "translation": "behaupten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hevder",
+    "preteritum": "hevdet",
+    "perfektum": "har hevdet"
+   },
+   "example": "Hun hevder at hun er uskyldig.",
+   "exampleTranslation": "Sie behauptet, dass sie unschuldig ist."
+  },
+  {
+   "word": "påstå",
+   "translation": "behaupten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påstår",
+    "preteritum": "påstod",
+    "perfektum": "har påstått"
+   },
+   "example": "Han påstår at han ikke visste noe.",
+   "exampleTranslation": "Er behauptet, dass er nichts wusste."
+  },
+  {
+   "word": "innrømme",
+   "translation": "zugeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innrømmer",
+    "preteritum": "innrømmet",
+    "perfektum": "har innrømmet"
+   },
+   "example": "Hun innrømmet feilen.",
+   "exampleTranslation": "Sie gab den Fehler zu."
+  },
+  {
+   "word": "benekte",
+   "translation": "bestreiten, leugnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "benekter",
+    "preteritum": "benektet",
+    "perfektum": "har benektet"
+   },
+   "example": "Han benekter alt.",
+   "exampleTranslation": "Er bestreitet alles."
+  },
+  {
+   "word": "avvise",
+   "translation": "zurückweisen, ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avviser",
+    "preteritum": "avviste",
+    "perfektum": "har avvist"
+   },
+   "example": "Regjeringen avviser forslaget.",
+   "exampleTranslation": "Die Regierung weist den Vorschlag zurück."
+  },
+  {
+   "word": "understreke",
+   "translation": "betonen, unterstreichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "understreker",
+    "preteritum": "understreket",
+    "perfektum": "har understreket"
+   },
+   "example": "Legen understreker at det ikke er farlig.",
+   "exampleTranslation": "Die Ärztin betont, dass es nicht gefährlich ist."
+  },
+  {
+   "word": "beklage",
+   "translation": "bedauern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "beklager",
+    "preteritum": "beklaget",
+    "perfektum": "har beklaget"
+   },
+   "example": "Selskapet beklager hendelsen.",
+   "exampleTranslation": "Das Unternehmen bedauert den Vorfall."
+  },
+  {
+   "word": "presisere",
+   "translation": "klarstellen, präzisieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "presiserer",
+    "preteritum": "presiserte",
+    "perfektum": "har presisert"
+   },
+   "example": "Jeg vil presisere at dette er min private mening.",
+   "exampleTranslation": "Ich möchte klarstellen, dass dies meine private Meinung ist."
+  },
+  {
+   "word": "advare",
+   "translation": "warnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "advarer",
+    "preteritum": "advarte",
+    "perfektum": "har advart"
+   },
+   "example": "Meteorologene advarer mot glatte veier.",
+   "exampleTranslation": "Die Meteorologen warnen vor glatten Straßen."
+  },
+  {
+   "word": "uttalelse",
+   "gender": "m",
+   "translation": "Äußerung, Stellungnahme",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttalelsen",
+    "indefPl": "uttalelser",
+    "defPl": "uttalelsene"
+   },
+   "example": "Uttalelsen skapte reaksjoner.",
+   "exampleTranslation": "Die Äußerung löste Reaktionen aus."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Rektor beklager at foreldrene ikke ble informert.",
+   "de": "Die Schulleiterin bedauert, dass die Eltern nicht informiert wurden."
+  },
+  {
+   "no": "Han påstår at bilen ble stjålet, men politiet tror ham ikke.",
+   "de": "Er behauptet, dass das Auto gestohlen wurde, aber die Polizei glaubt ihm nicht."
+  },
+  {
+   "no": "Direktøren benekter at hun visste om problemene.",
+   "de": "Die Direktorin bestreitet, von den Problemen gewusst zu haben."
+  },
+  {
+   "no": "Forskerne advarer mot å trekke for raske konklusjoner.",
+   "de": "Die Forscher warnen davor, zu schnelle Schlüsse zu ziehen."
+  },
+  {
+   "no": "I en uttalelse presiserer departementet at ingen regler er brutt.",
+   "de": "In einer Stellungnahme stellt das Ministerium klar, dass keine Regeln gebrochen wurden."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter skandalen",
+   "situation": "Zwei Kollegen sprechen über einen Zeitungsartikel.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siri",
+    "B": "Ole"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du lest om ordføreren? Hun innrømmer endelig at hun fikk gaver fra entreprenøren.",
+     "translation": "Hast du über die Bürgermeisterin gelesen? Sie gibt endlich zu, dass sie Geschenke vom Bauunternehmer bekommen hat."
+    },
+    {
+     "speaker": "B",
+     "text": "Innrømmer? I går benektet hun jo alt.",
+     "translation": "Gibt zu? Gestern hat sie doch alles bestritten."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, men nå beklager hun og understreker at det ikke påvirket noen beslutninger.",
+     "translation": "Ja, aber jetzt bedauert sie es und betont, dass es keine Entscheidungen beeinflusst hat."
+    },
+    {
+     "speaker": "B",
+     "text": "Det påstår hun, ja. Opposisjonen hevder noe annet.",
+     "translation": "Das behauptet sie, ja. Die Opposition behauptet etwas anderes."
+    },
+    {
+     "speaker": "A",
+     "text": "De krever at hun går av, men det avviser hun.",
+     "translation": "Sie fordern ihren Rücktritt, aber das weist sie zurück."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M18-L02-E01",
+   "type": "reading",
+   "title": "Strømselskapet svarer",
+   "text": [
+    {
+     "no": "Strømselskapet Nordkraft får sterk kritikk etter at tusenvis av kunder fikk for høye regninger.",
+     "de": "Der Stromversorger Nordkraft wird stark kritisiert, nachdem Tausende Kunden zu hohe Rechnungen bekommen haben."
+    },
+    {
+     "no": "Forbrukerrådet hevder at selskapet har visst om feilen i flere måneder.",
+     "de": "Der Verbraucherrat behauptet, dass das Unternehmen seit mehreren Monaten von dem Fehler wusste."
+    },
+    {
+     "no": "Det benekter administrerende direktør Kari Lunde.",
+     "de": "Das bestreitet die Geschäftsführerin Kari Lunde."
+    },
+    {
+     "no": "Hun innrømmer likevel at selskapet burde ha reagert raskere, og beklager overfor kundene.",
+     "de": "Sie räumt dennoch ein, dass das Unternehmen schneller hätte reagieren sollen, und entschuldigt sich bei den Kunden."
+    },
+    {
+     "no": "Lunde understreker at alle skal få pengene tilbake før jul.",
+     "de": "Lunde betont, dass alle das Geld vor Weihnachten zurückbekommen sollen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was behauptet der Verbraucherrat?",
+     "options": [
+      "Die Firma wusste seit Monaten von dem Fehler.",
+      "Die Rechnungen waren zu niedrig.",
+      "Die Firma ist pleite."
+     ],
+     "answer": "Die Firma wusste seit Monaten von dem Fehler."
+    },
+    {
+     "q": "Was gibt die Direktorin zu?",
+     "options": [
+      "Man hätte schneller reagieren sollen.",
+      "Man wusste seit Monaten Bescheid.",
+      "Es gibt keinen Fehler."
+     ],
+     "answer": "Man hätte schneller reagieren sollen."
+    },
+    {
+     "q": "Was betont sie?",
+     "options": [
+      "Alle bekommen das Geld vor Weihnachten zurück.",
+      "Niemand bekommt Geld zurück.",
+      "Die Preise steigen."
+     ],
+     "answer": "Alle bekommen das Geld vor Weihnachten zurück."
+    }
+   ]
+  },
+  {
+   "id": "B2-M18-L02-E02",
+   "type": "choose_word",
+   "sentence": "Han ___ at han ikke visste noe, men ingen tror ham.",
+   "sentenceTranslation": "Er behauptet, nichts gewusst zu haben, aber niemand glaubt ihm.",
+   "options": [
+    "påstår",
+    "innrømmer",
+    "beklager"
+   ],
+   "answer": "påstår",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun ___ feilen og ba om unnskyldning.",
+   "sentenceTranslation": "Sie gab den Fehler zu und bat um Entschuldigung.",
+   "options": [
+    "innrømmet",
+    "benektet",
+    "avviste"
+   ],
+   "answer": "innrømmet",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E04",
+   "type": "choose_word",
+   "sentence": "Regjeringen ___ forslaget fra opposisjonen.",
+   "sentenceTranslation": "Die Regierung weist den Vorschlag der Opposition zurück.",
+   "options": [
+    "avviser",
+    "innrømmer",
+    "opplyser"
+   ],
+   "answer": "avviser",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E05",
+   "type": "choose_word",
+   "sentence": "Meteorologene advarer ___ glatte veier.",
+   "sentenceTranslation": "Die Meteorologen warnen vor glatten Straßen.",
+   "options": [
+    "mot",
+    "for",
+    "om"
+   ],
+   "answer": "mot",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E06",
+   "type": "choose_word",
+   "sentence": "Selskapet ___ hendelsen.",
+   "sentenceTranslation": "Das Unternehmen bedauert den Vorfall.",
+   "options": [
+    "beklager",
+    "klager",
+    "beklagde"
+   ],
+   "answer": "beklager",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E07",
+   "type": "choose_word",
+   "sentence": "Legen ___ at det ikke er farlig.",
+   "sentenceTranslation": "Die Ärztin betont, dass es nicht gefährlich ist.",
+   "options": [
+    "understreker",
+    "understreke",
+    "understreket"
+   ],
+   "answer": "understreker",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E08",
+   "type": "choose_word",
+   "prompt": "Haltung",
+   "question": "Welches Verb zeigt am meisten Zweifel des Journalisten?",
+   "questionLang": "de",
+   "options": [
+    "påstår",
+    "opplyser",
+    "forteller"
+   ],
+   "answer": "påstår",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E09",
+   "type": "choose_word",
+   "prompt": "Wiedergabe",
+   "question": "«Det var ikke jeg!» – Wie gibt man das wieder?",
+   "questionLang": "de",
+   "options": [
+    "Han benekter at det var ham.",
+    "Han innrømmer at det var ham.",
+    "Han beklager at det var ham."
+   ],
+   "answer": "Han benekter at det var ham.",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E10",
+   "type": "choose_word",
+   "prompt": "Wiedergabe",
+   "question": "«Ja, vi gjorde en feil.» – Wie gibt man das wieder?",
+   "questionLang": "de",
+   "options": [
+    "Hun innrømmer at de gjorde en feil.",
+    "Hun avviser at de gjorde en feil.",
+    "Hun påstår at de ikke gjorde noe."
+   ],
+   "answer": "Hun innrømmer at de gjorde en feil.",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E11",
+   "type": "fix_error",
+   "question": "Han innrømmer om at han løy.",
+   "accepted": [
+    "Han innrømmer at han løy."
+   ],
+   "errorKind": "extra",
+   "explanation": "innrømme at – ohne «om».",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E12",
+   "type": "fix_error",
+   "question": "Hun benekter at hun ikke tok pengene.",
+   "accepted": [
+    "Hun benekter at hun tok pengene."
+   ],
+   "errorKind": "meaning",
+   "explanation": "benekte enthält schon die Verneinung.",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E13",
+   "type": "fix_error",
+   "question": "Forskerne advarer for å trekke raske konklusjoner.",
+   "accepted": [
+    "Forskerne advarer mot å trekke raske konklusjoner."
+   ],
+   "errorKind": "preposition",
+   "explanation": "advare mot.",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E14",
+   "type": "translate_to_no",
+   "question": "Das Unternehmen weist die Kritik zurück.",
+   "accepted": [
+    "Selskapet avviser kritikken.",
+    "Firmaet avviser kritikken.",
+    "Bedriften avviser kritikken."
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E15",
+   "type": "translate_to_no",
+   "question": "Der Minister gibt zu, dass Fehler gemacht wurden.",
+   "accepted": [
+    "Ministeren innrømmer at det ble gjort feil.",
+    "Statsråden innrømmer at det ble gjort feil.",
+    "Ministeren innrømmer at det er gjort feil."
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E16",
+   "type": "translate_to_no",
+   "question": "Er bestreitet alles.",
+   "accepted": [
+    "Han benekter alt.",
+    "Han nekter for alt."
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E17",
+   "type": "translate_to_de",
+   "question": "Direktøren benekter at hun visste om problemene.",
+   "accepted": [
+    "Die Direktorin bestreitet, von den Problemen gewusst zu haben.",
+    "Die Direktorin bestreitet, dass sie von den Problemen wusste."
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E18",
+   "type": "word_input",
+   "question": "zugeben",
+   "accepted": [
+    "innrømme"
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E19",
+   "type": "word_input",
+   "question": "behaupten",
+   "accepted": [
+    "hevde",
+    "påstå"
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E20",
+   "type": "word_input",
+   "question": "Stellungnahme",
+   "accepted": [
+    "uttalelse"
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E21",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Opposisjonen krever at du går av. Hva svarer du?",
+     "translation": "Die Opposition fordert deinen Rücktritt. Was antwortest du?"
+    }
+   ],
+   "options": [
+    "Det avviser jeg. Jeg har ikke gjort noe galt.",
+    "Det innrømmer jeg ikke om.",
+    "Jeg beklager været."
+   ],
+   "answer": "Det avviser jeg. Jeg har ikke gjort noe galt.",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M18-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was macht die Direktorin?",
+   "audio": "Det benekter administrerende direktør Kari Lunde.",
+   "options": [
+    "Sie bestreitet es.",
+    "Sie gibt es zu.",
+    "Sie bedauert es."
+   ],
+   "answer": "Sie bestreitet es."
+  },
+  {
+   "id": "B2-M18-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Wovor warnen die Forscher?",
+   "audio": "Forskerne advarer mot å trekke for raske konklusjoner.",
+   "options": [
+    "Vor zu schnellen Schlüssen",
+    "Vor dem Wetter",
+    "Vor hohen Preisen"
+   ],
+   "answer": "Vor zu schnellen Schlüssen"
+  },
+  {
+   "id": "B2-M18-L02-E24",
+   "type": "dictation",
+   "audio": "Hun innrømmer at selskapet burde ha reagert raskere.",
+   "explanation": "Sie räumt ein, dass das Unternehmen schneller hätte reagieren sollen."
+  },
+  {
+   "id": "B2-M18-L02-E25",
+   "type": "dictation",
+   "audio": "Opposisjonen hevder noe annet.",
+   "explanation": "Die Opposition behauptet etwas anderes."
+  },
+  {
+   "id": "B2-M18-L02-E26",
+   "type": "retell",
+   "task": "Gib den Artikel über Nordkraft in 5–7 Sätzen wieder. Verwende mindestens vier verschiedene Redeverben.",
+   "useWords": [
+    "hevde",
+    "benekte",
+    "innrømme",
+    "beklage",
+    "understreke"
+   ],
+   "sample": "Strømselskapet Nordkraft blir kritisert fordi mange kunder fikk for høye regninger. Forbrukerrådet hevder at selskapet har kjent til feilen lenge. Direktør Kari Lunde benekter dette. Hun innrømmer likevel at selskapet burde ha reagert raskere, og hun beklager overfor kundene. Til slutt understreker hun at alle skal få pengene tilbake før jul.",
+   "criteria": [
+    "Mindestens vier Redeverben.",
+    "Haltungen korrekt wiedergegeben."
+   ],
+   "text": [
+    "Strømselskapet Nordkraft får sterk kritikk etter at tusenvis av kunder fikk for høye regninger.",
+    "Forbrukerrådet hevder at selskapet har visst om feilen i flere måneder.",
+    "Det benekter administrerende direktør Kari Lunde.",
+    "Hun innrømmer likevel at selskapet burde ha reagert raskere, og beklager overfor kundene.",
+    "Lunde understreker at alle skal få pengene tilbake før jul."
+   ]
+  },
+  {
+   "id": "B2-M18-L02-E27",
+   "type": "speak_record",
+   "text": "Selskapet avviser kritikken, men beklager hendelsen.",
+   "translation": "Das Unternehmen weist die Kritik zurück, bedauert aber den Vorfall."
+  }
+ ]
+}

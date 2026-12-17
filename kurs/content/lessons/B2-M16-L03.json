@@ -1,0 +1,578 @@
+{
+ "id": "B2-M16-L03",
+ "level": "B2",
+ "module": 16,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Halvert og doblet: Zahlen deuten",
+ "objectives": [
+  "Entwicklungen präzise beschreiben (doble, halvere, toppe seg, flate ut)",
+  "Prozent und Prozentpunkte unterscheiden",
+  "Vorsichtige Schlüsse aus Daten ziehen (tyde på, sammenheng, årsak)"
+ ],
+ "prerequisites": [
+  "B2-M16-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-graf",
+   "title": "Daten präzise beschreiben und deuten",
+   "explanation": [
+    "Präzise Verben: doble (verdoppeln), tredoble, halvere (halbieren), toppe seg (den Höhepunkt erreichen), flate ut (sich abflachen), svinge (schwanken), stupe (abstürzen), skyte i været (in die Höhe schießen).",
+    "Prozent vs. Prozentpunkt: Arbeitslosigkeit von 4 % auf 5 % = økte med ett prosentpoeng (= 25 prosent).",
+    "Durchschnitt: i snitt / i gjennomsnitt (Mittelwert), medianen (Median). – Hver femte nordmann … – Nesten halvparten …",
+    "Vorsichtig deuten: Tallene tyder på at … (deuten darauf hin) – Det kan skyldes … (kann daran liegen) – Det er en sammenheng mellom … og … (Zusammenhang).",
+    "Wichtig: Sammenheng er ikke det samme som årsak. (Korrelation ist nicht Kausalität.)"
+   ],
+   "table": {
+    "head": [
+     "Verb",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "doble",
+      "verdoppeln",
+      "Salget ble doblet."
+     ],
+     [
+      "halvere",
+      "halbieren",
+      "Utslippene er halvert."
+     ],
+     [
+      "toppe seg",
+      "Höhepunkt erreichen",
+      "Prisene toppet seg i 2022."
+     ],
+     [
+      "flate ut",
+      "abflachen",
+      "Veksten har flatet ut."
+     ],
+     [
+      "svinge",
+      "schwanken",
+      "Prisen svinger mye."
+     ],
+     [
+      "tyde på",
+      "darauf hindeuten",
+      "Tallene tyder på en endring."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Antall elbiler ble tredoblet på fem år.",
+     "de": "Die Zahl der E-Autos hat sich in fünf Jahren verdreifacht."
+    },
+    {
+     "no": "Renten økte fra 2 til 4 prosent, altså med to prosentpoeng.",
+     "de": "Der Zins stieg von 2 auf 4 Prozent, also um zwei Prozentpunkte."
+    },
+    {
+     "no": "Tallene tyder på at flere jobber hjemmefra.",
+     "de": "Die Zahlen deuten darauf hin, dass mehr Leute von zu Hause arbeiten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Renten økte med 2 prosent (von 2 auf 4).",
+     "right": "Renten økte med to prosentpoeng.",
+     "why": "Prozentpunkte!"
+    },
+    {
+     "wrong": "Is-salg og drukning henger sammen, så is fører til drukning.",
+     "right": "Is-salg og drukning henger sammen, men begge skyldes varmt vær.",
+     "why": "Zusammenhang ≠ Ursache."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "doble",
+   "translation": "verdoppeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "dobler",
+    "preteritum": "doblet",
+    "perfektum": "har doblet"
+   },
+   "example": "Prisen er doblet.",
+   "exampleTranslation": "Der Preis hat sich verdoppelt."
+  },
+  {
+   "word": "halvere",
+   "translation": "halbieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "halverer",
+    "preteritum": "halverte",
+    "perfektum": "har halvert"
+   },
+   "example": "Vi har halvert strømforbruket.",
+   "exampleTranslation": "Wir haben den Stromverbrauch halbiert."
+  },
+  {
+   "word": "flate ut",
+   "translation": "sich abflachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flater ut",
+    "preteritum": "flatet ut",
+    "perfektum": "har flatet ut"
+   },
+   "example": "Kurven flater ut.",
+   "exampleTranslation": "Die Kurve flacht ab."
+  },
+  {
+   "word": "svinge",
+   "translation": "schwanken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svinger",
+    "preteritum": "svingte",
+    "perfektum": "har svingt"
+   },
+   "example": "Aksjekursen svinger mye.",
+   "exampleTranslation": "Der Aktienkurs schwankt stark."
+  },
+  {
+   "word": "tyde på",
+   "translation": "darauf hindeuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tyder på",
+    "preteritum": "tydet på",
+    "perfektum": "har tydet på"
+   },
+   "example": "Alt tyder på at han har rett.",
+   "exampleTranslation": "Alles deutet darauf hin, dass er recht hat."
+  },
+  {
+   "word": "skyldes",
+   "translation": "zurückzuführen sein auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skyldes",
+    "preteritum": "skyldtes",
+    "perfektum": "har skyldtes"
+   },
+   "example": "Økningen skyldes høyere priser.",
+   "exampleTranslation": "Der Anstieg ist auf höhere Preise zurückzuführen."
+  },
+  {
+   "word": "prosentpoeng",
+   "gender": "n",
+   "translation": "Prozentpunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "prosentpoenget",
+    "indefPl": "prosentpoeng",
+    "defPl": "prosentpoengene"
+   },
+   "example": "Ledigheten falt med ett prosentpoeng.",
+   "exampleTranslation": "Die Arbeitslosigkeit sank um einen Prozentpunkt."
+  },
+  {
+   "word": "gjennomsnitt",
+   "gender": "n",
+   "translation": "Durchschnitt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gjennomsnittet",
+    "indefPl": "gjennomsnitt",
+    "defPl": "gjennomsnittene"
+   },
+   "example": "Gjennomsnittet er 42 år.",
+   "exampleTranslation": "Der Durchschnitt liegt bei 42 Jahren."
+  },
+  {
+   "word": "sammenheng",
+   "gender": "m",
+   "translation": "Zusammenhang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sammenhengen",
+    "indefPl": "sammenhenger",
+    "defPl": "sammenhengene"
+   },
+   "example": "Det er en klar sammenheng.",
+   "exampleTranslation": "Es gibt einen klaren Zusammenhang."
+  },
+  {
+   "word": "årsak",
+   "gender": "m",
+   "translation": "Ursache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "årsaken",
+    "indefPl": "årsaker",
+    "defPl": "årsakene"
+   },
+   "example": "Hva er årsaken til problemet?",
+   "exampleTranslation": "Was ist die Ursache des Problems?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Boligprisene toppet seg i 2022 og har siden flatet ut.",
+   "de": "Die Wohnungspreise erreichten 2022 ihren Höhepunkt und haben sich seitdem abgeflacht."
+  },
+  {
+   "no": "I snitt bruker nordmenn tre timer på skjerm hver dag.",
+   "de": "Im Schnitt verbringen Norweger drei Stunden pro Tag vor dem Bildschirm."
+  },
+  {
+   "no": "Økningen kan skyldes det kalde været.",
+   "de": "Der Anstieg kann auf das kalte Wetter zurückzuführen sein."
+  },
+  {
+   "no": "Strømprisen skjøt i været i fjor vinter.",
+   "de": "Der Strompreis schoss letzten Winter in die Höhe."
+  },
+  {
+   "no": "Sammenheng er ikke det samme som årsak.",
+   "de": "Zusammenhang ist nicht dasselbe wie Ursache."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M16-L03-E01",
+   "type": "reading",
+   "title": "Sykkelbyen",
+   "text": [
+    {
+     "no": "Fra 2015 til 2024 ble antall syklister i Oslo sentrum mer enn doblet.",
+     "de": "Von 2015 bis 2024 hat sich die Zahl der Radfahrer in der Osloer Innenstadt mehr als verdoppelt."
+    },
+    {
+     "no": "Økningen var størst de første årene og har flatet ut etter 2021.",
+     "de": "Der Anstieg war in den ersten Jahren am größten und hat sich nach 2021 abgeflacht."
+    },
+    {
+     "no": "Andelen som sykler til jobben, økte fra 6 til 10 prosent – altså med fire prosentpoeng.",
+     "de": "Der Anteil derer, die mit dem Rad zur Arbeit fahren, stieg von 6 auf 10 Prozent – also um vier Prozentpunkte."
+    },
+    {
+     "no": "Samtidig er antall bilulykker i sentrum halvert.",
+     "de": "Gleichzeitig hat sich die Zahl der Autounfälle in der Innenstadt halbiert."
+    },
+    {
+     "no": "Tallene tyder på en sammenheng, men nedgangen kan også skyldes lavere fartsgrenser.",
+     "de": "Die Zahlen deuten auf einen Zusammenhang hin, aber der Rückgang kann auch auf niedrigere Tempolimits zurückzuführen sein."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie entwickelte sich die Zahl der Radfahrer?",
+     "options": [
+      "Mehr als verdoppelt",
+      "Halbiert",
+      "Gleich geblieben"
+     ],
+     "answer": "Mehr als verdoppelt"
+    },
+    {
+     "q": "Um wie viel stieg der Anteil der Radpendler?",
+     "options": [
+      "Um vier Prozentpunkte",
+      "Um vier Prozent",
+      "Um 40 Prozentpunkte"
+     ],
+     "answer": "Um vier Prozentpunkte"
+    },
+    {
+     "q": "Was ist eine andere mögliche Ursache für weniger Unfälle?",
+     "options": [
+      "Niedrigere Tempolimits",
+      "Mehr Autos",
+      "Besseres Wetter"
+     ],
+     "answer": "Niedrigere Tempolimits"
+    }
+   ]
+  },
+  {
+   "id": "B2-M16-L03-E02",
+   "type": "choose_word",
+   "sentence": "Prisen er ___ på ti år.",
+   "sentenceTranslation": "Der Preis hat sich in zehn Jahren verdoppelt.",
+   "options": [
+    "doblet",
+    "dobbel",
+    "doble"
+   ],
+   "answer": "doblet",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E03",
+   "type": "choose_word",
+   "sentence": "Vi har ___ strømforbruket.",
+   "sentenceTranslation": "Wir haben den Stromverbrauch halbiert.",
+   "options": [
+    "halvert",
+    "halv",
+    "halvt"
+   ],
+   "answer": "halvert",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E04",
+   "type": "choose_word",
+   "sentence": "Renten økte med to ___.",
+   "sentenceTranslation": "Der Zins stieg um zwei Prozentpunkte.",
+   "options": [
+    "prosentpoeng",
+    "prosent poeng",
+    "poengprosent"
+   ],
+   "answer": "prosentpoeng",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E05",
+   "type": "choose_word",
+   "sentence": "Alt ___ på at han har rett.",
+   "sentenceTranslation": "Alles deutet darauf hin, dass er recht hat.",
+   "options": [
+    "tyder",
+    "tyr",
+    "tyde"
+   ],
+   "answer": "tyder",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E06",
+   "type": "choose_word",
+   "sentence": "Økningen ___ høyere priser.",
+   "sentenceTranslation": "Der Anstieg ist auf höhere Preise zurückzuführen.",
+   "options": [
+    "skyldes",
+    "skylder",
+    "skyldet"
+   ],
+   "answer": "skyldes",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E07",
+   "type": "choose_word",
+   "sentence": "Veksten har flatet ___.",
+   "sentenceTranslation": "Das Wachstum hat sich abgeflacht.",
+   "options": [
+    "ut",
+    "av",
+    "ned"
+   ],
+   "answer": "ut",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E08",
+   "type": "choose_word",
+   "prompt": "Rechnung",
+   "question": "Die Arbeitslosigkeit steigt von 3 % auf 4 %. Was ist korrekt?",
+   "questionLang": "de",
+   "options": [
+    "Den økte med ett prosentpoeng.",
+    "Den økte med én prosent.",
+    "Den ble doblet."
+   ],
+   "answer": "Den økte med ett prosentpoeng.",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E09",
+   "type": "choose_word",
+   "prompt": "Deutung",
+   "question": "Welcher Satz ist am vorsichtigsten formuliert?",
+   "questionLang": "de",
+   "options": [
+    "Tallene tyder på at flere sykler.",
+    "Tallene beviser at alle sykler.",
+    "Alle vet at flere sykler."
+   ],
+   "answer": "Tallene tyder på at flere sykler.",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E10",
+   "type": "fix_error",
+   "question": "Ledigheten økte med 1 prosent, fra 3 til 4 prosent.",
+   "accepted": [
+    "Ledigheten økte med ett prosentpoeng, fra 3 til 4 prosent."
+   ],
+   "errorKind": "word",
+   "explanation": "Prozentpunkte.",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E11",
+   "type": "fix_error",
+   "question": "Tallene beviser at sykling fører til færre ulykker.",
+   "accepted": [
+    "Tallene tyder på en sammenheng mellom sykling og færre ulykker."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Zusammenhang ≠ Beweis.",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E12",
+   "type": "fix_error",
+   "question": "Prisene toppet i 2022.",
+   "accepted": [
+    "Prisene toppet seg i 2022."
+   ],
+   "errorKind": "missing",
+   "explanation": "toppe seg.",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E13",
+   "type": "translate_to_no",
+   "question": "Die Zahlen deuten darauf hin, dass mehr Leute von zu Hause arbeiten.",
+   "accepted": [
+    "Tallene tyder på at flere jobber hjemmefra.",
+    "Tallene tyder på at flere jobber hjemme."
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E14",
+   "type": "translate_to_no",
+   "question": "Im Schnitt sind die Teilnehmer 35 Jahre alt.",
+   "accepted": [
+    "I snitt er deltakerne 35 år.",
+    "I gjennomsnitt er deltakerne 35 år gamle.",
+    "I gjennomsnitt er deltakerne 35 år."
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E15",
+   "type": "translate_to_no",
+   "question": "Was ist die Ursache des Problems?",
+   "accepted": [
+    "Hva er årsaken til problemet?"
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E16",
+   "type": "translate_to_de",
+   "question": "Boligprisene toppet seg i 2022 og har siden flatet ut.",
+   "accepted": [
+    "Die Wohnungspreise erreichten 2022 ihren Höhepunkt und haben sich seitdem abgeflacht."
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E17",
+   "type": "word_input",
+   "question": "halbieren",
+   "accepted": [
+    "halvere"
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E18",
+   "type": "word_input",
+   "question": "Zusammenhang",
+   "accepted": [
+    "sammenheng"
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E19",
+   "type": "word_input",
+   "question": "Durchschnitt",
+   "accepted": [
+    "gjennomsnitt"
+   ],
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M16-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wann flachte der Anstieg ab?",
+   "audio": "Økningen har flatet ut etter 2021.",
+   "options": [
+    "Nach 2021",
+    "Vor 2015",
+    "Im Jahr 2024"
+   ],
+   "answer": "Nach 2021"
+  },
+  {
+   "id": "B2-M16-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was passierte mit den Autounfällen?",
+   "audio": "Antall bilulykker i sentrum er halvert.",
+   "options": [
+    "Sie haben sich halbiert.",
+    "Sie haben sich verdoppelt.",
+    "Sie blieben gleich."
+   ],
+   "answer": "Sie haben sich halbiert."
+  },
+  {
+   "id": "B2-M16-L03-E22",
+   "type": "listen_input",
+   "prompt": "Schreibe die Zahl der Prozentpunkte als Ziffer.",
+   "audio": "Andelen økte fra seks til ti prosent, altså med fire prosentpoeng.",
+   "accepted": [
+    "4",
+    "fire"
+   ]
+  },
+  {
+   "id": "B2-M16-L03-E23",
+   "type": "dictation",
+   "audio": "Tallene tyder på en sammenheng, men ikke nødvendigvis en årsak.",
+   "explanation": "Die Zahlen deuten auf einen Zusammenhang hin, aber nicht unbedingt auf eine Ursache."
+  },
+  {
+   "id": "B2-M16-L03-E24",
+   "type": "dictation",
+   "audio": "Antall elbiler ble tredoblet på fem år.",
+   "explanation": "Die Zahl der E-Autos hat sich in fünf Jahren verdreifacht."
+  },
+  {
+   "id": "B2-M16-L03-E25",
+   "type": "describe_situation",
+   "task": "Beschreibe diese erfundenen Daten in 80–100 Wörtern und deute sie vorsichtig: Anteil der Norweger, die täglich Zeitung auf Papier lesen: 2000: 70 %, 2010: 50 %, 2020: 20 %, 2024: 18 %. Anteil, die Nachrichten auf dem Handy lesen: 2010: 10 %, 2024: 80 %.",
+   "useWords": [
+    "halvere",
+    "flate ut",
+    "prosentpoeng",
+    "tyde på",
+    "skyldes",
+    "sammenheng"
+   ],
+   "sample": "Andelen som leser papiravis daglig, har falt kraftig. I 2000 var den 70 prosent, i 2010 50 prosent og i 2020 bare 20 prosent. Fra 2000 til 2020 sank den altså med 50 prosentpoeng. Etter 2020 har nedgangen flatet ut, og i 2024 lå andelen på 18 prosent. Samtidig har andelen som leser nyheter på mobilen, skutt i været, fra 10 til 80 prosent. Tallene tyder på en klar sammenheng: Lesingen har flyttet fra papir til skjerm. Nedgangen kan også skyldes at mange aviser har blitt dyrere.",
+   "criteria": [
+    "Präzise Verben.",
+    "Prozentpunkte korrekt.",
+    "Vorsichtige Deutung."
+   ]
+  },
+  {
+   "id": "B2-M16-L03-E26",
+   "type": "speak_record",
+   "text": "Tallene tyder på en sammenheng, men sammenheng er ikke det samme som årsak.",
+   "translation": "Die Zahlen deuten auf einen Zusammenhang hin, aber Zusammenhang ist nicht dasselbe wie Ursache."
+  }
+ ]
+}

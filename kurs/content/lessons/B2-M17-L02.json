@@ -1,0 +1,532 @@
+{
+ "id": "B2-M17-L02",
+ "level": "B2",
+ "module": 17,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Førstnevnte og sistnevnte: Verweise im Text",
+ "objectives": [
+  "Verweiswörter (dette, denne, disse, førstnevnte, sistnevnte, henholdsvis) verstehen",
+  "Rückverweise einem Bezugswort zuordnen",
+  "Wiederholungen durch Verweise vermeiden"
+ ],
+ "prerequisites": [
+  "B2-M17-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tekstreferanse",
+   "title": "Verweise im Text",
+   "explanation": [
+    "Rückverweis auf einen ganzen Satz: dette / det: Prisene steg kraftig. Dette førte til protester.",
+    "Auf ein Substantiv: denne (m/f), dette (n), disse (Pl.): Regjeringen la fram en plan. Denne planen … / Denne ble kritisert.",
+    "Bei zwei Elementen: førstnevnte (der/die/das Erstgenannte) und sistnevnte (Letztgenannte): Norge og Sverige … Førstnevnte har olje, sistnevnte har skog.",
+    "henholdsvis (beziehungsweise, in dieser Reihenfolge): Lise og Per er henholdsvis 30 og 35 år. (Lise 30, Per 35)",
+    "Weitere: slik / på denne måten (so, auf diese Weise), ovennevnte (oben genannt), nevnte (genannt), den/det samme (derselbe/dasselbe).",
+    "Beim Lesen: Frage dich bei jedem Verweis: Worauf bezieht er sich?"
+   ],
+   "table": {
+    "head": [
+     "Verweis",
+     "bezieht sich auf"
+    ],
+    "rows": [
+     [
+      "dette (Satz)",
+      "den ganzen vorigen Gedanken"
+     ],
+     [
+      "denne / dette / disse",
+      "ein Substantiv"
+     ],
+     [
+      "førstnevnte",
+      "das erste von zwei"
+     ],
+     [
+      "sistnevnte",
+      "das letzte von zwei"
+     ],
+     [
+      "henholdsvis",
+      "Reihenfolge"
+     ],
+     [
+      "på denne måten",
+      "die beschriebene Art"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Mange unge flytter til byene. Dette skaper problemer for bygdene.",
+     "de": "Viele junge Leute ziehen in die Städte. Das schafft Probleme für die Dörfer."
+    },
+    {
+     "no": "Oslo og Bergen er Norges største byer. Førstnevnte er hovedstaden.",
+     "de": "Oslo und Bergen sind Norwegens größte Städte. Erstere ist die Hauptstadt."
+    },
+    {
+     "no": "Kursene koster henholdsvis 2000 og 3500 kroner.",
+     "de": "Die Kurse kosten 2000 beziehungsweise 3500 Kronen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Regjeringen la fram en plan. Dette planen …",
+     "right": "Regjeringen la fram en plan. Denne planen …",
+     "why": "plan ist maskulin: denne."
+    },
+    {
+     "wrong": "Lise og Per er 30 og 35 år henholdsvis.",
+     "right": "Lise og Per er henholdsvis 30 og 35 år.",
+     "why": "henholdsvis vor den Werten."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "henholdsvis",
+   "translation": "beziehungsweise (in dieser Reihenfolge)",
+   "partOfSpeech": "adv",
+   "example": "De er henholdsvis 20 og 25 år.",
+   "exampleTranslation": "Sie sind 20 bzw. 25 Jahre alt."
+  },
+  {
+   "word": "førstnevnte",
+   "translation": "Erstgenannte(r/s)",
+   "partOfSpeech": "pron",
+   "example": "Førstnevnte er billigere.",
+   "exampleTranslation": "Ersteres ist billiger."
+  },
+  {
+   "word": "sistnevnte",
+   "translation": "Letztgenannte(r/s)",
+   "partOfSpeech": "pron",
+   "example": "Sistnevnte er raskere.",
+   "exampleTranslation": "Letzteres ist schneller."
+  },
+  {
+   "word": "ovennevnte",
+   "translation": "oben genannt",
+   "partOfSpeech": "adj",
+   "example": "Se ovennevnte punkt.",
+   "exampleTranslation": "Siehe oben genannten Punkt."
+  },
+  {
+   "word": "på denne måten",
+   "translation": "auf diese Weise",
+   "partOfSpeech": "phrase",
+   "example": "På denne måten sparer vi tid.",
+   "exampleTranslation": "Auf diese Weise sparen wir Zeit."
+  },
+  {
+   "word": "henvise til",
+   "translation": "verweisen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henviser til",
+    "preteritum": "henviste til",
+    "perfektum": "har henvist til"
+   },
+   "example": "Ordet «dette» henviser til forrige setning.",
+   "exampleTranslation": "Das Wort «dette» verweist auf den vorigen Satz."
+  },
+  {
+   "word": "skape",
+   "translation": "schaffen, erzeugen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skaper",
+    "preteritum": "skapte",
+    "perfektum": "har skapt"
+   },
+   "example": "Dette skaper problemer.",
+   "exampleTranslation": "Das schafft Probleme."
+  },
+  {
+   "word": "hovedstad",
+   "gender": "m",
+   "translation": "Hauptstadt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hovedstaden",
+    "indefPl": "hovedsteder",
+    "defPl": "hovedstedene"
+   },
+   "example": "Oslo er Norges hovedstad.",
+   "exampleTranslation": "Oslo ist Norwegens Hauptstadt."
+  },
+  {
+   "word": "gjentakelse",
+   "gender": "m",
+   "translation": "Wiederholung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gjentakelsen",
+    "indefPl": "gjentakelser",
+    "defPl": "gjentakelsene"
+   },
+   "example": "Unngå unødvendige gjentakelser.",
+   "exampleTranslation": "Vermeide unnötige Wiederholungen."
+  },
+  {
+   "word": "henvisning",
+   "gender": "m",
+   "translation": "Verweis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "henvisningen",
+    "indefPl": "henvisninger",
+    "defPl": "henvisningene"
+   },
+   "example": "Teksten har mange henvisninger.",
+   "exampleTranslation": "Der Text hat viele Verweise."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Strømprisene steg. Dette rammet særlig pensjonistene.",
+   "de": "Die Strompreise stiegen. Das traf besonders die Rentner."
+  },
+  {
+   "no": "Kommunen fikk to søknader. Disse blir behandlet i mai.",
+   "de": "Die Gemeinde bekam zwei Anträge. Diese werden im Mai bearbeitet."
+  },
+  {
+   "no": "Tog og fly ble sammenlignet. Sistnevnte var raskest, førstnevnte mest miljøvennlig.",
+   "de": "Zug und Flugzeug wurden verglichen. Letzteres war am schnellsten, Ersterer am umweltfreundlichsten."
+  },
+  {
+   "no": "Billettene koster henholdsvis 150 og 300 kroner for barn og voksne.",
+   "de": "Die Karten kosten 150 bzw. 300 Kronen für Kinder und Erwachsene."
+  },
+  {
+   "no": "Vi delte oppgaven i tre deler. På denne måten ble den enklere.",
+   "de": "Wir teilten die Aufgabe in drei Teile. Auf diese Weise wurde sie einfacher."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M17-L02-E01",
+   "type": "reading",
+   "title": "To løsninger for byen",
+   "text": [
+    {
+     "no": "Bystyret diskuterte to løsninger for trafikken: en ny bomring og en ny trikkelinje.",
+     "de": "Der Stadtrat diskutierte zwei Lösungen für den Verkehr: einen neuen Mautring und eine neue Straßenbahnlinie."
+    },
+    {
+     "no": "Førstnevnte vil gi kommunen inntekter, mens sistnevnte vil koste rundt to milliarder kroner.",
+     "de": "Ersterer wird der Gemeinde Einnahmen bringen, während Letztere rund zwei Milliarden Kronen kosten wird."
+    },
+    {
+     "no": "Dette gjorde valget vanskelig.",
+     "de": "Das machte die Entscheidung schwierig."
+    },
+    {
+     "no": "I en meningsmåling støttet henholdsvis 35 og 55 prosent de to forslagene.",
+     "de": "In einer Umfrage unterstützten 35 bzw. 55 Prozent die beiden Vorschläge."
+    },
+    {
+     "no": "Bystyret valgte til slutt å gjøre begge deler. På denne måten håper de å få både penger og bedre kollektivtrafikk.",
+     "de": "Der Stadtrat entschied sich schließlich, beides zu tun. Auf diese Weise hoffen sie, sowohl Geld als auch einen besseren Nahverkehr zu bekommen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was bringt der Gemeinde Einnahmen?",
+     "options": [
+      "Der Mautring",
+      "Die Straßenbahn",
+      "Beides"
+     ],
+     "answer": "Der Mautring"
+    },
+    {
+     "q": "Wie viel Prozent unterstützten die Straßenbahn?",
+     "options": [
+      "55 Prozent",
+      "35 Prozent",
+      "90 Prozent"
+     ],
+     "answer": "55 Prozent"
+    },
+    {
+     "q": "Worauf bezieht sich «Dette» im dritten Satz?",
+     "options": [
+      "Auf die Kosten und Einnahmen der beiden Lösungen",
+      "Auf den Stadtrat",
+      "Auf die Umfrage"
+     ],
+     "answer": "Auf die Kosten und Einnahmen der beiden Lösungen"
+    }
+   ]
+  },
+  {
+   "id": "B2-M17-L02-E02",
+   "type": "choose_word",
+   "sentence": "Regjeringen la fram en plan. ___ planen ble kritisert.",
+   "sentenceTranslation": "Die Regierung legte einen Plan vor. Dieser Plan wurde kritisiert.",
+   "options": [
+    "Denne",
+    "Dette",
+    "Disse"
+   ],
+   "answer": "Denne",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E03",
+   "type": "choose_word",
+   "sentence": "Kommunen fikk to søknader. ___ blir behandlet i mai.",
+   "sentenceTranslation": "Die Gemeinde bekam zwei Anträge. Diese werden im Mai bearbeitet.",
+   "options": [
+    "Disse",
+    "Denne",
+    "Dette"
+   ],
+   "answer": "Disse",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E04",
+   "type": "choose_word",
+   "sentence": "Oslo og Bergen er store byer. ___ er hovedstaden.",
+   "sentenceTranslation": "Oslo und Bergen sind große Städte. Erstere ist die Hauptstadt.",
+   "options": [
+    "Førstnevnte",
+    "Sistnevnte",
+    "Henholdsvis"
+   ],
+   "answer": "Førstnevnte",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E05",
+   "type": "choose_word",
+   "sentence": "De er ___ 20 og 25 år.",
+   "sentenceTranslation": "Sie sind 20 bzw. 25 Jahre alt.",
+   "options": [
+    "henholdsvis",
+    "førstnevnte",
+    "ovennevnte"
+   ],
+   "answer": "henholdsvis",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E06",
+   "type": "choose_word",
+   "sentence": "På denne ___ sparer vi tid.",
+   "sentenceTranslation": "Auf diese Weise sparen wir Zeit.",
+   "options": [
+    "måten",
+    "måte",
+    "veien"
+   ],
+   "answer": "måten",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E07",
+   "type": "choose_word",
+   "sentence": "Prisene steg. ___ førte til protester.",
+   "sentenceTranslation": "Die Preise stiegen. Das führte zu Protesten.",
+   "options": [
+    "Dette",
+    "Denne",
+    "Disse"
+   ],
+   "answer": "Dette",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E08",
+   "type": "choose_word",
+   "prompt": "Verweis",
+   "question": "«Kaffe og te ble testet. Sistnevnte inneholdt mindre koffein.» Was enthielt weniger Koffein?",
+   "questionLang": "de",
+   "options": [
+    "Tee",
+    "Kaffee",
+    "Beide"
+   ],
+   "answer": "Tee",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E09",
+   "type": "choose_word",
+   "prompt": "Verweis",
+   "question": "«Anna og Ola tjener henholdsvis 500 000 og 600 000 kroner.» Wie viel verdient Ola?",
+   "questionLang": "de",
+   "options": [
+    "600 000 Kronen",
+    "500 000 Kronen",
+    "1,1 Millionen"
+   ],
+   "answer": "600 000 Kronen",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E10",
+   "type": "fix_error",
+   "question": "Vi kjøpte et hus. Denne huset er gammelt.",
+   "accepted": [
+    "Vi kjøpte et hus. Dette huset er gammelt."
+   ],
+   "errorKind": "gender",
+   "explanation": "hus ist Neutrum: dette.",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E11",
+   "type": "fix_error",
+   "question": "Lise og Per er 30 og 35 år gamle henholdsvis.",
+   "accepted": [
+    "Lise og Per er henholdsvis 30 og 35 år gamle."
+   ],
+   "errorKind": "order",
+   "explanation": "henholdsvis vor den Werten.",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E12",
+   "type": "fix_error",
+   "question": "Tog og buss: Sistnevnt er billigst.",
+   "accepted": [
+    "Tog og buss: Sistnevnte er billigst."
+   ],
+   "errorKind": "spelling",
+   "explanation": "sistnevnte.",
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E13",
+   "type": "translate_to_no",
+   "question": "Das schafft Probleme für die Dörfer.",
+   "accepted": [
+    "Dette skaper problemer for bygdene.",
+    "Det skaper problemer for bygdene."
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E14",
+   "type": "translate_to_no",
+   "question": "Auf diese Weise sparen wir Zeit.",
+   "accepted": [
+    "På denne måten sparer vi tid."
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E15",
+   "type": "translate_to_no",
+   "question": "Vermeide unnötige Wiederholungen.",
+   "accepted": [
+    "Unngå unødvendige gjentakelser."
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E16",
+   "type": "translate_to_de",
+   "question": "Tog og fly ble sammenlignet. Sistnevnte var raskest, førstnevnte mest miljøvennlig.",
+   "accepted": [
+    "Zug und Flugzeug wurden verglichen. Letzteres war am schnellsten, Ersterer am umweltfreundlichsten.",
+    "Zug und Flugzeug wurden verglichen. Das Flugzeug war am schnellsten, der Zug am umweltfreundlichsten."
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E17",
+   "type": "word_input",
+   "question": "beziehungsweise",
+   "accepted": [
+    "henholdsvis"
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E18",
+   "type": "word_input",
+   "question": "Hauptstadt",
+   "accepted": [
+    "hovedstad"
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E19",
+   "type": "word_input",
+   "question": "verweisen auf",
+   "accepted": [
+    "henvise til"
+   ],
+   "rule": "B2-tekstreferanse"
+  },
+  {
+   "id": "B2-M17-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was kostet die Straßenbahn?",
+   "audio": "Sistnevnte vil koste rundt to milliarder kroner.",
+   "options": [
+    "Rund zwei Milliarden Kronen",
+    "Zwei Millionen",
+    "Nichts"
+   ],
+   "answer": "Rund zwei Milliarden Kronen"
+  },
+  {
+   "id": "B2-M17-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was entschied der Stadtrat?",
+   "audio": "Bystyret valgte til slutt å gjøre begge deler.",
+   "options": [
+    "Beides zu tun",
+    "Nichts zu tun",
+    "Nur die Straßenbahn"
+   ],
+   "answer": "Beides zu tun"
+  },
+  {
+   "id": "B2-M17-L02-E22",
+   "type": "dictation",
+   "audio": "Mange unge flytter til byene. Dette skaper problemer for bygdene.",
+   "explanation": "Viele junge Leute ziehen in die Städte. Das schafft Probleme für die Dörfer."
+  },
+  {
+   "id": "B2-M17-L02-E23",
+   "type": "dictation",
+   "audio": "Kursene koster henholdsvis 2000 og 3500 kroner.",
+   "explanation": "Die Kurse kosten 2000 beziehungsweise 3500 Kronen."
+  },
+  {
+   "id": "B2-M17-L02-E24",
+   "type": "open_question",
+   "task": "Verbessere diesen Text, indem du Wiederholungen durch Verweise ersetzt (dette, denne, disse, førstnevnte, sistnevnte, henholdsvis): «Familien vurderte et hus i Lillehammer og en leilighet i Oslo. Huset i Lillehammer kostet 4 millioner, og leiligheten i Oslo kostet 6 millioner. Huset i Lillehammer hadde stor hage. Leiligheten i Oslo lå nær jobben. At leiligheten lå nær jobben, var viktig for foreldrene.»",
+   "useWords": [
+    "førstnevnte",
+    "sistnevnte",
+    "henholdsvis",
+    "dette"
+   ],
+   "sample": "Familien vurderte et hus i Lillehammer og en leilighet i Oslo. Disse kostet henholdsvis 4 og 6 millioner kroner. Førstnevnte hadde stor hage, mens sistnevnte lå nær jobben. Dette var viktig for foreldrene.",
+   "criteria": [
+    "Wiederholungen ersetzt.",
+    "Verweise eindeutig."
+   ]
+  },
+  {
+   "id": "B2-M17-L02-E25",
+   "type": "speak_record",
+   "text": "Førstnevnte er billigere, men sistnevnte er raskere.",
+   "translation": "Ersteres ist billiger, aber Letzteres ist schneller."
+  }
+ ]
+}

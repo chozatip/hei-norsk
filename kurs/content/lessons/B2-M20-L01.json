@@ -1,0 +1,561 @@
+{
+ "id": "B2-M20-L01",
+ "level": "B2",
+ "module": 20,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Renten og kronekursen: Wirtschaftsnachrichten",
+ "objectives": [
+  "Wirtschaftsnachrichten über Zinsen, Inflation und Wechselkurs verstehen",
+  "Ursache-Wirkungs-Ketten in der Wirtschaft beschreiben",
+  "Die Rolle von Norges Bank und dem Ölfonds erklären"
+ ],
+ "prerequisites": [
+  "B2-M19-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-okonomi-kjede",
+   "title": "Wirtschaftliche Zusammenhänge beschreiben",
+   "explanation": [
+    "Ursache → Wirkung: fører til (führt zu), medfører (bringt mit sich), gir (ergibt), resulterer i, slår ut i (schlägt sich nieder in).",
+    "Wirkung ← Ursache: som følge av (infolge), på grunn av, skyldes (ist zurückzuführen auf), henger sammen med.",
+    "Ketten bilden: Høy prisvekst fører til at Norges Bank setter opp renten. Det medfører høyere boliglånsrenter, som igjen gir lavere forbruk.",
+    "Zentrale Begriffe: renten / styringsrenten (Leitzins), prisvekst = inflasjon, kronekursen (Wechselkurs), statsbudsjettet, oljefondet (offiziell: Statens pensjonsfond utland), arbeidsledighet, konjunktur (Konjunktur), lavkonjunktur / høykonjunktur.",
+    "Norges Bank er sentralbanken. Målet er en prisvekst på rundt 2 prosent. Handlingsregelen bestemmer hvor mye av oljefondet staten kan bruke hvert år (rund 3 prosent).",
+    "Zinsen: sette opp / heve renten (erhöhen) – sette ned / senke renten – holde renten uendret."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "fører til at …",
+      "führt dazu, dass …"
+     ],
+     [
+      "medfører",
+      "bringt mit sich"
+     ],
+     [
+      "som følge av",
+      "infolge"
+     ],
+     [
+      "sette opp renten",
+      "den Zins erhöhen"
+     ],
+     [
+      "holde renten uendret",
+      "den Zins unverändert lassen"
+     ],
+     [
+      "svak krone",
+      "schwache Krone"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Norges Bank satte opp styringsrenten til 4,5 prosent.",
+     "de": "Norges Bank erhöhte den Leitzins auf 4,5 Prozent."
+    },
+    {
+     "no": "En svak krone fører til at importvarer blir dyrere.",
+     "de": "Eine schwache Krone führt dazu, dass Importwaren teurer werden."
+    },
+    {
+     "no": "Som følge av høyere renter falt boligprisene.",
+     "de": "Infolge höherer Zinsen fielen die Wohnungspreise."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det fører at prisene stiger.",
+     "right": "Det fører til at prisene stiger.",
+     "why": "føre til at."
+    },
+    {
+     "wrong": "Som følge for krigen …",
+     "right": "Som følge av krigen …",
+     "why": "som følge av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "rente",
+   "gender": "m",
+   "translation": "Zins(en)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Renten er høy for tiden.",
+   "exampleTranslation": "Der Zins ist derzeit hoch."
+  },
+  {
+   "word": "prisvekst",
+   "gender": "m",
+   "translation": "Preissteigerung, Inflation",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Prisveksten var 4 prosent i fjor.",
+   "exampleTranslation": "Die Preissteigerung lag letztes Jahr bei 4 Prozent."
+  },
+  {
+   "word": "arbeidsledighet",
+   "gender": "m",
+   "translation": "Arbeitslosigkeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Arbeidsledigheten er lav i Norge.",
+   "exampleTranslation": "Die Arbeitslosigkeit ist in Norwegen niedrig."
+  },
+  {
+   "word": "kronekurs",
+   "gender": "m",
+   "translation": "Kronenkurs, Wechselkurs",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kronekursen",
+    "indefPl": "kronekurser",
+    "defPl": "kronekursene"
+   },
+   "example": "Kronekursen har svekket seg.",
+   "exampleTranslation": "Der Kronenkurs hat sich abgeschwächt."
+  },
+  {
+   "word": "statsbudsjett",
+   "gender": "n",
+   "translation": "Staatshaushalt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "statsbudsjettet",
+    "indefPl": "statsbudsjetter",
+    "defPl": "statsbudsjettene"
+   },
+   "example": "Statsbudsjettet legges fram i oktober.",
+   "exampleTranslation": "Der Staatshaushalt wird im Oktober vorgelegt."
+  },
+  {
+   "word": "sentralbank",
+   "gender": "m",
+   "translation": "Zentralbank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sentralbanken",
+    "indefPl": "sentralbanker",
+    "defPl": "sentralbankene"
+   },
+   "example": "Sentralbanken styrer renten.",
+   "exampleTranslation": "Die Zentralbank steuert den Zins."
+  },
+  {
+   "word": "lavkonjunktur",
+   "gender": "m",
+   "translation": "Konjunkturabschwung, Rezession",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lavkonjunkturen",
+    "indefPl": "lavkonjunkturer",
+    "defPl": "lavkonjunkturene"
+   },
+   "example": "Landet er i en lavkonjunktur.",
+   "exampleTranslation": "Das Land befindet sich in einem Abschwung."
+  },
+  {
+   "word": "medføre",
+   "translation": "mit sich bringen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "medfører",
+    "preteritum": "medførte",
+    "perfektum": "har medført"
+   },
+   "example": "Endringen medfører høyere kostnader.",
+   "exampleTranslation": "Die Änderung bringt höhere Kosten mit sich."
+  },
+  {
+   "word": "svekke",
+   "translation": "schwächen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svekker",
+    "preteritum": "svekket",
+    "perfektum": "har svekket"
+   },
+   "example": "Krisen svekket økonomien.",
+   "exampleTranslation": "Die Krise schwächte die Wirtschaft."
+  },
+  {
+   "word": "styrke",
+   "translation": "stärken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "styrker",
+    "preteritum": "styrket",
+    "perfektum": "har styrket"
+   },
+   "example": "Kronen har styrket seg mot euro.",
+   "exampleTranslation": "Die Krone hat sich gegenüber dem Euro gestärkt."
+  },
+  {
+   "word": "som følge av",
+   "translation": "infolge",
+   "partOfSpeech": "phrase",
+   "example": "Som følge av stormen ble flyene innstilt.",
+   "exampleTranslation": "Infolge des Sturms wurden die Flüge gestrichen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Prisveksten har falt, og Norges Bank holder renten uendret.",
+   "de": "Die Inflation ist gesunken, und Norges Bank lässt den Zins unverändert."
+  },
+  {
+   "no": "Høyere renter medfører at mange får dårligere råd.",
+   "de": "Höhere Zinsen bringen mit sich, dass viele weniger Geld zur Verfügung haben."
+  },
+  {
+   "no": "Oljefondet er verdt over 20 000 milliarder kroner.",
+   "de": "Der Ölfonds ist über 20 000 Milliarden Kronen wert."
+  },
+  {
+   "no": "Krona svekket seg kraftig i fjor.",
+   "de": "Die Krone schwächte sich letztes Jahr stark ab."
+  },
+  {
+   "no": "Lavere oljepris kan føre til at arbeidsledigheten øker på Vestlandet.",
+   "de": "Ein niedrigerer Ölpreis kann dazu führen, dass die Arbeitslosigkeit an der Westküste steigt."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M20-L01-E01",
+   "type": "reading",
+   "title": "Rentemøtet",
+   "text": [
+    {
+     "no": "Norges Bank holder styringsrenten uendret på 4,5 prosent, opplyste sentralbanksjefen torsdag.",
+     "de": "Norges Bank lässt den Leitzins unverändert bei 4,5 Prozent, teilte der Zentralbankchef am Donnerstag mit."
+    },
+    {
+     "no": "Prisveksten er fortsatt over målet på 2 prosent, blant annet som følge av en svak krone.",
+     "de": "Die Inflation liegt weiterhin über dem Ziel von 2 Prozent, unter anderem infolge einer schwachen Krone."
+    },
+    {
+     "no": "En svak krone fører til at importerte varer, som klær og elektronikk, blir dyrere.",
+     "de": "Eine schwache Krone führt dazu, dass importierte Waren wie Kleidung und Elektronik teurer werden."
+    },
+    {
+     "no": "Samtidig merker mange husholdninger de høye rentene, og forbruket har falt.",
+     "de": "Gleichzeitig spüren viele Haushalte die hohen Zinsen, und der Konsum ist gesunken."
+    },
+    {
+     "no": "Sentralbanken venter at renten blir satt ned i løpet av neste år.",
+     "de": "Die Zentralbank erwartet, dass der Zins im Laufe des nächsten Jahres gesenkt wird."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was macht Norges Bank mit dem Zins?",
+     "options": [
+      "Sie lässt ihn unverändert.",
+      "Sie erhöht ihn.",
+      "Sie senkt ihn."
+     ],
+     "answer": "Sie lässt ihn unverändert."
+    },
+    {
+     "q": "Warum ist die Inflation noch hoch?",
+     "options": [
+      "Unter anderem wegen der schwachen Krone",
+      "Wegen zu niedriger Zinsen",
+      "Wegen des Ölfonds"
+     ],
+     "answer": "Unter anderem wegen der schwachen Krone"
+    },
+    {
+     "q": "Was wird für nächstes Jahr erwartet?",
+     "options": [
+      "Eine Zinssenkung",
+      "Eine Zinserhöhung",
+      "Eine neue Währung"
+     ],
+     "answer": "Eine Zinssenkung"
+    }
+   ]
+  },
+  {
+   "id": "B2-M20-L01-E02",
+   "type": "choose_word",
+   "sentence": "En svak krone fører ___ at importvarer blir dyrere.",
+   "sentenceTranslation": "Eine schwache Krone führt dazu, dass Importwaren teurer werden.",
+   "options": [
+    "til",
+    "på",
+    "av"
+   ],
+   "answer": "til",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E03",
+   "type": "choose_word",
+   "sentence": "Som følge ___ høyere renter falt boligprisene.",
+   "sentenceTranslation": "Infolge höherer Zinsen fielen die Wohnungspreise.",
+   "options": [
+    "av",
+    "for",
+    "til"
+   ],
+   "answer": "av",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E04",
+   "type": "choose_word",
+   "sentence": "Norges Bank satte ___ renten.",
+   "sentenceTranslation": "Norges Bank erhöhte den Zins.",
+   "options": [
+    "opp",
+    "ut",
+    "på"
+   ],
+   "answer": "opp",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E05",
+   "type": "choose_word",
+   "sentence": "Norges Bank holder renten ___.",
+   "sentenceTranslation": "Norges Bank lässt den Zins unverändert.",
+   "options": [
+    "uendret",
+    "uendra",
+    "endret"
+   ],
+   "answer": "uendret",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E06",
+   "type": "choose_word",
+   "sentence": "Endringen ___ høyere kostnader.",
+   "sentenceTranslation": "Die Änderung bringt höhere Kosten mit sich.",
+   "options": [
+    "medfører",
+    "medføre",
+    "fører med"
+   ],
+   "answer": "medfører",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E07",
+   "type": "choose_word",
+   "sentence": "Kronen har ___ seg mot euro.",
+   "sentenceTranslation": "Die Krone hat sich gegenüber dem Euro gestärkt.",
+   "options": [
+    "styrket",
+    "sterket",
+    "styrke"
+   ],
+   "answer": "styrket",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E08",
+   "type": "choose_word",
+   "prompt": "Zusammenhang",
+   "question": "Was passiert normalerweise, wenn die Zentralbank den Zins erhöht?",
+   "questionLang": "de",
+   "options": [
+    "Kredite werden teurer, der Konsum sinkt.",
+    "Kredite werden billiger.",
+    "Die Inflation steigt sofort."
+   ],
+   "answer": "Kredite werden teurer, der Konsum sinkt.",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E09",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was regelt die «handlingsregel»?",
+   "questionLang": "de",
+   "options": [
+    "Wie viel Geld aus dem Ölfonds der Staat jährlich nutzen darf",
+    "Wie hoch der Leitzins ist",
+    "Wie viel Steuern man zahlt"
+   ],
+   "answer": "Wie viel Geld aus dem Ölfonds der Staat jährlich nutzen darf",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E10",
+   "type": "fix_error",
+   "question": "Det fører at prisene stiger.",
+   "accepted": [
+    "Det fører til at prisene stiger."
+   ],
+   "errorKind": "missing",
+   "explanation": "føre til at.",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E11",
+   "type": "fix_error",
+   "question": "Som følge for krigen steg prisene.",
+   "accepted": [
+    "Som følge av krigen steg prisene."
+   ],
+   "errorKind": "preposition",
+   "explanation": "som følge av.",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E12",
+   "type": "fix_error",
+   "question": "Norges Bank satte renten opp med 4,5 prosent (auf 4,5 %).",
+   "accepted": [
+    "Norges Bank satte opp renten til 4,5 prosent."
+   ],
+   "errorKind": "preposition",
+   "explanation": "til = auf (Endwert); med = um (Differenz).",
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E13",
+   "type": "translate_to_no",
+   "question": "Die Arbeitslosigkeit ist in Norwegen niedrig.",
+   "accepted": [
+    "Arbeidsledigheten er lav i Norge.",
+    "I Norge er arbeidsledigheten lav."
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E14",
+   "type": "translate_to_no",
+   "question": "Der Staatshaushalt wird im Oktober vorgelegt.",
+   "accepted": [
+    "Statsbudsjettet legges fram i oktober.",
+    "Statsbudsjettet blir lagt fram i oktober."
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Krise schwächte die Wirtschaft.",
+   "accepted": [
+    "Krisen svekket økonomien."
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E16",
+   "type": "translate_to_de",
+   "question": "Høyere renter medfører at mange får dårligere råd.",
+   "accepted": [
+    "Höhere Zinsen bringen mit sich, dass viele weniger Geld zur Verfügung haben.",
+    "Höhere Zinsen führen dazu, dass viele weniger Geld haben."
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E17",
+   "type": "word_input",
+   "question": "Zins",
+   "accepted": [
+    "rente"
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E18",
+   "type": "word_input",
+   "question": "Zentralbank",
+   "accepted": [
+    "sentralbank"
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E19",
+   "type": "word_input",
+   "question": "Arbeitslosigkeit",
+   "accepted": [
+    "arbeidsledighet"
+   ],
+   "rule": "B2-okonomi-kjede"
+  },
+  {
+   "id": "B2-M20-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie hoch ist der Leitzins?",
+   "audio": "Norges Bank holder styringsrenten uendret på 4,5 prosent.",
+   "options": [
+    "4,5 Prozent",
+    "2 Prozent",
+    "5,4 Prozent"
+   ],
+   "answer": "4,5 Prozent"
+  },
+  {
+   "id": "B2-M20-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was ist mit dem Konsum passiert?",
+   "audio": "Mange husholdninger merker de høye rentene, og forbruket har falt.",
+   "options": [
+    "Er ist gesunken.",
+    "Er ist gestiegen.",
+    "Er ist gleich geblieben."
+   ],
+   "answer": "Er ist gesunken."
+  },
+  {
+   "id": "B2-M20-L01-E22",
+   "type": "dictation",
+   "audio": "En svak krone fører til at importerte varer blir dyrere.",
+   "explanation": "Eine schwache Krone führt dazu, dass importierte Waren teurer werden."
+  },
+  {
+   "id": "B2-M20-L01-E23",
+   "type": "dictation",
+   "audio": "Som følge av høyere renter falt boligprisene.",
+   "explanation": "Infolge höherer Zinsen fielen die Wohnungspreise."
+  },
+  {
+   "id": "B2-M20-L01-E24",
+   "type": "open_question",
+   "task": "Erkläre in 80–100 Wörtern eine wirtschaftliche Kette: Was passiert, wenn die Krone schwach ist und die Inflation steigt? Verwende mindestens vier Kausalausdrücke.",
+   "useWords": [
+    "fører til at",
+    "medfører",
+    "som følge av",
+    "skyldes",
+    "som igjen"
+   ],
+   "sample": "Når kronen er svak, blir varer fra utlandet dyrere. Det fører til at prisveksten øker, fordi Norge importerer mye mat, klær og elektronikk. Som følge av høy prisvekst setter Norges Bank opp renten. Høyere rente medfører at boliglån blir dyrere, som igjen gir husholdningene mindre penger å bruke. Når folk bruker mindre, faller prisveksten etter hvert. At kronen er svak, skyldes ofte lav rente eller lav oljepris. Det er altså mange faktorer som henger sammen.",
+   "criteria": [
+    "Logische Kette.",
+    "Kausalausdrücke korrekt."
+   ]
+  },
+  {
+   "id": "B2-M20-L01-E25",
+   "type": "speak_record",
+   "text": "Høy prisvekst fører til at Norges Bank setter opp renten.",
+   "translation": "Hohe Inflation führt dazu, dass Norges Bank den Zins erhöht."
+  }
+ ]
+}
