@@ -2022,25 +2022,83 @@
      "id": "B2-M31",
      "number": 31,
      "title": "Spontane gesprochene Sprache",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M31-L01",
+       "title": "Hva heter det igjen?: Umschreiben und sich korrigieren"
+      },
+      {
+       "id": "B2-M31-L02",
+       "title": "Å ja? Sier du det?: Aktiv zuhören"
+      },
+      {
+       "id": "B2-M31-L03",
+       "title": "Kaffe? – Gjerne.: Verkürzte Sätze im Gespräch"
+      }
+     ]
     },
     {
      "id": "B2-M32",
      "number": 32,
      "title": "Typische Fehler korrigieren",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M32-L01",
+       "title": "Falske venner: Falsche Freunde Deutsch–Norwegisch"
+      },
+      {
+       "id": "B2-M32-L02",
+       "title": "Ikke etter verbet?: Typische Grammatikfehler"
+      },
+      {
+       "id": "B2-M32-L03",
+       "title": "Lammelår eller lamme lår?: Rechtschreibung"
+      }
+     ]
     },
     {
      "id": "B2-M33",
      "number": 33,
      "title": "Umfassende Wiederholung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M33-L01",
+       "title": "Wiederholung: Grammatik auf B2-Niveau",
+       "kind": "review"
+      },
+      {
+       "id": "B2-M33-L02",
+       "title": "Wiederholung: Wortschatz, Register und Redewendungen",
+       "kind": "review"
+      },
+      {
+       "id": "B2-M33-L03",
+       "title": "Wiederholung: Argumentieren, Texte und Gespräche",
+       "kind": "review"
+      }
+     ]
     },
     {
      "id": "B2-M34",
      "number": 34,
      "title": "Abschlussprüfung B2",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M34-L01",
+       "title": "Abschlussprüfung B2: Lesing og lytting",
+       "kind": "review"
+      },
+      {
+       "id": "B2-M34-L02",
+       "title": "Abschlussprüfung B2: Grammatikk og ordforråd",
+       "kind": "review"
+      },
+      {
+       "id": "B2-M34-L03",
+       "title": "Abschlussprüfung B2: Skriving og muntlig",
+       "kind": "review"
+      }
+     ]
     }
    ]
   }

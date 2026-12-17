@@ -1,0 +1,129 @@
+{
+ "id": "B2-M34-L03",
+ "level": "B2",
+ "module": 34,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Abschlussprüfung B2: Skriving og muntlig",
+ "objectives": [
+  "Schreiben und Sprechen auf B2-Niveau üben und selbst bewerten",
+  "Den eigenen Stand nach dem Kurs einschätzen"
+ ],
+ "prerequisites": [
+  "B2-M34-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Teil 3: Schreiben und Sprechen",
+   "text": [
+    "Schreibe die Texte ohne Hilfsmittel. Vergleiche danach mit der Musterlösung und prüfe die Kriterien ehrlich.",
+    "Für das Sprechen: Nimm dich mit dem Handy auf (ca. 3 Minuten pro Aufgabe) und höre dir die Aufnahme an. Achte auf Argumentation, Konnektoren, Satzbau und Aussprache.",
+    "Wenn du in allen Teilen mindestens 80 % erreichst, hast du ein solides B2-Niveau erreicht. Das ist eine Selbsteinschätzung, kein offizielles Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M34-L03-E01",
+   "type": "write_letter",
+   "task": "Schreiben 1 (formell): Die Gemeinde hat deinen Antrag auf einen Kindergartenplatz in der Nähe deiner Wohnung abgelehnt und dir einen Platz 12 km entfernt angeboten. Schreibe einen Widerspruch (klage) an die Gemeinde (150–180 Wörter). Nenne den Bescheid, begründe sachlich und formuliere eine klare Forderung.",
+   "useWords": [
+    "jeg viser til vedtaket av",
+    "jeg ønsker å klage på",
+    "begrunnelsen for klagen er",
+    "jeg ber om at",
+    "vedlagt",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Klage på vedtak om barnehageplass, saksnr. 2024/1187\n\nJeg viser til vedtaket av 14. mars, der min sønn Leon (født 2022) ble tildelt plass i Furuly barnehage. Jeg ønsker å klage på dette vedtaket.\n\nBegrunnelsen for klagen er følgende: Furuly barnehage ligger tolv kilometer fra boligen vår, og vi har ikke bil. Med offentlig transport tar reisen over 50 minutter hver vei. Både jeg og min samboer jobber fulltid i sentrum, og det vil derfor i praksis være umulig å levere og hente i barnehagens åpningstid.\n\nI søknaden satte vi Solsiden barnehage som førsteønske. Den ligger 400 meter fra oss. Ifølge kommunens egne opptakskriterier skal det legges vekt på avstand til hjemmet.\n\nJeg ber om at vedtaket vurderes på nytt, og at Leon får plass i Solsiden barnehage eller en annen barnehage i nærområdet. Vedlagt følger kopi av vedtaket og bekreftelse fra arbeidsgiverne våre.\n\nMed vennlig hilsen\nSandra Weber",
+   "criteria": [
+    "Formeller Aufbau mit Betreff und Bezug.",
+    "Sachliche, nachvollziehbare Begründung.",
+    "Klare Forderung.",
+    "Grammatik, Wortstellung und Register korrekt."
+   ],
+   "minWords": 150
+  },
+  {
+   "id": "B2-M34-L03-E02",
+   "type": "write_essay",
+   "task": "Schreiben 2 (Erörterung): «Bør sosiale medier ha aldersgrense på 15 år?» Schreibe einen erörternden Text (250–300 Wörter) mit Einleitung, Argumenten für und gegen, einer Einräumung und einem begründeten Schluss.",
+   "useWords": [
+    "det er et omdiskutert spørsmål",
+    "på den ene siden",
+    "på den andre siden",
+    "riktignok … men",
+    "det kan innvendes at",
+    "alt tatt i betraktning"
+   ],
+   "sample": "Barn og unge bruker stadig mer tid på sosiale medier, og mange foreldre er bekymret. Regjeringen har derfor foreslått en aldersgrense på 15 år. Spørsmålet er om et slikt forbud er riktig vei å gå.\n\nPå den ene siden finnes det gode argumenter for en aldersgrense. Flere undersøkelser tyder på at mye skjermtid kan gå ut over søvn og konsentrasjon. Dessuten blir mange unge utsatt for press, mobbing og reklame som de ikke er modne nok til å håndtere. En felles grense kan også gjøre det lettere for foreldre å si nei, siden «alle andre» ikke lenger har en konto.\n\nPå den andre siden er sosiale medier en viktig del av hvordan unge holder kontakten med venner. Det kan innvendes at et forbud vil føre til at mange lyver om alderen, og da mister foreldrene oversikten. I tillegg er det uklart hvordan alderen skal kontrolleres uten at personvernet svekkes.\n\nRiktignok er det vanskelig å håndheve en aldersgrense fullt ut, men det betyr ikke at den er meningsløs. Også aldersgrensen for alkohol brytes av og til, og likevel er det få som vil fjerne den.\n\nAlt tatt i betraktning mener jeg at en aldersgrense på 15 år er et fornuftig tiltak, forutsatt at den kombineres med bedre digital opplæring i skolen. Et forbud alene løser ikke problemet, men det gir barn og foreldre et tydelig signal om hva som er greit.",
+   "criteria": [
+    "Klare Gliederung mit Einleitung, Hauptteil und Schluss.",
+    "Argumente und Gegenargumente mit Beispielen.",
+    "Einräumung und Bezug auf Gegenargumente.",
+    "Abwechslungsreiche Konnektoren und Satzbau."
+   ],
+   "minWords": 250
+  },
+  {
+   "id": "B2-M34-L03-E03",
+   "type": "describe_situation",
+   "task": "Sprechen 1: Präsentiere (3 Minuten) die Grafik: «Anteil der Elektroautos an verkauften Neuwagen in Norwegen: 2015 22 %, 2018 31 %, 2020 54 %, 2022 79 %, 2024 89 %.» Beschreibe die Entwicklung, nenne mögliche Ursachen und gib eine Einschätzung für die Zukunft.",
+   "useWords": [
+    "grafen viser",
+    "økte kraftig",
+    "fra … til …",
+    "en mulig forklaring er",
+    "det er sannsynlig at"
+   ],
+   "sample": [
+    "Grafen viser hvor stor andel av nye personbiler som var elbiler i Norge fra 2015 til 2024.",
+    "I 2015 var andelen 22 prosent, og den økte jevnt til 31 prosent i 2018.",
+    "Etter det økte den kraftig, til 54 prosent i 2020 og hele 89 prosent i 2024.",
+    "En mulig forklaring er at elbiler har hatt store skattefordeler, for eksempel fritak for merverdiavgift.",
+    "I tillegg har rekkevidden blitt bedre, og det er bygget mange flere ladestasjoner.",
+    "Det er sannsynlig at nesten alle nye biler blir elektriske de neste årene, men det gjenstår å se hva som skjer med brukte biler."
+   ],
+   "criteria": [
+    "Grafik korrekt beschrieben.",
+    "Ursachen begründet.",
+    "Vorsichtige Prognose mit Modalausdrücken."
+   ]
+  },
+  {
+   "id": "B2-M34-L03-E04",
+   "type": "describe_situation",
+   "task": "Sprechen 2: Diskutiere (3 Minuten): «Bør hjemmekontor være en rettighet for alle som kan jobbe hjemme?» Nimm Stellung, reagiere auf ein Gegenargument, räume etwas ein und schlage einen Kompromiss vor.",
+   "useWords": [
+    "jeg heller mot",
+    "jeg ser poenget, men",
+    "riktignok",
+    "et kompromiss kunne være",
+    "hvis jeg skal oppsummere"
+   ],
+   "sample": [
+    "Jeg heller mot at hjemmekontor bør være en mulighet, men ikke en ubetinget rettighet.",
+    "For mange gir det bedre konsentrasjon og mindre tid i kø, noe som også er bra for miljøet.",
+    "Noen vil si at arbeidsgiveren mister kontrollen. Jeg ser poenget, men resultater er viktigere enn tilstedeværelse.",
+    "Riktignok blir det vanskeligere å bygge et godt arbeidsmiljø når folk sjelden møtes.",
+    "Et kompromiss kunne være to faste kontordager i uka for hele teamet.",
+    "Hvis jeg skal oppsummere: fleksibilitet ja, men med noen felles rammer."
+   ],
+   "criteria": [
+    "Klare, nuancierte Position.",
+    "Gegenargument aufgegriffen und Einräumung.",
+    "Kompromissvorschlag und Zusammenfassung."
+   ]
+  },
+  {
+   "id": "B2-M34-L03-E05",
+   "type": "speak_record",
+   "text": "Alt tatt i betraktning mener jeg at fordelene veier tyngre enn ulempene.",
+   "translation": "Alles in allem bin ich der Meinung, dass die Vorteile schwerer wiegen als die Nachteile."
+  }
+ ]
+}

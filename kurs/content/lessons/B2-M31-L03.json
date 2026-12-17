@@ -1,0 +1,555 @@
+{
+ "id": "B2-M31-L03",
+ "level": "B2",
+ "module": 31,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Kaffe? – Gjerne.: Verkürzte Sätze im Gespräch",
+ "objectives": [
+  "Elliptische Sätze der gesprochenen Sprache verstehen",
+  "Selbst natürlich kurz antworten (Gjerne. – Ikke jeg heller. – Vet ikke.)",
+  "Unterscheiden, wann Verkürzungen passen und wann nicht"
+ ],
+ "prerequisites": [
+  "B2-M31-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-ellipse",
+   "title": "Ellipsen: was im Gespräch wegfällt",
+   "explanation": [
+    "In spontaner Rede lässt man oft weg, was aus dem Kontext klar ist: Kaffe? (= Vil du ha kaffe?) – Gjerne. (= Ja, gjerne.) – Kommer du? – Kanskje.",
+    "Subjekt «jeg» fällt oft weg: Vet ikke. – Skjønner. – Husker ikke. – Tror det. – Håper det.",
+    "Hilfsverb am Fragesatzanfang fällt weg: Sett den nye filmen? (= Har du sett …?) – Vært i Tromsø? – Spist?",
+    "Kurzantworten mit «det»: – Er du sulten? – Ja, det er jeg. – Kommer hun? – Nei, det gjør hun ikke. – Tror du det? – Ja, det tror jeg.",
+    "«auch/auch nicht»: – Jeg er trøtt. – Jeg også. / Det er jeg også. – Jeg liker ikke fisk. – Ikke jeg heller. (Ich auch nicht.)",
+    "In formellen Texten und E-Mails schreibt man vollständige Sätze!"
+   ],
+   "table": {
+    "head": [
+     "Vollständig",
+     "Elliptisch"
+    ],
+    "rows": [
+     [
+      "Vil du ha kaffe?",
+      "Kaffe?"
+     ],
+     [
+      "Jeg vet ikke.",
+      "Vet ikke."
+     ],
+     [
+      "Har du sett filmen?",
+      "Sett filmen?"
+     ],
+     [
+      "Jeg liker det ikke heller.",
+      "Ikke jeg heller."
+     ],
+     [
+      "Ja, jeg kommer.",
+      "Ja, det gjør jeg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Te eller kaffe? – Kaffe, takk.",
+     "de": "– Tee oder Kaffee? – Kaffee, bitte."
+    },
+    {
+     "no": "– Jeg orker ikke å jobbe i dag. – Ikke jeg heller.",
+     "de": "– Ich habe heute keine Lust zu arbeiten. – Ich auch nicht."
+    },
+    {
+     "no": "– Kommer du på festen? – Ja, det gjør jeg.",
+     "de": "– Kommst du zur Party? – Ja, mache ich."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "– Jeg liker ikke kaffe. – Jeg også.",
+     "right": "– Jeg liker ikke kaffe. – Ikke jeg heller.",
+     "why": "Verneinung: ikke … heller."
+    },
+    {
+     "wrong": "– Kommer du? – Ja, jeg gjør.",
+     "right": "– Kommer du? – Ja, det gjør jeg.",
+     "why": "det gjør jeg."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ikke jeg heller",
+   "translation": "ich auch nicht",
+   "partOfSpeech": "phrase",
+   "example": "– Jeg skjønner ingenting. – Ikke jeg heller.",
+   "exampleTranslation": "– Ich verstehe gar nichts. – Ich auch nicht."
+  },
+  {
+   "word": "det gjør jeg",
+   "translation": "das tue ich, ja",
+   "partOfSpeech": "phrase",
+   "example": "– Liker du jazz? – Ja, det gjør jeg.",
+   "exampleTranslation": "– Magst du Jazz? – Ja, tu ich."
+  },
+  {
+   "word": "tror det",
+   "translation": "glaube schon",
+   "partOfSpeech": "phrase",
+   "example": "– Kommer bussen snart? – Tror det.",
+   "exampleTranslation": "– Kommt der Bus bald? – Glaube schon."
+  },
+  {
+   "word": "håper det",
+   "translation": "hoffentlich",
+   "partOfSpeech": "phrase",
+   "example": "– Blir det fint vær? – Håper det.",
+   "exampleTranslation": "– Wird das Wetter schön? – Hoffentlich."
+  },
+  {
+   "word": "vet ikke",
+   "translation": "weiß nicht",
+   "partOfSpeech": "phrase",
+   "example": "– Hvor er nøklene? – Vet ikke.",
+   "exampleTranslation": "– Wo sind die Schlüssel? – Weiß nicht."
+  },
+  {
+   "word": "heller",
+   "translation": "auch (nicht); lieber",
+   "partOfSpeech": "adv",
+   "example": "Jeg har ikke tid heller.",
+   "exampleTranslation": "Ich habe auch keine Zeit."
+  },
+  {
+   "word": "gjerne",
+   "translation": "gern",
+   "partOfSpeech": "adv",
+   "example": "– Vil du ha mer? – Gjerne.",
+   "exampleTranslation": "– Möchtest du mehr? – Gern."
+  },
+  {
+   "word": "ellipse",
+   "gender": "m",
+   "translation": "Ellipse, Auslassung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ellipsen",
+    "indefPl": "ellipser",
+    "defPl": "ellipsene"
+   },
+   "example": "Ellipser er vanlige i muntlig språk.",
+   "exampleTranslation": "Ellipsen sind in der gesprochenen Sprache häufig."
+  },
+  {
+   "word": "spontan",
+   "translation": "spontan",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "spontant",
+    "plural": "spontane"
+   },
+   "example": "Spontan tale er ofte kort.",
+   "exampleTranslation": "Spontane Rede ist oft kurz."
+  },
+  {
+   "word": "fullstendig",
+   "translation": "vollständig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fullstendig",
+    "plural": "fullstendige"
+   },
+   "example": "Skriv fullstendige setninger i e-posten.",
+   "exampleTranslation": "Schreibe in der E-Mail vollständige Sätze."
+  },
+  {
+   "word": "sløyfe",
+   "translation": "weglassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sløyfer",
+    "preteritum": "sløyfet",
+    "perfektum": "har sløyfet"
+   },
+   "example": "I muntlig språk sløyfer vi ofte subjektet.",
+   "exampleTranslation": "In der gesprochenen Sprache lassen wir oft das Subjekt weg."
+  }
+ ],
+ "examples": [
+  {
+   "no": "– Sett den nye serien? – Ja, to episoder.",
+   "de": "– Die neue Serie gesehen? – Ja, zwei Folgen."
+  },
+  {
+   "no": "– Spist? – Nei, ikke ennå.",
+   "de": "– Schon gegessen? – Nein, noch nicht."
+  },
+  {
+   "no": "– Skal vi gå? – Klar.",
+   "de": "– Sollen wir gehen? – Fertig."
+  },
+  {
+   "no": "– Er du sulten? – Ja, det er jeg.",
+   "de": "– Hast du Hunger? – Ja, hab ich."
+  },
+  {
+   "no": "– Jeg har aldri vært i Tromsø. – Ikke jeg heller.",
+   "de": "– Ich war noch nie in Tromsø. – Ich auch nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I gangen",
+   "situation": "Zwei Mitbewohner unterhalten sich morgens kurz im Flur.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kim",
+    "B": "Sara"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Morn. Sovet godt?",
+     "translation": "Morgen. Gut geschlafen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, ikke egentlig. Naboen hadde fest.",
+     "translation": "Nein, nicht wirklich. Der Nachbar hatte eine Party."
+    },
+    {
+     "speaker": "A",
+     "text": "Hørte det. Kaffe?",
+     "translation": "Hab ich gehört. Kaffee?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne. Har du sett nøklene mine?",
+     "translation": "Gern. Hast du meine Schlüssel gesehen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Vet ikke. Sjekket jakka?",
+     "translation": "Weiß nicht. In der Jacke geschaut?"
+    },
+    {
+     "speaker": "B",
+     "text": "Å, der var de. Takk! Kommer du hjem til middag?",
+     "translation": "Oh, da sind sie. Danke! Kommst du zum Abendessen nach Hause?"
+    },
+    {
+     "speaker": "A",
+     "text": "Tror det. Ses!",
+     "translation": "Glaube schon. Bis dann!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M31-L03-E01",
+   "type": "choose_word",
+   "sentence": "– Jeg liker ikke fisk. – Ikke jeg ___.",
+   "sentenceTranslation": "– Ich mag keinen Fisch. – Ich auch nicht.",
+   "options": [
+    "heller",
+    "også",
+    "enten"
+   ],
+   "answer": "heller",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E02",
+   "type": "choose_word",
+   "sentence": "– Kommer du? – Ja, det ___ jeg.",
+   "sentenceTranslation": "– Kommst du? – Ja, mache ich.",
+   "options": [
+    "gjør",
+    "kommer",
+    "er"
+   ],
+   "answer": "gjør",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E03",
+   "type": "choose_word",
+   "sentence": "– Er du sulten? – Ja, det ___ jeg.",
+   "sentenceTranslation": "– Hast du Hunger? – Ja, hab ich.",
+   "options": [
+    "er",
+    "gjør",
+    "har"
+   ],
+   "answer": "er",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E04",
+   "type": "choose_word",
+   "sentence": "– Hvor er nøklene? – Vet ___.",
+   "sentenceTranslation": "– Wo sind die Schlüssel? – Weiß nicht.",
+   "options": [
+    "ikke",
+    "ingen",
+    "ikkje"
+   ],
+   "answer": "ikke",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E05",
+   "type": "choose_word",
+   "sentence": "– Vil du ha mer? – ___.",
+   "sentenceTranslation": "– Möchtest du mehr? – Gern.",
+   "options": [
+    "Gjerne",
+    "Gjern",
+    "Gjerna"
+   ],
+   "answer": "Gjerne",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E06",
+   "type": "choose_word",
+   "sentence": "– Har du vært i Paris? – Ja, det ___ jeg.",
+   "sentenceTranslation": "– Warst du in Paris? – Ja, war ich.",
+   "options": [
+    "har",
+    "er",
+    "gjør"
+   ],
+   "answer": "har",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E07",
+   "type": "choose_word",
+   "prompt": "Ellipse",
+   "question": "Was bedeutet «Sett filmen?»",
+   "questionLang": "de",
+   "options": [
+    "Har du sett filmen?",
+    "Sett deg ned!",
+    "Filmen er satt."
+   ],
+   "answer": "Har du sett filmen?",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E08",
+   "type": "choose_word",
+   "prompt": "Kurzantwort",
+   "question": "– Jeg er trøtt. Was antwortest du, wenn du auch müde bist?",
+   "questionLang": "de",
+   "options": [
+    "Jeg også.",
+    "Ikke jeg heller.",
+    "Jeg heller."
+   ],
+   "answer": "Jeg også.",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E09",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Wo sind Ellipsen wie «Vet ikke.» NICHT angebracht?",
+   "questionLang": "de",
+   "options": [
+    "In einer formellen E-Mail an eine Behörde",
+    "Im Gespräch mit Freunden",
+    "In einer SMS an die Schwester"
+   ],
+   "answer": "In einer formellen E-Mail an eine Behörde",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E10",
+   "type": "fix_error",
+   "question": "– Jeg har ikke tid. – Jeg også.",
+   "accepted": [
+    "– Jeg har ikke tid. – Ikke jeg heller."
+   ],
+   "errorKind": "word",
+   "explanation": "Verneinung: ikke … heller.",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E11",
+   "type": "fix_error",
+   "question": "– Kommer du? – Ja, jeg gjør.",
+   "accepted": [
+    "– Kommer du? – Ja, det gjør jeg."
+   ],
+   "errorKind": "missing",
+   "explanation": "det gjør jeg.",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E12",
+   "type": "fix_error",
+   "question": "Hei Kari, vet ikke om jeg kan komme på møtet. (an die Chefin)",
+   "accepted": [
+    "Hei Kari, jeg vet ikke om jeg kan komme på møtet."
+   ],
+   "errorKind": "style",
+   "explanation": "Formell: vollständiger Satz.",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ich auch nicht.",
+   "accepted": [
+    "Ikke jeg heller.",
+    "Jeg heller ikke."
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E14",
+   "type": "translate_to_no",
+   "question": "Glaube schon.",
+   "accepted": [
+    "Tror det.",
+    "Jeg tror det.",
+    "Jeg tror det, ja."
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E15",
+   "type": "translate_to_no",
+   "question": "– Magst du Jazz? – Ja, tu ich.",
+   "accepted": [
+    "– Liker du jazz? – Ja, det gjør jeg.",
+    "Liker du jazz? Ja, det gjør jeg."
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E16",
+   "type": "translate_to_de",
+   "question": "I muntlig språk sløyfer vi ofte subjektet.",
+   "accepted": [
+    "In der gesprochenen Sprache lassen wir oft das Subjekt weg."
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E17",
+   "type": "word_input",
+   "question": "weglassen",
+   "accepted": [
+    "sløyfe"
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E18",
+   "type": "word_input",
+   "question": "vollständig",
+   "accepted": [
+    "fullstendig"
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E19",
+   "type": "word_input",
+   "question": "spontan",
+   "accepted": [
+    "spontan"
+   ],
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E20",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kaffe?",
+     "translation": "Kaffee?"
+    }
+   ],
+   "options": [
+    "Gjerne, takk.",
+    "Jeg er en kaffe.",
+    "Kaffe er."
+   ],
+   "answer": "Gjerne, takk.",
+   "rule": "B2-ellipse"
+  },
+  {
+   "id": "B2-M31-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Warum hat Sara schlecht geschlafen?",
+   "audio": "Naboen hadde fest.",
+   "options": [
+    "Der Nachbar hatte eine Party.",
+    "Sie war krank.",
+    "Es war zu warm."
+   ],
+   "answer": "Der Nachbar hatte eine Party."
+  },
+  {
+   "id": "B2-M31-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wo waren die Schlüssel?",
+   "audio": "Å, der var de, i jakka.",
+   "options": [
+    "In der Jacke",
+    "In der Küche",
+    "Im Auto"
+   ],
+   "answer": "In der Jacke"
+  },
+  {
+   "id": "B2-M31-L03-E23",
+   "type": "dictation",
+   "audio": "Jeg har aldri vært i Tromsø. Ikke jeg heller.",
+   "explanation": "Ich war noch nie in Tromsø. Ich auch nicht."
+  },
+  {
+   "id": "B2-M31-L03-E24",
+   "type": "dictation",
+   "audio": "Kommer du på festen? Ja, det gjør jeg.",
+   "explanation": "Kommst du zur Party? Ja, mache ich."
+  },
+  {
+   "id": "B2-M31-L03-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe ein kurzes, natürliches Gespräch (8–10 Repliken) zwischen zwei Freunden, die sich nach der Arbeit treffen. Verwende mindestens fünf Ellipsen oder Kurzantworten.",
+   "useWords": [
+    "Vet ikke.",
+    "Tror det.",
+    "Ikke jeg heller.",
+    "Ja, det gjør jeg.",
+    "Gjerne."
+   ],
+   "sample": "A: Hei! Lang dag? – B: Ja, altfor lang. Du? – A: Samme her. Øl? – B: Gjerne. Har du hørt fra Lars? – A: Nei. Kommer han i kveld? – B: Vet ikke. Tror det. – A: Jeg orker ikke å lage middag i dag. – B: Ikke jeg heller. Pizza? – A: Ja! Liker du fortsatt ananas på pizza? – B: Ja, det gjør jeg, dessverre for deg.",
+   "criteria": [
+    "Mindestens fünf Ellipsen.",
+    "Natürlich."
+   ]
+  },
+  {
+   "id": "B2-M31-L03-E26",
+   "type": "speak_record",
+   "text": "Ikke jeg heller. Kaffe? Gjerne.",
+   "translation": "Ich auch nicht. Kaffee? Gern."
+  }
+ ]
+}

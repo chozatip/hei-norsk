@@ -1,0 +1,277 @@
+{
+ "id": "B2-M34-L01",
+ "level": "B2",
+ "module": 34,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Abschlussprüfung B2: Lesing og lytting",
+ "objectives": [
+  "Lese- und Hörverstehen auf B2-Niveau prüfen",
+  "Argumentierende Texte, Berichte und Interviews im Detail verstehen"
+ ],
+ "prerequisites": [
+  "B2-M33-L03"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "So funktioniert die Abschlussprüfung B2",
+   "text": [
+    "Dieses Modul ist wie eine Abschlussprüfung B2 aufgebaut – ähnlich wie «Norskprøven» auf B2-Niveau: Lesen, Hören, Grammatik und Wortschatz, Schreiben und Sprechen.",
+    "Ziel: mindestens 80 % in der Lernkontrolle. Schreiben und Sprechen bewertest du selbst mit Musterantwort und Kriterien.",
+    "Nichts ist gesperrt – du kannst jeden Teil wiederholen. Danach findest du im Bereich «Kurs» die große Niveauprüfung B2.",
+    "Wichtig: Das ist eine Übung und kein offizielles GER-Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M34-L01-E01",
+   "type": "reading",
+   "title": "Lesen 1: Kronikk – Fire dagers arbeidsuke?",
+   "text": [
+    {
+     "no": "Flere norske bedrifter har de siste årene testet en arbeidsuke på fire dager uten lønnskutt.",
+     "de": "Mehrere norwegische Unternehmen haben in den letzten Jahren eine Vier-Tage-Woche ohne Lohnkürzung getestet."
+    },
+    {
+     "no": "Tilhengerne viser til at de ansatte blir mindre slitne, og at produktiviteten i mange tilfeller holder seg stabil.",
+     "de": "Die Befürworter verweisen darauf, dass die Beschäftigten weniger erschöpft sind und die Produktivität in vielen Fällen stabil bleibt."
+    },
+    {
+     "no": "Riktignok er resultatene lovende, men forsøkene er gjort i små bedrifter, ofte innen IT og rådgivning.",
+     "de": "Die Ergebnisse sind zwar vielversprechend, aber die Versuche wurden in kleinen Firmen gemacht, oft in IT und Beratung."
+    },
+    {
+     "no": "I helsevesenet, der noen alltid må være på jobb, ville en kortere uke kreve flere ansatte, og det har vi verken penger eller folk til.",
+     "de": "Im Gesundheitswesen, wo immer jemand bei der Arbeit sein muss, würde eine kürzere Woche mehr Personal erfordern, und dafür haben wir weder Geld noch Leute."
+    },
+    {
+     "no": "Jeg mener derfor at vi bør eksperimentere videre, men det er for tidig å innføre fire dagers uke som en ordning for alle.",
+     "de": "Ich meine daher, dass wir weiter experimentieren sollten, aber es ist zu früh, die Vier-Tage-Woche als Regelung für alle einzuführen."
+    },
+    {
+     "no": "Skulle forsøkene vise gode resultater også i større virksomheter, er jeg villig til å endre mening.",
+     "de": "Sollten die Versuche auch in größeren Betrieben gute Ergebnisse zeigen, bin ich bereit, meine Meinung zu ändern."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist die Haltung des Autors?",
+     "options": [
+      "Weiter testen, aber noch nicht für alle einführen",
+      "Sofort für alle einführen",
+      "Die Versuche sofort stoppen"
+     ],
+     "answer": "Weiter testen, aber noch nicht für alle einführen"
+    },
+    {
+     "q": "Welche Schwäche der Versuche nennt der Autor?",
+     "options": [
+      "Sie fanden vor allem in kleinen Firmen statt.",
+      "Die Löhne wurden gekürzt.",
+      "Die Mitarbeiter waren unzufrieden."
+     ],
+     "answer": "Sie fanden vor allem in kleinen Firmen statt."
+    },
+    {
+     "q": "Warum ist das Gesundheitswesen ein Problem?",
+     "options": [
+      "Es bräuchte mehr Personal, das fehlt.",
+      "Dort will niemand weniger arbeiten.",
+      "Dort gibt es schon eine Vier-Tage-Woche."
+     ],
+     "answer": "Es bräuchte mehr Personal, das fehlt."
+    },
+    {
+     "q": "Wann würde der Autor seine Meinung ändern?",
+     "options": [
+      "Wenn auch größere Betriebe gute Ergebnisse zeigen",
+      "Wenn die Regierung es verlangt",
+      "Nie"
+     ],
+     "answer": "Wenn auch größere Betriebe gute Ergebnisse zeigen"
+    }
+   ]
+  },
+  {
+   "id": "B2-M34-L01-E02",
+   "type": "reading",
+   "title": "Lesen 2: Rapport om lesevaner",
+   "text": [
+    {
+     "no": "En ny undersøkelse viser at andelen unge som leser bøker på fritiden, har sunket fra 45 prosent i 2010 til 29 prosent i fjor.",
+     "de": "Eine neue Studie zeigt, dass der Anteil junger Menschen, die in der Freizeit Bücher lesen, von 45 Prozent im Jahr 2010 auf 29 Prozent im letzten Jahr gesunken ist."
+    },
+    {
+     "no": "Samtidig har tiden de bruker på korte videoer, økt kraftig.",
+     "de": "Gleichzeitig ist die Zeit, die sie mit kurzen Videos verbringen, stark gestiegen."
+    },
+    {
+     "no": "Forskerne understreker at undersøkelsen ikke viser at videoene er årsaken til nedgangen.",
+     "de": "Die Forschenden betonen, dass die Studie nicht zeigt, dass die Videos die Ursache für den Rückgang sind."
+    },
+    {
+     "no": "Lydbøker er imidlertid blitt mer populære, og tar man dem med, er nedgangen mindre dramatisk.",
+     "de": "Hörbücher sind allerdings beliebter geworden, und rechnet man sie mit, ist der Rückgang weniger dramatisch."
+    },
+    {
+     "no": "Rapporten anbefaler at skolene gir elevene mer tid til fri lesing i skoletiden.",
+     "de": "Der Bericht empfiehlt, dass die Schulen den Schülern mehr Zeit für freies Lesen während der Schulzeit geben."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie hat sich das Bücherlesen entwickelt?",
+     "options": [
+      "Von 45 % auf 29 % gesunken",
+      "Von 29 % auf 45 % gestiegen",
+      "Stabil geblieben"
+     ],
+     "answer": "Von 45 % auf 29 % gesunken"
+    },
+    {
+     "q": "Was sagen die Forschenden über die Videos?",
+     "options": [
+      "Man kann nicht sagen, dass sie die Ursache sind.",
+      "Sie sind eindeutig die Ursache.",
+      "Sie fördern das Lesen."
+     ],
+     "answer": "Man kann nicht sagen, dass sie die Ursache sind."
+    },
+    {
+     "q": "Welche Rolle spielen Hörbücher?",
+     "options": [
+      "Mit ihnen ist der Rückgang kleiner.",
+      "Sie werden weniger genutzt.",
+      "Sie wurden nicht untersucht."
+     ],
+     "answer": "Mit ihnen ist der Rückgang kleiner."
+    },
+    {
+     "q": "Was empfiehlt der Bericht?",
+     "options": [
+      "Mehr Zeit für freies Lesen in der Schule",
+      "Videos in der Schule verbieten",
+      "Mehr Hausaufgaben"
+     ],
+     "answer": "Mehr Zeit für freies Lesen in der Schule"
+    }
+   ]
+  },
+  {
+   "id": "B2-M34-L01-E03",
+   "type": "listen_choice",
+   "prompt": "Hören 1: Was ist die Hauptaussage?",
+   "audio": "Ifølge en fersk rapport vil boligprisene trolig flate ut i år, men det er store forskjeller mellom byene.",
+   "options": [
+    "Die Preise steigen wohl kaum noch, mit regionalen Unterschieden.",
+    "Die Preise fallen überall stark.",
+    "Die Preise verdoppeln sich."
+   ],
+   "answer": "Die Preise steigen wohl kaum noch, mit regionalen Unterschieden."
+  },
+  {
+   "id": "B2-M34-L01-E04",
+   "type": "listen_choice",
+   "prompt": "Hören 2: Wie reagiert die Sprecherin?",
+   "audio": "Jeg skjønner poenget ditt, men jeg er bare delvis enig. Prisen er ikke det eneste som teller.",
+   "options": [
+    "Sie stimmt nur teilweise zu.",
+    "Sie stimmt völlig zu.",
+    "Sie lehnt alles ab."
+   ],
+   "answer": "Sie stimmt nur teilweise zu."
+  },
+  {
+   "id": "B2-M34-L01-E05",
+   "type": "listen_choice",
+   "prompt": "Hören 3: Was wurde beschlossen?",
+   "audio": "Etter en lang debatt vedtok kommunestyret å bygge den nye skolen, med mindre fylket trekker tilbake tilskuddet.",
+   "options": [
+    "Die Schule wird gebaut, außer der Zuschuss fällt weg.",
+    "Die Schule wird nicht gebaut.",
+    "Die Entscheidung wurde verschoben."
+   ],
+   "answer": "Die Schule wird gebaut, außer der Zuschuss fällt weg."
+  },
+  {
+   "id": "B2-M34-L01-E06",
+   "type": "listen_choice",
+   "prompt": "Hören 4: Was meint der Sprecher?",
+   "audio": "Hvis jeg hadde visst hvor mye arbeid det var, ville jeg nok ikke ha sagt ja.",
+   "options": [
+    "Er hätte nicht zugesagt, wenn er es gewusst hätte.",
+    "Er freut sich über die Arbeit.",
+    "Er hat abgesagt."
+   ],
+   "answer": "Er hätte nicht zugesagt, wenn er es gewusst hätte."
+  },
+  {
+   "id": "B2-M34-L01-E07",
+   "type": "listen_choice",
+   "prompt": "Hören 5: Was bittet der Kunde?",
+   "audio": "Jeg viser til reklamasjonen min fra forrige uke. Vaskemaskinen lekker fortsatt, og jeg ber om at dere bytter den.",
+   "options": [
+    "Um einen Austausch der Waschmaschine",
+    "Um eine Rechnung",
+    "Um einen neuen Termin für den Kauf"
+   ],
+   "answer": "Um einen Austausch der Waschmaschine"
+  },
+  {
+   "id": "B2-M34-L01-E08",
+   "type": "listen_choice",
+   "prompt": "Hören 6: Woher kommt die Sprecherin vermutlich?",
+   "audio": "Eg trur ikkje at det blir regn i dag, men eg tek med meg paraplyen likevel.",
+   "options": [
+    "Aus Westnorwegen",
+    "Aus Oslo",
+    "Aus Schweden"
+   ],
+   "answer": "Aus Westnorwegen"
+  },
+  {
+   "id": "B2-M34-L01-E09",
+   "type": "listen_input",
+   "prompt": "Hören 7: Um wie viel Prozent ist der Umsatz gestiegen? (nur Zahl)",
+   "audio": "Omsetningen økte med tolv prosent sammenlignet med fjoråret.",
+   "accepted": [
+    "12",
+    "12 %",
+    "12 prosent"
+   ]
+  },
+  {
+   "id": "B2-M34-L01-E10",
+   "type": "listen_input",
+   "prompt": "Hören 8: Bis zu welchem Tag muss der Widerspruch eingehen? (norwegischer Wochentag)",
+   "audio": "Klagen må være kommet fram innen fredag om tre uker.",
+   "accepted": [
+    "fredag",
+    "Fredag"
+   ]
+  },
+  {
+   "id": "B2-M34-L01-E11",
+   "type": "dictation",
+   "audio": "Forskerne understreker at undersøkelsen ikke viser noen årsak.",
+   "explanation": "Die Forschenden betonen, dass die Studie keine Ursache zeigt."
+  },
+  {
+   "id": "B2-M34-L01-E12",
+   "type": "dictation",
+   "audio": "Riktignok er resultatene lovende, men forsøkene er små.",
+   "explanation": "Die Ergebnisse sind zwar vielversprechend, aber die Versuche sind klein."
+  },
+  {
+   "id": "B2-M34-L01-E13",
+   "type": "speak_record",
+   "text": "Hvis jeg forstår rapporten riktig, er nedgangen mindre dramatisk enn den ser ut.",
+   "translation": "Wenn ich den Bericht richtig verstehe, ist der Rückgang weniger dramatisch, als er aussieht."
+  }
+ ]
+}

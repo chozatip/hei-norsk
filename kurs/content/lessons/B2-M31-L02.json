@@ -1,0 +1,547 @@
+{
+ "id": "B2-M31-L02",
+ "level": "B2",
+ "module": 31,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Å ja? Sier du det?: Aktiv zuhören",
+ "objectives": [
+  "Im Gespräch mit kurzen Signalen Interesse zeigen",
+  "Überraschung, Mitgefühl und Zustimmung spontan ausdrücken",
+  "Den Gesprächspartner zum Weitererzählen bringen"
+ ],
+ "prerequisites": [
+  "B2-M31-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-responssignaler",
+   "title": "Rückmeldesignale im Gespräch",
+   "explanation": [
+    "Norweger zeigen Zuhören oft mit kurzen Signalen. Wer schweigt, wirkt desinteressiert.",
+    "Ich höre zu: Mm. – Ja. – Ja vel. – Akkurat. – Nettopp.",
+    "Überraschung: Å ja? – Sier du det? (Ach was?) – Seriøst? – Nei, er det sant? – Det hadde jeg ikke trodd.",
+    "Mitgefühl: Å nei! – Så kjipt! (Wie blöd!) – Uff da. – Det var leit å høre. (Das tut mir leid zu hören.)",
+    "Freude: Så bra! – Så gøy! – Gratulerer! – Det var på tide! (Wurde auch Zeit!)",
+    "Zum Weitererzählen: Og hva skjedde så? – Hva sa hun da? – Fortell! – Og?",
+    "Typisch norwegisch: das eingeatmete «ja» (ein kurzes Einatmen mit «ja») bedeutet einfach Zustimmung."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Signal"
+    ],
+    "rows": [
+     [
+      "zuhören",
+      "Mm. / Ja vel. / Akkurat."
+     ],
+     [
+      "Überraschung",
+      "Sier du det? / Seriøst?"
+     ],
+     [
+      "Mitgefühl",
+      "Så kjipt! / Det var leit å høre."
+     ],
+     [
+      "Freude",
+      "Så bra! / Så gøy!"
+     ],
+     [
+      "weiter",
+      "Og hva skjedde så?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Jeg har fått ny jobb! – Nei, sier du det? Gratulerer!",
+     "de": "– Ich habe einen neuen Job! – Ach was? Glückwunsch!"
+    },
+    {
+     "no": "– Bilen min ble stjålet. – Å nei, så kjipt!",
+     "de": "– Mein Auto wurde gestohlen. – Oh nein, wie blöd!"
+    },
+    {
+     "no": "– Og da sa sjefen at … – Ja? Og hva skjedde så?",
+     "de": "– Und dann sagte der Chef, dass … – Ja? Und was passierte dann?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "– Moren min er syk. – Så gøy!",
+     "right": "– Moren min er syk. – Det var leit å høre.",
+     "why": "Passendes Signal wählen."
+    },
+    {
+     "wrong": "Sier du dette?",
+     "right": "Sier du det?",
+     "why": "Feste Wendung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sier du det",
+   "translation": "ach was, wirklich?",
+   "partOfSpeech": "phrase",
+   "example": "Sier du det? Det visste jeg ikke.",
+   "exampleTranslation": "Ach was? Das wusste ich nicht."
+  },
+  {
+   "word": "ja vel",
+   "translation": "aha, ach so",
+   "partOfSpeech": "phrase",
+   "example": "Ja vel, da forstår jeg.",
+   "exampleTranslation": "Aha, dann verstehe ich."
+  },
+  {
+   "word": "så kjipt",
+   "translation": "wie blöd, wie schade",
+   "partOfSpeech": "phrase",
+   "example": "Så kjipt at du ikke kan komme!",
+   "exampleTranslation": "Wie schade, dass du nicht kommen kannst!"
+  },
+  {
+   "word": "det var leit å høre",
+   "translation": "das tut mir leid zu hören",
+   "partOfSpeech": "phrase",
+   "example": "Det var leit å høre at du har vært syk.",
+   "exampleTranslation": "Es tut mir leid zu hören, dass du krank warst."
+  },
+  {
+   "word": "det var på tide",
+   "translation": "wurde auch Zeit",
+   "partOfSpeech": "phrase",
+   "example": "Endelig ferie! Det var på tide.",
+   "exampleTranslation": "Endlich Urlaub! Wurde auch Zeit."
+  },
+  {
+   "word": "akkurat",
+   "translation": "genau",
+   "partOfSpeech": "adv",
+   "example": "Akkurat, det var det jeg mente.",
+   "exampleTranslation": "Genau, das meinte ich."
+  },
+  {
+   "word": "nettopp",
+   "translation": "eben, genau",
+   "partOfSpeech": "adv",
+   "example": "Nettopp! Du har helt rett.",
+   "exampleTranslation": "Genau! Du hast völlig recht."
+  },
+  {
+   "word": "uff",
+   "translation": "ach, oje",
+   "partOfSpeech": "interj",
+   "example": "Uff, for en dag!",
+   "exampleTranslation": "Ach, was für ein Tag!"
+  },
+  {
+   "word": "kjip",
+   "translation": "blöd, mies (umgangssprachlich)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjipt",
+    "plural": "kjipe"
+   },
+   "example": "Det var en kjip dag.",
+   "exampleTranslation": "Das war ein mieser Tag."
+  },
+  {
+   "word": "leit",
+   "translation": "schade, traurig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "leit",
+    "plural": "leie"
+   },
+   "example": "Det er leit at du må dra.",
+   "exampleTranslation": "Es ist schade, dass du gehen musst."
+  },
+  {
+   "word": "fortsette",
+   "translation": "fortsetzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fortsetter",
+    "preteritum": "fortsatte",
+    "perfektum": "har fortsatt"
+   },
+   "example": "Fortsett, jeg hører på!",
+   "exampleTranslation": "Mach weiter, ich höre zu!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Mm, akkurat. Og hva gjorde du da?",
+   "de": "Mhm, genau. Und was hast du dann gemacht?"
+  },
+  {
+   "no": "Seriøst? Det hadde jeg ikke trodd om ham.",
+   "de": "Echt? Das hätte ich nicht von ihm gedacht."
+  },
+  {
+   "no": "Uff da, det høres slitsomt ut.",
+   "de": "Oje, das klingt anstrengend."
+  },
+  {
+   "no": "Så gøy at dere kommer!",
+   "de": "Wie schön, dass ihr kommt!"
+  },
+  {
+   "no": "Fortell! Hva sa hun da?",
+   "de": "Erzähl! Was hat sie dann gesagt?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Kaffepraten",
+   "situation": "Zwei Kolleginnen unterhalten sich in der Kaffeeküche.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Mette"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du, vet du hva? Jeg har fått leilighet i Bergen!",
+     "translation": "Du, weißt du was? Ich habe eine Wohnung in Bergen bekommen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, sier du det? Så bra! Det var på tide, du har lett lenge.",
+     "translation": "Ach was? Wie toll! Wurde auch Zeit, du hast lange gesucht."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, men det er en hake. Den er i femte etasje uten heis.",
+     "translation": "Ja, aber es gibt einen Haken. Sie ist im fünften Stock ohne Aufzug."
+    },
+    {
+     "speaker": "B",
+     "text": "Uff da. Og hva sa samboeren din til det?",
+     "translation": "Oje. Und was hat dein Partner dazu gesagt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Han sa at det er gratis trening.",
+     "translation": "Er sagte, das sei kostenloses Training."
+    },
+    {
+     "speaker": "B",
+     "text": "Ha ha, akkurat! Det er jo en måte å se det på.",
+     "translation": "Haha, genau! So kann man es auch sehen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M31-L02-E01",
+   "type": "choose_word",
+   "sentence": "– Jeg har fått ny jobb! – Nei, ___ du det?",
+   "sentenceTranslation": "– Ich habe einen neuen Job! – Ach was?",
+   "options": [
+    "sier",
+    "si",
+    "sa"
+   ],
+   "answer": "sier",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E02",
+   "type": "choose_word",
+   "sentence": "– Bilen ble stjålet. – Å nei, så ___!",
+   "sentenceTranslation": "– Das Auto wurde gestohlen. – Oh nein, wie blöd!",
+   "options": [
+    "kjipt",
+    "kjip",
+    "gøy"
+   ],
+   "answer": "kjipt",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det var ___ å høre at du har vært syk.",
+   "sentenceTranslation": "Es tut mir leid zu hören, dass du krank warst.",
+   "options": [
+    "leit",
+    "lei",
+    "leie"
+   ],
+   "answer": "leit",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E04",
+   "type": "choose_word",
+   "sentence": "Endelig ferie! Det var på ___.",
+   "sentenceTranslation": "Endlich Urlaub! Wurde auch Zeit.",
+   "options": [
+    "tide",
+    "tid",
+    "tiden"
+   ],
+   "answer": "tide",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E05",
+   "type": "choose_word",
+   "sentence": "Og hva skjedde ___?",
+   "sentenceTranslation": "Und was passierte dann?",
+   "options": [
+    "så",
+    "da så",
+    "etter"
+   ],
+   "answer": "så",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E06",
+   "type": "choose_word",
+   "sentence": "___, du har helt rett.",
+   "sentenceTranslation": "Genau, du hast völlig recht.",
+   "options": [
+    "Nettopp",
+    "Nett",
+    "Nettop"
+   ],
+   "answer": "Nettopp",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E07",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "– Hunden min døde i går. Was antwortest du?",
+   "questionLang": "de",
+   "options": [
+    "Å nei, det var leit å høre.",
+    "Så gøy!",
+    "Det var på tide."
+   ],
+   "answer": "Å nei, det var leit å høre.",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E08",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "– Vi skal gifte oss! Was antwortest du?",
+   "questionLang": "de",
+   "options": [
+    "Nei, sier du det? Gratulerer!",
+    "Uff da.",
+    "Så kjipt."
+   ],
+   "answer": "Nei, sier du det? Gratulerer!",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E09",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "Du willst, dass jemand weitererzählt. Was sagst du?",
+   "questionLang": "de",
+   "options": [
+    "Fortell! Hva skjedde så?",
+    "Ja vel. Ha det.",
+    "Nettopp."
+   ],
+   "answer": "Fortell! Hva skjedde så?",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E10",
+   "type": "fix_error",
+   "question": "– Jeg har fått barn! – Så kjipt!",
+   "accepted": [
+    "– Jeg har fått barn! – Så gøy! Gratulerer!"
+   ],
+   "errorKind": "meaning",
+   "explanation": "Passendes Signal: Freude.",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E11",
+   "type": "fix_error",
+   "question": "Sier du dette? Utrolig!",
+   "accepted": [
+    "Sier du det? Utrolig!"
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Wendung: Sier du det?",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E12",
+   "type": "fix_error",
+   "question": "Det var leie å høre.",
+   "accepted": [
+    "Det var leit å høre."
+   ],
+   "errorKind": "form",
+   "explanation": "Neutrum: leit.",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wie schön, dass ihr kommt!",
+   "accepted": [
+    "Så gøy at dere kommer!",
+    "Så hyggelig at dere kommer!"
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E14",
+   "type": "translate_to_no",
+   "question": "Erzähl! Was hat sie dann gesagt?",
+   "accepted": [
+    "Fortell! Hva sa hun da?",
+    "Fortell! Hva sa hun så?"
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E15",
+   "type": "translate_to_no",
+   "question": "Oje, das klingt anstrengend.",
+   "accepted": [
+    "Uff da, det høres slitsomt ut.",
+    "Uff, det høres slitsomt ut."
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E16",
+   "type": "translate_to_de",
+   "question": "Seriøst? Det hadde jeg ikke trodd om ham.",
+   "accepted": [
+    "Echt? Das hätte ich nicht von ihm gedacht.",
+    "Im Ernst? Das hätte ich ihm nicht zugetraut."
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E17",
+   "type": "word_input",
+   "question": "genau",
+   "accepted": [
+    "akkurat",
+    "nettopp"
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E18",
+   "type": "word_input",
+   "question": "fortsetzen",
+   "accepted": [
+    "fortsette"
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E19",
+   "type": "word_input",
+   "question": "blöd, mies",
+   "accepted": [
+    "kjip"
+   ],
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E20",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg falt av sykkelen i går og brakk armen.",
+     "translation": "Ich bin gestern vom Fahrrad gefallen und habe mir den Arm gebrochen."
+    }
+   ],
+   "options": [
+    "Å nei, så kjipt! Hvordan skjedde det?",
+    "Så gøy!",
+    "Nettopp."
+   ],
+   "answer": "Å nei, så kjipt! Hvordan skjedde det?",
+   "rule": "B2-responssignaler"
+  },
+  {
+   "id": "B2-M31-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was ist der Haken an der Wohnung?",
+   "audio": "Den er i femte etasje uten heis.",
+   "options": [
+    "Fünfter Stock ohne Aufzug",
+    "Sie ist zu teuer",
+    "Sie ist zu klein"
+   ],
+   "answer": "Fünfter Stock ohne Aufzug"
+  },
+  {
+   "id": "B2-M31-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was sagte der Partner?",
+   "audio": "Han sa at det er gratis trening.",
+   "options": [
+    "Das sei kostenloses Training.",
+    "Das sei zu anstrengend.",
+    "Sie sollten umziehen."
+   ],
+   "answer": "Das sei kostenloses Training."
+  },
+  {
+   "id": "B2-M31-L02-E23",
+   "type": "dictation",
+   "audio": "Nei, sier du det? Så bra!",
+   "explanation": "Ach was? Wie toll!"
+  },
+  {
+   "id": "B2-M31-L02-E24",
+   "type": "dictation",
+   "audio": "Det var leit å høre at du har vært syk.",
+   "explanation": "Es tut mir leid zu hören, dass du krank warst."
+  },
+  {
+   "id": "B2-M31-L02-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Gespräch (8–10 Repliken), in dem eine Person von einem Erlebnis erzählt (z. B. einer verpassten Fähre, einem Lottogewinn, einem Unfall) und die andere mit passenden Rückmeldesignalen reagiert und nachfragt.",
+   "useWords": [
+    "sier du det",
+    "så kjipt / så gøy",
+    "og hva skjedde så",
+    "akkurat",
+    "uff da"
+   ],
+   "sample": "A: Du vil ikke tro hva som skjedde i går. – B: Fortell! – A: Jeg skulle ta ferja til Stord, men jeg kom to minutter for sent. – B: Uff da, så kjipt! – A: Ja, og neste ferje gikk først om to timer. – B: Seriøst? Hva gjorde du da? – A: Jeg satte meg på kafeen og der møtte jeg en gammel venn fra videregående. – B: Nei, sier du det? Og hva skjedde så? – A: Vi pratet i to timer og har avtalt å gå på tur neste helg. – B: Så gøy! Da var det jo flaks at du kom for sent.",
+   "criteria": [
+    "Passende Signale.",
+    "Nachfragen.",
+    "Natürlicher Ablauf."
+   ]
+  },
+  {
+   "id": "B2-M31-L02-E26",
+   "type": "speak_record",
+   "text": "Nei, sier du det? Så gøy! Og hva skjedde så?",
+   "translation": "Ach was? Wie schön! Und was passierte dann?"
+  }
+ ]
+}

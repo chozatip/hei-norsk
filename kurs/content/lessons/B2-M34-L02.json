@@ -1,0 +1,397 @@
+{
+ "id": "B2-M34-L02",
+ "level": "B2",
+ "module": 34,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Abschlussprüfung B2: Grammatikk og ordforråd",
+ "objectives": [
+  "Grammatik und Wortschatz auf B2-Niveau prüfen",
+  "Fehler und Stilbrüche in Texten finden und korrigieren"
+ ],
+ "prerequisites": [
+  "B2-M34-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Teil 2: Grammatik und Wortschatz",
+   "text": [
+    "Hier prüfst du die wichtigsten Strukturen aus B2: Satzbau und Adverbstellung, Bedingungssätze, Modalität, Partizipien, Passiv, Nominalstil, Register, Redewendungen und typische Fehler.",
+    "Arbeite ohne Hilfsmittel und schau erst danach in die Regeln der Module."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M34-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg tror ___ at hun har rett.",
+   "sentenceTranslation": "Ich glaube wohl, dass sie recht hat.",
+   "options": [
+    "nok",
+    "ikke nok",
+    "nokså"
+   ],
+   "answer": "nok",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M34-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det var ___ som fant løsningen.",
+   "sentenceTranslation": "Sie war es, die die Lösung gefunden hat.",
+   "options": [
+    "hun",
+    "henne",
+    "hennes"
+   ],
+   "answer": "hun",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M34-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg vet at han ___ boka.",
+   "sentenceTranslation": "Ich weiß, dass er das Buch nicht gelesen hat.",
+   "options": [
+    "ikke har lest",
+    "har ikke lest",
+    "har lest ikke"
+   ],
+   "answer": "ikke har lest",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M34-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ toget være forsinket, tar vi buss.",
+   "sentenceTranslation": "Sollte der Zug verspätet sein, nehmen wir den Bus.",
+   "options": [
+    "Skulle",
+    "Hvis",
+    "Om at"
+   ],
+   "answer": "Skulle",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M34-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hadde jeg visst det, ___ jeg sagt fra.",
+   "sentenceTranslation": "Hätte ich das gewusst, hätte ich Bescheid gesagt.",
+   "options": [
+    "ville",
+    "har",
+    "skulle ha"
+   ],
+   "answer": "ville",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M34-L02-E06",
+   "type": "choose_word",
+   "sentence": "Du ___ gjerne låne bilen min.",
+   "sentenceTranslation": "Du kannst gern mein Auto leihen.",
+   "options": [
+    "må",
+    "skal",
+    "burde"
+   ],
+   "answer": "må",
+   "rule": "B2-maa-nyanser"
+  },
+  {
+   "id": "B2-M34-L02-E07",
+   "type": "choose_word",
+   "sentence": "De nylig ___ medarbeiderne får tilbud om kurs.",
+   "sentenceTranslation": "Die kürzlich eingestellten Mitarbeiter bekommen ein Kursangebot.",
+   "options": [
+    "ansatte",
+    "ansatt",
+    "ansetter"
+   ],
+   "answer": "ansatte",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M34-L02-E08",
+   "type": "choose_word",
+   "sentence": "Han kom ___ inn i rommet.",
+   "sentenceTranslation": "Er kam lachend ins Zimmer.",
+   "options": [
+    "leende",
+    "ledd",
+    "ler"
+   ],
+   "answer": "leende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M34-L02-E09",
+   "type": "choose_word",
+   "sentence": "Det ___ ofte at nordmenn er reserverte.",
+   "sentenceTranslation": "Es wird oft gesagt, dass Norweger zurückhaltend sind.",
+   "options": [
+    "sies",
+    "sier",
+    "sagt"
+   ],
+   "answer": "sies",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M34-L02-E10",
+   "type": "choose_word",
+   "sentence": "Vi må få ___ bilen før vinteren.",
+   "sentenceTranslation": "Wir müssen das Auto vor dem Winter durchsehen lassen.",
+   "options": [
+    "sjekket",
+    "sjekke",
+    "sjekkes"
+   ],
+   "answer": "sjekket",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M34-L02-E11",
+   "type": "choose_word",
+   "sentence": "Søknaden om byggetillatelse er ___.",
+   "sentenceTranslation": "Der Antrag auf Baugenehmigung ist bewilligt.",
+   "options": [
+    "innvilget",
+    "innvilger",
+    "innvilge"
+   ],
+   "answer": "innvilget",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M34-L02-E12",
+   "type": "choose_word",
+   "sentence": "Regjeringen ___ at skatten ikke skal økes.",
+   "sentenceTranslation": "Die Regierung betont, dass die Steuer nicht erhöht wird.",
+   "options": [
+    "understreker",
+    "understryker",
+    "streker"
+   ],
+   "answer": "understreker",
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M34-L02-E13",
+   "type": "choose_word",
+   "sentence": "Det er ___ å parkere her.",
+   "sentenceTranslation": "Es ist nicht erlaubt, hier zu parken.",
+   "options": [
+    "ulovlig",
+    "mislovlig",
+    "ikkelovlig"
+   ],
+   "answer": "ulovlig",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M34-L02-E14",
+   "type": "choose_word",
+   "sentence": "Med så lav lønn er det vanskelig å få endene til å ___.",
+   "sentenceTranslation": "Mit so niedrigem Lohn ist es schwer, über die Runden zu kommen.",
+   "options": [
+    "møtes",
+    "gå",
+    "ende"
+   ],
+   "answer": "møtes",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M34-L02-E15",
+   "type": "choose_word",
+   "sentence": "Vi har mottatt Deres ___ og kommer tilbake til saken.",
+   "sentenceTranslation": "Wir haben Ihre Anfrage erhalten und kommen auf die Sache zurück.",
+   "options": [
+    "henvendelse",
+    "prat",
+    "greie"
+   ],
+   "answer": "henvendelse",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M34-L02-E16",
+   "type": "choose_word",
+   "sentence": "Det sto ikke ___ i teksten, men det var underforstått.",
+   "sentenceTranslation": "Es stand nicht ausdrücklich im Text, war aber gemeint.",
+   "options": [
+    "eksplisitt",
+    "eventuelt",
+    "egentlig"
+   ],
+   "answer": "eksplisitt",
+   "rule": "B2-implisitt"
+  },
+  {
+   "id": "B2-M34-L02-E17",
+   "type": "fix_error",
+   "question": "Jeg vet ikke hvorfor kom han ikke.",
+   "accepted": [
+    "Jeg vet ikke hvorfor han ikke kom."
+   ],
+   "errorKind": "order",
+   "explanation": "Indirekte Frage: keine Inversion, ikke vor dem Verb.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M34-L02-E18",
+   "type": "fix_error",
+   "question": "Hvis jeg hadde flyttet hit tidligere, jeg hadde snakket bedre norsk nå.",
+   "accepted": [
+    "Hvis jeg hadde flyttet hit tidligere, ville jeg snakket bedre norsk nå."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt das Verb zuerst; Gegenwartsfolge mit «ville».",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M34-L02-E19",
+   "type": "fix_error",
+   "question": "Den i går publisert artikkelen var lang.",
+   "accepted": [
+    "Den i går publiserte artikkelen var lang.",
+    "Artikkelen som ble publisert i går, var lang."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmte Form: Partizip auf -e.",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M34-L02-E20",
+   "type": "fix_error",
+   "question": "Jeg gleder meg på ferien.",
+   "accepted": [
+    "Jeg gleder meg til ferien."
+   ],
+   "errorKind": "preposition",
+   "explanation": "glede seg til (Zukunft).",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M34-L02-E21",
+   "type": "fix_error",
+   "question": "Han ble i Oslo lærer.",
+   "accepted": [
+    "Han ble lærer i Oslo."
+   ],
+   "errorKind": "order",
+   "explanation": "«bli» = werden: Prädikativ direkt nach dem Verb.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M34-L02-E22",
+   "type": "fix_error",
+   "question": "Det er et stort prosjekt, men vi må kansje utsette det.",
+   "accepted": [
+    "Det er et stort prosjekt, men vi må kanskje utsette det."
+   ],
+   "errorKind": "spelling",
+   "explanation": "kanskje mit -skj-.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M34-L02-E23",
+   "type": "fix_error",
+   "question": "Hei kompis! Jeg søker herved stillingen som rådgiver.",
+   "accepted": [
+    "Hei! Jeg søker herved stillingen som rådgiver."
+   ],
+   "errorKind": "style",
+   "explanation": "Kein lockerer Ton in einer Bewerbung.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M34-L02-E24",
+   "type": "fix_error",
+   "question": "Han fortalte i fjor at han jobber i Bergen.",
+   "accepted": [
+    "Han fortalte i fjor at han jobbet i Bergen."
+   ],
+   "errorKind": "form",
+   "explanation": "Indirekte Rede in der Vergangenheit: Zeitverschiebung.",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M34-L02-E25",
+   "type": "change_tense",
+   "question": "Det vil bli foretatt en gjennomgang av budsjettet.",
+   "questionNote": "verbaler Stil, Subjekt «vi»",
+   "accepted": [
+    "Vi går gjennom budsjettet.",
+    "Vi skal gå gjennom budsjettet.",
+    "Vi vil gå gjennom budsjettet."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M34-L02-E26",
+   "type": "change_tense",
+   "question": "Hvis du trenger hjelp, kan du ringe.",
+   "questionNote": "ohne «hvis», mit «skulle»",
+   "accepted": [
+    "Skulle du trenge hjelp, kan du ringe."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M34-L02-E27",
+   "type": "translate_to_no",
+   "question": "Es wird erwartet, dass die Arbeitslosigkeit sinkt.",
+   "accepted": [
+    "Det forventes at arbeidsledigheten går ned.",
+    "Det forventes at arbeidsledigheten synker."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M34-L02-E28",
+   "type": "translate_to_no",
+   "question": "Wir müssen die Heizung reparieren lassen.",
+   "accepted": [
+    "Vi må få reparert varmen.",
+    "Vi må få reparert oppvarmingen.",
+    "Vi må få fikset varmen."
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M34-L02-E29",
+   "type": "translate_to_no",
+   "question": "Ich bedaure, nicht zugehört zu haben.",
+   "accepted": [
+    "Jeg angrer på å ikke ha hørt etter.",
+    "Jeg angrer på at jeg ikke hørte etter.",
+    "Jeg angrer på å ikke ha lyttet."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M34-L02-E30",
+   "type": "translate_to_de",
+   "question": "Elbiler er riktignok dyre, men de er billige i drift.",
+   "accepted": [
+    "Elektroautos sind zwar teuer, aber im Betrieb billig.",
+    "Elektroautos sind zwar teuer, aber günstig im Betrieb."
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M34-L02-E31",
+   "type": "speak_record",
+   "text": "Skulle du ha spørsmål, er det bare å ta kontakt.",
+   "translation": "Solltest du Fragen haben, melde dich einfach."
+  }
+ ]
+}

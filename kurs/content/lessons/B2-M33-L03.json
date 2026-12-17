@@ -1,0 +1,351 @@
+{
+ "id": "B2-M33-L03",
+ "level": "B2",
+ "module": 33,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Wiederholung: Argumentieren, Texte und Gespräche",
+ "objectives": [
+  "Argumentieren, Diskutieren, formelle Briefe und Zusammenfassungen wiederholen",
+  "Den eigenen Stand vor der Abschlussprüfung einschätzen"
+ ],
+ "prerequisites": [
+  "B2-M33-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Kommunikation B2 – Überblick",
+   "text": [
+    "Argumentieren: These – Begründung – Beispiel. Einräumen: Riktignok …, men … / Selv om …, mener jeg at … Nuanciert: Jeg er delvis enig.",
+    "Diskutieren: das Wort geben (Hva mener du, Kari?), nachhaken (Hva mener du konkret med det?), zusammenfassen (Hvis jeg forstår deg riktig …).",
+    "Sachtexte lesen: Fakten von Meinungen trennen, Quellen prüfen (Hvem står bak? Når er det skrevet?), Grafiken beschreiben (økte kraftig, sank litt, holdt seg stabil).",
+    "Formelle Briefe: Jeg viser til … – Jeg ber om at … – innen [Datum] – Med vennlig hilsen. Bei einer Beschwerde über einen Bescheid (klage på vedtak): Bescheid nennen, Gründe, Forderung.",
+    "Zusammenfassen und wiedergeben: Ifølge artikkelen … – Forfatteren hevder at … – Indirekte Rede mit Zeitverschiebung: Hun sa at hun var syk.",
+    "Erörterung (drøfting): Einleitung mit Thema und Frage, Hauptteil mit Pro und Contra, Schluss mit begründeter Stellungnahme.",
+    "Besprechungen und Verhandlungen: Kan vi møtes på halvveien? – Jeg foreslår at … – Kan vi bli enige om …?"
+   ],
+   "examples": [
+    {
+     "no": "Elbiler er riktignok dyre, men de er billige i drift.",
+     "de": "Elektroautos sind zwar teuer, aber im Betrieb billig."
+    },
+    {
+     "no": "Hvis jeg forstår deg riktig, mener du at vi bør vente.",
+     "de": "Wenn ich dich richtig verstehe, meinst du, wir sollten warten."
+    },
+    {
+     "no": "Antall elbiler økte kraftig fra 2015 til 2024.",
+     "de": "Die Zahl der Elektroautos stieg von 2015 bis 2024 stark an."
+    },
+    {
+     "no": "Jeg viser til vedtaket av 3. mai og ønsker å klage på det.",
+     "de": "Ich beziehe mich auf den Bescheid vom 3. Mai und möchte dagegen Widerspruch einlegen."
+    },
+    {
+     "no": "Forfatteren hevder at skolen må endres.",
+     "de": "Der Autor behauptet, dass die Schule sich ändern muss."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "drøfte",
+   "translation": "erörtern, diskutieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drøfter",
+    "preteritum": "drøftet",
+    "perfektum": "har drøftet"
+   },
+   "example": "I oppgaven skal du drøfte fordeler og ulemper.",
+   "exampleTranslation": "In der Aufgabe sollst du Vor- und Nachteile erörtern."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M33-L03-E01",
+   "type": "choose_word",
+   "sentence": "Elbiler er ___ dyre, men de er billige i drift.",
+   "sentenceTranslation": "Elektroautos sind zwar teuer, aber im Betrieb billig.",
+   "options": [
+    "riktignok",
+    "derfor",
+    "dessuten"
+   ],
+   "answer": "riktignok",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M33-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ enig, men ikke helt.",
+   "sentenceTranslation": "Ich bin teilweise einverstanden, aber nicht ganz.",
+   "options": [
+    "delvis",
+    "helt",
+    "aldri"
+   ],
+   "answer": "delvis",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M33-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hva mener du ___ med det?",
+   "sentenceTranslation": "Was meinst du konkret damit?",
+   "options": [
+    "konkret",
+    "nemlig",
+    "derimot"
+   ],
+   "answer": "konkret",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M33-L03-E04",
+   "type": "choose_word",
+   "sentence": "Artikkelen er skrevet av et firma som selger produktet, så den er neppe ___.",
+   "sentenceTranslation": "Der Artikel ist von einer Firma geschrieben, die das Produkt verkauft, also kaum neutral.",
+   "options": [
+    "nøytral",
+    "lang",
+    "ny"
+   ],
+   "answer": "nøytral",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M33-L03-E05",
+   "type": "choose_word",
+   "sentence": "Arbeidsledigheten ___ litt fra 2022 til 2023.",
+   "sentenceTranslation": "Die Arbeitslosigkeit sank von 2022 bis 2023 leicht.",
+   "options": [
+    "sank",
+    "senket",
+    "sunket"
+   ],
+   "answer": "sank",
+   "rule": "B2-graf"
+  },
+  {
+   "id": "B2-M33-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ artikkelen har antall turister doblet seg.",
+   "sentenceTranslation": "Laut dem Artikel hat sich die Zahl der Touristen verdoppelt.",
+   "options": [
+    "Ifølge",
+    "Angående",
+    "Etter"
+   ],
+   "answer": "Ifølge",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M33-L03-E07",
+   "type": "choose_word",
+   "sentence": "Hun sa i går at hun ___ syk.",
+   "sentenceTranslation": "Sie sagte gestern, sie sei krank.",
+   "options": [
+    "var",
+    "er",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M33-L03-E08",
+   "type": "choose_word",
+   "sentence": "Jeg ___ til vedtaket av 12. mars.",
+   "sentenceTranslation": "Ich beziehe mich auf den Bescheid vom 12. März.",
+   "options": [
+    "viser",
+    "peker",
+    "sier"
+   ],
+   "answer": "viser",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M33-L03-E09",
+   "type": "choose_word",
+   "sentence": "Kan vi møtes på ___?",
+   "sentenceTranslation": "Können wir uns in der Mitte treffen?",
+   "options": [
+    "halvveien",
+    "halve",
+    "veien"
+   ],
+   "answer": "halvveien",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M33-L03-E10",
+   "type": "choose_word",
+   "sentence": "Til ___ vil jeg si at fordelene er størst.",
+   "sentenceTranslation": "Abschließend möchte ich sagen, dass die Vorteile überwiegen.",
+   "options": [
+    "slutt",
+    "enden",
+    "ende"
+   ],
+   "answer": "slutt",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M33-L03-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg synes vi bør droppe hele prosjektet.",
+     "translation": "Ich finde, wir sollten das ganze Projekt fallen lassen."
+    }
+   ],
+   "options": [
+    "Jeg forstår bekymringen, men kan vi først se på tallene?",
+    "Nei. Det er dumt.",
+    "Ok, ha det."
+   ],
+   "answer": "Jeg forstår bekymringen, men kan vi først se på tallene?",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M33-L03-E12",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Leiligheten hadde fuktskader som ikke sto i annonsen.",
+     "translation": "Die Wohnung hatte Feuchtigkeitsschäden, die nicht in der Anzeige standen."
+    }
+   ],
+   "options": [
+    "Da bør du reklamere skriftlig og be om prisavslag.",
+    "Da må du bare flytte.",
+    "Det er sånn det er."
+   ],
+   "answer": "Da bør du reklamere skriftlig og be om prisavslag.",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M33-L03-E13",
+   "type": "fix_error",
+   "question": "Ifølge artikkelen, det er for mange biler i byen.",
+   "accepted": [
+    "Ifølge artikkelen er det for mange biler i byen."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Nach der Einleitung kommt das Verb.",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M33-L03-E14",
+   "type": "fix_error",
+   "question": "Han sa i fjor at han bor i Oslo.",
+   "accepted": [
+    "Han sa i fjor at han bodde i Oslo."
+   ],
+   "errorKind": "form",
+   "explanation": "Indirekte Rede in der Vergangenheit: Zeitverschiebung.",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M33-L03-E15",
+   "type": "fix_error",
+   "question": "Riktignok er det dyrt, og det er billig i drift.",
+   "accepted": [
+    "Riktignok er det dyrt, men det er billig i drift."
+   ],
+   "errorKind": "word",
+   "explanation": "Einräumung: riktignok … men.",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M33-L03-E16",
+   "type": "fix_error",
+   "question": "Alle innvandrere synes norsk er vanskelig.",
+   "accepted": [
+    "Mange innvandrere synes norsk er vanskelig."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Keine Verallgemeinerung ohne Beleg.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M33-L03-E17",
+   "type": "fix_error",
+   "question": "Jeg klager på vedtaket fordi det er dumt.",
+   "accepted": [
+    "Jeg klager på vedtaket fordi det bygger på feil opplysninger."
+   ],
+   "errorKind": "style",
+   "explanation": "Sachlich begründen, nicht werten.",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M33-L03-E18",
+   "type": "translate_to_no",
+   "question": "Wenn ich dich richtig verstehe, willst du warten.",
+   "accepted": [
+    "Hvis jeg forstår deg riktig, vil du vente.",
+    "Hvis jeg har forstått deg riktig, vil du vente."
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M33-L03-E19",
+   "type": "translate_to_no",
+   "question": "Der Autor behauptet, dass die Schule sich ändern muss.",
+   "accepted": [
+    "Forfatteren hevder at skolen må endres.",
+    "Forfatteren hevder at skolen må forandres.",
+    "Forfatteren påstår at skolen må endres."
+   ],
+   "rule": "B2-referatverb"
+  },
+  {
+   "id": "B2-M33-L03-E20",
+   "type": "translate_to_de",
+   "question": "Jeg viser til vedtaket av 3. mai og ønsker å klage på det.",
+   "accepted": [
+    "Ich beziehe mich auf den Bescheid vom 3. Mai und möchte dagegen Widerspruch einlegen.",
+    "Ich beziehe mich auf den Bescheid vom 3. Mai und möchte mich darüber beschweren."
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M33-L03-E21",
+   "type": "open_question",
+   "task": "Fasse in 3–4 Sätzen zusammen: «Immer mehr Norweger arbeiten zwei oder drei Tage pro Woche von zu Hause. Unternehmen sparen Bürofläche, aber manche Mitarbeiter fühlen sich isoliert.» Nutze referierende Verben.",
+   "useWords": [
+    "ifølge",
+    "det kommer fram at",
+    "samtidig",
+    "hevder"
+   ],
+   "sample": "Ifølge teksten jobber stadig flere nordmenn hjemme to eller tre dager i uka. Det kommer fram at bedriftene sparer kontorplass. Samtidig opplever noen ansatte at de blir isolert. Teksten viser altså både fordeler og ulemper ved hjemmekontor.",
+   "criteria": [
+    "Kernaussagen korrekt.",
+    "Referierende Verben.",
+    "Keine eigene Meinung im Referat."
+   ]
+  },
+  {
+   "id": "B2-M33-L03-E22",
+   "type": "dictation",
+   "audio": "Elbiler er riktignok dyre, men de er billige i drift.",
+   "explanation": "Elektroautos sind zwar teuer, aber im Betrieb billig."
+  },
+  {
+   "id": "B2-M33-L03-E23",
+   "type": "speak_record",
+   "text": "Hvis jeg forstår deg riktig, mener du at vi bør vente.",
+   "translation": "Wenn ich dich richtig verstehe, meinst du, wir sollten warten."
+  }
+ ]
+}
