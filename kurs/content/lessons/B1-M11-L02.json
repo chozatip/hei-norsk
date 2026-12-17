@@ -1,0 +1,535 @@
+{
+ "id": "B1-M11-L02",
+ "level": "B1",
+ "module": 11,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ettersom, derfor, slik at",
+ "objectives": [
+  "Ursachen mit verschiedenen Mitteln ausdrücken (fordi, ettersom, siden, på grunn av)",
+  "Folgen formulieren (derfor, så, slik at, følgelig)",
+  "Konjunktion, Adverb und Präposition unterscheiden"
+ ],
+ "prerequisites": [
+  "B1-M11-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-arsak-folge",
+   "title": "Ursache und Folge",
+   "explanation": [
+    "Ursache – Konjunktionen (Nebensatz): fordi (weil), ettersom (da – eher formell), siden (da). Ettersom det var stengt, gikk vi hjem.",
+    "Ursache – Präposition + Substantiv: på grunn av (wegen), pga. (Abkürzung): Toget er forsinket på grunn av snø.",
+    "Folge – Adverb (Hauptsatz, V2): derfor (deshalb), dermed (somit), følgelig (folglich): Det snødde. Derfor var toget forsinket.",
+    "Folge – Konjunktion: så (also, sodass – Hauptsatzstellung!): Det var kaldt, så vi gikk inn. – slik at / så at (sodass – Nebensatz): Han snakket høyt, slik at alle kunne høre.",
+    "Zweck: slik at / for at (damit): Jeg skriver det ned, slik at jeg ikke glemmer det."
+   ],
+   "table": {
+    "head": [
+     "Typ",
+     "Wort",
+     "Stellung"
+    ],
+    "rows": [
+     [
+      "Ursache",
+      "fordi / ettersom / siden",
+      "Nebensatz"
+     ],
+     [
+      "Ursache",
+      "på grunn av",
+      "+ Substantiv"
+     ],
+     [
+      "Folge",
+      "derfor / dermed",
+      "Hauptsatz, Inversion"
+     ],
+     [
+      "Folge",
+      "så",
+      "Hauptsatz, keine Inversion"
+     ],
+     [
+      "Folge/Zweck",
+      "slik at / for at",
+      "Nebensatz"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ettersom det var helligdag, var butikkene stengt.",
+     "de": "Da Feiertag war, waren die Geschäfte geschlossen."
+    },
+    {
+     "no": "Det var glatt. Derfor kjørte vi sakte.",
+     "de": "Es war glatt. Deshalb fuhren wir langsam."
+    },
+    {
+     "no": "Jeg satte på vekkerklokka, slik at jeg ikke skulle forsove meg.",
+     "de": "Ich stellte den Wecker, damit ich nicht verschlafe."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Derfor vi kjørte sakte.",
+     "right": "Derfor kjørte vi sakte.",
+     "why": "V2 nach derfor."
+    },
+    {
+     "wrong": "Det var kaldt, så gikk vi inn.",
+     "right": "Det var kaldt, så vi gikk inn.",
+     "why": "Nach «så» (also) keine Inversion."
+    },
+    {
+     "wrong": "på grunn av det regnet",
+     "right": "fordi det regnet / på grunn av regnet",
+     "why": "på grunn av + Substantiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ettersom",
+   "translation": "da, weil (formell)",
+   "partOfSpeech": "conjunction",
+   "example": "Ettersom du er her, kan du hjelpe.",
+   "exampleTranslation": "Da du hier bist, kannst du helfen."
+  },
+  {
+   "word": "derfor",
+   "translation": "deshalb",
+   "partOfSpeech": "adverb",
+   "example": "Jeg var syk. Derfor kom jeg ikke.",
+   "exampleTranslation": "Ich war krank. Deshalb kam ich nicht."
+  },
+  {
+   "word": "dermed",
+   "translation": "somit, damit",
+   "partOfSpeech": "adverb",
+   "example": "Han vant, og dermed gikk laget videre.",
+   "exampleTranslation": "Er gewann, und somit kam die Mannschaft weiter."
+  },
+  {
+   "word": "følgelig",
+   "translation": "folglich",
+   "partOfSpeech": "adverb",
+   "example": "Prisene steg, og følgelig sank salget.",
+   "exampleTranslation": "Die Preise stiegen, und folglich sank der Absatz."
+  },
+  {
+   "word": "slik at",
+   "translation": "sodass, damit",
+   "partOfSpeech": "phrase",
+   "example": "Snakk høyt, slik at alle hører deg.",
+   "exampleTranslation": "Sprich laut, damit alle dich hören."
+  },
+  {
+   "word": "på grunn av",
+   "translation": "wegen",
+   "partOfSpeech": "phrase",
+   "example": "Skolen er stengt på grunn av storm.",
+   "exampleTranslation": "Die Schule ist wegen Sturm geschlossen."
+  },
+  {
+   "word": "årsak",
+   "gender": "m",
+   "translation": "Ursache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "årsaken",
+    "indefPl": "årsaker",
+    "defPl": "årsakene"
+   },
+   "example": "Hva er årsaken til problemet?",
+   "exampleTranslation": "Was ist die Ursache des Problems?"
+  },
+  {
+   "word": "følge",
+   "gender": "m",
+   "translation": "Folge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "følgen",
+    "indefPl": "følger",
+    "defPl": "følgene"
+   },
+   "example": "Det fikk store følger.",
+   "exampleTranslation": "Das hatte große Folgen."
+  },
+  {
+   "word": "helligdag",
+   "gender": "m",
+   "translation": "Feiertag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "helligdagen",
+    "indefPl": "helligdager",
+    "defPl": "helligdagene"
+   },
+   "example": "I morgen er det helligdag.",
+   "exampleTranslation": "Morgen ist Feiertag."
+  },
+  {
+   "word": "forsove seg",
+   "translation": "verschlafen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsover seg",
+    "preteritum": "forsov seg",
+    "perfektum": "har forsovet seg"
+   },
+   "example": "Jeg forsov meg i dag.",
+   "exampleTranslation": "Ich habe heute verschlafen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Fergen ble innstilt på grunn av sterk vind.",
+   "de": "Die Fähre wurde wegen starken Windes eingestellt."
+  },
+  {
+   "no": "Siden du spør, skal jeg fortelle det.",
+   "de": "Da du fragst, werde ich es erzählen."
+  },
+  {
+   "no": "Strømprisene steg kraftig, og følgelig ble mange regninger høye.",
+   "de": "Die Strompreise stiegen stark, und folglich wurden viele Rechnungen hoch."
+  },
+  {
+   "no": "Jeg forsov meg, så jeg rakk ikke bussen.",
+   "de": "Ich habe verschlafen, also habe ich den Bus nicht erreicht."
+  },
+  {
+   "no": "Hun forklarte alt to ganger, slik at alle forsto.",
+   "de": "Sie erklärte alles zweimal, sodass alle verstanden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M11-L02-E01",
+   "type": "reading",
+   "title": "Hvorfor kom ikke fergen?",
+   "text": [
+    {
+     "no": "I går ble flere fergesamband på Vestlandet innstilt.",
+     "de": "Gestern wurden mehrere Fährverbindungen in Westnorwegen eingestellt."
+    },
+    {
+     "no": "Årsaken var en kraftig storm som kom inn fra havet om natta.",
+     "de": "Ursache war ein heftiger Sturm, der in der Nacht vom Meer hereinzog."
+    },
+    {
+     "no": "Ettersom bølgene var opptil seks meter høye, var det for farlig å seile.",
+     "de": "Da die Wellen bis zu sechs Meter hoch waren, war es zu gefährlich zu fahren."
+    },
+    {
+     "no": "Mange pendlere kom derfor ikke på jobb, og flere skoler holdt stengt.",
+     "de": "Viele Pendler kamen deshalb nicht zur Arbeit, und mehrere Schulen blieben geschlossen."
+    },
+    {
+     "no": "Fergeselskapet sendte ut SMS til alle reisende, slik at de kunne planlegge på nytt.",
+     "de": "Die Fährgesellschaft schickte SMS an alle Reisenden, damit sie neu planen konnten."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was war die Ursache?",
+     "options": [
+      "Ein heftiger Sturm",
+      "Ein Streik",
+      "Technische Probleme"
+     ],
+     "answer": "Ein heftiger Sturm"
+    },
+    {
+     "q": "Wie hoch waren die Wellen?",
+     "options": [
+      "Bis zu sechs Meter",
+      "Sechzig Zentimeter",
+      "Sechzehn Meter"
+     ],
+     "answer": "Bis zu sechs Meter"
+    },
+    {
+     "q": "Warum schickte die Gesellschaft SMS?",
+     "options": [
+      "Damit Reisende neu planen konnten",
+      "Um sich zu entschuldigen",
+      "Um Werbung zu machen"
+     ],
+     "answer": "Damit Reisende neu planen konnten"
+    }
+   ]
+  },
+  {
+   "id": "B1-M11-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det var glatt. ___ kjørte vi sakte.",
+   "sentenceTranslation": "Es war glatt. Deshalb fuhren wir langsam.",
+   "options": [
+    "Derfor",
+    "Fordi",
+    "Slik at"
+   ],
+   "answer": "Derfor",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E03",
+   "type": "choose_word",
+   "sentence": "Fergen ble innstilt på grunn ___ storm.",
+   "sentenceTranslation": "Die Fähre wurde wegen Sturm eingestellt.",
+   "options": [
+    "av",
+    "for",
+    "til"
+   ],
+   "answer": "av",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det var kaldt, så vi ___ inn.",
+   "sentenceTranslation": "Es war kalt, also gingen wir hinein.",
+   "options": [
+    "gikk",
+    "vi gikk",
+    "går"
+   ],
+   "answer": "gikk",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ det var helligdag, var alt stengt.",
+   "sentenceTranslation": "Da Feiertag war, war alles geschlossen.",
+   "options": [
+    "Ettersom",
+    "Derfor",
+    "På grunn av"
+   ],
+   "answer": "Ettersom",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E06",
+   "type": "choose_word",
+   "sentence": "Snakk høyt, slik ___ alle hører deg.",
+   "sentenceTranslation": "Sprich laut, damit alle dich hören.",
+   "options": [
+    "at",
+    "som",
+    "om"
+   ],
+   "answer": "at",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hva er ___ til problemet?",
+   "sentenceTranslation": "Was ist die Ursache des Problems?",
+   "options": [
+    "årsaken",
+    "følgen",
+    "grunn"
+   ],
+   "answer": "årsaken",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E08",
+   "type": "fix_error",
+   "question": "Derfor jeg kom ikke.",
+   "accepted": [
+    "Derfor kom jeg ikke."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «derfor».",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg var trøtt, så gikk jeg tidlig.",
+   "accepted": [
+    "Jeg var trøtt, så jeg gikk tidlig."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach «så» (also): keine Inversion.",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E10",
+   "type": "fix_error",
+   "question": "Skolen er stengt på grunn av det stormer.",
+   "accepted": [
+    "Skolen er stengt fordi det stormer."
+   ],
+   "errorKind": "word",
+   "explanation": "Mit Nebensatz: fordi; på grunn av + Substantiv.",
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E11",
+   "type": "make_question",
+   "prompt": "derfor",
+   "question": "Det snødde. Toget var forsinket. (derfor)",
+   "questionNote": "Verbinde mit «derfor».",
+   "accepted": [
+    "Det snødde. Derfor var toget forsinket.",
+    "Det snødde, og derfor var toget forsinket."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E12",
+   "type": "make_question",
+   "prompt": "på grunn av",
+   "question": "Toget var forsinket fordi det snødde. (på grunn av)",
+   "questionNote": "Formuliere mit «på grunn av».",
+   "accepted": [
+    "Toget var forsinket på grunn av snø.",
+    "Toget var forsinket på grunn av snøen.",
+    "Toget var forsinket på grunn av snøværet."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe heute verschlafen.",
+   "accepted": [
+    "Jeg forsov meg i dag.",
+    "Jeg har forsovet meg i dag."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E14",
+   "type": "translate_to_no",
+   "question": "Die Schule ist wegen Sturm geschlossen.",
+   "accepted": [
+    "Skolen er stengt på grunn av storm.",
+    "Skolen er stengt på grunn av stormen."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich schreibe es auf, damit ich es nicht vergesse.",
+   "accepted": [
+    "Jeg skriver det ned, slik at jeg ikke glemmer det.",
+    "Jeg skriver det ned slik at jeg ikke glemmer det.",
+    "Jeg skriver det ned, for at jeg ikke skal glemme det."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E16",
+   "type": "translate_to_de",
+   "question": "Strømprisene steg kraftig, og følgelig ble mange regninger høye.",
+   "accepted": [
+    "Die Strompreise stiegen stark, und folglich wurden viele Rechnungen hoch."
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E17",
+   "type": "word_input",
+   "question": "Ursache",
+   "accepted": [
+    "årsak"
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E18",
+   "type": "word_input",
+   "question": "Folge",
+   "accepted": [
+    "følge"
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E19",
+   "type": "word_input",
+   "question": "Feiertag",
+   "accepted": [
+    "helligdag"
+   ],
+   "rule": "B1-arsak-folge"
+  },
+  {
+   "id": "B1-M11-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was passierte mit den Schulen?",
+   "audio": "Mange pendlere kom derfor ikke på jobb, og flere skoler holdt stengt.",
+   "options": [
+    "Mehrere blieben geschlossen.",
+    "Sie begannen später.",
+    "Nichts."
+   ],
+   "answer": "Mehrere blieben geschlossen."
+  },
+  {
+   "id": "B1-M11-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Warum war das Fahren zu gefährlich?",
+   "audio": "Ettersom bølgene var opptil seks meter høye, var det for farlig å seile.",
+   "options": [
+    "Wegen hoher Wellen",
+    "Wegen Nebel",
+    "Wegen Eis"
+   ],
+   "answer": "Wegen hoher Wellen"
+  },
+  {
+   "id": "B1-M11-L02-E22",
+   "type": "dictation",
+   "audio": "Ettersom det var helligdag, var butikkene stengt.",
+   "explanation": "Da Feiertag war, waren die Geschäfte geschlossen."
+  },
+  {
+   "id": "B1-M11-L02-E23",
+   "type": "dictation",
+   "audio": "Jeg forsov meg, så jeg rakk ikke bussen.",
+   "explanation": "Ich habe verschlafen, also habe ich den Bus nicht erreicht."
+  },
+  {
+   "id": "B1-M11-L02-E24",
+   "type": "write_essay",
+   "task": "Beschreibe ein Ereignis (Unwetter, Streik, Stromausfall, Krankheit) mit Ursachen und Folgen für dich und andere (80–100 Wörter). Benutze mindestens fünf verschiedene Ursache-/Folge-Wörter.",
+   "useWords": [
+    "på grunn av",
+    "ettersom",
+    "derfor",
+    "så",
+    "slik at",
+    "følgelig"
+   ],
+   "sample": "I fjor vinter hadde vi strømbrudd i tre dager på grunn av en kraftig storm. Ettersom alt i huset går på strøm, ble det fort kaldt. Vi kunne heller ikke lage mat, så vi grillet ute i snøen. Naboen hadde en vedovn, og derfor sov vi hos dem. Skolene var stengt, og følgelig måtte mange foreldre være hjemme. Etterpå kjøpte vi et lite aggregat, slik at vi er forberedt neste gang.",
+   "criteria": [
+    "Ursache/Folge variiert.",
+    "Wortstellung nach derfor/så korrekt."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M11-L02-E25",
+   "type": "speak_record",
+   "text": "Fergen ble innstilt på grunn av storm, og derfor kom vi for sent.",
+   "translation": "Die Fähre wurde wegen Sturm eingestellt, und deshalb kamen wir zu spät."
+  }
+ ]
+}

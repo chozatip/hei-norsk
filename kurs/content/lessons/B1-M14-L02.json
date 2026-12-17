@@ -1,0 +1,580 @@
+{
+ "id": "B1-M14-L02",
+ "level": "B1",
+ "module": 14,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Frihet, opplevelse, åpning: Suffixe",
+ "objectives": [
+  "Substantive mit Suffixen (-het, -else, -ing, -sjon) bilden",
+  "Adjektive mit Suffixen (-lig, -som, -bar, -sk) erkennen",
+  "Das Genus aus dem Suffix ableiten"
+ ],
+ "prerequisites": [
+  "B1-M14-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-suffiks",
+   "title": "Suffixe für Substantive und Adjektive",
+   "explanation": [
+    "-het (-heit/-keit): fri → frihet, sann → sannhet, ny → nyhet. Immer Maskulinum (en): en nyhet.",
+    "-else: oppleve → opplevelse, bevege → bevegelse; Maskulinum: en opplevelse. Aber Achtung: forklare → forklaring, betale → betaling (nicht *-else).",
+    "-ing / -ning (-ung): åpne → åpning, øve → øving, løse → løsning. Maskulinum/Femininum: en/ei løsning.",
+    "-sjon (-tion): informasjon, situasjon, diskusjon – Maskulinum: en situasjon.",
+    "-er (Person): lære → lærer, selge → selger, bake → baker. Plural -ere: lærere.",
+    "Adjektive: -lig (vennlig, farlig), -som (morsom, sparsom), -bar (brukbar = brauchbar, lesbar), -sk (norsk, praktisk), -løs (arbeidsløs, håpløs = hoffnungslos)."
+   ],
+   "table": {
+    "head": [
+     "Suffix",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "-het",
+      "frihet",
+      "Freiheit"
+     ],
+     [
+      "-else",
+      "opplevelse",
+      "Erlebnis"
+     ],
+     [
+      "-ing/-ning",
+      "løsning",
+      "Lösung"
+     ],
+     [
+      "-sjon",
+      "informasjon",
+      "Information"
+     ],
+     [
+      "-er",
+      "selger",
+      "Verkäufer"
+     ],
+     [
+      "-lig",
+      "farlig",
+      "gefährlich"
+     ],
+     [
+      "-bar",
+      "brukbar",
+      "brauchbar"
+     ],
+     [
+      "-løs",
+      "håpløs",
+      "hoffnungslos"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Har du hørt nyheten?",
+     "de": "Hast du die Neuigkeit gehört?"
+    },
+    {
+     "no": "Vi fant en god løsning.",
+     "de": "Wir fanden eine gute Lösung."
+    },
+    {
+     "no": "Situasjonen er håpløs.",
+     "de": "Die Situation ist hoffnungslos."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et nyhet",
+     "right": "en nyhet",
+     "why": "-het ist immer Maskulinum."
+    },
+    {
+     "wrong": "en forklarelse",
+     "right": "en forklaring",
+     "why": "forklare → forklaring."
+    },
+    {
+     "wrong": "farlik",
+     "right": "farlig",
+     "why": "Suffix -lig."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "frihet",
+   "gender": "m",
+   "translation": "Freiheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "friheten",
+    "indefPl": "friheter",
+    "defPl": "frihetene"
+   },
+   "example": "Ytringsfrihet er viktig.",
+   "exampleTranslation": "Meinungsfreiheit ist wichtig."
+  },
+  {
+   "word": "sannhet",
+   "gender": "m",
+   "translation": "Wahrheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sannheten",
+    "indefPl": "sannheter",
+    "defPl": "sannhetene"
+   },
+   "example": "Fortell meg sannheten.",
+   "exampleTranslation": "Sag mir die Wahrheit."
+  },
+  {
+   "word": "nyhet",
+   "gender": "m",
+   "translation": "Neuigkeit, Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nyheten",
+    "indefPl": "nyheter",
+    "defPl": "nyhetene"
+   },
+   "example": "Har du sett nyhetene?",
+   "exampleTranslation": "Hast du die Nachrichten gesehen?"
+  },
+  {
+   "word": "løsning",
+   "gender": "m",
+   "translation": "Lösung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "løsningen",
+    "indefPl": "løsninger",
+    "defPl": "løsningene"
+   },
+   "example": "Det finnes alltid en løsning.",
+   "exampleTranslation": "Es gibt immer eine Lösung."
+  },
+  {
+   "word": "åpning",
+   "gender": "m",
+   "translation": "Eröffnung; Öffnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "åpningen",
+    "indefPl": "åpninger",
+    "defPl": "åpningene"
+   },
+   "example": "Åpningen av museet er i mai.",
+   "exampleTranslation": "Die Eröffnung des Museums ist im Mai."
+  },
+  {
+   "word": "betaling",
+   "gender": "m",
+   "translation": "Bezahlung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "betalingen",
+    "indefPl": "betalinger",
+    "defPl": "betalingene"
+   },
+   "example": "Betaling skjer med kort.",
+   "exampleTranslation": "Die Bezahlung erfolgt mit Karte."
+  },
+  {
+   "word": "selger",
+   "gender": "m",
+   "translation": "Verkäufer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "selgeren",
+    "indefPl": "selgere",
+    "defPl": "selgerne"
+   },
+   "example": "Selgeren var veldig hjelpsom.",
+   "exampleTranslation": "Der Verkäufer war sehr hilfsbereit."
+  },
+  {
+   "word": "håpløs",
+   "translation": "hoffnungslos",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "håpløst",
+    "plural": "håpløse"
+   },
+   "example": "Det er ikke håpløst.",
+   "exampleTranslation": "Es ist nicht hoffnungslos."
+  },
+  {
+   "word": "brukbar",
+   "translation": "brauchbar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "brukbart",
+    "plural": "brukbare"
+   },
+   "example": "Sykkelen er gammel, men brukbar.",
+   "exampleTranslation": "Das Fahrrad ist alt, aber brauchbar."
+  },
+  {
+   "word": "sparsom",
+   "translation": "sparsam",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sparsomt",
+    "plural": "sparsomme"
+   },
+   "example": "Hun er veldig sparsom.",
+   "exampleTranslation": "Sie ist sehr sparsam."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ingen har fortalt meg sannheten.",
+   "de": "Niemand hat mir die Wahrheit gesagt."
+  },
+  {
+   "no": "Vi må finne en løsning før fredag.",
+   "de": "Wir müssen bis Freitag eine Lösung finden."
+  },
+  {
+   "no": "Åpningen av den nye broa ble feiret.",
+   "de": "Die Eröffnung der neuen Brücke wurde gefeiert."
+  },
+  {
+   "no": "Mange er arbeidsløse etter at fabrikken stengte.",
+   "de": "Viele sind arbeitslos, nachdem die Fabrik geschlossen hat."
+  },
+  {
+   "no": "Informasjonen finner du på nettsiden.",
+   "de": "Die Informationen findest du auf der Webseite."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Problem på jobben",
+   "situation": "Zwei Kolleginnen besprechen eine schwierige Situation.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Tone",
+    "B": "Ewa"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du hørt nyheten? Kantina stenger på grunn av sparetiltak.",
+     "translation": "Hast du die Neuigkeit gehört? Die Kantine schließt wegen Sparmaßnahmen."
+    },
+    {
+     "speaker": "B",
+     "text": "Nei! Det er jo håpløst. Hvor skal vi spise?",
+     "translation": "Nein! Das ist ja hoffnungslos. Wo sollen wir essen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ledelsen sier at de jobber med en løsning.",
+     "translation": "Die Leitung sagt, dass sie an einer Lösung arbeiten."
+    },
+    {
+     "speaker": "B",
+     "text": "Kanskje en matbil? Det ville vært en morsom opplevelse.",
+     "translation": "Vielleicht ein Foodtruck? Das wäre ein lustiges Erlebnis."
+    },
+    {
+     "speaker": "A",
+     "text": "God idé! Vi kan foreslå det på neste møte.",
+     "translation": "Gute Idee! Wir können es in der nächsten Besprechung vorschlagen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og vi trenger mer informasjon om budsjettet.",
+     "translation": "Ja, und wir brauchen mehr Informationen über das Budget."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M14-L02-E01",
+   "type": "choose_word",
+   "sentence": "Har du hørt ___?",
+   "sentenceTranslation": "Hast du die Neuigkeit gehört?",
+   "options": [
+    "nyheten",
+    "nyhetet",
+    "nyhet"
+   ],
+   "answer": "nyheten",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi fant en god ___.",
+   "sentenceTranslation": "Wir fanden eine gute Lösung.",
+   "options": [
+    "løsning",
+    "løselse",
+    "løshet"
+   ],
+   "answer": "løsning",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det var en fantastisk ___.",
+   "sentenceTranslation": "Es war ein fantastisches Erlebnis.",
+   "options": [
+    "opplevelse",
+    "opplevning",
+    "opplevhet"
+   ],
+   "answer": "opplevelse",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E04",
+   "type": "choose_word",
+   "sentence": "Situasjonen er ___.",
+   "sentenceTranslation": "Die Situation ist hoffnungslos.",
+   "options": [
+    "håpløs",
+    "håplig",
+    "håpbar"
+   ],
+   "answer": "håpløs",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E05",
+   "type": "choose_word",
+   "sentence": "Fortell meg ___!",
+   "sentenceTranslation": "Sag mir die Wahrheit!",
+   "options": [
+    "sannheten",
+    "sanningen",
+    "sannelsen"
+   ],
+   "answer": "sannheten",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E06",
+   "type": "choose_word",
+   "sentence": "Kan du gi meg en ___?",
+   "sentenceTranslation": "Kannst du mir eine Erklärung geben?",
+   "options": [
+    "forklaring",
+    "forklarelse",
+    "forklarhet"
+   ],
+   "answer": "forklaring",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E07",
+   "type": "fix_error",
+   "question": "Det er et god nyhet.",
+   "accepted": [
+    "Det er en god nyhet."
+   ],
+   "errorKind": "gender",
+   "explanation": "-het ist Maskulinum.",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E08",
+   "type": "fix_error",
+   "question": "Hun er veldig vennlik.",
+   "accepted": [
+    "Hun er veldig vennlig."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Suffix -lig.",
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E09",
+   "type": "make_question",
+   "prompt": "Wortbildung",
+   "question": "fri (Substantiv)",
+   "questionNote": "Bilde das Substantiv mit -het.",
+   "accepted": [
+    "frihet",
+    "friheten",
+    "en frihet"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E10",
+   "type": "make_question",
+   "prompt": "Wortbildung",
+   "question": "åpne (Substantiv)",
+   "questionNote": "Bilde das Substantiv mit -ning.",
+   "accepted": [
+    "åpning",
+    "en åpning"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E11",
+   "type": "make_question",
+   "prompt": "Wortbildung",
+   "question": "selge (Person)",
+   "questionNote": "Bilde die Personenbezeichnung.",
+   "accepted": [
+    "selger",
+    "en selger"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E12",
+   "type": "make_question",
+   "prompt": "Wortbildung",
+   "question": "oppleve (Substantiv)",
+   "questionNote": "Bilde das Substantiv mit -else.",
+   "accepted": [
+    "opplevelse",
+    "en opplevelse"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E13",
+   "type": "translate_to_no",
+   "question": "Es gibt immer eine Lösung.",
+   "accepted": [
+    "Det finnes alltid en løsning.",
+    "Det er alltid en løsning."
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E14",
+   "type": "translate_to_no",
+   "question": "Die Eröffnung ist im Mai.",
+   "accepted": [
+    "Åpningen er i mai."
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das Fahrrad ist alt, aber brauchbar.",
+   "accepted": [
+    "Sykkelen er gammel, men brukbar."
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E16",
+   "type": "translate_to_de",
+   "question": "Mange er arbeidsløse etter at fabrikken stengte.",
+   "accepted": [
+    "Viele sind arbeitslos, nachdem die Fabrik geschlossen hat.",
+    "Viele sind arbeitslos, seit die Fabrik geschlossen hat."
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E17",
+   "type": "word_input",
+   "question": "Freiheit",
+   "accepted": [
+    "frihet"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E18",
+   "type": "word_input",
+   "question": "Wahrheit",
+   "accepted": [
+    "sannhet"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E19",
+   "type": "word_input",
+   "question": "sparsam",
+   "accepted": [
+    "sparsom"
+   ],
+   "rule": "B1-suffiks"
+  },
+  {
+   "id": "B1-M14-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Warum schließt die Kantine?",
+   "audio": "Kantina stenger på grunn av sparetiltak.",
+   "options": [
+    "Wegen Sparmaßnahmen",
+    "Wegen Renovierung",
+    "Wegen Personalmangel"
+   ],
+   "answer": "Wegen Sparmaßnahmen"
+  },
+  {
+   "id": "B1-M14-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was schlägt Ewa vor?",
+   "audio": "Kanskje en matbil?",
+   "options": [
+    "Einen Foodtruck",
+    "Ein Restaurant",
+    "Selbst kochen"
+   ],
+   "answer": "Einen Foodtruck"
+  },
+  {
+   "id": "B1-M14-L02-E22",
+   "type": "dictation",
+   "audio": "Vi må finne en løsning før fredag.",
+   "explanation": "Wir müssen bis Freitag eine Lösung finden."
+  },
+  {
+   "id": "B1-M14-L02-E23",
+   "type": "dictation",
+   "audio": "Informasjonen finner du på nettsiden.",
+   "explanation": "Die Informationen findest du auf der Webseite."
+  },
+  {
+   "id": "B1-M14-L02-E24",
+   "type": "open_question",
+   "task": "Bilde aus diesen Verben und Adjektiven Substantive und schreibe mit fünf davon je einen Satz: betale, løse, oppleve, åpne, forklare, sann, fri, ny, mulig, trygg.",
+   "useWords": [
+    "betaling",
+    "løsning",
+    "opplevelse",
+    "frihet",
+    "trygghet"
+   ],
+   "sample": "betaling, løsning, opplevelse, åpning, forklaring, sannhet, frihet, nyhet, mulighet, trygghet. – Betalingen må skje innen fredag. Turen til Lofoten var en fantastisk opplevelse. For meg betyr Norge frihet og natur. Det er en stor mulighet å få jobbe her. Barn trenger trygghet.",
+   "criteria": [
+    "Suffixe richtig.",
+    "Genus richtig."
+   ]
+  },
+  {
+   "id": "B1-M14-L02-E25",
+   "type": "speak_record",
+   "text": "Det var en fantastisk opplevelse, og vi fant en god løsning.",
+   "translation": "Es war ein fantastisches Erlebnis, und wir fanden eine gute Lösung."
+  }
+ ]
+}

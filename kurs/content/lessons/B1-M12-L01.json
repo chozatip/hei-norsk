@@ -1,0 +1,561 @@
+{
+ "id": "B1-M12-L01",
+ "level": "B1",
+ "module": 12,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Finne ut, gi opp, legge merke til",
+ "objectives": [
+  "Häufige Partikelverben und ihre Bedeutung kennen",
+  "Verstehen, dass die Partikel die Bedeutung stark verändert",
+  "Partikelverben in allen Zeiten benutzen"
+ ],
+ "prerequisites": [
+  "B1-M11-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-partikkelverb",
+   "title": "Partikelverben: Verb + betonte Partikel",
+   "explanation": [
+    "Ein Partikelverb besteht aus Verb + Partikel (opp, ut, ned, inn, på, av, til, fram, igjen …). Die Partikel ist betont und verändert oft die Bedeutung: finne (finden) – finne ut (herausfinden); gi (geben) – gi opp (aufgeben).",
+    "Die Partikel bleibt in allen Zeiten getrennt nach dem Verb: Jeg fant ut – Jeg har funnet ut.",
+    "Wichtige Verben: finne ut, gi opp, slå opp (nachschlagen; Schluss machen), se ut (aussehen), se opp (aufpassen), legge merke til (bemerken), ta opp (aufnehmen; ansprechen), holde opp (aufhören), komme an på (abhängen von), gå ut (ausgehen; ablaufen), stå opp, legge seg, kle på seg, slå av/på (aus-/einschalten).",
+    "Viele entsprechen deutschen trennbaren Verben (aufgeben, ausschalten) – aber nicht alle!"
+   ],
+   "table": {
+    "head": [
+     "Partikelverb",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "finne ut",
+      "herausfinden"
+     ],
+     [
+      "gi opp",
+      "aufgeben"
+     ],
+     [
+      "slå opp",
+      "nachschlagen / Schluss machen"
+     ],
+     [
+      "legge merke til",
+      "bemerken"
+     ],
+     [
+      "ta opp",
+      "aufnehmen / ansprechen"
+     ],
+     [
+      "holde opp",
+      "aufhören"
+     ],
+     [
+      "gå ut",
+      "ablaufen (Frist)"
+     ],
+     [
+      "se opp",
+      "aufpassen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har funnet ut hvorfor maskinen ikke virker.",
+     "de": "Ich habe herausgefunden, warum die Maschine nicht funktioniert."
+    },
+    {
+     "no": "Ikke gi opp!",
+     "de": "Gib nicht auf!"
+    },
+    {
+     "no": "La du merke til den nye frisyren hennes?",
+     "de": "Hast du ihre neue Frisur bemerkt?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg utfant det.",
+     "right": "Jeg fant det ut.",
+     "why": "Kein Präfix, sondern Partikel; Pronomen vor der Partikel."
+    },
+    {
+     "wrong": "Passet går ut av neste måned.",
+     "right": "Passet går ut neste måned.",
+     "why": "gå ut = ablaufen, ohne «av»."
+    },
+    {
+     "wrong": "Hun la merke det.",
+     "right": "Hun la merke til det.",
+     "why": "legge merke til."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "finne ut",
+   "translation": "herausfinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finner ut",
+    "preteritum": "fant ut",
+    "perfektum": "har funnet ut"
+   },
+   "example": "Vi må finne ut hva som skjedde.",
+   "exampleTranslation": "Wir müssen herausfinden, was passiert ist."
+  },
+  {
+   "word": "gi opp",
+   "translation": "aufgeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gir opp",
+    "preteritum": "ga opp",
+    "perfektum": "har gitt opp"
+   },
+   "example": "Hun ga aldri opp.",
+   "exampleTranslation": "Sie gab nie auf."
+  },
+  {
+   "word": "slå opp",
+   "translation": "nachschlagen; Schluss machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slår opp",
+    "preteritum": "slo opp",
+    "perfektum": "har slått opp"
+   },
+   "example": "Slå opp ordet i ordboka. / Hun slo opp med kjæresten.",
+   "exampleTranslation": "Schlag das Wort im Wörterbuch nach. / Sie machte mit ihrem Freund Schluss."
+  },
+  {
+   "word": "legge merke til",
+   "translation": "bemerken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger merke til",
+    "preteritum": "la merke til",
+    "perfektum": "har lagt merke til"
+   },
+   "example": "Jeg la ikke merke til noe.",
+   "exampleTranslation": "Ich habe nichts bemerkt."
+  },
+  {
+   "word": "ta opp",
+   "translation": "aufnehmen; ansprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar opp",
+    "preteritum": "tok opp",
+    "perfektum": "har tatt opp"
+   },
+   "example": "Jeg vil ta opp et problem.",
+   "exampleTranslation": "Ich möchte ein Problem ansprechen."
+  },
+  {
+   "word": "holde opp",
+   "translation": "aufhören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "holder opp",
+    "preteritum": "holdt opp",
+    "perfektum": "har holdt opp"
+   },
+   "example": "Det har holdt opp å regne.",
+   "exampleTranslation": "Es hat aufgehört zu regnen."
+  },
+  {
+   "word": "se opp",
+   "translation": "aufpassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser opp",
+    "preteritum": "så opp",
+    "perfektum": "har sett opp"
+   },
+   "example": "Se opp for bilene!",
+   "exampleTranslation": "Pass auf die Autos auf!"
+  },
+  {
+   "word": "gå ut",
+   "translation": "ablaufen; ausgehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går ut",
+    "preteritum": "gikk ut",
+    "perfektum": "har gått ut"
+   },
+   "example": "Fristen går ut på fredag.",
+   "exampleTranslation": "Die Frist läuft am Freitag ab."
+  },
+  {
+   "word": "komme an på",
+   "translation": "abhängen von",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer an på",
+    "preteritum": "kom an på",
+    "perfektum": "har kommet an på"
+   },
+   "example": "Det kommer an på været.",
+   "exampleTranslation": "Das hängt vom Wetter ab."
+  },
+  {
+   "word": "ordbok",
+   "gender": "m",
+   "translation": "Wörterbuch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordboka",
+    "indefPl": "ordbøker",
+    "defPl": "ordbøkene",
+    "defSgAlt": "ordboken"
+   },
+   "example": "Har du en norsk-tysk ordbok?",
+   "exampleTranslation": "Hast du ein norwegisch-deutsches Wörterbuch?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg slo opp ordet, men fant det ikke.",
+   "de": "Ich schlug das Wort nach, fand es aber nicht."
+  },
+  {
+   "no": "Har du lagt merke til at det er lysere om morgenen nå?",
+   "de": "Hast du bemerkt, dass es morgens jetzt heller ist?"
+  },
+  {
+   "no": "Førerkortet mitt går ut neste år.",
+   "de": "Mein Führerschein läuft nächstes Jahr ab."
+  },
+  {
+   "no": "Kan vi ta opp dette på neste møte?",
+   "de": "Können wir das in der nächsten Besprechung ansprechen?"
+  },
+  {
+   "no": "Hold opp med det der!",
+   "de": "Hör auf damit!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På kontoret",
+   "situation": "Zwei Kollegen sprechen über ein Problem.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Aksel",
+    "B": "Rita"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du funnet ut hvorfor skriveren ikke virker?",
+     "translation": "Hast du herausgefunden, warum der Drucker nicht funktioniert?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg ga opp etter en time. Jeg la merke til at den blinker rødt.",
+     "translation": "Nein, ich habe nach einer Stunde aufgegeben. Mir ist aufgefallen, dass er rot blinkt."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du slått den av og på igjen?",
+     "translation": "Hast du ihn aus- und wieder eingeschaltet?"
+    },
+    {
+     "speaker": "B",
+     "text": "Selvfølgelig. Jeg tror garantien har gått ut.",
+     "translation": "Natürlich. Ich glaube, die Garantie ist abgelaufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Da tar jeg det opp med sjefen på møtet i morgen.",
+     "translation": "Dann spreche ich es morgen in der Besprechung beim Chef an."
+    },
+    {
+     "speaker": "B",
+     "text": "Bra. Det kommer an på budsjettet om vi får ny.",
+     "translation": "Gut. Ob wir einen neuen bekommen, hängt vom Budget ab."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M12-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har funnet ___ hvorfor den ikke virker.",
+   "sentenceTranslation": "Ich habe herausgefunden, warum er nicht funktioniert.",
+   "options": [
+    "ut",
+    "opp",
+    "på"
+   ],
+   "answer": "ut",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E02",
+   "type": "choose_word",
+   "sentence": "Ikke gi ___!",
+   "sentenceTranslation": "Gib nicht auf!",
+   "options": [
+    "opp",
+    "ut",
+    "av"
+   ],
+   "answer": "opp",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg la ikke merke ___ noe.",
+   "sentenceTranslation": "Ich habe nichts bemerkt.",
+   "options": [
+    "til",
+    "på",
+    "av"
+   ],
+   "answer": "til",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E04",
+   "type": "choose_word",
+   "sentence": "Passet mitt går ___ i mai.",
+   "sentenceTranslation": "Mein Pass läuft im Mai ab.",
+   "options": [
+    "ut",
+    "av",
+    "opp"
+   ],
+   "answer": "ut",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det har holdt ___ å regne.",
+   "sentenceTranslation": "Es hat aufgehört zu regnen.",
+   "options": [
+    "opp",
+    "ut",
+    "på"
+   ],
+   "answer": "opp",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E06",
+   "type": "choose_word",
+   "sentence": "Slå ___ ordet i ordboka.",
+   "sentenceTranslation": "Schlag das Wort im Wörterbuch nach.",
+   "options": [
+    "opp",
+    "ut",
+    "ned"
+   ],
+   "answer": "opp",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E07",
+   "type": "choose_word",
+   "sentence": "Det kommer an ___ været.",
+   "sentenceTranslation": "Das hängt vom Wetter ab.",
+   "options": [
+    "på",
+    "av",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E08",
+   "type": "fix_error",
+   "question": "Hun la merke det med en gang.",
+   "accepted": [
+    "Hun la merke til det med en gang."
+   ],
+   "errorKind": "missing",
+   "explanation": "legge merke til.",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E09",
+   "type": "fix_error",
+   "question": "Fristen går ut av på fredag.",
+   "accepted": [
+    "Fristen går ut på fredag."
+   ],
+   "errorKind": "extra",
+   "explanation": "gå ut = ablaufen.",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E10",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Hun slo opp med kjæresten»?",
+   "questionLang": "de",
+   "options": [
+    "Sie machte mit ihrem Freund Schluss.",
+    "Sie schlug ihren Freund.",
+    "Sie schlug mit ihrem Freund etwas nach."
+   ],
+   "answer": "Sie machte mit ihrem Freund Schluss.",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E11",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Se opp!»?",
+   "questionLang": "de",
+   "options": [
+    "Pass auf!",
+    "Schau nach oben!",
+    "Sieh nach!"
+   ],
+   "answer": "Pass auf!",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wir müssen herausfinden, was passiert ist.",
+   "accepted": [
+    "Vi må finne ut hva som skjedde.",
+    "Vi må finne ut hva som har skjedd."
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich möchte ein Problem ansprechen.",
+   "accepted": [
+    "Jeg vil ta opp et problem.",
+    "Jeg vil gjerne ta opp et problem."
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E14",
+   "type": "translate_to_no",
+   "question": "Hör auf damit!",
+   "accepted": [
+    "Hold opp med det!",
+    "Hold opp med det der!",
+    "Slutt med det!"
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E15",
+   "type": "translate_to_de",
+   "question": "Førerkortet mitt går ut neste år.",
+   "accepted": [
+    "Mein Führerschein läuft nächstes Jahr ab."
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E16",
+   "type": "word_input",
+   "question": "herausfinden",
+   "accepted": [
+    "finne ut"
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E17",
+   "type": "word_input",
+   "question": "aufgeben",
+   "accepted": [
+    "gi opp"
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E18",
+   "type": "word_input",
+   "question": "bemerken",
+   "accepted": [
+    "legge merke til"
+   ],
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M12-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was hat Rita bemerkt?",
+   "audio": "Jeg la merke til at den blinker rødt.",
+   "options": [
+    "Dass er rot blinkt",
+    "Dass kein Papier drin ist",
+    "Dass er kaputt ist"
+   ],
+   "answer": "Dass er rot blinkt"
+  },
+  {
+   "id": "B1-M12-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was ist mit der Garantie?",
+   "audio": "Jeg tror garantien har gått ut.",
+   "options": [
+    "Sie ist abgelaufen.",
+    "Sie gilt noch.",
+    "Es gibt keine."
+   ],
+   "answer": "Sie ist abgelaufen."
+  },
+  {
+   "id": "B1-M12-L01-E21",
+   "type": "dictation",
+   "audio": "Jeg har funnet ut hvorfor maskinen ikke virker.",
+   "explanation": "Ich habe herausgefunden, warum die Maschine nicht funktioniert."
+  },
+  {
+   "id": "B1-M12-L01-E22",
+   "type": "dictation",
+   "audio": "Kan vi ta opp dette på neste møte?",
+   "explanation": "Können wir das in der nächsten Besprechung ansprechen?"
+  },
+  {
+   "id": "B1-M12-L01-E23",
+   "type": "open_question",
+   "task": "Erzähle von einem Problem (Technik, Wohnung, Arbeit), das du lösen musstest. 5–7 Sätze mit mindestens fünf Partikelverben (finne ut, gi opp, legge merke til, ta opp, slå av/på, holde opp …).",
+   "useWords": [
+    "jeg la merke til",
+    "jeg prøvde å finne ut",
+    "jeg ga nesten opp",
+    "jeg tok det opp med",
+    "det holdt opp"
+   ],
+   "sample": "En morgen la jeg merke til at det dryppet vann fra taket på badet. Jeg prøvde å finne ut hvor det kom fra, men jeg ga opp etter en time. Jeg slo av vannet og ringte utleieren. Han tok det opp med naboen ovenpå. Det viste seg at vaskemaskinen hans lakk. Etter at rørleggeren hadde vært der, holdt det opp å dryppe.",
+   "criteria": [
+    "Partikelverben korrekt.",
+    "Zeiten korrekt."
+   ]
+  },
+  {
+   "id": "B1-M12-L01-E24",
+   "type": "speak_record",
+   "text": "Jeg ga ikke opp før jeg hadde funnet ut hva problemet var.",
+   "translation": "Ich gab nicht auf, bevor ich herausgefunden hatte, was das Problem war."
+  }
+ ]
+}

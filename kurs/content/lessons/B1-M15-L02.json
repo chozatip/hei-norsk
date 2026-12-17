@@ -1,0 +1,565 @@
+{
+ "id": "B1-M15-L02",
+ "level": "B1",
+ "module": 15,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "For og imot: argumentere",
+ "objectives": [
+  "Argumente ordnen (for det første, dessuten, til slutt)",
+  "Vor- und Nachteile abwägen (på den ene siden – på den andre siden)",
+  "Eine Schlussfolgerung formulieren"
+ ],
+ "prerequisites": [
+  "B1-M15-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-argumentasjon",
+   "title": "Argumente strukturieren",
+   "explanation": [
+    "Aufzählen: For det første … For det andre … Dessuten … (außerdem) I tillegg … (zusätzlich) Til slutt … (schließlich)",
+    "Abwägen: På den ene siden … På den andre siden … – Fordelen er at … Ulempen er at …",
+    "Begründen: fordi / siden + Nebensatz; på grunn av + Substantiv; Grunnen er at …",
+    "Schließen: Derfor mener jeg at … – Alt i alt … (alles in allem) – Konklusjonen min er at …",
+    "Achtung V2: Steht ein Satzadverbial wie «For det første» oder «Dessuten» am Anfang, folgt sofort das Verb: Dessuten ER det billig. Ausnahme: «Fordelen er at …» ist ein ganzer Satz."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Start",
+      "For det første",
+      "Erstens"
+     ],
+     [
+      "Ergänzung",
+      "Dessuten / I tillegg",
+      "Außerdem / Zusätzlich"
+     ],
+     [
+      "Kontrast",
+      "På den andre siden",
+      "Andererseits"
+     ],
+     [
+      "Vorteil",
+      "Fordelen er at …",
+      "Der Vorteil ist, dass …"
+     ],
+     [
+      "Nachteil",
+      "Ulempen er at …",
+      "Der Nachteil ist, dass …"
+     ],
+     [
+      "Schluss",
+      "Alt i alt",
+      "Alles in allem"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "For det første er det billigere å sykle.",
+     "de": "Erstens ist es billiger, Rad zu fahren."
+    },
+    {
+     "no": "Dessuten er det bra for helsa.",
+     "de": "Außerdem ist es gut für die Gesundheit."
+    },
+    {
+     "no": "Alt i alt mener jeg at fordelene er størst.",
+     "de": "Alles in allem bin ich der Meinung, dass die Vorteile überwiegen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dessuten det er billig.",
+     "right": "Dessuten er det billig.",
+     "why": "V2: Verb an zweiter Stelle."
+    },
+    {
+     "wrong": "For det første jeg vil si …",
+     "right": "For det første vil jeg si …",
+     "why": "V2."
+    },
+    {
+     "wrong": "På grunn av det er dyrt …",
+     "right": "Fordi det er dyrt …",
+     "why": "på grunn av + Substantiv, fordi + Satz."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fordel",
+   "gender": "m",
+   "translation": "Vorteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fordelen",
+    "indefPl": "fordeler",
+    "defPl": "fordelene"
+   },
+   "example": "Det har mange fordeler å bo på landet.",
+   "exampleTranslation": "Es hat viele Vorteile, auf dem Land zu wohnen."
+  },
+  {
+   "word": "ulempe",
+   "gender": "m",
+   "translation": "Nachteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulempen",
+    "indefPl": "ulemper",
+    "defPl": "ulempene"
+   },
+   "example": "Ulempen er at det tar lang tid.",
+   "exampleTranslation": "Der Nachteil ist, dass es lange dauert."
+  },
+  {
+   "word": "argument",
+   "gender": "n",
+   "translation": "Argument",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "argumentet",
+    "indefPl": "argumenter",
+    "defPl": "argumentene"
+   },
+   "example": "Det er et sterkt argument.",
+   "exampleTranslation": "Das ist ein starkes Argument."
+  },
+  {
+   "word": "konklusjon",
+   "gender": "m",
+   "translation": "Schlussfolgerung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konklusjonen",
+    "indefPl": "konklusjoner",
+    "defPl": "konklusjonene"
+   },
+   "example": "Hva er konklusjonen din?",
+   "exampleTranslation": "Was ist deine Schlussfolgerung?"
+  },
+  {
+   "word": "for det første",
+   "translation": "erstens",
+   "partOfSpeech": "phrase",
+   "example": "For det første er det for dyrt.",
+   "exampleTranslation": "Erstens ist es zu teuer."
+  },
+  {
+   "word": "dessuten",
+   "translation": "außerdem",
+   "partOfSpeech": "phrase",
+   "example": "Dessuten har jeg ikke tid.",
+   "exampleTranslation": "Außerdem habe ich keine Zeit."
+  },
+  {
+   "word": "i tillegg",
+   "translation": "zusätzlich, darüber hinaus",
+   "partOfSpeech": "phrase",
+   "example": "I tillegg må vi betale for parkering.",
+   "exampleTranslation": "Zusätzlich müssen wir fürs Parken bezahlen."
+  },
+  {
+   "word": "på den ene siden",
+   "translation": "einerseits",
+   "partOfSpeech": "phrase",
+   "example": "På den ene siden er byen spennende.",
+   "exampleTranslation": "Einerseits ist die Stadt spannend."
+  },
+  {
+   "word": "på den andre siden",
+   "translation": "andererseits",
+   "partOfSpeech": "phrase",
+   "example": "På den andre siden er den dyr.",
+   "exampleTranslation": "Andererseits ist sie teuer."
+  },
+  {
+   "word": "alt i alt",
+   "translation": "alles in allem",
+   "partOfSpeech": "phrase",
+   "example": "Alt i alt var det en fin tur.",
+   "exampleTranslation": "Alles in allem war es ein schöner Ausflug."
+  }
+ ],
+ "examples": [
+  {
+   "no": "For det første sparer man penger, og for det andre sparer man tid.",
+   "de": "Erstens spart man Geld, und zweitens spart man Zeit."
+  },
+  {
+   "no": "På den ene siden vil jeg bo i byen, på den andre siden elsker jeg naturen.",
+   "de": "Einerseits möchte ich in der Stadt wohnen, andererseits liebe ich die Natur."
+  },
+  {
+   "no": "Fordelen med hjemmekontor er at man slipper å pendle.",
+   "de": "Der Vorteil des Homeoffice ist, dass man nicht pendeln muss."
+  },
+  {
+   "no": "Ulempen er at man kan bli ensom.",
+   "de": "Der Nachteil ist, dass man einsam werden kann."
+  },
+  {
+   "no": "Alt i alt tror jeg at en blanding er best.",
+   "de": "Alles in allem glaube ich, dass eine Mischung am besten ist."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M15-L02-E01",
+   "type": "reading",
+   "title": "Hjemmekontor – ja eller nei?",
+   "text": [
+    {
+     "no": "Etter pandemien jobber mange nordmenn hjemmefra en eller to dager i uka.",
+     "de": "Nach der Pandemie arbeiten viele Norweger ein oder zwei Tage pro Woche von zu Hause."
+    },
+    {
+     "no": "På den ene siden sparer de tid fordi de slipper å pendle, og mange sier at de får mer gjort.",
+     "de": "Einerseits sparen sie Zeit, weil sie nicht pendeln müssen, und viele sagen, dass sie mehr schaffen."
+    },
+    {
+     "no": "Dessuten blir det mindre trafikk og mindre forurensning.",
+     "de": "Außerdem gibt es weniger Verkehr und weniger Umweltverschmutzung."
+    },
+    {
+     "no": "På den andre siden savner mange kollegaene sine, og noen synes det er vanskelig å skille mellom jobb og fritid.",
+     "de": "Andererseits vermissen viele ihre Kollegen, und manche finden es schwierig, zwischen Arbeit und Freizeit zu trennen."
+    },
+    {
+     "no": "Alt i alt ser det ut til at de fleste foretrekker en blanding av kontor og hjemmekontor.",
+     "de": "Alles in allem scheint es, dass die meisten eine Mischung aus Büro und Homeoffice bevorzugen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie oft arbeiten viele von zu Hause?",
+     "options": [
+      "Ein bis zwei Tage pro Woche",
+      "Jeden Tag",
+      "Nie"
+     ],
+     "answer": "Ein bis zwei Tage pro Woche"
+    },
+    {
+     "q": "Welcher Vorteil wird NICHT genannt?",
+     "options": [
+      "Höheres Gehalt",
+      "Weniger Verkehr",
+      "Zeitersparnis"
+     ],
+     "answer": "Höheres Gehalt"
+    },
+    {
+     "q": "Was bevorzugen die meisten?",
+     "options": [
+      "Eine Mischung",
+      "Nur Büro",
+      "Nur Homeoffice"
+     ],
+     "answer": "Eine Mischung"
+    }
+   ]
+  },
+  {
+   "id": "B1-M15-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ er det billigere å sykle.",
+   "sentenceTranslation": "Erstens ist es billiger, Rad zu fahren.",
+   "options": [
+    "For det første",
+    "Først og fremst at",
+    "Til slutt"
+   ],
+   "answer": "For det første",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E03",
+   "type": "choose_word",
+   "sentence": "___ er det bra for helsa.",
+   "sentenceTranslation": "Außerdem ist es gut für die Gesundheit.",
+   "options": [
+    "Dessuten",
+    "Derimot",
+    "Selv om"
+   ],
+   "answer": "Dessuten",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E04",
+   "type": "choose_word",
+   "sentence": "På den ene siden er det praktisk, på den ___ siden er det dyrt.",
+   "sentenceTranslation": "Einerseits ist es praktisch, andererseits ist es teuer.",
+   "options": [
+    "andre",
+    "annen",
+    "neste"
+   ],
+   "answer": "andre",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ er at man kan bli ensom.",
+   "sentenceTranslation": "Der Nachteil ist, dass man einsam werden kann.",
+   "options": [
+    "Ulempen",
+    "Fordelen",
+    "Argumentet"
+   ],
+   "answer": "Ulempen",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E06",
+   "type": "choose_word",
+   "sentence": "___ var det en vellykket dag.",
+   "sentenceTranslation": "Alles in allem war es ein gelungener Tag.",
+   "options": [
+    "Alt i alt",
+    "I tillegg",
+    "For det første"
+   ],
+   "answer": "Alt i alt",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E07",
+   "type": "build_sentence",
+   "question": "Außerdem ist es billig.",
+   "tokens": [
+    "Dessuten",
+    "er",
+    "det",
+    "billig",
+    "."
+   ],
+   "distractors": [
+    "det er"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E08",
+   "type": "build_sentence",
+   "question": "Erstens möchte ich etwas sagen.",
+   "tokens": [
+    "For",
+    "det",
+    "første",
+    "vil",
+    "jeg",
+    "si",
+    "noe",
+    "."
+   ],
+   "distractors": [
+    "jeg vil"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E09",
+   "type": "build_sentence",
+   "question": "Alles in allem bin ich zufrieden.",
+   "tokens": [
+    "Alt",
+    "i",
+    "alt",
+    "er",
+    "jeg",
+    "fornøyd",
+    "."
+   ],
+   "distractors": [
+    "jeg er"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E10",
+   "type": "fix_error",
+   "question": "Dessuten det er bra for miljøet.",
+   "accepted": [
+    "Dessuten er det bra for miljøet."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Verb an zweiter Stelle.",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E11",
+   "type": "fix_error",
+   "question": "I tillegg vi må betale for parkering.",
+   "accepted": [
+    "I tillegg må vi betale for parkering."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E12",
+   "type": "fix_error",
+   "question": "På den ene siden det er spennende.",
+   "accepted": [
+    "På den ene siden er det spennende."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E13",
+   "type": "gap_fill",
+   "sentence": "Vi tok bussen ___ snøstormen.",
+   "sentenceTranslation": "Wir nahmen wegen des Schneesturms den Bus.",
+   "accepted": [
+    "på grunn av"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E14",
+   "type": "gap_fill",
+   "sentence": "Vi tok bussen ___ det snødde så mye.",
+   "sentenceTranslation": "Wir nahmen den Bus, weil es so viel schneite.",
+   "accepted": [
+    "fordi",
+    "siden"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E15",
+   "type": "translate_to_no",
+   "question": "Der Vorteil ist, dass man Zeit spart.",
+   "accepted": [
+    "Fordelen er at man sparer tid.",
+    "Fordelen er at en sparer tid."
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E16",
+   "type": "translate_to_no",
+   "question": "Andererseits ist es teuer.",
+   "accepted": [
+    "På den andre siden er det dyrt."
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E17",
+   "type": "translate_to_no",
+   "question": "Zusätzlich müssen wir parken.",
+   "accepted": [
+    "I tillegg må vi parkere."
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E18",
+   "type": "translate_to_de",
+   "question": "Alt i alt tror jeg at en blanding er best.",
+   "accepted": [
+    "Alles in allem glaube ich, dass eine Mischung am besten ist."
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E19",
+   "type": "word_input",
+   "question": "Vorteil",
+   "accepted": [
+    "fordel"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E20",
+   "type": "word_input",
+   "question": "Nachteil",
+   "accepted": [
+    "ulempe"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M15-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Warum sparen sie Zeit?",
+   "audio": "De sparer tid fordi de slipper å pendle.",
+   "options": [
+    "Sie müssen nicht pendeln.",
+    "Sie arbeiten weniger.",
+    "Sie haben ein Auto."
+   ],
+   "answer": "Sie müssen nicht pendeln."
+  },
+  {
+   "id": "B1-M15-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was vermissen viele?",
+   "audio": "På den andre siden savner mange kollegaene sine.",
+   "options": [
+    "Ihre Kollegen",
+    "Ihr Büro",
+    "Die Kantine"
+   ],
+   "answer": "Ihre Kollegen"
+  },
+  {
+   "id": "B1-M15-L02-E23",
+   "type": "dictation",
+   "audio": "Fordelen med hjemmekontor er at man slipper å pendle.",
+   "explanation": "Der Vorteil des Homeoffice ist, dass man nicht pendeln muss."
+  },
+  {
+   "id": "B1-M15-L02-E24",
+   "type": "dictation",
+   "audio": "Dessuten blir det mindre trafikk.",
+   "explanation": "Außerdem gibt es weniger Verkehr."
+  },
+  {
+   "id": "B1-M15-L02-E25",
+   "type": "write_essay",
+   "task": "Auto oder öffentlicher Verkehr in der Stadt? Schreibe einen argumentierenden Text (100–120 Wörter) mit Einleitung, Vor- und Nachteilen und Schluss. Benutze mindestens fünf Strukturwörter der Lektion.",
+   "useWords": [
+    "for det første",
+    "dessuten",
+    "på den ene siden",
+    "på den andre siden",
+    "alt i alt"
+   ],
+   "sample": "Mange bruker bil i byen hver dag, men er det lurt? På den ene siden er bilen praktisk. Man kommer seg raskt fra dør til dør, og det er lett å frakte tunge ting. På den andre siden er det mange ulemper. For det første er det dyrt med bompenger og parkering. For det andre skaper bilene kø og forurensning. Dessuten er kollektivtrafikken i de fleste norske byer god og går ofte. I tillegg får man litt mosjon når man går til holdeplassen. Alt i alt mener jeg at man bør la bilen stå i byen og heller ta buss, trikk eller sykkel.",
+   "criteria": [
+    "Klare Struktur.",
+    "V2 nach Strukturwörtern.",
+    "Begründungen."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M15-L02-E26",
+   "type": "speak_record",
+   "text": "For det første er det billigere, og dessuten er det bra for miljøet.",
+   "translation": "Erstens ist es billiger, und außerdem ist es gut für die Umwelt."
+  }
+ ]
+}

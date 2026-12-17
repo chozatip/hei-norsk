@@ -1,0 +1,565 @@
+{
+ "id": "B1-M14-L03",
+ "level": "B1",
+ "module": 14,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Uhøflig og misforstått: Präfixe",
+ "objectives": [
+  "Negative Präfixe (u-, mis-, van-) benutzen",
+  "Präfixe wie gjen-, sam-, selv- verstehen",
+  "Gegenteile mit Präfixen bilden"
+ ],
+ "prerequisites": [
+  "B1-M14-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-prefiks",
+   "title": "Präfixe",
+   "explanation": [
+    "u- (un-): høflig → uhøflig, vanlig → uvanlig, mulig → umulig, rettferdig → urettferdig, enig → uenig.",
+    "mis- (miss-): forstå → misforstå (missverstehen), fornøyd → misfornøyd, bruke → misbruke.",
+    "van- (abwertend, «schlecht», selten): vanskjøtte (vernachlässigen), vanry (schlechter Ruf).",
+    "gjen- (wieder): gjenbruk (Wiederverwendung), gjenta (wiederholen), gjenkjenne (wiedererkennen).",
+    "sam- (zusammen): samarbeid (Zusammenarbeit), samfunn (Gesellschaft), samboer (Lebenspartner).",
+    "selv- (selbst): selvstendig (selbstständig), selvtillit (Selbstvertrauen), selvfølgelig.",
+    "for- (oft ver-): forklare, forsvinne, forandre, forby."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Gegenteil",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "høflig",
+      "uhøflig",
+      "unhöflich"
+     ],
+     [
+      "mulig",
+      "umulig",
+      "unmöglich"
+     ],
+     [
+      "enig",
+      "uenig",
+      "uneinig"
+     ],
+     [
+      "forstå",
+      "misforstå",
+      "missverstehen"
+     ],
+     [
+      "fornøyd",
+      "misfornøyd",
+      "unzufrieden"
+     ],
+     [
+      "avhengig",
+      "uavhengig",
+      "unabhängig"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var uhøflig å ikke svare.",
+     "de": "Es war unhöflich, nicht zu antworten."
+    },
+    {
+     "no": "Jeg tror du har misforstått meg.",
+     "de": "Ich glaube, du hast mich missverstanden."
+    },
+    {
+     "no": "Vi er opptatt av gjenbruk.",
+     "de": "Uns ist Wiederverwendung wichtig."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "ikkehøflig",
+     "right": "uhøflig",
+     "why": "Präfix u-."
+    },
+    {
+     "wrong": "Jeg forstod deg mis.",
+     "right": "Jeg misforsto deg.",
+     "why": "Präfix gehört zum Verb."
+    },
+    {
+     "wrong": "unmulig",
+     "right": "umulig",
+     "why": "Präfix u-, nicht un-."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "uhøflig",
+   "translation": "unhöflich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uhøflig",
+    "plural": "uhøflige"
+   },
+   "example": "Det er uhøflig å avbryte.",
+   "exampleTranslation": "Es ist unhöflich zu unterbrechen."
+  },
+  {
+   "word": "umulig",
+   "translation": "unmöglich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "umulig",
+    "plural": "umulige"
+   },
+   "example": "Det er umulig å få billetter.",
+   "exampleTranslation": "Es ist unmöglich, Karten zu bekommen."
+  },
+  {
+   "word": "uenig",
+   "translation": "anderer Meinung",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uenig",
+    "plural": "uenige"
+   },
+   "example": "Jeg er uenig med deg.",
+   "exampleTranslation": "Ich bin anderer Meinung als du."
+  },
+  {
+   "word": "urettferdig",
+   "translation": "ungerecht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "urettferdig",
+    "plural": "urettferdige"
+   },
+   "example": "Det er urettferdig!",
+   "exampleTranslation": "Das ist ungerecht!"
+  },
+  {
+   "word": "misfornøyd",
+   "translation": "unzufrieden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "misfornøyd",
+    "plural": "misfornøyde"
+   },
+   "example": "Kundene var misfornøyde.",
+   "exampleTranslation": "Die Kunden waren unzufrieden."
+  },
+  {
+   "word": "selvstendig",
+   "translation": "selbstständig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "selvstendig",
+    "plural": "selvstendige"
+   },
+   "example": "Hun er veldig selvstendig.",
+   "exampleTranslation": "Sie ist sehr selbstständig."
+  },
+  {
+   "word": "uavhengig",
+   "translation": "unabhängig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uavhengig",
+    "plural": "uavhengige"
+   },
+   "example": "Norge ble uavhengig i 1905.",
+   "exampleTranslation": "Norwegen wurde 1905 unabhängig."
+  },
+  {
+   "word": "misforstå",
+   "translation": "missverstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "misforstår",
+    "preteritum": "misforsto",
+    "perfektum": "har misforstått"
+   },
+   "example": "Ikke misforstå meg!",
+   "exampleTranslation": "Versteh mich nicht falsch!"
+  },
+  {
+   "word": "gjenbruk",
+   "gender": "m",
+   "translation": "Wiederverwendung, Recycling",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Gjenbruk er bra for miljøet.",
+   "exampleTranslation": "Wiederverwendung ist gut für die Umwelt."
+  },
+  {
+   "word": "samboer",
+   "gender": "m",
+   "translation": "Lebenspartner(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "samboeren",
+    "indefPl": "samboere",
+    "defPl": "samboerne"
+   },
+   "example": "Samboeren min heter Lars.",
+   "exampleTranslation": "Mein Lebenspartner heißt Lars."
+  },
+  {
+   "word": "selvtillit",
+   "gender": "m",
+   "translation": "Selbstvertrauen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hun har god selvtillit.",
+   "exampleTranslation": "Sie hat ein gutes Selbstvertrauen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er helt umulig å parkere i sentrum.",
+   "de": "Es ist völlig unmöglich, im Zentrum zu parken."
+  },
+  {
+   "no": "Vi er uenige om mye, men vi er gode venner.",
+   "de": "Wir sind uns in vielem uneinig, aber wir sind gute Freunde."
+  },
+  {
+   "no": "Mange er misfornøyde med de nye reglene.",
+   "de": "Viele sind mit den neuen Regeln unzufrieden."
+  },
+  {
+   "no": "Jeg kjøper nesten alle klærne mine på gjenbruk.",
+   "de": "Ich kaufe fast alle meine Kleider secondhand."
+  },
+  {
+   "no": "Samboeren min og jeg har bodd sammen i fem år.",
+   "de": "Mein Lebenspartner und ich wohnen seit fünf Jahren zusammen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M14-L03-E01",
+   "type": "reading",
+   "title": "Samboerskap i Norge",
+   "text": [
+    {
+     "no": "I Norge er det svært vanlig å bo sammen uten å være gift.",
+     "de": "In Norwegen ist es sehr üblich, zusammenzuleben, ohne verheiratet zu sein."
+    },
+    {
+     "no": "Over halvparten av alle barn blir født av foreldre som er samboere.",
+     "de": "Über die Hälfte aller Kinder wird von Eltern geboren, die unverheiratet zusammenleben."
+    },
+    {
+     "no": "Mange synes det er unødvendig å gifte seg, og det er ikke uvanlig å være samboere i tjue år.",
+     "de": "Viele finden es unnötig zu heiraten, und es ist nicht ungewöhnlich, zwanzig Jahre unverheiratet zusammenzuleben."
+    },
+    {
+     "no": "Men samboere har ikke de samme rettighetene som ektefeller, for eksempel når det gjelder arv.",
+     "de": "Aber unverheiratete Paare haben nicht dieselben Rechte wie Ehepartner, zum Beispiel beim Erbe."
+    },
+    {
+     "no": "Det er derfor lurt å skrive en samboeravtale – selv om mange synes det er uromantisk.",
+     "de": "Deshalb ist es klug, einen Partnerschaftsvertrag zu schreiben – auch wenn viele das unromantisch finden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Kinder haben unverheiratete Eltern?",
+     "options": [
+      "Über die Hälfte",
+      "Etwa ein Viertel",
+      "Fast keine"
+     ],
+     "answer": "Über die Hälfte"
+    },
+    {
+     "q": "Wo haben samboere weniger Rechte?",
+     "options": [
+      "Beim Erbe",
+      "Bei der Steuer",
+      "Beim Wohnen"
+     ],
+     "answer": "Beim Erbe"
+    },
+    {
+     "q": "Was wird empfohlen?",
+     "options": [
+      "Einen Partnerschaftsvertrag",
+      "Schnell zu heiraten",
+      "Getrennt zu wohnen"
+     ],
+     "answer": "Einen Partnerschaftsvertrag"
+    }
+   ]
+  },
+  {
+   "id": "B1-M14-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det er ___ å avbryte.",
+   "sentenceTranslation": "Es ist unhöflich zu unterbrechen.",
+   "options": [
+    "uhøflig",
+    "ikke høflig",
+    "mishøflig"
+   ],
+   "answer": "uhøflig",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg tror du har ___ meg.",
+   "sentenceTranslation": "Ich glaube, du hast mich missverstanden.",
+   "options": [
+    "misforstått",
+    "uforstått",
+    "forstått mis"
+   ],
+   "answer": "misforstått",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ å få billetter.",
+   "sentenceTranslation": "Es ist unmöglich, Karten zu bekommen.",
+   "options": [
+    "umulig",
+    "unmulig",
+    "mismulig"
+   ],
+   "answer": "umulig",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E05",
+   "type": "choose_word",
+   "sentence": "Kundene var ___.",
+   "sentenceTranslation": "Die Kunden waren unzufrieden.",
+   "options": [
+    "misfornøyde",
+    "ufornøyde",
+    "misfornøyd"
+   ],
+   "answer": "misfornøyde",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E06",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ med deg.",
+   "sentenceTranslation": "Ich bin anderer Meinung als du.",
+   "options": [
+    "uenig",
+    "misenig",
+    "ikke enig ikke"
+   ],
+   "answer": "uenig",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E07",
+   "type": "choose_word",
+   "sentence": "Norge ble ___ i 1905.",
+   "sentenceTranslation": "Norwegen wurde 1905 unabhängig.",
+   "options": [
+    "uavhengig",
+    "avhengig",
+    "misavhengig"
+   ],
+   "answer": "uavhengig",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E08",
+   "type": "fix_error",
+   "question": "Det er unmulig.",
+   "accepted": [
+    "Det er umulig."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Präfix u-.",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E09",
+   "type": "fix_error",
+   "question": "Han var veldig ikke høflig.",
+   "accepted": [
+    "Han var veldig uhøflig."
+   ],
+   "errorKind": "word",
+   "explanation": "Gegenteil mit u-.",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E10",
+   "type": "make_question",
+   "prompt": "Gegenteil",
+   "question": "vanlig (Gegenteil)",
+   "questionNote": "Bilde das Gegenteil.",
+   "accepted": [
+    "uvanlig"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E11",
+   "type": "make_question",
+   "prompt": "Gegenteil",
+   "question": "rettferdig (Gegenteil)",
+   "questionNote": "Bilde das Gegenteil.",
+   "accepted": [
+    "urettferdig"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E12",
+   "type": "make_question",
+   "prompt": "Präfix",
+   "question": "forstå (falsch verstehen)",
+   "questionNote": "Bilde das Verb mit Präfix.",
+   "accepted": [
+    "misforstå"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E13",
+   "type": "translate_to_no",
+   "question": "Versteh mich nicht falsch!",
+   "accepted": [
+    "Ikke misforstå meg!"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E14",
+   "type": "translate_to_no",
+   "question": "Das ist ungerecht!",
+   "accepted": [
+    "Det er urettferdig!"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E15",
+   "type": "translate_to_no",
+   "question": "Sie hat ein gutes Selbstvertrauen.",
+   "accepted": [
+    "Hun har god selvtillit."
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E16",
+   "type": "translate_to_de",
+   "question": "Jeg kjøper nesten alle klærne mine på gjenbruk.",
+   "accepted": [
+    "Ich kaufe fast alle meine Kleider secondhand.",
+    "Ich kaufe fast alle meine Kleider gebraucht."
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E17",
+   "type": "word_input",
+   "question": "selbstständig",
+   "accepted": [
+    "selvstendig"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E18",
+   "type": "word_input",
+   "question": "Lebenspartner",
+   "accepted": [
+    "samboer"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E19",
+   "type": "word_input",
+   "question": "unabhängig",
+   "accepted": [
+    "uavhengig"
+   ],
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M14-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was ist in Norwegen üblich?",
+   "audio": "I Norge er det svært vanlig å bo sammen uten å være gift.",
+   "options": [
+    "Unverheiratet zusammenzuleben",
+    "Früh zu heiraten",
+    "Allein zu wohnen"
+   ],
+   "answer": "Unverheiratet zusammenzuleben"
+  },
+  {
+   "id": "B1-M14-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie finden viele einen Partnerschaftsvertrag?",
+   "audio": "Selv om mange synes det er uromantisk.",
+   "options": [
+    "Unromantisch",
+    "Notwendig",
+    "Teuer"
+   ],
+   "answer": "Unromantisch"
+  },
+  {
+   "id": "B1-M14-L03-E22",
+   "type": "dictation",
+   "audio": "Det var uhøflig å ikke svare.",
+   "explanation": "Es war unhöflich, nicht zu antworten."
+  },
+  {
+   "id": "B1-M14-L03-E23",
+   "type": "dictation",
+   "audio": "Mange er misfornøyde med de nye reglene.",
+   "explanation": "Viele sind mit den neuen Regeln unzufrieden."
+  },
+  {
+   "id": "B1-M14-L03-E24",
+   "type": "write_essay",
+   "task": "Was findest du in deinem Alltag oder in Norwegen ungewöhnlich, unhöflich, ungerecht oder unmöglich? Schreibe 80–100 Wörter mit mindestens sechs Wörtern mit Präfix (u-, mis-, sam-, selv-, gjen-).",
+   "useWords": [
+    "uvanlig",
+    "uhøflig",
+    "urettferdig",
+    "umulig",
+    "misforstått",
+    "selvfølgelig"
+   ],
+   "sample": "Da jeg kom til Norge, var mye uvanlig for meg. For eksempel syntes jeg det var uhøflig at folk ikke sa «unnskyld» når de gikk forbi meg på bussen. Senere forsto jeg at jeg hadde misforstått: Nordmenn er ikke uhøflige, de er bare stille. Det jeg synes er urettferdig, er at det er nesten umulig å finne en leilighet uten å ha fast jobb. Men jeg elsker gjenbruksbutikkene, og samarbeidet på jobben fungerer veldig bra. Selvfølgelig savner jeg brødet hjemmefra!",
+   "criteria": [
+    "Präfixwörter korrekt.",
+    "Zusammenhängender Text."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M14-L03-E25",
+   "type": "speak_record",
+   "text": "Det er ikke uhøflig, du har bare misforstått.",
+   "translation": "Das ist nicht unhöflich, du hast es nur missverstanden."
+  }
+ ]
+}

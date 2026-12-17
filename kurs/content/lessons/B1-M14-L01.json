@@ -1,0 +1,577 @@
+{
+ "id": "B1-M14-L01",
+ "level": "B1",
+ "module": 14,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Barnehage og arbeidsplass: Komposita",
+ "objectives": [
+  "Zusammengesetzte Wörter bilden und verstehen",
+  "Das Genus eines Kompositums bestimmen",
+  "Fugenelemente (-s-, -e-) und Zusammenschreibung beachten"
+ ],
+ "prerequisites": [
+  "B1-M13-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-sammensetning",
+   "title": "Komposita",
+   "explanation": [
+    "Wie im Deutschen: Bestimmungswort + Grundwort: barn + hage = barnehage (Kindergarten), sykkel + vei = sykkelvei.",
+    "Das Genus richtet sich nach dem LETZTEN Teil: et hus → et sykehus; ei bok → ei lærebok; en plass → en arbeidsplass.",
+    "Fugen: oft -s- (arbeidsplass, fødselsdag), manchmal -e- (barnehage, juletre, gravemaskin), oft nichts (bokhylle, kjøleskap). Es gibt keine sichere Regel – lerne Wörter mit Fuge.",
+    "Komposita werden ZUSAMMEN geschrieben! Getrennt ändert sich die Bedeutung: røykfritt (rauchfrei) – røyk fritt (rauch frei = Rauchen erlaubt!). Dieser Fehler heißt «særskriving».",
+    "Mehrteilig: sykehus + parkering + plass = sykehusparkeringsplass."
+   ],
+   "table": {
+    "head": [
+     "Teile",
+     "Kompositum",
+     "Genus"
+    ],
+    "rows": [
+     [
+      "barn + hage",
+      "en barnehage",
+      "m (hage)"
+     ],
+     [
+      "arbeid + plass",
+      "en arbeidsplass",
+      "m (plass)"
+     ],
+     [
+      "lære + bok",
+      "ei lærebok",
+      "f (bok)"
+     ],
+     [
+      "syk(e) + hus",
+      "et sykehus",
+      "n (hus)"
+     ],
+     [
+      "kjøle + skap",
+      "et kjøleskap",
+      "n (skap)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Barna går i barnehagen til klokka fire.",
+     "de": "Die Kinder gehen bis vier Uhr in den Kindergarten."
+    },
+    {
+     "no": "Vi har fått ny arbeidsplass i sentrum.",
+     "de": "Wir haben einen neuen Arbeitsplatz im Zentrum."
+    },
+    {
+     "no": "Her er det røykfritt.",
+     "de": "Hier ist Rauchen verboten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en sykehus",
+     "right": "et sykehus",
+     "why": "Genus nach dem letzten Teil (et hus)."
+    },
+    {
+     "wrong": "barne hage",
+     "right": "barnehage",
+     "why": "Komposita zusammenschreiben."
+    },
+    {
+     "wrong": "arbeidplass",
+     "right": "arbeidsplass",
+     "why": "Fugen-s."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "barnehage",
+   "gender": "m",
+   "translation": "Kindergarten",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barnehagen",
+    "indefPl": "barnehager",
+    "defPl": "barnehagene"
+   },
+   "example": "Hun jobber i en barnehage.",
+   "exampleTranslation": "Sie arbeitet in einem Kindergarten."
+  },
+  {
+   "word": "arbeidsplass",
+   "gender": "m",
+   "translation": "Arbeitsplatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidsplassen",
+    "indefPl": "arbeidsplasser",
+    "defPl": "arbeidsplassene"
+   },
+   "example": "Fabrikken gir 200 arbeidsplasser.",
+   "exampleTranslation": "Die Fabrik schafft 200 Arbeitsplätze."
+  },
+  {
+   "word": "sykehus",
+   "gender": "n",
+   "translation": "Krankenhaus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykehuset",
+    "indefPl": "sykehus",
+    "defPl": "sykehusene"
+   },
+   "example": "Hun ligger på sykehuset.",
+   "exampleTranslation": "Sie liegt im Krankenhaus."
+  },
+  {
+   "word": "fødselsdag",
+   "gender": "m",
+   "translation": "Geburtstag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fødselsdagen",
+    "indefPl": "fødselsdager",
+    "defPl": "fødselsdagene"
+   },
+   "example": "Gratulerer med fødselsdagen!",
+   "exampleTranslation": "Herzlichen Glückwunsch zum Geburtstag!"
+  },
+  {
+   "word": "kjøleskap",
+   "gender": "n",
+   "translation": "Kühlschrank",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøleskapet",
+    "indefPl": "kjøleskap",
+    "defPl": "kjøleskapene"
+   },
+   "example": "Melka står i kjøleskapet.",
+   "exampleTranslation": "Die Milch steht im Kühlschrank."
+  },
+  {
+   "word": "lærebok",
+   "gender": "f",
+   "translation": "Lehrbuch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "læreboka",
+    "indefPl": "lærebøker",
+    "defPl": "lærebøkene",
+    "defSgAlt": "læreboken"
+   },
+   "example": "Ta med læreboka i morgen.",
+   "exampleTranslation": "Bring morgen das Lehrbuch mit."
+  },
+  {
+   "word": "juletre",
+   "gender": "n",
+   "translation": "Weihnachtsbaum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "juletreet",
+    "indefPl": "juletrær",
+    "defPl": "juletrærne"
+   },
+   "example": "Vi pynter juletreet lille julaften.",
+   "exampleTranslation": "Wir schmücken den Weihnachtsbaum am 23. Dezember."
+  },
+  {
+   "word": "sykkelvei",
+   "gender": "m",
+   "translation": "Radweg",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykkelveien",
+    "indefPl": "sykkelveier",
+    "defPl": "sykkelveiene"
+   },
+   "example": "Det er en ny sykkelvei langs fjorden.",
+   "exampleTranslation": "Es gibt einen neuen Radweg am Fjord entlang."
+  },
+  {
+   "word": "røykfri",
+   "translation": "rauchfrei",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "røykfritt",
+    "plural": "røykfrie"
+   },
+   "example": "Hotellet er helt røykfritt.",
+   "exampleTranslation": "Das Hotel ist komplett rauchfrei."
+  },
+  {
+   "word": "særskriving",
+   "gender": "m",
+   "translation": "Getrenntschreibung (Fehler)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "særskrivingen",
+    "indefPl": "særskrivinger",
+    "defPl": "særskrivingene"
+   },
+   "example": "Særskriving er en vanlig feil.",
+   "exampleTranslation": "Getrenntschreibung ist ein häufiger Fehler."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kjøleskapet er tomt – vi må handle.",
+   "de": "Der Kühlschrank ist leer – wir müssen einkaufen."
+  },
+  {
+   "no": "Sykkelveien går helt til sentrum.",
+   "de": "Der Radweg führt bis ins Zentrum."
+  },
+  {
+   "no": "Vi feiret fødselsdagen hennes med bløtkake.",
+   "de": "Wir feierten ihren Geburtstag mit Sahnetorte."
+  },
+  {
+   "no": "Lærebøkene er dyre i år.",
+   "de": "Die Lehrbücher sind dieses Jahr teuer."
+  },
+  {
+   "no": "Pass på særskriving: «lammelår» og «lamme lår» er ikke det samme!",
+   "de": "Achte auf Getrenntschreibung: «Lammkeule» und «gelähmte Oberschenkel» sind nicht dasselbe!"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M14-L01-E01",
+   "type": "reading",
+   "title": "Særskriving kan være morsomt",
+   "text": [
+    {
+     "no": "På norsk skriver man sammensatte ord i ett ord, akkurat som på tysk.",
+     "de": "Im Norwegischen schreibt man zusammengesetzte Wörter in einem Wort, genau wie im Deutschen."
+    },
+    {
+     "no": "Hvis man skriver dem hver for seg, kan betydningen endre seg helt.",
+     "de": "Wenn man sie getrennt schreibt, kann sich die Bedeutung völlig ändern."
+    },
+    {
+     "no": "Et kjent eksempel er et skilt på en restaurant: «Røyk fritt». Det betyr at man kan røyke – men de mente det motsatte!",
+     "de": "Ein bekanntes Beispiel ist ein Schild in einem Restaurant: «Røyk fritt». Das bedeutet, man darf rauchen – aber sie meinten das Gegenteil!"
+    },
+    {
+     "no": "Et annet eksempel er «lammelår» (kjøtt) og «lamme lår» (bein som ikke kan bevege seg).",
+     "de": "Ein anderes Beispiel ist «lammelår» (Fleisch) und «lamme lår» (Beine, die sich nicht bewegen können)."
+    },
+    {
+     "no": "Språkrådet har til og med laget en kampanje mot særskriving.",
+     "de": "Der Sprachrat hat sogar eine Kampagne gegen Getrenntschreibung gemacht."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was bedeutet «Røyk fritt» wirklich?",
+     "options": [
+      "Rauchen erlaubt",
+      "Rauchfrei",
+      "Rauchen kostenlos"
+     ],
+     "answer": "Rauchen erlaubt"
+    },
+    {
+     "q": "Was ist «lammelår»?",
+     "options": [
+      "Lammkeule (Fleisch)",
+      "Gelähmte Beine",
+      "Ein Lammfell"
+     ],
+     "answer": "Lammkeule (Fleisch)"
+    },
+    {
+     "q": "Wer hat eine Kampagne gemacht?",
+     "options": [
+      "Der Sprachrat",
+      "Die Restaurants",
+      "Die Schulen"
+     ],
+     "answer": "Der Sprachrat"
+    }
+   ]
+  },
+  {
+   "id": "B1-M14-L01-E02",
+   "type": "choose_word",
+   "sentence": "Barna går i ___.",
+   "sentenceTranslation": "Die Kinder gehen in den Kindergarten.",
+   "options": [
+    "barnehagen",
+    "barne hagen",
+    "barnshagen"
+   ],
+   "answer": "barnehagen",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun ligger på ___.",
+   "sentenceTranslation": "Sie liegt im Krankenhaus.",
+   "options": [
+    "sykehuset",
+    "sykehusen",
+    "syke huset"
+   ],
+   "answer": "sykehuset",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E04",
+   "type": "choose_word",
+   "sentence": "Fabrikken gir mange ___.",
+   "sentenceTranslation": "Die Fabrik schafft viele Arbeitsplätze.",
+   "options": [
+    "arbeidsplasser",
+    "arbeidplasser",
+    "arbeids plasser"
+   ],
+   "answer": "arbeidsplasser",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E05",
+   "type": "choose_word",
+   "sentence": "Gratulerer med ___!",
+   "sentenceTranslation": "Herzlichen Glückwunsch zum Geburtstag!",
+   "options": [
+    "fødselsdagen",
+    "fødseldagen",
+    "fødsels dagen"
+   ],
+   "answer": "fødselsdagen",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E06",
+   "type": "choose_word",
+   "sentence": "Melka står i ___.",
+   "sentenceTranslation": "Die Milch steht im Kühlschrank.",
+   "options": [
+    "kjøleskapet",
+    "kjøleskapen",
+    "kjøle skapet"
+   ],
+   "answer": "kjøleskapet",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E07",
+   "type": "choose_word",
+   "prompt": "Genus",
+   "question": "Welches Genus hat «sykehus»?",
+   "questionLang": "de",
+   "options": [
+    "et (Neutrum)",
+    "en (Maskulinum)",
+    "ei (Femininum)"
+   ],
+   "answer": "et (Neutrum)",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E08",
+   "type": "choose_word",
+   "prompt": "Genus",
+   "question": "Welches Genus hat «lærebok»?",
+   "questionLang": "de",
+   "options": [
+    "ei / en (Femininum)",
+    "et (Neutrum)",
+    "Es gibt keins."
+   ],
+   "answer": "ei / en (Femininum)",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E09",
+   "type": "fix_error",
+   "question": "Hotellet er røyk fritt.",
+   "accepted": [
+    "Hotellet er røykfritt."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Komposita zusammenschreiben.",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E10",
+   "type": "fix_error",
+   "question": "Vi har en ny sykehus i byen.",
+   "accepted": [
+    "Vi har et nytt sykehus i byen."
+   ],
+   "errorKind": "gender",
+   "explanation": "Genus nach dem letzten Teil: et hus.",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E11",
+   "type": "fix_error",
+   "question": "Han har mistet arbeidplassen sin.",
+   "accepted": [
+    "Han har mistet arbeidsplassen sin."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Fugen-s: arbeidsplass.",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E12",
+   "type": "noun_form",
+   "question": "juletre",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "juletrær"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E13",
+   "type": "noun_form",
+   "question": "lærebok",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "lærebøker"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E14",
+   "type": "translate_to_no",
+   "question": "Der Kühlschrank ist leer.",
+   "accepted": [
+    "Kjøleskapet er tomt."
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E15",
+   "type": "translate_to_no",
+   "question": "Es gibt einen neuen Radweg.",
+   "accepted": [
+    "Det er en ny sykkelvei.",
+    "Det finnes en ny sykkelvei."
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E16",
+   "type": "translate_to_no",
+   "question": "Wir schmücken den Weihnachtsbaum.",
+   "accepted": [
+    "Vi pynter juletreet."
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E17",
+   "type": "translate_to_de",
+   "question": "Pass på særskriving!",
+   "accepted": [
+    "Achte auf Getrenntschreibung!",
+    "Pass auf, dass du nicht getrennt schreibst!"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E18",
+   "type": "word_input",
+   "question": "Kindergarten",
+   "accepted": [
+    "barnehage"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E19",
+   "type": "word_input",
+   "question": "Arbeitsplatz",
+   "accepted": [
+    "arbeidsplass"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E20",
+   "type": "word_input",
+   "question": "Krankenhaus",
+   "accepted": [
+    "sykehus"
+   ],
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M14-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie schreibt man Komposita?",
+   "audio": "På norsk skriver man sammensatte ord i ett ord.",
+   "options": [
+    "In einem Wort",
+    "Mit Bindestrich",
+    "Getrennt"
+   ],
+   "answer": "In einem Wort"
+  },
+  {
+   "id": "B1-M14-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was meinte das Restaurant mit seinem Schild?",
+   "audio": "Det betyr at man kan røyke – men de mente det motsatte!",
+   "options": [
+    "Rauchen verboten",
+    "Rauchen erlaubt",
+    "Nur draußen rauchen"
+   ],
+   "answer": "Rauchen verboten"
+  },
+  {
+   "id": "B1-M14-L01-E23",
+   "type": "dictation",
+   "audio": "Barna går i barnehagen til klokka fire.",
+   "explanation": "Die Kinder gehen bis vier Uhr in den Kindergarten."
+  },
+  {
+   "id": "B1-M14-L01-E24",
+   "type": "dictation",
+   "audio": "Kjøleskapet er tomt, vi må handle.",
+   "explanation": "Der Kühlschrank ist leer, wir müssen einkaufen."
+  },
+  {
+   "id": "B1-M14-L01-E25",
+   "type": "open_question",
+   "task": "Bilde aus den Wörtern zehn Komposita und schreibe zu fünf davon einen Satz: arbeid, plass, bok, hylle, sykkel, vei, barn, hage, jul, tre, sko, butikk, kjøkken, bord, tog, stasjon.",
+   "useWords": [
+    "bokhylle",
+    "kjøkkenbord",
+    "togstasjon",
+    "skobutikk",
+    "barnehage"
+   ],
+   "sample": "bokhylle, kjøkkenbord, togstasjon, skobutikk, barnehage, sykkelvei, arbeidsplass, juletre, barnebok, hagebord. – Bokhylla mi er full av norske romaner. Vi spiser frokost ved kjøkkenbordet. Togstasjonen ligger fem minutter unna. Jeg kjøpte nye vintersko i skobutikken. Datteren min begynner i barnehagen i august.",
+   "criteria": [
+    "Komposita zusammengeschrieben.",
+    "Genus richtig."
+   ]
+  },
+  {
+   "id": "B1-M14-L01-E26",
+   "type": "speak_record",
+   "text": "Barna går i barnehagen, og jeg sykler til arbeidsplassen min.",
+   "translation": "Die Kinder gehen in den Kindergarten, und ich fahre mit dem Rad zu meinem Arbeitsplatz."
+  }
+ ]
+}

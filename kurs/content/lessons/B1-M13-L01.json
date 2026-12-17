@@ -1,0 +1,526 @@
+{
+ "id": "B1-M13-L01",
+ "level": "B1",
+ "module": 13,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Ta det med ro! Alltagswendungen",
+ "objectives": [
+  "Häufige feste Alltagswendungen verstehen und benutzen",
+  "Angemessen auf Situationen reagieren (beruhigen, zustimmen, Ungeduld zeigen)",
+  "Wendungen mit «det» richtig bilden"
+ ],
+ "prerequisites": [
+  "B1-M12-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-faste-uttrykk",
+   "title": "Feste Alltagswendungen",
+   "explanation": [
+    "Viele Wendungen kann man nicht Wort für Wort übersetzen. Lerne sie als Ganzes.",
+    "Beruhigen: Ta det med ro! (Immer mit der Ruhe!) Det er ikke så farlig. (Das ist nicht so schlimm.) Det ordner seg. (Das wird schon.)",
+    "Zustimmen/kommentieren: Det sier du ikke! (Was du nicht sagst!) Ikke verst! (Nicht schlecht!) Det kan du banne på! (Darauf kannst du wetten!)",
+    "Auffordern: Det er bare å … (Man muss nur …): Det er bare å spørre. – Sett i gang! (Fang an!) – Bare hyggelig! (Gern geschehen!)",
+    "Ungeduld/Abschluss: Nå er det nok! (Jetzt reicht's!) Det får så være. (Dann eben nicht / So sei es.) Samme det. (Egal.)",
+    "Zeit: ha det travelt (es eilig haben), i siste liten (in letzter Minute), med det samme (sofort), for all del (unbedingt / bloß nicht)."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Ta det med ro!",
+      "Immer mit der Ruhe!"
+     ],
+     [
+      "Det er bare å spørre.",
+      "Frag einfach."
+     ],
+     [
+      "Ikke verst!",
+      "Nicht schlecht!"
+     ],
+     [
+      "Det ordner seg.",
+      "Das wird schon."
+     ],
+     [
+      "ha det travelt",
+      "es eilig haben"
+     ],
+     [
+      "i siste liten",
+      "in letzter Minute"
+     ],
+     [
+      "for all del",
+      "unbedingt; bloß nicht"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ta det med ro, vi rekker det!",
+     "de": "Immer mit der Ruhe, wir schaffen das!"
+    },
+    {
+     "no": "Har du spørsmål, er det bare å ringe.",
+     "de": "Wenn du Fragen hast, ruf einfach an."
+    },
+    {
+     "no": "Jeg har det litt travelt nå.",
+     "de": "Ich habe es gerade etwas eilig."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ta det med rolig!",
+     "right": "Ta det med ro!",
+     "why": "Feste Form: med ro."
+    },
+    {
+     "wrong": "Jeg er travel.",
+     "right": "Jeg har det travelt.",
+     "why": "ha det travelt."
+    },
+    {
+     "wrong": "Det er bare spørre.",
+     "right": "Det er bare å spørre.",
+     "why": "bare å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ta det med ro",
+   "translation": "immer mit der Ruhe; sich entspannen",
+   "partOfSpeech": "phrase",
+   "example": "Ta det med ro i helgen!",
+   "exampleTranslation": "Entspann dich am Wochenende!"
+  },
+  {
+   "word": "det er bare å",
+   "translation": "man muss nur; einfach",
+   "partOfSpeech": "phrase",
+   "example": "Det er bare å forsyne seg.",
+   "exampleTranslation": "Bedient euch einfach."
+  },
+  {
+   "word": "ikke verst",
+   "translation": "nicht schlecht",
+   "partOfSpeech": "phrase",
+   "example": "Ikke verst for en nybegynner!",
+   "exampleTranslation": "Nicht schlecht für einen Anfänger!"
+  },
+  {
+   "word": "det ordner seg",
+   "translation": "das wird schon",
+   "partOfSpeech": "phrase",
+   "example": "Ikke stress, det ordner seg.",
+   "exampleTranslation": "Kein Stress, das wird schon."
+  },
+  {
+   "word": "ha det travelt",
+   "translation": "es eilig haben, viel zu tun haben",
+   "partOfSpeech": "phrase",
+   "example": "Vi har det travelt på jobben nå.",
+   "exampleTranslation": "Wir haben gerade viel zu tun bei der Arbeit."
+  },
+  {
+   "word": "i siste liten",
+   "translation": "in letzter Minute",
+   "partOfSpeech": "phrase",
+   "example": "Han kom i siste liten.",
+   "exampleTranslation": "Er kam in letzter Minute."
+  },
+  {
+   "word": "for all del",
+   "translation": "unbedingt; bloß nicht",
+   "partOfSpeech": "phrase",
+   "example": "For all del, bare ta en kake!",
+   "exampleTranslation": "Aber bitte, nimm dir ruhig ein Stück Kuchen!"
+  },
+  {
+   "word": "det sier du ikke",
+   "translation": "was du nicht sagst",
+   "partOfSpeech": "phrase",
+   "example": "Har hun flyttet til Spania? Det sier du ikke!",
+   "exampleTranslation": "Ist sie nach Spanien gezogen? Was du nicht sagst!"
+  },
+  {
+   "word": "nå er det nok",
+   "translation": "jetzt reicht es",
+   "partOfSpeech": "phrase",
+   "example": "Nå er det nok! Gå på rommet ditt!",
+   "exampleTranslation": "Jetzt reicht es! Geh in dein Zimmer!"
+  },
+  {
+   "word": "bare hyggelig",
+   "translation": "gern geschehen",
+   "partOfSpeech": "phrase",
+   "example": "Takk for hjelpen! – Bare hyggelig!",
+   "exampleTranslation": "Danke für die Hilfe! – Gern geschehen!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det ordner seg nok, du skal se.",
+   "de": "Das wird schon, du wirst sehen."
+  },
+  {
+   "no": "Vi leverte søknaden i siste liten.",
+   "de": "Wir haben die Bewerbung in letzter Minute abgegeben."
+  },
+  {
+   "no": "Ikke verst – du har lært mye!",
+   "de": "Nicht schlecht – du hast viel gelernt!"
+  },
+  {
+   "no": "Det er bare å si fra hvis du trenger noe.",
+   "de": "Sag einfach Bescheid, wenn du etwas brauchst."
+  },
+  {
+   "no": "For all del, ikke fortell det til mamma!",
+   "de": "Bloß nicht Mama erzählen!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Stress før eksamen",
+   "situation": "Zwei Studentinnen am Abend vor der Prüfung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hanne",
+    "B": "Leila"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har ikke lest halvparten av pensum! Jeg stryker garantert.",
+     "translation": "Ich habe nicht mal die Hälfte des Stoffs gelesen! Ich falle garantiert durch."
+    },
+    {
+     "speaker": "B",
+     "text": "Ta det med ro. Det ordner seg. Du klarte deg jo fint sist.",
+     "translation": "Immer mit der Ruhe. Das wird schon. Letztes Mal hast du es doch gut geschafft."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, men da leste jeg i siste liten også …",
+     "translation": "Ja, aber da habe ich auch in letzter Minute gelernt …"
+    },
+    {
+     "speaker": "B",
+     "text": "Og du fikk B! Ikke verst. Hvis du har spørsmål, er det bare å spørre meg.",
+     "translation": "Und du hast eine B bekommen! Nicht schlecht. Wenn du Fragen hast, frag mich einfach."
+    },
+    {
+     "speaker": "A",
+     "text": "Tusen takk, du er en engel.",
+     "translation": "Tausend Dank, du bist ein Engel."
+    },
+    {
+     "speaker": "B",
+     "text": "Bare hyggelig! Men for all del – legg deg før midnatt.",
+     "translation": "Gern geschehen! Aber bitte – geh vor Mitternacht ins Bett."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M13-L01-E01",
+   "type": "choose_word",
+   "sentence": "Ta det med ___!",
+   "sentenceTranslation": "Immer mit der Ruhe!",
+   "options": [
+    "ro",
+    "rolig",
+    "roen"
+   ],
+   "answer": "ro",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det er bare ___ spørre.",
+   "sentenceTranslation": "Frag einfach.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg har det ___ nå.",
+   "sentenceTranslation": "Ich habe es gerade eilig.",
+   "options": [
+    "travelt",
+    "travel",
+    "travle"
+   ],
+   "answer": "travelt",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han kom i siste ___.",
+   "sentenceTranslation": "Er kam in letzter Minute.",
+   "options": [
+    "liten",
+    "minutt",
+    "tid"
+   ],
+   "answer": "liten",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E05",
+   "type": "choose_word",
+   "sentence": "Ikke stress, det ___ seg.",
+   "sentenceTranslation": "Kein Stress, das wird schon.",
+   "options": [
+    "ordner",
+    "gjør",
+    "løser"
+   ],
+   "answer": "ordner",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E06",
+   "type": "choose_word",
+   "sentence": "Takk for hjelpen! – Bare ___!",
+   "sentenceTranslation": "Danke für die Hilfe! – Gern geschehen!",
+   "options": [
+    "hyggelig",
+    "takk",
+    "bra"
+   ],
+   "answer": "hyggelig",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E07",
+   "type": "fix_error",
+   "question": "Ta det med rolig!",
+   "accepted": [
+    "Ta det med ro!"
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Wendung: med ro.",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E08",
+   "type": "fix_error",
+   "question": "Jeg er veldig travel i dag.",
+   "accepted": [
+    "Jeg har det veldig travelt i dag."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Wendung: ha det travelt.",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg tror jeg mister toget!",
+     "translation": "Ich glaube, ich verpasse den Zug!"
+    }
+   ],
+   "options": [
+    "Ta det med ro, det går et nytt om ti minutter.",
+    "Bare hyggelig!",
+    "Det sier du ikke!"
+   ],
+   "answer": "Ta det med ro, det går et nytt om ti minutter.",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Tusen takk for at du hjalp meg å flytte!",
+     "translation": "Tausend Dank, dass du mir beim Umzug geholfen hast!"
+    }
+   ],
+   "options": [
+    "Bare hyggelig!",
+    "Nå er det nok!",
+    "Ikke verst!"
+   ],
+   "answer": "Bare hyggelig!",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg løp maraton på under fire timer.",
+     "translation": "Ich bin den Marathon unter vier Stunden gelaufen."
+    }
+   ],
+   "options": [
+    "Ikke verst!",
+    "Det ordner seg.",
+    "Ta det med ro!"
+   ],
+   "answer": "Ikke verst!",
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wir haben gerade viel zu tun.",
+   "accepted": [
+    "Vi har det travelt nå.",
+    "Vi har det travelt for tiden."
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E13",
+   "type": "translate_to_no",
+   "question": "Sag einfach Bescheid, wenn du etwas brauchst.",
+   "accepted": [
+    "Det er bare å si fra hvis du trenger noe.",
+    "Bare si fra hvis du trenger noe."
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E14",
+   "type": "translate_to_no",
+   "question": "Jetzt reicht es!",
+   "accepted": [
+    "Nå er det nok!"
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E15",
+   "type": "translate_to_de",
+   "question": "Vi leverte søknaden i siste liten.",
+   "accepted": [
+    "Wir haben die Bewerbung in letzter Minute abgegeben."
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E16",
+   "type": "word_input",
+   "question": "in letzter Minute",
+   "accepted": [
+    "i siste liten"
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E17",
+   "type": "word_input",
+   "question": "nicht schlecht",
+   "accepted": [
+    "ikke verst"
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E18",
+   "type": "word_input",
+   "question": "gern geschehen",
+   "accepted": [
+    "bare hyggelig"
+   ],
+   "rule": "B1-faste-uttrykk"
+  },
+  {
+   "id": "B1-M13-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was befürchtet Hanne?",
+   "audio": "Jeg har ikke lest halvparten av pensum! Jeg stryker garantert.",
+   "options": [
+    "Durchzufallen",
+    "Zu spät zu kommen",
+    "Krank zu werden"
+   ],
+   "answer": "Durchzufallen"
+  },
+  {
+   "id": "B1-M13-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was rät Leila am Ende?",
+   "audio": "Men for all del – legg deg før midnatt.",
+   "options": [
+    "Vor Mitternacht ins Bett gehen",
+    "Die ganze Nacht lernen",
+    "Kaffee trinken"
+   ],
+   "answer": "Vor Mitternacht ins Bett gehen"
+  },
+  {
+   "id": "B1-M13-L01-E21",
+   "type": "dictation",
+   "audio": "Ta det med ro, vi rekker det!",
+   "explanation": "Immer mit der Ruhe, wir schaffen das!"
+  },
+  {
+   "id": "B1-M13-L01-E22",
+   "type": "dictation",
+   "audio": "Har du spørsmål, er det bare å ringe.",
+   "explanation": "Wenn du Fragen hast, ruf einfach an."
+  },
+  {
+   "id": "B1-M13-L01-E23",
+   "type": "dialogue_build",
+   "task": "Schreibe einen kurzen Dialog (6–8 Zeilen): Ein Freund ist gestresst (Umzug, Prüfung, Arbeit). Du beruhigst ihn und bietest Hilfe an. Benutze mindestens fünf Wendungen der Lektion.",
+   "useWords": [
+    "ta det med ro",
+    "det ordner seg",
+    "det er bare å",
+    "ha det travelt",
+    "bare hyggelig"
+   ],
+   "sample": [
+    "A: Jeg har det så travelt! Vi flytter på lørdag, og ingenting er pakket.",
+    "B: Ta det med ro. Det ordner seg.",
+    "A: Men jeg har ikke engang esker.",
+    "B: Jeg har mange i kjelleren. Det er bare å hente dem.",
+    "A: Er du sikker? Tusen takk!",
+    "B: Bare hyggelig. Og på lørdag kommer jeg og hjelper.",
+    "A: Ikke verst! Da spanderer jeg pizza."
+   ],
+   "criteria": [
+    "Wendungen passend eingesetzt.",
+    "Natürlicher Dialog."
+   ]
+  },
+  {
+   "id": "B1-M13-L01-E24",
+   "type": "speak_record",
+   "text": "Ta det med ro, det ordner seg!",
+   "translation": "Immer mit der Ruhe, das wird schon!"
+  }
+ ]
+}

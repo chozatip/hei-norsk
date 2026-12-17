@@ -1,0 +1,502 @@
+{
+ "id": "B1-M13-L03",
+ "level": "B1",
+ "module": 13,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ingen ko på isen: Redewendungen und Sprichwörter",
+ "objectives": [
+  "Typisch norwegische Redewendungen verstehen",
+  "Bekannte Sprichwörter kennen und mit deutschen vergleichen",
+  "Redewendungen passend im Gespräch einsetzen"
+ ],
+ "prerequisites": [
+  "B1-M13-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-idiomer",
+   "title": "Bildhafte Redewendungen",
+   "explanation": [
+    "Ingen ko på isen. (Keine Kuh auf dem Eis.) = Keine Gefahr, alles in Ordnung.",
+    "Det er ugler i mosen. (Es sind Eulen im Moos.) = Da ist etwas faul.",
+    "Snakk om sola! (Sprich von der Sonne!) = Wenn man vom Teufel spricht …",
+    "Det koster skjorta. (Es kostet das Hemd.) = Es kostet ein Vermögen.",
+    "å gå som hånd i hanske (wie Hand im Handschuh) = perfekt zusammenpassen / reibungslos laufen.",
+    "å hoppe over der gjerdet er lavest (über den Zaun springen, wo er am niedrigsten ist) = sich den leichtesten Weg suchen.",
+    "å skjære alle over én kam (alle über einen Kamm scheren) – wie im Deutschen.",
+    "Sprichwörter: Borte bra, men hjemme best. (Daheim ist es am schönsten.) Ut på tur, aldri sur. Mange bekker små gjør en stor å. (Kleinvieh macht auch Mist.) Det er ikke gull alt som glimrer. (Es ist nicht alles Gold, was glänzt.)"
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Bedeutung",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Ingen ko på isen.",
+      "keine Gefahr",
+      "Alles im grünen Bereich."
+     ],
+     [
+      "Det er ugler i mosen.",
+      "etwas stimmt nicht",
+      "Da ist etwas faul."
+     ],
+     [
+      "Snakk om sola!",
+      "die Person kommt gerade",
+      "Wenn man vom Teufel spricht!"
+     ],
+     [
+      "Det koster skjorta.",
+      "sehr teuer",
+      "Das kostet ein Vermögen."
+     ],
+     [
+      "Borte bra, men hjemme best.",
+      "Heimat",
+      "Daheim ist es am schönsten."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi rekker flyet, det er ingen ko på isen.",
+     "de": "Wir erreichen den Flug, kein Grund zur Sorge."
+    },
+    {
+     "no": "Han svarer ikke på meldinger. Jeg tror det er ugler i mosen.",
+     "de": "Er antwortet nicht auf Nachrichten. Ich glaube, da ist etwas faul."
+    },
+    {
+     "no": "Snakk om sola – der kommer hun jo!",
+     "de": "Wenn man vom Teufel spricht – da kommt sie ja!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er en ko på isen. (= alles ok)",
+     "right": "Det er ingen ko på isen.",
+     "why": "Verneint: ingen ko."
+    },
+    {
+     "wrong": "Snakk om djevelen!",
+     "right": "Snakk om sola!",
+     "why": "Norwegisch: sola."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ingen ko på isen",
+   "translation": "keine Gefahr, alles in Ordnung",
+   "partOfSpeech": "phrase",
+   "example": "Slapp av, det er ingen ko på isen.",
+   "exampleTranslation": "Entspann dich, es gibt keinen Grund zur Sorge."
+  },
+  {
+   "word": "ugler i mosen",
+   "translation": "etwas ist faul",
+   "partOfSpeech": "phrase",
+   "example": "Jeg aner ugler i mosen.",
+   "exampleTranslation": "Ich wittere, dass da etwas faul ist."
+  },
+  {
+   "word": "snakk om sola",
+   "translation": "wenn man vom Teufel spricht",
+   "partOfSpeech": "phrase",
+   "example": "Snakk om sola, der er han!",
+   "exampleTranslation": "Wenn man vom Teufel spricht, da ist er!"
+  },
+  {
+   "word": "koste skjorta",
+   "translation": "ein Vermögen kosten",
+   "partOfSpeech": "phrase",
+   "example": "Bryllupet kostet skjorta.",
+   "exampleTranslation": "Die Hochzeit kostete ein Vermögen."
+  },
+  {
+   "word": "gå som hånd i hanske",
+   "translation": "reibungslos laufen; perfekt passen",
+   "partOfSpeech": "phrase",
+   "example": "Samarbeidet gikk som hånd i hanske.",
+   "exampleTranslation": "Die Zusammenarbeit lief reibungslos."
+  },
+  {
+   "word": "hoppe over der gjerdet er lavest",
+   "translation": "den bequemsten Weg wählen",
+   "partOfSpeech": "phrase",
+   "example": "Han hopper alltid over der gjerdet er lavest.",
+   "exampleTranslation": "Er macht es sich immer am einfachsten."
+  },
+  {
+   "word": "borte bra, men hjemme best",
+   "translation": "daheim ist es am schönsten",
+   "partOfSpeech": "phrase",
+   "example": "Etter tre uker i Asia sa hun: «Borte bra, men hjemme best.»",
+   "exampleTranslation": "Nach drei Wochen in Asien sagte sie: «Daheim ist es am schönsten.»"
+  },
+  {
+   "word": "ordtak",
+   "gender": "n",
+   "translation": "Sprichwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordtaket",
+    "indefPl": "ordtak",
+    "defPl": "ordtakene"
+   },
+   "example": "Kjenner du dette ordtaket?",
+   "exampleTranslation": "Kennst du dieses Sprichwort?"
+  },
+  {
+   "word": "uttrykk",
+   "gender": "n",
+   "translation": "Ausdruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttrykket",
+    "indefPl": "uttrykk",
+    "defPl": "uttrykkene"
+   },
+   "example": "Hva betyr dette uttrykket?",
+   "exampleTranslation": "Was bedeutet dieser Ausdruck?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det nye kjøkkenet kostet skjorta.",
+   "de": "Die neue Küche hat ein Vermögen gekostet."
+  },
+  {
+   "no": "Samarbeidet mellom avdelingene gikk som hånd i hanske.",
+   "de": "Die Zusammenarbeit zwischen den Abteilungen lief reibungslos."
+  },
+  {
+   "no": "Han gjorde bare det minste – han hopper alltid over der gjerdet er lavest.",
+   "de": "Er hat nur das Nötigste getan – er macht es sich immer am einfachsten."
+  },
+  {
+   "no": "Mange bekker små gjør en stor å – spar litt hver måned!",
+   "de": "Kleinvieh macht auch Mist – spar jeden Monat ein bisschen!"
+  },
+  {
+   "no": "Det er ikke gull alt som glimrer.",
+   "de": "Es ist nicht alles Gold, was glänzt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På pauserommet",
+   "situation": "Kollegen in der Kaffeepause.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Jens",
+    "B": "Mette"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du hørt at Tore har kjøpt en ny Tesla?",
+     "translation": "Hast du gehört, dass Tore einen neuen Tesla gekauft hat?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den må ha kostet skjorta! Han som alltid klager over lønna …",
+     "translation": "Der muss ein Vermögen gekostet haben! Er, der sich immer übers Gehalt beschwert …"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, jeg synes det er litt ugler i mosen.",
+     "translation": "Ja, ich finde, da ist etwas faul."
+    },
+    {
+     "speaker": "B",
+     "text": "Kanskje han har arvet penger? Man skal ikke skjære alle over én kam.",
+     "translation": "Vielleicht hat er Geld geerbt? Man soll nicht alle über einen Kamm scheren."
+    },
+    {
+     "speaker": "A",
+     "text": "Snakk om sola – der kommer han!",
+     "translation": "Wenn man vom Teufel spricht – da kommt er!"
+    },
+    {
+     "speaker": "B",
+     "text": "Hei, Tore! Fin bil!",
+     "translation": "Hallo Tore! Schönes Auto!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M13-L03-E01",
+   "type": "choose_word",
+   "sentence": "Slapp av, det er ingen ___ på isen.",
+   "sentenceTranslation": "Entspann dich, keine Gefahr.",
+   "options": [
+    "ko",
+    "hest",
+    "katt"
+   ],
+   "answer": "ko",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg tror det er ___ i mosen.",
+   "sentenceTranslation": "Ich glaube, da ist etwas faul.",
+   "options": [
+    "ugler",
+    "mus",
+    "fugler"
+   ],
+   "answer": "ugler",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E03",
+   "type": "choose_word",
+   "sentence": "Snakk om ___ – der er hun!",
+   "sentenceTranslation": "Wenn man vom Teufel spricht – da ist sie!",
+   "options": [
+    "sola",
+    "djevelen",
+    "månen"
+   ],
+   "answer": "sola",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E04",
+   "type": "choose_word",
+   "sentence": "Huset kostet ___.",
+   "sentenceTranslation": "Das Haus kostete ein Vermögen.",
+   "options": [
+    "skjorta",
+    "buksa",
+    "jakka"
+   ],
+   "answer": "skjorta",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E05",
+   "type": "choose_word",
+   "sentence": "Borte bra, men hjemme ___.",
+   "sentenceTranslation": "Daheim ist es am schönsten.",
+   "options": [
+    "best",
+    "bedre",
+    "bra"
+   ],
+   "answer": "best",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E06",
+   "type": "choose_word",
+   "sentence": "Samarbeidet gikk som hånd i ___.",
+   "sentenceTranslation": "Die Zusammenarbeit lief reibungslos.",
+   "options": [
+    "hanske",
+    "lomme",
+    "vott"
+   ],
+   "answer": "hanske",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Det er ugler i mosen»?",
+   "questionLang": "de",
+   "options": [
+    "Da stimmt etwas nicht.",
+    "Es ist sehr ruhig.",
+    "Es ist gefährlich draußen."
+   ],
+   "answer": "Da stimmt etwas nicht.",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «hoppe over der gjerdet er lavest»?",
+   "questionLang": "de",
+   "options": [
+    "Sich die Arbeit leicht machen",
+    "Mutig sein",
+    "Schnell laufen"
+   ],
+   "answer": "Sich die Arbeit leicht machen",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E09",
+   "type": "choose_word",
+   "prompt": "Sprichwort",
+   "question": "Welches deutsche Sprichwort entspricht «Mange bekker små gjør en stor å»?",
+   "questionLang": "de",
+   "options": [
+    "Kleinvieh macht auch Mist.",
+    "Stille Wasser sind tief.",
+    "Viele Köche verderben den Brei."
+   ],
+   "answer": "Kleinvieh macht auch Mist.",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Tror du vi rekker toget?",
+     "translation": "Glaubst du, wir schaffen den Zug?"
+    }
+   ],
+   "options": [
+    "Ja da, det er ingen ko på isen.",
+    "Snakk om sola!",
+    "Det koster skjorta."
+   ],
+   "answer": "Ja da, det er ingen ko på isen.",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E11",
+   "type": "fix_error",
+   "question": "Det er en ko på isen, slapp av.",
+   "accepted": [
+    "Det er ingen ko på isen, slapp av."
+   ],
+   "errorKind": "word",
+   "explanation": "Alles ok = ingen ko på isen.",
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E12",
+   "type": "translate_to_no",
+   "question": "Wenn man vom Teufel spricht!",
+   "accepted": [
+    "Snakk om sola!"
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E13",
+   "type": "translate_to_no",
+   "question": "Die Hochzeit kostete ein Vermögen.",
+   "accepted": [
+    "Bryllupet kostet skjorta."
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E14",
+   "type": "translate_to_no",
+   "question": "Es ist nicht alles Gold, was glänzt.",
+   "accepted": [
+    "Det er ikke gull alt som glimrer."
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E15",
+   "type": "translate_to_de",
+   "question": "Ut på tur, aldri sur.",
+   "accepted": [
+    "Raus in die Natur, nie schlecht gelaunt.",
+    "Wer wandert, ist nie schlecht gelaunt."
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E16",
+   "type": "word_input",
+   "question": "Sprichwort",
+   "accepted": [
+    "ordtak"
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E17",
+   "type": "word_input",
+   "question": "Ausdruck",
+   "accepted": [
+    "uttrykk"
+   ],
+   "rule": "B1-idiomer"
+  },
+  {
+   "id": "B1-M13-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was hat Tore gekauft?",
+   "audio": "Har du hørt at Tore har kjøpt en ny Tesla?",
+   "options": [
+    "Einen neuen Tesla",
+    "Ein Haus",
+    "Ein Boot"
+   ],
+   "answer": "Einen neuen Tesla"
+  },
+  {
+   "id": "B1-M13-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was vermutet Mette?",
+   "audio": "Kanskje han har arvet penger?",
+   "options": [
+    "Er hat Geld geerbt.",
+    "Er hat im Lotto gewonnen.",
+    "Er hat einen Kredit."
+   ],
+   "answer": "Er hat Geld geerbt."
+  },
+  {
+   "id": "B1-M13-L03-E20",
+   "type": "dictation",
+   "audio": "Vi rekker flyet, det er ingen ko på isen.",
+   "explanation": "Wir erreichen den Flug, kein Grund zur Sorge."
+  },
+  {
+   "id": "B1-M13-L03-E21",
+   "type": "dictation",
+   "audio": "Snakk om sola – der kommer hun jo!",
+   "explanation": "Wenn man vom Teufel spricht – da kommt sie ja!"
+  },
+  {
+   "id": "B1-M13-L03-E22",
+   "type": "open_question",
+   "task": "Wähle drei norwegische Redewendungen oder Sprichwörter aus der Lektion. Erkläre auf Norwegisch, was sie bedeuten, gib ein eigenes Beispiel und nenne – wenn es eins gibt – das deutsche Gegenstück.",
+   "useWords": [
+    "uttrykket betyr at",
+    "for eksempel",
+    "på tysk sier man",
+    "ordtaket"
+   ],
+   "sample": "Uttrykket «Det er ingen ko på isen» betyr at alt er i orden. For eksempel: Vi har god tid, det er ingen ko på isen. På tysk sier man «Alles im grünen Bereich». «Det koster skjorta» betyr at noe er veldig dyrt. Ordtaket «Borte bra, men hjemme best» betyr at det er fint å reise, men best å komme hjem. På tysk sier man «Daheim ist es am schönsten».",
+   "criteria": [
+    "Korrekte Erklärungen.",
+    "Passende Beispiele."
+   ]
+  },
+  {
+   "id": "B1-M13-L03-E23",
+   "type": "speak_record",
+   "text": "Snakk om sola! Vi snakket akkurat om deg.",
+   "translation": "Wenn man vom Teufel spricht! Wir haben gerade über dich gesprochen."
+  }
+ ]
+}
