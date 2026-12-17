@@ -1,0 +1,565 @@
+{
+ "id": "B1-M19-L01",
+ "level": "B1",
+ "module": 19,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jobbintervjuet",
+ "objectives": [
+  "Über Ausbildung und Berufserfahrung sprechen",
+  "Zeitdauer mit i, siden und for … siden korrekt angeben",
+  "Typische Fragen im Vorstellungsgespräch beantworten"
+ ],
+ "prerequisites": [
+  "B1-M18-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-tidsrom",
+   "title": "Zeitdauer: i, siden, for … siden",
+   "explanation": [
+    "i + Zeitraum = seit/für (Dauer, noch nicht abgeschlossen) mit Perfekt: Jeg har jobbet som sykepleier i fem år. (… seit fünf Jahren)",
+    "siden + Zeitpunkt = seit: Jeg har bodd i Norge siden 2019. – siden jeg var 18.",
+    "for … siden = vor (Zeitpunkt in der Vergangenheit) mit Präteritum: Jeg kom til Norge for tre år siden.",
+    "i + Zeitraum mit Präteritum = abgeschlossene Dauer: Jeg studerte i fire år. (Ich habe vier Jahre lang studiert.)",
+    "Achtung Deutsch: «seit fünf Jahren» = i fem år (nicht *siden fem år).",
+    "Frage: Hvor lenge har du …? – Når begynte du …?"
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch",
+     "Zeit"
+    ],
+    "rows": [
+     [
+      "seit fünf Jahren",
+      "i fem år",
+      "Perfekt"
+     ],
+     [
+      "seit 2019",
+      "siden 2019",
+      "Perfekt"
+     ],
+     [
+      "vor drei Jahren",
+      "for tre år siden",
+      "Präteritum"
+     ],
+     [
+      "vier Jahre lang (vorbei)",
+      "i fire år",
+      "Präteritum"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har jobbet i barnehage i seks år.",
+     "de": "Ich arbeite seit sechs Jahren im Kindergarten."
+    },
+    {
+     "no": "Jeg tok bachelorgraden for to år siden.",
+     "de": "Ich habe vor zwei Jahren den Bachelor gemacht."
+    },
+    {
+     "no": "Jeg har lært norsk siden januar.",
+     "de": "Ich lerne seit Januar Norwegisch."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg jobber her siden fem år.",
+     "right": "Jeg har jobbet her i fem år.",
+     "why": "Dauer: i + Perfekt."
+    },
+    {
+     "wrong": "Jeg kom for tre år.",
+     "right": "Jeg kom for tre år siden.",
+     "why": "for … siden."
+    },
+    {
+     "wrong": "Jeg har kommet for to år siden.",
+     "right": "Jeg kom for to år siden.",
+     "why": "Zeitpunkt → Präteritum."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "jobbintervju",
+   "gender": "n",
+   "translation": "Vorstellungsgespräch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jobbintervjuet",
+    "indefPl": "jobbintervjuer",
+    "defPl": "jobbintervjuene"
+   },
+   "example": "Jeg har jobbintervju på tirsdag.",
+   "exampleTranslation": "Ich habe am Dienstag ein Vorstellungsgespräch."
+  },
+  {
+   "word": "søknad",
+   "gender": "m",
+   "translation": "Bewerbung; Antrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søknaden",
+    "indefPl": "søknader",
+    "defPl": "søknadene"
+   },
+   "example": "Søknadsfristen er 1. mars.",
+   "exampleTranslation": "Bewerbungsschluss ist der 1. März."
+  },
+  {
+   "word": "erfaring",
+   "gender": "m",
+   "translation": "Erfahrung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "erfaringen",
+    "indefPl": "erfaringer",
+    "defPl": "erfaringene"
+   },
+   "example": "Har du erfaring med kundeservice?",
+   "exampleTranslation": "Hast du Erfahrung im Kundenservice?"
+  },
+  {
+   "word": "utdanning",
+   "gender": "m",
+   "translation": "Ausbildung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utdanningen",
+    "indefPl": "utdanninger",
+    "defPl": "utdanningene"
+   },
+   "example": "Hva slags utdanning har du?",
+   "exampleTranslation": "Was für eine Ausbildung hast du?"
+  },
+  {
+   "word": "stilling",
+   "gender": "m",
+   "translation": "Stelle, Position",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stillingen",
+    "indefPl": "stillinger",
+    "defPl": "stillingene"
+   },
+   "example": "Jeg søker på stillingen som lærer.",
+   "exampleTranslation": "Ich bewerbe mich auf die Stelle als Lehrer."
+  },
+  {
+   "word": "lønn",
+   "gender": "m",
+   "translation": "Lohn, Gehalt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lønnen",
+    "indefPl": "lønninger",
+    "defPl": "lønningene",
+    "defSgAlt": "lønna"
+   },
+   "example": "Hva er lønnen?",
+   "exampleTranslation": "Wie hoch ist das Gehalt?"
+  },
+  {
+   "word": "styrke",
+   "gender": "m",
+   "translation": "Stärke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "styrken",
+    "indefPl": "styrker",
+    "defPl": "styrkene"
+   },
+   "example": "Hva er dine styrker?",
+   "exampleTranslation": "Was sind deine Stärken?"
+  },
+  {
+   "word": "søke på",
+   "translation": "sich bewerben auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "søker på",
+    "preteritum": "søkte på",
+    "perfektum": "har søkt på"
+   },
+   "example": "Hun søkte på ti jobber.",
+   "exampleTranslation": "Sie bewarb sich auf zehn Stellen."
+  },
+  {
+   "word": "kvalifisert",
+   "translation": "qualifiziert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kvalifisert",
+    "plural": "kvalifiserte"
+   },
+   "example": "Hun er godt kvalifisert.",
+   "exampleTranslation": "Sie ist gut qualifiziert."
+  },
+  {
+   "word": "fleksibel",
+   "translation": "flexibel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fleksibelt",
+    "plural": "fleksible"
+   },
+   "example": "Jeg er fleksibel med arbeidstid.",
+   "exampleTranslation": "Ich bin bei der Arbeitszeit flexibel."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvorfor søkte du på denne stillingen?",
+   "de": "Warum hast du dich auf diese Stelle beworben?"
+  },
+  {
+   "no": "Jeg har jobbet med regnskap i ti år.",
+   "de": "Ich arbeite seit zehn Jahren im Rechnungswesen."
+  },
+  {
+   "no": "Jeg flyttet til Norge for fire år siden.",
+   "de": "Ich bin vor vier Jahren nach Norwegen gezogen."
+  },
+  {
+   "no": "En av mine styrker er at jeg er strukturert.",
+   "de": "Eine meiner Stärken ist, dass ich strukturiert bin."
+  },
+  {
+   "no": "Når kan du begynne?",
+   "de": "Wann kannst du anfangen?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Intervju på apoteket",
+   "situation": "Eine Bewerberin im Vorstellungsgespräch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Leder",
+    "B": "Elena"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Velkommen! Kan du fortelle litt om deg selv?",
+     "translation": "Willkommen! Kannst du ein bisschen von dir erzählen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg heter Elena og er utdannet farmasøyt. Jeg kom til Norge for tre år siden.",
+     "translation": "Ich heiße Elena und bin ausgebildete Pharmazeutin. Ich bin vor drei Jahren nach Norwegen gekommen."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvilken erfaring har du?",
+     "translation": "Welche Erfahrung hast du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg jobbet på et apotek i Spania i seks år, og her har jeg jobbet på sykehuset siden 2023.",
+     "translation": "Ich habe sechs Jahre in einer Apotheke in Spanien gearbeitet, und hier arbeite ich seit 2023 im Krankenhaus."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva er dine styrker?",
+     "translation": "Was sind deine Stärken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg er nøyaktig og liker å hjelpe folk. Dessuten er jeg fleksibel med arbeidstid.",
+     "translation": "Ich bin genau und helfe gern Menschen. Außerdem bin ich bei der Arbeitszeit flexibel."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M19-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har jobbet her ___ fem år.",
+   "sentenceTranslation": "Ich arbeite seit fünf Jahren hier.",
+   "options": [
+    "i",
+    "siden",
+    "for"
+   ],
+   "answer": "i",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg har bodd i Bergen ___ 2020.",
+   "sentenceTranslation": "Ich wohne seit 2020 in Bergen.",
+   "options": [
+    "siden",
+    "i",
+    "for"
+   ],
+   "answer": "siden",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg kom til Norge for to år ___.",
+   "sentenceTranslation": "Ich bin vor zwei Jahren nach Norwegen gekommen.",
+   "options": [
+    "siden",
+    "før",
+    "tilbake"
+   ],
+   "answer": "siden",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun ___ i Tyskland i fire år, men nå bor hun her.",
+   "sentenceTranslation": "Sie studierte vier Jahre in Deutschland, aber jetzt wohnt sie hier.",
+   "options": [
+    "studerte",
+    "har studert",
+    "studerer"
+   ],
+   "answer": "studerte",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E05",
+   "type": "choose_word",
+   "sentence": "Har du ___ med kundeservice?",
+   "sentenceTranslation": "Hast du Erfahrung im Kundenservice?",
+   "options": [
+    "erfaring",
+    "utdanning",
+    "stilling"
+   ],
+   "answer": "erfaring",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg søker ___ stillingen som lærer.",
+   "sentenceTranslation": "Ich bewerbe mich auf die Stelle als Lehrer.",
+   "options": [
+    "på",
+    "om",
+    "etter"
+   ],
+   "answer": "på",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E07",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "«Ich lerne seit einem Jahr Norwegisch.»",
+   "questionLang": "de",
+   "options": [
+    "Jeg har lært norsk i ett år.",
+    "Jeg lærer norsk siden ett år.",
+    "Jeg lærte norsk for ett år siden."
+   ],
+   "answer": "Jeg har lært norsk i ett år.",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E08",
+   "type": "fix_error",
+   "question": "Jeg jobber som kokk siden ti år.",
+   "accepted": [
+    "Jeg har jobbet som kokk i ti år."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Dauer bis jetzt: Perfekt + i.",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E09",
+   "type": "fix_error",
+   "question": "Vi har flyttet hit for to år siden.",
+   "accepted": [
+    "Vi flyttet hit for to år siden."
+   ],
+   "errorKind": "form",
+   "explanation": "Zeitpunkt in der Vergangenheit → Präteritum.",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg begynte for tre måneder.",
+   "accepted": [
+    "Jeg begynte for tre måneder siden."
+   ],
+   "errorKind": "missing",
+   "explanation": "for … siden.",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E11",
+   "type": "translate_to_no",
+   "question": "Ich wohne seit sechs Jahren in Norwegen.",
+   "accepted": [
+    "Jeg har bodd i Norge i seks år."
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich bin vor zwei Jahren gekommen.",
+   "accepted": [
+    "Jeg kom for to år siden."
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E13",
+   "type": "translate_to_no",
+   "question": "Wann kannst du anfangen?",
+   "accepted": [
+    "Når kan du begynne?",
+    "Når kan du starte?"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E14",
+   "type": "translate_to_no",
+   "question": "Was sind deine Stärken?",
+   "accepted": [
+    "Hva er dine styrker?",
+    "Hva er styrkene dine?"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E15",
+   "type": "translate_to_de",
+   "question": "Hvorfor søkte du på denne stillingen?",
+   "accepted": [
+    "Warum hast du dich auf diese Stelle beworben?"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E16",
+   "type": "word_input",
+   "question": "Bewerbung",
+   "accepted": [
+    "søknad"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E17",
+   "type": "word_input",
+   "question": "Ausbildung",
+   "accepted": [
+    "utdanning"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E18",
+   "type": "word_input",
+   "question": "qualifiziert",
+   "accepted": [
+    "kvalifisert"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor lenge har du bodd i Norge?",
+     "translation": "Wie lange wohnst du schon in Norwegen?"
+    }
+   ],
+   "options": [
+    "Jeg har bodd her i fire år.",
+    "Jeg bor her siden fire år.",
+    "Jeg bodde her for fire år."
+   ],
+   "answer": "Jeg har bodd her i fire år.",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M19-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wann kam Elena nach Norwegen?",
+   "audio": "Jeg kom til Norge for tre år siden.",
+   "options": [
+    "Vor drei Jahren",
+    "Seit drei Jahren",
+    "Vor sechs Jahren"
+   ],
+   "answer": "Vor drei Jahren"
+  },
+  {
+   "id": "B1-M19-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange arbeitete sie in Spanien?",
+   "audio": "Jeg jobbet på et apotek i Spania i seks år.",
+   "options": [
+    "Sechs Jahre",
+    "Drei Jahre",
+    "Zehn Jahre"
+   ],
+   "answer": "Sechs Jahre"
+  },
+  {
+   "id": "B1-M19-L01-E22",
+   "type": "dictation",
+   "audio": "Jeg har jobbet i barnehage i seks år.",
+   "explanation": "Ich arbeite seit sechs Jahren im Kindergarten."
+  },
+  {
+   "id": "B1-M19-L01-E23",
+   "type": "dictation",
+   "audio": "Jeg tok bachelorgraden for to år siden.",
+   "explanation": "Ich habe vor zwei Jahren den Bachelor gemacht."
+  },
+  {
+   "id": "B1-M19-L01-E24",
+   "type": "open_question",
+   "task": "Bereite dich auf ein Vorstellungsgespräch vor. Beantworte schriftlich: 1. Fortell litt om deg selv. 2. Hvilken utdanning og erfaring har du? 3. Hvorfor søker du på denne stillingen? 4. Hva er dine styrker og svakheter? 5. Når kan du begynne?",
+   "useWords": [
+    "for … siden",
+    "i … år",
+    "siden",
+    "erfaring",
+    "styrker"
+   ],
+   "sample": "1. Jeg heter Thomas, er 34 år og kommer fra Leipzig. Jeg flyttet til Trondheim for to år siden. 2. Jeg er utdannet elektriker og har jobbet i faget i tolv år. Her i Norge har jeg jobbet i et byggfirma siden 2024. 3. Jeg søker fordi jeg vil jobbe mer med solcelleanlegg. 4. En av mine styrker er at jeg er nøyaktig. En svakhet er at norsken min ikke er perfekt ennå, men jeg tar kurs. 5. Jeg kan begynne 1. mai.",
+   "criteria": [
+    "Zeitangaben korrekt.",
+    "Vollständige Antworten."
+   ]
+  },
+  {
+   "id": "B1-M19-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg har jobbet som elektriker i tolv år og kom til Norge for to år siden.",
+   "translation": "Ich arbeite seit zwölf Jahren als Elektriker und bin vor zwei Jahren nach Norwegen gekommen."
+  }
+ ]
+}

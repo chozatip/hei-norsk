@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T02:39:08.527Z",
- "lessons": 186,
- "uniqueWords": 1460,
- "handExercises": 3792,
+ "generatedAt": "2026-12-17T02:59:46.295Z",
+ "lessons": 201,
+ "uniqueWords": 1552,
+ "handExercises": 4181,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 329,
-  "choose_word": 870,
-  "listen_input": 32,
-  "speak_record": 195,
-  "open_question": 77,
-  "word_input": 194,
-  "fix_error": 356,
+  "listen_choice": 359,
+  "choose_word": 965,
+  "listen_input": 34,
+  "speak_record": 210,
+  "open_question": 81,
+  "word_input": 236,
+  "fix_error": 402,
   "choose_translation": 8,
-  "dictation": 349,
-  "translate_to_de": 133,
-  "translate_to_no": 574,
-  "build_sentence": 74,
-  "dialogue_continue": 46,
-  "dialogue_build": 14,
-  "write_message": 26,
-  "describe_situation": 31,
+  "dictation": 379,
+  "translate_to_de": 148,
+  "translate_to_no": 625,
+  "build_sentence": 87,
+  "dialogue_continue": 52,
+  "dialogue_build": 16,
+  "write_message": 27,
+  "describe_situation": 33,
   "choose_preposition": 48,
   "gap_fill": 21,
-  "reading": 50,
-  "verb_conjugation": 101,
+  "reading": 58,
+  "verb_conjugation": 111,
   "noun_form": 37,
-  "retell": 7,
-  "make_question": 110,
+  "retell": 9,
+  "make_question": 115,
   "make_negation": 10,
-  "adjective_agreement": 46,
-  "change_tense": 28,
-  "write_essay": 16,
-  "write_letter": 10
+  "adjective_agreement": 49,
+  "change_tense": 31,
+  "write_essay": 18,
+  "write_letter": 12
  },
  "byLevel": {
   "A1": {
@@ -89,7 +89,7 @@
    "exercises": 1523
   },
   "B1": {
-   "lessons": 45,
+   "lessons": 60,
    "modules": [
     1,
     2,
@@ -105,10 +105,15 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
    ],
-   "words": 404,
-   "exercises": 1102
+   "words": 524,
+   "exercises": 1491
   }
  },
  "lessonList": [
@@ -1410,6 +1415,111 @@
   {
    "id": "B1-M15-L03",
    "title": "Et leserinnlegg: Meinung schriftlich",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M16-L01",
+   "title": "Det er jeg enig i: zustimmen",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M16-L02",
+   "title": "Ja, men …: höflich widersprechen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M16-L03",
+   "title": "På møtet: eine Diskussion führen",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M17-L01",
+   "title": "Jeg har bestemt meg: sich entscheiden",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M17-L02",
+   "title": "Jeg valgte toget, for …: begründen",
+   "words": 9,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M17-L03",
+   "title": "Hvis jeg var deg …: raten und empfehlen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M18-L01",
+   "title": "Da det skjedde: Ereignisse erzählen",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M18-L02",
+   "title": "Imponert og skuffet: Eindrücke",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M18-L03",
+   "title": "Det ser ut som …: Sinneseindrücke",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M19-L01",
+   "title": "Jobbintervjuet",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M19-L02",
+   "title": "Viser til møtet: formelle E-Mails",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M19-L03",
+   "title": "Ansvar og rettigheter på jobben",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M20-L01",
+   "title": "NAV, Skatteetaten og skjemaer",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M20-L02",
+   "title": "Personnummer og timeavtale",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M20-L03",
+   "title": "Demokrati og stemmerett",
    "words": 10,
    "exercises": 25,
    "dialogues": 0

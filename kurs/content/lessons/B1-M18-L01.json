@@ -1,0 +1,570 @@
+{
+ "id": "B1-M18-L01",
+ "level": "B1",
+ "module": 18,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Da det skjedde: Ereignisse erzählen",
+ "objectives": [
+  "da und når in der Vergangenheit sicher unterscheiden",
+  "Abläufe mit etter at, før, mens, idet ordnen",
+  "Ein Ereignis zusammenhängend erzählen"
+ ],
+ "prerequisites": [
+  "B1-M17-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-da-naar",
+   "title": "da – når – etter at – idet",
+   "explanation": [
+    "da = als (EINMALIGES Ereignis in der Vergangenheit): Da jeg kom hjem, var alle borte.",
+    "når = wenn/immer wenn (Gegenwart, Zukunft, WIEDERHOLT in der Vergangenheit): Når jeg kom hjem, var mamma alltid der.",
+    "når? = wann? (Frage): Når kom du?",
+    "etter at + Plusquamperfekt/Präteritum: Etter at vi hadde spist, gikk vi en tur.",
+    "før = bevor: Før vi dro, låste vi døra. – mens = während: Mens jeg lagde mat, ringte telefonen.",
+    "idet = in dem Moment, als (schriftlich): Idet jeg gikk ut, begynte det å regne.",
+    "Nebensatz vorne → Hauptsatz beginnt mit dem Verb: Da jeg kom, SA hun …"
+   ],
+   "table": {
+    "head": [
+     "Konjunktion",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "da",
+      "als (einmal)",
+      "Da jeg var 10, flyttet vi."
+     ],
+     [
+      "når",
+      "wenn / immer wenn",
+      "Når det regnet, satt vi inne."
+     ],
+     [
+      "etter at",
+      "nachdem",
+      "Etter at hun hadde gått, …"
+     ],
+     [
+      "før",
+      "bevor",
+      "Før vi spiste, …"
+     ],
+     [
+      "mens",
+      "während",
+      "Mens han sov, …"
+     ],
+     [
+      "idet",
+      "in dem Moment, als",
+      "Idet døra åpnet seg, …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Da jeg var liten, bodde vi på landet.",
+     "de": "Als ich klein war, wohnten wir auf dem Land."
+    },
+    {
+     "no": "Når vi var på hytta, badet vi hver dag.",
+     "de": "Wenn wir auf der Hütte waren, badeten wir jeden Tag."
+    },
+    {
+     "no": "Etter at vi hadde spist, gikk vi en tur.",
+     "de": "Nachdem wir gegessen hatten, gingen wir spazieren."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Når jeg kom til Norge i 2019, …",
+     "right": "Da jeg kom til Norge i 2019, …",
+     "why": "Einmalig in der Vergangenheit → da."
+    },
+    {
+     "wrong": "Da jeg var syk, blir jeg hjemme. (immer)",
+     "right": "Når jeg er syk, blir jeg hjemme.",
+     "why": "Gegenwart/wiederholt → når."
+    },
+    {
+     "wrong": "Etter at vi spiste, vi gikk.",
+     "right": "Etter at vi hadde spist, gikk vi.",
+     "why": "Plusquamperfekt + Inversion."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "da",
+   "translation": "als (einmalig, Vergangenheit)",
+   "partOfSpeech": "konj",
+   "example": "Da jeg så ham, begynte jeg å le.",
+   "exampleTranslation": "Als ich ihn sah, fing ich an zu lachen."
+  },
+  {
+   "word": "idet",
+   "translation": "in dem Moment, als",
+   "partOfSpeech": "konj",
+   "example": "Idet toget kjørte, kom han løpende.",
+   "exampleTranslation": "In dem Moment, als der Zug abfuhr, kam er angerannt."
+  },
+  {
+   "word": "skje",
+   "translation": "geschehen, passieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skjer",
+    "preteritum": "skjedde",
+    "perfektum": "har skjedd"
+   },
+   "example": "Hva skjedde i går?",
+   "exampleTranslation": "Was ist gestern passiert?"
+  },
+  {
+   "word": "oppleve",
+   "translation": "erleben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplever",
+    "preteritum": "opplevde",
+    "perfektum": "har opplevd"
+   },
+   "example": "Vi opplevde mye på reisen.",
+   "exampleTranslation": "Wir haben auf der Reise viel erlebt."
+  },
+  {
+   "word": "hendelse",
+   "gender": "m",
+   "translation": "Ereignis, Vorfall",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hendelsen",
+    "indefPl": "hendelser",
+    "defPl": "hendelsene"
+   },
+   "example": "Politiet undersøker hendelsen.",
+   "exampleTranslation": "Die Polizei untersucht den Vorfall."
+  },
+  {
+   "word": "ulykke",
+   "gender": "m",
+   "translation": "Unfall; Unglück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulykken",
+    "indefPl": "ulykker",
+    "defPl": "ulykkene"
+   },
+   "example": "Det skjedde en ulykke på E6.",
+   "exampleTranslation": "Auf der E6 ist ein Unfall passiert."
+  },
+  {
+   "word": "vitne",
+   "gender": "n",
+   "translation": "Zeuge, Zeugin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vitnet",
+    "indefPl": "vitner",
+    "defPl": "vitnene"
+   },
+   "example": "Var det noen vitner?",
+   "exampleTranslation": "Gab es Zeugen?"
+  },
+  {
+   "word": "plutselig",
+   "translation": "plötzlich",
+   "partOfSpeech": "phrase",
+   "example": "Plutselig gikk strømmen.",
+   "exampleTranslation": "Plötzlich fiel der Strom aus."
+  },
+  {
+   "word": "med en gang",
+   "translation": "sofort",
+   "partOfSpeech": "phrase",
+   "example": "Vi ringte politiet med en gang.",
+   "exampleTranslation": "Wir riefen sofort die Polizei."
+  },
+  {
+   "word": "til slutt",
+   "translation": "schließlich, am Ende",
+   "partOfSpeech": "phrase",
+   "example": "Til slutt kom bussen.",
+   "exampleTranslation": "Schließlich kam der Bus."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Da jeg kom til Norge, kunne jeg ikke et ord norsk.",
+   "de": "Als ich nach Norwegen kam, konnte ich kein Wort Norwegisch."
+  },
+  {
+   "no": "Hver gang det snødde, laget vi snømann.",
+   "de": "Jedes Mal, wenn es schneite, bauten wir einen Schneemann."
+  },
+  {
+   "no": "Mens vi ventet på bussen, begynte det å hagle.",
+   "de": "Während wir auf den Bus warteten, fing es an zu hageln."
+  },
+  {
+   "no": "Før hun dro, skrev hun en lapp.",
+   "de": "Bevor sie ging, schrieb sie einen Zettel."
+  },
+  {
+   "no": "Idet jeg låste døra, hørte jeg et smell.",
+   "de": "In dem Moment, als ich die Tür abschloss, hörte ich einen Knall."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M18-L01-E01",
+   "type": "reading",
+   "title": "En uvanlig morgen",
+   "text": [
+    {
+     "no": "Det var en helt vanlig tirsdag da det skjedde.",
+     "de": "Es war ein ganz normaler Dienstag, als es passierte."
+    },
+    {
+     "no": "Mens jeg sto på holdeplassen og ventet på bussen, hørte jeg plutselig et høyt smell.",
+     "de": "Während ich an der Haltestelle stand und auf den Bus wartete, hörte ich plötzlich einen lauten Knall."
+    },
+    {
+     "no": "Idet jeg snudde meg, så jeg at en bil hadde kjørt inn i en lyktestolpe.",
+     "de": "In dem Moment, als ich mich umdrehte, sah ich, dass ein Auto gegen eine Laterne gefahren war."
+    },
+    {
+     "no": "Etter at jeg hadde sjekket at sjåføren var ok, ringte jeg 113.",
+     "de": "Nachdem ich geprüft hatte, dass es dem Fahrer gut ging, rief ich 113 an."
+    },
+    {
+     "no": "Ambulansen kom etter ti minutter, og til slutt måtte jeg forklare alt til politiet som vitne.",
+     "de": "Der Krankenwagen kam nach zehn Minuten, und am Ende musste ich der Polizei als Zeuge alles erklären."
+    },
+    {
+     "no": "Da jeg endelig kom på jobb, var klokka elleve.",
+     "de": "Als ich endlich zur Arbeit kam, war es elf Uhr."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was hörte die Person an der Haltestelle?",
+     "options": [
+      "Einen lauten Knall",
+      "Eine Sirene",
+      "Einen Schrei"
+     ],
+     "answer": "Einen lauten Knall"
+    },
+    {
+     "q": "Welche Nummer rief sie an?",
+     "options": [
+      "113 (Notarzt)",
+      "112 (Polizei)",
+      "110 (Feuerwehr)"
+     ],
+     "answer": "113 (Notarzt)"
+    },
+    {
+     "q": "Wann kam sie zur Arbeit?",
+     "options": [
+      "Um elf Uhr",
+      "Um acht Uhr",
+      "Gar nicht"
+     ],
+     "answer": "Um elf Uhr"
+    }
+   ]
+  },
+  {
+   "id": "B1-M18-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ jeg var ti år, flyttet vi til Oslo.",
+   "sentenceTranslation": "Als ich zehn Jahre alt war, zogen wir nach Oslo.",
+   "options": [
+    "Da",
+    "Når",
+    "Mens"
+   ],
+   "answer": "Da",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ det regnet, satt vi alltid inne og spilte kort.",
+   "sentenceTranslation": "Wenn es regnete, saßen wir immer drinnen und spielten Karten.",
+   "options": [
+    "Når",
+    "Da",
+    "Idet"
+   ],
+   "answer": "Når",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ kommer du hjem i kveld?",
+   "sentenceTranslation": "Wann kommst du heute Abend nach Hause?",
+   "options": [
+    "Når",
+    "Da",
+    "Etter at"
+   ],
+   "answer": "Når",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E05",
+   "type": "choose_word",
+   "sentence": "Etter at vi ___ spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "hadde",
+    "har",
+    "hade"
+   ],
+   "answer": "hadde",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ jeg lagde mat, ringte telefonen.",
+   "sentenceTranslation": "Während ich kochte, klingelte das Telefon.",
+   "options": [
+    "Mens",
+    "Før",
+    "Da når"
+   ],
+   "answer": "Mens",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hva ___ i går?",
+   "sentenceTranslation": "Was ist gestern passiert?",
+   "options": [
+    "skjedde",
+    "skjer",
+    "skjedd"
+   ],
+   "answer": "skjedde",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E08",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "«Als ich 2019 nach Norwegen kam …»",
+   "questionLang": "de",
+   "options": [
+    "Da jeg kom til Norge i 2019 …",
+    "Når jeg kom til Norge i 2019 …",
+    "Mens jeg kom til Norge i 2019 …"
+   ],
+   "answer": "Da jeg kom til Norge i 2019 …",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E09",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "«Immer wenn wir Oma besuchten, bekamen wir Waffeln.»",
+   "questionLang": "de",
+   "options": [
+    "Når vi besøkte bestemor, fikk vi vafler.",
+    "Da vi besøkte bestemor, fikk vi vafler.",
+    "Idet vi besøkte bestemor, fikk vi vafler."
+   ],
+   "answer": "Når vi besøkte bestemor, fikk vi vafler.",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E10",
+   "type": "fix_error",
+   "question": "Når jeg traff ham første gang, var jeg 20.",
+   "accepted": [
+    "Da jeg traff ham første gang, var jeg 20."
+   ],
+   "errorKind": "word",
+   "explanation": "Einmalig → da.",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E11",
+   "type": "fix_error",
+   "question": "Da jeg kom hjem, jeg så at døra var åpen.",
+   "accepted": [
+    "Da jeg kom hjem, så jeg at døra var åpen."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach Nebensatz: Verb zuerst.",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E12",
+   "type": "fix_error",
+   "question": "Etter at hun har gått, ringte han.",
+   "accepted": [
+    "Etter at hun hadde gått, ringte han."
+   ],
+   "errorKind": "form",
+   "explanation": "Vorzeitigkeit in der Vergangenheit: Plusquamperfekt.",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E13",
+   "type": "change_tense",
+   "question": "Hva skjer?",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Hva skjedde?"
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E14",
+   "type": "change_tense",
+   "question": "Vi opplever mye.",
+   "questionNote": "Perfekt",
+   "accepted": [
+    "Vi har opplevd mye."
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E15",
+   "type": "translate_to_no",
+   "question": "Als ich klein war, wohnten wir auf dem Land.",
+   "accepted": [
+    "Da jeg var liten, bodde vi på landet."
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E16",
+   "type": "translate_to_no",
+   "question": "Bevor sie ging, schrieb sie einen Zettel.",
+   "accepted": [
+    "Før hun gikk, skrev hun en lapp.",
+    "Før hun dro, skrev hun en lapp."
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E17",
+   "type": "translate_to_no",
+   "question": "Plötzlich fiel der Strom aus.",
+   "accepted": [
+    "Plutselig gikk strømmen."
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E18",
+   "type": "translate_to_de",
+   "question": "Idet jeg låste døra, hørte jeg et smell.",
+   "accepted": [
+    "In dem Moment, als ich die Tür abschloss, hörte ich einen Knall.",
+    "Gerade als ich die Tür abschloss, hörte ich einen Knall."
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E19",
+   "type": "word_input",
+   "question": "Zeuge",
+   "accepted": [
+    "vitne"
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E20",
+   "type": "word_input",
+   "question": "Unfall",
+   "accepted": [
+    "ulykke"
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E21",
+   "type": "word_input",
+   "question": "Ereignis",
+   "accepted": [
+    "hendelse"
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M18-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was sah die Person, als sie sich umdrehte?",
+   "audio": "Idet jeg snudde meg, så jeg at en bil hadde kjørt inn i en lyktestolpe.",
+   "options": [
+    "Ein Auto an einer Laterne",
+    "Einen Bus",
+    "Einen Radfahrer"
+   ],
+   "answer": "Ein Auto an einer Laterne"
+  },
+  {
+   "id": "B1-M18-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Wann kam der Krankenwagen?",
+   "audio": "Ambulansen kom etter ti minutter.",
+   "options": [
+    "Nach zehn Minuten",
+    "Nach einer Stunde",
+    "Sofort"
+   ],
+   "answer": "Nach zehn Minuten"
+  },
+  {
+   "id": "B1-M18-L01-E24",
+   "type": "dictation",
+   "audio": "Da jeg kom til Norge, kunne jeg ikke et ord norsk.",
+   "explanation": "Als ich nach Norwegen kam, konnte ich kein Wort Norwegisch."
+  },
+  {
+   "id": "B1-M18-L01-E25",
+   "type": "dictation",
+   "audio": "Etter at vi hadde spist, gikk vi en tur.",
+   "explanation": "Nachdem wir gegessen hatten, gingen wir spazieren."
+  },
+  {
+   "id": "B1-M18-L01-E26",
+   "type": "retell",
+   "task": "Erzähle die Geschichte «En uvanlig morgen» aus der Sicht des Autofahrers (6–8 Sätze). Benutze da, mens, idet, etter at und til slutt.",
+   "useWords": [
+    "da",
+    "mens",
+    "idet",
+    "etter at",
+    "til slutt"
+   ],
+   "sample": "Det var tirsdag morgen, og jeg var sent ute. Mens jeg kjørte gjennom sentrum, så jeg på telefonen et øyeblikk. Idet jeg så opp igjen, var lyktestolpen rett foran meg. Da bilen stoppet, var jeg i sjokk. En dame fra holdeplassen kom løpende. Etter at hun hadde spurt om jeg var ok, ringte hun ambulansen. Til slutt måtte jeg forklare alt til politiet. Jeg har lært at man aldri skal bruke telefonen når man kjører.",
+   "criteria": [
+    "Konjunktionen korrekt.",
+    "Zeiten logisch."
+   ]
+  },
+  {
+   "id": "B1-M18-L01-E27",
+   "type": "speak_record",
+   "text": "Da jeg kom hjem, hadde alle allerede spist.",
+   "translation": "Als ich nach Hause kam, hatten alle schon gegessen."
+  }
+ ]
+}

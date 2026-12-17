@@ -1,0 +1,617 @@
+{
+ "id": "B1-M18-L03",
+ "level": "B1",
+ "module": 18,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det ser ut som …: Sinneseindrücke",
+ "objectives": [
+  "Sinneseindrücke mit se ut, høres ut, lukte, smake, føles beschreiben",
+  "Vermutungen mit virke und se ut til å ausdrücken",
+  "Orte und Menschen anschaulich beschreiben"
+ ],
+ "prerequisites": [
+  "B1-M18-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-sanseverb",
+   "title": "Sinnesverben",
+   "explanation": [
+    "se ut = aussehen: Du ser sliten ut. (Adjektiv vor ut!) – Det ser ut som et slott. – Det ser ut som om det blir regn.",
+    "høres ut = klingen: Det høres bra ut! – Det høres ut som en god idé.",
+    "lukte = riechen (nach): Det lukter godt. – Det lukter brent. – Det lukter av kaffe.",
+    "smake = schmecken (nach): Suppa smaker godt. – Det smaker av hvitløk.",
+    "føles = sich anfühlen: Det føles rart. – Stoffet føles mykt.",
+    "virke = wirken, scheinen: Hun virker trøtt. – Han virker å være fornøyd. – se ut til å = scheinen zu: Det ser ut til å bli fint vær."
+   ],
+   "table": {
+    "head": [
+     "Sinn",
+     "Verb",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Sehen",
+      "se … ut",
+      "Du ser glad ut."
+     ],
+     [
+      "Hören",
+      "høres … ut",
+      "Det høres spennende ut."
+     ],
+     [
+      "Riechen",
+      "lukte (av)",
+      "Det lukter av bål."
+     ],
+     [
+      "Schmecken",
+      "smake (av)",
+      "Det smaker av kanel."
+     ],
+     [
+      "Fühlen",
+      "føles",
+      "Det føles kaldt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du ser sliten ut. Har du sovet dårlig?",
+     "de": "Du siehst müde aus. Hast du schlecht geschlafen?"
+    },
+    {
+     "no": "Det høres ut som en god plan.",
+     "de": "Das klingt nach einem guten Plan."
+    },
+    {
+     "no": "Det lukter av nybakt brød her.",
+     "de": "Hier riecht es nach frisch gebackenem Brot."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du ser ut sliten.",
+     "right": "Du ser sliten ut.",
+     "why": "Adjektiv zwischen se und ut."
+    },
+    {
+     "wrong": "Det lukter som kaffe.",
+     "right": "Det lukter av kaffe.",
+     "why": "lukte av."
+    },
+    {
+     "wrong": "Det høres godt.",
+     "right": "Det høres godt ut.",
+     "why": "høres … ut."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "se ut",
+   "translation": "aussehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ser ut",
+    "preteritum": "så ut",
+    "perfektum": "har sett ut"
+   },
+   "example": "Hvordan ser han ut?",
+   "exampleTranslation": "Wie sieht er aus?"
+  },
+  {
+   "word": "høres ut",
+   "translation": "klingen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "høres ut",
+    "preteritum": "hørtes ut",
+    "perfektum": "har hørtes ut"
+   },
+   "example": "Det hørtes rart ut.",
+   "exampleTranslation": "Das klang seltsam."
+  },
+  {
+   "word": "lukte",
+   "translation": "riechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lukter",
+    "preteritum": "luktet",
+    "perfektum": "har luktet"
+   },
+   "example": "Det lukter godt på kjøkkenet.",
+   "exampleTranslation": "In der Küche riecht es gut."
+  },
+  {
+   "word": "smake",
+   "translation": "schmecken; probieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smaker",
+    "preteritum": "smakte",
+    "perfektum": "har smakt"
+   },
+   "example": "Vil du smake?",
+   "exampleTranslation": "Willst du probieren?"
+  },
+  {
+   "word": "føles",
+   "translation": "sich anfühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føles",
+    "preteritum": "føltes",
+    "perfektum": "har føltes"
+   },
+   "example": "Det føles godt å være hjemme.",
+   "exampleTranslation": "Es fühlt sich gut an, zu Hause zu sein."
+  },
+  {
+   "word": "virke",
+   "translation": "wirken, scheinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "virker",
+    "preteritum": "virket",
+    "perfektum": "har virket"
+   },
+   "example": "Han virker hyggelig.",
+   "exampleTranslation": "Er wirkt nett."
+  },
+  {
+   "word": "brent",
+   "translation": "verbrannt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "brent",
+    "plural": "brente"
+   },
+   "example": "Det lukter brent!",
+   "exampleTranslation": "Es riecht verbrannt!"
+  },
+  {
+   "word": "myk",
+   "translation": "weich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mykt",
+    "plural": "myke"
+   },
+   "example": "Genseren er myk.",
+   "exampleTranslation": "Der Pullover ist weich."
+  },
+  {
+   "word": "lukt",
+   "gender": "m",
+   "translation": "Geruch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lukten",
+    "indefPl": "lukter",
+    "defPl": "luktene"
+   },
+   "example": "Jeg elsker lukten av regn.",
+   "exampleTranslation": "Ich liebe den Geruch von Regen."
+  },
+  {
+   "word": "smak",
+   "gender": "m",
+   "translation": "Geschmack",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smaken",
+    "indefPl": "smaker",
+    "defPl": "smakene"
+   },
+   "example": "Smaken er litt sterk.",
+   "exampleTranslation": "Der Geschmack ist etwas scharf."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Huset ser ut som det er hundre år gammelt.",
+   "de": "Das Haus sieht aus, als wäre es hundert Jahre alt."
+  },
+  {
+   "no": "Det ser ut til å bli regn i morgen.",
+   "de": "Es sieht so aus, als würde es morgen regnen."
+  },
+  {
+   "no": "Kaffen smaker litt bittert.",
+   "de": "Der Kaffee schmeckt etwas bitter."
+  },
+  {
+   "no": "Det føltes rart å komme tilbake etter så mange år.",
+   "de": "Es fühlte sich seltsam an, nach so vielen Jahren zurückzukommen."
+  },
+  {
+   "no": "Den nye kollegaen virker veldig flink.",
+   "de": "Die neue Kollegin wirkt sehr tüchtig."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M18-L03-E01",
+   "type": "reading",
+   "title": "Julemarkedet på Røros",
+   "text": [
+    {
+     "no": "Når man kommer til Røros i desember, føles det som å gå inn i et julekort.",
+     "de": "Wenn man im Dezember nach Røros kommt, fühlt es sich an, als würde man in eine Weihnachtskarte gehen."
+    },
+    {
+     "no": "De gamle trehusene ser ut som de er fra et eventyr, og alt er dekket av snø.",
+     "de": "Die alten Holzhäuser sehen aus wie aus einem Märchen, und alles ist mit Schnee bedeckt."
+    },
+    {
+     "no": "Overalt lukter det av bål, kanel og gløgg.",
+     "de": "Überall riecht es nach Lagerfeuer, Zimt und Glühwein."
+    },
+    {
+     "no": "Det høres ut som hele byen synger, for det er kor og musikk i nesten hver gate.",
+     "de": "Es klingt, als würde die ganze Stadt singen, denn es gibt in fast jeder Straße Chöre und Musik."
+    },
+    {
+     "no": "Det er ofte minus tjue grader, men turistene virker ikke å bry seg.",
+     "de": "Es sind oft minus zwanzig Grad, aber die Touristen scheinen sich nicht darum zu kümmern."
+    },
+    {
+     "no": "Reinsdyrpølsene smaker fantastisk etter en lang dag i kulda.",
+     "de": "Die Rentierwürste schmecken nach einem langen Tag in der Kälte fantastisch."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wonach riecht es auf dem Markt?",
+     "options": [
+      "Lagerfeuer, Zimt und Glühwein",
+      "Fisch und Meer",
+      "Blumen"
+     ],
+     "answer": "Lagerfeuer, Zimt und Glühwein"
+    },
+    {
+     "q": "Wie kalt ist es oft?",
+     "options": [
+      "Minus zwanzig Grad",
+      "Null Grad",
+      "Minus fünf Grad"
+     ],
+     "answer": "Minus zwanzig Grad"
+    },
+    {
+     "q": "Was schmeckt fantastisch?",
+     "options": [
+      "Rentierwürste",
+      "Lachs",
+      "Waffeln"
+     ],
+     "answer": "Rentierwürste"
+    }
+   ]
+  },
+  {
+   "id": "B1-M18-L03-E02",
+   "type": "choose_word",
+   "sentence": "Du ser sliten ___.",
+   "sentenceTranslation": "Du siehst müde aus.",
+   "options": [
+    "ut",
+    "av",
+    "som"
+   ],
+   "answer": "ut",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det lukter ___ kaffe.",
+   "sentenceTranslation": "Es riecht nach Kaffee.",
+   "options": [
+    "av",
+    "som",
+    "på"
+   ],
+   "answer": "av",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det høres bra ___!",
+   "sentenceTranslation": "Das klingt gut!",
+   "options": [
+    "ut",
+    "av",
+    "på"
+   ],
+   "answer": "ut",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E05",
+   "type": "choose_word",
+   "sentence": "Suppa ___ av hvitløk.",
+   "sentenceTranslation": "Die Suppe schmeckt nach Knoblauch.",
+   "options": [
+    "smaker",
+    "lukter",
+    "føles"
+   ],
+   "answer": "smaker",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det ___ rart å være tilbake.",
+   "sentenceTranslation": "Es fühlt sich seltsam an, zurück zu sein.",
+   "options": [
+    "føles",
+    "høres",
+    "ser"
+   ],
+   "answer": "føles",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E07",
+   "type": "choose_word",
+   "sentence": "Han ___ hyggelig.",
+   "sentenceTranslation": "Er wirkt nett.",
+   "options": [
+    "virker",
+    "lukter",
+    "smaker"
+   ],
+   "answer": "virker",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E08",
+   "type": "build_sentence",
+   "question": "Du siehst glücklich aus.",
+   "tokens": [
+    "Du",
+    "ser",
+    "glad",
+    "ut",
+    "."
+   ],
+   "distractors": [
+    "ut glad"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E09",
+   "type": "build_sentence",
+   "question": "Das klingt nach einer guten Idee.",
+   "tokens": [
+    "Det",
+    "høres",
+    "ut",
+    "som",
+    "en",
+    "god",
+    "idé",
+    "."
+   ],
+   "distractors": [
+    "av"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E10",
+   "type": "build_sentence",
+   "question": "Es scheint schönes Wetter zu werden.",
+   "tokens": [
+    "Det",
+    "ser",
+    "ut",
+    "til",
+    "å",
+    "bli",
+    "fint",
+    "vær",
+    "."
+   ],
+   "distractors": [
+    "som"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E11",
+   "type": "fix_error",
+   "question": "Du ser ut trøtt.",
+   "accepted": [
+    "Du ser trøtt ut."
+   ],
+   "errorKind": "order",
+   "explanation": "Adjektiv zwischen se und ut.",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E12",
+   "type": "fix_error",
+   "question": "Det lukter som bål.",
+   "accepted": [
+    "Det lukter av bål."
+   ],
+   "errorKind": "preposition",
+   "explanation": "lukte av.",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E13",
+   "type": "fix_error",
+   "question": "Det høres spennende.",
+   "accepted": [
+    "Det høres spennende ut."
+   ],
+   "errorKind": "missing",
+   "explanation": "høres … ut.",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E14",
+   "type": "verb_conjugation",
+   "question": "se ut – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "så ut"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E15",
+   "type": "verb_conjugation",
+   "question": "høres ut – Präteritum",
+   "questionLang": "de",
+   "questionNote": "s-Verb",
+   "accepted": [
+    "hørtes ut"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E16",
+   "type": "translate_to_no",
+   "question": "Hier riecht es nach frisch gebackenem Brot.",
+   "accepted": [
+    "Det lukter av nybakt brød her.",
+    "Her lukter det av nybakt brød.",
+    "Her lukter det nybakt brød."
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E17",
+   "type": "translate_to_no",
+   "question": "Wie sieht sie aus?",
+   "accepted": [
+    "Hvordan ser hun ut?"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E18",
+   "type": "translate_to_no",
+   "question": "Es riecht verbrannt!",
+   "accepted": [
+    "Det lukter brent!"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E19",
+   "type": "translate_to_de",
+   "question": "Den nye kollegaen virker veldig flink.",
+   "accepted": [
+    "Die neue Kollegin wirkt sehr tüchtig.",
+    "Der neue Kollege wirkt sehr tüchtig."
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E20",
+   "type": "word_input",
+   "question": "Geruch",
+   "accepted": [
+    "lukt"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E21",
+   "type": "word_input",
+   "question": "Geschmack",
+   "accepted": [
+    "smak"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E22",
+   "type": "word_input",
+   "question": "weich",
+   "accepted": [
+    "myk"
+   ],
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M18-L03-E23",
+   "type": "listen_choice",
+   "prompt": "Wie sehen die Holzhäuser aus?",
+   "audio": "De gamle trehusene ser ut som de er fra et eventyr.",
+   "options": [
+    "Wie aus einem Märchen",
+    "Ganz modern",
+    "Kaputt"
+   ],
+   "answer": "Wie aus einem Märchen"
+  },
+  {
+   "id": "B1-M18-L03-E24",
+   "type": "listen_choice",
+   "prompt": "Was gibt es in fast jeder Straße?",
+   "audio": "Det er kor og musikk i nesten hver gate.",
+   "options": [
+    "Chöre und Musik",
+    "Restaurants",
+    "Weihnachtsbäume"
+   ],
+   "answer": "Chöre und Musik"
+  },
+  {
+   "id": "B1-M18-L03-E25",
+   "type": "dictation",
+   "audio": "Du ser sliten ut. Har du sovet dårlig?",
+   "explanation": "Du siehst müde aus. Hast du schlecht geschlafen?"
+  },
+  {
+   "id": "B1-M18-L03-E26",
+   "type": "dictation",
+   "audio": "Overalt lukter det av bål og kanel.",
+   "explanation": "Überall riecht es nach Lagerfeuer und Zimt."
+  },
+  {
+   "id": "B1-M18-L03-E27",
+   "type": "describe_situation",
+   "task": "Beschreibe einen Ort, den du liebst (Markt, Strand, Küche deiner Großmutter …), mit allen Sinnen (6–8 Sätze). Benutze se ut, høres ut, lukte, smake, føles und virke.",
+   "useWords": [
+    "ser ut",
+    "høres ut",
+    "lukter av",
+    "smaker",
+    "føles",
+    "virker"
+   ],
+   "sample": "Kjøkkenet til bestemor ser ut som det gjorde for femti år siden, med blå skap og et gammelt trebord. Når jeg kommer inn, lukter det alltid av kaffe og nybakte boller. Radioen står på, og det høres ut som en gammel film. Bollene smaker av kardemomme og smør. Stolen er hard, men det føles likevel som det mest komfortable stedet i verden. Bestemor virker alltid rolig, selv når hele familien er der. Der føler jeg meg hjemme.",
+   "criteria": [
+    "Sinnesverben korrekt.",
+    "Wortstellung se … ut."
+   ]
+  },
+  {
+   "id": "B1-M18-L03-E28",
+   "type": "speak_record",
+   "text": "Det lukter av kaffe, og kakene ser fantastiske ut.",
+   "translation": "Es riecht nach Kaffee, und die Kuchen sehen fantastisch aus."
+  }
+ ]
+}

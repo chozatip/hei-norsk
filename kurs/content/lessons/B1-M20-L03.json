@@ -1,0 +1,569 @@
+{
+ "id": "B1-M20-L03",
+ "level": "B1",
+ "module": 20,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Demokrati og stemmerett",
+ "objectives": [
+  "Über das politische System Norwegens sprechen",
+  "Allgemeine Aussagen mit man und det er + Adjektiv + å formulieren",
+  "Rechte und Pflichten als Einwohner beschreiben"
+ ],
+ "prerequisites": [
+  "B1-M20-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-generell",
+   "title": "Allgemeine Aussagen: man, en, det er … å",
+   "explanation": [
+    "man = man (Subjekt): Man må betale skatt. – Objektform: en: Det gjør en glad. Possessiv: sin/ens: Man må passe på sine ting.",
+    "Statt man oft: du (allgemein) oder Passiv: Du må betale skatt. / Skatt må betales.",
+    "det er + Adjektiv + å + Infinitiv: Det er viktig å stemme. Det er lov å demonstrere. Det er forbudt å kjøre fort.",
+    "Verneint: Det er ikke lov å … / Det er ikke nødvendig å …",
+    "Mit Subjekt für wen: Det er viktig for meg å bli hørt."
+   ],
+   "table": {
+    "head": [
+     "Struktur",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "man",
+      "Man kan stemme fra man er 18."
+     ],
+     [
+      "du (generisch)",
+      "I Norge betaler du skatt av alt."
+     ],
+     [
+      "Passiv",
+      "Skjemaet må leveres."
+     ],
+     [
+      "det er + adj + å",
+      "Det er viktig å stemme."
+     ],
+     [
+      "det er lov å",
+      "Det er lov å demonstrere."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Man har stemmerett fra man er 18 år.",
+     "de": "Man hat ab 18 Jahren das Wahlrecht."
+    },
+    {
+     "no": "Det er viktig å bruke stemmeretten.",
+     "de": "Es ist wichtig, das Wahlrecht zu nutzen."
+    },
+    {
+     "no": "Det er ikke lov å stemme to ganger.",
+     "de": "Es ist nicht erlaubt, zweimal zu wählen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er viktig at stemme.",
+     "right": "Det er viktig å stemme.",
+     "why": "det er + adj + å."
+    },
+    {
+     "wrong": "Man må passe på hans ting.",
+     "right": "Man må passe på sine ting.",
+     "why": "Possessiv zu man: sin."
+    },
+    {
+     "wrong": "Det er viktig for meg stemme.",
+     "right": "Det er viktig for meg å stemme.",
+     "why": "å nicht vergessen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "valg",
+   "gender": "n",
+   "translation": "Wahl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "valget",
+    "indefPl": "valg",
+    "defPl": "valgene"
+   },
+   "example": "Det er valg i september.",
+   "exampleTranslation": "Im September ist Wahl."
+  },
+  {
+   "word": "stemmerett",
+   "gender": "m",
+   "translation": "Wahlrecht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stemmeretten",
+    "indefPl": "stemmeretter",
+    "defPl": "stemmerettene"
+   },
+   "example": "Kvinner fikk stemmerett i 1913.",
+   "exampleTranslation": "Frauen bekamen 1913 das Wahlrecht."
+  },
+  {
+   "word": "parti",
+   "gender": "n",
+   "translation": "Partei",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "partiet",
+    "indefPl": "partier",
+    "defPl": "partiene"
+   },
+   "example": "Hvilket parti stemmer du på?",
+   "exampleTranslation": "Welche Partei wählst du?"
+  },
+  {
+   "word": "regjering",
+   "gender": "m",
+   "translation": "Regierung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "regjeringen",
+    "indefPl": "regjeringer",
+    "defPl": "regjeringene"
+   },
+   "example": "Regjeringen la fram budsjettet.",
+   "exampleTranslation": "Die Regierung legte den Haushalt vor."
+  },
+  {
+   "word": "statsminister",
+   "gender": "m",
+   "translation": "Ministerpräsident(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "statsministeren",
+    "indefPl": "statsministre",
+    "defPl": "statsministrene"
+   },
+   "example": "Statsministeren holdt tale.",
+   "exampleTranslation": "Der Ministerpräsident hielt eine Rede."
+  },
+  {
+   "word": "kommunestyre",
+   "gender": "n",
+   "translation": "Gemeinderat",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kommunestyret",
+    "indefPl": "kommunestyrer",
+    "defPl": "kommunestyrene"
+   },
+   "example": "Kommunestyret møtes hver måned.",
+   "exampleTranslation": "Der Gemeinderat trifft sich jeden Monat."
+  },
+  {
+   "word": "stemme",
+   "translation": "wählen, abstimmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stemmer",
+    "preteritum": "stemte",
+    "perfektum": "har stemt"
+   },
+   "example": "Har du stemt ennå?",
+   "exampleTranslation": "Hast du schon gewählt?"
+  },
+  {
+   "word": "demonstrere",
+   "translation": "demonstrieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "demonstrerer",
+    "preteritum": "demonstrerte",
+    "perfektum": "har demonstrert"
+   },
+   "example": "Tusenvis demonstrerte for klimaet.",
+   "exampleTranslation": "Tausende demonstrierten für das Klima."
+  },
+  {
+   "word": "Stortinget",
+   "translation": "das norwegische Parlament",
+   "partOfSpeech": "phrase",
+   "example": "Stortinget har 169 representanter.",
+   "exampleTranslation": "Das Storting hat 169 Abgeordnete."
+  },
+  {
+   "word": "forbudt",
+   "translation": "verboten",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forbudt",
+    "plural": "forbudte"
+   },
+   "example": "Det er forbudt å røyke her.",
+   "exampleTranslation": "Es ist verboten, hier zu rauchen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I Norge er det stortingsvalg hvert fjerde år.",
+   "de": "In Norwegen ist alle vier Jahre Parlamentswahl."
+  },
+  {
+   "no": "Utenlandske statsborgere kan stemme ved kommunevalget etter tre år.",
+   "de": "Ausländische Staatsbürger können nach drei Jahren bei der Kommunalwahl wählen."
+  },
+  {
+   "no": "Det er viktig for meg å si min mening.",
+   "de": "Es ist mir wichtig, meine Meinung zu sagen."
+  },
+  {
+   "no": "Man kan forhåndsstemme hvis man er bortreist.",
+   "de": "Man kann vorab wählen, wenn man verreist ist."
+  },
+  {
+   "no": "Det er lov å demonstrere fredelig.",
+   "de": "Es ist erlaubt, friedlich zu demonstrieren."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M20-L03-E01",
+   "type": "reading",
+   "title": "Hvordan styres Norge?",
+   "text": [
+    {
+     "no": "Norge er et kongerike med et demokratisk styresett.",
+     "de": "Norwegen ist ein Königreich mit einer demokratischen Regierungsform."
+    },
+    {
+     "no": "Kongen har en symbolsk rolle, mens Stortinget vedtar lovene.",
+     "de": "Der König hat eine symbolische Rolle, während das Storting die Gesetze beschließt."
+    },
+    {
+     "no": "Regjeringen med statsministeren styrer landet.",
+     "de": "Die Regierung mit dem Ministerpräsidenten regiert das Land."
+    },
+    {
+     "no": "Stortingsvalg og kommunevalg holdes hvert fjerde år, men ikke samme år, så det er valg annethvert år.",
+     "de": "Parlaments- und Kommunalwahlen finden alle vier Jahre statt, aber nicht im selben Jahr, also gibt es alle zwei Jahre eine Wahl."
+    },
+    {
+     "no": "Hvis man har bodd lovlig i Norge i tre år, har man stemmerett ved kommunevalget, selv om man ikke er norsk statsborger.",
+     "de": "Wenn man drei Jahre legal in Norwegen gewohnt hat, hat man bei der Kommunalwahl Wahlrecht, auch wenn man kein norwegischer Staatsbürger ist."
+    },
+    {
+     "no": "Valgdeltakelsen er vanligvis rundt 75 prosent.",
+     "de": "Die Wahlbeteiligung liegt normalerweise bei etwa 75 Prozent."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer beschließt die Gesetze?",
+     "options": [
+      "Das Storting",
+      "Der König",
+      "Die Gemeinden"
+     ],
+     "answer": "Das Storting"
+    },
+    {
+     "q": "Wann dürfen Ausländer bei der Kommunalwahl wählen?",
+     "options": [
+      "Nach drei Jahren legalem Aufenthalt",
+      "Sofort",
+      "Nie"
+     ],
+     "answer": "Nach drei Jahren legalem Aufenthalt"
+    },
+    {
+     "q": "Wie hoch ist die Wahlbeteiligung?",
+     "options": [
+      "Etwa 75 %",
+      "Etwa 50 %",
+      "Etwa 95 %"
+     ],
+     "answer": "Etwa 75 %"
+    }
+   ]
+  },
+  {
+   "id": "B1-M20-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det er viktig ___ stemme.",
+   "sentenceTranslation": "Es ist wichtig zu wählen.",
+   "options": [
+    "å",
+    "at",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E03",
+   "type": "choose_word",
+   "sentence": "___ kan stemme fra man er 18.",
+   "sentenceTranslation": "Man kann ab 18 wählen.",
+   "options": [
+    "Man",
+    "En",
+    "Den"
+   ],
+   "answer": "Man",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E04",
+   "type": "choose_word",
+   "sentence": "Man må passe på ___ ting.",
+   "sentenceTranslation": "Man muss auf seine Sachen aufpassen.",
+   "options": [
+    "sine",
+    "hans",
+    "deres"
+   ],
+   "answer": "sine",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det er ___ å røyke på restauranter.",
+   "sentenceTranslation": "Es ist verboten, in Restaurants zu rauchen.",
+   "options": [
+    "forbudt",
+    "forbud",
+    "forby"
+   ],
+   "answer": "forbudt",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hvilket ___ stemmer du på?",
+   "sentenceTranslation": "Welche Partei wählst du?",
+   "options": [
+    "parti",
+    "valg",
+    "regjering"
+   ],
+   "answer": "parti",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E07",
+   "type": "choose_word",
+   "sentence": "Kvinner fikk ___ i 1913.",
+   "sentenceTranslation": "Frauen bekamen 1913 das Wahlrecht.",
+   "options": [
+    "stemmerett",
+    "stemme",
+    "valg"
+   ],
+   "answer": "stemmerett",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E08",
+   "type": "build_sentence",
+   "question": "Es ist erlaubt, zu demonstrieren.",
+   "tokens": [
+    "Det",
+    "er",
+    "lov",
+    "å",
+    "demonstrere",
+    "."
+   ],
+   "distractors": [
+    "at"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E09",
+   "type": "build_sentence",
+   "question": "Es ist mir wichtig, gehört zu werden.",
+   "tokens": [
+    "Det",
+    "er",
+    "viktig",
+    "for",
+    "meg",
+    "å",
+    "bli",
+    "hørt",
+    "."
+   ],
+   "distractors": [
+    "at"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E10",
+   "type": "fix_error",
+   "question": "Det er viktig at stemme.",
+   "accepted": [
+    "Det er viktig å stemme."
+   ],
+   "errorKind": "grammar",
+   "explanation": "det er + Adjektiv + å.",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E11",
+   "type": "fix_error",
+   "question": "Man må ta med hans pass.",
+   "accepted": [
+    "Man må ta med sitt pass.",
+    "Man må ta med passet sitt."
+   ],
+   "errorKind": "form",
+   "explanation": "Possessiv zu man: sin/sitt/sine.",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E12",
+   "type": "fix_error",
+   "question": "Det er ikke lov røyke her.",
+   "accepted": [
+    "Det er ikke lov å røyke her."
+   ],
+   "errorKind": "missing",
+   "explanation": "å fehlt.",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E13",
+   "type": "translate_to_no",
+   "question": "Es ist wichtig, zu wählen.",
+   "accepted": [
+    "Det er viktig å stemme."
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E14",
+   "type": "translate_to_no",
+   "question": "Hast du schon gewählt?",
+   "accepted": [
+    "Har du stemt ennå?",
+    "Har du allerede stemt?"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E15",
+   "type": "translate_to_no",
+   "question": "Man kann vorab wählen.",
+   "accepted": [
+    "Man kan forhåndsstemme."
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E16",
+   "type": "translate_to_de",
+   "question": "Kongen har en symbolsk rolle, mens Stortinget vedtar lovene.",
+   "accepted": [
+    "Der König hat eine symbolische Rolle, während das Storting die Gesetze beschließt."
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E17",
+   "type": "word_input",
+   "question": "Regierung",
+   "accepted": [
+    "regjering"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E18",
+   "type": "word_input",
+   "question": "Gemeinderat",
+   "accepted": [
+    "kommunestyre"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E19",
+   "type": "word_input",
+   "question": "verboten",
+   "accepted": [
+    "forbudt"
+   ],
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M20-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Welche Rolle hat der König?",
+   "audio": "Kongen har en symbolsk rolle.",
+   "options": [
+    "Eine symbolische",
+    "Die wichtigste",
+    "Gar keine"
+   ],
+   "answer": "Eine symbolische"
+  },
+  {
+   "id": "B1-M20-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie oft gibt es eine Wahl?",
+   "audio": "Det er valg annethvert år.",
+   "options": [
+    "Alle zwei Jahre",
+    "Jedes Jahr",
+    "Alle vier Jahre"
+   ],
+   "answer": "Alle zwei Jahre"
+  },
+  {
+   "id": "B1-M20-L03-E22",
+   "type": "dictation",
+   "audio": "Det er viktig å bruke stemmeretten.",
+   "explanation": "Es ist wichtig, das Wahlrecht zu nutzen."
+  },
+  {
+   "id": "B1-M20-L03-E23",
+   "type": "dictation",
+   "audio": "Man har stemmerett fra man er 18 år.",
+   "explanation": "Man hat ab 18 Jahren das Wahlrecht."
+  },
+  {
+   "id": "B1-M20-L03-E24",
+   "type": "write_essay",
+   "task": "Sollten alle Einwohner – auch ohne norwegische Staatsbürgerschaft – bei der Parlamentswahl wählen dürfen? Schreibe deine Meinung (100–120 Wörter) mit Argumenten. Benutze man, det er viktig/lov/rettferdig å und Strukturwörter.",
+   "useWords": [
+    "man",
+    "det er viktig å",
+    "det er rettferdig å",
+    "for det første",
+    "på den andre siden"
+   ],
+   "sample": "I dag kan man bare stemme ved stortingsvalget hvis man er norsk statsborger. Jeg mener at dette bør endres. For det første betaler alle som bor her, skatt. Da er det rettferdig å få være med og bestemme hvordan pengene brukes. For det andre er det viktig å føle seg som en del av samfunnet. Når man kan stemme, blir man mer interessert i politikk. På den andre siden kan noen si at man bør kjenne landet godt før man stemmer. Det er et godt poeng. Derfor kunne man for eksempel kreve at man har bodd i Norge i fem år. Alt i alt tror jeg at flere stemmer gir et sterkere demokrati.",
+   "criteria": [
+    "Allgemeine Strukturen korrekt.",
+    "Argumentation klar."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M20-L03-E25",
+   "type": "speak_record",
+   "text": "Det er viktig å stemme, og man kan forhåndsstemme hvis man er bortreist.",
+   "translation": "Es ist wichtig zu wählen, und man kann vorab wählen, wenn man verreist ist."
+  }
+ ]
+}

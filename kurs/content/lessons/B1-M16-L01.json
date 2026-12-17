@@ -1,0 +1,572 @@
+{
+ "id": "B1-M16-L01",
+ "level": "B1",
+ "module": 16,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Det er jeg enig i: zustimmen",
+ "objectives": [
+  "Zustimmung in verschiedenen Stärken ausdrücken",
+  "«enig i / enig med» richtig benutzen",
+  "Präpositionen am Satzende verwenden (Det er jeg enig i)"
+ ],
+ "prerequisites": [
+  "B1-M15-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-enighet",
+   "title": "Zustimmen und Präposition am Satzende",
+   "explanation": [
+    "enig MED en person, enig I en Sache: Jeg er enig med deg. – Jeg er enig i det du sier.",
+    "Stärken: Helt enig! – Absolutt! – Det har du helt rett i. – Ja, ikke sant? – Nettopp! (Genau!) – Det er jeg hundre prosent enig i.",
+    "Teilweise: Jeg er delvis enig. – Langt på vei (weitgehend). – Til en viss grad (bis zu einem gewissen Grad).",
+    "Typisch norwegisch: Das Objekt kommt nach vorne, die Präposition bleibt am Ende: Det er jeg enig i. Det har du rett i. Det har jeg ikke tenkt på.",
+    "So auch in Fragen und Relativsätzen: Hva snakker du om? – Det er noe jeg har lurt på. (Kein «*Om hva snakker du?»)"
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Da stimme ich zu.",
+      "Det er jeg enig i."
+     ],
+     [
+      "Da hast du recht.",
+      "Det har du rett i."
+     ],
+     [
+      "Daran habe ich nicht gedacht.",
+      "Det har jeg ikke tenkt på."
+     ],
+     [
+      "Worüber sprichst du?",
+      "Hva snakker du om?"
+     ],
+     [
+      "Wovon träumst du?",
+      "Hva drømmer du om?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det har du helt rett i.",
+     "de": "Da hast du völlig recht."
+    },
+    {
+     "no": "Jeg er enig med Kari i at vi trenger flere sykkelveier.",
+     "de": "Ich stimme Kari zu, dass wir mehr Radwege brauchen."
+    },
+    {
+     "no": "Det har jeg aldri tenkt på.",
+     "de": "Daran habe ich nie gedacht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er enig til deg.",
+     "right": "Jeg er enig med deg.",
+     "why": "enig med (Person)."
+    },
+    {
+     "wrong": "Om hva snakker du?",
+     "right": "Hva snakker du om?",
+     "why": "Präposition ans Ende."
+    },
+    {
+     "wrong": "Jeg har rett.",
+     "right": "Du har rett. / Det har du rett i.",
+     "why": "Wer recht hat, steht vorn – rett i noe."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "enig",
+   "translation": "einig, einverstanden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "enig",
+    "plural": "enige"
+   },
+   "example": "Vi er enige om prisen.",
+   "exampleTranslation": "Wir sind uns über den Preis einig."
+  },
+  {
+   "word": "det har du rett i",
+   "translation": "da hast du recht",
+   "partOfSpeech": "phrase",
+   "example": "Det har du rett i, det er for sent nå.",
+   "exampleTranslation": "Da hast du recht, es ist jetzt zu spät."
+  },
+  {
+   "word": "nettopp",
+   "translation": "genau, eben",
+   "partOfSpeech": "phrase",
+   "example": "Nettopp! Det var det jeg mente.",
+   "exampleTranslation": "Genau! Das meinte ich."
+  },
+  {
+   "word": "ikke sant",
+   "translation": "nicht wahr; genau",
+   "partOfSpeech": "phrase",
+   "example": "Det var en fin dag, ikke sant?",
+   "exampleTranslation": "Es war ein schöner Tag, nicht wahr?"
+  },
+  {
+   "word": "delvis",
+   "translation": "teilweise",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er delvis enig.",
+   "exampleTranslation": "Ich bin teilweise einverstanden."
+  },
+  {
+   "word": "til en viss grad",
+   "translation": "bis zu einem gewissen Grad",
+   "partOfSpeech": "phrase",
+   "example": "Til en viss grad forstår jeg ham.",
+   "exampleTranslation": "Bis zu einem gewissen Grad verstehe ich ihn."
+  },
+  {
+   "word": "langt på vei",
+   "translation": "weitgehend",
+   "partOfSpeech": "phrase",
+   "example": "Det har du langt på vei rett i.",
+   "exampleTranslation": "Da hast du weitgehend recht."
+  },
+  {
+   "word": "støtte",
+   "translation": "unterstützen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "støtter",
+    "preteritum": "støttet",
+    "perfektum": "har støttet"
+   },
+   "example": "Jeg støtter forslaget ditt.",
+   "exampleTranslation": "Ich unterstütze deinen Vorschlag."
+  },
+  {
+   "word": "forslag",
+   "gender": "n",
+   "translation": "Vorschlag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forslaget",
+    "indefPl": "forslag",
+    "defPl": "forslagene"
+   },
+   "example": "Har noen et bedre forslag?",
+   "exampleTranslation": "Hat jemand einen besseren Vorschlag?"
+  },
+  {
+   "word": "lure på",
+   "translation": "sich fragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer på",
+    "preteritum": "lurte på",
+    "perfektum": "har lurt på"
+   },
+   "example": "Det er noe jeg har lurt på lenge.",
+   "exampleTranslation": "Das ist etwas, das ich mich schon lange frage."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg er enig i at vi må gjøre noe.",
+   "de": "Ich stimme zu, dass wir etwas tun müssen."
+  },
+  {
+   "no": "Nettopp, det var akkurat det jeg tenkte.",
+   "de": "Genau, das war genau das, was ich dachte."
+  },
+  {
+   "no": "Det er en idé jeg kan støtte.",
+   "de": "Das ist eine Idee, die ich unterstützen kann."
+  },
+  {
+   "no": "Hva venter vi på?",
+   "de": "Worauf warten wir?"
+  },
+  {
+   "no": "Det er noe vi må snakke om.",
+   "de": "Das ist etwas, worüber wir sprechen müssen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Planlegging av sommerfesten",
+   "situation": "Drei Kollegen planen das Sommerfest.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lise",
+    "B": "Jon"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg foreslår at vi har festen ute i parken i år.",
+     "translation": "Ich schlage vor, dass wir das Fest dieses Jahr draußen im Park machen."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er jeg helt enig i! Sist år var det altfor varmt i kantina.",
+     "translation": "Da stimme ich völlig zu! Letztes Jahr war es in der Kantine viel zu warm."
+    },
+    {
+     "speaker": "A",
+     "text": "Ikke sant? Og vi kan grille.",
+     "translation": "Nicht wahr? Und wir können grillen."
+    },
+    {
+     "speaker": "B",
+     "text": "Nettopp. Men hva gjør vi hvis det regner? Det har jeg lurt litt på.",
+     "translation": "Genau. Aber was machen wir, wenn es regnet? Das habe ich mich ein bisschen gefragt."
+    },
+    {
+     "speaker": "A",
+     "text": "Det har du rett i. Vi kan leie et telt.",
+     "translation": "Da hast du recht. Wir können ein Zelt mieten."
+    },
+    {
+     "speaker": "B",
+     "text": "God idé. Det forslaget støtter jeg.",
+     "translation": "Gute Idee. Diesen Vorschlag unterstütze ich."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M16-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er enig ___ deg.",
+   "sentenceTranslation": "Ich bin mit dir einverstanden.",
+   "options": [
+    "med",
+    "i",
+    "til"
+   ],
+   "answer": "med",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er enig ___ det du sier.",
+   "sentenceTranslation": "Ich stimme dem zu, was du sagst.",
+   "options": [
+    "i",
+    "med",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det har du rett ___.",
+   "sentenceTranslation": "Da hast du recht.",
+   "options": [
+    "i",
+    "med",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det har jeg ikke tenkt ___.",
+   "sentenceTranslation": "Daran habe ich nicht gedacht.",
+   "options": [
+    "på",
+    "om",
+    "i"
+   ],
+   "answer": "på",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hva venter du ___?",
+   "sentenceTranslation": "Worauf wartest du?",
+   "options": [
+    "på",
+    "om",
+    "for"
+   ],
+   "answer": "på",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vi er ___ om prisen.",
+   "sentenceTranslation": "Wir sind uns über den Preis einig.",
+   "options": [
+    "enige",
+    "enig",
+    "enigt"
+   ],
+   "answer": "enige",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E07",
+   "type": "build_sentence",
+   "question": "Da stimme ich zu.",
+   "tokens": [
+    "Det",
+    "er",
+    "jeg",
+    "enig",
+    "i",
+    "."
+   ],
+   "distractors": [
+    "i det"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E08",
+   "type": "build_sentence",
+   "question": "Worüber sprecht ihr?",
+   "tokens": [
+    "Hva",
+    "snakker",
+    "dere",
+    "om",
+    "?"
+   ],
+   "distractors": [
+    "Om hva"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E09",
+   "type": "build_sentence",
+   "question": "Das ist etwas, das ich mich gefragt habe.",
+   "tokens": [
+    "Det",
+    "er",
+    "noe",
+    "jeg",
+    "har",
+    "lurt",
+    "på",
+    "."
+   ],
+   "distractors": [
+    "på noe"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E10",
+   "type": "fix_error",
+   "question": "Om hva tenker du?",
+   "accepted": [
+    "Hva tenker du på?"
+   ],
+   "errorKind": "order",
+   "explanation": "Präposition ans Satzende; tenke på.",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg er enig til deg.",
+   "accepted": [
+    "Jeg er enig med deg."
+   ],
+   "errorKind": "preposition",
+   "explanation": "enig med (Person).",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E12",
+   "type": "fix_error",
+   "question": "Jeg er enig med forslaget.",
+   "accepted": [
+    "Jeg er enig i forslaget."
+   ],
+   "errorKind": "preposition",
+   "explanation": "enig i (Sache).",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E13",
+   "type": "translate_to_no",
+   "question": "Da hast du völlig recht.",
+   "accepted": [
+    "Det har du helt rett i."
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E14",
+   "type": "translate_to_no",
+   "question": "Ich bin teilweise einverstanden.",
+   "accepted": [
+    "Jeg er delvis enig."
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E15",
+   "type": "translate_to_no",
+   "question": "Woran denkst du?",
+   "accepted": [
+    "Hva tenker du på?"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E16",
+   "type": "translate_to_no",
+   "question": "Ich unterstütze den Vorschlag.",
+   "accepted": [
+    "Jeg støtter forslaget."
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E17",
+   "type": "translate_to_de",
+   "question": "Det er noe vi må snakke om.",
+   "accepted": [
+    "Das ist etwas, worüber wir sprechen müssen.",
+    "Darüber müssen wir sprechen."
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E18",
+   "type": "word_input",
+   "question": "Vorschlag",
+   "accepted": [
+    "forslag"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E19",
+   "type": "word_input",
+   "question": "unterstützen",
+   "accepted": [
+    "støtte"
+   ],
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E20",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg synes vi skal ha festen ute.",
+     "translation": "Ich finde, wir sollten das Fest draußen machen."
+    }
+   ],
+   "options": [
+    "Det er jeg helt enig i!",
+    "Hva venter du på?",
+    "Jeg er enig til deg."
+   ],
+   "answer": "Det er jeg helt enig i!",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E21",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi burde spørre sjefen først, ikke sant?",
+     "translation": "Wir sollten zuerst den Chef fragen, oder?"
+    }
+   ],
+   "options": [
+    "Nettopp, det har du rett i.",
+    "Om hva snakker du?",
+    "Langt på vei ikke."
+   ],
+   "answer": "Nettopp, det har du rett i.",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M16-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wo soll das Fest stattfinden?",
+   "audio": "Jeg foreslår at vi har festen ute i parken i år.",
+   "options": [
+    "Im Park",
+    "In der Kantine",
+    "Im Restaurant"
+   ],
+   "answer": "Im Park"
+  },
+  {
+   "id": "B1-M16-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was ist die Lösung bei Regen?",
+   "audio": "Det har du rett i. Vi kan leie et telt.",
+   "options": [
+    "Ein Zelt mieten",
+    "Das Fest verschieben",
+    "Drinnen feiern"
+   ],
+   "answer": "Ein Zelt mieten"
+  },
+  {
+   "id": "B1-M16-L01-E24",
+   "type": "dictation",
+   "audio": "Det har du helt rett i.",
+   "explanation": "Da hast du völlig recht."
+  },
+  {
+   "id": "B1-M16-L01-E25",
+   "type": "dictation",
+   "audio": "Det er noe jeg har lurt på lenge.",
+   "explanation": "Das ist etwas, das ich mich schon lange frage."
+  },
+  {
+   "id": "B1-M16-L01-E26",
+   "type": "open_question",
+   "task": "Reagiere zustimmend auf diese Aussagen – jedes Mal anders (stark, teilweise, mit Präposition am Ende): 1. Det er for få sykkelveier i byen. 2. Vi burde lære barna mer om økonomi. 3. Norsk er lett å lære. 4. Alle burde ha fire dagers arbeidsuke.",
+   "useWords": [
+    "Det er jeg enig i",
+    "Det har du rett i",
+    "delvis enig",
+    "nettopp"
+   ],
+   "sample": "1. Det er jeg helt enig i! Jeg sykler hver dag, og det er farlig mange steder. 2. Nettopp, det har jeg også tenkt på. Mange unge vet ikke hva et lån koster. 3. Jeg er delvis enig: Grammatikken er lett, men uttalen er vanskelig. 4. Det har du langt på vei rett i, men det passer ikke for alle yrker.",
+   "criteria": [
+    "Variierte Zustimmung.",
+    "Präpositionen richtig."
+   ]
+  },
+  {
+   "id": "B1-M16-L01-E27",
+   "type": "speak_record",
+   "text": "Det er jeg helt enig i, det har jeg ikke tenkt på.",
+   "translation": "Da stimme ich völlig zu, daran habe ich nicht gedacht."
+  }
+ ]
+}

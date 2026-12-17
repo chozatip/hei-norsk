@@ -1155,31 +1155,96 @@
      "id": "B1-M16",
      "number": 16,
      "title": "Zustimmung und Widerspruch",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M16-L01",
+       "title": "Det er jeg enig i: zustimmen"
+      },
+      {
+       "id": "B1-M16-L02",
+       "title": "Ja, men …: höflich widersprechen"
+      },
+      {
+       "id": "B1-M16-L03",
+       "title": "På møtet: eine Diskussion führen"
+      }
+     ]
     },
     {
      "id": "B1-M17",
      "number": 17,
      "title": "Entscheidungen begründen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M17-L01",
+       "title": "Jeg har bestemt meg: sich entscheiden"
+      },
+      {
+       "id": "B1-M17-L02",
+       "title": "Jeg valgte toget, for …: begründen"
+      },
+      {
+       "id": "B1-M17-L03",
+       "title": "Hvis jeg var deg …: raten und empfehlen"
+      }
+     ]
     },
     {
      "id": "B1-M18",
      "number": 18,
      "title": "Ereignisse und Eindrücke beschreiben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M18-L01",
+       "title": "Da det skjedde: Ereignisse erzählen"
+      },
+      {
+       "id": "B1-M18-L02",
+       "title": "Imponert og skuffet: Eindrücke"
+      },
+      {
+       "id": "B1-M18-L03",
+       "title": "Det ser ut som …: Sinneseindrücke"
+      }
+     ]
     },
     {
      "id": "B1-M19",
      "number": 19,
      "title": "Arbeit und berufliche Kommunikation",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M19-L01",
+       "title": "Jobbintervjuet"
+      },
+      {
+       "id": "B1-M19-L02",
+       "title": "Viser til møtet: formelle E-Mails"
+      },
+      {
+       "id": "B1-M19-L03",
+       "title": "Ansvar og rettigheter på jobben"
+      }
+     ]
     },
     {
      "id": "B1-M20",
      "number": 20,
      "title": "Gesellschaft und Behörden",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M20-L01",
+       "title": "NAV, Skatteetaten og skjemaer"
+      },
+      {
+       "id": "B1-M20-L02",
+       "title": "Personnummer og timeavtale"
+      },
+      {
+       "id": "B1-M20-L03",
+       "title": "Demokrati og stemmerett"
+      }
+     ]
     },
     {
      "id": "B1-M21",

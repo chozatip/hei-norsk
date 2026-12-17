@@ -1,0 +1,562 @@
+{
+ "id": "B1-M16-L03",
+ "level": "B1",
+ "module": 16,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "På møtet: eine Diskussion führen",
+ "objectives": [
+  "Das Wort ergreifen, unterbrechen und zurückgeben",
+  "Nachfragen und klären, was jemand meint",
+  "Eine Diskussion zusammenfassen"
+ ],
+ "prerequisites": [
+  "B1-M16-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-diskusjon",
+   "title": "Redemittel für Diskussionen",
+   "explanation": [
+    "Wort ergreifen: Kan jeg si noe? – Hvis jeg får komme med en kommentar … – Jeg vil gjerne legge til at …",
+    "Unterbrechen (höflich): Unnskyld at jeg avbryter, men … – Bare et lite øyeblikk …",
+    "Wort zurückgeben: Beklager, fortsett! – Hva mener du, Per? – Du var midt i noe.",
+    "Klären: Hva mener du med det? – Forstår jeg deg riktig at …? – Kan du utdype det? (näher ausführen)",
+    "Zusammenfassen: Hvis jeg skal oppsummere … – Vi er altså enige om at … – Da gjenstår bare … (Es bleibt nur …)",
+    "Grammatik: «Hvis jeg får …», «Forstår jeg deg riktig at …» – Inversion in der Frage, Nebensatz mit at."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Wort ergreifen",
+      "Kan jeg få si noe?"
+     ],
+     [
+      "Unterbrechen",
+      "Unnskyld at jeg avbryter, men …"
+     ],
+     [
+      "Klären",
+      "Hva mener du med det?"
+     ],
+     [
+      "Nachfragen",
+      "Kan du utdype det?"
+     ],
+     [
+      "Zusammenfassen",
+      "Vi er altså enige om at …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Unnskyld at jeg avbryter, men vi har bare ti minutter igjen.",
+     "de": "Entschuldige, dass ich unterbreche, aber wir haben nur noch zehn Minuten."
+    },
+    {
+     "no": "Forstår jeg deg riktig at du vil utsette prosjektet?",
+     "de": "Verstehe ich dich richtig, dass du das Projekt verschieben willst?"
+    },
+    {
+     "no": "Vi er altså enige om å starte i mars.",
+     "de": "Wir sind uns also einig, im März anzufangen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Unnskyld for å avbryte.",
+     "right": "Unnskyld at jeg avbryter.",
+     "why": "Feste Wendung mit at."
+    },
+    {
+     "wrong": "Hva betyr du?",
+     "right": "Hva mener du?",
+     "why": "mene = meinen; bety = bedeuten (Wort)."
+    },
+    {
+     "wrong": "Vi er enige om at starte.",
+     "right": "Vi er enige om å starte.",
+     "why": "om + Infinitiv mit å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "avbryte",
+   "translation": "unterbrechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avbryter",
+    "preteritum": "avbrøt",
+    "perfektum": "har avbrutt"
+   },
+   "example": "Ikke avbryt meg!",
+   "exampleTranslation": "Unterbrich mich nicht!"
+  },
+  {
+   "word": "utdype",
+   "translation": "näher ausführen, vertiefen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utdyper",
+    "preteritum": "utdypet",
+    "perfektum": "har utdypet"
+   },
+   "example": "Kan du utdype det litt?",
+   "exampleTranslation": "Kannst du das etwas näher ausführen?"
+  },
+  {
+   "word": "oppsummere",
+   "translation": "zusammenfassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppsummerer",
+    "preteritum": "oppsummerte",
+    "perfektum": "har oppsummert"
+   },
+   "example": "La meg oppsummere.",
+   "exampleTranslation": "Lass mich zusammenfassen."
+  },
+  {
+   "word": "legge til",
+   "translation": "hinzufügen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger til",
+    "preteritum": "la til",
+    "perfektum": "har lagt til"
+   },
+   "example": "Jeg vil gjerne legge til én ting.",
+   "exampleTranslation": "Ich möchte gern eine Sache hinzufügen."
+  },
+  {
+   "word": "utsette",
+   "translation": "verschieben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utsetter",
+    "preteritum": "utsatte",
+    "perfektum": "har utsatt"
+   },
+   "example": "Møtet er utsatt til fredag.",
+   "exampleTranslation": "Die Besprechung ist auf Freitag verschoben."
+  },
+  {
+   "word": "møte",
+   "gender": "n",
+   "translation": "Besprechung, Sitzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "møtet",
+    "indefPl": "møter",
+    "defPl": "møtene"
+   },
+   "example": "Vi har møte klokka ni.",
+   "exampleTranslation": "Wir haben um neun Uhr eine Besprechung."
+  },
+  {
+   "word": "dagsorden",
+   "gender": "m",
+   "translation": "Tagesordnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dagsordenen",
+    "indefPl": "dagsordener",
+    "defPl": "dagsordenene"
+   },
+   "example": "Neste punkt på dagsordenen er budsjettet.",
+   "exampleTranslation": "Der nächste Punkt auf der Tagesordnung ist das Budget."
+  },
+  {
+   "word": "kommentar",
+   "gender": "m",
+   "translation": "Kommentar",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kommentaren",
+    "indefPl": "kommentarer",
+    "defPl": "kommentarene"
+   },
+   "example": "Takk for kommentaren.",
+   "exampleTranslation": "Danke für den Kommentar."
+  },
+  {
+   "word": "altså",
+   "translation": "also",
+   "partOfSpeech": "adv",
+   "example": "Vi møtes altså på fredag.",
+   "exampleTranslation": "Wir treffen uns also am Freitag."
+  },
+  {
+   "word": "gjenstå",
+   "translation": "übrig bleiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjenstår",
+    "preteritum": "gjenstod",
+    "perfektum": "har gjenstått"
+   },
+   "example": "Da gjenstår bare prisen.",
+   "exampleTranslation": "Dann bleibt nur noch der Preis."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kan jeg få komme med en kommentar?",
+   "de": "Darf ich einen Kommentar abgeben?"
+  },
+  {
+   "no": "Beklager, fortsett!",
+   "de": "Entschuldigung, mach weiter!"
+  },
+  {
+   "no": "Hva mener du med «snart»?",
+   "de": "Was meinst du mit «bald»?"
+  },
+  {
+   "no": "Hvis jeg skal oppsummere: Vi trenger mer tid og mer penger.",
+   "de": "Wenn ich zusammenfassen soll: Wir brauchen mehr Zeit und mehr Geld."
+  },
+  {
+   "no": "Da gjenstår bare å finne en dato.",
+   "de": "Dann bleibt nur noch, ein Datum zu finden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M16-L03-E01",
+   "type": "reading",
+   "title": "Referat fra beboermøtet",
+   "text": [
+    {
+     "no": "Beboermøtet startet klokka sju med tolv beboere til stede.",
+     "de": "Die Mieterversammlung begann um sieben Uhr mit zwölf anwesenden Bewohnern."
+    },
+    {
+     "no": "Første punkt på dagsordenen var oppussing av trappeoppgangen.",
+     "de": "Der erste Punkt auf der Tagesordnung war die Renovierung des Treppenhauses."
+    },
+    {
+     "no": "Noen ville male med en gang, mens andre ville utsette det til neste år.",
+     "de": "Einige wollten sofort streichen, während andere es auf nächstes Jahr verschieben wollten."
+    },
+    {
+     "no": "Etter en lang diskusjon ble man enige om å hente inn tre tilbud.",
+     "de": "Nach einer langen Diskussion einigte man sich darauf, drei Angebote einzuholen."
+    },
+    {
+     "no": "Styreleder oppsummerte: Arbeidet starter i mai hvis prisen er under 50 000 kroner.",
+     "de": "Der Vorstandsvorsitzende fasste zusammen: Die Arbeit beginnt im Mai, wenn der Preis unter 50 000 Kronen liegt."
+    },
+    {
+     "no": "Det gjenstår å bestemme fargen.",
+     "de": "Es bleibt noch, die Farbe zu bestimmen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was war der erste Tagesordnungspunkt?",
+     "options": [
+      "Renovierung des Treppenhauses",
+      "Die Miete",
+      "Der Garten"
+     ],
+     "answer": "Renovierung des Treppenhauses"
+    },
+    {
+     "q": "Worauf hat man sich geeinigt?",
+     "options": [
+      "Drei Angebote einzuholen",
+      "Sofort zu streichen",
+      "Nichts zu tun"
+     ],
+     "answer": "Drei Angebote einzuholen"
+    },
+    {
+     "q": "Was ist noch offen?",
+     "options": [
+      "Die Farbe",
+      "Der Preis",
+      "Das Datum"
+     ],
+     "answer": "Die Farbe"
+    }
+   ]
+  },
+  {
+   "id": "B1-M16-L03-E02",
+   "type": "choose_word",
+   "sentence": "Unnskyld at jeg ___, men vi må gå videre.",
+   "sentenceTranslation": "Entschuldige, dass ich unterbreche, aber wir müssen weitermachen.",
+   "options": [
+    "avbryter",
+    "avbrøt",
+    "avbrutt"
+   ],
+   "answer": "avbryter",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E03",
+   "type": "choose_word",
+   "sentence": "Kan du ___ det litt?",
+   "sentenceTranslation": "Kannst du das etwas näher ausführen?",
+   "options": [
+    "utdype",
+    "utsette",
+    "oppsummere"
+   ],
+   "answer": "utdype",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hva ___ du med det?",
+   "sentenceTranslation": "Was meinst du damit?",
+   "options": [
+    "mener",
+    "betyr",
+    "synes"
+   ],
+   "answer": "mener",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E05",
+   "type": "choose_word",
+   "sentence": "Møtet er ___ til neste uke.",
+   "sentenceTranslation": "Die Besprechung ist auf nächste Woche verschoben.",
+   "options": [
+    "utsatt",
+    "avbrutt",
+    "utdypet"
+   ],
+   "answer": "utsatt",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vi er ___ enige om datoen.",
+   "sentenceTranslation": "Wir sind uns also über das Datum einig.",
+   "options": [
+    "altså",
+    "ikke sant",
+    "tvert imot"
+   ],
+   "answer": "altså",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E07",
+   "type": "choose_word",
+   "sentence": "Jeg vil gjerne legge ___ én ting.",
+   "sentenceTranslation": "Ich möchte gern eine Sache hinzufügen.",
+   "options": [
+    "til",
+    "på",
+    "ved"
+   ],
+   "answer": "til",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E08",
+   "type": "fix_error",
+   "question": "Unnskyld for å avbryte, men …",
+   "accepted": [
+    "Unnskyld at jeg avbryter, men …"
+   ],
+   "errorKind": "grammar",
+   "explanation": "Feste Wendung: Unnskyld at jeg …",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E09",
+   "type": "fix_error",
+   "question": "Hva betyr du med det?",
+   "accepted": [
+    "Hva mener du med det?"
+   ],
+   "errorKind": "word",
+   "explanation": "mene = meinen (Person).",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E10",
+   "type": "fix_error",
+   "question": "Vi ble enige om at male trappen.",
+   "accepted": [
+    "Vi ble enige om å male trappen."
+   ],
+   "errorKind": "grammar",
+   "explanation": "om + å + Infinitiv.",
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E11",
+   "type": "verb_conjugation",
+   "question": "avbryte – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "avbrøt"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E12",
+   "type": "verb_conjugation",
+   "question": "legge til – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "la til"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E13",
+   "type": "translate_to_no",
+   "question": "Darf ich etwas sagen?",
+   "accepted": [
+    "Kan jeg få si noe?",
+    "Kan jeg si noe?",
+    "Får jeg si noe?"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E14",
+   "type": "translate_to_no",
+   "question": "Verstehe ich dich richtig, dass du nicht kommst?",
+   "accepted": [
+    "Forstår jeg deg riktig at du ikke kommer?"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E15",
+   "type": "translate_to_no",
+   "question": "Lass mich zusammenfassen.",
+   "accepted": [
+    "La meg oppsummere."
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E16",
+   "type": "translate_to_no",
+   "question": "Entschuldigung, mach weiter!",
+   "accepted": [
+    "Beklager, fortsett!",
+    "Unnskyld, fortsett!"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E17",
+   "type": "translate_to_de",
+   "question": "Da gjenstår bare å finne en dato.",
+   "accepted": [
+    "Dann bleibt nur noch, ein Datum zu finden.",
+    "Dann müssen wir nur noch ein Datum finden."
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E18",
+   "type": "word_input",
+   "question": "Tagesordnung",
+   "accepted": [
+    "dagsorden"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E19",
+   "type": "word_input",
+   "question": "zusammenfassen",
+   "accepted": [
+    "oppsummere"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E20",
+   "type": "word_input",
+   "question": "verschieben",
+   "accepted": [
+    "utsette"
+   ],
+   "rule": "B1-diskusjon"
+  },
+  {
+   "id": "B1-M16-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie viele Bewohner waren da?",
+   "audio": "Beboermøtet startet klokka sju med tolv beboere til stede.",
+   "options": [
+    "Zwölf",
+    "Sieben",
+    "Zwanzig"
+   ],
+   "answer": "Zwölf"
+  },
+  {
+   "id": "B1-M16-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wann beginnt die Arbeit?",
+   "audio": "Arbeidet starter i mai hvis prisen er under 50 000 kroner.",
+   "options": [
+    "Im Mai",
+    "Im März",
+    "Nächstes Jahr"
+   ],
+   "answer": "Im Mai"
+  },
+  {
+   "id": "B1-M16-L03-E23",
+   "type": "dictation",
+   "audio": "Unnskyld at jeg avbryter, men vi har bare ti minutter igjen.",
+   "explanation": "Entschuldige, dass ich unterbreche, aber wir haben nur noch zehn Minuten."
+  },
+  {
+   "id": "B1-M16-L03-E24",
+   "type": "dictation",
+   "audio": "Vi er altså enige om å starte i mars.",
+   "explanation": "Wir sind uns also einig, im März anzufangen."
+  },
+  {
+   "id": "B1-M16-L03-E25",
+   "type": "retell",
+   "task": "Fasse das Protokoll der Mieterversammlung mündlich oder schriftlich in 5–6 Sätzen zusammen. Benutze «oppsummere», «enige om», «utsette» und «gjenstå».",
+   "useWords": [
+    "oppsummere",
+    "enige om",
+    "utsette",
+    "gjenstår"
+   ],
+   "sample": "På beboermøtet var tolv beboere til stede. De diskuterte oppussing av trappeoppgangen. Noen ville male med en gang, andre ville utsette det. Til slutt ble de enige om å hente inn tre tilbud. Styrelederen oppsummerte at arbeidet starter i mai hvis det ikke blir for dyrt. Det gjenstår bare å bestemme fargen.",
+   "criteria": [
+    "Wichtige Punkte vollständig.",
+    "Redemittel benutzt."
+   ]
+  },
+  {
+   "id": "B1-M16-L03-E26",
+   "type": "speak_record",
+   "text": "Unnskyld at jeg avbryter, men kan du utdype det litt?",
+   "translation": "Entschuldige, dass ich unterbreche, aber kannst du das etwas näher ausführen?"
+  }
+ ]
+}
