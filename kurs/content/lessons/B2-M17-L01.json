@@ -1,0 +1,567 @@
+{
+ "id": "B2-M17-L01",
+ "level": "B2",
+ "module": 17,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Lange setninger: den Kern finden",
+ "objectives": [
+  "In langen, verschachtelten Sätzen Hauptsatz, Subjekt und Verb finden",
+  "Eingeschobene Nebensätze und Partizipialgruppen erkennen",
+  "Komplexe Sätze vereinfacht wiedergeben"
+ ],
+ "prerequisites": [
+  "B2-M16-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-lange-setninger",
+   "title": "Lange Sätze verstehen",
+   "explanation": [
+    "Strategie: 1. Finde das finite Verb des Hauptsatzes (meist an zweiter Stelle). 2. Finde das Subjekt. 3. Klammere Nebensätze (som, at, fordi, selv om …) und Einschübe in Kommas aus. 4. Lies den Kern zuerst.",
+    "Beispiel: «Rapporten, som ble lagt fram i går etter to års arbeid, viser at mange unge som bor i distriktene, ønsker å flytte.» – Kern: Rapporten viser at mange unge ønsker å flytte.",
+    "Lange Subjekte: «Det at så mange unge flytter fra bygdene, er et problem.» – Subjekt = «Det at … bygdene», Verb = er.",
+    "Einschübe mit Kommas können übersprungen werden: «Statsministeren, som var på besøk i Tromsø, lovet mer penger.»",
+    "Beim Wiedergeben: lange Sätze in zwei oder drei kurze Sätze teilen."
+   ],
+   "table": {
+    "head": [
+     "Schritt",
+     "Frage"
+    ],
+    "rows": [
+     [
+      "1",
+      "Wo ist das finite Verb?"
+     ],
+     [
+      "2",
+      "Wer/was ist das Subjekt?"
+     ],
+     [
+      "3",
+      "Welche Teile sind Nebensätze/Einschübe?"
+     ],
+     [
+      "4",
+      "Was ist der Kern?"
+     ],
+     [
+      "5",
+      "Wie kann ich ihn in kurzen Sätzen sagen?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kommunen, som har slitt med økonomien i mange år, må nå kutte i skolebudsjettet.",
+     "de": "Die Gemeinde, die seit vielen Jahren mit den Finanzen kämpft, muss nun beim Schulbudget kürzen."
+    },
+    {
+     "no": "Kern: Kommunen må kutte i skolebudsjettet.",
+     "de": "Kern: Die Gemeinde muss beim Schulbudget kürzen."
+    },
+    {
+     "no": "Det at strømmen ble så dyr, overrasket mange.",
+     "de": "Dass der Strom so teuer wurde, überraschte viele."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rapporten som ble lagt fram, viser … → Subjekt = «fram»",
+     "right": "Subjekt = «Rapporten (som ble lagt fram)»",
+     "why": "Nebensatz gehört zum Subjekt."
+    },
+    {
+     "wrong": "Jedes Wort übersetzen",
+     "right": "Erst den Kern finden",
+     "why": "Strategie!"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kjerne",
+   "gender": "m",
+   "translation": "Kern",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjernen",
+    "indefPl": "kjerner",
+    "defPl": "kjernene"
+   },
+   "example": "Hva er kjernen i saken?",
+   "exampleTranslation": "Was ist der Kern der Sache?"
+  },
+  {
+   "word": "distrikt",
+   "gender": "n",
+   "translation": "ländliche Gegend, Bezirk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "distriktet",
+    "indefPl": "distrikter",
+    "defPl": "distriktene"
+   },
+   "example": "Mange unge flytter fra distriktene.",
+   "exampleTranslation": "Viele junge Leute ziehen aus den ländlichen Gegenden weg."
+  },
+  {
+   "word": "innskudd",
+   "gender": "n",
+   "translation": "Einschub; Einzahlung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innskuddet",
+    "indefPl": "innskudd",
+    "defPl": "innskuddene"
+   },
+   "example": "Setningen har et langt innskudd.",
+   "exampleTranslation": "Der Satz hat einen langen Einschub."
+  },
+  {
+   "word": "slite med",
+   "translation": "kämpfen mit",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sliter med",
+    "preteritum": "slet med",
+    "perfektum": "har slitt med"
+   },
+   "example": "Mange sliter med høye priser.",
+   "exampleTranslation": "Viele kämpfen mit hohen Preisen."
+  },
+  {
+   "word": "legge fram",
+   "translation": "vorlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger fram",
+    "preteritum": "la fram",
+    "perfektum": "har lagt fram"
+   },
+   "example": "Regjeringen la fram budsjettet.",
+   "exampleTranslation": "Die Regierung legte den Haushalt vor."
+  },
+  {
+   "word": "forenkle",
+   "translation": "vereinfachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forenkler",
+    "preteritum": "forenklet",
+    "perfektum": "har forenklet"
+   },
+   "example": "Kan du forenkle setningen?",
+   "exampleTranslation": "Kannst du den Satz vereinfachen?"
+  },
+  {
+   "word": "overraske",
+   "translation": "überraschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overrasker",
+    "preteritum": "overrasket",
+    "perfektum": "har overrasket"
+   },
+   "example": "Resultatet overrasket alle.",
+   "exampleTranslation": "Das Ergebnis überraschte alle."
+  },
+  {
+   "word": "innviklet",
+   "translation": "verwickelt, kompliziert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "innviklet",
+    "plural": "innviklede"
+   },
+   "example": "Teksten er veldig innviklet.",
+   "exampleTranslation": "Der Text ist sehr kompliziert."
+  },
+  {
+   "word": "omstendelig",
+   "translation": "umständlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "omstendelig",
+    "plural": "omstendelige"
+   },
+   "example": "Han skriver veldig omstendelig.",
+   "exampleTranslation": "Er schreibt sehr umständlich."
+  },
+  {
+   "word": "det at",
+   "translation": "die Tatsache, dass; dass",
+   "partOfSpeech": "phrase",
+   "example": "Det at han kom, gledet alle.",
+   "exampleTranslation": "Dass er kam, freute alle."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Forslaget, som ble lagt fram av opposisjonen i forrige uke, fikk ikke flertall.",
+   "de": "Der Vorschlag, der letzte Woche von der Opposition vorgelegt wurde, bekam keine Mehrheit."
+  },
+  {
+   "no": "Det at så mange sliter med å finne bolig, er et stort problem.",
+   "de": "Dass so viele Schwierigkeiten haben, eine Wohnung zu finden, ist ein großes Problem."
+  },
+  {
+   "no": "Teksten er innviklet, men kjernen er enkel.",
+   "de": "Der Text ist kompliziert, aber der Kern ist einfach."
+  },
+  {
+   "no": "Kan du forenkle denne setningen?",
+   "de": "Kannst du diesen Satz vereinfachen?"
+  },
+  {
+   "no": "Resultatet, som ingen hadde ventet, overrasket alle.",
+   "de": "Das Ergebnis, das niemand erwartet hatte, überraschte alle."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M17-L01-E01",
+   "type": "reading",
+   "title": "En lang setning fra en utredning",
+   "text": [
+    {
+     "no": "«Utvalget, som har vurdert hvordan kommunene kan sikre gode tjenester i en tid der stadig flere blir eldre og færre er i arbeid, anbefaler at små kommuner som ikke klarer å rekruttere nok fagfolk, slår seg sammen.»",
+     "de": "«Der Ausschuss, der geprüft hat, wie die Gemeinden in einer Zeit, in der immer mehr Menschen älter werden und weniger arbeiten, gute Dienstleistungen sichern können, empfiehlt, dass kleine Gemeinden, die nicht genug Fachkräfte gewinnen können, fusionieren.»"
+    },
+    {
+     "no": "Kjernen er: Utvalget anbefaler at små kommuner slår seg sammen.",
+     "de": "Der Kern ist: Der Ausschuss empfiehlt, dass kleine Gemeinden fusionieren."
+    },
+    {
+     "no": "Hvorfor? Fordi flere blir eldre, færre jobber, og små kommuner finner ikke nok fagfolk.",
+     "de": "Warum? Weil mehr Menschen älter werden, weniger arbeiten und kleine Gemeinden nicht genug Fachkräfte finden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer empfiehlt etwas?",
+     "options": [
+      "Der Ausschuss",
+      "Die Gemeinden",
+      "Die Fachkräfte"
+     ],
+     "answer": "Der Ausschuss"
+    },
+    {
+     "q": "Was wird empfohlen?",
+     "options": [
+      "Dass kleine Gemeinden fusionieren",
+      "Mehr Steuern",
+      "Neue Krankenhäuser"
+     ],
+     "answer": "Dass kleine Gemeinden fusionieren"
+    },
+    {
+     "q": "Welches Problem haben kleine Gemeinden?",
+     "options": [
+      "Sie finden nicht genug Fachkräfte.",
+      "Sie haben zu viel Geld.",
+      "Sie sind zu groß."
+     ],
+     "answer": "Sie finden nicht genug Fachkräfte."
+    }
+   ]
+  },
+  {
+   "id": "B2-M17-L01-E02",
+   "type": "choose_word",
+   "prompt": "Subjekt",
+   "question": "Was ist das Subjekt? «Mannen som jeg møtte på toget i går, var lege.»",
+   "questionLang": "de",
+   "options": [
+    "Mannen som jeg møtte på toget i går",
+    "jeg",
+    "toget"
+   ],
+   "answer": "Mannen som jeg møtte på toget i går",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E03",
+   "type": "choose_word",
+   "prompt": "Verb",
+   "question": "Was ist das finite Verb des Hauptsatzes? «Boka, som kom ut i fjor, har solgt over 100 000 eksemplarer.»",
+   "questionLang": "de",
+   "options": [
+    "har",
+    "kom",
+    "solgt"
+   ],
+   "answer": "har",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E04",
+   "type": "choose_word",
+   "prompt": "Kern",
+   "question": "Was ist der Kern? «Det at mange unge, særlig i byene, ikke har råd til egen bolig, bekymrer politikerne.»",
+   "questionLang": "de",
+   "options": [
+    "Det bekymrer politikerne.",
+    "Mange unge bor i byene.",
+    "Politikerne har ikke råd."
+   ],
+   "answer": "Det bekymrer politikerne.",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E05",
+   "type": "choose_word",
+   "prompt": "Kern",
+   "question": "Was ist der Kern? «Statsministeren, som var på besøk i Tromsø for å åpne et nytt forskningssenter, lovet mer penger til nordområdene.»",
+   "questionLang": "de",
+   "options": [
+    "Statsministeren lovet mer penger til nordområdene.",
+    "Statsministeren var i Tromsø.",
+    "Et forskningssenter ble åpnet."
+   ],
+   "answer": "Statsministeren lovet mer penger til nordområdene.",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hva er ___ i saken?",
+   "sentenceTranslation": "Was ist der Kern der Sache?",
+   "options": [
+    "kjernen",
+    "kjerne",
+    "kjernene"
+   ],
+   "answer": "kjernen",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E07",
+   "type": "choose_word",
+   "sentence": "Mange ___ med høye priser.",
+   "sentenceTranslation": "Viele kämpfen mit hohen Preisen.",
+   "options": [
+    "sliter",
+    "slet",
+    "slitt"
+   ],
+   "answer": "sliter",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E08",
+   "type": "choose_word",
+   "sentence": "Regjeringen ___ fram budsjettet.",
+   "sentenceTranslation": "Die Regierung legte den Haushalt vor.",
+   "options": [
+    "la",
+    "lagde",
+    "legte"
+   ],
+   "answer": "la",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E09",
+   "type": "choose_word",
+   "sentence": "___ at han kom, gledet alle.",
+   "sentenceTranslation": "Dass er kam, freute alle.",
+   "options": [
+    "Det",
+    "Den",
+    "At"
+   ],
+   "answer": "Det",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E10",
+   "type": "choose_word",
+   "sentence": "Teksten er veldig ___.",
+   "sentenceTranslation": "Der Text ist sehr kompliziert.",
+   "options": [
+    "innviklet",
+    "innvikle",
+    "innvikler"
+   ],
+   "answer": "innviklet",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E11",
+   "type": "make_question",
+   "prompt": "Kern",
+   "question": "Rapporten, som ble lagt fram i går etter to års arbeid av et stort utvalg, viser at mange unge vil flytte.",
+   "questionNote": "Schreibe nur den Kern des Satzes.",
+   "accepted": [
+    "Rapporten viser at mange unge vil flytte."
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E12",
+   "type": "make_question",
+   "prompt": "Kern",
+   "question": "Kommunen, som har slitt med økonomien i mange år, må nå kutte i skolebudsjettet.",
+   "questionNote": "Schreibe nur den Kern des Satzes.",
+   "accepted": [
+    "Kommunen må kutte i skolebudsjettet.",
+    "Kommunen må nå kutte i skolebudsjettet."
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E13",
+   "type": "fix_error",
+   "question": "Det at han kom, det gledet alle.",
+   "accepted": [
+    "Det at han kom, gledet alle."
+   ],
+   "errorKind": "extra",
+   "explanation": "Subjekt nicht doppeln.",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E14",
+   "type": "fix_error",
+   "question": "Boka, som kom ut i fjor, den har solgt godt.",
+   "accepted": [
+    "Boka, som kom ut i fjor, har solgt godt."
+   ],
+   "errorKind": "extra",
+   "explanation": "Subjekt nicht doppeln.",
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E15",
+   "type": "translate_to_no",
+   "question": "Dass der Strom so teuer wurde, überraschte viele.",
+   "accepted": [
+    "Det at strømmen ble så dyr, overrasket mange."
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E16",
+   "type": "translate_to_no",
+   "question": "Kannst du den Satz vereinfachen?",
+   "accepted": [
+    "Kan du forenkle setningen?"
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E17",
+   "type": "translate_to_no",
+   "question": "Viele junge Leute ziehen aus den ländlichen Gegenden weg.",
+   "accepted": [
+    "Mange unge flytter fra distriktene."
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E18",
+   "type": "translate_to_de",
+   "question": "Forslaget, som ble lagt fram av opposisjonen i forrige uke, fikk ikke flertall.",
+   "accepted": [
+    "Der Vorschlag, der letzte Woche von der Opposition vorgelegt wurde, bekam keine Mehrheit."
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E19",
+   "type": "word_input",
+   "question": "Kern",
+   "accepted": [
+    "kjerne"
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E20",
+   "type": "word_input",
+   "question": "vereinfachen",
+   "accepted": [
+    "forenkle"
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E21",
+   "type": "word_input",
+   "question": "vorlegen",
+   "accepted": [
+    "legge fram"
+   ],
+   "rule": "B2-lange-setninger"
+  },
+  {
+   "id": "B2-M17-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was ist der Kern des Satzes?",
+   "audio": "Kommunen, som har slitt med økonomien i mange år, må nå kutte i skolebudsjettet.",
+   "options": [
+    "Die Gemeinde muss beim Schulbudget kürzen.",
+    "Die Gemeinde hat viel Geld.",
+    "Die Schule wird neu gebaut."
+   ],
+   "answer": "Die Gemeinde muss beim Schulbudget kürzen."
+  },
+  {
+   "id": "B2-M17-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was überraschte alle?",
+   "audio": "Resultatet, som ingen hadde ventet, overrasket alle.",
+   "options": [
+    "Das Ergebnis",
+    "Das Wetter",
+    "Der Gast"
+   ],
+   "answer": "Das Ergebnis"
+  },
+  {
+   "id": "B2-M17-L01-E24",
+   "type": "dictation",
+   "audio": "Det at så mange sliter med å finne bolig, er et stort problem.",
+   "explanation": "Dass so viele Schwierigkeiten haben, eine Wohnung zu finden, ist ein großes Problem."
+  },
+  {
+   "id": "B2-M17-L01-E25",
+   "type": "dictation",
+   "audio": "Teksten er innviklet, men kjernen er enkel.",
+   "explanation": "Der Text ist kompliziert, aber der Kern ist einfach."
+  },
+  {
+   "id": "B2-M17-L01-E26",
+   "type": "retell",
+   "task": "Gib den langen Satz aus der Utredning in 3–4 kurzen, einfachen Sätzen wieder.",
+   "useWords": [
+    "Utvalget",
+    "anbefaler",
+    "fordi",
+    "flere",
+    "færre"
+   ],
+   "sample": "Et utvalg har undersøkt kommunene. Stadig flere blir eldre, og færre er i arbeid. Små kommuner klarer ikke å finne nok fagfolk. Derfor anbefaler utvalget at de slår seg sammen.",
+   "criteria": [
+    "Kern korrekt.",
+    "Kurze Sätze.",
+    "Alle Informationen."
+   ],
+   "text": [
+    "Utvalget, som har vurdert hvordan kommunene kan sikre gode tjenester i en tid der stadig flere blir eldre og færre er i arbeid, anbefaler at små kommuner som ikke klarer å rekruttere nok fagfolk, slår seg sammen."
+   ]
+  },
+  {
+   "id": "B2-M17-L01-E27",
+   "type": "speak_record",
+   "text": "Rapporten, som ble lagt fram i går, viser at mange unge vil flytte.",
+   "translation": "Der Bericht, der gestern vorgelegt wurde, zeigt, dass viele junge Leute umziehen wollen."
+  }
+ ]
+}

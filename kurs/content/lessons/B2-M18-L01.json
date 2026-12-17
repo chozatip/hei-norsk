@@ -1,0 +1,578 @@
+{
+ "id": "B2-M18-L01",
+ "level": "B2",
+ "module": 18,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Dagsrevyen: Nachrichtensprache verstehen",
+ "objectives": [
+  "Typische Formeln aus Radio- und Fernsehnachrichten verstehen",
+  "Den Wortschatz von Polizei- und Gerichtsmeldungen kennen",
+  "Eine kurze Nachricht selbst formulieren"
+ ],
+ "prerequisites": [
+  "B2-M17-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-nyhetsformler",
+   "title": "Formeln der gesprochenen Nachrichten",
+   "explanation": [
+    "Nachrichten nennen fast immer die Quelle: Ifølge NRK … (laut) – Politiet opplyser at … – Det melder Reuters. – Det bekrefter kommunen overfor NTB. (gegenüber)",
+    "Unsichere Informationen: Det meldes om flere skadde. (Es wird von … berichtet) – Det skal ha brent i flere timer. (soll gebrannt haben) – Etter det NRK erfarer … (nach Informationen von NRK)",
+    "Polizei und Gericht – die Stufen: mistenkt (verdächtigt) → pågrepet (festgenommen) → siktet (beschuldigt, Ermittlungsverfahren) → tiltalt (angeklagt) → dømt (verurteilt) / frifunnet (freigesprochen).",
+    "Typischer Aufbau: Das Wichtigste zuerst (Hva skjedde, hvor, når?), dann Details und Zitate, zuletzt Hintergrund.",
+    "Zeit in Meldungen: i natt (heute Nacht / letzte Nacht), i morges (heute Morgen), i ettermiddag (heute Nachmittag), i går kveld (gestern Abend)."
+   ],
+   "table": {
+    "head": [
+     "Formel",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "Ifølge politiet …",
+      "Laut Polizei …"
+     ],
+     [
+      "Det meldes om …",
+      "Es wird von … berichtet"
+     ],
+     [
+      "… skal ha …",
+      "soll … haben (unbestätigt)"
+     ],
+     [
+      "Etter det NRK erfarer …",
+      "Nach Informationen von NRK …"
+     ],
+     [
+      "… bekrefter overfor NTB",
+      "bestätigt gegenüber NTB"
+     ],
+     [
+      "Saken oppdateres.",
+      "Die Meldung wird aktualisiert."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ifølge politiet ble ingen alvorlig skadet.",
+     "de": "Laut Polizei wurde niemand schwer verletzt."
+    },
+    {
+     "no": "Mannen skal ha kjørt for fort.",
+     "de": "Der Mann soll zu schnell gefahren sein."
+    },
+    {
+     "no": "En kvinne i 30-årene er siktet for ran.",
+     "de": "Eine Frau in den Dreißigern ist wegen Raubes beschuldigt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mannen er tiltalt (direkt nach der Festnahme).",
+     "right": "Mannen er pågrepet og siktet.",
+     "why": "tiltalt kommt erst später (Anklage)."
+    },
+    {
+     "wrong": "Ifølge av politiet …",
+     "right": "Ifølge politiet …",
+     "why": "ifølge ohne Präposition."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "melding",
+   "gender": "m",
+   "translation": "Meldung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "meldingen",
+    "indefPl": "meldinger",
+    "defPl": "meldingene"
+   },
+   "example": "Politiet fikk meldingen klokka tre.",
+   "exampleTranslation": "Die Polizei bekam die Meldung um drei Uhr."
+  },
+  {
+   "word": "ulykke",
+   "gender": "m",
+   "translation": "Unfall, Unglück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulykken",
+    "indefPl": "ulykker",
+    "defPl": "ulykkene",
+    "defSgAlt": "ulykka"
+   },
+   "example": "Ulykken skjedde på E6 i natt.",
+   "exampleTranslation": "Der Unfall geschah heute Nacht auf der E6."
+  },
+  {
+   "word": "vitne",
+   "gender": "n",
+   "translation": "Zeuge, Zeugin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vitnet",
+    "indefPl": "vitner",
+    "defPl": "vitnene"
+   },
+   "example": "Politiet søker etter vitner.",
+   "exampleTranslation": "Die Polizei sucht nach Zeugen."
+  },
+  {
+   "word": "rettssak",
+   "gender": "m",
+   "translation": "Gerichtsprozess",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rettssaken",
+    "indefPl": "rettssaker",
+    "defPl": "rettssakene"
+   },
+   "example": "Rettssaken starter i januar.",
+   "exampleTranslation": "Der Prozess beginnt im Januar."
+  },
+  {
+   "word": "siktet",
+   "translation": "beschuldigt (im Ermittlungsverfahren)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "siktet",
+    "plural": "siktede"
+   },
+   "example": "Han er siktet for innbrudd.",
+   "exampleTranslation": "Er ist wegen Einbruchs beschuldigt."
+  },
+  {
+   "word": "tiltalt",
+   "translation": "angeklagt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tiltalt",
+    "plural": "tiltalte"
+   },
+   "example": "Hun er tiltalt for bedrageri.",
+   "exampleTranslation": "Sie ist wegen Betrugs angeklagt."
+  },
+  {
+   "word": "melde",
+   "translation": "melden, berichten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "melder",
+    "preteritum": "meldte",
+    "perfektum": "har meldt"
+   },
+   "example": "Det melder NTB.",
+   "exampleTranslation": "Das meldet NTB."
+  },
+  {
+   "word": "pågripe",
+   "translation": "festnehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pågriper",
+    "preteritum": "pågrep",
+    "perfektum": "har pågrepet"
+   },
+   "example": "Politiet pågrep to menn i natt.",
+   "exampleTranslation": "Die Polizei nahm heute Nacht zwei Männer fest."
+  },
+  {
+   "word": "bekrefte",
+   "translation": "bestätigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekrefter",
+    "preteritum": "bekreftet",
+    "perfektum": "har bekreftet"
+   },
+   "example": "Kommunen bekrefter saken.",
+   "exampleTranslation": "Die Gemeinde bestätigt die Sache."
+  },
+  {
+   "word": "frifinne",
+   "translation": "freisprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "frifinner",
+    "preteritum": "frifant",
+    "perfektum": "har frifunnet"
+   },
+   "example": "Hun ble frifunnet i lagmannsretten.",
+   "exampleTranslation": "Sie wurde vom Berufungsgericht freigesprochen."
+  },
+  {
+   "word": "ifølge",
+   "translation": "laut, zufolge",
+   "partOfSpeech": "prep",
+   "example": "Ifølge meldingen blir det storm.",
+   "exampleTranslation": "Laut der Meldung gibt es Sturm."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det meldes om kø på flere veier rundt Oslo.",
+   "de": "Es wird von Stau auf mehreren Straßen rund um Oslo berichtet."
+  },
+  {
+   "no": "Etter det NRK erfarer, skal statsministeren gå av.",
+   "de": "Nach Informationen von NRK soll die Ministerpräsidentin zurücktreten."
+  },
+  {
+   "no": "Politiet søker etter vitner som var i området i går kveld.",
+   "de": "Die Polizei sucht nach Zeugen, die gestern Abend in der Gegend waren."
+  },
+  {
+   "no": "Mannen ble dømt til to års fengsel.",
+   "de": "Der Mann wurde zu zwei Jahren Gefängnis verurteilt."
+  },
+  {
+   "no": "Saken oppdateres.",
+   "de": "Die Meldung wird aktualisiert."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M18-L01-E01",
+   "type": "reading",
+   "title": "Nyhetssending kl. 07",
+   "text": [
+    {
+     "no": "God morgen, her er nyhetene.",
+     "de": "Guten Morgen, hier sind die Nachrichten."
+    },
+    {
+     "no": "En mann i 40-årene er pågrepet etter et ran av en bensinstasjon i Drammen i natt.",
+     "de": "Ein Mann in den Vierzigern ist nach einem Überfall auf eine Tankstelle in Drammen heute Nacht festgenommen worden."
+    },
+    {
+     "no": "Ifølge politiet skal han ha truet de ansatte med kniv.",
+     "de": "Laut Polizei soll er die Angestellten mit einem Messer bedroht haben."
+    },
+    {
+     "no": "Ingen ble fysisk skadet. Mannen er siktet for grovt ran, opplyser operasjonslederen.",
+     "de": "Niemand wurde körperlich verletzt. Der Mann ist wegen schweren Raubes beschuldigt, teilt der Einsatzleiter mit."
+    },
+    {
+     "no": "Politiet søker fortsatt etter vitner. Saken oppdateres.",
+     "de": "Die Polizei sucht weiterhin nach Zeugen. Die Meldung wird aktualisiert."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist passiert?",
+     "options": [
+      "Ein Überfall auf eine Tankstelle",
+      "Ein Verkehrsunfall",
+      "Ein Brand"
+     ],
+     "answer": "Ein Überfall auf eine Tankstelle"
+    },
+    {
+     "q": "Was bedeutet «skal ha truet» hier?",
+     "options": [
+      "Er soll gedroht haben (nicht bestätigt).",
+      "Er muss drohen.",
+      "Er wird drohen."
+     ],
+     "answer": "Er soll gedroht haben (nicht bestätigt)."
+    },
+    {
+     "q": "Welchen Status hat der Mann jetzt?",
+     "options": [
+      "Er ist beschuldigt (siktet).",
+      "Er ist verurteilt.",
+      "Er ist freigesprochen."
+     ],
+     "answer": "Er ist beschuldigt (siktet)."
+    }
+   ]
+  },
+  {
+   "id": "B2-M18-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ politiet ble ingen skadet.",
+   "sentenceTranslation": "Laut Polizei wurde niemand verletzt.",
+   "options": [
+    "Ifølge",
+    "Etter",
+    "Fra"
+   ],
+   "answer": "Ifølge",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det ___ om flere skadde.",
+   "sentenceTranslation": "Es wird von mehreren Verletzten berichtet.",
+   "options": [
+    "meldes",
+    "melder",
+    "meldt"
+   ],
+   "answer": "meldes",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E04",
+   "type": "choose_word",
+   "sentence": "Mannen skal ___ kjørt for fort.",
+   "sentenceTranslation": "Der Mann soll zu schnell gefahren sein.",
+   "options": [
+    "ha",
+    "være",
+    "bli"
+   ],
+   "answer": "ha",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E05",
+   "type": "choose_word",
+   "sentence": "Politiet ___ to menn i natt.",
+   "sentenceTranslation": "Die Polizei nahm heute Nacht zwei Männer fest.",
+   "options": [
+    "pågrep",
+    "pågriper",
+    "pågrepet"
+   ],
+   "answer": "pågrep",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hun ble ___ i lagmannsretten.",
+   "sentenceTranslation": "Sie wurde vom Berufungsgericht freigesprochen.",
+   "options": [
+    "frifunnet",
+    "frifant",
+    "frifinne"
+   ],
+   "answer": "frifunnet",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E07",
+   "type": "choose_word",
+   "sentence": "Politiet søker etter ___.",
+   "sentenceTranslation": "Die Polizei sucht nach Zeugen.",
+   "options": [
+    "vitner",
+    "vitne",
+    "vitnene"
+   ],
+   "answer": "vitner",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E08",
+   "type": "choose_word",
+   "prompt": "Reihenfolge",
+   "question": "Was kommt in einem Strafverfahren zuerst?",
+   "questionLang": "de",
+   "options": [
+    "siktet",
+    "tiltalt",
+    "dømt"
+   ],
+   "answer": "siktet",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E09",
+   "type": "choose_word",
+   "prompt": "Unsicherheit",
+   "question": "Welche Formulierung zeigt, dass eine Information noch nicht bestätigt ist?",
+   "questionLang": "de",
+   "options": [
+    "Brannen skal ha startet på kjøkkenet.",
+    "Brannen startet på kjøkkenet.",
+    "Brannen har startet på kjøkkenet."
+   ],
+   "answer": "Brannen skal ha startet på kjøkkenet.",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E10",
+   "type": "fix_error",
+   "question": "Ifølge av NRK er veien stengt.",
+   "accepted": [
+    "Ifølge NRK er veien stengt."
+   ],
+   "errorKind": "extra",
+   "explanation": "ifølge ohne «av».",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E11",
+   "type": "fix_error",
+   "question": "Det bekrefter kommunen til NTB.",
+   "accepted": [
+    "Det bekrefter kommunen overfor NTB."
+   ],
+   "errorKind": "preposition",
+   "explanation": "bekrefte overfor.",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E12",
+   "type": "fix_error",
+   "question": "Mannen skal ha være full.",
+   "accepted": [
+    "Mannen skal ha vært full."
+   ],
+   "errorKind": "form",
+   "explanation": "skal ha + Partizip.",
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E13",
+   "type": "translate_to_no",
+   "question": "Laut Polizei wurde niemand schwer verletzt.",
+   "accepted": [
+    "Ifølge politiet ble ingen alvorlig skadet.",
+    "Ifølge politiet ble ingen hardt skadet."
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E14",
+   "type": "translate_to_no",
+   "question": "Die Polizei sucht nach Zeugen.",
+   "accepted": [
+    "Politiet søker etter vitner.",
+    "Politiet leter etter vitner."
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E15",
+   "type": "translate_to_no",
+   "question": "Der Prozess beginnt im Januar.",
+   "accepted": [
+    "Rettssaken starter i januar.",
+    "Rettssaken begynner i januar."
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E16",
+   "type": "translate_to_de",
+   "question": "Etter det NRK erfarer, skal statsministeren gå av.",
+   "accepted": [
+    "Nach Informationen von NRK soll die Ministerpräsidentin zurücktreten.",
+    "Nach Informationen von NRK soll der Ministerpräsident zurücktreten."
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E17",
+   "type": "word_input",
+   "question": "festnehmen",
+   "accepted": [
+    "pågripe"
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E18",
+   "type": "word_input",
+   "question": "bestätigen",
+   "accepted": [
+    "bekrefte"
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E19",
+   "type": "word_input",
+   "question": "Unfall",
+   "accepted": [
+    "ulykke"
+   ],
+   "rule": "B2-nyhetsformler"
+  },
+  {
+   "id": "B2-M18-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wo fand der Überfall statt?",
+   "audio": "En mann er pågrepet etter et ran av en bensinstasjon i Drammen i natt.",
+   "options": [
+    "In Drammen",
+    "In Bergen",
+    "In Oslo"
+   ],
+   "answer": "In Drammen"
+  },
+  {
+   "id": "B2-M18-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wann geschah der Unfall?",
+   "audio": "Ulykken skjedde på E6 i natt.",
+   "options": [
+    "Heute Nacht",
+    "Gestern Mittag",
+    "Vor einer Woche"
+   ],
+   "answer": "Heute Nacht"
+  },
+  {
+   "id": "B2-M18-L01-E22",
+   "type": "listen_input",
+   "prompt": "Wie viele Jahre Gefängnis bekam der Mann? Schreibe die Zahl.",
+   "audio": "Mannen ble dømt til tre års fengsel i Oslo tingrett.",
+   "accepted": [
+    "3",
+    "tre"
+   ]
+  },
+  {
+   "id": "B2-M18-L01-E23",
+   "type": "dictation",
+   "audio": "Ifølge politiet skal han ha truet de ansatte med kniv.",
+   "explanation": "Laut Polizei soll er die Angestellten mit einem Messer bedroht haben."
+  },
+  {
+   "id": "B2-M18-L01-E24",
+   "type": "dictation",
+   "audio": "Politiet søker etter vitner som var i området i går kveld.",
+   "explanation": "Die Polizei sucht nach Zeugen, die gestern Abend in der Gegend waren."
+  },
+  {
+   "id": "B2-M18-L01-E25",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Radionachricht (50–70 Wörter) über dieses Ereignis: Brand in einem Wohnhaus in Trondheim heute Nacht, 20 Personen evakuiert, zwei leicht verletzt, Ursache unklar, vielleicht eine Kerze.",
+   "useWords": [
+    "ifølge",
+    "det meldes om",
+    "skal ha",
+    "opplyser",
+    "i natt"
+   ],
+   "sample": "Det brant i et boligbygg i Trondheim i natt. Ifølge brannvesenet ble 20 personer evakuert. To personer ble lettere skadet og er kjørt til sykehus. Det er ennå ikke kjent hva som forårsaket brannen, men den skal ha startet i en leilighet i tredje etasje. – Vi undersøker om et stearinlys kan være årsaken, opplyser politiet. Saken oppdateres.",
+   "criteria": [
+    "Wichtigstes zuerst.",
+    "Quelle genannt.",
+    "Unsicheres mit «skal ha»."
+   ],
+   "minWords": 45
+  },
+  {
+   "id": "B2-M18-L01-E26",
+   "type": "speak_record",
+   "text": "Ifølge politiet ble ingen alvorlig skadet. Saken oppdateres.",
+   "translation": "Laut Polizei wurde niemand schwer verletzt. Die Meldung wird aktualisiert."
+  }
+ ]
+}

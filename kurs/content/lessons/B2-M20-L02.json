@@ -1,0 +1,564 @@
+{
+ "id": "B2-M20-L02",
+ "level": "B2",
+ "module": 20,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Boliglån og budsjett: Privatfinanzen",
+ "objectives": [
+  "Über Kredite, Sparen und Haushaltsbudget sprechen",
+  "Partikelverben aus dem Finanzbereich verwenden",
+  "Ein Bankgespräch führen"
+ ],
+ "prerequisites": [
+  "B2-M20-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-privatokonomi",
+   "title": "Partikelverben rund ums Geld",
+   "explanation": [
+    "Viele Finanzverben haben eine Partikel: betale ned (abbezahlen, tilgen) – spare opp (ansparen) – sette av (zurücklegen) – låne ut (verleihen) – ta opp lån (einen Kredit aufnehmen) – gå med overskudd / underskudd (Gewinn / Verlust machen) – komme seg ut av gjeld (aus den Schulden kommen).",
+    "Mit Objektpronomen steht die Partikel nach dem Pronomen: Jeg betaler ned lånet. → Jeg betaler det ned.",
+    "Begriffe: boliglån (Hypothek), forbrukslån (Konsumkredit), egenkapital (Eigenkapital; in Norwegen meist 10 % beim Wohnungskauf), avdrag (Tilgungsrate), renter (Zinsen), nedbetalingstid (Laufzeit), BSU (Bausparkonto für junge Leute), gjeld (Schulden), inkasso (Inkasso).",
+    "Haushalt: Jeg har dårlig / god råd. (wenig / genug Geld) – Pengene strekker ikke til. (reicht nicht) – å leve over evne (über seine Verhältnisse leben) – å stramme inn (den Gürtel enger schnallen)."
+   ],
+   "table": {
+    "head": [
+     "Partikelverb",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "betale ned",
+      "abbezahlen"
+     ],
+     [
+      "spare opp",
+      "ansparen"
+     ],
+     [
+      "sette av",
+      "zurücklegen"
+     ],
+     [
+      "ta opp lån",
+      "Kredit aufnehmen"
+     ],
+     [
+      "låne ut",
+      "verleihen"
+     ],
+     [
+      "stramme inn",
+      "sparen, kürzen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi setter av 3000 kroner i måneden til ferie.",
+     "de": "Wir legen jeden Monat 3000 Kronen für den Urlaub zurück."
+    },
+    {
+     "no": "Det tar 25 år å betale ned boliglånet.",
+     "de": "Es dauert 25 Jahre, die Hypothek abzubezahlen."
+    },
+    {
+     "no": "Banken krever ti prosent egenkapital.",
+     "de": "Die Bank verlangt zehn Prozent Eigenkapital."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg betaler ned det.",
+     "right": "Jeg betaler det ned.",
+     "why": "Pronomen vor der Partikel."
+    },
+    {
+     "wrong": "Jeg har dårlig penger.",
+     "right": "Jeg har dårlig råd.",
+     "why": "Feste Wendung: ha dårlig råd."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "boliglån",
+   "gender": "n",
+   "translation": "Hypothek, Wohnungskredit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "boliglånet",
+    "indefPl": "boliglån",
+    "defPl": "boliglånene"
+   },
+   "example": "Vi har et boliglån på tre millioner.",
+   "exampleTranslation": "Wir haben eine Hypothek von drei Millionen."
+  },
+  {
+   "word": "egenkapital",
+   "gender": "m",
+   "translation": "Eigenkapital",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Har du nok egenkapital?",
+   "exampleTranslation": "Hast du genug Eigenkapital?"
+  },
+  {
+   "word": "gjeld",
+   "gender": "m",
+   "translation": "Schulden",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Mange unge har mye gjeld.",
+   "exampleTranslation": "Viele junge Leute haben viele Schulden."
+  },
+  {
+   "word": "avdrag",
+   "gender": "n",
+   "translation": "Tilgungsrate",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avdraget",
+    "indefPl": "avdrag",
+    "defPl": "avdragene"
+   },
+   "example": "Vi betaler avdrag hver måned.",
+   "exampleTranslation": "Wir zahlen jeden Monat eine Tilgungsrate."
+  },
+  {
+   "word": "budsjett",
+   "gender": "n",
+   "translation": "Budget",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "budsjettet",
+    "indefPl": "budsjetter",
+    "defPl": "budsjettene"
+   },
+   "example": "Vi har laget et budsjett for familien.",
+   "exampleTranslation": "Wir haben ein Budget für die Familie gemacht."
+  },
+  {
+   "word": "forbrukslån",
+   "gender": "n",
+   "translation": "Konsumkredit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forbrukslånet",
+    "indefPl": "forbrukslån",
+    "defPl": "forbrukslånene"
+   },
+   "example": "Forbrukslån har svært høy rente.",
+   "exampleTranslation": "Konsumkredite haben einen sehr hohen Zins."
+  },
+  {
+   "word": "betale ned",
+   "translation": "abbezahlen, tilgen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betaler ned",
+    "preteritum": "betalte ned",
+    "perfektum": "har betalt ned"
+   },
+   "example": "Vi har betalt ned studielånet.",
+   "exampleTranslation": "Wir haben den Studienkredit abbezahlt."
+  },
+  {
+   "word": "sette av",
+   "translation": "zurücklegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "setter av",
+    "preteritum": "satte av",
+    "perfektum": "har satt av"
+   },
+   "example": "Hun setter av penger hver måned.",
+   "exampleTranslation": "Sie legt jeden Monat Geld zurück."
+  },
+  {
+   "word": "stramme inn",
+   "translation": "sparen, kürzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "strammer inn",
+    "preteritum": "strammet inn",
+    "perfektum": "har strammet inn"
+   },
+   "example": "Vi må stramme inn i høst.",
+   "exampleTranslation": "Wir müssen diesen Herbst sparen."
+  },
+  {
+   "word": "ha dårlig råd",
+   "translation": "knapp bei Kasse sein",
+   "partOfSpeech": "phrase",
+   "example": "Som student hadde jeg dårlig råd.",
+   "exampleTranslation": "Als Student war ich knapp bei Kasse."
+  },
+  {
+   "word": "ta opp lån",
+   "translation": "einen Kredit aufnehmen",
+   "partOfSpeech": "phrase",
+   "example": "De tok opp lån for å kjøpe bil.",
+   "exampleTranslation": "Sie nahmen einen Kredit auf, um ein Auto zu kaufen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Pengene strekker ikke til, så vi må stramme inn.",
+   "de": "Das Geld reicht nicht, also müssen wir sparen."
+  },
+  {
+   "no": "Hun sparer opp egenkapital på en BSU-konto.",
+   "de": "Sie spart Eigenkapital auf einem BSU-Konto an."
+  },
+  {
+   "no": "Han levde over evne og havnet i inkasso.",
+   "de": "Er lebte über seine Verhältnisse und landete beim Inkasso."
+  },
+  {
+   "no": "Har du råd til en ny bil?",
+   "de": "Kannst du dir ein neues Auto leisten?"
+  },
+  {
+   "no": "Jeg lånte ut 500 kroner til broren min, men han har ikke betalt dem tilbake.",
+   "de": "Ich habe meinem Bruder 500 Kronen geliehen, aber er hat sie nicht zurückgezahlt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I banken",
+   "situation": "Ein junges Paar spricht mit einer Kundenberaterin über einen Wohnungskauf.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Rådgiver",
+    "B": "Kunde"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Vi vurderer å kjøpe en leilighet til 3,5 millioner. Hvor mye kan vi låne?",
+     "translation": "Wir überlegen, eine Wohnung für 3,5 Millionen zu kaufen. Wie viel können wir leihen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Dere må ha minst ti prosent egenkapital, altså 350 000 kroner. Har dere det?",
+     "translation": "Sie brauchen mindestens zehn Prozent Eigenkapital, also 350 000 Kronen. Haben Sie das?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi har spart opp 280 000 på BSU, og foreldrene mine kan hjelpe med resten.",
+     "translation": "Wir haben 280 000 auf dem BSU angespart, und meine Eltern können mit dem Rest helfen."
+    },
+    {
+     "speaker": "A",
+     "text": "Bra. Med 25 års nedbetalingstid blir de månedlige kostnadene rundt 20 000 kroner med renter og avdrag.",
+     "translation": "Gut. Bei 25 Jahren Laufzeit liegen die monatlichen Kosten mit Zinsen und Tilgung bei etwa 20 000 Kronen."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er mye. Hva skjer hvis renten stiger?",
+     "translation": "Das ist viel. Was passiert, wenn der Zins steigt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Vi regner alltid med en renteøkning på tre prosentpoeng. Dere må tåle det før vi kan gi lånet.",
+     "translation": "Wir rechnen immer mit einem Zinsanstieg von drei Prozentpunkten. Das müssen Sie verkraften können, bevor wir den Kredit geben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M20-L02-E01",
+   "type": "choose_word",
+   "sentence": "Det tar 25 år å betale ___ lånet.",
+   "sentenceTranslation": "Es dauert 25 Jahre, den Kredit abzubezahlen.",
+   "options": [
+    "ned",
+    "opp",
+    "ut"
+   ],
+   "answer": "ned",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi setter ___ 3000 kroner i måneden.",
+   "sentenceTranslation": "Wir legen jeden Monat 3000 Kronen zurück.",
+   "options": [
+    "av",
+    "på",
+    "opp"
+   ],
+   "answer": "av",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg lånte ___ bilen min til naboen.",
+   "sentenceTranslation": "Ich habe dem Nachbarn mein Auto geliehen.",
+   "options": [
+    "ut",
+    "bort",
+    "ned"
+   ],
+   "answer": "ut",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E04",
+   "type": "choose_word",
+   "sentence": "Som student hadde jeg dårlig ___.",
+   "sentenceTranslation": "Als Student war ich knapp bei Kasse.",
+   "options": [
+    "råd",
+    "penger",
+    "økonomi"
+   ],
+   "answer": "råd",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E05",
+   "type": "choose_word",
+   "sentence": "Pengene strekker ikke ___.",
+   "sentenceTranslation": "Das Geld reicht nicht.",
+   "options": [
+    "til",
+    "ut",
+    "opp"
+   ],
+   "answer": "til",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E06",
+   "type": "choose_word",
+   "sentence": "Banken krever ti prosent ___.",
+   "sentenceTranslation": "Die Bank verlangt zehn Prozent Eigenkapital.",
+   "options": [
+    "egenkapital",
+    "gjeld",
+    "avdrag"
+   ],
+   "answer": "egenkapital",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E07",
+   "type": "choose_word",
+   "prompt": "Wortstellung",
+   "question": "Wo steht die Partikel mit Pronomen?",
+   "questionLang": "de",
+   "options": [
+    "Jeg betaler det ned.",
+    "Jeg betaler ned det.",
+    "Jeg ned betaler det."
+   ],
+   "answer": "Jeg betaler det ned.",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E08",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was ist ein «forbrukslån»?",
+   "questionLang": "de",
+   "options": [
+    "Ein Kredit für Konsum, oft mit hohem Zins",
+    "Eine Hypothek",
+    "Ein Sparkonto"
+   ],
+   "answer": "Ein Kredit für Konsum, oft mit hohem Zins",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E09",
+   "type": "fix_error",
+   "question": "Vi har betalt ned det.",
+   "accepted": [
+    "Vi har betalt det ned."
+   ],
+   "errorKind": "order",
+   "explanation": "Pronomen vor der Partikel.",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg har dårlig penger denne måneden.",
+   "accepted": [
+    "Jeg har dårlig råd denne måneden."
+   ],
+   "errorKind": "word",
+   "explanation": "ha dårlig råd.",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E11",
+   "type": "fix_error",
+   "question": "Har du råd for en ny bil?",
+   "accepted": [
+    "Har du råd til en ny bil?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "ha råd til.",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E12",
+   "type": "translate_to_no",
+   "question": "Kannst du dir ein neues Auto leisten?",
+   "accepted": [
+    "Har du råd til en ny bil?"
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wir müssen diesen Herbst sparen.",
+   "accepted": [
+    "Vi må stramme inn i høst.",
+    "Vi må spare i høst."
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E14",
+   "type": "translate_to_no",
+   "question": "Viele junge Leute haben viele Schulden.",
+   "accepted": [
+    "Mange unge har mye gjeld.",
+    "Mange unge mennesker har mye gjeld."
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E15",
+   "type": "translate_to_de",
+   "question": "Han levde over evne og havnet i inkasso.",
+   "accepted": [
+    "Er lebte über seine Verhältnisse und landete beim Inkasso."
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E16",
+   "type": "word_input",
+   "question": "Schulden",
+   "accepted": [
+    "gjeld"
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E17",
+   "type": "word_input",
+   "question": "Eigenkapital",
+   "accepted": [
+    "egenkapital"
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E18",
+   "type": "word_input",
+   "question": "Tilgungsrate",
+   "accepted": [
+    "avdrag"
+   ],
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor mye egenkapital har dere?",
+     "translation": "Wie viel Eigenkapital haben Sie?"
+    }
+   ],
+   "options": [
+    "Vi har spart opp 300 000 kroner.",
+    "Vi har lånt ut bilen.",
+    "Vi har dårlig vær."
+   ],
+   "answer": "Vi har spart opp 300 000 kroner.",
+   "rule": "B2-privatokonomi"
+  },
+  {
+   "id": "B2-M20-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie hoch sind die monatlichen Kosten etwa?",
+   "audio": "Med 25 års nedbetalingstid blir de månedlige kostnadene rundt 20 000 kroner.",
+   "options": [
+    "Etwa 20 000 Kronen",
+    "Etwa 2000 Kronen",
+    "Etwa 25 000 Kronen"
+   ],
+   "answer": "Etwa 20 000 Kronen"
+  },
+  {
+   "id": "B2-M20-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Mit welchem Zinsanstieg rechnet die Bank?",
+   "audio": "Vi regner alltid med en renteøkning på tre prosentpoeng.",
+   "options": [
+    "Drei Prozentpunkte",
+    "Drei Prozent",
+    "Zehn Prozentpunkte"
+   ],
+   "answer": "Drei Prozentpunkte"
+  },
+  {
+   "id": "B2-M20-L02-E22",
+   "type": "dictation",
+   "audio": "Vi setter av tre tusen kroner i måneden til ferie.",
+   "explanation": "Wir legen jeden Monat dreitausend Kronen für den Urlaub zurück."
+  },
+  {
+   "id": "B2-M20-L02-E23",
+   "type": "dictation",
+   "audio": "Pengene strekker ikke til, så vi må stramme inn.",
+   "explanation": "Das Geld reicht nicht, also müssen wir sparen."
+  },
+  {
+   "id": "B2-M20-L02-E24",
+   "type": "write_message",
+   "task": "Eine Freundin hat Schulden durch Konsumkredite und fragt dich um Rat. Schreibe ihr eine Nachricht (60–80 Wörter) mit konkreten Tipps.",
+   "useWords": [
+    "budsjett",
+    "betale ned",
+    "sette av",
+    "stramme inn",
+    "forbrukslån"
+   ],
+   "sample": "Hei Lene! Først: Du er ikke alene, mange havner i samme situasjon. Jeg ville begynt med å lage et budsjett, så du ser hvor pengene går. Deretter bør du betale ned lånet med høyest rente først, for forbrukslån er veldig dyre. Kanskje banken kan samle lånene dine i ett billigere lån? Prøv å stramme inn på klær og takeaway en stund, og sett av litt hver måned til uforutsette utgifter. Si fra hvis du vil at vi går gjennom det sammen!",
+   "criteria": [
+    "Konkrete Tipps.",
+    "Partikelverben korrekt.",
+    "Freundlicher Ton."
+   ],
+   "minWords": 55
+  },
+  {
+   "id": "B2-M20-L02-E25",
+   "type": "speak_record",
+   "text": "Vi setter av penger hver måned og betaler ned lånet.",
+   "translation": "Wir legen jeden Monat Geld zurück und zahlen den Kredit ab."
+  }
+ ]
+}

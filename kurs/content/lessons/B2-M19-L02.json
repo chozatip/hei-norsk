@@ -1,0 +1,562 @@
+{
+ "id": "B2-M19-L02",
+ "level": "B2",
+ "module": 19,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Velferdsstaten: Rechte, Steuern, Gemeinschaft",
+ "objectives": [
+  "Über den norwegischen Wohlfahrtsstaat sprechen",
+  "Feste Verb-Präpositions-Verbindungen aus der Gesellschaftsdebatte verwenden",
+  "Vor- und Nachteile des Systems abwägen"
+ ],
+ "prerequisites": [
+  "B2-M19-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-samfunnsverb",
+   "title": "Gesellschaftsdebatte: feste Verbindungen",
+   "explanation": [
+    "Velferdsstaten bygger på at alle betaler skatt etter evne og får hjelp etter behov. Wichtige Einrichtungen: NAV (Arbeits- und Sozialverwaltung), folketrygden (Sozialversicherung), fastlegen, gratis skole.",
+    "Feste Verbindungen: ha krav på (Anspruch haben auf) – være avhengig av (abhängig sein von) – bidra til (beitragen zu) – gå til (verwendet werden für) – satse på (setzen auf) – prioritere (priorisieren) – ta ansvar for – stille krav til (Anforderungen stellen an).",
+    "Geld: Pengene går til eldreomsorg. (fließen in) – Staten bruker mer på helse. – Det koster samfunnet milliarder.",
+    "Begriffe: likestilling (Gleichstellung), likeverd (Gleichwertigkeit), tillit (Vertrauen), dugnad (gemeinsamer Arbeitseinsatz), fellesskap (Gemeinschaft), utenforskap (Ausgrenzung).",
+    "Bewerten: Ordningen er bærekraftig / ikke bærekraftig (tragfähig). – Systemet er sårbart (anfällig)."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "ha krav på noe",
+      "Anspruch auf etwas haben"
+     ],
+     [
+      "være avhengig av",
+      "abhängig sein von"
+     ],
+     [
+      "bidra til",
+      "beitragen zu"
+     ],
+     [
+      "pengene går til",
+      "das Geld fließt in"
+     ],
+     [
+      "satse på",
+      "setzen auf"
+     ],
+     [
+      "stille krav til",
+      "Anforderungen stellen an"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Alle har krav på en fastlege.",
+     "de": "Alle haben Anspruch auf einen Hausarzt."
+    },
+    {
+     "no": "En stor del av skattepengene går til helse og omsorg.",
+     "de": "Ein großer Teil der Steuergelder fließt in Gesundheit und Pflege."
+    },
+    {
+     "no": "Høy tillit bidrar til et velfungerende samfunn.",
+     "de": "Hohes Vertrauen trägt zu einer funktionierenden Gesellschaft bei."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har krav for sykepenger.",
+     "right": "Jeg har krav på sykepenger.",
+     "why": "krav på."
+    },
+    {
+     "wrong": "Han er avhengig fra hjelp.",
+     "right": "Han er avhengig av hjelp.",
+     "why": "avhengig av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "velferd",
+   "gender": "m",
+   "translation": "Wohlfahrt",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Velferd koster penger.",
+   "exampleTranslation": "Wohlfahrt kostet Geld."
+  },
+  {
+   "word": "skatt",
+   "gender": "m",
+   "translation": "Steuer(n)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi betaler mye skatt i Norge.",
+   "exampleTranslation": "Wir zahlen in Norwegen viel Steuern."
+  },
+  {
+   "word": "tillit",
+   "gender": "m",
+   "translation": "Vertrauen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Nordmenn har høy tillit til myndighetene.",
+   "exampleTranslation": "Norweger haben hohes Vertrauen in die Behörden."
+  },
+  {
+   "word": "likestilling",
+   "gender": "m",
+   "translation": "Gleichstellung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Norge er kjent for likestilling.",
+   "exampleTranslation": "Norwegen ist für Gleichstellung bekannt."
+  },
+  {
+   "word": "dugnad",
+   "gender": "m",
+   "translation": "gemeinsamer Arbeitseinsatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dugnaden",
+    "indefPl": "dugnader",
+    "defPl": "dugnadene"
+   },
+   "example": "Borettslaget har dugnad på lørdag.",
+   "exampleTranslation": "Die Wohnungsgenossenschaft hat am Samstag einen Arbeitseinsatz."
+  },
+  {
+   "word": "ordning",
+   "gender": "m",
+   "translation": "Regelung, System",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordningen",
+    "indefPl": "ordninger",
+    "defPl": "ordningene",
+    "defSgAlt": "ordninga"
+   },
+   "example": "Ordningen gjelder for alle.",
+   "exampleTranslation": "Die Regelung gilt für alle."
+  },
+  {
+   "word": "fellesskap",
+   "gender": "n",
+   "translation": "Gemeinschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fellesskapet",
+    "indefPl": "fellesskap",
+    "defPl": "fellesskapene"
+   },
+   "example": "Vi betaler inn til fellesskapet.",
+   "exampleTranslation": "Wir zahlen in die Gemeinschaft ein."
+  },
+  {
+   "word": "avhengig",
+   "translation": "abhängig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "avhengig",
+    "plural": "avhengige"
+   },
+   "example": "Mange er avhengige av hjelp.",
+   "exampleTranslation": "Viele sind auf Hilfe angewiesen."
+  },
+  {
+   "word": "bærekraftig",
+   "translation": "nachhaltig, tragfähig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bærekraftig",
+    "plural": "bærekraftige"
+   },
+   "example": "Er pensjonssystemet bærekraftig?",
+   "exampleTranslation": "Ist das Rentensystem tragfähig?"
+  },
+  {
+   "word": "bidra",
+   "translation": "beitragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bidrar",
+    "preteritum": "bidro",
+    "perfektum": "har bidratt"
+   },
+   "example": "Alle må bidra.",
+   "exampleTranslation": "Alle müssen beitragen."
+  },
+  {
+   "word": "satse",
+   "translation": "setzen auf, investieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "satser",
+    "preteritum": "satset",
+    "perfektum": "har satset"
+   },
+   "example": "Kommunen satser på barnehager.",
+   "exampleTranslation": "Die Gemeinde setzt auf Kindergärten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis du blir syk, har du krav på sykepenger fra første dag.",
+   "de": "Wenn du krank wirst, hast du ab dem ersten Tag Anspruch auf Krankengeld."
+  },
+  {
+   "no": "Velferdsstaten er avhengig av at mange er i arbeid.",
+   "de": "Der Wohlfahrtsstaat ist davon abhängig, dass viele Menschen arbeiten."
+  },
+  {
+   "no": "Regjeringen vil satse mer på psykisk helse.",
+   "de": "Die Regierung will mehr auf psychische Gesundheit setzen."
+  },
+  {
+   "no": "Pengene fra oljefondet går blant annet til skole og helse.",
+   "de": "Das Geld aus dem Ölfonds fließt unter anderem in Schule und Gesundheit."
+  },
+  {
+   "no": "Arbeidsgiveren stiller krav til språkkunnskaper.",
+   "de": "Der Arbeitgeber stellt Anforderungen an die Sprachkenntnisse."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M19-L02-E01",
+   "type": "reading",
+   "title": "Er velferdsstaten bærekraftig?",
+   "text": [
+    {
+     "no": "Den norske velferdsstaten bygger på et enkelt prinsipp: Alle bidrar etter evne, og alle får hjelp etter behov.",
+     "de": "Der norwegische Wohlfahrtsstaat beruht auf einem einfachen Prinzip: Alle tragen nach ihren Möglichkeiten bei, und alle bekommen Hilfe nach Bedarf."
+    },
+    {
+     "no": "Systemet er avhengig av høy sysselsetting og høy tillit.",
+     "de": "Das System ist abhängig von hoher Beschäftigung und hohem Vertrauen."
+    },
+    {
+     "no": "Men befolkningen blir eldre, og flere vil ha krav på pensjon og pleie.",
+     "de": "Aber die Bevölkerung wird älter, und mehr Menschen werden Anspruch auf Rente und Pflege haben."
+    },
+    {
+     "no": "Samtidig blir det færre i arbeid per pensjonist.",
+     "de": "Gleichzeitig gibt es weniger Erwerbstätige pro Rentner."
+    },
+    {
+     "no": "Mange økonomer mener derfor at vi må satse på at flere jobber lenger, mens andre vil prioritere innvandring av arbeidskraft.",
+     "de": "Viele Ökonomen meinen daher, dass wir darauf setzen müssen, dass mehr Menschen länger arbeiten, während andere die Zuwanderung von Arbeitskräften priorisieren wollen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Auf welchem Prinzip beruht der Wohlfahrtsstaat?",
+     "options": [
+      "Alle tragen nach Möglichkeiten bei und bekommen nach Bedarf.",
+      "Nur Reiche zahlen.",
+      "Jeder zahlt für sich selbst."
+     ],
+     "answer": "Alle tragen nach Möglichkeiten bei und bekommen nach Bedarf."
+    },
+    {
+     "q": "Was ist das Problem?",
+     "options": [
+      "Die Bevölkerung wird älter.",
+      "Es gibt zu viele Kinder.",
+      "Das Vertrauen steigt."
+     ],
+     "answer": "Die Bevölkerung wird älter."
+    },
+    {
+     "q": "Welche zwei Lösungen werden genannt?",
+     "options": [
+      "Länger arbeiten und Arbeitsmigration",
+      "Steuern abschaffen und Schulen schließen",
+      "Renten erhöhen und weniger arbeiten"
+     ],
+     "answer": "Länger arbeiten und Arbeitsmigration"
+    }
+   ]
+  },
+  {
+   "id": "B2-M19-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Alle har krav ___ en fastlege.",
+   "sentenceTranslation": "Alle haben Anspruch auf einen Hausarzt.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E03",
+   "type": "choose_preposition",
+   "sentence": "Systemet er avhengig ___ høy tillit.",
+   "sentenceTranslation": "Das System ist von hohem Vertrauen abhängig.",
+   "options": [
+    "av",
+    "fra",
+    "på"
+   ],
+   "answer": "av",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E04",
+   "type": "choose_preposition",
+   "sentence": "Høy tillit bidrar ___ et godt samfunn.",
+   "sentenceTranslation": "Hohes Vertrauen trägt zu einer guten Gesellschaft bei.",
+   "options": [
+    "til",
+    "med",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E05",
+   "type": "choose_preposition",
+   "sentence": "Kommunen satser ___ barnehager.",
+   "sentenceTranslation": "Die Gemeinde setzt auf Kindergärten.",
+   "options": [
+    "på",
+    "til",
+    "for"
+   ],
+   "answer": "på",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E06",
+   "type": "choose_preposition",
+   "sentence": "Pengene går ___ eldreomsorg.",
+   "sentenceTranslation": "Das Geld fließt in die Altenpflege.",
+   "options": [
+    "til",
+    "i",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E07",
+   "type": "choose_preposition",
+   "sentence": "Arbeidsgiveren stiller krav ___ språkkunnskaper.",
+   "sentenceTranslation": "Der Arbeitgeber stellt Anforderungen an die Sprachkenntnisse.",
+   "options": [
+    "til",
+    "på",
+    "om"
+   ],
+   "answer": "til",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E08",
+   "type": "choose_word",
+   "sentence": "Nordmenn har høy ___ til myndighetene.",
+   "sentenceTranslation": "Norweger haben hohes Vertrauen in die Behörden.",
+   "options": [
+    "tillit",
+    "tro",
+    "tillatelse"
+   ],
+   "answer": "tillit",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E09",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was bedeutet «dugnad»?",
+   "questionLang": "de",
+   "options": [
+    "Ein gemeinsamer, unbezahlter Arbeitseinsatz",
+    "Eine Steuer",
+    "Eine Wahl"
+   ],
+   "answer": "Ein gemeinsamer, unbezahlter Arbeitseinsatz",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg har krav for sykepenger.",
+   "accepted": [
+    "Jeg har krav på sykepenger."
+   ],
+   "errorKind": "preposition",
+   "explanation": "krav på.",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E11",
+   "type": "fix_error",
+   "question": "Han er avhengig fra hjelp.",
+   "accepted": [
+    "Han er avhengig av hjelp."
+   ],
+   "errorKind": "preposition",
+   "explanation": "avhengig av.",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E12",
+   "type": "fix_error",
+   "question": "Alle må bidra med et bedre samfunn.",
+   "accepted": [
+    "Alle må bidra til et bedre samfunn."
+   ],
+   "errorKind": "preposition",
+   "explanation": "bidra til (zu etwas); bidra med (mit etwas).",
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E13",
+   "type": "translate_to_no",
+   "question": "Alle müssen beitragen.",
+   "accepted": [
+    "Alle må bidra."
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ist das Rentensystem tragfähig?",
+   "accepted": [
+    "Er pensjonssystemet bærekraftig?"
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E15",
+   "type": "translate_to_no",
+   "question": "Die Regelung gilt für alle.",
+   "accepted": [
+    "Ordningen gjelder for alle.",
+    "Ordninga gjelder for alle."
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E16",
+   "type": "translate_to_de",
+   "question": "Velferdsstaten er avhengig av at mange er i arbeid.",
+   "accepted": [
+    "Der Wohlfahrtsstaat ist davon abhängig, dass viele Menschen arbeiten.",
+    "Der Wohlfahrtsstaat hängt davon ab, dass viele in Arbeit sind."
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E17",
+   "type": "word_input",
+   "question": "Vertrauen",
+   "accepted": [
+    "tillit"
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E18",
+   "type": "word_input",
+   "question": "Gleichstellung",
+   "accepted": [
+    "likestilling"
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E19",
+   "type": "word_input",
+   "question": "Gemeinschaft",
+   "accepted": [
+    "fellesskap"
+   ],
+   "rule": "B2-samfunnsverb"
+  },
+  {
+   "id": "B2-M19-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wovon ist das System abhängig?",
+   "audio": "Systemet er avhengig av høy sysselsetting og høy tillit.",
+   "options": [
+    "Von hoher Beschäftigung und Vertrauen",
+    "Von Öl allein",
+    "Vom Wetter"
+   ],
+   "answer": "Von hoher Beschäftigung und Vertrauen"
+  },
+  {
+   "id": "B2-M19-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Worauf will die Regierung setzen?",
+   "audio": "Regjeringen vil satse mer på psykisk helse.",
+   "options": [
+    "Psychische Gesundheit",
+    "Straßenbau",
+    "Militär"
+   ],
+   "answer": "Psychische Gesundheit"
+  },
+  {
+   "id": "B2-M19-L02-E22",
+   "type": "dictation",
+   "audio": "Alle har krav på en fastlege.",
+   "explanation": "Alle haben Anspruch auf einen Hausarzt."
+  },
+  {
+   "id": "B2-M19-L02-E23",
+   "type": "dictation",
+   "audio": "Høy tillit bidrar til et velfungerende samfunn.",
+   "explanation": "Hohes Vertrauen trägt zu einer funktionierenden Gesellschaft bei."
+  },
+  {
+   "id": "B2-M19-L02-E24",
+   "type": "write_essay",
+   "task": "Ist der norwegische Wohlfahrtsstaat ein Vorbild? Schreibe einen kurzen argumentierenden Text (120–150 Wörter) mit Vorteilen, Nachteilen und eigener Meinung.",
+   "useWords": [
+    "ha krav på",
+    "være avhengig av",
+    "bidra til",
+    "satse på",
+    "bærekraftig",
+    "tillit"
+   ],
+   "sample": "Den norske velferdsstaten blir ofte trukket fram som et forbilde. Den største fordelen er trygghet: Alle har krav på helsehjelp, utdanning og økonomisk støtte hvis de blir syke eller arbeidsløse. Dette bidrar til små forskjeller og høy tillit mellom folk. På den andre siden er systemet dyrt, og skattene er høye. Det er også avhengig av at mange er i arbeid. Når befolkningen blir eldre, er det ikke sikkert at ordningene er bærekraftige på lang sikt. Etter min mening er velferdsstaten likevel et godt forbilde, men den må tilpasses. Jeg tror vi må satse på at flere kommer i jobb, og at folk som kan, jobber litt lenger.",
+   "criteria": [
+    "Vor- und Nachteile.",
+    "Feste Verbindungen korrekt.",
+    "Klare Meinung am Schluss."
+   ],
+   "minWords": 110
+  },
+  {
+   "id": "B2-M19-L02-E25",
+   "type": "speak_record",
+   "text": "Velferdsstaten bygger på at alle bidrar etter evne og får hjelp etter behov.",
+   "translation": "Der Wohlfahrtsstaat beruht darauf, dass alle nach ihren Möglichkeiten beitragen und Hilfe nach Bedarf bekommen."
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "id": "B2-M16-L01",
+ "level": "B2",
+ "module": 16,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Kildekritikk: Hvem sier hva – og hvorfor?",
+ "objectives": [
+  "Quellen nach Absender, Absicht und Zuverlässigkeit bewerten",
+  "Den Wortschatz der Quellenkritik verwenden",
+  "Behauptungen im Netz kritisch prüfen"
+ ],
+ "prerequisites": [
+  "B2-M15-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-kildekritikk",
+   "title": "Quellenkritik",
+   "explanation": [
+    "Kildekritikk heißt, eine Quelle mit festen Fragen zu prüfen: Hvem er avsenderen? – Hva er hensikten? (informieren, überzeugen, verkaufen) – Når ble det publisert? – Er det en primærkilde eller en sekundærkilde? – Kan informasjonen bekreftes av andre kilder?",
+    "Primærkilde = Originalquelle (Studie, Statistik von SSB, Interview). Sekundærkilde = berichtet über eine andere Quelle (Zeitungsartikel über eine Studie).",
+    "Zuverlässigkeit ausdrücken: Kilden er pålitelig / troverdig / tvilsom. – Påstanden er ikke dokumentert. – Saken er ikke bekreftet.",
+    "In Norwegen prüft die Seite Faktisk.no Behauptungen aus Politik und sozialen Medien. Medien folgen dem «Vær Varsom-plakaten» (Ethikkodex der Presse).",
+    "Sätze zum Bewerten: Kilden virker pålitelig fordi … – Det er grunn til å være kritisk fordi … – Avsenderen har økonomiske interesser i saken."
+   ],
+   "table": {
+    "head": [
+     "Frage",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Wer?",
+      "Hvem er avsenderen?"
+     ],
+     [
+      "Warum?",
+      "Hva er hensikten?"
+     ],
+     [
+      "Wann?",
+      "Når ble det publisert?"
+     ],
+     [
+      "Original?",
+      "Er det en primærkilde?"
+     ],
+     [
+      "Bestätigt?",
+      "Bekrefter andre kilder det?"
+     ],
+     [
+      "Interessen?",
+      "Har avsenderen egne interesser?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kilden virker pålitelig fordi den bygger på tall fra SSB.",
+     "de": "Die Quelle wirkt zuverlässig, weil sie auf Zahlen von Statistik Norwegen beruht."
+    },
+    {
+     "no": "Avsenderen er et firma som selger kosttilskudd, så vi bør være kritiske.",
+     "de": "Der Absender ist eine Firma, die Nahrungsergänzungsmittel verkauft, also sollten wir kritisch sein."
+    },
+    {
+     "no": "Påstanden er ikke bekreftet av andre kilder.",
+     "de": "Die Behauptung ist von anderen Quellen nicht bestätigt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kilden er troende.",
+     "right": "Kilden er troverdig.",
+     "why": "glaubwürdig = troverdig."
+    },
+    {
+     "wrong": "Jeg så det på Facebook, så det er sant.",
+     "right": "Jeg så det på Facebook, men jeg må sjekke andre kilder.",
+     "why": "Quellenkritik!"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kilde",
+   "gender": "m",
+   "translation": "Quelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kilden",
+    "indefPl": "kilder",
+    "defPl": "kildene"
+   },
+   "example": "Oppgi alltid kilden.",
+   "exampleTranslation": "Gib immer die Quelle an."
+  },
+  {
+   "word": "avsender",
+   "gender": "m",
+   "translation": "Absender(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avsenderen",
+    "indefPl": "avsendere",
+    "defPl": "avsenderne"
+   },
+   "example": "Hvem er avsenderen av teksten?",
+   "exampleTranslation": "Wer ist der Absender des Textes?"
+  },
+  {
+   "word": "primærkilde",
+   "gender": "m",
+   "translation": "Primärquelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "primærkilden",
+    "indefPl": "primærkilder",
+    "defPl": "primærkildene"
+   },
+   "example": "Studien er primærkilden.",
+   "exampleTranslation": "Die Studie ist die Primärquelle."
+  },
+  {
+   "word": "falske nyheter",
+   "translation": "Falschmeldungen, Fake News",
+   "partOfSpeech": "phrase",
+   "example": "Falske nyheter spres raskt.",
+   "exampleTranslation": "Falschmeldungen verbreiten sich schnell."
+  },
+  {
+   "word": "faktasjekk",
+   "gender": "m",
+   "translation": "Faktencheck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "faktasjekken",
+    "indefPl": "faktasjekker",
+    "defPl": "faktasjekkene"
+   },
+   "example": "Faktasjekken viste at påstanden var feil.",
+   "exampleTranslation": "Der Faktencheck zeigte, dass die Behauptung falsch war."
+  },
+  {
+   "word": "pålitelig",
+   "translation": "zuverlässig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "pålitelig",
+    "plural": "pålitelige"
+   },
+   "example": "Er nettsiden pålitelig?",
+   "exampleTranslation": "Ist die Webseite zuverlässig?"
+  },
+  {
+   "word": "troverdig",
+   "translation": "glaubwürdig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "troverdig",
+    "plural": "troverdige"
+   },
+   "example": "Vitnet var troverdig.",
+   "exampleTranslation": "Der Zeuge war glaubwürdig."
+  },
+  {
+   "word": "tvilsom",
+   "translation": "zweifelhaft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tvilsomt",
+    "plural": "tvilsomme"
+   },
+   "example": "Det er en tvilsom kilde.",
+   "exampleTranslation": "Das ist eine zweifelhafte Quelle."
+  },
+  {
+   "word": "dokumentere",
+   "translation": "belegen, dokumentieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "dokumenterer",
+    "preteritum": "dokumenterte",
+    "perfektum": "har dokumentert"
+   },
+   "example": "Påstanden er ikke dokumentert.",
+   "exampleTranslation": "Die Behauptung ist nicht belegt."
+  },
+  {
+   "word": "spre",
+   "translation": "verbreiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sprer",
+    "preteritum": "spredte",
+    "perfektum": "har spredt"
+   },
+   "example": "Ikke spre rykter!",
+   "exampleTranslation": "Verbreite keine Gerüchte!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Sjekk alltid hvem avsenderen er.",
+   "de": "Prüfe immer, wer der Absender ist."
+  },
+  {
+   "no": "Artikkelen er en sekundærkilde; den viser til en studie fra Oslo.",
+   "de": "Der Artikel ist eine Sekundärquelle; er verweist auf eine Studie aus Oslo."
+  },
+  {
+   "no": "Det er grunn til å være kritisk, fordi teksten er gammel.",
+   "de": "Es gibt Grund, kritisch zu sein, weil der Text alt ist."
+  },
+  {
+   "no": "Faktisk.no har sjekket påstanden.",
+   "de": "Faktisk.no hat die Behauptung geprüft."
+  },
+  {
+   "no": "Bildet ble spredt på sosiale medier, men det var redigert.",
+   "de": "Das Bild wurde in sozialen Medien verbreitet, aber es war bearbeitet."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M16-L01-E01",
+   "type": "reading",
+   "title": "Et virusinnlegg",
+   "text": [
+    {
+     "no": "På sosiale medier sprer det seg et innlegg som påstår at kaffe kurerer forkjølelse.",
+     "de": "In sozialen Medien verbreitet sich ein Beitrag, der behauptet, dass Kaffee Erkältungen heilt."
+    },
+    {
+     "no": "Innlegget viser til «en ny studie», men oppgir ingen kilde.",
+     "de": "Der Beitrag verweist auf «eine neue Studie», nennt aber keine Quelle."
+    },
+    {
+     "no": "Avsenderen er en side som selger kaffebønner.",
+     "de": "Der Absender ist eine Seite, die Kaffeebohnen verkauft."
+    },
+    {
+     "no": "Faktisk.no har undersøkt saken og fant ingen slik studie.",
+     "de": "Faktisk.no hat die Sache untersucht und keine solche Studie gefunden."
+    },
+    {
+     "no": "Konklusjonen er at påstanden er udokumentert, og at avsenderen har økonomiske interesser.",
+     "de": "Das Fazit ist, dass die Behauptung unbelegt ist und der Absender wirtschaftliche Interessen hat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was behauptet der Beitrag?",
+     "options": [
+      "Kaffee heilt Erkältungen.",
+      "Kaffee ist ungesund.",
+      "Kaffee macht müde."
+     ],
+     "answer": "Kaffee heilt Erkältungen."
+    },
+    {
+     "q": "Was fehlt im Beitrag?",
+     "options": [
+      "Eine Quellenangabe",
+      "Ein Bild",
+      "Ein Datum"
+     ],
+     "answer": "Eine Quellenangabe"
+    },
+    {
+     "q": "Warum ist der Absender problematisch?",
+     "options": [
+      "Er verkauft Kaffeebohnen.",
+      "Er ist Arzt.",
+      "Er ist anonym und arm."
+     ],
+     "answer": "Er verkauft Kaffeebohnen."
+    }
+   ]
+  },
+  {
+   "id": "B2-M16-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hvem er ___ av teksten?",
+   "sentenceTranslation": "Wer ist der Absender des Textes?",
+   "options": [
+    "avsenderen",
+    "mottakeren",
+    "kilden"
+   ],
+   "answer": "avsenderen",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E03",
+   "type": "choose_word",
+   "sentence": "Er nettsiden ___?",
+   "sentenceTranslation": "Ist die Webseite zuverlässig?",
+   "options": [
+    "pålitelig",
+    "pålitelige",
+    "påliteligt"
+   ],
+   "answer": "pålitelig",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E04",
+   "type": "choose_word",
+   "sentence": "Påstanden er ikke ___.",
+   "sentenceTranslation": "Die Behauptung ist nicht belegt.",
+   "options": [
+    "dokumentert",
+    "dokumentere",
+    "dokumenterer"
+   ],
+   "answer": "dokumentert",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det er en ___ kilde.",
+   "sentenceTranslation": "Das ist eine zweifelhafte Quelle.",
+   "options": [
+    "tvilsom",
+    "tvilsomt",
+    "tvilende"
+   ],
+   "answer": "tvilsom",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E06",
+   "type": "choose_word",
+   "sentence": "Ikke ___ rykter!",
+   "sentenceTranslation": "Verbreite keine Gerüchte!",
+   "options": [
+    "spre",
+    "spred",
+    "sprer"
+   ],
+   "answer": "spre",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E07",
+   "type": "choose_word",
+   "sentence": "Vitnet var ___.",
+   "sentenceTranslation": "Der Zeuge war glaubwürdig.",
+   "options": [
+    "troverdig",
+    "troende",
+    "trofast"
+   ],
+   "answer": "troverdig",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E08",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was ist eine Primärquelle?",
+   "questionLang": "de",
+   "options": [
+    "Eine Statistik von SSB",
+    "Ein Zeitungsartikel über eine Statistik",
+    "Ein Kommentar auf Facebook"
+   ],
+   "answer": "Eine Statistik von SSB",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E09",
+   "type": "choose_word",
+   "prompt": "Bewertung",
+   "question": "Welche Quelle sollte man am kritischsten prüfen?",
+   "questionLang": "de",
+   "options": [
+    "Eine Firma, die über ihr eigenes Produkt schreibt",
+    "Das Statistische Zentralamt",
+    "Ein Lexikon"
+   ],
+   "answer": "Eine Firma, die über ihr eigenes Produkt schreibt",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E10",
+   "type": "fix_error",
+   "question": "Kilden er troende fordi den er fra en forsker.",
+   "accepted": [
+    "Kilden er troverdig fordi den er fra en forsker."
+   ],
+   "errorKind": "word",
+   "explanation": "glaubwürdig = troverdig.",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E11",
+   "type": "fix_error",
+   "question": "Avsenderen har økonomisk interesser.",
+   "accepted": [
+    "Avsenderen har økonomiske interesser."
+   ],
+   "errorKind": "form",
+   "explanation": "Plural: økonomiske.",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E12",
+   "type": "fix_error",
+   "question": "Det er grunn for å være kritisk.",
+   "accepted": [
+    "Det er grunn til å være kritisk."
+   ],
+   "errorKind": "preposition",
+   "explanation": "grunn til.",
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E13",
+   "type": "translate_to_no",
+   "question": "Gib immer die Quelle an.",
+   "accepted": [
+    "Oppgi alltid kilden.",
+    "Oppgi alltid kilde."
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E14",
+   "type": "translate_to_no",
+   "question": "Falschmeldungen verbreiten sich schnell.",
+   "accepted": [
+    "Falske nyheter sprer seg raskt.",
+    "Falske nyheter spres raskt."
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Behauptung ist von anderen Quellen nicht bestätigt.",
+   "accepted": [
+    "Påstanden er ikke bekreftet av andre kilder."
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E16",
+   "type": "translate_to_de",
+   "question": "Avsenderen er et firma som selger kosttilskudd, så vi bør være kritiske.",
+   "accepted": [
+    "Der Absender ist eine Firma, die Nahrungsergänzungsmittel verkauft, also sollten wir kritisch sein."
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E17",
+   "type": "word_input",
+   "question": "Quelle",
+   "accepted": [
+    "kilde"
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E18",
+   "type": "word_input",
+   "question": "zuverlässig",
+   "accepted": [
+    "pålitelig"
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E19",
+   "type": "word_input",
+   "question": "Faktencheck",
+   "accepted": [
+    "faktasjekk"
+   ],
+   "rule": "B2-kildekritikk"
+  },
+  {
+   "id": "B2-M16-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was hat Faktisk.no gefunden?",
+   "audio": "Faktisk.no har undersøkt saken og fant ingen slik studie.",
+   "options": [
+    "Keine solche Studie",
+    "Eine große Studie",
+    "Zwei Studien"
+   ],
+   "answer": "Keine solche Studie"
+  },
+  {
+   "id": "B2-M16-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wer ist der Absender?",
+   "audio": "Avsenderen er en side som selger kaffebønner.",
+   "options": [
+    "Eine Seite, die Kaffeebohnen verkauft",
+    "Ein Krankenhaus",
+    "Eine Universität"
+   ],
+   "answer": "Eine Seite, die Kaffeebohnen verkauft"
+  },
+  {
+   "id": "B2-M16-L01-E22",
+   "type": "dictation",
+   "audio": "Kilden virker pålitelig fordi den bygger på tall fra SSB.",
+   "explanation": "Die Quelle wirkt zuverlässig, weil sie auf Zahlen von Statistik Norwegen beruht."
+  },
+  {
+   "id": "B2-M16-L01-E23",
+   "type": "dictation",
+   "audio": "Påstanden er ikke bekreftet av andre kilder.",
+   "explanation": "Die Behauptung ist von anderen Quellen nicht bestätigt."
+  },
+  {
+   "id": "B2-M16-L01-E24",
+   "type": "retell",
+   "task": "Bewerte den Beitrag über Kaffee mit den Fragen der Quellenkritik (6–8 Sätze): Absender, Absicht, Quelle, Bestätigung, Fazit.",
+   "useWords": [
+    "avsender",
+    "hensikt",
+    "kilde",
+    "bekreftet",
+    "pålitelig",
+    "konklusjon"
+   ],
+   "sample": "Innlegget påstår at kaffe kurerer forkjølelse. Avsenderen er en nettbutikk som selger kaffebønner. Hensikten er derfor trolig å selge mer kaffe, ikke å informere. Innlegget viser til en studie, men oppgir ingen kilde. Faktisk.no har ikke funnet noen slik studie, så påstanden er ikke bekreftet av andre kilder. Konklusjonen er at innlegget ikke er pålitelig, og at man ikke bør dele det.",
+   "criteria": [
+    "Alle Fragen der Quellenkritik.",
+    "Begründetes Fazit."
+   ],
+   "text": [
+    "På sosiale medier sprer det seg et innlegg som påstår at kaffe kurerer forkjølelse.",
+    "Innlegget viser til «en ny studie», men oppgir ingen kilde.",
+    "Avsenderen er en side som selger kaffebønner.",
+    "Faktisk.no har undersøkt saken og fant ingen slik studie.",
+    "Konklusjonen er at påstanden er udokumentert, og at avsenderen har økonomiske interesser."
+   ]
+  },
+  {
+   "id": "B2-M16-L01-E25",
+   "type": "speak_record",
+   "text": "Hvem er avsenderen, og hva er hensikten med teksten?",
+   "translation": "Wer ist der Absender, und was ist die Absicht des Textes?"
+  }
+ ]
+}

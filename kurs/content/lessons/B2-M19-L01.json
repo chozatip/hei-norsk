@@ -1,0 +1,575 @@
+{
+ "id": "B2-M19-L01",
+ "level": "B2",
+ "module": 19,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Storting og regjering: das politische System",
+ "objectives": [
+  "Das politische System Norwegens beschreiben",
+  "Den Wortschatz zu Wahlen, Parteien und Mehrheiten verwenden",
+  "Politische Nachrichten über Abstimmungen verstehen"
+ ],
+ "prerequisites": [
+  "B2-M18-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-politisk-system",
+   "title": "Das politische System Norwegens",
+   "explanation": [
+    "Norwegen ist ein konstitutionelles Königreich (konstitusjonelt monarki) mit parlamentarischer Demokratie. Der König hat vor allem eine symbolische Rolle.",
+    "Stortinget (das Parlament) hat 169 representanter. Es wird alle vier Jahre gewählt (stortingsvalg) und kann nicht vorzeitig aufgelöst werden. Dazwischen liegen kommunevalg og fylkestingsvalg.",
+    "Regjeringen (die Regierung) wird vom statsminister geleitet; die Minister heißen statsråder und leiten ein departement (Ministerium).",
+    "Mehrheiten: flertall (Mehrheit) – mindretall (Minderheit) – flertallsregjering / mindretallsregjering – koalisjon (Koalition) – å danne regjering (eine Regierung bilden) – å gå av (zurücktreten).",
+    "Abstimmungen: Forslaget ble vedtatt / nedstemt (angenommen / abgelehnt). – Partiet stemte for / mot. – Et mistillitsforslag (Misstrauensantrag).",
+    "Gesetzgebung: et lovforslag → behandles i Stortinget → vedtas → loven trer i kraft (tritt in Kraft)."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Stortinget",
+      "das Parlament"
+     ],
+     [
+      "regjeringen",
+      "die Regierung"
+     ],
+     [
+      "statsminister",
+      "Regierungschef(in)"
+     ],
+     [
+      "statsråd",
+      "Minister(in)"
+     ],
+     [
+      "departement",
+      "Ministerium"
+     ],
+     [
+      "flertall / mindretall",
+      "Mehrheit / Minderheit"
+     ],
+     [
+      "vedta / nedstemme",
+      "beschließen / ablehnen"
+     ],
+     [
+      "tre i kraft",
+      "in Kraft treten"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Regjeringen har ikke flertall i Stortinget.",
+     "de": "Die Regierung hat keine Mehrheit im Parlament."
+    },
+    {
+     "no": "Forslaget ble vedtatt med 90 mot 79 stemmer.",
+     "de": "Der Antrag wurde mit 90 zu 79 Stimmen angenommen."
+    },
+    {
+     "no": "Den nye loven trer i kraft 1. januar.",
+     "de": "Das neue Gesetz tritt am 1. Januar in Kraft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Stortinget ble oppløst og det ble nyvalg.",
+     "right": "Stortinget kan ikke oppløses; det velges hvert fjerde år.",
+     "why": "Keine vorzeitigen Neuwahlen in Norwegen."
+    },
+    {
+     "wrong": "Loven går i kraft.",
+     "right": "Loven trer i kraft.",
+     "why": "tre i kraft."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "valg",
+   "gender": "n",
+   "translation": "Wahl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "valget",
+    "indefPl": "valg",
+    "defPl": "valgene"
+   },
+   "example": "Valget er i september.",
+   "exampleTranslation": "Die Wahl ist im September."
+  },
+  {
+   "word": "parti",
+   "gender": "n",
+   "translation": "Partei",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "partiet",
+    "indefPl": "partier",
+    "defPl": "partiene"
+   },
+   "example": "Hvilket parti stemte du på?",
+   "exampleTranslation": "Welche Partei hast du gewählt?"
+  },
+  {
+   "word": "flertall",
+   "gender": "n",
+   "translation": "Mehrheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flertallet",
+    "indefPl": "flertall",
+    "defPl": "flertallene"
+   },
+   "example": "Forslaget fikk flertall.",
+   "exampleTranslation": "Der Antrag bekam eine Mehrheit."
+  },
+  {
+   "word": "regjering",
+   "gender": "m",
+   "translation": "Regierung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "regjeringen",
+    "indefPl": "regjeringer",
+    "defPl": "regjeringene",
+    "defSgAlt": "regjeringa"
+   },
+   "example": "Regjeringen la fram budsjettet.",
+   "exampleTranslation": "Die Regierung legte den Haushalt vor."
+  },
+  {
+   "word": "lovforslag",
+   "gender": "n",
+   "translation": "Gesetzentwurf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lovforslaget",
+    "indefPl": "lovforslag",
+    "defPl": "lovforslagene"
+   },
+   "example": "Lovforslaget skal behandles i Stortinget.",
+   "exampleTranslation": "Der Gesetzentwurf soll im Parlament behandelt werden."
+  },
+  {
+   "word": "representant",
+   "gender": "m",
+   "translation": "Abgeordnete(r)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "representanten",
+    "indefPl": "representanter",
+    "defPl": "representantene"
+   },
+   "example": "Stortinget har 169 representanter.",
+   "exampleTranslation": "Das Parlament hat 169 Abgeordnete."
+  },
+  {
+   "word": "departement",
+   "gender": "n",
+   "translation": "Ministerium",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "departementet",
+    "indefPl": "departementer",
+    "defPl": "departementene"
+   },
+   "example": "Hun jobber i Finansdepartementet.",
+   "exampleTranslation": "Sie arbeitet im Finanzministerium."
+  },
+  {
+   "word": "vedta",
+   "translation": "beschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vedtar",
+    "preteritum": "vedtok",
+    "perfektum": "har vedtatt"
+   },
+   "example": "Stortinget vedtok loven i går.",
+   "exampleTranslation": "Das Parlament hat das Gesetz gestern beschlossen."
+  },
+  {
+   "word": "stemme",
+   "translation": "abstimmen, wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stemmer",
+    "preteritum": "stemte",
+    "perfektum": "har stemt"
+   },
+   "example": "Partiet stemte mot forslaget.",
+   "exampleTranslation": "Die Partei stimmte gegen den Antrag."
+  },
+  {
+   "word": "danne",
+   "translation": "bilden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "danner",
+    "preteritum": "dannet",
+    "perfektum": "har dannet"
+   },
+   "example": "Tre partier dannet regjering.",
+   "exampleTranslation": "Drei Parteien bildeten eine Regierung."
+  },
+  {
+   "word": "gå av",
+   "translation": "zurücktreten",
+   "partOfSpeech": "phrase",
+   "example": "Statsråden måtte gå av etter skandalen.",
+   "exampleTranslation": "Die Ministerin musste nach dem Skandal zurücktreten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Valgdeltakelsen var 78 prosent.",
+   "de": "Die Wahlbeteiligung lag bei 78 Prozent."
+  },
+  {
+   "no": "Arbeiderpartiet ble det største partiet.",
+   "de": "Die Arbeiterpartei wurde die größte Partei."
+  },
+  {
+   "no": "En mindretallsregjering må samarbeide med andre partier.",
+   "de": "Eine Minderheitsregierung muss mit anderen Parteien zusammenarbeiten."
+  },
+  {
+   "no": "Forslaget ble nedstemt.",
+   "de": "Der Antrag wurde abgelehnt."
+  },
+  {
+   "no": "Statsministeren ledet regjeringen i åtte år.",
+   "de": "Der Ministerpräsident leitete die Regierung acht Jahre lang."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M19-L01-E01",
+   "type": "reading",
+   "title": "Et budsjettforlik",
+   "text": [
+    {
+     "no": "Regjeringen er en mindretallsregjering og har bare 76 av 169 representanter.",
+     "de": "Die Regierung ist eine Minderheitsregierung und hat nur 76 von 169 Abgeordneten."
+    },
+    {
+     "no": "For å få budsjettet vedtatt trenger den støtte fra minst ett parti til.",
+     "de": "Um den Haushalt beschließen zu lassen, braucht sie die Unterstützung mindestens einer weiteren Partei."
+    },
+    {
+     "no": "Etter lange forhandlinger ble regjeringen enig med Senterpartiet natt til torsdag.",
+     "de": "Nach langen Verhandlungen einigte sich die Regierung in der Nacht zu Donnerstag mit der Zentrumspartei."
+    },
+    {
+     "no": "I forliket får Senterpartiet mer penger til landbruket, mens regjeringen får gjennomslag for skattekutt.",
+     "de": "Im Kompromiss bekommt die Zentrumspartei mehr Geld für die Landwirtschaft, während die Regierung Steuersenkungen durchsetzt."
+    },
+    {
+     "no": "Budsjettet skal vedtas i Stortinget i desember og trer i kraft 1. januar.",
+     "de": "Der Haushalt soll im Dezember im Parlament beschlossen werden und tritt am 1. Januar in Kraft."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum braucht die Regierung eine andere Partei?",
+     "options": [
+      "Sie hat keine eigene Mehrheit.",
+      "Sie hat zu viele Abgeordnete.",
+      "Der König verlangt es."
+     ],
+     "answer": "Sie hat keine eigene Mehrheit."
+    },
+    {
+     "q": "Was bekommt die Zentrumspartei?",
+     "options": [
+      "Mehr Geld für die Landwirtschaft",
+      "Steuersenkungen",
+      "Einen Ministerposten"
+     ],
+     "answer": "Mehr Geld für die Landwirtschaft"
+    },
+    {
+     "q": "Wann tritt der Haushalt in Kraft?",
+     "options": [
+      "Am 1. Januar",
+      "Im Dezember",
+      "Am Donnerstag"
+     ],
+     "answer": "Am 1. Januar"
+    }
+   ]
+  },
+  {
+   "id": "B2-M19-L01-E02",
+   "type": "choose_word",
+   "sentence": "Regjeringen har ikke ___ i Stortinget.",
+   "sentenceTranslation": "Die Regierung hat keine Mehrheit im Parlament.",
+   "options": [
+    "flertall",
+    "flertallet",
+    "mindretall"
+   ],
+   "answer": "flertall",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E03",
+   "type": "choose_word",
+   "sentence": "Stortinget ___ loven i går.",
+   "sentenceTranslation": "Das Parlament beschloss das Gesetz gestern.",
+   "options": [
+    "vedtok",
+    "vedtar",
+    "vedtatt"
+   ],
+   "answer": "vedtok",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E04",
+   "type": "choose_word",
+   "sentence": "Den nye loven ___ i kraft 1. januar.",
+   "sentenceTranslation": "Das neue Gesetz tritt am 1. Januar in Kraft.",
+   "options": [
+    "trer",
+    "går",
+    "kommer"
+   ],
+   "answer": "trer",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E05",
+   "type": "choose_word",
+   "sentence": "Partiet stemte ___ forslaget.",
+   "sentenceTranslation": "Die Partei stimmte gegen den Antrag.",
+   "options": [
+    "mot",
+    "imot til",
+    "ned"
+   ],
+   "answer": "mot",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E06",
+   "type": "choose_word",
+   "sentence": "Tre partier ___ regjering.",
+   "sentenceTranslation": "Drei Parteien bildeten eine Regierung.",
+   "options": [
+    "dannet",
+    "laget",
+    "bygde"
+   ],
+   "answer": "dannet",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E07",
+   "type": "choose_word",
+   "sentence": "Statsråden måtte gå ___.",
+   "sentenceTranslation": "Die Ministerin musste zurücktreten.",
+   "options": [
+    "av",
+    "ut",
+    "bort"
+   ],
+   "answer": "av",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wie oft wird das Storting gewählt?",
+   "questionLang": "de",
+   "options": [
+    "Alle vier Jahre",
+    "Alle fünf Jahre",
+    "Wann die Regierung will"
+   ],
+   "answer": "Alle vier Jahre",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E09",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Wie heißt ein Minister in Norwegen offiziell?",
+   "questionLang": "de",
+   "options": [
+    "statsråd",
+    "stortingsrepresentant",
+    "ordfører"
+   ],
+   "answer": "statsråd",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E10",
+   "type": "fix_error",
+   "question": "Loven går i kraft neste år.",
+   "accepted": [
+    "Loven trer i kraft neste år."
+   ],
+   "errorKind": "word",
+   "explanation": "tre i kraft.",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E11",
+   "type": "fix_error",
+   "question": "Forslaget ble vedtok.",
+   "accepted": [
+    "Forslaget ble vedtatt."
+   ],
+   "errorKind": "form",
+   "explanation": "ble + Partizip.",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E12",
+   "type": "fix_error",
+   "question": "Hvilket parti stemte du for i valget?",
+   "accepted": [
+    "Hvilket parti stemte du på i valget?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "stemme på et parti (wählen); stemme for et forslag.",
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E13",
+   "type": "translate_to_no",
+   "question": "Die Wahl ist im September.",
+   "accepted": [
+    "Valget er i september."
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E14",
+   "type": "translate_to_no",
+   "question": "Der Antrag wurde abgelehnt.",
+   "accepted": [
+    "Forslaget ble nedstemt.",
+    "Forslaget ble stemt ned."
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E15",
+   "type": "translate_to_no",
+   "question": "Das Parlament hat 169 Abgeordnete.",
+   "accepted": [
+    "Stortinget har 169 representanter."
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E16",
+   "type": "translate_to_de",
+   "question": "En mindretallsregjering må samarbeide med andre partier.",
+   "accepted": [
+    "Eine Minderheitsregierung muss mit anderen Parteien zusammenarbeiten."
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E17",
+   "type": "word_input",
+   "question": "Mehrheit",
+   "accepted": [
+    "flertall"
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E18",
+   "type": "word_input",
+   "question": "beschließen",
+   "accepted": [
+    "vedta"
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E19",
+   "type": "word_input",
+   "question": "Ministerium",
+   "accepted": [
+    "departement"
+   ],
+   "rule": "B2-politisk-system"
+  },
+  {
+   "id": "B2-M19-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Mit welcher Partei einigte sich die Regierung?",
+   "audio": "Regjeringen ble enig med Senterpartiet natt til torsdag.",
+   "options": [
+    "Mit der Zentrumspartei",
+    "Mit der Arbeiterpartei",
+    "Mit niemandem"
+   ],
+   "answer": "Mit der Zentrumspartei"
+  },
+  {
+   "id": "B2-M19-L01-E21",
+   "type": "listen_input",
+   "prompt": "Wie viele Stimmen bekam der Antrag? Schreibe die erste Zahl.",
+   "audio": "Forslaget ble vedtatt med 90 mot 79 stemmer.",
+   "accepted": [
+    "90",
+    "nitti"
+   ]
+  },
+  {
+   "id": "B2-M19-L01-E22",
+   "type": "dictation",
+   "audio": "Regjeringen har ikke flertall i Stortinget.",
+   "explanation": "Die Regierung hat keine Mehrheit im Parlament."
+  },
+  {
+   "id": "B2-M19-L01-E23",
+   "type": "dictation",
+   "audio": "Den nye loven trer i kraft første januar.",
+   "explanation": "Das neue Gesetz tritt am ersten Januar in Kraft."
+  },
+  {
+   "id": "B2-M19-L01-E24",
+   "type": "open_question",
+   "task": "Vergleiche das politische System Norwegens mit dem deines Landes (80–100 Wörter): Parlament, Wahlen, Regierung, Staatsoberhaupt.",
+   "useWords": [
+    "Stortinget",
+    "flertall",
+    "regjering",
+    "velges hvert fjerde år",
+    "i motsetning til"
+   ],
+   "sample": "I Norge velges Stortinget hvert fjerde år, og det kan ikke oppløses. I Tyskland velges Forbundsdagen også hvert fjerde år, men der kan det i spesielle tilfeller bli nyvalg. Begge land har parlamentarisme: Regjeringen må ha støtte fra et flertall i parlamentet, eller i hvert fall ikke et flertall mot seg. I Norge er kongen statsoverhode, mens Tyskland har en forbundspresident. Begge har en mest symbolsk rolle. Et annet likhetstrekk er at det ofte er koalisjonsregjeringer, fordi ett parti sjelden får flertall alene.",
+   "criteria": [
+    "Korrekte Fachbegriffe.",
+    "Klarer Vergleich."
+   ]
+  },
+  {
+   "id": "B2-M19-L01-E25",
+   "type": "speak_record",
+   "text": "Forslaget ble vedtatt med flertall i Stortinget.",
+   "translation": "Der Antrag wurde mit Mehrheit im Parlament angenommen."
+  }
+ ]
+}

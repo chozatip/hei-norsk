@@ -1,0 +1,572 @@
+{
+ "id": "B2-M16-L02",
+ "level": "B2",
+ "module": 16,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Fakta eller mening? Textsorten der Presse",
+ "objectives": [
+  "Fakten und Meinungen in Texten unterscheiden",
+  "Pressetextsorten (nyhetsartikkel, leder, kommentar, kronikk, debattinnlegg) erkennen",
+  "Sprachliche Signale für Meinung und Wertung erkennen"
+ ],
+ "prerequisites": [
+  "B2-M16-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-fakta-mening",
+   "title": "Fakten, Meinungen und Pressetextsorten",
+   "explanation": [
+    "Fakten kann man prüfen: Tall, datoer, hendelser, sitater. – Meinungen sind Bewertungen: Jeg mener …, dette er en skandale, heldigvis, dessverre.",
+    "Signale für Meinung: wertende Adjektive (skandaløs, fantastisk, uansvarlig), Modalwörter (bør, må, burde), Ich-Form, rhetorische Fragen, Ausrufe.",
+    "Pressetextsorten: nyhetsartikkel (Nachricht, sachlich) – reportasje (Reportage, erzählend) – leder (Leitartikel, Meinung der Zeitung) – kommentar (Meinung eines Journalisten) – kronikk (längerer Meinungstext eines Experten) – debattinnlegg / leserinnlegg (Leserbrief).",
+    "In norwegischen Zeitungen stehen Meinungstexte meist unter «Meninger» oder «Debatt», getrennt von «Nyheter».",
+    "Auch Nachrichten können durch Wortwahl werten: «Regjeringen innrømmet …» klingt anders als «Regjeringen opplyste …»."
+   ],
+   "table": {
+    "head": [
+     "Textsorte",
+     "Funktion",
+     "Signal"
+    ],
+    "rows": [
+     [
+      "nyhetsartikkel",
+      "informieren",
+      "Fakten, Zitate"
+     ],
+     [
+      "reportasje",
+      "erzählen, zeigen",
+      "Szenen, Details"
+     ],
+     [
+      "leder",
+      "Meinung der Redaktion",
+      "vi mener, bør"
+     ],
+     [
+      "kommentar",
+      "Meinung eines Journalisten",
+      "Name, Bewertungen"
+     ],
+     [
+      "kronikk",
+      "Expertenmeinung",
+      "Argumentation, Titel"
+     ],
+     [
+      "leserinnlegg",
+      "Meinung von Lesern",
+      "Ich-Form"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Fakta: Arbeidsledigheten var 3,9 prosent i mars.",
+     "de": "Fakt: Die Arbeitslosigkeit lag im März bei 3,9 Prozent."
+    },
+    {
+     "no": "Mening: Det er uansvarlig av regjeringen å kutte i skolen.",
+     "de": "Meinung: Es ist unverantwortlich von der Regierung, bei der Schule zu kürzen."
+    },
+    {
+     "no": "I lederen skriver avisen at kommunen bør bygge flere boliger.",
+     "de": "Im Leitartikel schreibt die Zeitung, dass die Gemeinde mehr Wohnungen bauen sollte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det er et faktum at pizza er den beste maten.",
+     "right": "Jeg mener at pizza er den beste maten.",
+     "why": "Das ist eine Meinung."
+    },
+    {
+     "wrong": "lederen (Chef) = Leitartikel?",
+     "right": "lederen = der Chef ODER der Leitartikel",
+     "why": "Kontext beachten."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "faktum",
+   "gender": "n",
+   "translation": "Tatsache, Fakt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "faktumet",
+    "indefPl": "fakta",
+    "defPl": "faktaene"
+   },
+   "example": "Det er et faktum at jorda er rund.",
+   "exampleTranslation": "Es ist eine Tatsache, dass die Erde rund ist."
+  },
+  {
+   "word": "leder",
+   "gender": "m",
+   "translation": "Leitartikel; Leiter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lederen",
+    "indefPl": "ledere",
+    "defPl": "lederne"
+   },
+   "example": "Les lederen i dagens avis.",
+   "exampleTranslation": "Lies den Leitartikel der heutigen Zeitung."
+  },
+  {
+   "word": "kronikk",
+   "gender": "m",
+   "translation": "Gastbeitrag, Meinungsartikel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kronikken",
+    "indefPl": "kronikker",
+    "defPl": "kronikkene"
+   },
+   "example": "Hun skrev en kronikk i Aftenposten.",
+   "exampleTranslation": "Sie schrieb einen Gastbeitrag in der Aftenposten."
+  },
+  {
+   "word": "kommentar",
+   "gender": "m",
+   "translation": "Kommentar",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kommentaren",
+    "indefPl": "kommentarer",
+    "defPl": "kommentarene"
+   },
+   "example": "Kommentaren var svært kritisk.",
+   "exampleTranslation": "Der Kommentar war sehr kritisch."
+  },
+  {
+   "word": "reportasje",
+   "gender": "m",
+   "translation": "Reportage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "reportasjen",
+    "indefPl": "reportasjer",
+    "defPl": "reportasjene"
+   },
+   "example": "Avisen har en reportasje fra Finnmark.",
+   "exampleTranslation": "Die Zeitung hat eine Reportage aus der Finnmark."
+  },
+  {
+   "word": "sitat",
+   "gender": "n",
+   "translation": "Zitat",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sitatet",
+    "indefPl": "sitater",
+    "defPl": "sitatene"
+   },
+   "example": "Artikkelen har mange sitater.",
+   "exampleTranslation": "Der Artikel hat viele Zitate."
+  },
+  {
+   "word": "objektiv",
+   "translation": "objektiv",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "objektivt",
+    "plural": "objektive"
+   },
+   "example": "En nyhetsartikkel skal være objektiv.",
+   "exampleTranslation": "Ein Nachrichtenartikel soll objektiv sein."
+  },
+  {
+   "word": "subjektiv",
+   "translation": "subjektiv",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "subjektivt",
+    "plural": "subjektive"
+   },
+   "example": "Det er en subjektiv vurdering.",
+   "exampleTranslation": "Das ist eine subjektive Einschätzung."
+  },
+  {
+   "word": "uansvarlig",
+   "translation": "unverantwortlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uansvarlig",
+    "plural": "uansvarlige"
+   },
+   "example": "Det er uansvarlig!",
+   "exampleTranslation": "Das ist unverantwortlich!"
+  },
+  {
+   "word": "opplyse",
+   "translation": "mitteilen, informieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplyser",
+    "preteritum": "opplyste",
+    "perfektum": "har opplyst"
+   },
+   "example": "Politiet opplyser at ingen ble skadet.",
+   "exampleTranslation": "Die Polizei teilt mit, dass niemand verletzt wurde."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Nyhetsartikler skal skille mellom fakta og meninger.",
+   "de": "Nachrichtenartikel sollen zwischen Fakten und Meinungen unterscheiden."
+  },
+  {
+   "no": "Kronikken er skrevet av en professor i økonomi.",
+   "de": "Der Gastbeitrag wurde von einer Wirtschaftsprofessorin geschrieben."
+  },
+  {
+   "no": "Ordet «skandale» viser at teksten er subjektiv.",
+   "de": "Das Wort «Skandal» zeigt, dass der Text subjektiv ist."
+  },
+  {
+   "no": "Politiet opplyser at to personer er pågrepet.",
+   "de": "Die Polizei teilt mit, dass zwei Personen festgenommen wurden."
+  },
+  {
+   "no": "Er det et faktum eller en påstand?",
+   "de": "Ist das eine Tatsache oder eine Behauptung?"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M16-L02-E01",
+   "type": "reading",
+   "title": "To tekster om samme sak",
+   "text": [
+    {
+     "no": "Tekst A: Kommunestyret vedtok i går å legge ned Bakken skole. 48 elever skal flytte til Sentrum skole fra høsten.",
+     "de": "Text A: Der Gemeinderat beschloss gestern, die Schule Bakken zu schließen. 48 Schüler sollen ab Herbst in die Schule Sentrum wechseln."
+    },
+    {
+     "no": "Ordføreren opplyser at kommunen sparer fire millioner kroner i året.",
+     "de": "Der Bürgermeister teilt mit, dass die Gemeinde vier Millionen Kronen im Jahr spart."
+    },
+    {
+     "no": "Tekst B: Nedleggelsen av Bakken skole er en skandale.",
+     "de": "Text B: Die Schließung der Schule Bakken ist ein Skandal."
+    },
+    {
+     "no": "Politikerne sparer noen kroner, men ofrer bygdas framtid. Hvem vil flytte til et sted uten skole?",
+     "de": "Die Politiker sparen ein paar Kronen, opfern aber die Zukunft des Dorfes. Wer will an einen Ort ohne Schule ziehen?"
+    },
+    {
+     "no": "Kommunestyret bør ta en ny vurdering før det er for sent.",
+     "de": "Der Gemeinderat sollte eine neue Bewertung vornehmen, bevor es zu spät ist."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welcher Text ist eine Nachricht?",
+     "options": [
+      "Text A",
+      "Text B",
+      "Beide"
+     ],
+     "answer": "Text A"
+    },
+    {
+     "q": "Woran erkennt man, dass Text B eine Meinung ist?",
+     "options": [
+      "«skandale», rhetorische Frage, «bør»",
+      "Zahlen und Zitate",
+      "Datum"
+     ],
+     "answer": "«skandale», rhetorische Frage, «bør»"
+    },
+    {
+     "q": "Wie viel spart die Gemeinde laut Text A?",
+     "options": [
+      "Vier Millionen Kronen im Jahr",
+      "Vierzig Millionen",
+      "Gar nichts"
+     ],
+     "answer": "Vier Millionen Kronen im Jahr"
+    }
+   ]
+  },
+  {
+   "id": "B2-M16-L02-E02",
+   "type": "choose_word",
+   "sentence": "En nyhetsartikkel skal være ___.",
+   "sentenceTranslation": "Ein Nachrichtenartikel soll objektiv sein.",
+   "options": [
+    "objektiv",
+    "subjektiv",
+    "uansvarlig"
+   ],
+   "answer": "objektiv",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun skrev en ___ i Aftenposten.",
+   "sentenceTranslation": "Sie schrieb einen Gastbeitrag in der Aftenposten.",
+   "options": [
+    "kronikk",
+    "kronikker",
+    "krønike"
+   ],
+   "answer": "kronikk",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E04",
+   "type": "choose_word",
+   "sentence": "Politiet ___ at ingen ble skadet.",
+   "sentenceTranslation": "Die Polizei teilt mit, dass niemand verletzt wurde.",
+   "options": [
+    "opplyser",
+    "opplyse",
+    "opplyst"
+   ],
+   "answer": "opplyser",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er et ___ at jorda er rund.",
+   "sentenceTranslation": "Es ist eine Tatsache, dass die Erde rund ist.",
+   "options": [
+    "faktum",
+    "fakta",
+    "fakt"
+   ],
+   "answer": "faktum",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E06",
+   "type": "choose_word",
+   "sentence": "Artikkelen har mange ___.",
+   "sentenceTranslation": "Der Artikel hat viele Zitate.",
+   "options": [
+    "sitater",
+    "sitat",
+    "siteringer"
+   ],
+   "answer": "sitater",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E07",
+   "type": "choose_word",
+   "sentence": "Det er en ___ vurdering.",
+   "sentenceTranslation": "Das ist eine subjektive Einschätzung.",
+   "options": [
+    "subjektiv",
+    "objektiv",
+    "faktisk"
+   ],
+   "answer": "subjektiv",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E08",
+   "type": "choose_word",
+   "prompt": "Einordnung",
+   "question": "Fakt oder Meinung: «Bensinprisen steg med 2 kroner i juni.»",
+   "questionLang": "de",
+   "options": [
+    "Fakt",
+    "Meinung"
+   ],
+   "answer": "Fakt",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E09",
+   "type": "choose_word",
+   "prompt": "Einordnung",
+   "question": "Fakt oder Meinung: «Det er helt uakseptabelt at bensinen er så dyr.»",
+   "questionLang": "de",
+   "options": [
+    "Meinung",
+    "Fakt"
+   ],
+   "answer": "Meinung",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E10",
+   "type": "choose_word",
+   "prompt": "Textsorte",
+   "question": "Welche Textsorte gibt die Meinung der Zeitungsredaktion wieder?",
+   "questionLang": "de",
+   "options": [
+    "leder",
+    "reportasje",
+    "nyhetsartikkel"
+   ],
+   "answer": "leder",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E11",
+   "type": "fix_error",
+   "question": "Det er et faktum at Bergen er den vakreste byen i verden.",
+   "accepted": [
+    "Jeg mener at Bergen er den vakreste byen i verden."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Meinung, kein Fakt.",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E12",
+   "type": "fix_error",
+   "question": "Nyhetsartikkel: Den fantastiske nye brua åpnet i går.",
+   "accepted": [
+    "Nyhetsartikkel: Den nye brua åpnet i går."
+   ],
+   "errorKind": "style",
+   "explanation": "Nachricht: keine Wertung.",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E13",
+   "type": "fix_error",
+   "question": "Det er mange fakta i artikkelen som er faktum.",
+   "accepted": [
+    "Det er mange fakta i artikkelen."
+   ],
+   "errorKind": "extra",
+   "explanation": "Doppelt.",
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E14",
+   "type": "translate_to_no",
+   "question": "Nachrichtenartikel sollen zwischen Fakten und Meinungen unterscheiden.",
+   "accepted": [
+    "Nyhetsartikler skal skille mellom fakta og meninger."
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das ist unverantwortlich!",
+   "accepted": [
+    "Det er uansvarlig!"
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E16",
+   "type": "translate_to_no",
+   "question": "Ist das eine Tatsache oder eine Behauptung?",
+   "accepted": [
+    "Er det et faktum eller en påstand?"
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E17",
+   "type": "translate_to_de",
+   "question": "Ordet «skandale» viser at teksten er subjektiv.",
+   "accepted": [
+    "Das Wort «Skandal» zeigt, dass der Text subjektiv ist."
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E18",
+   "type": "word_input",
+   "question": "Leitartikel",
+   "accepted": [
+    "leder"
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E19",
+   "type": "word_input",
+   "question": "Zitat",
+   "accepted": [
+    "sitat"
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E20",
+   "type": "word_input",
+   "question": "unverantwortlich",
+   "accepted": [
+    "uansvarlig"
+   ],
+   "rule": "B2-fakta-mening"
+  },
+  {
+   "id": "B2-M16-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was beschloss der Gemeinderat?",
+   "audio": "Kommunestyret vedtok i går å legge ned Bakken skole.",
+   "options": [
+    "Eine Schule zu schließen",
+    "Eine Schule zu bauen",
+    "Eine Straße zu sperren"
+   ],
+   "answer": "Eine Schule zu schließen"
+  },
+  {
+   "id": "B2-M16-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wie bewertet Text B die Schließung?",
+   "audio": "Nedleggelsen av Bakken skole er en skandale.",
+   "options": [
+    "Als Skandal",
+    "Als gute Idee",
+    "Neutral"
+   ],
+   "answer": "Als Skandal"
+  },
+  {
+   "id": "B2-M16-L02-E23",
+   "type": "dictation",
+   "audio": "Nyhetsartikler skal skille mellom fakta og meninger.",
+   "explanation": "Nachrichtenartikel sollen zwischen Fakten und Meinungen unterscheiden."
+  },
+  {
+   "id": "B2-M16-L02-E24",
+   "type": "dictation",
+   "audio": "Kronikken er skrevet av en professor i økonomi.",
+   "explanation": "Der Gastbeitrag wurde von einer Wirtschaftsprofessorin geschrieben."
+  },
+  {
+   "id": "B2-M16-L02-E25",
+   "type": "write_letter",
+   "task": "Schreibe zum selben Ereignis zwei kurze Texte (je 40–50 Wörter): 1. eine sachliche Nachricht, 2. einen Leserbrief mit Meinung. Ereignis: Die Gemeinde erhöht die Parkgebühren im Zentrum um 50 Prozent.",
+   "useWords": [
+    "Nachricht: Fakten, Zitat",
+    "Leserbrief: jeg mener, bør, wertende Adjektive"
+   ],
+   "sample": "Nyhet: Fra 1. mars øker parkeringsavgiften i sentrum med 50 prosent. Én time koster da 45 kroner. Ifølge kommunen skal pengene brukes til bedre kollektivtransport. – Vi vil ha færre biler i sentrum, opplyser byrådet. – Leserinnlegg: Jeg mener at den nye parkeringsavgiften er urettferdig. Mange eldre kan ikke ta bussen. Hvorfor skal de straffes? Kommunen bør heller gjøre bussen billigere enn å gjøre parkeringen dyrere.",
+   "criteria": [
+    "Nachricht ohne Wertung.",
+    "Leserbrief mit klarer Meinung."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B2-M16-L02-E26",
+   "type": "speak_record",
+   "text": "Er det et faktum eller bare en mening?",
+   "translation": "Ist das eine Tatsache oder nur eine Meinung?"
+  }
+ ]
+}

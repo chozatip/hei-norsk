@@ -1,0 +1,561 @@
+{
+ "id": "B2-M18-L03",
+ "level": "B2",
+ "module": 18,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Svarte hun egentlig? Interviews verstehen",
+ "objectives": [
+  "Ausweichende Antworten in Interviews erkennen",
+  "Typische Fragen und Nachfragen von Journalisten verstehen",
+  "Selbst ein kurzes Interview führen und geben"
+ ],
+ "prerequisites": [
+  "B2-M18-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-intervju",
+   "title": "Interviews: Fragen, Nachfragen und Ausweichen",
+   "explanation": [
+    "Journalisten fragen nach: Men svarte du egentlig på spørsmålet? – Kan du være mer konkret? – Ja eller nei? – Så du utelukker ikke at …? (Sie schließen also nicht aus, dass …?)",
+    "Ausweichen (unnvikende svar): Det vil jeg ikke kommentere. – Det er for tidlig å si. – Jeg skal ikke spekulere i det. – Det viktigste nå er … – Det får andre vurdere.",
+    "Themenwechsel als Strategie: La meg heller si noe om … – Det jeg er opptatt av, er …",
+    "Höfliches Zeitgewinnen: Det er et godt spørsmål. – La meg tenke litt. – Hvis jeg forstår deg riktig, spør du om …",
+    "Klare Antworten: Ja, det kan jeg bekrefte. – Nei, det er ikke riktig. – Det kan jeg love. – Det utelukker jeg."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Funktion"
+    ],
+    "rows": [
+     [
+      "Det vil jeg ikke kommentere.",
+      "ausweichen"
+     ],
+     [
+      "Det er for tidlig å si.",
+      "ausweichen"
+     ],
+     [
+      "Jeg skal ikke spekulere i det.",
+      "ausweichen"
+     ],
+     [
+      "Kan du være mer konkret?",
+      "nachfragen"
+     ],
+     [
+      "Så du utelukker ikke …?",
+      "festnageln"
+     ],
+     [
+      "Det kan jeg bekrefte.",
+      "klar antworten"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Går du av? – Det er for tidlig å si.",
+     "de": "– Treten Sie zurück? – Dafür ist es zu früh."
+    },
+    {
+     "no": "– Så du utelukker ikke skatteøkning? – Jeg skal ikke spekulere i det.",
+     "de": "– Sie schließen also eine Steuererhöhung nicht aus? – Darüber werde ich nicht spekulieren."
+    },
+    {
+     "no": "– Kan du bekrefte at fabrikken legges ned? – Nei, det er ikke riktig.",
+     "de": "– Können Sie bestätigen, dass die Fabrik geschlossen wird? – Nein, das stimmt nicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg skal ikke spekulere om det.",
+     "right": "Jeg skal ikke spekulere i det.",
+     "why": "spekulere i."
+    },
+    {
+     "wrong": "Det vil jeg ikke kommentere det.",
+     "right": "Det vil jeg ikke kommentere.",
+     "why": "«Det» nur einmal."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "intervju",
+   "gender": "n",
+   "translation": "Interview",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "intervjuet",
+    "indefPl": "intervjuer",
+    "defPl": "intervjuene"
+   },
+   "example": "Hun ga et intervju til NRK.",
+   "exampleTranslation": "Sie gab NRK ein Interview."
+  },
+  {
+   "word": "oppfølgingsspørsmål",
+   "gender": "n",
+   "translation": "Nachfrage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "oppfølgingsspørsmålet",
+    "indefPl": "oppfølgingsspørsmål",
+    "defPl": "oppfølgingsspørsmålene"
+   },
+   "example": "Journalisten stilte et godt oppfølgingsspørsmål.",
+   "exampleTranslation": "Der Journalist stellte eine gute Nachfrage."
+  },
+  {
+   "word": "statsråd",
+   "gender": "m",
+   "translation": "Minister(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "statsråden",
+    "indefPl": "statsråder",
+    "defPl": "statsrådene"
+   },
+   "example": "Statsråden ville ikke svare.",
+   "exampleTranslation": "Die Ministerin wollte nicht antworten."
+  },
+  {
+   "word": "unnvikende",
+   "translation": "ausweichend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "unnvikende",
+    "plural": "unnvikende"
+   },
+   "example": "Svaret var unnvikende.",
+   "exampleTranslation": "Die Antwort war ausweichend."
+  },
+  {
+   "word": "konkret",
+   "translation": "konkret",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "konkret",
+    "plural": "konkrete"
+   },
+   "example": "Kan du være mer konkret?",
+   "exampleTranslation": "Können Sie konkreter sein?"
+  },
+  {
+   "word": "utelukke",
+   "translation": "ausschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utelukker",
+    "preteritum": "utelukket",
+    "perfektum": "har utelukket"
+   },
+   "example": "Jeg utelukker ingenting.",
+   "exampleTranslation": "Ich schließe nichts aus."
+  },
+  {
+   "word": "spekulere",
+   "translation": "spekulieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spekulerer",
+    "preteritum": "spekulerte",
+    "perfektum": "har spekulert"
+   },
+   "example": "Vi vil ikke spekulere i årsaken.",
+   "exampleTranslation": "Wir wollen nicht über die Ursache spekulieren."
+  },
+  {
+   "word": "kommentere",
+   "translation": "kommentieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommenterer",
+    "preteritum": "kommenterte",
+    "perfektum": "har kommentert"
+   },
+   "example": "Det vil jeg ikke kommentere.",
+   "exampleTranslation": "Das möchte ich nicht kommentieren."
+  },
+  {
+   "word": "vri seg unna",
+   "translation": "sich herauswinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vrir seg unna",
+    "preteritum": "vred seg unna",
+    "perfektum": "har vridd seg unna"
+   },
+   "example": "Han prøvde å vri seg unna spørsmålet.",
+   "exampleTranslation": "Er versuchte, sich um die Frage herumzuwinden."
+  },
+  {
+   "word": "stå til ansvar",
+   "translation": "Rechenschaft ablegen",
+   "partOfSpeech": "phrase",
+   "example": "Politikere må stå til ansvar for det de gjør.",
+   "exampleTranslation": "Politiker müssen für ihr Handeln Rechenschaft ablegen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Statsråden ga et unnvikende svar.",
+   "de": "Die Ministerin gab eine ausweichende Antwort."
+  },
+  {
+   "no": "Det er et godt spørsmål, men la meg først si noe om bakgrunnen.",
+   "de": "Das ist eine gute Frage, aber lassen Sie mich zuerst etwas zum Hintergrund sagen."
+  },
+  {
+   "no": "Du svarte ikke på spørsmålet mitt.",
+   "de": "Sie haben meine Frage nicht beantwortet."
+  },
+  {
+   "no": "Jeg utelukker ikke at vi må kutte.",
+   "de": "Ich schließe nicht aus, dass wir kürzen müssen."
+  },
+  {
+   "no": "Hvis jeg forstår deg riktig, spør du om prisen.",
+   "de": "Wenn ich Sie richtig verstehe, fragen Sie nach dem Preis."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Dagsnytt 18",
+   "situation": "Eine Journalistin interviewt den Gesundheitsminister zu Krankenhausschließungen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Journalist",
+    "B": "Statsråd"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Blir fødeavdelingen i Lofoten lagt ned, ja eller nei?",
+     "translation": "Wird die Geburtsstation auf den Lofoten geschlossen, ja oder nein?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det viktigste for regjeringen er at alle fødende får et trygt tilbud.",
+     "translation": "Das Wichtigste für die Regierung ist, dass alle Gebärenden ein sicheres Angebot bekommen."
+    },
+    {
+     "speaker": "A",
+     "text": "Men det var ikke det jeg spurte om. Utelukker du en nedleggelse?",
+     "translation": "Aber danach habe ich nicht gefragt. Schließen Sie eine Schließung aus?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg skal ikke spekulere i det før utredningen er ferdig.",
+     "translation": "Darüber werde ich nicht spekulieren, bevor die Untersuchung fertig ist."
+    },
+    {
+     "speaker": "A",
+     "text": "Så du utelukker det ikke?",
+     "translation": "Sie schließen es also nicht aus?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det er for tidlig å si. Men jeg kan love at lokalbefolkningen blir hørt.",
+     "translation": "Dafür ist es zu früh. Aber ich kann versprechen, dass die Bevölkerung vor Ort angehört wird."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M18-L03-E01",
+   "type": "choose_word",
+   "sentence": "Det vil jeg ikke ___.",
+   "sentenceTranslation": "Das möchte ich nicht kommentieren.",
+   "options": [
+    "kommentere",
+    "kommenterer",
+    "kommentar"
+   ],
+   "answer": "kommentere",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg skal ikke spekulere ___ det.",
+   "sentenceTranslation": "Darüber werde ich nicht spekulieren.",
+   "options": [
+    "i",
+    "om",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E03",
+   "type": "choose_word",
+   "sentence": "Så du ___ ikke en skatteøkning?",
+   "sentenceTranslation": "Sie schließen also eine Steuererhöhung nicht aus?",
+   "options": [
+    "utelukker",
+    "utelukke",
+    "utelukket"
+   ],
+   "answer": "utelukker",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E04",
+   "type": "choose_word",
+   "sentence": "Kan du være mer ___?",
+   "sentenceTranslation": "Können Sie konkreter sein?",
+   "options": [
+    "konkret",
+    "konkrete",
+    "konkretere"
+   ],
+   "answer": "konkret",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E05",
+   "type": "choose_word",
+   "sentence": "Svaret var ___.",
+   "sentenceTranslation": "Die Antwort war ausweichend.",
+   "options": [
+    "unnvikende",
+    "unnvikt",
+    "unngått"
+   ],
+   "answer": "unnvikende",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det er for ___ å si.",
+   "sentenceTranslation": "Dafür ist es zu früh.",
+   "options": [
+    "tidlig",
+    "tidlige",
+    "sent"
+   ],
+   "answer": "tidlig",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E07",
+   "type": "choose_word",
+   "prompt": "Strategie",
+   "question": "Welche Antwort ist KEIN Ausweichen?",
+   "questionLang": "de",
+   "options": [
+    "Ja, det kan jeg bekrefte.",
+    "Det er for tidlig å si.",
+    "Det får andre vurdere."
+   ],
+   "answer": "Ja, det kan jeg bekrefte.",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E08",
+   "type": "choose_word",
+   "prompt": "Strategie",
+   "question": "Mit welcher Frage nagelt die Journalistin den Politiker fest?",
+   "questionLang": "de",
+   "options": [
+    "Så du utelukker ikke det?",
+    "Hvordan har du det?",
+    "Vil du ha kaffe?"
+   ],
+   "answer": "Så du utelukker ikke det?",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg vil ikke spekulere om årsaken.",
+   "accepted": [
+    "Jeg vil ikke spekulere i årsaken."
+   ],
+   "errorKind": "preposition",
+   "explanation": "spekulere i.",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E10",
+   "type": "fix_error",
+   "question": "Det vil jeg ikke kommentere det.",
+   "accepted": [
+    "Det vil jeg ikke kommentere."
+   ],
+   "errorKind": "extra",
+   "explanation": "Objekt nur einmal.",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E11",
+   "type": "fix_error",
+   "question": "Du svarte ikke spørsmålet mitt.",
+   "accepted": [
+    "Du svarte ikke på spørsmålet mitt."
+   ],
+   "errorKind": "missing",
+   "explanation": "svare på.",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich schließe nichts aus.",
+   "accepted": [
+    "Jeg utelukker ingenting.",
+    "Jeg utelukker ikke noe."
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E13",
+   "type": "translate_to_no",
+   "question": "Sie haben meine Frage nicht beantwortet.",
+   "accepted": [
+    "Du svarte ikke på spørsmålet mitt.",
+    "Du har ikke svart på spørsmålet mitt.",
+    "De svarte ikke på spørsmålet mitt."
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E14",
+   "type": "translate_to_no",
+   "question": "Wenn ich Sie richtig verstehe, fragen Sie nach dem Preis.",
+   "accepted": [
+    "Hvis jeg forstår deg riktig, spør du om prisen.",
+    "Om jeg forstår deg riktig, spør du om prisen."
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E15",
+   "type": "translate_to_de",
+   "question": "Politikere må stå til ansvar for det de gjør.",
+   "accepted": [
+    "Politiker müssen für ihr Handeln Rechenschaft ablegen.",
+    "Politiker müssen für das, was sie tun, Rechenschaft ablegen."
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E16",
+   "type": "word_input",
+   "question": "ausschließen",
+   "accepted": [
+    "utelukke"
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E17",
+   "type": "word_input",
+   "question": "ausweichend",
+   "accepted": [
+    "unnvikende"
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E18",
+   "type": "word_input",
+   "question": "Nachfrage",
+   "accepted": [
+    "oppfølgingsspørsmål"
+   ],
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Blir skatten høyere neste år, ja eller nei?",
+     "translation": "Werden die Steuern nächstes Jahr höher, ja oder nein?"
+    }
+   ],
+   "options": [
+    "Det er for tidlig å si.",
+    "Ja, i går.",
+    "Takk for maten."
+   ],
+   "answer": "Det er for tidlig å si.",
+   "rule": "B2-intervju"
+  },
+  {
+   "id": "B2-M18-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was verspricht der Minister?",
+   "audio": "Men jeg kan love at lokalbefolkningen blir hørt.",
+   "options": [
+    "Dass die Bevölkerung angehört wird",
+    "Dass nichts geschlossen wird",
+    "Dass er zurücktritt"
+   ],
+   "answer": "Dass die Bevölkerung angehört wird"
+  },
+  {
+   "id": "B2-M18-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie reagiert der Minister auf die Ja-oder-Nein-Frage?",
+   "audio": "Jeg skal ikke spekulere i det før utredningen er ferdig.",
+   "options": [
+    "Er weicht aus.",
+    "Er sagt ja.",
+    "Er sagt nein."
+   ],
+   "answer": "Er weicht aus."
+  },
+  {
+   "id": "B2-M18-L03-E22",
+   "type": "dictation",
+   "audio": "Statsråden ga et unnvikende svar.",
+   "explanation": "Die Ministerin gab eine ausweichende Antwort."
+  },
+  {
+   "id": "B2-M18-L03-E23",
+   "type": "dictation",
+   "audio": "Så du utelukker ikke at fabrikken blir lagt ned?",
+   "explanation": "Sie schließen also nicht aus, dass die Fabrik geschlossen wird?"
+  },
+  {
+   "id": "B2-M18-L03-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe ein kurzes Interview (8–10 Repliken) zwischen einer Journalistin und dem Chef einer Fabrik, in der Stellen abgebaut werden sollen. Der Chef weicht aus, die Journalistin fragt nach.",
+   "useWords": [
+    "Det er for tidlig å si",
+    "Kan du være mer konkret?",
+    "utelukke",
+    "Det vil jeg ikke kommentere",
+    "svare på spørsmålet"
+   ],
+   "sample": "J: Hvor mange ansatte mister jobben? – S: Vi jobber med en plan for framtiden. – J: Kan du være mer konkret? – S: Det er for tidlig å si. – J: Avisen skriver at 80 stillinger forsvinner. Stemmer det? – S: Det vil jeg ikke kommentere. – J: Så du utelukker det ikke? – S: Jeg utelukker ingenting, men vi skal gjøre alt for å unngå oppsigelser. – J: Du har fortsatt ikke svart på spørsmålet. – S: Vi informerer de ansatte først, og så pressen.",
+   "criteria": [
+    "Ausweichende Antworten.",
+    "Nachfragen.",
+    "Natürliche Interviewsprache."
+   ]
+  },
+  {
+   "id": "B2-M18-L03-E25",
+   "type": "speak_record",
+   "text": "Det er et godt spørsmål, men det er for tidlig å si.",
+   "translation": "Das ist eine gute Frage, aber dafür ist es zu früh."
+  }
+ ]
+}

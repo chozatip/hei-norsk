@@ -1,0 +1,540 @@
+{
+ "id": "B2-M19-L03",
+ "level": "B2",
+ "module": 19,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Integrering: Nuanciert über Gruppen sprechen",
+ "objectives": [
+  "Über Migration und Integration sachlich sprechen",
+  "Verallgemeinerungen vermeiden und Mengen genau angeben",
+  "Vorurteile höflich zurückweisen"
+ ],
+ "prerequisites": [
+  "B2-M19-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-generalisering",
+   "title": "Nuanciert verallgemeinern",
+   "explanation": [
+    "Statt pauschal «alle» oder «de» zu sagen, genau dosieren: alle → de fleste (die meisten) → mange → en god del / en del (ein Teil) → noen → enkelte (einzelne) → få (wenige) → ingen.",
+    "Abschwächen: i stor grad (weitgehend), i noen grad (teilweise), ofte, gjerne (gern, oft), som regel (in der Regel), stort sett (im Großen und Ganzen).",
+    "Vorurteile zurückweisen: Det er ikke slik at alle … – Man kan ikke skjære alle over én kam. (alle über einen Kamm scheren) – Det varierer veldig fra person til person. – Det finnes store forskjeller innad i gruppen.",
+    "Begriffe: innvandrer (Einwanderer), flyktning (Flüchtling), asylsøker, arbeidsinnvandrer, norskfødte med innvandrerforeldre, integrering, mangfold (Vielfalt), fordom (Vorurteil), diskriminering.",
+    "Sachlich bleiben: Tall fra SSB viser at … – Forskning tyder på at …"
+   ],
+   "table": {
+    "head": [
+     "Pauschal",
+     "Nuanciert"
+    ],
+    "rows": [
+     [
+      "Alle innvandrere …",
+      "Mange innvandrere …"
+     ],
+     [
+      "Nordmenn er kalde.",
+      "Enkelte opplever nordmenn som reserverte."
+     ],
+     [
+      "De lærer aldri norsk.",
+      "De fleste lærer norsk etter noen år."
+     ],
+     [
+      "Det er alltid sånn.",
+      "Det er som regel sånn."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "De fleste flyktninger er i jobb eller utdanning etter fem år.",
+     "de": "Die meisten Flüchtlinge sind nach fünf Jahren in Arbeit oder Ausbildung."
+    },
+    {
+     "no": "Man kan ikke skjære alle over én kam.",
+     "de": "Man kann nicht alle über einen Kamm scheren."
+    },
+    {
+     "no": "Enkelte opplever diskriminering på boligmarkedet.",
+     "de": "Einzelne erleben Diskriminierung auf dem Wohnungsmarkt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "De fleste av innvandrere …",
+     "right": "De fleste innvandrere … / De fleste av innvandrerne …",
+     "why": "«av» nur mit bestimmter Form."
+    },
+    {
+     "wrong": "Enkelt personer mener …",
+     "right": "Enkelte personer mener …",
+     "why": "enkelte = einzelne."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "innvandrer",
+   "gender": "m",
+   "translation": "Einwanderer, Einwanderin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innvandreren",
+    "indefPl": "innvandrere",
+    "defPl": "innvandrerne"
+   },
+   "example": "Hun er innvandrer fra Polen.",
+   "exampleTranslation": "Sie ist Einwanderin aus Polen."
+  },
+  {
+   "word": "flyktning",
+   "gender": "m",
+   "translation": "Flüchtling",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flyktningen",
+    "indefPl": "flyktninger",
+    "defPl": "flyktningene"
+   },
+   "example": "Kommunen tar imot 30 flyktninger i år.",
+   "exampleTranslation": "Die Gemeinde nimmt dieses Jahr 30 Flüchtlinge auf."
+  },
+  {
+   "word": "fordom",
+   "gender": "m",
+   "translation": "Vorurteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fordommen",
+    "indefPl": "fordommer",
+    "defPl": "fordommene"
+   },
+   "example": "Det er en vanlig fordom.",
+   "exampleTranslation": "Das ist ein verbreitetes Vorurteil."
+  },
+  {
+   "word": "mangfold",
+   "gender": "n",
+   "translation": "Vielfalt",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Mangfold gjør samfunnet rikere.",
+   "exampleTranslation": "Vielfalt macht die Gesellschaft reicher."
+  },
+  {
+   "word": "integrering",
+   "gender": "m",
+   "translation": "Integration",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Språk er nøkkelen til integrering.",
+   "exampleTranslation": "Sprache ist der Schlüssel zur Integration."
+  },
+  {
+   "word": "diskriminering",
+   "gender": "m",
+   "translation": "Diskriminierung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Diskriminering er forbudt ved lov.",
+   "exampleTranslation": "Diskriminierung ist gesetzlich verboten."
+  },
+  {
+   "word": "enkelte",
+   "translation": "einzelne",
+   "partOfSpeech": "pron",
+   "example": "Enkelte mener noe annet.",
+   "exampleTranslation": "Einzelne meinen etwas anderes."
+  },
+  {
+   "word": "de fleste",
+   "translation": "die meisten",
+   "partOfSpeech": "phrase",
+   "example": "De fleste er fornøyde.",
+   "exampleTranslation": "Die meisten sind zufrieden."
+  },
+  {
+   "word": "stort sett",
+   "translation": "im Großen und Ganzen",
+   "partOfSpeech": "phrase",
+   "example": "Det går stort sett bra.",
+   "exampleTranslation": "Im Großen und Ganzen läuft es gut."
+  },
+  {
+   "word": "skjære alle over én kam",
+   "translation": "alle über einen Kamm scheren",
+   "partOfSpeech": "phrase",
+   "example": "Vi bør ikke skjære alle over én kam.",
+   "exampleTranslation": "Wir sollten nicht alle über einen Kamm scheren."
+  },
+  {
+   "word": "variere",
+   "translation": "variieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "varierer",
+    "preteritum": "varierte",
+    "perfektum": "har variert"
+   },
+   "example": "Det varierer fra person til person.",
+   "exampleTranslation": "Das variiert von Person zu Person."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Tall fra SSB viser at de fleste innvandrere bor i byene.",
+   "de": "Zahlen von Statistik Norwegen zeigen, dass die meisten Einwanderer in den Städten wohnen."
+  },
+  {
+   "no": "Det er ikke slik at alle nordmenn går på ski.",
+   "de": "Es ist nicht so, dass alle Norweger Ski fahren."
+  },
+  {
+   "no": "Det finnes store forskjeller innad i gruppen.",
+   "de": "Es gibt große Unterschiede innerhalb der Gruppe."
+  },
+  {
+   "no": "Som regel tar det noen år å lære et nytt språk godt.",
+   "de": "In der Regel dauert es einige Jahre, eine neue Sprache gut zu lernen."
+  },
+  {
+   "no": "En del opplever at det er vanskelig å få venner.",
+   "de": "Ein Teil erlebt, dass es schwer ist, Freunde zu finden."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I lunsjpausen",
+   "situation": "Zwei Kollegen sprechen über Integration.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Geir",
+    "B": "Amina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Innvandrere vil jo ikke lære norsk.",
+     "translation": "Einwanderer wollen ja kein Norwegisch lernen."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er ikke helt riktig. De fleste jeg kjenner, har gått på norskkurs i flere år.",
+     "translation": "Das stimmt nicht ganz. Die meisten, die ich kenne, haben jahrelang Norwegischkurse besucht."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, men enkelte snakker fortsatt nesten ikke norsk.",
+     "translation": "Ja, aber einzelne sprechen immer noch fast kein Norwegisch."
+    },
+    {
+     "speaker": "B",
+     "text": "Det stemmer, men det varierer veldig. Noen har ikke gått på skole før, andre er leger.",
+     "translation": "Das stimmt, aber es variiert sehr. Manche sind vorher nie zur Schule gegangen, andere sind Ärzte."
+    },
+    {
+     "speaker": "A",
+     "text": "Du har kanskje rett. Man kan ikke skjære alle over én kam.",
+     "translation": "Vielleicht hast du recht. Man kann nicht alle über einen Kamm scheren."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M19-L03-E01",
+   "type": "choose_word",
+   "sentence": "___ flyktninger er i jobb etter fem år.",
+   "sentenceTranslation": "Die meisten Flüchtlinge sind nach fünf Jahren in Arbeit.",
+   "options": [
+    "De fleste",
+    "Den fleste",
+    "Flest"
+   ],
+   "answer": "De fleste",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ opplever diskriminering.",
+   "sentenceTranslation": "Einzelne erleben Diskriminierung.",
+   "options": [
+    "Enkelte",
+    "Enkelt",
+    "Enkle"
+   ],
+   "answer": "Enkelte",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det ___ fra person til person.",
+   "sentenceTranslation": "Das variiert von Person zu Person.",
+   "options": [
+    "varierer",
+    "variere",
+    "variert"
+   ],
+   "answer": "varierer",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E04",
+   "type": "choose_word",
+   "sentence": "Man kan ikke skjære alle over én ___.",
+   "sentenceTranslation": "Man kann nicht alle über einen Kamm scheren.",
+   "options": [
+    "kam",
+    "kniv",
+    "kant"
+   ],
+   "answer": "kam",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det går ___ sett bra.",
+   "sentenceTranslation": "Im Großen und Ganzen läuft es gut.",
+   "options": [
+    "stort",
+    "store",
+    "storte"
+   ],
+   "answer": "stort",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det er en vanlig ___.",
+   "sentenceTranslation": "Das ist ein verbreitetes Vorurteil.",
+   "options": [
+    "fordom",
+    "fordel",
+    "fornuft"
+   ],
+   "answer": "fordom",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E07",
+   "type": "choose_word",
+   "prompt": "Nuance",
+   "question": "Welcher Satz ist am nuanciertesten?",
+   "questionLang": "de",
+   "options": [
+    "Mange innvandrere opplever at det tar tid å få jobb.",
+    "Innvandrere får aldri jobb.",
+    "Alle innvandrere har jobb."
+   ],
+   "answer": "Mange innvandrere opplever at det tar tid å få jobb.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E08",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "«Nordmenn er kalde.» – Wie antwortest du nuanciert?",
+   "questionLang": "de",
+   "options": [
+    "Enkelte opplever nordmenn som reserverte, men det varierer.",
+    "Ja, alle nordmenn er kalde.",
+    "Nei, nordmenn er varme."
+   ],
+   "answer": "Enkelte opplever nordmenn som reserverte, men det varierer.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E09",
+   "type": "fix_error",
+   "question": "De fleste av innvandrere bor i byene.",
+   "accepted": [
+    "De fleste innvandrere bor i byene."
+   ],
+   "errorKind": "extra",
+   "explanation": "Ohne «av» bei unbestimmter Form.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E10",
+   "type": "fix_error",
+   "question": "Enkelt personer mener noe annet.",
+   "accepted": [
+    "Enkelte personer mener noe annet."
+   ],
+   "errorKind": "form",
+   "explanation": "enkelte = einzelne.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E11",
+   "type": "fix_error",
+   "question": "Alle innvandrere snakker dårlig norsk.",
+   "accepted": [
+    "Noen innvandrere snakker dårlig norsk."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Keine Pauschalisierung.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die meisten sind zufrieden.",
+   "accepted": [
+    "De fleste er fornøyde.",
+    "De fleste er fornøyd."
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E13",
+   "type": "translate_to_no",
+   "question": "Es ist nicht so, dass alle Norweger Ski fahren.",
+   "accepted": [
+    "Det er ikke slik at alle nordmenn går på ski.",
+    "Det er ikke sånn at alle nordmenn går på ski."
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E14",
+   "type": "translate_to_no",
+   "question": "Sprache ist der Schlüssel zur Integration.",
+   "accepted": [
+    "Språk er nøkkelen til integrering.",
+    "Språket er nøkkelen til integrering."
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E15",
+   "type": "translate_to_de",
+   "question": "Det finnes store forskjeller innad i gruppen.",
+   "accepted": [
+    "Es gibt große Unterschiede innerhalb der Gruppe."
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E16",
+   "type": "word_input",
+   "question": "Vorurteil",
+   "accepted": [
+    "fordom"
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E17",
+   "type": "word_input",
+   "question": "Vielfalt",
+   "accepted": [
+    "mangfold"
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E18",
+   "type": "word_input",
+   "question": "Flüchtling",
+   "accepted": [
+    "flyktning"
+   ],
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Innvandrere vil jo ikke jobbe.",
+     "translation": "Einwanderer wollen ja nicht arbeiten."
+    }
+   ],
+   "options": [
+    "Det er ikke slik at alle er like. De fleste jobber.",
+    "Ja, det er sant.",
+    "Jeg liker ikke kaffe."
+   ],
+   "answer": "Det er ikke slik at alle er like. De fleste jobber.",
+   "rule": "B2-generalisering"
+  },
+  {
+   "id": "B2-M19-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was sagt Amina über die Menschen, die sie kennt?",
+   "audio": "De fleste jeg kjenner, har gått på norskkurs i flere år.",
+   "options": [
+    "Die meisten haben jahrelang Kurse besucht.",
+    "Keiner spricht Norwegisch.",
+    "Alle sind Ärzte."
+   ],
+   "answer": "Die meisten haben jahrelang Kurse besucht."
+  },
+  {
+   "id": "B2-M19-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was zeigen die Zahlen?",
+   "audio": "Tall fra SSB viser at de fleste innvandrere bor i byene.",
+   "options": [
+    "Die meisten Einwanderer wohnen in Städten.",
+    "Die meisten wohnen auf dem Land.",
+    "Alle wohnen in Oslo."
+   ],
+   "answer": "Die meisten Einwanderer wohnen in Städten."
+  },
+  {
+   "id": "B2-M19-L03-E22",
+   "type": "dictation",
+   "audio": "Man kan ikke skjære alle over én kam.",
+   "explanation": "Man kann nicht alle über einen Kamm scheren."
+  },
+  {
+   "id": "B2-M19-L03-E23",
+   "type": "dictation",
+   "audio": "Det varierer veldig fra person til person.",
+   "explanation": "Das variiert sehr von Person zu Person."
+  },
+  {
+   "id": "B2-M19-L03-E24",
+   "type": "write_message",
+   "task": "Ein Bekannter schreibt in einem Forum: «Utlendinger blir aldri en del av Norge.» Antworte höflich und nuanciert (60–80 Wörter).",
+   "useWords": [
+    "det er ikke slik at",
+    "de fleste",
+    "enkelte",
+    "det varierer",
+    "skjære alle over én kam"
+   ],
+   "sample": "Jeg forstår at du har opplevd noe som gjør deg skeptisk, men det er ikke slik at alle utlendinger står utenfor. De fleste jeg kjenner, jobber, betaler skatt og har norske venner. Enkelte sliter nok mer, for eksempel med språket, men det varierer veldig fra person til person. Tall fra SSB viser også at mange barn av innvandrere tar høyere utdanning. Vi bør derfor ikke skjære alle over én kam.",
+   "criteria": [
+    "Höflich.",
+    "Genau dosierte Mengenangaben.",
+    "Ein Beleg."
+   ],
+   "minWords": 55
+  },
+  {
+   "id": "B2-M19-L03-E25",
+   "type": "speak_record",
+   "text": "Det er ikke slik at alle er like. Det varierer fra person til person.",
+   "translation": "Es ist nicht so, dass alle gleich sind. Das variiert von Person zu Person."
+  }
+ ]
+}
