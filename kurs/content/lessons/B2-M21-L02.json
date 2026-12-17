@@ -1,0 +1,568 @@
+{
+ "id": "B2-M21-L02",
+ "level": "B2",
+ "module": 21,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Kunstig intelligens: Chancen und Risiken",
+ "objectives": [
+  "Über neue Technologien und künstliche Intelligenz diskutieren",
+  "Möglichkeiten und Risiken präzise ausdrücken",
+  "Ausdrücke wie «innebære», «gjøre det mulig å», «utgjøre en trussel» verwenden"
+ ],
+ "prerequisites": [
+  "B2-M21-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-mulighet-risiko",
+   "title": "Chancen und Risiken ausdrücken",
+   "explanation": [
+    "Möglichkeit: gjøre det mulig å (es ermöglichen zu) – åpne for (eröffnen) – legge til rette for (die Voraussetzungen schaffen für) – ha potensial til å.",
+    "Folgen: innebære (bedeuten, mit sich bringen) – føre med seg (nach sich ziehen) – få konsekvenser for.",
+    "Risiko: utgjøre en trussel mot (eine Bedrohung darstellen für) – innebære en risiko for – risikere å (riskieren zu) – det er fare for at … (es besteht die Gefahr, dass …).",
+    "Beachte: «gjøre det mulig å» braucht «det»: KI gjør det mulig å oversette raskt. (nicht: gjør mulig å)",
+    "Wortschatz: kunstig intelligens (KI), algoritme, personvern (Datenschutz), automatisering, overvåking (Überwachung), datasikkerhet, digitalisering, språkmodell."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "gjøre det mulig å",
+      "ermöglichen"
+     ],
+     [
+      "legge til rette for",
+      "Voraussetzungen schaffen"
+     ],
+     [
+      "innebære",
+      "bedeuten, mit sich bringen"
+     ],
+     [
+      "utgjøre en trussel mot",
+      "eine Bedrohung darstellen für"
+     ],
+     [
+      "det er fare for at",
+      "es besteht die Gefahr, dass"
+     ],
+     [
+      "risikere å",
+      "riskieren"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "KI gjør det mulig å stille diagnoser raskere.",
+     "de": "KI ermöglicht es, Diagnosen schneller zu stellen."
+    },
+    {
+     "no": "Automatisering innebærer at mange jobber forsvinner.",
+     "de": "Automatisierung bedeutet, dass viele Jobs verschwinden."
+    },
+    {
+     "no": "Det er fare for at falske bilder påvirker valg.",
+     "de": "Es besteht die Gefahr, dass gefälschte Bilder Wahlen beeinflussen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "KI gjør mulig å oversette.",
+     "right": "KI gjør det mulig å oversette.",
+     "why": "«det» nicht vergessen."
+    },
+    {
+     "wrong": "Det utgjør en trussel for demokratiet.",
+     "right": "Det utgjør en trussel mot demokratiet.",
+     "why": "trussel mot."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kunstig intelligens",
+   "gender": "m",
+   "translation": "künstliche Intelligenz",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Kunstig intelligens endrer arbeidslivet.",
+   "exampleTranslation": "Künstliche Intelligenz verändert das Arbeitsleben."
+  },
+  {
+   "word": "personvern",
+   "gender": "n",
+   "translation": "Datenschutz",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Personvern er viktig for mange.",
+   "exampleTranslation": "Datenschutz ist vielen wichtig."
+  },
+  {
+   "word": "overvåking",
+   "gender": "m",
+   "translation": "Überwachung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Mange er redde for overvåking.",
+   "exampleTranslation": "Viele haben Angst vor Überwachung."
+  },
+  {
+   "word": "algoritme",
+   "gender": "m",
+   "translation": "Algorithmus",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "algoritmen",
+    "indefPl": "algoritmer",
+    "defPl": "algoritmene"
+   },
+   "example": "Algoritmen bestemmer hva du ser.",
+   "exampleTranslation": "Der Algorithmus bestimmt, was du siehst."
+  },
+  {
+   "word": "trussel",
+   "gender": "m",
+   "translation": "Bedrohung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "trusselen",
+    "indefPl": "trusler",
+    "defPl": "truslene"
+   },
+   "example": "Er KI en trussel?",
+   "exampleTranslation": "Ist KI eine Bedrohung?"
+  },
+  {
+   "word": "konsekvens",
+   "gender": "m",
+   "translation": "Konsequenz, Folge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konsekvensen",
+    "indefPl": "konsekvenser",
+    "defPl": "konsekvensene"
+   },
+   "example": "Det kan få store konsekvenser.",
+   "exampleTranslation": "Das kann große Folgen haben."
+  },
+  {
+   "word": "innebære",
+   "translation": "bedeuten, mit sich bringen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innebærer",
+    "preteritum": "innebar",
+    "perfektum": "har innebåret"
+   },
+   "example": "Hva innebærer det for oss?",
+   "exampleTranslation": "Was bedeutet das für uns?"
+  },
+  {
+   "word": "utgjøre",
+   "translation": "darstellen, ausmachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utgjør",
+    "preteritum": "utgjorde",
+    "perfektum": "har utgjort"
+   },
+   "example": "Det utgjør en stor risiko.",
+   "exampleTranslation": "Das stellt ein großes Risiko dar."
+  },
+  {
+   "word": "risikere",
+   "translation": "riskieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "risikerer",
+    "preteritum": "risikerte",
+    "perfektum": "har risikert"
+   },
+   "example": "Vi risikerer å miste kontrollen.",
+   "exampleTranslation": "Wir riskieren, die Kontrolle zu verlieren."
+  },
+  {
+   "word": "erstatte",
+   "translation": "ersetzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "erstatter",
+    "preteritum": "erstattet",
+    "perfektum": "har erstattet"
+   },
+   "example": "Kan maskiner erstatte lærere?",
+   "exampleTranslation": "Können Maschinen Lehrer ersetzen?"
+  },
+  {
+   "word": "legge til rette for",
+   "translation": "die Voraussetzungen schaffen für",
+   "partOfSpeech": "phrase",
+   "example": "Skolen legger til rette for digital læring.",
+   "exampleTranslation": "Die Schule schafft die Voraussetzungen für digitales Lernen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Teknologien åpner for helt nye muligheter i helsevesenet.",
+   "de": "Die Technologie eröffnet ganz neue Möglichkeiten im Gesundheitswesen."
+  },
+  {
+   "no": "Hvis vi ikke regulerer KI, risikerer vi å miste kontrollen.",
+   "de": "Wenn wir KI nicht regulieren, riskieren wir, die Kontrolle zu verlieren."
+  },
+  {
+   "no": "Ansiktsgjenkjenning kan utgjøre en trussel mot personvernet.",
+   "de": "Gesichtserkennung kann eine Bedrohung für den Datenschutz darstellen."
+  },
+  {
+   "no": "Det er fare for at elever slutter å tenke selv.",
+   "de": "Es besteht die Gefahr, dass Schüler aufhören, selbst zu denken."
+  },
+  {
+   "no": "Digitalisering innebærer både muligheter og utfordringer.",
+   "de": "Digitalisierung bringt sowohl Chancen als auch Herausforderungen mit sich."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "KI i skolen",
+   "situation": "Eine Lehrerin und ein Vater diskutieren auf einem Elternabend.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lærer",
+    "B": "Far"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Jeg er bekymret. Hvis barna bruker KI til leksene, lærer de jo ingenting.",
+     "translation": "Ich bin besorgt. Wenn die Kinder KI für die Hausaufgaben nutzen, lernen sie ja nichts."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er en reell fare for det, ja. Men KI gjør det også mulig å få forklaringer tilpasset hver elev.",
+     "translation": "Die Gefahr besteht tatsächlich, ja. Aber KI ermöglicht es auch, Erklärungen zu bekommen, die an jeden Schüler angepasst sind."
+    },
+    {
+     "speaker": "B",
+     "text": "Og hva med personvernet? Hvem eier dataene?",
+     "translation": "Und was ist mit dem Datenschutz? Wem gehören die Daten?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det er et godt poeng. Vi bruker bare verktøy som er godkjent av kommunen.",
+     "translation": "Das ist ein guter Punkt. Wir nutzen nur Werkzeuge, die von der Gemeinde genehmigt sind."
+    },
+    {
+     "speaker": "B",
+     "text": "Så dere forbyr det ikke?",
+     "translation": "Sie verbieten es also nicht?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, vi vil heller legge til rette for at elevene lærer å bruke det kritisk.",
+     "translation": "Nein, wir wollen lieber die Voraussetzungen schaffen, dass die Schüler lernen, es kritisch zu nutzen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M21-L02-E01",
+   "type": "choose_word",
+   "sentence": "KI gjør ___ mulig å oversette raskt.",
+   "sentenceTranslation": "KI ermöglicht es, schnell zu übersetzen.",
+   "options": [
+    "det",
+    "seg",
+    "den"
+   ],
+   "answer": "det",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det utgjør en trussel ___ demokratiet.",
+   "sentenceTranslation": "Das stellt eine Bedrohung für die Demokratie dar.",
+   "options": [
+    "mot",
+    "for",
+    "til"
+   ],
+   "answer": "mot",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hva ___ det for oss?",
+   "sentenceTranslation": "Was bedeutet das für uns?",
+   "options": [
+    "innebærer",
+    "inneholder",
+    "innfører"
+   ],
+   "answer": "innebærer",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vi ___ å miste kontrollen.",
+   "sentenceTranslation": "Wir riskieren, die Kontrolle zu verlieren.",
+   "options": [
+    "risikerer",
+    "risikoen",
+    "risikabel"
+   ],
+   "answer": "risikerer",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er ___ for at elever slutter å tenke selv.",
+   "sentenceTranslation": "Es besteht die Gefahr, dass Schüler aufhören, selbst zu denken.",
+   "options": [
+    "fare",
+    "farlig",
+    "farer"
+   ],
+   "answer": "fare",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E06",
+   "type": "choose_word",
+   "sentence": "Skolen legger til ___ for digital læring.",
+   "sentenceTranslation": "Die Schule schafft die Voraussetzungen für digitales Lernen.",
+   "options": [
+    "rette",
+    "rett",
+    "retning"
+   ],
+   "answer": "rette",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E07",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Welcher Satz drückt ein Risiko aus?",
+   "questionLang": "de",
+   "options": [
+    "Det er fare for at jobber forsvinner.",
+    "KI gjør det mulig å spare tid.",
+    "Teknologien åpner for nye muligheter."
+   ],
+   "answer": "Det er fare for at jobber forsvinner.",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E08",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was bedeutet «personvern»?",
+   "questionLang": "de",
+   "options": [
+    "Datenschutz",
+    "Personalabteilung",
+    "Personenschutz durch Polizei"
+   ],
+   "answer": "Datenschutz",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E09",
+   "type": "fix_error",
+   "question": "KI gjør mulig å skrive tekster raskt.",
+   "accepted": [
+    "KI gjør det mulig å skrive tekster raskt."
+   ],
+   "errorKind": "missing",
+   "explanation": "gjøre det mulig å.",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E10",
+   "type": "fix_error",
+   "question": "Overvåking utgjør en trussel for personvernet.",
+   "accepted": [
+    "Overvåking utgjør en trussel mot personvernet."
+   ],
+   "errorKind": "preposition",
+   "explanation": "trussel mot.",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E11",
+   "type": "fix_error",
+   "question": "Vi risikerer at miste jobben.",
+   "accepted": [
+    "Vi risikerer å miste jobben."
+   ],
+   "errorKind": "form",
+   "explanation": "risikere å + Infinitiv.",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E12",
+   "type": "translate_to_no",
+   "question": "Können Maschinen Lehrer ersetzen?",
+   "accepted": [
+    "Kan maskiner erstatte lærere?"
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E13",
+   "type": "translate_to_no",
+   "question": "KI ermöglicht es, Diagnosen schneller zu stellen.",
+   "accepted": [
+    "KI gjør det mulig å stille diagnoser raskere.",
+    "Kunstig intelligens gjør det mulig å stille diagnoser raskere."
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E14",
+   "type": "translate_to_no",
+   "question": "Das kann große Folgen haben.",
+   "accepted": [
+    "Det kan få store konsekvenser.",
+    "Det kan ha store konsekvenser."
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E15",
+   "type": "translate_to_de",
+   "question": "Digitalisering innebærer både muligheter og utfordringer.",
+   "accepted": [
+    "Digitalisierung bringt sowohl Chancen als auch Herausforderungen mit sich.",
+    "Digitalisierung bedeutet sowohl Chancen als auch Herausforderungen."
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E16",
+   "type": "word_input",
+   "question": "Datenschutz",
+   "accepted": [
+    "personvern"
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E17",
+   "type": "word_input",
+   "question": "Überwachung",
+   "accepted": [
+    "overvåking"
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E18",
+   "type": "word_input",
+   "question": "ersetzen",
+   "accepted": [
+    "erstatte"
+   ],
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er ikke KI farlig?",
+     "translation": "Ist KI nicht gefährlich?"
+    }
+   ],
+   "options": [
+    "Den innebærer risiko, men den gjør det også mulig å løse store problemer.",
+    "Ja, KI er en fugl.",
+    "Jeg har ikke tid til det."
+   ],
+   "answer": "Den innebærer risiko, men den gjør det også mulig å løse store problemer.",
+   "rule": "B2-mulighet-risiko"
+  },
+  {
+   "id": "B2-M21-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Welches Werkzeug nutzt die Schule?",
+   "audio": "Vi bruker bare verktøy som er godkjent av kommunen.",
+   "options": [
+    "Nur von der Gemeinde genehmigte",
+    "Alle, die es gibt",
+    "Gar keine"
+   ],
+   "answer": "Nur von der Gemeinde genehmigte"
+  },
+  {
+   "id": "B2-M21-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was riskieren wir laut dem Satz?",
+   "audio": "Hvis vi ikke regulerer KI, risikerer vi å miste kontrollen.",
+   "options": [
+    "Die Kontrolle zu verlieren",
+    "Geld zu verlieren",
+    "Die Wahl zu verlieren"
+   ],
+   "answer": "Die Kontrolle zu verlieren"
+  },
+  {
+   "id": "B2-M21-L02-E22",
+   "type": "dictation",
+   "audio": "Kunstig intelligens gjør det mulig å stille diagnoser raskere.",
+   "explanation": "Künstliche Intelligenz ermöglicht es, Diagnosen schneller zu stellen."
+  },
+  {
+   "id": "B2-M21-L02-E23",
+   "type": "dictation",
+   "audio": "Det er fare for at falske bilder påvirker valg.",
+   "explanation": "Es besteht die Gefahr, dass gefälschte Bilder Wahlen beeinflussen."
+  },
+  {
+   "id": "B2-M21-L02-E24",
+   "type": "write_essay",
+   "task": "Soll künstliche Intelligenz in der Schule erlaubt sein? Schreibe einen argumentierenden Text (120–150 Wörter) mit Chancen, Risiken und deiner Meinung.",
+   "useWords": [
+    "gjøre det mulig å",
+    "innebære",
+    "det er fare for at",
+    "utgjøre en trussel mot",
+    "legge til rette for"
+   ],
+   "sample": "Kunstig intelligens er allerede en del av hverdagen til mange elever. Spørsmålet er derfor ikke om KI skal brukes, men hvordan. På den ene siden gjør KI det mulig å få forklaringer tilpasset hver enkelt elev, og den kan hjelpe svake elever å følge med. På den andre siden er det fare for at elevene slutter å tenke selv og bare kopierer svar. I tillegg kan enkelte verktøy utgjøre en trussel mot personvernet, fordi de samler inn data. Etter min mening bør skolen ikke forby KI, men legge til rette for at elevene lærer å bruke den kritisk. Det innebærer at lærerne også må få opplæring.",
+   "criteria": [
+    "Chancen und Risiken.",
+    "Ausdrücke korrekt.",
+    "Klare Meinung."
+   ],
+   "minWords": 110
+  },
+  {
+   "id": "B2-M21-L02-E25",
+   "type": "speak_record",
+   "text": "Teknologien innebærer både muligheter og risiko.",
+   "translation": "Die Technologie bringt sowohl Chancen als auch Risiken mit sich."
+  }
+ ]
+}

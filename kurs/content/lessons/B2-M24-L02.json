@@ -1,0 +1,551 @@
+{
+ "id": "B2-M24-L02",
+ "level": "B2",
+ "module": 24,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Psykisk helse: Einfühlsam sprechen",
+ "objectives": [
+  "Über psychische Gesundheit respektvoll sprechen",
+  "Unterstützung anbieten und Grenzen respektieren",
+  "Wichtige Hilfsangebote in Norwegen kennen"
+ ],
+ "prerequisites": [
+  "B2-M24-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-stotte",
+   "title": "Einfühlsam sprechen und Unterstützung anbieten",
+   "explanation": [
+    "Neutral und respektvoll beschreiben: å slite med (zu kämpfen haben mit) – å ha det tungt (es schwer haben) – å gå gjennom en tung periode – å være utbrent (ausgebrannt) – angst (Angststörung), depresjon.",
+    "Nachfragen: Hvordan har du det egentlig? (Wie geht es dir wirklich?) – Vil du snakke om det? – Jeg har lagt merke til at du virker sliten. (Ich habe bemerkt, dass …)",
+    "Unterstützen: Jeg er her for deg. – Du er ikke alene. – Det er helt forståelig at du føler det sånn. – Er det noe jeg kan gjøre? – Har du tenkt på å snakke med noen? (fastlegen, en psykolog)",
+    "Vermeiden: Ratschläge, die das Gefühl kleinreden: «Bare tenk positivt!», «Det går over.», «Andre har det verre.»",
+    "Hilfe in Norwegen: fastlegen (erste Anlaufstelle), Mental Helse Hjelpetelefonen (116 123), Kirkens SOS. In akuten Notfällen: 113."
+   ],
+   "table": {
+    "head": [
+     "Statt …",
+     "Besser …"
+    ],
+    "rows": [
+     [
+      "Bare tenk positivt!",
+      "Det er forståelig at du føler det sånn."
+     ],
+     [
+      "Andre har det verre.",
+      "Det høres virkelig tungt ut."
+     ],
+     [
+      "Du må ta deg sammen.",
+      "Er det noe jeg kan gjøre?"
+     ],
+     [
+      "Det går over.",
+      "Har du tenkt på å snakke med fastlegen?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har lagt merke til at du virker sliten i det siste. Hvordan har du det egentlig?",
+     "de": "Mir ist aufgefallen, dass du in letzter Zeit müde wirkst. Wie geht es dir wirklich?"
+    },
+    {
+     "no": "Han har slitt med angst i flere år.",
+     "de": "Er hat seit mehreren Jahren mit Angst zu kämpfen."
+    },
+    {
+     "no": "Det er ingen skam å søke hjelp.",
+     "de": "Es ist keine Schande, Hilfe zu suchen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun sliter av depresjon.",
+     "right": "Hun sliter med depresjon.",
+     "why": "slite med."
+    },
+    {
+     "wrong": "Bare ta deg sammen!",
+     "right": "Er det noe jeg kan gjøre?",
+     "why": "Nicht kleinreden."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "psykisk helse",
+   "gender": "m",
+   "translation": "psychische Gesundheit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Psykisk helse er like viktig som fysisk helse.",
+   "exampleTranslation": "Psychische Gesundheit ist genauso wichtig wie körperliche."
+  },
+  {
+   "word": "angst",
+   "gender": "m",
+   "translation": "Angst, Angststörung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Mange unge sliter med angst.",
+   "exampleTranslation": "Viele junge Menschen haben mit Angst zu kämpfen."
+  },
+  {
+   "word": "depresjon",
+   "gender": "m",
+   "translation": "Depression",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Depresjon kan behandles.",
+   "exampleTranslation": "Depression kann behandelt werden."
+  },
+  {
+   "word": "psykolog",
+   "gender": "m",
+   "translation": "Psychologe, Psychologin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "psykologen",
+    "indefPl": "psykologer",
+    "defPl": "psykologene"
+   },
+   "example": "Hun går til psykolog en gang i uka.",
+   "exampleTranslation": "Sie geht einmal pro Woche zur Psychologin."
+  },
+  {
+   "word": "periode",
+   "gender": "m",
+   "translation": "Phase, Zeitraum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "perioden",
+    "indefPl": "perioder",
+    "defPl": "periodene"
+   },
+   "example": "Jeg går gjennom en tung periode.",
+   "exampleTranslation": "Ich mache gerade eine schwere Zeit durch."
+  },
+  {
+   "word": "utbrent",
+   "translation": "ausgebrannt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utbrent",
+    "plural": "utbrente"
+   },
+   "example": "Etter tre år uten ferie var han utbrent.",
+   "exampleTranslation": "Nach drei Jahren ohne Urlaub war er ausgebrannt."
+  },
+  {
+   "word": "forståelig",
+   "translation": "verständlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forståelig",
+    "plural": "forståelige"
+   },
+   "example": "Det er helt forståelig.",
+   "exampleTranslation": "Das ist völlig verständlich."
+  },
+  {
+   "word": "slite",
+   "translation": "kämpfen, sich abmühen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sliter",
+    "preteritum": "slet",
+    "perfektum": "har slitt"
+   },
+   "example": "Han sliter med søvnen.",
+   "exampleTranslation": "Er hat Schlafprobleme."
+  },
+  {
+   "word": "søke",
+   "translation": "suchen, beantragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "søker",
+    "preteritum": "søkte",
+    "perfektum": "har søkt"
+   },
+   "example": "Det er lurt å søke hjelp tidlig.",
+   "exampleTranslation": "Es ist klug, früh Hilfe zu suchen."
+  },
+  {
+   "word": "ha det tungt",
+   "translation": "es schwer haben",
+   "partOfSpeech": "phrase",
+   "example": "Hun har det tungt etter skilsmissen.",
+   "exampleTranslation": "Sie hat es nach der Scheidung schwer."
+  },
+  {
+   "word": "legge merke til",
+   "translation": "bemerken",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har lagt merke til at du er stille.",
+   "exampleTranslation": "Mir ist aufgefallen, dass du still bist."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Du er ikke alene om å ha det sånn.",
+   "de": "Du bist nicht allein damit, dass es dir so geht."
+  },
+  {
+   "no": "Fastlegen kan henvise deg til en psykolog.",
+   "de": "Der Hausarzt kann dich an einen Psychologen überweisen."
+  },
+  {
+   "no": "Hun ble sykmeldt fordi hun var utbrent.",
+   "de": "Sie wurde krankgeschrieben, weil sie ausgebrannt war."
+  },
+  {
+   "no": "Det høres virkelig tungt ut.",
+   "de": "Das klingt wirklich schwer."
+  },
+  {
+   "no": "Du trenger ikke å fortelle noe før du er klar.",
+   "de": "Du musst nichts erzählen, bevor du bereit bist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En prat i pausen",
+   "situation": "Eine Kollegin spricht einen Kollegen an, der verändert wirkt.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lene",
+    "B": "Tor"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Tor, jeg har lagt merke til at du virker sliten i det siste. Hvordan har du det egentlig?",
+     "translation": "Tor, mir ist aufgefallen, dass du in letzter Zeit müde wirkst. Wie geht es dir wirklich?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ærlig talt ikke så bra. Jeg sover dårlig, og alt føles tungt.",
+     "translation": "Ehrlich gesagt nicht so gut. Ich schlafe schlecht, und alles fühlt sich schwer an."
+    },
+    {
+     "speaker": "A",
+     "text": "Det høres virkelig tungt ut. Vil du snakke om det?",
+     "translation": "Das klingt wirklich schwer. Möchtest du darüber reden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Kanskje en annen gang. Jeg vet ikke helt hvor jeg skal begynne.",
+     "translation": "Vielleicht ein anderes Mal. Ich weiß nicht so richtig, wo ich anfangen soll."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er helt greit. Jeg er her hvis du trenger det. Har du tenkt på å snakke med fastlegen?",
+     "translation": "Das ist völlig in Ordnung. Ich bin da, wenn du es brauchst. Hast du daran gedacht, mit deinem Hausarzt zu sprechen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, men kanskje jeg burde. Takk for at du spør.",
+     "translation": "Nein, aber vielleicht sollte ich das. Danke, dass du fragst."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M24-L02-E01",
+   "type": "choose_preposition",
+   "sentence": "Hun sliter ___ søvnen.",
+   "sentenceTranslation": "Sie hat Schlafprobleme.",
+   "options": [
+    "med",
+    "av",
+    "på"
+   ],
+   "answer": "med",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg går gjennom en tung ___.",
+   "sentenceTranslation": "Ich mache gerade eine schwere Zeit durch.",
+   "options": [
+    "periode",
+    "perioden",
+    "tid"
+   ],
+   "answer": "periode",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det er helt ___ at du føler det sånn.",
+   "sentenceTranslation": "Es ist völlig verständlich, dass du so fühlst.",
+   "options": [
+    "forståelig",
+    "forstått",
+    "forstående"
+   ],
+   "answer": "forståelig",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg har lagt ___ til at du er stille.",
+   "sentenceTranslation": "Mir ist aufgefallen, dass du still bist.",
+   "options": [
+    "merke",
+    "merket",
+    "merk"
+   ],
+   "answer": "merke",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er ingen skam å ___ hjelp.",
+   "sentenceTranslation": "Es ist keine Schande, Hilfe zu suchen.",
+   "options": [
+    "søke",
+    "søker",
+    "sjekke"
+   ],
+   "answer": "søke",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E06",
+   "type": "choose_word",
+   "sentence": "Etter tre år uten ferie var han ___.",
+   "sentenceTranslation": "Nach drei Jahren ohne Urlaub war er ausgebrannt.",
+   "options": [
+    "utbrent",
+    "utbrant",
+    "brent ut"
+   ],
+   "answer": "utbrent",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E07",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "Ein Freund erzählt, dass es ihm schlecht geht. Welche Reaktion ist am besten?",
+   "questionLang": "de",
+   "options": [
+    "Det høres virkelig tungt ut. Vil du snakke om det?",
+    "Bare tenk positivt!",
+    "Andre har det mye verre."
+   ],
+   "answer": "Det høres virkelig tungt ut. Vil du snakke om det?",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wer ist in Norwegen die erste Anlaufstelle bei psychischen Problemen?",
+   "questionLang": "de",
+   "options": [
+    "fastlegen",
+    "politiet",
+    "NAV"
+   ],
+   "answer": "fastlegen",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E09",
+   "type": "fix_error",
+   "question": "Han sliter av angst.",
+   "accepted": [
+    "Han sliter med angst."
+   ],
+   "errorKind": "preposition",
+   "explanation": "slite med.",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg har lagt merke at du er trist.",
+   "accepted": [
+    "Jeg har lagt merke til at du er trist."
+   ],
+   "errorKind": "missing",
+   "explanation": "legge merke til.",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E11",
+   "type": "fix_error",
+   "question": "Bare ta deg sammen, det går over.",
+   "accepted": [
+    "Det høres tungt ut. Er det noe jeg kan gjøre?"
+   ],
+   "errorKind": "style",
+   "explanation": "Nicht kleinreden, Unterstützung anbieten.",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E12",
+   "type": "translate_to_no",
+   "question": "Du bist nicht allein.",
+   "accepted": [
+    "Du er ikke alene."
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ist es etwas, was ich tun kann?",
+   "accepted": [
+    "Er det noe jeg kan gjøre?"
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E14",
+   "type": "translate_to_no",
+   "question": "Depression kann behandelt werden.",
+   "accepted": [
+    "Depresjon kan behandles.",
+    "Depresjon kan bli behandlet."
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E15",
+   "type": "translate_to_de",
+   "question": "Fastlegen kan henvise deg til en psykolog.",
+   "accepted": [
+    "Der Hausarzt kann dich an einen Psychologen überweisen.",
+    "Die Hausärztin kann dich an eine Psychologin überweisen."
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E16",
+   "type": "word_input",
+   "question": "ausgebrannt",
+   "accepted": [
+    "utbrent"
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E17",
+   "type": "word_input",
+   "question": "verständlich",
+   "accepted": [
+    "forståelig"
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E18",
+   "type": "word_input",
+   "question": "Phase, Zeitraum",
+   "accepted": [
+    "periode"
+   ],
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg orker ingenting for tiden.",
+     "translation": "Ich schaffe zurzeit gar nichts."
+    }
+   ],
+   "options": [
+    "Det høres tungt ut. Har du lyst til å fortelle mer?",
+    "Ta deg sammen!",
+    "Jeg orker heller ikke å høre på det."
+   ],
+   "answer": "Det høres tungt ut. Har du lyst til å fortelle mer?",
+   "rule": "B2-stotte"
+  },
+  {
+   "id": "B2-M24-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was sind Tors Probleme?",
+   "audio": "Jeg sover dårlig, og alt føles tungt.",
+   "options": [
+    "Er schläft schlecht, und alles fühlt sich schwer an.",
+    "Er hat zu viel Arbeit.",
+    "Er ist krank."
+   ],
+   "answer": "Er schläft schlecht, und alles fühlt sich schwer an."
+  },
+  {
+   "id": "B2-M24-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was schlägt Lene vor?",
+   "audio": "Har du tenkt på å snakke med fastlegen?",
+   "options": [
+    "Mit dem Hausarzt zu sprechen",
+    "Urlaub zu machen",
+    "Den Job zu kündigen"
+   ],
+   "answer": "Mit dem Hausarzt zu sprechen"
+  },
+  {
+   "id": "B2-M24-L02-E22",
+   "type": "dictation",
+   "audio": "Det er ingen skam å søke hjelp.",
+   "explanation": "Es ist keine Schande, Hilfe zu suchen."
+  },
+  {
+   "id": "B2-M24-L02-E23",
+   "type": "dictation",
+   "audio": "Du trenger ikke å fortelle noe før du er klar.",
+   "explanation": "Du musst nichts erzählen, bevor du bereit bist."
+  },
+  {
+   "id": "B2-M24-L02-E24",
+   "type": "write_message",
+   "task": "Eine Freundin schreibt dir: «Jeg orker ikke noe for tiden. Alt er bare tungt.» Antworte einfühlsam (50–70 Wörter).",
+   "useWords": [
+    "det høres tungt ut",
+    "jeg er her for deg",
+    "du er ikke alene",
+    "fastlegen",
+    "vil du"
+   ],
+   "sample": "Kjære Ida, takk for at du forteller meg dette. Det høres virkelig tungt ut, og det er helt forståelig at du er sliten. Du er ikke alene, og jeg er her for deg. Vil du at jeg kommer innom i kveld? Vi trenger ikke å snakke om noe hvis du ikke vil. Har du tenkt på å snakke med fastlegen din? Jeg kan gjerne bli med hvis du vil. Klem fra Marte",
+   "criteria": [
+    "Einfühlsam.",
+    "Kein Kleinreden.",
+    "Konkretes Angebot."
+   ],
+   "minWords": 45
+  },
+  {
+   "id": "B2-M24-L02-E25",
+   "type": "speak_record",
+   "text": "Det høres virkelig tungt ut. Jeg er her for deg.",
+   "translation": "Das klingt wirklich schwer. Ich bin für dich da."
+  }
+ ]
+}

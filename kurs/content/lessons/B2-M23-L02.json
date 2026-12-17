@@ -1,0 +1,571 @@
+{
+ "id": "B2-M23-L02",
+ "level": "B2",
+ "module": 23,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ibsen, Munch og Fosse: Kulturgeschichte",
+ "objectives": [
+  "Bedeutende norwegische Künstler und Werke kennen",
+  "Das Relativpronomen «hvis» (dessen/deren) verstehen und verwenden",
+  "Über Kunst und Literatur in gehobener Sprache sprechen"
+ ],
+ "prerequisites": [
+  "B2-M23-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-hvis-relativ",
+   "title": "Das Relativpronomen «hvis» (dessen, deren)",
+   "explanation": [
+    "«hvis» kann nicht nur «wenn» bedeuten, sondern auch das Relativpronomen «dessen / deren» sein – vor allem in Schriftsprache.",
+    "Form: Nomen + hvis + Nomen (ohne Artikel): Ibsen, hvis skuespill spilles over hele verden, ble født i Skien. (Ibsen, dessen Stücke …)",
+    "Das Nomen nach «hvis» steht in der unbestimmten Form: hvis bøker (nicht: hvis bøkene).",
+    "In gesprochener Sprache ersetzt man es oft: Ibsen, som skrev skuespill som spilles over hele verden, … – oder: … som har skrevet …",
+    "Unterscheide: Hvis du liker teater, må du se «Et dukkehjem». (wenn) ↔ Forfatteren, hvis roman vant prisen, … (dessen)."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch (schriftlich)",
+     "Norwegisch (mündlich)"
+    ],
+    "rows": [
+     [
+      "der Maler, dessen Bilder …",
+      "maleren, hvis bilder …",
+      "maleren som har malt bilder som …"
+     ],
+     [
+      "die Autorin, deren Buch …",
+      "forfatteren, hvis bok …",
+      "forfatteren som skrev boka som …"
+     ],
+     [
+      "das Land, dessen Hauptstadt …",
+      "landet, hvis hovedstad …",
+      "landet som har … som hovedstad"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Edvard Munch, hvis maleri «Skrik» er verdenskjent, døde i 1944.",
+     "de": "Edvard Munch, dessen Gemälde «Der Schrei» weltberühmt ist, starb 1944."
+    },
+    {
+     "no": "Jon Fosse, hvis bøker er oversatt til over 50 språk, fikk Nobelprisen i 2023.",
+     "de": "Jon Fosse, dessen Bücher in über 50 Sprachen übersetzt sind, bekam 2023 den Nobelpreis."
+    },
+    {
+     "no": "Sigrid Undset, hvis romaner handler om middelalderen, fikk også Nobelprisen.",
+     "de": "Sigrid Undset, deren Romane vom Mittelalter handeln, bekam auch den Nobelpreis."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Munch, hvis maleriet er kjent, …",
+     "right": "Munch, hvis maleri er kjent, …",
+     "why": "Nach hvis: unbestimmte Form."
+    },
+    {
+     "wrong": "Ibsen, hans skuespill er kjente, …",
+     "right": "Ibsen, hvis skuespill er kjente, …",
+     "why": "Relativ: hvis."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "maleri",
+   "gender": "n",
+   "translation": "Gemälde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "maleriet",
+    "indefPl": "malerier",
+    "defPl": "maleriene"
+   },
+   "example": "Maleriet henger i Nasjonalmuseet.",
+   "exampleTranslation": "Das Gemälde hängt im Nationalmuseum."
+  },
+  {
+   "word": "kunstner",
+   "gender": "m",
+   "translation": "Künstler(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kunstneren",
+    "indefPl": "kunstnere",
+    "defPl": "kunstnerne"
+   },
+   "example": "Munch er Norges mest kjente kunstner.",
+   "exampleTranslation": "Munch ist Norwegens bekanntester Künstler."
+  },
+  {
+   "word": "skuespill",
+   "gender": "n",
+   "translation": "Theaterstück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skuespillet",
+    "indefPl": "skuespill",
+    "defPl": "skuespillene"
+   },
+   "example": "Ibsen skrev 26 skuespill.",
+   "exampleTranslation": "Ibsen schrieb 26 Theaterstücke."
+  },
+  {
+   "word": "dramatiker",
+   "gender": "m",
+   "translation": "Dramatiker(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dramatikeren",
+    "indefPl": "dramatikere",
+    "defPl": "dramatikerne"
+   },
+   "example": "Ibsen regnes som en av verdens største dramatikere.",
+   "exampleTranslation": "Ibsen gilt als einer der größten Dramatiker der Welt."
+  },
+  {
+   "word": "verk",
+   "gender": "n",
+   "translation": "Werk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "verket",
+    "indefPl": "verk",
+    "defPl": "verkene"
+   },
+   "example": "Hennes samlede verk er på tolv bind.",
+   "exampleTranslation": "Ihr Gesamtwerk umfasst zwölf Bände."
+  },
+  {
+   "word": "utstilling",
+   "gender": "m",
+   "translation": "Ausstellung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utstillingen",
+    "indefPl": "utstillinger",
+    "defPl": "utstillingene",
+    "defSgAlt": "utstillinga"
+   },
+   "example": "Utstillingen åpner i mars.",
+   "exampleTranslation": "Die Ausstellung eröffnet im März."
+  },
+  {
+   "word": "hvis",
+   "translation": "dessen, deren (relativ)",
+   "partOfSpeech": "pron",
+   "example": "Forfatteren, hvis bok vant prisen, var til stede.",
+   "exampleTranslation": "Die Autorin, deren Buch den Preis gewann, war anwesend."
+  },
+  {
+   "word": "oversette",
+   "translation": "übersetzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oversetter",
+    "preteritum": "oversatte",
+    "perfektum": "har oversatt"
+   },
+   "example": "Boka er oversatt til tysk.",
+   "exampleTranslation": "Das Buch ist ins Deutsche übersetzt."
+  },
+  {
+   "word": "regnes som",
+   "translation": "gelten als",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "regnes som",
+    "preteritum": "ble regnet som",
+    "perfektum": "har blitt regnet som"
+   },
+   "example": "Hun regnes som en pioner.",
+   "exampleTranslation": "Sie gilt als Pionierin."
+  },
+  {
+   "word": "skildre",
+   "translation": "schildern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skildrer",
+    "preteritum": "skildret",
+    "perfektum": "har skildret"
+   },
+   "example": "Hamsun skildrer sult og ensomhet.",
+   "exampleTranslation": "Hamsun schildert Hunger und Einsamkeit."
+  },
+  {
+   "word": "verdenskjent",
+   "translation": "weltberühmt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "verdenskjent",
+    "plural": "verdenskjente"
+   },
+   "example": "Skrik er et verdenskjent maleri.",
+   "exampleTranslation": "Der Schrei ist ein weltberühmtes Gemälde."
+  }
+ ],
+ "examples": [
+  {
+   "no": "«Et dukkehjem» skapte skandale da det ble satt opp i 1879.",
+   "de": "«Ein Puppenheim» löste einen Skandal aus, als es 1879 aufgeführt wurde."
+  },
+  {
+   "no": "Knut Hamsun, hvis politiske syn er omstridt, fikk Nobelprisen i 1920.",
+   "de": "Knut Hamsun, dessen politische Ansichten umstritten sind, bekam 1920 den Nobelpreis."
+  },
+  {
+   "no": "Det nye Munchmuseet ligger i Bjørvika i Oslo.",
+   "de": "Das neue Munch-Museum liegt in Bjørvika in Oslo."
+  },
+  {
+   "no": "Fosse skriver på nynorsk, og stilen hans er svært rytmisk.",
+   "de": "Fosse schreibt auf Nynorsk, und sein Stil ist sehr rhythmisch."
+  },
+  {
+   "no": "Hvis du er i Oslo, bør du besøke Nasjonalmuseet.",
+   "de": "Wenn du in Oslo bist, solltest du das Nationalmuseum besuchen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M23-L02-E01",
+   "type": "reading",
+   "title": "Tre nobelprisvinnere",
+   "text": [
+    {
+     "no": "Norge har hatt fire nobelprisvinnere i litteratur: Bjørnstjerne Bjørnson, Knut Hamsun, Sigrid Undset og Jon Fosse.",
+     "de": "Norwegen hatte vier Literaturnobelpreisträger: Bjørnstjerne Bjørnson, Knut Hamsun, Sigrid Undset und Jon Fosse."
+    },
+    {
+     "no": "Hamsun, hvis roman «Sult» regnes som en av de første moderne romanene, ble senere omstridt fordi han støttet nazistene.",
+     "de": "Hamsun, dessen Roman «Hunger» als einer der ersten modernen Romane gilt, wurde später umstritten, weil er die Nazis unterstützte."
+    },
+    {
+     "no": "Undset, hvis trilogi «Kristin Lavransdatter» foregår i middelalderen, flyktet fra Norge under krigen.",
+     "de": "Undset, deren Trilogie «Kristin Lavransdatter» im Mittelalter spielt, floh während des Krieges aus Norwegen."
+    },
+    {
+     "no": "Jon Fosse fikk prisen i 2023 for sine skuespill og sin prosa, som ifølge Nobelkomiteen «gir stemme til det usigelige».",
+     "de": "Jon Fosse bekam den Preis 2023 für seine Theaterstücke und seine Prosa, die laut Nobelkomitee «dem Unsagbaren eine Stimme gibt»."
+    },
+    {
+     "no": "Fosse er også den mest spilte levende dramatikeren i Europa.",
+     "de": "Fosse ist auch der meistgespielte lebende Dramatiker Europas."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum ist Hamsun umstritten?",
+     "options": [
+      "Er unterstützte die Nazis.",
+      "Er schrieb auf Nynorsk.",
+      "Er lebte im Ausland."
+     ],
+     "answer": "Er unterstützte die Nazis."
+    },
+    {
+     "q": "Wann spielt «Kristin Lavransdatter»?",
+     "options": [
+      "Im Mittelalter",
+      "Im Zweiten Weltkrieg",
+      "Heute"
+     ],
+     "answer": "Im Mittelalter"
+    },
+    {
+     "q": "Was bedeutet «hvis» im Satz über Undset?",
+     "options": [
+      "deren",
+      "wenn",
+      "ob"
+     ],
+     "answer": "deren"
+    }
+   ]
+  },
+  {
+   "id": "B2-M23-L02-E02",
+   "type": "choose_word",
+   "sentence": "Munch, ___ maleri «Skrik» er verdenskjent, døde i 1944.",
+   "sentenceTranslation": "Munch, dessen Gemälde «Der Schrei» weltberühmt ist, starb 1944.",
+   "options": [
+    "hvis",
+    "hans",
+    "som"
+   ],
+   "answer": "hvis",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E03",
+   "type": "choose_word",
+   "sentence": "Fosse, hvis ___ er oversatt til 50 språk, fikk Nobelprisen.",
+   "sentenceTranslation": "Fosse, dessen Bücher in 50 Sprachen übersetzt sind, bekam den Nobelpreis.",
+   "options": [
+    "bøker",
+    "bøkene",
+    "bøkenes"
+   ],
+   "answer": "bøker",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E04",
+   "type": "choose_word",
+   "sentence": "Ibsen ___ som en av verdens største dramatikere.",
+   "sentenceTranslation": "Ibsen gilt als einer der größten Dramatiker der Welt.",
+   "options": [
+    "regnes",
+    "regner",
+    "regnet"
+   ],
+   "answer": "regnes",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E05",
+   "type": "choose_word",
+   "sentence": "Boka er ___ til tysk.",
+   "sentenceTranslation": "Das Buch ist ins Deutsche übersetzt.",
+   "options": [
+    "oversatt",
+    "oversett",
+    "oversette"
+   ],
+   "answer": "oversatt",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hamsun ___ sult og ensomhet.",
+   "sentenceTranslation": "Hamsun schildert Hunger und Einsamkeit.",
+   "options": [
+    "skildrer",
+    "skilter",
+    "skildring"
+   ],
+   "answer": "skildrer",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E07",
+   "type": "choose_word",
+   "sentence": "___ åpner i mars.",
+   "sentenceTranslation": "Die Ausstellung eröffnet im März.",
+   "options": [
+    "Utstillingen",
+    "Utstilleren",
+    "Utstille"
+   ],
+   "answer": "Utstillingen",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "In welchem Satz bedeutet «hvis» «dessen/deren»?",
+   "questionLang": "de",
+   "options": [
+    "Kunstneren, hvis verk henger her, er død.",
+    "Hvis du har tid, kom på utstillingen.",
+    "Hvis det regner, blir vi hjemme."
+   ],
+   "answer": "Kunstneren, hvis verk henger her, er død.",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E09",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wer bekam 2023 den Literaturnobelpreis?",
+   "questionLang": "de",
+   "options": [
+    "Jon Fosse",
+    "Henrik Ibsen",
+    "Edvard Munch"
+   ],
+   "answer": "Jon Fosse",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E10",
+   "type": "fix_error",
+   "question": "Munch, hvis maleriet er kjent, bodde i Oslo.",
+   "accepted": [
+    "Munch, hvis maleri er kjent, bodde i Oslo."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach hvis: unbestimmte Form.",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E11",
+   "type": "fix_error",
+   "question": "Ibsen, hans skuespill er kjente, ble født i Skien.",
+   "accepted": [
+    "Ibsen, hvis skuespill er kjente, ble født i Skien."
+   ],
+   "errorKind": "word",
+   "explanation": "Relativpronomen: hvis.",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E12",
+   "type": "fix_error",
+   "question": "Forfatteren, hvis bok som vant, var der.",
+   "accepted": [
+    "Forfatteren, hvis bok vant, var der."
+   ],
+   "errorKind": "extra",
+   "explanation": "Kein «som» nach hvis + Nomen.",
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E13",
+   "type": "translate_to_no",
+   "question": "Das Gemälde hängt im Nationalmuseum.",
+   "accepted": [
+    "Maleriet henger i Nasjonalmuseet.",
+    "Maleriet henger på Nasjonalmuseet."
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ibsen schrieb 26 Theaterstücke.",
+   "accepted": [
+    "Ibsen skrev 26 skuespill.",
+    "Ibsen skrev tjueseks skuespill."
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E15",
+   "type": "translate_to_no",
+   "question": "Sie gilt als Pionierin.",
+   "accepted": [
+    "Hun regnes som en pioner.",
+    "Hun blir regnet som en pioner."
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E16",
+   "type": "translate_to_de",
+   "question": "Knut Hamsun, hvis politiske syn er omstridt, fikk Nobelprisen i 1920.",
+   "accepted": [
+    "Knut Hamsun, dessen politische Ansichten umstritten sind, bekam 1920 den Nobelpreis."
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E17",
+   "type": "word_input",
+   "question": "Gemälde",
+   "accepted": [
+    "maleri"
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E18",
+   "type": "word_input",
+   "question": "Theaterstück",
+   "accepted": [
+    "skuespill"
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E19",
+   "type": "word_input",
+   "question": "weltberühmt",
+   "accepted": [
+    "verdenskjent"
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E20",
+   "type": "make_question",
+   "prompt": "Verbinde die Sätze",
+   "question": "Ibsen skrev «Peer Gynt». Ibsens skuespill spilles over hele verden. (Verbinde mit «hvis».)",
+   "questionNote": "Ibsen, hvis skuespill … – unbestimmte Form nach hvis.",
+   "accepted": [
+    "Ibsen, hvis skuespill spilles over hele verden, skrev «Peer Gynt»."
+   ],
+   "rule": "B2-hvis-relativ"
+  },
+  {
+   "id": "B2-M23-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wofür bekam Fosse den Preis?",
+   "audio": "Jon Fosse fikk prisen for sine skuespill og sin prosa.",
+   "options": [
+    "Für Theaterstücke und Prosa",
+    "Für Gemälde",
+    "Für Musik"
+   ],
+   "answer": "Für Theaterstücke und Prosa"
+  },
+  {
+   "id": "B2-M23-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wo liegt das neue Munch-Museum?",
+   "audio": "Det nye Munchmuseet ligger i Bjørvika i Oslo.",
+   "options": [
+    "In Bjørvika in Oslo",
+    "In Bergen",
+    "In Skien"
+   ],
+   "answer": "In Bjørvika in Oslo"
+  },
+  {
+   "id": "B2-M23-L02-E23",
+   "type": "dictation",
+   "audio": "Edvard Munch, hvis maleri «Skrik» er verdenskjent, døde i 1944.",
+   "explanation": "Edvard Munch, dessen Gemälde «Der Schrei» weltberühmt ist, starb 1944."
+  },
+  {
+   "id": "B2-M23-L02-E24",
+   "type": "dictation",
+   "audio": "Fosse skriver på nynorsk, og stilen hans er svært rytmisk.",
+   "explanation": "Fosse schreibt auf Nynorsk, und sein Stil ist sehr rhythmisch."
+  },
+  {
+   "id": "B2-M23-L02-E25",
+   "type": "open_question",
+   "task": "Stelle in 80–100 Wörtern einen Künstler, eine Autorin oder einen Musiker vor, die/den du bewunderst. Verwende mindestens zweimal «hvis» als Relativpronomen.",
+   "useWords": [
+    "hvis",
+    "regnes som",
+    "verk",
+    "skildre",
+    "verdenskjent"
+   ],
+   "sample": "Sigrid Undset, hvis romaner jeg leste som student, er en av mine favoritter. Hun regnes som en av Norges viktigste forfattere og fikk Nobelprisen i 1928. I trilogien «Kristin Lavransdatter» skildrer hun livet til en kvinne i middelalderen, hvis valg får store konsekvenser for hele familien. Det som fascinerer meg, er hvor moderne personene virker, selv om handlingen foregår for 700 år siden. Undset var også en modig kvinne, hvis kritikk av nazismen tvang henne til å flykte fra Norge.",
+   "criteria": [
+    "«hvis» zweimal korrekt.",
+    "Kulturwortschatz."
+   ]
+  },
+  {
+   "id": "B2-M23-L02-E26",
+   "type": "speak_record",
+   "text": "Ibsen, hvis skuespill spilles over hele verden, ble født i Skien.",
+   "translation": "Ibsen, dessen Stücke auf der ganzen Welt gespielt werden, wurde in Skien geboren."
+  }
+ ]
+}

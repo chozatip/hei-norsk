@@ -1,0 +1,581 @@
+{
+ "id": "B2-M21-L03",
+ "level": "B2",
+ "module": 21,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Slik fungerer det: Prozesse beschreiben",
+ "objectives": [
+  "Technische und natürliche Prozesse Schritt für Schritt beschreiben",
+  "Mittel und Zweck ausdrücken (ved å, slik at, for å)",
+  "Das s-Passiv in Prozessbeschreibungen verwenden"
+ ],
+ "prerequisites": [
+  "B2-M21-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-prosess",
+   "title": "Prozesse beschreiben: Mittel, Zweck, Reihenfolge",
+   "explanation": [
+    "Mittel (wie?): ved å + Infinitiv = indem / dadurch, dass. Strøm produseres ved å utnytte vannkraft.",
+    "Zweck (wozu?): for å + Infinitiv (um zu) – slik at / så (at) + Satz (sodass, damit). Vannet ledes gjennom rør slik at turbinene begynner å gå.",
+    "Reihenfolge: Først … – Deretter / Så … – Når … er …, … – Etter at … har …, … – Til slutt …",
+    "In Prozessbeschreibungen steht oft das s-Passiv im Präsens: Vannet samles i en demning. Melken varmes opp. Plasten sorteres.",
+    "Bei «når» und «etter at» steht oft Perfekt im Nebensatz: Når vannet har passert turbinen, renner det ut i elva."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Mittel",
+      "ved å",
+      "ved å brenne gass"
+     ],
+     [
+      "Zweck",
+      "for å",
+      "for å spare energi"
+     ],
+     [
+      "Folge",
+      "slik at",
+      "slik at det blir varmt"
+     ],
+     [
+      "Reihenfolge",
+      "deretter",
+      "Deretter tørkes det."
+     ],
+     [
+      "Abschluss",
+      "til slutt",
+      "Til slutt pakkes det."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Norge produserer nesten all strøm ved å utnytte vannkraft.",
+     "de": "Norwegen produziert fast den gesamten Strom, indem es Wasserkraft nutzt."
+    },
+    {
+     "no": "Vannet samles i en demning høyt oppe i fjellet.",
+     "de": "Das Wasser wird in einem Stausee hoch oben in den Bergen gesammelt."
+    },
+    {
+     "no": "Det ledes ned gjennom rør, slik at det får stor fart.",
+     "de": "Es wird durch Rohre hinuntergeleitet, sodass es große Geschwindigkeit bekommt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Man sparer energi med å slå av lyset.",
+     "right": "Man sparer energi ved å slå av lyset.",
+     "why": "Mittel: ved å."
+    },
+    {
+     "wrong": "Vi isolerer huset for at spare energi.",
+     "right": "Vi isolerer huset for å spare energi.",
+     "why": "for å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prosess",
+   "gender": "m",
+   "translation": "Prozess, Vorgang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "prosessen",
+    "indefPl": "prosesser",
+    "defPl": "prosessene"
+   },
+   "example": "Prosessen tar flere uker.",
+   "exampleTranslation": "Der Vorgang dauert mehrere Wochen."
+  },
+  {
+   "word": "vannkraft",
+   "gender": "m",
+   "translation": "Wasserkraft",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Norge er rik på vannkraft.",
+   "exampleTranslation": "Norwegen ist reich an Wasserkraft."
+  },
+  {
+   "word": "demning",
+   "gender": "m",
+   "translation": "Staudamm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "demningen",
+    "indefPl": "demninger",
+    "defPl": "demningene"
+   },
+   "example": "Demningen er 100 meter høy.",
+   "exampleTranslation": "Der Staudamm ist 100 Meter hoch."
+  },
+  {
+   "word": "rør",
+   "gender": "n",
+   "translation": "Rohr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "røret",
+    "indefPl": "rør",
+    "defPl": "rørene"
+   },
+   "example": "Vannet går gjennom et rør.",
+   "exampleTranslation": "Das Wasser fließt durch ein Rohr."
+  },
+  {
+   "word": "turbin",
+   "gender": "m",
+   "translation": "Turbine",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "turbinen",
+    "indefPl": "turbiner",
+    "defPl": "turbinene"
+   },
+   "example": "Turbinen driver en generator.",
+   "exampleTranslation": "Die Turbine treibt einen Generator an."
+  },
+  {
+   "word": "råstoff",
+   "gender": "n",
+   "translation": "Rohstoff",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Treet er et viktig råstoff.",
+   "exampleTranslation": "Holz ist ein wichtiger Rohstoff."
+  },
+  {
+   "word": "utnytte",
+   "translation": "nutzen, ausnutzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utnytter",
+    "preteritum": "utnyttet",
+    "perfektum": "har utnyttet"
+   },
+   "example": "Vi må utnytte ressursene bedre.",
+   "exampleTranslation": "Wir müssen die Ressourcen besser nutzen."
+  },
+  {
+   "word": "lede",
+   "translation": "leiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leder",
+    "preteritum": "ledet",
+    "perfektum": "har ledet"
+   },
+   "example": "Vannet ledes ned i dalen.",
+   "exampleTranslation": "Das Wasser wird ins Tal geleitet."
+  },
+  {
+   "word": "omdanne",
+   "translation": "umwandeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "omdanner",
+    "preteritum": "omdannet",
+    "perfektum": "har omdannet"
+   },
+   "example": "Generatoren omdanner bevegelse til strøm.",
+   "exampleTranslation": "Der Generator wandelt Bewegung in Strom um."
+  },
+  {
+   "word": "sortere",
+   "translation": "sortieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sorterer",
+    "preteritum": "sorterte",
+    "perfektum": "har sortert"
+   },
+   "example": "Plasten sorteres maskinelt.",
+   "exampleTranslation": "Das Plastik wird maschinell sortiert."
+  },
+  {
+   "word": "smelte",
+   "translation": "schmelzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smelter",
+    "preteritum": "smeltet",
+    "perfektum": "har smeltet"
+   },
+   "example": "Plasten smeltes og formes på nytt.",
+   "exampleTranslation": "Das Plastik wird geschmolzen und neu geformt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Først samles avfallet inn fra husholdningene.",
+   "de": "Zuerst wird der Abfall aus den Haushalten eingesammelt."
+  },
+  {
+   "no": "Deretter sorteres plasten etter type.",
+   "de": "Danach wird das Plastik nach Sorte sortiert."
+  },
+  {
+   "no": "Når plasten er vasket, smeltes den til små korn.",
+   "de": "Wenn das Plastik gewaschen ist, wird es zu kleinen Körnern geschmolzen."
+  },
+  {
+   "no": "Til slutt brukes kornene til å lage nye produkter.",
+   "de": "Schließlich werden die Körner verwendet, um neue Produkte herzustellen."
+  },
+  {
+   "no": "Vi kan redusere avfall ved å kjøpe mindre.",
+   "de": "Wir können Abfall reduzieren, indem wir weniger kaufen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M21-L03-E01",
+   "type": "reading",
+   "title": "Fra fjell til stikkontakt",
+   "text": [
+    {
+     "no": "Nesten 90 prosent av strømmen i Norge kommer fra vannkraft.",
+     "de": "Fast 90 Prozent des Stroms in Norwegen kommen aus Wasserkraft."
+    },
+    {
+     "no": "Først samles regn- og smeltevann i store magasiner bak en demning i fjellet.",
+     "de": "Zuerst wird Regen- und Schmelzwasser in großen Speichern hinter einem Staudamm im Gebirge gesammelt."
+    },
+    {
+     "no": "Deretter ledes vannet ned gjennom tunneler og rør, slik at det får høy fart og stort trykk.",
+     "de": "Danach wird das Wasser durch Tunnel und Rohre hinuntergeleitet, sodass es hohe Geschwindigkeit und großen Druck bekommt."
+    },
+    {
+     "no": "Vannet driver en turbin, og en generator omdanner bevegelsen til elektrisk strøm.",
+     "de": "Das Wasser treibt eine Turbine an, und ein Generator wandelt die Bewegung in elektrischen Strom um."
+    },
+    {
+     "no": "Når vannet har passert turbinen, renner det ut i elva igjen, og strømmen sendes ut i nettet.",
+     "de": "Wenn das Wasser die Turbine passiert hat, fließt es wieder in den Fluss, und der Strom wird ins Netz geschickt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viel Strom in Norwegen kommt aus Wasserkraft?",
+     "options": [
+      "Fast 90 Prozent",
+      "Etwa 50 Prozent",
+      "10 Prozent"
+     ],
+     "answer": "Fast 90 Prozent"
+    },
+    {
+     "q": "Warum wird das Wasser durch Rohre geleitet?",
+     "options": [
+      "Damit es Geschwindigkeit und Druck bekommt",
+      "Damit es sauber wird",
+      "Damit es warm wird"
+     ],
+     "answer": "Damit es Geschwindigkeit und Druck bekommt"
+    },
+    {
+     "q": "Was macht der Generator?",
+     "options": [
+      "Er wandelt Bewegung in Strom um.",
+      "Er sammelt Wasser.",
+      "Er reinigt das Wasser."
+     ],
+     "answer": "Er wandelt Bewegung in Strom um."
+    }
+   ]
+  },
+  {
+   "id": "B2-M21-L03-E02",
+   "type": "choose_word",
+   "sentence": "Strøm produseres ___ å utnytte vannkraft.",
+   "sentenceTranslation": "Strom wird erzeugt, indem man Wasserkraft nutzt.",
+   "options": [
+    "ved",
+    "med",
+    "for"
+   ],
+   "answer": "ved",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E03",
+   "type": "choose_word",
+   "sentence": "Vi isolerer huset ___ å spare energi.",
+   "sentenceTranslation": "Wir dämmen das Haus, um Energie zu sparen.",
+   "options": [
+    "for",
+    "ved",
+    "til"
+   ],
+   "answer": "for",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vannet ledes gjennom rør, ___ at det får høy fart.",
+   "sentenceTranslation": "Das Wasser wird durch Rohre geleitet, sodass es hohe Geschwindigkeit bekommt.",
+   "options": [
+    "slik",
+    "sånne",
+    "som"
+   ],
+   "answer": "slik",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E05",
+   "type": "choose_word",
+   "sentence": "Plasten ___ maskinelt.",
+   "sentenceTranslation": "Das Plastik wird maschinell sortiert.",
+   "options": [
+    "sorteres",
+    "sorterer",
+    "sortert"
+   ],
+   "answer": "sorteres",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E06",
+   "type": "choose_word",
+   "sentence": "Generatoren ___ bevegelse til strøm.",
+   "sentenceTranslation": "Der Generator wandelt Bewegung in Strom um.",
+   "options": [
+    "omdanner",
+    "omdannes",
+    "omdanne"
+   ],
+   "answer": "omdanner",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E07",
+   "type": "choose_word",
+   "sentence": "Når vannet ___ passert turbinen, renner det ut i elva.",
+   "sentenceTranslation": "Wenn das Wasser die Turbine passiert hat, fließt es in den Fluss.",
+   "options": [
+    "har",
+    "er",
+    "blir"
+   ],
+   "answer": "har",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E08",
+   "type": "build_sentence",
+   "question": "Zuerst wird der Abfall eingesammelt.",
+   "tokens": [
+    "Først",
+    "samles",
+    "avfallet",
+    "inn",
+    "."
+   ],
+   "distractors": [
+    "blir",
+    "samler"
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E09",
+   "type": "build_sentence",
+   "question": "Wir sparen Energie, indem wir das Licht ausschalten.",
+   "tokens": [
+    "Vi",
+    "sparer",
+    "energi",
+    "ved",
+    "å",
+    "slå",
+    "av",
+    "lyset",
+    "."
+   ],
+   "distractors": [
+    "med",
+    "for"
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E10",
+   "type": "fix_error",
+   "question": "Man sparer penger med å lage mat selv.",
+   "accepted": [
+    "Man sparer penger ved å lage mat selv."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Mittel: ved å.",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E11",
+   "type": "fix_error",
+   "question": "Vi sorterer avfallet for at gjenvinne det.",
+   "accepted": [
+    "Vi sorterer avfallet for å gjenvinne det."
+   ],
+   "errorKind": "word",
+   "explanation": "for å + Infinitiv.",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E12",
+   "type": "fix_error",
+   "question": "Deretter plasten smeltes.",
+   "accepted": [
+    "Deretter smeltes plasten."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Verb an zweiter Stelle.",
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E13",
+   "type": "translate_to_no",
+   "question": "Norwegen ist reich an Wasserkraft.",
+   "accepted": [
+    "Norge er rik på vannkraft."
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E14",
+   "type": "translate_to_no",
+   "question": "Danach wird das Plastik sortiert.",
+   "accepted": [
+    "Deretter sorteres plasten.",
+    "Så sorteres plasten.",
+    "Deretter blir plasten sortert."
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wir können Abfall reduzieren, indem wir weniger kaufen.",
+   "accepted": [
+    "Vi kan redusere avfall ved å kjøpe mindre.",
+    "Vi kan redusere avfallet ved å kjøpe mindre."
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E16",
+   "type": "translate_to_de",
+   "question": "Når plasten er vasket, smeltes den til små korn.",
+   "accepted": [
+    "Wenn das Plastik gewaschen ist, wird es zu kleinen Körnern geschmolzen."
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E17",
+   "type": "word_input",
+   "question": "Staudamm",
+   "accepted": [
+    "demning"
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E18",
+   "type": "word_input",
+   "question": "umwandeln",
+   "accepted": [
+    "omdanne"
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E19",
+   "type": "word_input",
+   "question": "Rohstoff",
+   "accepted": [
+    "råstoff"
+   ],
+   "rule": "B2-prosess"
+  },
+  {
+   "id": "B2-M21-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wo wird das Wasser gesammelt?",
+   "audio": "Først samles regn- og smeltevann i store magasiner bak en demning i fjellet.",
+   "options": [
+    "Hinter einem Staudamm in den Bergen",
+    "Im Meer",
+    "In einem Tank im Haus"
+   ],
+   "answer": "Hinter einem Staudamm in den Bergen"
+  },
+  {
+   "id": "B2-M21-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was passiert zuletzt mit dem Plastik?",
+   "audio": "Til slutt brukes kornene til å lage nye produkter.",
+   "options": [
+    "Neue Produkte werden hergestellt.",
+    "Es wird verbrannt.",
+    "Es wird ins Meer geworfen."
+   ],
+   "answer": "Neue Produkte werden hergestellt."
+  },
+  {
+   "id": "B2-M21-L03-E22",
+   "type": "dictation",
+   "audio": "Norge produserer nesten all strøm ved å utnytte vannkraft.",
+   "explanation": "Norwegen produziert fast den gesamten Strom, indem es Wasserkraft nutzt."
+  },
+  {
+   "id": "B2-M21-L03-E23",
+   "type": "dictation",
+   "audio": "Deretter ledes vannet ned gjennom rør.",
+   "explanation": "Danach wird das Wasser durch Rohre hinuntergeleitet."
+  },
+  {
+   "id": "B2-M21-L03-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe einen Prozess, den du gut kennst (z. B. wie Brot gebacken, Kaffee hergestellt oder Papier recycelt wird), in 80–100 Wörtern. Verwende s-Passiv und Reihenfolgewörter.",
+   "useWords": [
+    "først",
+    "deretter",
+    "når … har",
+    "ved å",
+    "slik at",
+    "til slutt"
+   ],
+   "sample": "Papir gjenvinnes i flere trinn. Først samles papiret inn fra husholdninger og bedrifter. Deretter fraktes det til en fabrikk, der det sorteres etter kvalitet. Så blandes papiret med vann, slik at fibrene løses opp og det blir en grøt. Blekket fjernes ved å blåse luft gjennom blandingen. Når massen har blitt renset, presses den ut i tynne lag og tørkes. Til slutt rulles det nye papiret opp og sendes til kunder. Slik kan papirfibrene brukes opptil sju ganger.",
+   "criteria": [
+    "Logische Reihenfolge.",
+    "s-Passiv.",
+    "Mittel und Zweck korrekt."
+   ]
+  },
+  {
+   "id": "B2-M21-L03-E25",
+   "type": "speak_record",
+   "text": "Først samles vannet i en demning, deretter ledes det ned gjennom rør.",
+   "translation": "Zuerst wird das Wasser in einem Staudamm gesammelt, dann wird es durch Rohre hinuntergeleitet."
+  }
+ ]
+}

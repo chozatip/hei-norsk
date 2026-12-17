@@ -1,0 +1,586 @@
+{
+ "id": "B2-M21-L01",
+ "level": "B2",
+ "module": 21,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Ny studie viser …: Forschung verstehen",
+ "objectives": [
+  "Berichte über Studien und Forschung verstehen",
+  "Den Ablauf einer Untersuchung beschreiben",
+  "Ergebnisse mit den passenden Verben wiedergeben (påvise, bekrefte, avkrefte)"
+ ],
+ "prerequisites": [
+  "B2-M20-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-forskning",
+   "title": "Forschung beschreiben",
+   "explanation": [
+    "Ablauf: Forskerne stilte en hypotese (Hypothese) → gjennomførte en undersøkelse / et eksperiment → samlet inn data → analyserte resultatene → publiserte studien i et tidsskrift.",
+    "Ergebnisverben: påvise (nachweisen), bekrefte (bestätigen), avkrefte (widerlegen), indikere / tyde på (hindeuten auf), finne støtte for (Belege finden für), ikke finne noen sammenheng.",
+    "Studientypen: spørreundersøkelse (Umfrage), eksperiment, langtidsstudie (Langzeitstudie), metastudie, kontrollgruppe (Kontrollgruppe), utvalg (Stichprobe).",
+    "Qualität beurteilen: Utvalget var lite / stort / representativt. – Studien er fagfellevurdert (peer-reviewed). – Resultatene er (ikke) signifikante. – Studien er finansiert av …",
+    "Typischer Nachrichtenanfang: Ny studie viser at … – Ifølge en fersk undersøkelse fra … – Forskere ved Universitetet i Bergen har funnet ut at …"
+   ],
+   "table": {
+    "head": [
+     "Verb",
+     "Deutsch",
+     "Sicherheit"
+    ],
+    "rows": [
+     [
+      "påvise",
+      "nachweisen",
+      "hoch"
+     ],
+     [
+      "bekrefte",
+      "bestätigen",
+      "hoch"
+     ],
+     [
+      "avkrefte",
+      "widerlegen",
+      "hoch"
+     ],
+     [
+      "tyde på",
+      "hindeuten auf",
+      "mittel"
+     ],
+     [
+      "indikere",
+      "andeuten",
+      "mittel"
+     ],
+     [
+      "antyde",
+      "vermuten lassen",
+      "niedrig"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Studien bekrefter hypotesen.",
+     "de": "Die Studie bestätigt die Hypothese."
+    },
+    {
+     "no": "Forskerne fant ingen sammenheng mellom mobilbruk og kreft.",
+     "de": "Die Forscher fanden keinen Zusammenhang zwischen Handynutzung und Krebs."
+    },
+    {
+     "no": "Utvalget var for lite til å trekke sikre konklusjoner.",
+     "de": "Die Stichprobe war zu klein, um sichere Schlüsse zu ziehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Studien avkreftet at kaffe er sunt (= bestätigt).",
+     "right": "Studien bekreftet at kaffe er sunt.",
+     "why": "avkrefte = widerlegen."
+    },
+    {
+     "wrong": "De gjorde en undersøkning.",
+     "right": "De gjennomførte en undersøkelse.",
+     "why": "undersøkelse; gjennomføre."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "studie",
+   "gender": "m",
+   "translation": "Studie",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "studien",
+    "indefPl": "studier",
+    "defPl": "studiene"
+   },
+   "example": "Studien ble publisert i går.",
+   "exampleTranslation": "Die Studie wurde gestern veröffentlicht."
+  },
+  {
+   "word": "undersøkelse",
+   "gender": "m",
+   "translation": "Untersuchung, Umfrage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "undersøkelsen",
+    "indefPl": "undersøkelser",
+    "defPl": "undersøkelsene"
+   },
+   "example": "Undersøkelsen omfattet 2000 personer.",
+   "exampleTranslation": "Die Untersuchung umfasste 2000 Personen."
+  },
+  {
+   "word": "hypotese",
+   "gender": "m",
+   "translation": "Hypothese",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hypotesen",
+    "indefPl": "hypoteser",
+    "defPl": "hypotesene"
+   },
+   "example": "Hypotesen ble bekreftet.",
+   "exampleTranslation": "Die Hypothese wurde bestätigt."
+  },
+  {
+   "word": "forsker",
+   "gender": "m",
+   "translation": "Forscher(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forskeren",
+    "indefPl": "forskere",
+    "defPl": "forskerne"
+   },
+   "example": "Forskerne er overrasket.",
+   "exampleTranslation": "Die Forscher sind überrascht."
+  },
+  {
+   "word": "utvalg",
+   "gender": "n",
+   "translation": "Stichprobe; Auswahl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utvalget",
+    "indefPl": "utvalg",
+    "defPl": "utvalgene"
+   },
+   "example": "Utvalget var representativt.",
+   "exampleTranslation": "Die Stichprobe war repräsentativ."
+  },
+  {
+   "word": "tidsskrift",
+   "gender": "n",
+   "translation": "Fachzeitschrift",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tidsskriftet",
+    "indefPl": "tidsskrifter",
+    "defPl": "tidsskriftene"
+   },
+   "example": "Artikkelen sto i et medisinsk tidsskrift.",
+   "exampleTranslation": "Der Artikel erschien in einer medizinischen Fachzeitschrift."
+  },
+  {
+   "word": "gjennomføre",
+   "translation": "durchführen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjennomfører",
+    "preteritum": "gjennomførte",
+    "perfektum": "har gjennomført"
+   },
+   "example": "Vi gjennomførte en spørreundersøkelse.",
+   "exampleTranslation": "Wir führten eine Umfrage durch."
+  },
+  {
+   "word": "påvise",
+   "translation": "nachweisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påviser",
+    "preteritum": "påviste",
+    "perfektum": "har påvist"
+   },
+   "example": "Forskerne påviste bakterier i vannet.",
+   "exampleTranslation": "Die Forscher wiesen Bakterien im Wasser nach."
+  },
+  {
+   "word": "avkrefte",
+   "translation": "widerlegen, dementieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avkrefter",
+    "preteritum": "avkreftet",
+    "perfektum": "har avkreftet"
+   },
+   "example": "Studien avkrefter myten.",
+   "exampleTranslation": "Die Studie widerlegt den Mythos."
+  },
+  {
+   "word": "publisere",
+   "translation": "veröffentlichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "publiserer",
+    "preteritum": "publiserte",
+    "perfektum": "har publisert"
+   },
+   "example": "Resultatene publiseres neste år.",
+   "exampleTranslation": "Die Ergebnisse werden nächstes Jahr veröffentlicht."
+  },
+  {
+   "word": "representativ",
+   "translation": "repräsentativ",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "representativt",
+    "plural": "representative"
+   },
+   "example": "Er undersøkelsen representativ?",
+   "exampleTranslation": "Ist die Untersuchung repräsentativ?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ny studie viser at nordmenn sover mindre enn før.",
+   "de": "Eine neue Studie zeigt, dass Norweger weniger schlafen als früher."
+  },
+  {
+   "no": "Forskere ved NTNU har funnet ut at …",
+   "de": "Forscher an der NTNU haben herausgefunden, dass …"
+  },
+  {
+   "no": "Deltakerne ble delt inn i to grupper: en forsøksgruppe og en kontrollgruppe.",
+   "de": "Die Teilnehmer wurden in zwei Gruppen eingeteilt: eine Versuchsgruppe und eine Kontrollgruppe."
+  },
+  {
+   "no": "Studien er finansiert av sukkerindustrien, så vi bør være skeptiske.",
+   "de": "Die Studie wurde von der Zuckerindustrie finanziert, also sollten wir skeptisch sein."
+  },
+  {
+   "no": "Resultatene må bekreftes av flere studier.",
+   "de": "Die Ergebnisse müssen durch weitere Studien bestätigt werden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M21-L01-E01",
+   "type": "reading",
+   "title": "Skjerm og søvn",
+   "text": [
+    {
+     "no": "Forskere ved Universitetet i Bergen har undersøkt sammenhengen mellom skjermbruk og søvn hos ungdom.",
+     "de": "Forscher der Universität Bergen haben den Zusammenhang zwischen Bildschirmnutzung und Schlaf bei Jugendlichen untersucht."
+    },
+    {
+     "no": "Studien omfattet nesten 10 000 elever og ble publisert i et internasjonalt tidsskrift.",
+     "de": "Die Studie umfasste fast 10 000 Schüler und wurde in einer internationalen Fachzeitschrift veröffentlicht."
+    },
+    {
+     "no": "Resultatene tyder på at elever som bruker skjerm etter leggetid, sover nesten en time mindre.",
+     "de": "Die Ergebnisse deuten darauf hin, dass Schüler, die nach der Schlafenszeit Bildschirme nutzen, fast eine Stunde weniger schlafen."
+    },
+    {
+     "no": "Hypotesen om at det blå lyset er hovedårsaken, ble imidlertid ikke bekreftet.",
+     "de": "Die Hypothese, dass das blaue Licht die Hauptursache ist, wurde allerdings nicht bestätigt."
+    },
+    {
+     "no": "Forskerne mener heller at det er innholdet som holder ungdommene våkne, og etterlyser flere studier.",
+     "de": "Die Forscher meinen eher, dass es der Inhalt ist, der die Jugendlichen wach hält, und fordern weitere Studien."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Schüler nahmen teil?",
+     "options": [
+      "Fast 10 000",
+      "Etwa 1000",
+      "100"
+     ],
+     "answer": "Fast 10 000"
+    },
+    {
+     "q": "Was wurde NICHT bestätigt?",
+     "options": [
+      "Dass blaues Licht die Hauptursache ist",
+      "Dass sie weniger schlafen",
+      "Dass die Studie veröffentlicht wurde"
+     ],
+     "answer": "Dass blaues Licht die Hauptursache ist"
+    },
+    {
+     "q": "Was vermuten die Forscher stattdessen?",
+     "options": [
+      "Der Inhalt hält die Jugendlichen wach.",
+      "Die Schule ist zu früh.",
+      "Sport hält wach."
+     ],
+     "answer": "Der Inhalt hält die Jugendlichen wach."
+    }
+   ]
+  },
+  {
+   "id": "B2-M21-L01-E02",
+   "type": "choose_word",
+   "sentence": "Studien ___ hypotesen.",
+   "sentenceTranslation": "Die Studie bestätigt die Hypothese.",
+   "options": [
+    "bekrefter",
+    "avkrefter",
+    "antyder"
+   ],
+   "answer": "bekrefter",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E03",
+   "type": "choose_word",
+   "sentence": "Studien ___ myten.",
+   "sentenceTranslation": "Die Studie widerlegt den Mythos.",
+   "options": [
+    "avkrefter",
+    "bekrefter",
+    "påviser"
+   ],
+   "answer": "avkrefter",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vi ___ en spørreundersøkelse.",
+   "sentenceTranslation": "Wir führten eine Umfrage durch.",
+   "options": [
+    "gjennomførte",
+    "gjennomgikk",
+    "gjorde gjennom"
+   ],
+   "answer": "gjennomførte",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E05",
+   "type": "choose_word",
+   "sentence": "Forskerne ___ bakterier i vannet.",
+   "sentenceTranslation": "Die Forscher wiesen Bakterien im Wasser nach.",
+   "options": [
+    "påviste",
+    "påvist",
+    "påvise"
+   ],
+   "answer": "påviste",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ var for lite.",
+   "sentenceTranslation": "Die Stichprobe war zu klein.",
+   "options": [
+    "Utvalget",
+    "Utvalgen",
+    "Utvelgelsen"
+   ],
+   "answer": "Utvalget",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E07",
+   "type": "choose_word",
+   "sentence": "Resultatene ___ neste år.",
+   "sentenceTranslation": "Die Ergebnisse werden nächstes Jahr veröffentlicht.",
+   "options": [
+    "publiseres",
+    "publiserer",
+    "publisert"
+   ],
+   "answer": "publiseres",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E08",
+   "type": "choose_word",
+   "prompt": "Sicherheit",
+   "question": "Welches Verb drückt die geringste Sicherheit aus?",
+   "questionLang": "de",
+   "options": [
+    "antyde",
+    "påvise",
+    "bekrefte"
+   ],
+   "answer": "antyde",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E09",
+   "type": "choose_word",
+   "prompt": "Bewertung",
+   "question": "Wann sollte man bei einer Studie besonders skeptisch sein?",
+   "questionLang": "de",
+   "options": [
+    "Wenn die Stichprobe sehr klein ist",
+    "Wenn sie peer-reviewed ist",
+    "Wenn sie repräsentativ ist"
+   ],
+   "answer": "Wenn die Stichprobe sehr klein ist",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E10",
+   "type": "fix_error",
+   "question": "De gjorde en undersøkning blant studenter.",
+   "accepted": [
+    "De gjennomførte en undersøkelse blant studenter."
+   ],
+   "errorKind": "word",
+   "explanation": "undersøkelse; gjennomføre.",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E11",
+   "type": "fix_error",
+   "question": "Studien har publisert i et tidsskrift.",
+   "accepted": [
+    "Studien er publisert i et tidsskrift."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Passiv: er publisert.",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E12",
+   "type": "fix_error",
+   "question": "Forskerne fant ikke noen sammenheng ingen.",
+   "accepted": [
+    "Forskerne fant ingen sammenheng."
+   ],
+   "errorKind": "extra",
+   "explanation": "Doppelte Verneinung.",
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E13",
+   "type": "translate_to_no",
+   "question": "Die Studie wurde gestern veröffentlicht.",
+   "accepted": [
+    "Studien ble publisert i går.",
+    "Studien ble offentliggjort i går."
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E14",
+   "type": "translate_to_no",
+   "question": "Die Forscher fanden keinen Zusammenhang.",
+   "accepted": [
+    "Forskerne fant ingen sammenheng.",
+    "Forskerne fant ikke noen sammenheng."
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Ergebnisse müssen durch weitere Studien bestätigt werden.",
+   "accepted": [
+    "Resultatene må bekreftes av flere studier.",
+    "Resultatene må bli bekreftet av flere studier."
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E16",
+   "type": "translate_to_de",
+   "question": "Utvalget var for lite til å trekke sikre konklusjoner.",
+   "accepted": [
+    "Die Stichprobe war zu klein, um sichere Schlüsse zu ziehen."
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E17",
+   "type": "word_input",
+   "question": "Untersuchung",
+   "accepted": [
+    "undersøkelse"
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E18",
+   "type": "word_input",
+   "question": "widerlegen",
+   "accepted": [
+    "avkrefte"
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E19",
+   "type": "word_input",
+   "question": "Fachzeitschrift",
+   "accepted": [
+    "tidsskrift"
+   ],
+   "rule": "B2-forskning"
+  },
+  {
+   "id": "B2-M21-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viel weniger schlafen die Schüler?",
+   "audio": "Elever som bruker skjerm etter leggetid, sover nesten en time mindre.",
+   "options": [
+    "Fast eine Stunde",
+    "Zehn Minuten",
+    "Drei Stunden"
+   ],
+   "answer": "Fast eine Stunde"
+  },
+  {
+   "id": "B2-M21-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wer hat die Studie finanziert?",
+   "audio": "Studien er finansiert av sukkerindustrien, så vi bør være skeptiske.",
+   "options": [
+    "Die Zuckerindustrie",
+    "Der Staat",
+    "Eine Universität"
+   ],
+   "answer": "Die Zuckerindustrie"
+  },
+  {
+   "id": "B2-M21-L01-E22",
+   "type": "dictation",
+   "audio": "Studien omfattet nesten ti tusen elever.",
+   "explanation": "Die Studie umfasste fast zehntausend Schüler."
+  },
+  {
+   "id": "B2-M21-L01-E23",
+   "type": "dictation",
+   "audio": "Hypotesen ble ikke bekreftet.",
+   "explanation": "Die Hypothese wurde nicht bestätigt."
+  },
+  {
+   "id": "B2-M21-L01-E24",
+   "type": "retell",
+   "task": "Fasse die Studie über Bildschirm und Schlaf zusammen (5–6 Sätze): Wer, was, wie viele, Ergebnis, was nicht bestätigt wurde.",
+   "useWords": [
+    "gjennomføre",
+    "omfatte",
+    "tyde på",
+    "bekrefte",
+    "hypotese"
+   ],
+   "sample": "Forskere i Bergen har gjennomført en studie om skjermbruk og søvn. Studien omfattet nesten 10 000 elever. Resultatene tyder på at elever som bruker skjerm etter leggetid, sover nesten en time mindre. Hypotesen om at det blå lyset er årsaken, ble ikke bekreftet. Forskerne tror heller at innholdet holder ungdommene våkne.",
+   "criteria": [
+    "Forschungswortschatz.",
+    "Ergebnis vs. Hypothese klar."
+   ],
+   "text": [
+    "Forskere ved Universitetet i Bergen har undersøkt sammenhengen mellom skjermbruk og søvn hos ungdom.",
+    "Studien omfattet nesten 10 000 elever og ble publisert i et internasjonalt tidsskrift.",
+    "Resultatene tyder på at elever som bruker skjerm etter leggetid, sover nesten en time mindre.",
+    "Hypotesen om at det blå lyset er hovedårsaken, ble imidlertid ikke bekreftet.",
+    "Forskerne mener heller at det er innholdet som holder ungdommene våkne, og etterlyser flere studier."
+   ]
+  },
+  {
+   "id": "B2-M21-L01-E25",
+   "type": "speak_record",
+   "text": "Resultatene tyder på en sammenheng, men hypotesen ble ikke bekreftet.",
+   "translation": "Die Ergebnisse deuten auf einen Zusammenhang hin, aber die Hypothese wurde nicht bestätigt."
+  }
+ ]
+}

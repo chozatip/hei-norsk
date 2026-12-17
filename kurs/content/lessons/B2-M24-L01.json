@@ -1,0 +1,556 @@
+{
+ "id": "B2-M24-L01",
+ "level": "B2",
+ "module": 24,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Flau, lettet, oppgitt: Gefühle präzise benennen",
+ "objectives": [
+  "Gefühle nuanciert benennen",
+  "Gefühlsadjektive mit der richtigen Präposition verwenden (skuffet over, sjalu på, lei av …)",
+  "Über eigene Gefühle in einer Situation erzählen"
+ ],
+ "prerequisites": [
+  "B2-M23-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-folelse-prep",
+   "title": "Gefühlsadjektive und ihre Präpositionen",
+   "explanation": [
+    "Viele Gefühlsadjektive haben eine feste Präposition: skuffet over (enttäuscht über/von) – stolt av (stolz auf) – redd for (Angst vor) – sjalu på (eifersüchtig auf) – misunnelig på (neidisch auf) – lei av (satt, überdrüssig) – flau over (verlegen über) – sint på (wütend auf) – glad i (lieb haben) – fornøyd med (zufrieden mit) – bekymret for (besorgt um).",
+    "Nuancen: flau (peinlich berührt) ↔ skamfull (beschämt, stärker) – sjalu (Angst, jemanden zu verlieren) ↔ misunnelig (etwas haben wollen, das ein anderer hat) – lettet (erleichtert) – oppgitt (resigniert, genervt) – rørt (gerührt) – utmattet (erschöpft).",
+    "Mit Verb: bli + Adjektiv: Jeg ble skuffet. (Ich war enttäuscht – Reaktion) – Jeg følte meg flau. (Ich fühlte mich verlegen.)",
+    "«Lei» hat zwei Bedeutungen: lei av = satt / überdrüssig. lei meg = traurig (Jeg er lei meg. = Es tut mir leid / Ich bin traurig.)"
+   ],
+   "table": {
+    "head": [
+     "Adjektiv",
+     "Präposition",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "skuffet",
+      "over",
+      "enttäuscht über"
+     ],
+     [
+      "stolt",
+      "av",
+      "stolz auf"
+     ],
+     [
+      "sjalu",
+      "på",
+      "eifersüchtig auf"
+     ],
+     [
+      "misunnelig",
+      "på",
+      "neidisch auf"
+     ],
+     [
+      "lei",
+      "av",
+      "satt"
+     ],
+     [
+      "flau",
+      "over",
+      "verlegen über"
+     ],
+     [
+      "bekymret",
+      "for",
+      "besorgt um"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er så stolt av deg!",
+     "de": "Ich bin so stolz auf dich!"
+    },
+    {
+     "no": "Hun ble skuffet over resultatet.",
+     "de": "Sie war enttäuscht über das Ergebnis."
+    },
+    {
+     "no": "Han er sjalu på kjærestens beste venn.",
+     "de": "Er ist eifersüchtig auf den besten Freund seiner Freundin."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er stolt på deg.",
+     "right": "Jeg er stolt av deg.",
+     "why": "stolt av."
+    },
+    {
+     "wrong": "Hun er misunnelig over bilen min.",
+     "right": "Hun er misunnelig på bilen min.",
+     "why": "misunnelig på."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "skuffet",
+   "translation": "enttäuscht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skuffet",
+    "plural": "skuffede"
+   },
+   "example": "Jeg er skuffet over deg.",
+   "exampleTranslation": "Ich bin enttäuscht von dir."
+  },
+  {
+   "word": "lettet",
+   "translation": "erleichtert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lettet",
+    "plural": "lettede"
+   },
+   "example": "Vi ble lettet da vi hørte nyheten.",
+   "exampleTranslation": "Wir waren erleichtert, als wir die Nachricht hörten."
+  },
+  {
+   "word": "sjalu",
+   "translation": "eifersüchtig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sjalu",
+    "plural": "sjalu"
+   },
+   "example": "Han blir lett sjalu.",
+   "exampleTranslation": "Er wird leicht eifersüchtig."
+  },
+  {
+   "word": "misunnelig",
+   "translation": "neidisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "misunnelig",
+    "plural": "misunnelige"
+   },
+   "example": "Jeg er litt misunnelig på deg.",
+   "exampleTranslation": "Ich bin ein bisschen neidisch auf dich."
+  },
+  {
+   "word": "flau",
+   "translation": "verlegen, peinlich berührt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "flaut",
+    "plural": "flaue"
+   },
+   "example": "Jeg ble så flau!",
+   "exampleTranslation": "Das war mir so peinlich!"
+  },
+  {
+   "word": "oppgitt",
+   "translation": "resigniert, genervt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "oppgitt",
+    "plural": "oppgitte"
+   },
+   "example": "Læreren var helt oppgitt.",
+   "exampleTranslation": "Der Lehrer war völlig resigniert."
+  },
+  {
+   "word": "rørt",
+   "translation": "gerührt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rørt",
+    "plural": "rørte"
+   },
+   "example": "Hun ble rørt til tårer.",
+   "exampleTranslation": "Sie war zu Tränen gerührt."
+  },
+  {
+   "word": "stolt",
+   "translation": "stolz",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stolt",
+    "plural": "stolte"
+   },
+   "example": "Foreldrene er stolte av henne.",
+   "exampleTranslation": "Die Eltern sind stolz auf sie."
+  },
+  {
+   "word": "bekymret",
+   "translation": "besorgt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bekymret",
+    "plural": "bekymrede"
+   },
+   "example": "Vi er bekymret for ham.",
+   "exampleTranslation": "Wir machen uns Sorgen um ihn."
+  },
+  {
+   "word": "utmattet",
+   "translation": "erschöpft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utmattet",
+    "plural": "utmattede"
+   },
+   "example": "Etter turen var jeg helt utmattet.",
+   "exampleTranslation": "Nach der Tour war ich völlig erschöpft."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg ble så flau da jeg kalte sjefen «mamma».",
+   "de": "Es war mir so peinlich, als ich die Chefin «Mama» nannte."
+  },
+  {
+   "no": "Hun er lei av å vente.",
+   "de": "Sie hat es satt zu warten."
+  },
+  {
+   "no": "Jeg er lei meg for at jeg glemte bursdagen din.",
+   "de": "Es tut mir leid, dass ich deinen Geburtstag vergessen habe."
+  },
+  {
+   "no": "Vi var lettet da operasjonen gikk bra.",
+   "de": "Wir waren erleichtert, als die Operation gut verlief."
+  },
+  {
+   "no": "Det er naturlig å bli misunnelig av og til.",
+   "de": "Es ist natürlich, ab und zu neidisch zu werden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M24-L01-E01",
+   "type": "reading",
+   "title": "En dag med mange følelser",
+   "text": [
+    {
+     "no": "Om morgenen var Sara bekymret for jobbintervjuet sitt.",
+     "de": "Am Morgen machte sich Sara Sorgen wegen ihres Vorstellungsgesprächs."
+    },
+    {
+     "no": "På bussen ble hun flau fordi hun sølte kaffe på en fremmed.",
+     "de": "Im Bus war es ihr peinlich, weil sie Kaffee auf einen Fremden verschüttete."
+    },
+    {
+     "no": "Intervjuet gikk bedre enn ventet, og hun var lettet da hun gikk ut.",
+     "de": "Das Gespräch lief besser als erwartet, und sie war erleichtert, als sie hinausging."
+    },
+    {
+     "no": "Om kvelden fikk hun vite at en kollega hadde fått jobben, og hun ble skuffet – og litt misunnelig.",
+     "de": "Am Abend erfuhr sie, dass eine Kollegin den Job bekommen hatte, und sie war enttäuscht – und etwas neidisch."
+    },
+    {
+     "no": "Men da datteren ga henne en tegning og sa «Du er verdens beste mamma», ble hun rørt.",
+     "de": "Aber als ihre Tochter ihr eine Zeichnung gab und sagte «Du bist die beste Mama der Welt», war sie gerührt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum war es Sara im Bus peinlich?",
+     "options": [
+      "Sie verschüttete Kaffee auf einen Fremden.",
+      "Sie verpasste die Haltestelle.",
+      "Sie hatte kein Ticket."
+     ],
+     "answer": "Sie verschüttete Kaffee auf einen Fremden."
+    },
+    {
+     "q": "Wie fühlte sie sich nach dem Gespräch?",
+     "options": [
+      "Erleichtert",
+      "Enttäuscht",
+      "Wütend"
+     ],
+     "answer": "Erleichtert"
+    },
+    {
+     "q": "Was machte sie am Ende gerührt?",
+     "options": [
+      "Die Zeichnung ihrer Tochter",
+      "Die Jobzusage",
+      "Ein Anruf der Chefin"
+     ],
+     "answer": "Die Zeichnung ihrer Tochter"
+    }
+   ]
+  },
+  {
+   "id": "B2-M24-L01-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg er så stolt ___ deg!",
+   "sentenceTranslation": "Ich bin so stolz auf dich!",
+   "options": [
+    "av",
+    "på",
+    "over"
+   ],
+   "answer": "av",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E03",
+   "type": "choose_preposition",
+   "sentence": "Hun ble skuffet ___ resultatet.",
+   "sentenceTranslation": "Sie war enttäuscht über das Ergebnis.",
+   "options": [
+    "over",
+    "av",
+    "på"
+   ],
+   "answer": "over",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E04",
+   "type": "choose_preposition",
+   "sentence": "Han er sjalu ___ broren sin.",
+   "sentenceTranslation": "Er ist eifersüchtig auf seinen Bruder.",
+   "options": [
+    "på",
+    "av",
+    "over"
+   ],
+   "answer": "på",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E05",
+   "type": "choose_preposition",
+   "sentence": "Hun er lei ___ å vente.",
+   "sentenceTranslation": "Sie hat es satt zu warten.",
+   "options": [
+    "av",
+    "på",
+    "for"
+   ],
+   "answer": "av",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E06",
+   "type": "choose_preposition",
+   "sentence": "Vi er bekymret ___ ham.",
+   "sentenceTranslation": "Wir machen uns Sorgen um ihn.",
+   "options": [
+    "for",
+    "om",
+    "over"
+   ],
+   "answer": "for",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E07",
+   "type": "choose_preposition",
+   "sentence": "Jeg er litt misunnelig ___ deg.",
+   "sentenceTranslation": "Ich bin ein bisschen neidisch auf dich.",
+   "options": [
+    "på",
+    "av",
+    "over"
+   ],
+   "answer": "på",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E08",
+   "type": "choose_word",
+   "prompt": "Nuance",
+   "question": "Dein Freund hat ein neues Auto, das du auch gerne hättest. Du bist …",
+   "questionLang": "de",
+   "options": [
+    "misunnelig",
+    "sjalu",
+    "flau"
+   ],
+   "answer": "misunnelig",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Jeg er lei meg»?",
+   "questionLang": "de",
+   "options": [
+    "Es tut mir leid / Ich bin traurig.",
+    "Ich habe es satt.",
+    "Ich bin müde."
+   ],
+   "answer": "Es tut mir leid / Ich bin traurig.",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg er stolt på datteren min.",
+   "accepted": [
+    "Jeg er stolt av datteren min."
+   ],
+   "errorKind": "preposition",
+   "explanation": "stolt av.",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E11",
+   "type": "fix_error",
+   "question": "Han er misunnelig over den nye jobben hennes.",
+   "accepted": [
+    "Han er misunnelig på den nye jobben hennes."
+   ],
+   "errorKind": "preposition",
+   "explanation": "misunnelig på.",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E12",
+   "type": "fix_error",
+   "question": "Hun er sjalu på naboens nye bil.",
+   "accepted": [
+    "Hun er misunnelig på naboens nye bil."
+   ],
+   "errorKind": "word",
+   "explanation": "Etwas haben wollen = misunnelig.",
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E13",
+   "type": "translate_to_no",
+   "question": "Es tut mir leid, dass ich deinen Geburtstag vergessen habe.",
+   "accepted": [
+    "Jeg er lei meg for at jeg glemte bursdagen din.",
+    "Beklager at jeg glemte bursdagen din."
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E14",
+   "type": "translate_to_no",
+   "question": "Die Eltern sind stolz auf sie.",
+   "accepted": [
+    "Foreldrene er stolte av henne."
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E15",
+   "type": "translate_to_no",
+   "question": "Das war mir so peinlich!",
+   "accepted": [
+    "Jeg ble så flau!",
+    "Jeg var så flau!"
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E16",
+   "type": "translate_to_de",
+   "question": "Vi var lettet da operasjonen gikk bra.",
+   "accepted": [
+    "Wir waren erleichtert, als die Operation gut verlief.",
+    "Wir waren erleichtert, als die Operation gut ging."
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E17",
+   "type": "word_input",
+   "question": "erleichtert",
+   "accepted": [
+    "lettet"
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E18",
+   "type": "word_input",
+   "question": "gerührt",
+   "accepted": [
+    "rørt"
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E19",
+   "type": "word_input",
+   "question": "erschöpft",
+   "accepted": [
+    "utmattet"
+   ],
+   "rule": "B2-folelse-prep"
+  },
+  {
+   "id": "B2-M24-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie fühlte sich Sara am Morgen?",
+   "audio": "Om morgenen var Sara bekymret for jobbintervjuet sitt.",
+   "options": [
+    "Besorgt",
+    "Erleichtert",
+    "Gerührt"
+   ],
+   "answer": "Besorgt"
+  },
+  {
+   "id": "B2-M24-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was hat sie am Abend erfahren?",
+   "audio": "Hun fikk vite at en kollega hadde fått jobben.",
+   "options": [
+    "Eine Kollegin bekam den Job.",
+    "Sie bekam den Job.",
+    "Der Job wurde gestrichen."
+   ],
+   "answer": "Eine Kollegin bekam den Job."
+  },
+  {
+   "id": "B2-M24-L01-E22",
+   "type": "dictation",
+   "audio": "Hun ble skuffet over resultatet.",
+   "explanation": "Sie war enttäuscht über das Ergebnis."
+  },
+  {
+   "id": "B2-M24-L01-E23",
+   "type": "dictation",
+   "audio": "Det er naturlig å bli misunnelig av og til.",
+   "explanation": "Es ist natürlich, ab und zu neidisch zu werden."
+  },
+  {
+   "id": "B2-M24-L01-E24",
+   "type": "retell",
+   "task": "Erzähle von einem Tag oder Erlebnis, an dem du verschiedene Gefühle hattest (80–100 Wörter). Verwende mindestens fünf Gefühlsadjektive mit Präposition.",
+   "useWords": [
+    "bekymret for",
+    "flau over",
+    "lettet",
+    "skuffet over",
+    "stolt av"
+   ],
+   "sample": "Da jeg skulle ta førerprøven, var jeg veldig bekymret for den praktiske delen. Allerede i første rundkjøring tok jeg feil fil, og jeg ble skikkelig flau over det. Sensoren sa ingenting, og resten av turen gikk bra. Da han sa at jeg hadde bestått, ble jeg utrolig lettet. Kameraten min, som tok prøven samme dag, strøk. Han var skuffet over seg selv og litt misunnelig på meg, tror jeg. Men om kvelden ringte mamma og sa at hun var stolt av meg. Da ble jeg faktisk litt rørt.",
+   "criteria": [
+    "Mindestens fünf Gefühle.",
+    "Präpositionen korrekt."
+   ]
+  },
+  {
+   "id": "B2-M24-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg er så stolt av deg, og jeg er lettet over at alt gikk bra.",
+   "translation": "Ich bin so stolz auf dich, und ich bin erleichtert, dass alles gut gegangen ist."
+  }
+ ]
+}

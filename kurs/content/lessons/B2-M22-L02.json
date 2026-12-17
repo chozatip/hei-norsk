@@ -1,0 +1,555 @@
+{
+ "id": "B2-M22-L02",
+ "level": "B2",
+ "module": 22,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Miljøvennlig og plastfri: Umweltwortschatz bilden",
+ "objectives": [
+  "Zusammengesetzte Adjektive mit -vennlig, -fri, -nøytral, -effektiv bilden und verstehen",
+  "Über umweltfreundliches Verhalten im Alltag sprechen",
+  "Greenwashing erkennen"
+ ],
+ "prerequisites": [
+  "B2-M22-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-adj-suffiks",
+   "title": "Adjektive mit -vennlig, -fri, -nøytral, -effektiv, -kritisk",
+   "explanation": [
+    "-vennlig = freundlich, geeignet für: miljøvennlig, klimavennlig, barnevennlig, brukervennlig (benutzerfreundlich), sykkelvennlig.",
+    "-fri = ohne: plastfri, fossilfri, røykfri, bilfri, avgiftsfri, glutenfri.",
+    "-nøytral = ausgeglichen: klimanøytral, karbonnøytral, kjønnsnøytral.",
+    "-effektiv = sparsam, wirksam: energieffektiv, kostnadseffektiv, tidseffektiv.",
+    "Steigerung mit mer/mest: mer miljøvennlig, mest energieffektiv (lange Adjektive, nicht -ere/-est).",
+    "Neutrum: -vennlig, -fri bekommen -t: et miljøvennlig valg (-lig ohne -t!), et plastfritt alternativ, et klimanøytralt selskap. Plural: plastfrie, klimanøytrale.",
+    "Greenwashing (grønnvasking): wenn eine Firma sich «grønn» oder «klimanøytral» nennt, ohne es zu belegen. In Norwegen dürfen solche Aussagen nicht irreführend sein (Forbrukertilsynet)."
+   ],
+   "table": {
+    "head": [
+     "Suffix",
+     "Bedeutung",
+     "Beispiele"
+    ],
+    "rows": [
+     [
+      "-vennlig",
+      "freundlich für",
+      "miljøvennlig, brukervennlig"
+     ],
+     [
+      "-fri",
+      "ohne",
+      "plastfri, fossilfri"
+     ],
+     [
+      "-nøytral",
+      "ausgeglichen",
+      "klimanøytral"
+     ],
+     [
+      "-effektiv",
+      "sparsam",
+      "energieffektiv"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi prøver å ha en plastfri husholdning.",
+     "de": "Wir versuchen, einen plastikfreien Haushalt zu führen."
+    },
+    {
+     "no": "Varmepumpen er mer energieffektiv enn panelovner.",
+     "de": "Die Wärmepumpe ist energieeffizienter als Elektroheizkörper."
+    },
+    {
+     "no": "Flyselskapet påstår at reisen er klimanøytral.",
+     "de": "Die Fluggesellschaft behauptet, die Reise sei klimaneutral."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "et miljøvennligt valg",
+     "right": "et miljøvennlig valg",
+     "why": "-lig bekommt kein -t."
+    },
+    {
+     "wrong": "miljøvennligere",
+     "right": "mer miljøvennlig",
+     "why": "Lange Adjektive: mer/mest."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "miljøvennlig",
+   "translation": "umweltfreundlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "miljøvennlig",
+    "plural": "miljøvennlige"
+   },
+   "example": "Tog er mer miljøvennlig enn fly.",
+   "exampleTranslation": "Zug ist umweltfreundlicher als Flugzeug."
+  },
+  {
+   "word": "plastfri",
+   "translation": "plastikfrei",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "plastfritt",
+    "plural": "plastfrie"
+   },
+   "example": "Butikken er helt plastfri.",
+   "exampleTranslation": "Der Laden ist komplett plastikfrei."
+  },
+  {
+   "word": "klimanøytral",
+   "translation": "klimaneutral",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "klimanøytralt",
+    "plural": "klimanøytrale"
+   },
+   "example": "Ingen flyreise er klimanøytral.",
+   "exampleTranslation": "Keine Flugreise ist klimaneutral."
+  },
+  {
+   "word": "energieffektiv",
+   "translation": "energieffizient",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "energieffektivt",
+    "plural": "energieffektive"
+   },
+   "example": "Huset er svært energieffektivt.",
+   "exampleTranslation": "Das Haus ist sehr energieeffizient."
+  },
+  {
+   "word": "brukervennlig",
+   "translation": "benutzerfreundlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "brukervennlig",
+    "plural": "brukervennlige"
+   },
+   "example": "Appen er brukervennlig.",
+   "exampleTranslation": "Die App ist benutzerfreundlich."
+  },
+  {
+   "word": "fossilfri",
+   "translation": "fossilfrei",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fossilfritt",
+    "plural": "fossilfrie"
+   },
+   "example": "Byggeplassen er fossilfri.",
+   "exampleTranslation": "Die Baustelle ist fossilfrei."
+  },
+  {
+   "word": "grønnvasking",
+   "gender": "m",
+   "translation": "Greenwashing",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det er ren grønnvasking.",
+   "exampleTranslation": "Das ist reines Greenwashing."
+  },
+  {
+   "word": "gjenbruk",
+   "gender": "n",
+   "translation": "Wiederverwendung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Gjenbruk er bedre enn gjenvinning.",
+   "exampleTranslation": "Wiederverwendung ist besser als Recycling."
+  },
+  {
+   "word": "matsvinn",
+   "gender": "n",
+   "translation": "Lebensmittelverschwendung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi må redusere matsvinnet.",
+   "exampleTranslation": "Wir müssen die Lebensmittelverschwendung reduzieren."
+  },
+  {
+   "word": "varmepumpe",
+   "gender": "m",
+   "translation": "Wärmepumpe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "varmepumpen",
+    "indefPl": "varmepumper",
+    "defPl": "varmepumpene"
+   },
+   "example": "Vi har installert en varmepumpe.",
+   "exampleTranslation": "Wir haben eine Wärmepumpe installiert."
+  },
+  {
+   "word": "kildesortere",
+   "translation": "Müll trennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kildesorterer",
+    "preteritum": "kildesorterte",
+    "perfektum": "har kildesortert"
+   },
+   "example": "I Norge kildesorterer nesten alle.",
+   "exampleTranslation": "In Norwegen trennen fast alle ihren Müll."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Panteautomaten tar imot flasker og bokser.",
+   "de": "Der Pfandautomat nimmt Flaschen und Dosen an."
+  },
+  {
+   "no": "Gjenbruk er mer miljøvennlig enn å kjøpe nytt.",
+   "de": "Wiederverwendung ist umweltfreundlicher als Neues zu kaufen."
+  },
+  {
+   "no": "Kommunen har bilfrie søndager i sentrum.",
+   "de": "Die Gemeinde hat autofreie Sonntage im Zentrum."
+  },
+  {
+   "no": "Et energieffektivt hus bruker lite strøm.",
+   "de": "Ein energieeffizientes Haus verbraucht wenig Strom."
+  },
+  {
+   "no": "Reklamen ble stoppet fordi den var grønnvasking.",
+   "de": "Die Werbung wurde gestoppt, weil sie Greenwashing war."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M22-L02-E01",
+   "type": "reading",
+   "title": "Den grønne familien",
+   "text": [
+    {
+     "no": "Familien Haugen har bestemt seg for å leve mer miljøvennlig.",
+     "de": "Familie Haugen hat beschlossen, umweltfreundlicher zu leben."
+    },
+    {
+     "no": "De har byttet ut panelovnene med en energieffektiv varmepumpe og kildesorterer alt avfall.",
+     "de": "Sie haben die Elektroheizkörper durch eine energieeffiziente Wärmepumpe ersetzt und trennen allen Müll."
+    },
+    {
+     "no": "Klær kjøper de helst brukt, og de planlegger middagene for å unngå matsvinn.",
+     "de": "Kleidung kaufen sie am liebsten gebraucht, und sie planen die Abendessen, um Lebensmittelverschwendung zu vermeiden."
+    },
+    {
+     "no": "Sommerferien i Hellas ble likevel en diskusjon: Flyselskapet lovet en «klimanøytral» reise.",
+     "de": "Der Sommerurlaub in Griechenland wurde trotzdem zur Diskussion: Die Fluggesellschaft versprach eine «klimaneutrale» Reise."
+    },
+    {
+     "no": "Datteren mente det var grønnvasking, og familien tok toget i stedet – det tok tre dager.",
+     "de": "Die Tochter meinte, das sei Greenwashing, und die Familie nahm stattdessen den Zug – es dauerte drei Tage."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was haben die Haugens installiert?",
+     "options": [
+      "Eine Wärmepumpe",
+      "Solarzellen",
+      "Ein Windrad"
+     ],
+     "answer": "Eine Wärmepumpe"
+    },
+    {
+     "q": "Wie vermeiden sie Lebensmittelverschwendung?",
+     "options": [
+      "Sie planen die Abendessen.",
+      "Sie essen nur im Restaurant.",
+      "Sie kaufen nichts."
+     ],
+     "answer": "Sie planen die Abendessen."
+    },
+    {
+     "q": "Warum nahmen sie den Zug?",
+     "options": [
+      "Die Tochter hielt «klimaneutral» für Greenwashing.",
+      "Der Flug war ausgebucht.",
+      "Zug war billiger."
+     ],
+     "answer": "Die Tochter hielt «klimaneutral» für Greenwashing."
+    }
+   ]
+  },
+  {
+   "id": "B2-M22-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det er et ___ valg.",
+   "sentenceTranslation": "Das ist eine umweltfreundliche Wahl.",
+   "options": [
+    "miljøvennlig",
+    "miljøvennligt",
+    "miljøvennlige"
+   ],
+   "answer": "miljøvennlig",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi har et ___ alternativ.",
+   "sentenceTranslation": "Wir haben eine plastikfreie Alternative.",
+   "options": [
+    "plastfritt",
+    "plastfri",
+    "plastfrie"
+   ],
+   "answer": "plastfritt",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E04",
+   "type": "choose_word",
+   "sentence": "Tog er ___ miljøvennlig enn fly.",
+   "sentenceTranslation": "Zug ist umweltfreundlicher als Flugzeug.",
+   "options": [
+    "mer",
+    "mye",
+    "mest"
+   ],
+   "answer": "mer",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E05",
+   "type": "choose_word",
+   "sentence": "Huset er svært ___.",
+   "sentenceTranslation": "Das Haus ist sehr energieeffizient.",
+   "options": [
+    "energieffektivt",
+    "energieffektiv",
+    "energieffektive"
+   ],
+   "answer": "energieffektivt",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E06",
+   "type": "choose_word",
+   "sentence": "Kommunen har ___ søndager.",
+   "sentenceTranslation": "Die Gemeinde hat autofreie Sonntage.",
+   "options": [
+    "bilfrie",
+    "bilfri",
+    "bilfritt"
+   ],
+   "answer": "bilfrie",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E07",
+   "type": "choose_word",
+   "sentence": "Appen er veldig ___.",
+   "sentenceTranslation": "Die App ist sehr benutzerfreundlich.",
+   "options": [
+    "brukervennlig",
+    "brukerfri",
+    "brukereffektiv"
+   ],
+   "answer": "brukervennlig",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E08",
+   "type": "choose_word",
+   "prompt": "Suffix",
+   "question": "Was bedeutet «røykfri»?",
+   "questionLang": "de",
+   "options": [
+    "Rauchfrei",
+    "Raucherfreundlich",
+    "Rauchneutral"
+   ],
+   "answer": "Rauchfrei",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E09",
+   "type": "choose_word",
+   "prompt": "Kritisch lesen",
+   "question": "Welcher Satz ist wahrscheinlich Greenwashing?",
+   "questionLang": "de",
+   "options": [
+    "Kjøp vår nye SUV – helt klimanøytral!",
+    "Bussen går på biogass fra matavfall.",
+    "Varmepumpen bruker 60 prosent mindre strøm."
+   ],
+   "answer": "Kjøp vår nye SUV – helt klimanøytral!",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E10",
+   "type": "fix_error",
+   "question": "Det er et miljøvennligt alternativ.",
+   "accepted": [
+    "Det er et miljøvennlig alternativ."
+   ],
+   "errorKind": "form",
+   "explanation": "-lig ohne -t.",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E11",
+   "type": "fix_error",
+   "question": "Tog er miljøvennligere enn fly.",
+   "accepted": [
+    "Tog er mer miljøvennlig enn fly."
+   ],
+   "errorKind": "form",
+   "explanation": "Lange Adjektive: mer.",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E12",
+   "type": "fix_error",
+   "question": "Vi har et plastfri kjøkken.",
+   "accepted": [
+    "Vi har et plastfritt kjøkken."
+   ],
+   "errorKind": "form",
+   "explanation": "Neutrum: plastfritt.",
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E13",
+   "type": "translate_to_no",
+   "question": "Keine Flugreise ist klimaneutral.",
+   "accepted": [
+    "Ingen flyreise er klimanøytral.",
+    "Ingen flyreiser er klimanøytrale."
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E14",
+   "type": "translate_to_no",
+   "question": "Wiederverwendung ist besser als Recycling.",
+   "accepted": [
+    "Gjenbruk er bedre enn gjenvinning."
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E15",
+   "type": "translate_to_no",
+   "question": "Wir müssen die Lebensmittelverschwendung reduzieren.",
+   "accepted": [
+    "Vi må redusere matsvinnet.",
+    "Vi må redusere matsvinn."
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E16",
+   "type": "translate_to_de",
+   "question": "Reklamen ble stoppet fordi den var grønnvasking.",
+   "accepted": [
+    "Die Werbung wurde gestoppt, weil sie Greenwashing war."
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E17",
+   "type": "word_input",
+   "question": "umweltfreundlich",
+   "accepted": [
+    "miljøvennlig"
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E18",
+   "type": "word_input",
+   "question": "Wärmepumpe",
+   "accepted": [
+    "varmepumpe"
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E19",
+   "type": "word_input",
+   "question": "Müll trennen",
+   "accepted": [
+    "kildesortere"
+   ],
+   "rule": "B2-adj-suffiks"
+  },
+  {
+   "id": "B2-M22-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was haben die Haugens ersetzt?",
+   "audio": "De har byttet ut panelovnene med en energieffektiv varmepumpe.",
+   "options": [
+    "Die Elektroheizkörper",
+    "Das Auto",
+    "Die Fenster"
+   ],
+   "answer": "Die Elektroheizkörper"
+  },
+  {
+   "id": "B2-M22-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauerte die Zugreise?",
+   "audio": "Familien tok toget i stedet, og det tok tre dager.",
+   "options": [
+    "Drei Tage",
+    "Drei Stunden",
+    "Eine Woche"
+   ],
+   "answer": "Drei Tage"
+  },
+  {
+   "id": "B2-M22-L02-E22",
+   "type": "dictation",
+   "audio": "Gjenbruk er mer miljøvennlig enn å kjøpe nytt.",
+   "explanation": "Wiederverwendung ist umweltfreundlicher als Neues zu kaufen."
+  },
+  {
+   "id": "B2-M22-L02-E23",
+   "type": "dictation",
+   "audio": "Et energieffektivt hus bruker lite strøm.",
+   "explanation": "Ein energieeffizientes Haus verbraucht wenig Strom."
+  },
+  {
+   "id": "B2-M22-L02-E24",
+   "type": "write_message",
+   "task": "Deine Gemeinde fragt in einer Umfrage: «Hva kan kommunen gjøre for å bli mer miljøvennlig?» Schreibe eine Antwort (60–80 Wörter) mit drei konkreten Vorschlägen.",
+   "useWords": [
+    "miljøvennlig",
+    "bilfri",
+    "energieffektiv",
+    "gjenbruk",
+    "matsvinn"
+   ],
+   "sample": "Jeg har tre forslag. For det første bør kommunen innføre bilfrie søndager i sentrum, slik at folk oppdager hvor hyggelig byen er uten biler. For det andre kan kommunale bygg bli mer energieffektive, for eksempel med varmepumper og bedre isolasjon. For det tredje foreslår jeg en gjenbruksstasjon der man kan levere og hente møbler og klær gratis. Skolene kan også jobbe mer med å redusere matsvinn i kantinene.",
+   "criteria": [
+    "Drei Vorschläge.",
+    "Zusammengesetzte Adjektive korrekt."
+   ],
+   "minWords": 55
+  },
+  {
+   "id": "B2-M22-L02-E25",
+   "type": "speak_record",
+   "text": "Tog er mer miljøvennlig enn fly, men det tar lengre tid.",
+   "translation": "Zug ist umweltfreundlicher als Flugzeug, aber es dauert länger."
+  }
+ ]
+}

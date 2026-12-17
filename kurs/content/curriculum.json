@@ -1832,31 +1832,96 @@
      "id": "B2-M21",
      "number": 21,
      "title": "Wissenschaft und Technik",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M21-L01",
+       "title": "Ny studie viser …: Forschung verstehen"
+      },
+      {
+       "id": "B2-M21-L02",
+       "title": "Kunstig intelligens: Chancen und Risiken"
+      },
+      {
+       "id": "B2-M21-L03",
+       "title": "Slik fungerer det: Prozesse beschreiben"
+      }
+     ]
     },
     {
      "id": "B2-M22",
      "number": 22,
      "title": "Umwelt",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M22-L01",
+       "title": "Innen 2030: Klimaziele verstehen"
+      },
+      {
+       "id": "B2-M22-L02",
+       "title": "Miljøvennlig og plastfri: Umweltwortschatz bilden"
+      },
+      {
+       "id": "B2-M22-L03",
+       "title": "Vindkraft eller villmark? Interessen abwägen"
+      }
+     ]
     },
     {
      "id": "B2-M23",
      "number": 23,
      "title": "Kultur und Kunst",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M23-L01",
+       "title": "Terningkast fem: Rezensionen lesen und schreiben"
+      },
+      {
+       "id": "B2-M23-L02",
+       "title": "Ibsen, Munch og Fosse: Kulturgeschichte"
+      },
+      {
+       "id": "B2-M23-L03",
+       "title": "Den traff meg: Eindrücke von Musik, Film und Serien"
+      }
+     ]
     },
     {
      "id": "B2-M24",
      "number": 24,
      "title": "Psychologie und zwischenmenschliche Beziehungen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M24-L01",
+       "title": "Flau, lettet, oppgitt: Gefühle präzise benennen"
+      },
+      {
+       "id": "B2-M24-L02",
+       "title": "Psykisk helse: Einfühlsam sprechen"
+      },
+      {
+       "id": "B2-M24-L03",
+       "title": "Jeg opplever at …: Konflikte konstruktiv lösen"
+      }
+     ]
     },
     {
      "id": "B2-M25",
      "number": 25,
      "title": "Berufliche Kommunikation",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M25-L01",
+       "title": "Neste punkt på dagsorden: Besprechungen"
+      },
+      {
+       "id": "B2-M25-L02",
+       "title": "Som dere ser av grafen: Präsentationen halten"
+      },
+      {
+       "id": "B2-M25-L03",
+       "title": "Tilbakemeldinger: Feedback geben und annehmen"
+      }
+     ]
     },
     {
      "id": "B2-M26",

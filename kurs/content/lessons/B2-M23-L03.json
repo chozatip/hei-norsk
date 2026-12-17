@@ -1,0 +1,561 @@
+{
+ "id": "B2-M23-L03",
+ "level": "B2",
+ "module": 23,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Den traff meg: Eindrücke von Musik, Film und Serien",
+ "objectives": [
+  "Persönliche Eindrücke von Kultur differenziert beschreiben",
+  "Idiomatische Ausdrücke für Wirkung verwenden (gjøre inntrykk, bli revet med …)",
+  "Im Gespräch Empfehlungen geben und begründen"
+ ],
+ "prerequisites": [
+  "B2-M23-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-inntrykk",
+   "title": "Wirkung und Eindruck beschreiben",
+   "explanation": [
+    "Starke Wirkung: Den gjorde sterkt inntrykk på meg. (machte großen Eindruck) – Den traff meg. (berührte mich) – Jeg ble helt revet med. (mitgerissen) – Jeg fikk gåsehud. (Gänsehaut) – Den satt i meg i flere dager. (ging mir tagelang nach)",
+    "Neutral bis negativ: Den falt ikke i smak hos meg. (gefiel mir nicht) – Den sa meg ikke så mye. – Jeg klarte ikke å engasjere meg. – Jeg skjønner ikke hypen.",
+    "Empfehlen: Den er verdt å se / høre. – Den må du få med deg! (darfst du nicht verpassen) – Jeg kan ikke anbefale den nok. – Den er ikke for alle, men …",
+    "Präzise: inntrykk (Eindruck) – uttrykk (Ausdruck). «Musikken har et sterkt uttrykk» (Ausdrucksform), aber «Musikken gjorde inntrykk» (Wirkung)."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "gjøre inntrykk på",
+      "Eindruck machen auf"
+     ],
+     [
+      "bli revet med",
+      "mitgerissen werden"
+     ],
+     [
+      "falle i smak",
+      "gefallen"
+     ],
+     [
+      "sitte i",
+      "nachwirken"
+     ],
+     [
+      "få med seg",
+      "mitbekommen, nicht verpassen"
+     ],
+     [
+      "være verdt å",
+      "es wert sein zu"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Konserten gjorde sterkt inntrykk på meg.",
+     "de": "Das Konzert hat großen Eindruck auf mich gemacht."
+    },
+    {
+     "no": "Jeg ble helt revet med fra første episode.",
+     "de": "Ich war von der ersten Folge an völlig mitgerissen."
+    },
+    {
+     "no": "Den nye platen falt ikke helt i smak hos meg.",
+     "de": "Das neue Album hat mir nicht ganz gefallen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Filmen gjorde et stort uttrykk på meg.",
+     "right": "Filmen gjorde et stort inntrykk på meg.",
+     "why": "Wirkung = inntrykk."
+    },
+    {
+     "wrong": "Den må du få med.",
+     "right": "Den må du få med deg.",
+     "why": "få med seg."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "inntrykk",
+   "gender": "n",
+   "translation": "Eindruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "inntrykket",
+    "indefPl": "inntrykk",
+    "defPl": "inntrykkene"
+   },
+   "example": "Byen gjorde et godt inntrykk.",
+   "exampleTranslation": "Die Stadt machte einen guten Eindruck."
+  },
+  {
+   "word": "uttrykk",
+   "gender": "n",
+   "translation": "Ausdruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttrykket",
+    "indefPl": "uttrykk",
+    "defPl": "uttrykkene"
+   },
+   "example": "Bandet har et helt eget uttrykk.",
+   "exampleTranslation": "Die Band hat einen ganz eigenen Ausdruck."
+  },
+  {
+   "word": "konsert",
+   "gender": "m",
+   "translation": "Konzert",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konserten",
+    "indefPl": "konserter",
+    "defPl": "konsertene"
+   },
+   "example": "Konserten var utsolgt.",
+   "exampleTranslation": "Das Konzert war ausverkauft."
+  },
+  {
+   "word": "episode",
+   "gender": "m",
+   "translation": "Folge, Episode",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "episoden",
+    "indefPl": "episoder",
+    "defPl": "episodene"
+   },
+   "example": "Jeg så tre episoder i strekk.",
+   "exampleTranslation": "Ich habe drei Folgen am Stück gesehen."
+  },
+  {
+   "word": "låt",
+   "gender": "m",
+   "translation": "Song, Lied",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "låten",
+    "indefPl": "låter",
+    "defPl": "låtene"
+   },
+   "example": "Den låten får jeg ikke ut av hodet.",
+   "exampleTranslation": "Den Song bekomme ich nicht aus dem Kopf."
+  },
+  {
+   "word": "gåsehud",
+   "gender": "m",
+   "translation": "Gänsehaut",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg fikk gåsehud da hun sang.",
+   "exampleTranslation": "Ich bekam Gänsehaut, als sie sang."
+  },
+  {
+   "word": "bli revet med",
+   "translation": "mitgerissen werden",
+   "partOfSpeech": "phrase",
+   "example": "Publikum ble revet med.",
+   "exampleTranslation": "Das Publikum wurde mitgerissen."
+  },
+  {
+   "word": "falle i smak",
+   "translation": "gefallen, Anklang finden",
+   "partOfSpeech": "phrase",
+   "example": "Serien falt i smak hos seerne.",
+   "exampleTranslation": "Die Serie fand bei den Zuschauern Anklang."
+  },
+  {
+   "word": "få med seg",
+   "translation": "mitbekommen, nicht verpassen",
+   "partOfSpeech": "phrase",
+   "example": "Den utstillingen må du få med deg!",
+   "exampleTranslation": "Diese Ausstellung darfst du nicht verpassen!"
+  },
+  {
+   "word": "engasjere",
+   "translation": "fesseln, engagieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "engasjerer",
+    "preteritum": "engasjerte",
+    "perfektum": "har engasjert"
+   },
+   "example": "Historien engasjerte meg ikke.",
+   "exampleTranslation": "Die Geschichte hat mich nicht gefesselt."
+  },
+  {
+   "word": "strømme",
+   "translation": "streamen; strömen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "strømmer",
+    "preteritum": "strømmet",
+    "perfektum": "har strømmet"
+   },
+   "example": "Jeg strømmer mest musikk.",
+   "exampleTranslation": "Ich streame meistens Musik."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Serien «Skam» gjorde stort inntrykk på unge over hele verden.",
+   "de": "Die Serie «Skam» machte großen Eindruck auf junge Menschen auf der ganzen Welt."
+  },
+  {
+   "no": "Den siste scenen satt i meg i flere dager.",
+   "de": "Die letzte Szene ging mir tagelang nach."
+  },
+  {
+   "no": "Jeg skjønner ikke helt hypen, men den er godt laget.",
+   "de": "Ich verstehe den Hype nicht ganz, aber sie ist gut gemacht."
+  },
+  {
+   "no": "Filmen er ikke for alle, men den er verdt å se.",
+   "de": "Der Film ist nicht für jeden, aber er ist sehenswert."
+  },
+  {
+   "no": "Øyafestivalen må du få med deg minst én gang.",
+   "de": "Das Øya-Festival solltest du mindestens einmal erlebt haben."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva har du sett i det siste?",
+   "situation": "Zwei Freundinnen sprechen über Serien und Musik.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Thea"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du sett den nye norske serien om oljeeventyret?",
+     "translation": "Hast du die neue norwegische Serie über das Ölabenteuer gesehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja! Jeg ble helt revet med. Jeg så hele sesongen på to dager.",
+     "translation": "Ja! Ich war total mitgerissen. Ich habe die ganze Staffel in zwei Tagen geschaut."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg klarte ikke å engasjere meg i den. Den var litt treg i starten.",
+     "translation": "Ich konnte mich nicht darauf einlassen. Sie war am Anfang etwas langsam."
+    },
+    {
+     "speaker": "B",
+     "text": "Det skjønner jeg, men episode fire gjorde sterkt inntrykk på meg. Den må du få med deg.",
+     "translation": "Das verstehe ich, aber Folge vier hat großen Eindruck auf mich gemacht. Die darfst du nicht verpassen."
+    },
+    {
+     "speaker": "A",
+     "text": "Ok, jeg gir den en sjanse til. Har du hørt den nye låten til Aurora, forresten?",
+     "translation": "Okay, ich gebe ihr noch eine Chance. Hast du übrigens den neuen Song von Aurora gehört?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jeg fikk gåsehud. Den satt i meg hele dagen.",
+     "translation": "Ja, ich bekam Gänsehaut. Er ging mir den ganzen Tag nach."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M23-L03-E01",
+   "type": "choose_word",
+   "sentence": "Konserten gjorde sterkt ___ på meg.",
+   "sentenceTranslation": "Das Konzert hat großen Eindruck auf mich gemacht.",
+   "options": [
+    "inntrykk",
+    "uttrykk",
+    "trykk"
+   ],
+   "answer": "inntrykk",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ble helt revet ___.",
+   "sentenceTranslation": "Ich war völlig mitgerissen.",
+   "options": [
+    "med",
+    "bort",
+    "opp"
+   ],
+   "answer": "med",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E03",
+   "type": "choose_word",
+   "sentence": "Platen falt ikke i ___ hos meg.",
+   "sentenceTranslation": "Das Album hat mir nicht gefallen.",
+   "options": [
+    "smak",
+    "smaken",
+    "god"
+   ],
+   "answer": "smak",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E04",
+   "type": "choose_word",
+   "sentence": "Den utstillingen må du få med ___!",
+   "sentenceTranslation": "Diese Ausstellung darfst du nicht verpassen!",
+   "options": [
+    "deg",
+    "seg",
+    "meg"
+   ],
+   "answer": "deg",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E05",
+   "type": "choose_word",
+   "sentence": "Den siste scenen ___ i meg i flere dager.",
+   "sentenceTranslation": "Die letzte Szene ging mir tagelang nach.",
+   "options": [
+    "satt",
+    "sto",
+    "lå"
+   ],
+   "answer": "satt",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E06",
+   "type": "choose_word",
+   "sentence": "Bandet har et helt eget ___.",
+   "sentenceTranslation": "Die Band hat einen ganz eigenen Ausdruck.",
+   "options": [
+    "uttrykk",
+    "inntrykk",
+    "utrykk"
+   ],
+   "answer": "uttrykk",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Welcher Satz drückt aus, dass dir etwas NICHT gefallen hat?",
+   "questionLang": "de",
+   "options": [
+    "Den sa meg ikke så mye.",
+    "Den traff meg.",
+    "Jeg fikk gåsehud."
+   ],
+   "answer": "Den sa meg ikke så mye.",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Den satt i meg i flere dager»?",
+   "questionLang": "de",
+   "options": [
+    "Sie ging mir tagelang nach.",
+    "Ich saß tagelang davor.",
+    "Sie hat mich tagelang gelangweilt."
+   ],
+   "answer": "Sie ging mir tagelang nach.",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E09",
+   "type": "fix_error",
+   "question": "Filmen gjorde et stort uttrykk på meg.",
+   "accepted": [
+    "Filmen gjorde et stort inntrykk på meg."
+   ],
+   "errorKind": "word",
+   "explanation": "Wirkung = inntrykk.",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E10",
+   "type": "fix_error",
+   "question": "Den serien må du få med.",
+   "accepted": [
+    "Den serien må du få med deg."
+   ],
+   "errorKind": "missing",
+   "explanation": "få med seg (deg).",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E11",
+   "type": "fix_error",
+   "question": "Musikken falt ikke i smaken hos meg.",
+   "accepted": [
+    "Musikken falt ikke i smak hos meg."
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Wendung: i smak.",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E12",
+   "type": "translate_to_no",
+   "question": "Das Konzert war ausverkauft.",
+   "accepted": [
+    "Konserten var utsolgt."
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe drei Folgen am Stück gesehen.",
+   "accepted": [
+    "Jeg så tre episoder i strekk.",
+    "Jeg så tre episoder på rad."
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E14",
+   "type": "translate_to_no",
+   "question": "Der Film ist nicht für jeden, aber er ist sehenswert.",
+   "accepted": [
+    "Filmen er ikke for alle, men den er verdt å se."
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E15",
+   "type": "translate_to_de",
+   "question": "Serien «Skam» gjorde stort inntrykk på unge over hele verden.",
+   "accepted": [
+    "Die Serie «Skam» machte großen Eindruck auf junge Menschen auf der ganzen Welt."
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E16",
+   "type": "word_input",
+   "question": "Eindruck",
+   "accepted": [
+    "inntrykk"
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E17",
+   "type": "word_input",
+   "question": "Gänsehaut",
+   "accepted": [
+    "gåsehud"
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E18",
+   "type": "word_input",
+   "question": "Folge (einer Serie)",
+   "accepted": [
+    "episode"
+   ],
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva syntes du om filmen?",
+     "translation": "Wie fandest du den Film?"
+    }
+   ],
+   "options": [
+    "Den gjorde sterkt inntrykk på meg. Den må du få med deg.",
+    "Jeg gjorde et inntrykk på filmen.",
+    "Den falt i smaken av meg."
+   ],
+   "answer": "Den gjorde sterkt inntrykk på meg. Den må du få med deg.",
+   "rule": "B2-inntrykk"
+  },
+  {
+   "id": "B2-M23-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie schnell hat Thea die Staffel gesehen?",
+   "audio": "Jeg så hele sesongen på to dager.",
+   "options": [
+    "In zwei Tagen",
+    "In zwei Wochen",
+    "In einem Monat"
+   ],
+   "answer": "In zwei Tagen"
+  },
+  {
+   "id": "B2-M23-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Welche Folge hat großen Eindruck gemacht?",
+   "audio": "Episode fire gjorde sterkt inntrykk på meg.",
+   "options": [
+    "Folge vier",
+    "Folge eins",
+    "Folge zehn"
+   ],
+   "answer": "Folge vier"
+  },
+  {
+   "id": "B2-M23-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg ble helt revet med fra første episode.",
+   "explanation": "Ich war von der ersten Folge an völlig mitgerissen."
+  },
+  {
+   "id": "B2-M23-L03-E23",
+   "type": "dictation",
+   "audio": "Den siste scenen satt i meg i flere dager.",
+   "explanation": "Die letzte Szene ging mir tagelang nach."
+  },
+  {
+   "id": "B2-M23-L03-E24",
+   "type": "speak_record",
+   "text": "Konserten gjorde sterkt inntrykk på meg. Jeg fikk gåsehud.",
+   "translation": "Das Konzert hat großen Eindruck auf mich gemacht. Ich bekam Gänsehaut."
+  },
+  {
+   "id": "B2-M23-L03-E25",
+   "type": "write_message",
+   "task": "Schreibe einer Freundin eine Nachricht (50–70 Wörter) über ein Konzert, einen Film oder eine Serie, die du kürzlich gesehen hast. Beschreibe deinen Eindruck und gib eine Empfehlung.",
+   "useWords": [
+    "gjøre inntrykk på",
+    "bli revet med",
+    "sitte i",
+    "få med seg",
+    "verdt å"
+   ],
+   "sample": "Hei Kari! I går var jeg på konsert med Sigrid i Spektrum, og den gjorde sterkt inntrykk på meg. Hele salen ble revet med fra første låt, og da hun sang «Strangers» helt alene ved pianoet, fikk jeg gåsehud. Det sitter fortsatt i meg i dag. Hun spiller i Bergen i neste måned, og den konserten må du virkelig få med deg. Den er absolutt verdt billettprisen!",
+   "criteria": [
+    "Eindruck beschrieben.",
+    "Idiome korrekt.",
+    "Empfehlung."
+   ],
+   "minWords": 45
+  }
+ ]
+}

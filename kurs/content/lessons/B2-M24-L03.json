@@ -1,0 +1,573 @@
+{
+ "id": "B2-M24-L03",
+ "level": "B2",
+ "module": 24,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Jeg opplever at …: Konflikte konstruktiv lösen",
+ "objectives": [
+  "Ich-Botschaften statt Vorwürfe formulieren",
+  "Verallgemeinerungen wie «alltid» und «aldri» vermeiden",
+  "Ein schwieriges Gespräch in einer Beziehung oder WG führen"
+ ],
+ "prerequisites": [
+  "B2-M24-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-jeg-budskap",
+   "title": "Ich-Botschaften und konstruktive Kritik",
+   "explanation": [
+    "Du-Botschaft (Vorwurf): Du rydder aldri! – Du hører aldri på meg! → Das führt oft zu Verteidigung.",
+    "Ich-Botschaft: Jeg blir frustrert når oppvasken står i flere dager. – Jeg opplever at jeg gjør mest husarbeid. – Jeg trenger at vi deler mer likt.",
+    "Formel: Når … (Situation), blir jeg … (Gefühl), fordi … (Bedürfnis). Kunne vi …? (Wunsch)",
+    "Verallgemeinerungen vermeiden: alltid / aldri → ofte / sjelden / de siste ukene. «Du kommer alltid for sent» → «De siste tre gangene har du kommet sent.»",
+    "Deeskalieren: Jeg forstår at du ser det annerledes. – Det var ikke meningen å såre deg. (Ich wollte dich nicht verletzen.) – Kan vi finne en løsning sammen? – La oss ta en pause og snakke om det senere."
+   ],
+   "table": {
+    "head": [
+     "Du-Botschaft",
+     "Ich-Botschaft"
+    ],
+    "rows": [
+     [
+      "Du hører aldri etter!",
+      "Jeg føler at jeg ikke blir hørt."
+     ],
+     [
+      "Du er så rotete!",
+      "Jeg blir stresset når det er rotete."
+     ],
+     [
+      "Du kommer alltid for sent!",
+      "Jeg blir irritert når jeg må vente."
+     ],
+     [
+      "Du bryr deg ikke!",
+      "Jeg trenger litt mer oppmerksomhet."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Når du ikke svarer på meldinger, blir jeg bekymret.",
+     "de": "Wenn du nicht auf Nachrichten antwortest, mache ich mir Sorgen."
+    },
+    {
+     "no": "Jeg opplever at vi snakker mindre sammen enn før.",
+     "de": "Ich habe das Gefühl, dass wir weniger miteinander reden als früher."
+    },
+    {
+     "no": "Det var ikke meningen å såre deg.",
+     "de": "Ich wollte dich nicht verletzen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du gjør alltid alt feil!",
+     "right": "Jeg blir frustrert når det skjer flere ganger.",
+     "why": "Keine Verallgemeinerung."
+    },
+    {
+     "wrong": "Det var ikke meningen å sårt deg.",
+     "right": "Det var ikke meningen å såre deg.",
+     "why": "å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "konflikt",
+   "gender": "m",
+   "translation": "Konflikt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konflikten",
+    "indefPl": "konflikter",
+    "defPl": "konfliktene"
+   },
+   "example": "Vi må løse konflikten.",
+   "exampleTranslation": "Wir müssen den Konflikt lösen."
+  },
+  {
+   "word": "løsning",
+   "gender": "m",
+   "translation": "Lösung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "løsningen",
+    "indefPl": "løsninger",
+    "defPl": "løsningene",
+    "defSgAlt": "løsninga"
+   },
+   "example": "Kan vi finne en løsning sammen?",
+   "exampleTranslation": "Können wir zusammen eine Lösung finden?"
+  },
+  {
+   "word": "behov",
+   "gender": "n",
+   "translation": "Bedürfnis, Bedarf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "behovet",
+    "indefPl": "behov",
+    "defPl": "behovene"
+   },
+   "example": "Vi har ulike behov.",
+   "exampleTranslation": "Wir haben unterschiedliche Bedürfnisse."
+  },
+  {
+   "word": "kompromiss",
+   "gender": "n",
+   "translation": "Kompromiss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kompromisset",
+    "indefPl": "kompromisser",
+    "defPl": "kompromissene"
+   },
+   "example": "Vi inngikk et kompromiss.",
+   "exampleTranslation": "Wir schlossen einen Kompromiss."
+  },
+  {
+   "word": "bebreidelse",
+   "gender": "m",
+   "translation": "Vorwurf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bebreidelsen",
+    "indefPl": "bebreidelser",
+    "defPl": "bebreidelsene"
+   },
+   "example": "Det hørtes ut som en bebreidelse.",
+   "exampleTranslation": "Das klang wie ein Vorwurf."
+  },
+  {
+   "word": "såre",
+   "translation": "verletzen, kränken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sårer",
+    "preteritum": "såret",
+    "perfektum": "har såret"
+   },
+   "example": "Ordene hans såret meg.",
+   "exampleTranslation": "Seine Worte haben mich verletzt."
+  },
+  {
+   "word": "oppleve",
+   "translation": "erleben, empfinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplever",
+    "preteritum": "opplevde",
+    "perfektum": "har opplevd"
+   },
+   "example": "Jeg opplever det annerledes.",
+   "exampleTranslation": "Ich empfinde das anders."
+  },
+  {
+   "word": "anklage",
+   "translation": "beschuldigen, anklagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anklager",
+    "preteritum": "anklaget",
+    "perfektum": "har anklaget"
+   },
+   "example": "Jeg anklager deg ikke.",
+   "exampleTranslation": "Ich beschuldige dich nicht."
+  },
+  {
+   "word": "krangle",
+   "translation": "streiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krangler",
+    "preteritum": "kranglet",
+    "perfektum": "har kranglet"
+   },
+   "example": "De krangler om penger.",
+   "exampleTranslation": "Sie streiten über Geld."
+  },
+  {
+   "word": "forsone seg",
+   "translation": "sich versöhnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsoner seg",
+    "preteritum": "forsonet seg",
+    "perfektum": "har forsonet seg"
+   },
+   "example": "De forsonet seg etter krangelen.",
+   "exampleTranslation": "Sie versöhnten sich nach dem Streit."
+  },
+  {
+   "word": "irritert",
+   "translation": "gereizt, verärgert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "irritert",
+    "plural": "irriterte"
+   },
+   "example": "Jeg blir irritert når jeg må vente.",
+   "exampleTranslation": "Ich werde gereizt, wenn ich warten muss."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg forstår at du ser det annerledes.",
+   "de": "Ich verstehe, dass du es anders siehst."
+  },
+  {
+   "no": "La oss ta en pause og snakke om det senere.",
+   "de": "Lass uns eine Pause machen und später darüber sprechen."
+  },
+  {
+   "no": "De siste tre gangene har du kommet en halvtime for sent.",
+   "de": "Die letzten drei Male bist du eine halbe Stunde zu spät gekommen."
+  },
+  {
+   "no": "Jeg trenger at vi deler husarbeidet mer likt.",
+   "de": "Ich brauche es, dass wir die Hausarbeit gleichmäßiger aufteilen."
+  },
+  {
+   "no": "Unnskyld, jeg mente det ikke sånn.",
+   "de": "Entschuldige, ich habe es nicht so gemeint."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Kollektivmøtet",
+   "situation": "Zwei Mitbewohner sprechen über die Hausarbeit.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Jonas",
+    "B": "Emma"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Jonas, kan vi snakke litt om husarbeidet?",
+     "translation": "Jonas, können wir kurz über die Hausarbeit reden?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, selvfølgelig. Er det noe galt?",
+     "translation": "Ja, natürlich. Ist etwas nicht in Ordnung?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg opplever at jeg tar oppvasken de fleste dagene, og jeg blir litt frustrert når den står over natta.",
+     "translation": "Ich habe den Eindruck, dass ich an den meisten Tagen abwasche, und ich werde etwas frustriert, wenn er über Nacht stehen bleibt."
+    },
+    {
+     "speaker": "A",
+     "text": "Det hadde jeg ikke tenkt over. Jeg har hatt mye på jobb, men det er ingen unnskyldning.",
+     "translation": "Darüber hatte ich nicht nachgedacht. Ich hatte viel auf der Arbeit, aber das ist keine Entschuldigung."
+    },
+    {
+     "speaker": "B",
+     "text": "Kunne vi lage en vaskeliste, så vi vet hvem som gjør hva?",
+     "translation": "Könnten wir einen Putzplan machen, damit wir wissen, wer was macht?"
+    },
+    {
+     "speaker": "A",
+     "text": "God idé. Jeg tar oppvasken hele neste uke som et lite plaster på såret.",
+     "translation": "Gute Idee. Ich übernehme die ganze nächste Woche den Abwasch als kleines Trostpflaster."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M24-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg ___ at vi snakker mindre sammen enn før.",
+   "sentenceTranslation": "Ich habe das Gefühl, dass wir weniger miteinander reden als früher.",
+   "options": [
+    "opplever",
+    "oppleves",
+    "opplevde"
+   ],
+   "answer": "opplever",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det var ikke meningen å ___ deg.",
+   "sentenceTranslation": "Ich wollte dich nicht verletzen.",
+   "options": [
+    "såre",
+    "såret",
+    "sårer"
+   ],
+   "answer": "såre",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E03",
+   "type": "choose_word",
+   "sentence": "Kan vi finne en ___ sammen?",
+   "sentenceTranslation": "Können wir zusammen eine Lösung finden?",
+   "options": [
+    "løsning",
+    "løse",
+    "løsningen"
+   ],
+   "answer": "løsning",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E04",
+   "type": "choose_word",
+   "sentence": "De ___ om penger.",
+   "sentenceTranslation": "Sie streiten über Geld.",
+   "options": [
+    "krangler",
+    "krangel",
+    "kranglet om"
+   ],
+   "answer": "krangler",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi har ulike ___.",
+   "sentenceTranslation": "Wir haben unterschiedliche Bedürfnisse.",
+   "options": [
+    "behov",
+    "behovene",
+    "behøver"
+   ],
+   "answer": "behov",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E06",
+   "type": "choose_word",
+   "sentence": "De forsonet ___ etter krangelen.",
+   "sentenceTranslation": "Sie versöhnten sich nach dem Streit.",
+   "options": [
+    "seg",
+    "dem",
+    "sine"
+   ],
+   "answer": "seg",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E07",
+   "type": "choose_word",
+   "prompt": "Kommunikation",
+   "question": "Welcher Satz ist eine Ich-Botschaft?",
+   "questionLang": "de",
+   "options": [
+    "Jeg blir lei meg når du glemmer avtalene våre.",
+    "Du glemmer alltid alt!",
+    "Du er så egoistisk."
+   ],
+   "answer": "Jeg blir lei meg når du glemmer avtalene våre.",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E08",
+   "type": "choose_word",
+   "prompt": "Kommunikation",
+   "question": "Wie ersetzt man «Du kommer alltid for sent»?",
+   "questionLang": "de",
+   "options": [
+    "De siste tre gangene har du kommet for sent.",
+    "Du kommer aldri i tide.",
+    "Alle vet at du er treg."
+   ],
+   "answer": "De siste tre gangene har du kommet for sent.",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E09",
+   "type": "fix_error",
+   "question": "Du hører aldri på meg!",
+   "accepted": [
+    "Jeg føler at jeg ikke blir hørt."
+   ],
+   "errorKind": "style",
+   "explanation": "Ich-Botschaft statt Vorwurf.",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E10",
+   "type": "fix_error",
+   "question": "Det var ikke meningen å sårt deg.",
+   "accepted": [
+    "Det var ikke meningen å såre deg."
+   ],
+   "errorKind": "form",
+   "explanation": "å + Infinitiv.",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E11",
+   "type": "fix_error",
+   "question": "Jeg blir frustrert når du alltid lar oppvasken stå.",
+   "accepted": [
+    "Jeg blir frustrert når oppvasken står over natta."
+   ],
+   "errorKind": "style",
+   "explanation": "Ohne «alltid», Situation konkret.",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich verstehe, dass du es anders siehst.",
+   "accepted": [
+    "Jeg forstår at du ser det annerledes."
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E13",
+   "type": "translate_to_no",
+   "question": "Entschuldige, ich habe es nicht so gemeint.",
+   "accepted": [
+    "Unnskyld, jeg mente det ikke sånn.",
+    "Beklager, jeg mente det ikke sånn.",
+    "Unnskyld, jeg mente det ikke slik."
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E14",
+   "type": "translate_to_no",
+   "question": "Wir schlossen einen Kompromiss.",
+   "accepted": [
+    "Vi inngikk et kompromiss.",
+    "Vi ble enige om et kompromiss."
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E15",
+   "type": "translate_to_de",
+   "question": "La oss ta en pause og snakke om det senere.",
+   "accepted": [
+    "Lass uns eine Pause machen und später darüber sprechen.",
+    "Lass uns eine Pause machen und später darüber reden."
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E16",
+   "type": "word_input",
+   "question": "Vorwurf",
+   "accepted": [
+    "bebreidelse"
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E17",
+   "type": "word_input",
+   "question": "streiten",
+   "accepted": [
+    "krangle"
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E18",
+   "type": "word_input",
+   "question": "Bedürfnis",
+   "accepted": [
+    "behov"
+   ],
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du er alltid så sur om morgenen!",
+     "translation": "Du bist morgens immer so schlecht gelaunt!"
+    }
+   ],
+   "options": [
+    "Jeg forstår at du opplever det sånn. Kan vi snakke om det i kveld?",
+    "Og du er alltid irriterende!",
+    "Ja, og?"
+   ],
+   "answer": "Jeg forstår at du opplever det sånn. Kan vi snakke om det i kveld?",
+   "rule": "B2-jeg-budskap"
+  },
+  {
+   "id": "B2-M24-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was schlägt Emma vor?",
+   "audio": "Kunne vi lage en vaskeliste, så vi vet hvem som gjør hva?",
+   "options": [
+    "Einen Putzplan",
+    "Eine Putzfrau",
+    "Auszuziehen"
+   ],
+   "answer": "Einen Putzplan"
+  },
+  {
+   "id": "B2-M24-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was bietet Jonas an?",
+   "audio": "Jeg tar oppvasken hele neste uke.",
+   "options": [
+    "Den Abwasch nächste Woche",
+    "Geld",
+    "Ein Abendessen"
+   ],
+   "answer": "Den Abwasch nächste Woche"
+  },
+  {
+   "id": "B2-M24-L03-E22",
+   "type": "dictation",
+   "audio": "Når du ikke svarer på meldinger, blir jeg bekymret.",
+   "explanation": "Wenn du nicht auf Nachrichten antwortest, mache ich mir Sorgen."
+  },
+  {
+   "id": "B2-M24-L03-E23",
+   "type": "dictation",
+   "audio": "Jeg forstår at du ser det annerledes.",
+   "explanation": "Ich verstehe, dass du es anders siehst."
+  },
+  {
+   "id": "B2-M24-L03-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Gespräch (8–10 Repliken) zwischen zwei Partnern oder Freunden. Eine Person ist enttäuscht, weil die andere oft Verabredungen absagt. Verwende Ich-Botschaften, vermeide «alltid/aldri» und findet gemeinsam eine Lösung.",
+   "useWords": [
+    "jeg opplever at",
+    "når … blir jeg",
+    "det var ikke meningen",
+    "kunne vi",
+    "kompromiss"
+   ],
+   "sample": "A: Har du tid til å snakke litt? – B: Ja, hva er det? – A: Jeg opplever at vi har avlyst mange planer den siste måneden. – B: Ja, jeg har hatt mye å gjøre. – A: Det forstår jeg. Men når du avlyser samme dag, blir jeg skuffet, fordi jeg har gledet meg. – B: Det var ikke meningen å såre deg. Jeg har ikke tenkt på hvordan det føles for deg. – A: Kunne du gi beskjed tidligere hvis du må avlyse? – B: Ja, det skal jeg. Og hva om vi har en fast kveld i uka som bare er vår? – A: Det høres ut som et godt kompromiss. – B: Avtale. Torsdag?",
+   "criteria": [
+    "Ich-Botschaften.",
+    "Keine Verallgemeinerung.",
+    "Gemeinsame Lösung."
+   ]
+  },
+  {
+   "id": "B2-M24-L03-E25",
+   "type": "speak_record",
+   "text": "Når det skjer, blir jeg frustrert. Kan vi finne en løsning sammen?",
+   "translation": "Wenn das passiert, werde ich frustriert. Können wir zusammen eine Lösung finden?"
+  }
+ ]
+}

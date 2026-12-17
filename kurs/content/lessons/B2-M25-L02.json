@@ -1,0 +1,560 @@
+{
+ "id": "B2-M25-L02",
+ "level": "B2",
+ "module": 25,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Som dere ser av grafen: Präsentationen halten",
+ "objectives": [
+  "Eine Präsentation klar gliedern",
+  "Signalwörter für Übergänge, Visualisierungen und Schluss verwenden",
+  "Auf Fragen aus dem Publikum reagieren"
+ ],
+ "prerequisites": [
+  "B2-M25-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-presentasjon",
+   "title": "Präsentationen strukturieren",
+   "explanation": [
+    "Einleitung: I dag skal jeg snakke om … – Presentasjonen består av tre deler. – Først skal jeg …, deretter …, og til slutt …",
+    "Übergänge: Dette leder meg over til … (Das führt mich zu …) – La oss nå se på … – Når det gjelder … (Was … betrifft) – Det bringer meg til mitt neste poeng.",
+    "Visualisierungen: Som dere ser av grafen … – Her ser dere … – Den blå linjen viser … – Legg merke til at … (Beachten Sie, dass …)",
+    "Schluss: Avslutningsvis vil jeg si … – Hovedbudskapet mitt er … (Kernbotschaft) – Takk for oppmerksomheten. – Har dere spørsmål?",
+    "Fragen: Takk for et godt spørsmål. – Hvis jeg forstår deg riktig, … – Det vet jeg ikke sikkert, men jeg kan sjekke og komme tilbake til deg."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Einleitung",
+      "I dag skal jeg snakke om …"
+     ],
+     [
+      "Gliederung",
+      "Presentasjonen består av tre deler."
+     ],
+     [
+      "Übergang",
+      "Dette leder meg over til …"
+     ],
+     [
+      "Grafik",
+      "Som dere ser av grafen …"
+     ],
+     [
+      "Schluss",
+      "Avslutningsvis …"
+     ],
+     [
+      "Fragen",
+      "Har dere spørsmål?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Presentasjonen består av tre deler: bakgrunn, resultater og forslag.",
+     "de": "Die Präsentation besteht aus drei Teilen: Hintergrund, Ergebnisse und Vorschläge."
+    },
+    {
+     "no": "Som dere ser av grafen, har salget økt jevnt.",
+     "de": "Wie Sie an der Grafik sehen, ist der Umsatz gleichmäßig gestiegen."
+    },
+    {
+     "no": "Det vet jeg ikke sikkert, men jeg kan komme tilbake til deg.",
+     "de": "Das weiß ich nicht sicher, aber ich kann mich bei Ihnen melden."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Som dere ser på grafen …",
+     "right": "Som dere ser av grafen …",
+     "why": "se av (an etwas ablesen)."
+    },
+    {
+     "wrong": "Takk for oppmerksomhet.",
+     "right": "Takk for oppmerksomheten.",
+     "why": "Bestimmte Form."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "presentasjon",
+   "gender": "m",
+   "translation": "Präsentation",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "presentasjonen",
+    "indefPl": "presentasjoner",
+    "defPl": "presentasjonene"
+   },
+   "example": "Presentasjonen tar tjue minutter.",
+   "exampleTranslation": "Die Präsentation dauert zwanzig Minuten."
+  },
+  {
+   "word": "lysbilde",
+   "gender": "n",
+   "translation": "Folie (Präsentation)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lysbildet",
+    "indefPl": "lysbilder",
+    "defPl": "lysbildene"
+   },
+   "example": "På neste lysbilde ser dere tallene.",
+   "exampleTranslation": "Auf der nächsten Folie sehen Sie die Zahlen."
+  },
+  {
+   "word": "graf",
+   "gender": "m",
+   "translation": "Grafik, Diagramm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "grafen",
+    "indefPl": "grafer",
+    "defPl": "grafene"
+   },
+   "example": "Grafen viser utviklingen.",
+   "exampleTranslation": "Die Grafik zeigt die Entwicklung."
+  },
+  {
+   "word": "poeng",
+   "gender": "n",
+   "translation": "Punkt, Pointe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "poenget",
+    "indefPl": "poeng",
+    "defPl": "poengene"
+   },
+   "example": "Det er et viktig poeng.",
+   "exampleTranslation": "Das ist ein wichtiger Punkt."
+  },
+  {
+   "word": "hovedbudskap",
+   "gender": "n",
+   "translation": "Kernbotschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hovedbudskapet",
+    "indefPl": "hovedbudskap",
+    "defPl": "hovedbudskapene"
+   },
+   "example": "Hovedbudskapet mitt er enkelt.",
+   "exampleTranslation": "Meine Kernbotschaft ist einfach."
+  },
+  {
+   "word": "oppmerksomhet",
+   "gender": "m",
+   "translation": "Aufmerksamkeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Takk for oppmerksomheten.",
+   "exampleTranslation": "Danke für Ihre Aufmerksamkeit."
+  },
+  {
+   "word": "bestå av",
+   "translation": "bestehen aus",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "består av",
+    "preteritum": "besto av",
+    "perfektum": "har bestått av"
+   },
+   "example": "Teamet består av fem personer.",
+   "exampleTranslation": "Das Team besteht aus fünf Personen."
+  },
+  {
+   "word": "lede over til",
+   "translation": "überleiten zu",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leder over til",
+    "preteritum": "ledet over til",
+    "perfektum": "har ledet over til"
+   },
+   "example": "Dette leder meg over til neste punkt.",
+   "exampleTranslation": "Das führt mich zum nächsten Punkt."
+  },
+  {
+   "word": "illustrere",
+   "translation": "veranschaulichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "illustrerer",
+    "preteritum": "illustrerte",
+    "perfektum": "har illustrert"
+   },
+   "example": "La meg illustrere det med et eksempel.",
+   "exampleTranslation": "Lassen Sie mich das an einem Beispiel veranschaulichen."
+  },
+  {
+   "word": "avslutningsvis",
+   "translation": "abschließend",
+   "partOfSpeech": "adv",
+   "example": "Avslutningsvis vil jeg takke teamet.",
+   "exampleTranslation": "Abschließend möchte ich dem Team danken."
+  },
+  {
+   "word": "når det gjelder",
+   "translation": "was … betrifft",
+   "partOfSpeech": "phrase",
+   "example": "Når det gjelder kostnadene, ligger vi under budsjett.",
+   "exampleTranslation": "Was die Kosten betrifft, liegen wir unter dem Budget."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I dag skal jeg snakke om hvordan vi kan redusere sykefraværet.",
+   "de": "Heute spreche ich darüber, wie wir den Krankenstand senken können."
+  },
+  {
+   "no": "La oss nå se på resultatene.",
+   "de": "Schauen wir uns jetzt die Ergebnisse an."
+  },
+  {
+   "no": "Legg merke til at kurven flater ut etter 2022.",
+   "de": "Beachten Sie, dass die Kurve nach 2022 abflacht."
+  },
+  {
+   "no": "Hovedbudskapet mitt er at små endringer kan gi store resultater.",
+   "de": "Meine Kernbotschaft ist, dass kleine Änderungen große Ergebnisse bringen können."
+  },
+  {
+   "no": "Takk for et godt spørsmål.",
+   "de": "Danke für die gute Frage."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M25-L02-E01",
+   "type": "reading",
+   "title": "Presentasjonen",
+   "text": [
+    {
+     "no": "God morgen. I dag skal jeg snakke om resultatene fra pilotprosjektet med fire dagers arbeidsuke.",
+     "de": "Guten Morgen. Heute spreche ich über die Ergebnisse des Pilotprojekts mit der Vier-Tage-Woche."
+    },
+    {
+     "no": "Presentasjonen består av tre deler: bakgrunn, resultater og anbefaling.",
+     "de": "Die Präsentation besteht aus drei Teilen: Hintergrund, Ergebnisse und Empfehlung."
+    },
+    {
+     "no": "Som dere ser av grafen, falt sykefraværet fra 6 til 4 prosent, mens produktiviteten var stabil.",
+     "de": "Wie Sie an der Grafik sehen, sank der Krankenstand von 6 auf 4 Prozent, während die Produktivität stabil blieb."
+    },
+    {
+     "no": "Dette leder meg over til anbefalingen: Vi foreslår å forlenge prosjektet med ett år.",
+     "de": "Das führt mich zur Empfehlung: Wir schlagen vor, das Projekt um ein Jahr zu verlängern."
+    },
+    {
+     "no": "Avslutningsvis vil jeg takke alle som deltok. Takk for oppmerksomheten – har dere spørsmål?",
+     "de": "Abschließend möchte ich allen danken, die teilgenommen haben. Danke für Ihre Aufmerksamkeit – haben Sie Fragen?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worum geht es in der Präsentation?",
+     "options": [
+      "Um eine Vier-Tage-Woche",
+      "Um ein neues Produkt",
+      "Um Kündigungen"
+     ],
+     "answer": "Um eine Vier-Tage-Woche"
+    },
+    {
+     "q": "Was passierte mit dem Krankenstand?",
+     "options": [
+      "Er sank von 6 auf 4 Prozent.",
+      "Er stieg.",
+      "Er blieb gleich."
+     ],
+     "answer": "Er sank von 6 auf 4 Prozent."
+    },
+    {
+     "q": "Was wird empfohlen?",
+     "options": [
+      "Das Projekt um ein Jahr zu verlängern",
+      "Das Projekt zu beenden",
+      "Mehr Leute einzustellen"
+     ],
+     "answer": "Das Projekt um ein Jahr zu verlängern"
+    }
+   ]
+  },
+  {
+   "id": "B2-M25-L02-E02",
+   "type": "choose_word",
+   "sentence": "Presentasjonen ___ av tre deler.",
+   "sentenceTranslation": "Die Präsentation besteht aus drei Teilen.",
+   "options": [
+    "består",
+    "bestod",
+    "står"
+   ],
+   "answer": "består",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E03",
+   "type": "choose_preposition",
+   "sentence": "Som dere ser ___ grafen, har salget økt.",
+   "sentenceTranslation": "Wie Sie an der Grafik sehen, ist der Umsatz gestiegen.",
+   "options": [
+    "av",
+    "på",
+    "i"
+   ],
+   "answer": "av",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E04",
+   "type": "choose_word",
+   "sentence": "Dette leder meg ___ til neste punkt.",
+   "sentenceTranslation": "Das führt mich zum nächsten Punkt.",
+   "options": [
+    "over",
+    "opp",
+    "ut"
+   ],
+   "answer": "over",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ vil jeg takke teamet.",
+   "sentenceTranslation": "Abschließend möchte ich dem Team danken.",
+   "options": [
+    "Avslutningsvis",
+    "Avsluttende",
+    "Til avslutning av"
+   ],
+   "answer": "Avslutningsvis",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E06",
+   "type": "choose_word",
+   "sentence": "Takk for ___.",
+   "sentenceTranslation": "Danke für Ihre Aufmerksamkeit.",
+   "options": [
+    "oppmerksomheten",
+    "oppmerksomhet",
+    "oppmerksom"
+   ],
+   "answer": "oppmerksomheten",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E07",
+   "type": "choose_word",
+   "sentence": "Når det ___ kostnadene, ligger vi under budsjett.",
+   "sentenceTranslation": "Was die Kosten betrifft, liegen wir unter dem Budget.",
+   "options": [
+    "gjelder",
+    "gjaldt",
+    "gjeld"
+   ],
+   "answer": "gjelder",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E08",
+   "type": "choose_word",
+   "prompt": "Aufbau",
+   "question": "Welcher Satz gehört in die Einleitung?",
+   "questionLang": "de",
+   "options": [
+    "Presentasjonen består av tre deler.",
+    "Takk for oppmerksomheten.",
+    "Avslutningsvis …"
+   ],
+   "answer": "Presentasjonen består av tre deler.",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E09",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "Jemand stellt eine Frage, die du nicht beantworten kannst. Was sagst du?",
+   "questionLang": "de",
+   "options": [
+    "Det vet jeg ikke sikkert, men jeg kan sjekke og komme tilbake til deg.",
+    "Det er et dumt spørsmål.",
+    "Neste spørsmål."
+   ],
+   "answer": "Det vet jeg ikke sikkert, men jeg kan sjekke og komme tilbake til deg.",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E10",
+   "type": "fix_error",
+   "question": "Som dere ser på grafen, går salget opp.",
+   "accepted": [
+    "Som dere ser av grafen, går salget opp."
+   ],
+   "errorKind": "preposition",
+   "explanation": "se av.",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E11",
+   "type": "fix_error",
+   "question": "Presentasjonen består fra tre deler.",
+   "accepted": [
+    "Presentasjonen består av tre deler."
+   ],
+   "errorKind": "preposition",
+   "explanation": "bestå av.",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E12",
+   "type": "fix_error",
+   "question": "Takk for din oppmerksomhet alle sammen.",
+   "accepted": [
+    "Takk for oppmerksomheten, alle sammen."
+   ],
+   "errorKind": "style",
+   "explanation": "Feste Formel.",
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E13",
+   "type": "translate_to_no",
+   "question": "Schauen wir uns jetzt die Ergebnisse an.",
+   "accepted": [
+    "La oss nå se på resultatene.",
+    "La oss se på resultatene nå."
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E14",
+   "type": "translate_to_no",
+   "question": "Lassen Sie mich das an einem Beispiel veranschaulichen.",
+   "accepted": [
+    "La meg illustrere det med et eksempel."
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E15",
+   "type": "translate_to_no",
+   "question": "Auf der nächsten Folie sehen Sie die Zahlen.",
+   "accepted": [
+    "På neste lysbilde ser dere tallene.",
+    "På neste lysbilde ser du tallene."
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E16",
+   "type": "translate_to_de",
+   "question": "Hovedbudskapet mitt er at små endringer kan gi store resultater.",
+   "accepted": [
+    "Meine Kernbotschaft ist, dass kleine Änderungen große Ergebnisse bringen können."
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E17",
+   "type": "word_input",
+   "question": "Folie (Präsentation)",
+   "accepted": [
+    "lysbilde"
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E18",
+   "type": "word_input",
+   "question": "abschließend",
+   "accepted": [
+    "avslutningsvis"
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E19",
+   "type": "word_input",
+   "question": "Kernbotschaft",
+   "accepted": [
+    "hovedbudskap"
+   ],
+   "rule": "B2-presentasjon"
+  },
+  {
+   "id": "B2-M25-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viele Teile hat die Präsentation?",
+   "audio": "Presentasjonen består av tre deler: bakgrunn, resultater og anbefaling.",
+   "options": [
+    "Drei",
+    "Zwei",
+    "Vier"
+   ],
+   "answer": "Drei"
+  },
+  {
+   "id": "B2-M25-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was blieb stabil?",
+   "audio": "Sykefraværet falt, mens produktiviteten var stabil.",
+   "options": [
+    "Die Produktivität",
+    "Der Krankenstand",
+    "Die Löhne"
+   ],
+   "answer": "Die Produktivität"
+  },
+  {
+   "id": "B2-M25-L02-E22",
+   "type": "dictation",
+   "audio": "Som dere ser av grafen, har salget økt jevnt.",
+   "explanation": "Wie Sie an der Grafik sehen, ist der Umsatz gleichmäßig gestiegen."
+  },
+  {
+   "id": "B2-M25-L02-E23",
+   "type": "dictation",
+   "audio": "Dette leder meg over til mitt neste poeng.",
+   "explanation": "Das führt mich zu meinem nächsten Punkt."
+  },
+  {
+   "id": "B2-M25-L02-E24",
+   "type": "speak_record",
+   "text": "I dag skal jeg snakke om tre ting. Først …, deretter …, og til slutt …",
+   "translation": "Heute spreche ich über drei Dinge. Zuerst …, dann … und zum Schluss …"
+  },
+  {
+   "id": "B2-M25-L02-E25",
+   "type": "open_question",
+   "task": "Schreibe das Manuskript für eine kurze Präsentation (100–120 Wörter) über ein Thema aus deinem Beruf oder Alltag. Verwende Einleitung, Gliederung, mindestens zwei Übergänge, einen Verweis auf eine Grafik und einen Schluss.",
+   "useWords": [
+    "I dag skal jeg snakke om",
+    "består av",
+    "som dere ser av",
+    "dette leder meg over til",
+    "avslutningsvis"
+   ],
+   "sample": "God morgen, alle sammen. I dag skal jeg snakke om hjemmekontor i vår avdeling. Presentasjonen består av tre deler: dagens situasjon, erfaringer og et forslag. Først litt om situasjonen: I dag jobber 60 prosent av oss hjemme minst én dag i uka. Som dere ser av grafen, har andelen økt hvert år siden 2020. La oss nå se på erfaringene. De fleste sier at de jobber mer konsentrert hjemme, men mange savner kollegene. Dette leder meg over til forslaget mitt: faste kontordager tirsdag og torsdag, slik at alle møtes. Avslutningsvis vil jeg si at fleksibilitet og fellesskap ikke trenger å være motsetninger. Takk for oppmerksomheten. Har dere spørsmål?",
+   "criteria": [
+    "Klare Gliederung.",
+    "Übergänge.",
+    "Grafikverweis und Schluss."
+   ]
+  }
+ ]
+}
