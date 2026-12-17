@@ -1,0 +1,531 @@
+{
+ "id": "B2-M11-L01",
+ "level": "B2",
+ "module": 11,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Is i magen: Redewendungen mit Körperteilen",
+ "objectives": [
+  "Häufige Redewendungen mit Körperteilen verstehen",
+  "Idiome passend zur Situation verwenden",
+  "Unterschiede zu deutschen Entsprechungen erkennen"
+ ],
+ "prerequisites": [
+  "B2-M10-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-idiom-kropp",
+   "title": "Redewendungen mit Körperteilen",
+   "explanation": [
+    "Viele norwegische Idiome nutzen Körperteile – oft anders als im Deutschen.",
+    "ha is i magen = einen kühlen Kopf bewahren (wörtl. Eis im Bauch) – få kalde føtter = kalte Füße bekommen (wie im Deutschen).",
+    "ha bein i nesa = durchsetzungsstark sein (wörtl. Knochen in der Nase) – ha hjertet på rett sted = das Herz am rechten Fleck haben.",
+    "holde tunga rett i munnen = sich konzentrieren, aufpassen (wörtl. die Zunge gerade im Mund halten) – stikke fingeren i jorda = auf den Boden der Tatsachen zurückkommen.",
+    "ikke løfte en finger = keinen Finger rühren – legge seg flat = klein beigeben, sich entschuldigen – ta beina fatt = zu Fuß gehen.",
+    "Idiome sind fest: Man ändert die Wörter nicht (nicht: *ha is i hodet). Die Zeitform des Verbs passt man aber an: Hun hadde is i magen."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "ha is i magen",
+      "einen kühlen Kopf bewahren"
+     ],
+     [
+      "ha bein i nesa",
+      "durchsetzungsstark sein"
+     ],
+     [
+      "holde tunga rett i munnen",
+      "sich konzentrieren"
+     ],
+     [
+      "stikke fingeren i jorda",
+      "realistisch werden"
+     ],
+     [
+      "legge seg flat",
+      "klein beigeben"
+     ],
+     [
+      "ikke løfte en finger",
+      "keinen Finger rühren"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Keeperen hadde is i magen og reddet straffesparket.",
+     "de": "Der Torwart bewahrte einen kühlen Kopf und hielt den Elfmeter."
+    },
+    {
+     "no": "Nå må du holde tunga rett i munnen – dette er vanskelig.",
+     "de": "Jetzt musst du dich konzentrieren – das ist schwierig."
+    },
+    {
+     "no": "Etter kritikken la direktøren seg flat.",
+     "de": "Nach der Kritik gab der Direktor klein bei."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun har is i hodet.",
+     "right": "Hun har is i magen.",
+     "why": "Feste Form: is i magen."
+    },
+    {
+     "wrong": "Han løftet ikke en hånd.",
+     "right": "Han løftet ikke en finger.",
+     "why": "Feste Form: en finger."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ha is i magen",
+   "translation": "einen kühlen Kopf bewahren",
+   "partOfSpeech": "phrase",
+   "example": "Du må ha is i magen før eksamen.",
+   "exampleTranslation": "Du musst vor der Prüfung einen kühlen Kopf bewahren."
+  },
+  {
+   "word": "få kalde føtter",
+   "translation": "kalte Füße bekommen",
+   "partOfSpeech": "phrase",
+   "example": "Han fikk kalde føtter før bryllupet.",
+   "exampleTranslation": "Er bekam vor der Hochzeit kalte Füße."
+  },
+  {
+   "word": "ha bein i nesa",
+   "translation": "durchsetzungsstark sein",
+   "partOfSpeech": "phrase",
+   "example": "Den nye sjefen har bein i nesa.",
+   "exampleTranslation": "Die neue Chefin ist durchsetzungsstark."
+  },
+  {
+   "word": "ha hjertet på rett sted",
+   "translation": "das Herz am rechten Fleck haben",
+   "partOfSpeech": "phrase",
+   "example": "Hun er streng, men har hjertet på rett sted.",
+   "exampleTranslation": "Sie ist streng, hat aber das Herz am rechten Fleck."
+  },
+  {
+   "word": "holde tunga rett i munnen",
+   "translation": "sich konzentrieren",
+   "partOfSpeech": "phrase",
+   "example": "Her må man holde tunga rett i munnen.",
+   "exampleTranslation": "Hier muss man sich konzentrieren."
+  },
+  {
+   "word": "stikke fingeren i jorda",
+   "translation": "auf den Boden der Tatsachen kommen",
+   "partOfSpeech": "phrase",
+   "example": "Vi må stikke fingeren i jorda – vi har ikke råd.",
+   "exampleTranslation": "Wir müssen realistisch sein – wir können es uns nicht leisten."
+  },
+  {
+   "word": "legge seg flat",
+   "translation": "klein beigeben, sich entschuldigen",
+   "partOfSpeech": "phrase",
+   "example": "Firmaet la seg flat og beklaget.",
+   "exampleTranslation": "Die Firma gab klein bei und entschuldigte sich."
+  },
+  {
+   "word": "ikke løfte en finger",
+   "translation": "keinen Finger rühren",
+   "partOfSpeech": "phrase",
+   "example": "Han løfter ikke en finger hjemme.",
+   "exampleTranslation": "Er rührt zu Hause keinen Finger."
+  },
+  {
+   "word": "ta beina fatt",
+   "translation": "zu Fuß gehen, losmarschieren",
+   "partOfSpeech": "phrase",
+   "example": "Bussen kom ikke, så vi tok beina fatt.",
+   "exampleTranslation": "Der Bus kam nicht, also gingen wir zu Fuß."
+  },
+  {
+   "word": "med hånda på hjertet",
+   "translation": "Hand aufs Herz",
+   "partOfSpeech": "phrase",
+   "example": "Med hånda på hjertet: Har du lest boka?",
+   "exampleTranslation": "Hand aufs Herz: Hast du das Buch gelesen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun fikk kalde føtter og trakk søknaden.",
+   "de": "Sie bekam kalte Füße und zog die Bewerbung zurück."
+  },
+  {
+   "no": "Man trenger bein i nesa for å bli leder.",
+   "de": "Man muss durchsetzungsstark sein, um Chef zu werden."
+  },
+  {
+   "no": "Treneren ba laget stikke fingeren i jorda etter seieren.",
+   "de": "Der Trainer bat die Mannschaft, nach dem Sieg auf dem Boden zu bleiben."
+  },
+  {
+   "no": "Med hånda på hjertet – jeg visste ingenting.",
+   "de": "Hand aufs Herz – ich wusste nichts."
+  },
+  {
+   "no": "Naboen er litt sur, men han har hjertet på rett sted.",
+   "de": "Der Nachbar ist etwas mürrisch, aber er hat das Herz am rechten Fleck."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Før jobbintervjuet",
+   "situation": "Ein Freund macht einem anderen Mut.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Jonas",
+    "B": "Ali"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har så kalde føtter. Kanskje jeg bare dropper intervjuet.",
+     "translation": "Ich habe so kalte Füße. Vielleicht lasse ich das Gespräch einfach sausen."
+    },
+    {
+     "speaker": "B",
+     "text": "Nei da! Du må ha is i magen. Du er perfekt for stillingen.",
+     "translation": "Ach was! Du musst einen kühlen Kopf bewahren. Du passt perfekt auf die Stelle."
+    },
+    {
+     "speaker": "A",
+     "text": "Men sjefen der har visst bein i nesa.",
+     "translation": "Aber der Chef dort soll sehr durchsetzungsstark sein."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er bra. Og med hånda på hjertet: Du har jo også bein i nesa.",
+     "translation": "Das ist gut. Und Hand aufs Herz: Du bist ja auch durchsetzungsstark."
+    },
+    {
+     "speaker": "A",
+     "text": "Ok. Jeg skal holde tunga rett i munnen og svare rolig.",
+     "translation": "Okay. Ich werde mich konzentrieren und ruhig antworten."
+    },
+    {
+     "speaker": "B",
+     "text": "Sånn ja! Lykke til!",
+     "translation": "So ist es richtig! Viel Glück!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M11-L01-E01",
+   "type": "choose_word",
+   "sentence": "Keeperen hadde is i ___.",
+   "sentenceTranslation": "Der Torwart bewahrte einen kühlen Kopf.",
+   "options": [
+    "magen",
+    "hodet",
+    "hjertet"
+   ],
+   "answer": "magen",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E02",
+   "type": "choose_word",
+   "sentence": "Han fikk kalde ___ før bryllupet.",
+   "sentenceTranslation": "Er bekam vor der Hochzeit kalte Füße.",
+   "options": [
+    "føtter",
+    "hender",
+    "ører"
+   ],
+   "answer": "føtter",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E03",
+   "type": "choose_word",
+   "sentence": "Den nye sjefen har bein i ___.",
+   "sentenceTranslation": "Die neue Chefin ist durchsetzungsstark.",
+   "options": [
+    "nesa",
+    "armen",
+    "ryggen"
+   ],
+   "answer": "nesa",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han løfter ikke en ___ hjemme.",
+   "sentenceTranslation": "Er rührt zu Hause keinen Finger.",
+   "options": [
+    "finger",
+    "hånd",
+    "fot"
+   ],
+   "answer": "finger",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi må stikke ___ i jorda.",
+   "sentenceTranslation": "Wir müssen realistisch sein.",
+   "options": [
+    "fingeren",
+    "hånda",
+    "foten"
+   ],
+   "answer": "fingeren",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E06",
+   "type": "choose_word",
+   "sentence": "Her må man holde tunga rett i ___.",
+   "sentenceTranslation": "Hier muss man sich konzentrieren.",
+   "options": [
+    "munnen",
+    "magen",
+    "hodet"
+   ],
+   "answer": "munnen",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Firmaet la seg flat»?",
+   "questionLang": "de",
+   "options": [
+    "Die Firma gab klein bei.",
+    "Die Firma ging pleite.",
+    "Die Firma machte Urlaub."
+   ],
+   "answer": "Die Firma gab klein bei.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E08",
+   "type": "choose_word",
+   "prompt": "Situation",
+   "question": "Welches Idiom passt zu jemandem, der in Stress ruhig bleibt?",
+   "questionLang": "de",
+   "options": [
+    "ha is i magen",
+    "få kalde føtter",
+    "legge seg flat"
+   ],
+   "answer": "ha is i magen",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg tør ikke holde talen i morgen.",
+     "translation": "Ich traue mich nicht, morgen die Rede zu halten."
+    }
+   ],
+   "options": [
+    "Ikke få kalde føtter nå! Du klarer det.",
+    "Ta beina fatt!",
+    "Legg deg flat!"
+   ],
+   "answer": "Ikke få kalde føtter nå! Du klarer det.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi kjøper en hytte til fem millioner!",
+     "translation": "Wir kaufen eine Hütte für fünf Millionen!"
+    }
+   ],
+   "options": [
+    "Nå må dere stikke fingeren i jorda.",
+    "Dere har is i magen.",
+    "Med hånda på hjertet."
+   ],
+   "answer": "Nå må dere stikke fingeren i jorda.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E11",
+   "type": "fix_error",
+   "question": "Hun har is i hodet under eksamen.",
+   "accepted": [
+    "Hun har is i magen under eksamen."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: is i magen.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E12",
+   "type": "fix_error",
+   "question": "Han løftet ikke en hånd for å hjelpe.",
+   "accepted": [
+    "Han løftet ikke en finger for å hjelpe."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: en finger.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E13",
+   "type": "fix_error",
+   "question": "Han har bein i armen og får alltid viljen sin.",
+   "accepted": [
+    "Han har bein i nesa og får alltid viljen sin."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: bein i nesa.",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E14",
+   "type": "translate_to_no",
+   "question": "Er bekam kalte Füße.",
+   "accepted": [
+    "Han fikk kalde føtter."
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E15",
+   "type": "translate_to_no",
+   "question": "Hand aufs Herz: Hast du es vergessen?",
+   "accepted": [
+    "Med hånda på hjertet: Har du glemt det?",
+    "Med hånden på hjertet: Har du glemt det?"
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E16",
+   "type": "translate_to_no",
+   "question": "Er rührt keinen Finger.",
+   "accepted": [
+    "Han løfter ikke en finger.",
+    "Han rører ikke en finger."
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E17",
+   "type": "translate_to_de",
+   "question": "Naboen er litt sur, men han har hjertet på rett sted.",
+   "accepted": [
+    "Der Nachbar ist etwas mürrisch, aber er hat das Herz am rechten Fleck.",
+    "Der Nachbar ist etwas grummelig, aber er hat das Herz am rechten Fleck."
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E18",
+   "type": "word_input",
+   "question": "einen kühlen Kopf bewahren",
+   "accepted": [
+    "ha is i magen"
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E19",
+   "type": "word_input",
+   "question": "klein beigeben",
+   "accepted": [
+    "legge seg flat"
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E20",
+   "type": "word_input",
+   "question": "zu Fuß losgehen",
+   "accepted": [
+    "ta beina fatt"
+   ],
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M11-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was rät Ali seinem Freund?",
+   "audio": "Du må ha is i magen. Du er perfekt for stillingen.",
+   "options": [
+    "Ruhig zu bleiben",
+    "Abzusagen",
+    "Sich zu entschuldigen"
+   ],
+   "answer": "Ruhig zu bleiben"
+  },
+  {
+   "id": "B2-M11-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was will Jonas tun?",
+   "audio": "Jeg skal holde tunga rett i munnen og svare rolig.",
+   "options": [
+    "Sich konzentrieren und ruhig antworten",
+    "Viel reden",
+    "Nach Hause gehen"
+   ],
+   "answer": "Sich konzentrieren und ruhig antworten"
+  },
+  {
+   "id": "B2-M11-L01-E23",
+   "type": "dictation",
+   "audio": "Keeperen hadde is i magen og reddet straffesparket.",
+   "explanation": "Der Torwart bewahrte einen kühlen Kopf und hielt den Elfmeter."
+  },
+  {
+   "id": "B2-M11-L01-E24",
+   "type": "dictation",
+   "audio": "Han fikk kalde føtter og trakk søknaden.",
+   "explanation": "Er bekam kalte Füße und zog die Bewerbung zurück."
+  },
+  {
+   "id": "B2-M11-L01-E25",
+   "type": "describe_situation",
+   "task": "Beschreibe zwei Menschen, die du kennst (Kollege, Familienmitglied, Trainer …), in 6–8 Sätzen. Benutze mindestens vier Redewendungen mit Körperteilen.",
+   "useWords": [
+    "ha bein i nesa",
+    "ha hjertet på rett sted",
+    "ha is i magen",
+    "ikke løfte en finger",
+    "få kalde føtter"
+   ],
+   "sample": "Min gamle håndballtrener, Grete, hadde virkelig bein i nesa. Hun krevde mye, men hun hadde hjertet på rett sted og tok seg alltid tid til oss. I viktige kamper hadde hun is i magen, selv når vi lå under. Broren min er helt annerledes. Hjemme løfter han ikke en finger, og han får kalde føtter hver gang han skal ta en beslutning. Men med hånda på hjertet: Han er den morsomste personen jeg kjenner.",
+   "criteria": [
+    "Vier Redewendungen korrekt.",
+    "Anschauliche Beschreibung."
+   ]
+  },
+  {
+   "id": "B2-M11-L01-E26",
+   "type": "speak_record",
+   "text": "Ikke få kalde føtter nå – du må ha is i magen!",
+   "translation": "Bekomm jetzt keine kalten Füße – du musst einen kühlen Kopf bewahren!"
+  }
+ ]
+}

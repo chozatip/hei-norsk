@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T05:10:22.628Z",
- "lessons": 261,
- "uniqueWords": 1962,
- "handExercises": 5712,
+ "generatedAt": "2026-12-17T06:15:20.335Z",
+ "lessons": 276,
+ "uniqueWords": 2079,
+ "handExercises": 6099,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 475,
-  "choose_word": 1378,
+  "listen_choice": 505,
+  "choose_word": 1491,
   "listen_input": 40,
-  "speak_record": 270,
-  "open_question": 100,
-  "word_input": 407,
-  "fix_error": 579,
+  "speak_record": 285,
+  "open_question": 102,
+  "word_input": 455,
+  "fix_error": 622,
   "choose_translation": 8,
-  "dictation": 492,
-  "translate_to_de": 212,
-  "translate_to_no": 794,
-  "build_sentence": 116,
-  "dialogue_continue": 68,
-  "dialogue_build": 20,
-  "write_message": 35,
-  "describe_situation": 40,
+  "dictation": 522,
+  "translate_to_de": 227,
+  "translate_to_no": 839,
+  "build_sentence": 120,
+  "dialogue_continue": 82,
+  "dialogue_build": 25,
+  "write_message": 37,
+  "describe_situation": 41,
   "choose_preposition": 50,
   "gap_fill": 27,
-  "reading": 94,
+  "reading": 104,
   "verb_conjugation": 134,
   "noun_form": 41,
-  "retell": 13,
-  "make_question": 169,
+  "retell": 14,
+  "make_question": 174,
   "make_negation": 10,
   "adjective_agreement": 57,
   "change_tense": 37,
-  "write_essay": 29,
-  "write_letter": 17
+  "write_essay": 32,
+  "write_letter": 18
  },
  "byLevel": {
   "A1": {
@@ -126,7 +126,7 @@
    "exercises": 2247
   },
   "B2": {
-   "lessons": 30,
+   "lessons": 45,
    "modules": [
     1,
     2,
@@ -137,10 +137,15 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
    ],
-   "words": 301,
-   "exercises": 775
+   "words": 448,
+   "exercises": 1162
   }
  },
  "lessonList": [
@@ -1967,6 +1972,111 @@
   {
    "id": "B2-M10-L03",
    "title": "Rar, snill, gift: falsche Freunde",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M11-L01",
+   "title": "Is i magen: Redewendungen mit Körperteilen",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M11-L02",
+   "title": "Å være på bærtur: Bilder aus der Natur",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M11-L03",
+   "title": "Øvelse gjør mester: Sprichwörter",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M12-L01",
+   "title": "Altså, liksom, sånn: wie Norweger wirklich reden",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M12-L02",
+   "title": "Digg, sykt, chille: Jugendsprache",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M12-L03",
+   "title": "Har'kke tid, mvh: gesprochene Kurzformen und Chat",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M13-L01",
+   "title": "Du, De eller dere? Anrede im Norwegischen",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M13-L02",
+   "title": "Få eller motta? Wörter in zwei Registern",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M13-L03",
+   "title": "Stilbrudd: den Ton treffen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M14-L01",
+   "title": "Påstand, begrunnelse, eksempel",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M14-L02",
+   "title": "Riktignok … men: Gegenargumente aufgreifen",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M14-L03",
+   "title": "Hersketeknikker og stråmenn",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M15-L01",
+   "title": "Ordet er ditt: eine Debatte leiten",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M15-L02",
+   "title": "Delvis enig: Standpunkte nuancieren",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M15-L03",
+   "title": "Hva mener du konkret? Nachfragen in Debatten",
    "words": 10,
    "exercises": 26,
    "dialogues": 0

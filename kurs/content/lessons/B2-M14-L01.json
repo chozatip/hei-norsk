@@ -1,0 +1,591 @@
+{
+ "id": "B2-M14-L01",
+ "level": "B2",
+ "module": 14,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Påstand, begrunnelse, eksempel",
+ "objectives": [
+  "Ein Argument aus Behauptung, Begründung und Beispiel aufbauen",
+  "Argumente mit Strukturwörtern ordnen und gewichten",
+  "Einen argumentativen Absatz klar gliedern"
+ ],
+ "prerequisites": [
+  "B2-M13-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-argumentstruktur",
+   "title": "Aufbau eines Arguments",
+   "explanation": [
+    "Ein gutes Argument hat drei Teile: Påstand (Behauptung) – Begrunnelse (Begründung) – Eksempel / belegg (Beispiel, Beleg).",
+    "Påstand: Jeg mener at … / Det er klart at … – Begrunnelse: fordi …, ettersom …, grunnen er at … – Eksempel: For eksempel …, Et eksempel på dette er …, Ifølge SSB …",
+    "Reihenfolge: For det første … For det andre … For det tredje … – Dessuten … / I tillegg … – Ikke minst … (nicht zuletzt) – Det viktigste argumentet er …",
+    "Gewichten: Et sterkt argument er … – Et annet poeng er … – Det tyngste argumentet er … (das gewichtigste)",
+    "Abschluss: Alt i alt … / Avslutningsvis vil jeg si at … / Derfor mener jeg at …"
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Formulierungen"
+    ],
+    "rows": [
+     [
+      "Behauptung",
+      "Jeg mener at … / Det er tydelig at …"
+     ],
+     [
+      "Begründung",
+      "fordi … / Grunnen er at …"
+     ],
+     [
+      "Beispiel",
+      "For eksempel … / Et eksempel på dette er …"
+     ],
+     [
+      "Reihung",
+      "For det første … / For det andre … / Dessuten …"
+     ],
+     [
+      "Gewichtung",
+      "Ikke minst … / Det tyngste argumentet er …"
+     ],
+     [
+      "Schluss",
+      "Alt i alt … / Avslutningsvis …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg mener at byen bør bli bilfri, fordi luften blir renere. Et eksempel på dette er Oslo sentrum.",
+     "de": "Ich finde, dass die Stadt autofrei werden sollte, weil die Luft sauberer wird. Ein Beispiel dafür ist die Osloer Innenstadt."
+    },
+    {
+     "no": "For det første er det billigere. For det andre er det bedre for miljøet.",
+     "de": "Erstens ist es billiger. Zweitens ist es besser für die Umwelt."
+    },
+    {
+     "no": "Ikke minst sparer vi mye tid.",
+     "de": "Nicht zuletzt sparen wir viel Zeit."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "For det første, det er billig.",
+     "right": "For det første er det billig.",
+     "why": "Nach Einleitung: Inversion."
+    },
+    {
+     "wrong": "Jeg mener at det er bra. Punktum.",
+     "right": "Jeg mener at det er bra, fordi …",
+     "why": "Behauptung braucht Begründung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "påstand",
+   "gender": "m",
+   "translation": "Behauptung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "påstanden",
+    "indefPl": "påstander",
+    "defPl": "påstandene"
+   },
+   "example": "Det er en påstand uten bevis.",
+   "exampleTranslation": "Das ist eine Behauptung ohne Beweis."
+  },
+  {
+   "word": "begrunnelse",
+   "gender": "m",
+   "translation": "Begründung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "begrunnelsen",
+    "indefPl": "begrunnelser",
+    "defPl": "begrunnelsene"
+   },
+   "example": "Hva er begrunnelsen din?",
+   "exampleTranslation": "Was ist deine Begründung?"
+  },
+  {
+   "word": "belegg",
+   "gender": "n",
+   "translation": "Beleg",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "belegget",
+    "indefPl": "belegg",
+    "defPl": "beleggene"
+   },
+   "example": "Har du belegg for det?",
+   "exampleTranslation": "Hast du einen Beleg dafür?"
+  },
+  {
+   "word": "poeng",
+   "gender": "n",
+   "translation": "Punkt, Pointe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "poenget",
+    "indefPl": "poeng",
+    "defPl": "poengene"
+   },
+   "example": "Det er et godt poeng.",
+   "exampleTranslation": "Das ist ein guter Punkt."
+  },
+  {
+   "word": "bevis",
+   "gender": "n",
+   "translation": "Beweis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beviset",
+    "indefPl": "bevis",
+    "defPl": "bevisene"
+   },
+   "example": "Politiet mangler bevis.",
+   "exampleTranslation": "Der Polizei fehlen Beweise."
+  },
+  {
+   "word": "begrunne",
+   "translation": "begründen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begrunner",
+    "preteritum": "begrunnet",
+    "perfektum": "har begrunnet"
+   },
+   "example": "Du må begrunne svaret ditt.",
+   "exampleTranslation": "Du musst deine Antwort begründen."
+  },
+  {
+   "word": "underbygge",
+   "translation": "untermauern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "underbygger",
+    "preteritum": "underbygde",
+    "perfektum": "har underbygd"
+   },
+   "example": "Hun underbygde påstanden med tall.",
+   "exampleTranslation": "Sie untermauerte die Behauptung mit Zahlen."
+  },
+  {
+   "word": "tung",
+   "translation": "schwer, gewichtig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tungt",
+    "plural": "tunge",
+    "comp": "tyngre",
+    "sup": "tyngst"
+   },
+   "example": "Det tyngste argumentet er prisen.",
+   "exampleTranslation": "Das gewichtigste Argument ist der Preis."
+  },
+  {
+   "word": "ikke minst",
+   "translation": "nicht zuletzt",
+   "partOfSpeech": "phrase",
+   "example": "Ikke minst er det billigere.",
+   "exampleTranslation": "Nicht zuletzt ist es billiger."
+  },
+  {
+   "word": "for det første",
+   "translation": "erstens",
+   "partOfSpeech": "phrase",
+   "example": "For det første er det for dyrt.",
+   "exampleTranslation": "Erstens ist es zu teuer."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva er belegget for denne påstanden?",
+   "de": "Was ist der Beleg für diese Behauptung?"
+  },
+  {
+   "no": "Et annet poeng er at mange mangler tid.",
+   "de": "Ein weiterer Punkt ist, dass vielen die Zeit fehlt."
+  },
+  {
+   "no": "Ifølge SSB har antall elbiler økt kraftig.",
+   "de": "Laut Statistik Norwegen ist die Zahl der E-Autos stark gestiegen."
+  },
+  {
+   "no": "Det tyngste argumentet mot forslaget er kostnaden.",
+   "de": "Das gewichtigste Argument gegen den Vorschlag sind die Kosten."
+  },
+  {
+   "no": "Avslutningsvis vil jeg si at fordelene er større enn ulempene.",
+   "de": "Abschließend möchte ich sagen, dass die Vorteile größer sind als die Nachteile."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M14-L01-E01",
+   "type": "reading",
+   "title": "Fire dagers arbeidsuke?",
+   "text": [
+    {
+     "no": "Jeg mener at Norge bør innføre fire dagers arbeidsuke.",
+     "de": "Ich finde, dass Norwegen die Vier-Tage-Woche einführen sollte."
+    },
+    {
+     "no": "For det første blir folk mer produktive når de er uthvilte. Et forsøk på Island viste at produktiviteten holdt seg eller økte.",
+     "de": "Erstens werden Menschen produktiver, wenn sie ausgeruht sind. Ein Versuch in Island zeigte, dass die Produktivität gleich blieb oder stieg."
+    },
+    {
+     "no": "For det andre får foreldre mer tid med barna sine.",
+     "de": "Zweitens haben Eltern mehr Zeit mit ihren Kindern."
+    },
+    {
+     "no": "Ikke minst kan færre arbeidsdager redusere sykefraværet, som koster samfunnet milliarder hvert år.",
+     "de": "Nicht zuletzt können weniger Arbeitstage den Krankenstand senken, der die Gesellschaft jedes Jahr Milliarden kostet."
+    },
+    {
+     "no": "Alt i alt tror jeg at både arbeidstakere og arbeidsgivere vil tjene på en kortere uke.",
+     "de": "Alles in allem glaube ich, dass sowohl Arbeitnehmer als auch Arbeitgeber von einer kürzeren Woche profitieren."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welcher Beleg wird genannt?",
+     "options": [
+      "Ein Versuch in Island",
+      "Eine Studie aus Schweden",
+      "Eine Umfrage in Oslo"
+     ],
+     "answer": "Ein Versuch in Island"
+    },
+    {
+     "q": "Was ist das zweite Argument?",
+     "options": [
+      "Mehr Zeit für Kinder",
+      "Weniger Verkehr",
+      "Höhere Löhne"
+     ],
+     "answer": "Mehr Zeit für Kinder"
+    },
+    {
+     "q": "Was kostet die Gesellschaft Milliarden?",
+     "options": [
+      "Der Krankenstand",
+      "Die Kinderbetreuung",
+      "Die Überstunden"
+     ],
+     "answer": "Der Krankenstand"
+    }
+   ]
+  },
+  {
+   "id": "B2-M14-L01-E02",
+   "type": "choose_word",
+   "sentence": "For det første ___ det billigere.",
+   "sentenceTranslation": "Erstens ist es billiger.",
+   "options": [
+    "er",
+    "det er",
+    "være"
+   ],
+   "answer": "er",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E03",
+   "type": "choose_word",
+   "sentence": "Har du ___ for det?",
+   "sentenceTranslation": "Hast du einen Beleg dafür?",
+   "options": [
+    "belegg",
+    "begrunn",
+    "påstå"
+   ],
+   "answer": "belegg",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E04",
+   "type": "choose_word",
+   "sentence": "Du må ___ svaret ditt.",
+   "sentenceTranslation": "Du musst deine Antwort begründen.",
+   "options": [
+    "begrunne",
+    "begrunnelse",
+    "grunne"
+   ],
+   "answer": "begrunne",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ minst sparer vi tid.",
+   "sentenceTranslation": "Nicht zuletzt sparen wir Zeit.",
+   "options": [
+    "Ikke",
+    "Ingen",
+    "Aldri"
+   ],
+   "answer": "Ikke",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det ___ argumentet er prisen.",
+   "sentenceTranslation": "Das gewichtigste Argument ist der Preis.",
+   "options": [
+    "tyngste",
+    "tungeste",
+    "tyngre"
+   ],
+   "answer": "tyngste",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E07",
+   "type": "choose_word",
+   "sentence": "Det er et godt ___.",
+   "sentenceTranslation": "Das ist ein guter Punkt.",
+   "options": [
+    "poeng",
+    "punktum",
+    "point"
+   ],
+   "answer": "poeng",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E08",
+   "type": "choose_word",
+   "prompt": "Struktur",
+   "question": "Welcher Teil fehlt in: «Jeg mener at skolemat er viktig. For eksempel spiser mange barn ikke frokost.»?",
+   "questionLang": "de",
+   "options": [
+    "Die Begründung",
+    "Die Behauptung",
+    "Das Beispiel"
+   ],
+   "answer": "Die Begründung",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E09",
+   "type": "choose_word",
+   "prompt": "Beleg",
+   "question": "Was ist ein Beleg?",
+   "questionLang": "de",
+   "options": [
+    "Ifølge SSB røyker 8 prosent daglig.",
+    "Jeg synes røyking er ekkelt.",
+    "Alle vet at røyking er farlig."
+   ],
+   "answer": "Ifølge SSB røyker 8 prosent daglig.",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E10",
+   "type": "build_sentence",
+   "question": "Erstens ist es zu teuer.",
+   "tokens": [
+    "For",
+    "det",
+    "første",
+    "er",
+    "det",
+    "for",
+    "dyrt",
+    "."
+   ],
+   "distractors": [
+    "det er"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E11",
+   "type": "build_sentence",
+   "question": "Ein Beispiel dafür ist Bergen.",
+   "tokens": [
+    "Et",
+    "eksempel",
+    "på",
+    "dette",
+    "er",
+    "Bergen",
+    "."
+   ],
+   "distractors": [
+    "for",
+    "av"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E12",
+   "type": "fix_error",
+   "question": "For det andre, det er bedre for miljøet.",
+   "accepted": [
+    "For det andre er det bedre for miljøet."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach Einleitung.",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E13",
+   "type": "fix_error",
+   "question": "Ikke minst, vi sparer penger.",
+   "accepted": [
+    "Ikke minst sparer vi penger."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach Einleitung.",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E14",
+   "type": "fix_error",
+   "question": "Et eksempel av dette er Island.",
+   "accepted": [
+    "Et eksempel på dette er Island."
+   ],
+   "errorKind": "preposition",
+   "explanation": "eksempel på.",
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E15",
+   "type": "translate_to_no",
+   "question": "Was ist deine Begründung?",
+   "accepted": [
+    "Hva er begrunnelsen din?",
+    "Hva er din begrunnelse?"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E16",
+   "type": "translate_to_no",
+   "question": "Nicht zuletzt ist es besser für die Umwelt.",
+   "accepted": [
+    "Ikke minst er det bedre for miljøet."
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E17",
+   "type": "translate_to_no",
+   "question": "Sie untermauerte die Behauptung mit Zahlen.",
+   "accepted": [
+    "Hun underbygde påstanden med tall.",
+    "Hun underbygget påstanden med tall."
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E18",
+   "type": "translate_to_de",
+   "question": "Avslutningsvis vil jeg si at fordelene er større enn ulempene.",
+   "accepted": [
+    "Abschließend möchte ich sagen, dass die Vorteile größer sind als die Nachteile."
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E19",
+   "type": "word_input",
+   "question": "Behauptung",
+   "accepted": [
+    "påstand"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E20",
+   "type": "word_input",
+   "question": "Beweis",
+   "accepted": [
+    "bevis"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E21",
+   "type": "word_input",
+   "question": "untermauern",
+   "accepted": [
+    "underbygge"
+   ],
+   "rule": "B2-argumentstruktur"
+  },
+  {
+   "id": "B2-M14-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wofür argumentiert der Text?",
+   "audio": "Jeg mener at Norge bør innføre fire dagers arbeidsuke.",
+   "options": [
+    "Für die Vier-Tage-Woche",
+    "Für mehr Urlaub",
+    "Für längere Arbeitstage"
+   ],
+   "answer": "Für die Vier-Tage-Woche"
+  },
+  {
+   "id": "B2-M14-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was zeigte der Versuch?",
+   "audio": "Et forsøk på Island viste at produktiviteten holdt seg eller økte.",
+   "options": [
+    "Die Produktivität blieb gleich oder stieg.",
+    "Die Produktivität sank.",
+    "Es gab keinen Effekt."
+   ],
+   "answer": "Die Produktivität blieb gleich oder stieg."
+  },
+  {
+   "id": "B2-M14-L01-E24",
+   "type": "dictation",
+   "audio": "For det første blir folk mer produktive.",
+   "explanation": "Erstens werden die Leute produktiver."
+  },
+  {
+   "id": "B2-M14-L01-E25",
+   "type": "dictation",
+   "audio": "Det tyngste argumentet mot forslaget er kostnaden.",
+   "explanation": "Das gewichtigste Argument gegen den Vorschlag sind die Kosten."
+  },
+  {
+   "id": "B2-M14-L01-E26",
+   "type": "write_essay",
+   "task": "Sollte Schulessen in Norwegen kostenlos sein? Schreibe einen argumentativen Text (100–130 Wörter) mit Einleitung, drei Argumenten (je Behauptung, Begründung, Beispiel/Beleg) und Schluss.",
+   "useWords": [
+    "Jeg mener at",
+    "For det første",
+    "fordi",
+    "Et eksempel på dette er",
+    "Ikke minst",
+    "Alt i alt"
+   ],
+   "sample": "I Norge har elevene matpakke, men mange land har gratis skolemat. Jeg mener at Norge også bør innføre det. For det første lærer barn bedre når de er mette, fordi hjernen trenger energi. Et eksempel på dette er Finland, der elevene får varm lunsj hver dag og gjør det godt i internasjonale tester. For det andre gjør gratis skolemat skolen mer rettferdig, ettersom ikke alle familier har råd til sunn mat. Ikke minst kan felles måltider styrke fellesskapet i klassen. Det koster riktignok mye, men det er en investering i fremtiden. Alt i alt er fordelene større enn kostnadene.",
+   "criteria": [
+    "Klare Struktur.",
+    "Drei vollständige Argumente.",
+    "Strukturwörter mit Inversion."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M14-L01-E27",
+   "type": "speak_record",
+   "text": "For det første er det billigere, og ikke minst er det bedre for miljøet.",
+   "translation": "Erstens ist es billiger, und nicht zuletzt ist es besser für die Umwelt."
+  }
+ ]
+}

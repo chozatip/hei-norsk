@@ -1,0 +1,577 @@
+{
+ "id": "B2-M15-L03",
+ "level": "B2",
+ "module": 15,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hva mener du konkret? Nachfragen in Debatten",
+ "objectives": [
+  "Präzisierende Nachfragen stellen",
+  "Ausweichende Antworten erkennen und ansprechen",
+  "Konsequenzen einer Aussage aufzeigen («Betyr det at …?»)"
+ ],
+ "prerequisites": [
+  "B2-M15-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-oppfolging",
+   "title": "Nachfragen und Konfrontieren",
+   "explanation": [
+    "Präzisieren lassen: Hva mener du konkret med …? – Kan du utdype det? – Kan du gi et eksempel? – Hva legger du i ordet …?",
+    "Konsequenz aufzeigen: Betyr det at …? – Så hvis jeg forstår deg riktig, mener du at …? – Hva blir konsekvensen av det?",
+    "Ausweichen ansprechen: Du svarte ikke på spørsmålet. – Jeg spurte om …, ikke om … – La meg gjenta spørsmålet.",
+    "Belege einfordern: Hvor har du de tallene fra? – Hva bygger du det på?",
+    "Höflich bleiben: Nachfragen sind in norwegischen Debatten normal und kein Angriff. Ein ruhiger Ton wirkt stärker als ein lauter."
+   ],
+   "table": {
+    "head": [
+     "Ziel",
+     "Frage"
+    ],
+    "rows": [
+     [
+      "präzisieren",
+      "Hva mener du konkret med …?"
+     ],
+     [
+      "vertiefen",
+      "Kan du utdype det?"
+     ],
+     [
+      "Konsequenz",
+      "Betyr det at …?"
+     ],
+     [
+      "zusammenfassen",
+      "Hvis jeg forstår deg riktig …"
+     ],
+     [
+      "Ausweichen",
+      "Du svarte ikke på spørsmålet."
+     ],
+     [
+      "Beleg",
+      "Hva bygger du det på?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du snakker om «store kutt». Hva mener du konkret?",
+     "de": "Du sprichst von «großen Kürzungen». Was meinst du konkret?"
+    },
+    {
+     "no": "Betyr det at skolen må stenge?",
+     "de": "Heißt das, dass die Schule schließen muss?"
+    },
+    {
+     "no": "Med respekt: Du svarte ikke på spørsmålet.",
+     "de": "Bei allem Respekt: Du hast die Frage nicht beantwortet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hva mener du konkret om?",
+     "right": "Hva mener du konkret med det?",
+     "why": "mene med (meinen mit)."
+    },
+    {
+     "wrong": "Kan du utdype om det?",
+     "right": "Kan du utdype det?",
+     "why": "utdype + Objekt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "utdype",
+   "translation": "vertiefen, näher erläutern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utdyper",
+    "preteritum": "utdypet",
+    "perfektum": "har utdypet"
+   },
+   "example": "Kan du utdype det?",
+   "exampleTranslation": "Kannst du das näher erläutern?"
+  },
+  {
+   "word": "presisere",
+   "translation": "präzisieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "presiserer",
+    "preteritum": "presiserte",
+    "perfektum": "har presisert"
+   },
+   "example": "La meg presisere hva jeg mener.",
+   "exampleTranslation": "Lass mich präzisieren, was ich meine."
+  },
+  {
+   "word": "unnvike",
+   "translation": "ausweichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "unnviker",
+    "preteritum": "unnvek",
+    "perfektum": "har unnveket"
+   },
+   "example": "Politikeren unnvek spørsmålet.",
+   "exampleTranslation": "Der Politiker wich der Frage aus."
+  },
+  {
+   "word": "bygge på",
+   "translation": "sich stützen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bygger på",
+    "preteritum": "bygde på",
+    "perfektum": "har bygd på"
+   },
+   "example": "Hva bygger du det på?",
+   "exampleTranslation": "Worauf stützt du das?"
+  },
+  {
+   "word": "gjenta",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjentar",
+    "preteritum": "gjentok",
+    "perfektum": "har gjentatt"
+   },
+   "example": "La meg gjenta spørsmålet.",
+   "exampleTranslation": "Lass mich die Frage wiederholen."
+  },
+  {
+   "word": "konsekvens",
+   "gender": "m",
+   "translation": "Konsequenz, Folge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konsekvensen",
+    "indefPl": "konsekvenser",
+    "defPl": "konsekvensene"
+   },
+   "example": "Hva blir konsekvensen?",
+   "exampleTranslation": "Was ist die Folge?"
+  },
+  {
+   "word": "kutt",
+   "gender": "n",
+   "translation": "Kürzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kuttet",
+    "indefPl": "kutt",
+    "defPl": "kuttene"
+   },
+   "example": "Det blir kutt i budsjettet.",
+   "exampleTranslation": "Es gibt Kürzungen im Haushalt."
+  },
+  {
+   "word": "konkret",
+   "translation": "konkret",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "konkret",
+    "plural": "konkrete"
+   },
+   "example": "Gi et konkret eksempel.",
+   "exampleTranslation": "Gib ein konkretes Beispiel."
+  },
+  {
+   "word": "vag",
+   "translation": "vage, unklar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vagt",
+    "plural": "vage"
+   },
+   "example": "Svaret var veldig vagt.",
+   "exampleTranslation": "Die Antwort war sehr vage."
+  },
+  {
+   "word": "med respekt",
+   "translation": "bei allem Respekt",
+   "partOfSpeech": "phrase",
+   "example": "Med respekt, det stemmer ikke.",
+   "exampleTranslation": "Bei allem Respekt, das stimmt nicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva legger du i ordet «rettferdig»?",
+   "de": "Was verstehst du unter dem Wort «gerecht»?"
+  },
+  {
+   "no": "Så hvis jeg forstår deg riktig, vil du øke skatten?",
+   "de": "Wenn ich dich richtig verstehe, willst du also die Steuern erhöhen?"
+  },
+  {
+   "no": "Hvor har du de tallene fra?",
+   "de": "Woher hast du diese Zahlen?"
+  },
+  {
+   "no": "Jeg spurte om prisen, ikke om kvaliteten.",
+   "de": "Ich habe nach dem Preis gefragt, nicht nach der Qualität."
+  },
+  {
+   "no": "Svaret hans var så vagt at ingen ble klokere.",
+   "de": "Seine Antwort war so vage, dass niemand schlauer wurde."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M15-L03-E01",
+   "type": "reading",
+   "title": "Intervju i Dagsnytt 18",
+   "text": [
+    {
+     "no": "Journalist: Statsråden sier at regjeringen vil «styrke helsevesenet». Hva betyr det konkret?",
+     "de": "Journalistin: Die Ministerin sagt, die Regierung wolle «das Gesundheitswesen stärken». Was bedeutet das konkret?"
+    },
+    {
+     "no": "Statsråd: Vi skal jobbe for et godt og trygt helsevesen for alle.",
+     "de": "Ministerin: Wir werden für ein gutes und sicheres Gesundheitswesen für alle arbeiten."
+    },
+    {
+     "no": "Journalist: Med respekt, du svarte ikke på spørsmålet. Blir det flere sykepleiere?",
+     "de": "Journalistin: Bei allem Respekt, Sie haben die Frage nicht beantwortet. Gibt es mehr Pflegekräfte?"
+    },
+    {
+     "no": "Statsråd: Vi har satt av 500 millioner til nye stillinger.",
+     "de": "Ministerin: Wir haben 500 Millionen für neue Stellen vorgesehen."
+    },
+    {
+     "no": "Journalist: Betyr det at alle sykehus får flere ansatte?",
+     "de": "Journalistin: Heißt das, dass alle Krankenhäuser mehr Personal bekommen?"
+    },
+    {
+     "no": "Statsråd: Det betyr at sykehusene med størst behov prioriteres.",
+     "de": "Ministerin: Das bedeutet, dass die Krankenhäuser mit dem größten Bedarf Vorrang haben."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum hakt die Journalistin nach?",
+     "options": [
+      "Die erste Antwort war vage.",
+      "Die Ministerin war unhöflich.",
+      "Die Zeit war um."
+     ],
+     "answer": "Die erste Antwort war vage."
+    },
+    {
+     "q": "Wie viel Geld ist vorgesehen?",
+     "options": [
+      "500 Millionen",
+      "50 Millionen",
+      "5 Milliarden"
+     ],
+     "answer": "500 Millionen"
+    },
+    {
+     "q": "Bekommen alle Krankenhäuser mehr Personal?",
+     "options": [
+      "Nein, die mit dem größten Bedarf zuerst",
+      "Ja, alle",
+      "Nein, keines"
+     ],
+     "answer": "Nein, die mit dem größten Bedarf zuerst"
+    }
+   ]
+  },
+  {
+   "id": "B2-M15-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hva mener du konkret ___ det?",
+   "sentenceTranslation": "Was meinst du konkret damit?",
+   "options": [
+    "med",
+    "om",
+    "på"
+   ],
+   "answer": "med",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E03",
+   "type": "choose_word",
+   "sentence": "Kan du ___ det?",
+   "sentenceTranslation": "Kannst du das näher erläutern?",
+   "options": [
+    "utdype",
+    "utdypet",
+    "dype ut"
+   ],
+   "answer": "utdype",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E04",
+   "type": "choose_word",
+   "sentence": "Du svarte ikke på ___.",
+   "sentenceTranslation": "Du hast die Frage nicht beantwortet.",
+   "options": [
+    "spørsmålet",
+    "spørsmål",
+    "spørre"
+   ],
+   "answer": "spørsmålet",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hva bygger du det ___?",
+   "sentenceTranslation": "Worauf stützt du das?",
+   "options": [
+    "på",
+    "om",
+    "med"
+   ],
+   "answer": "på",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ det at skolen må stenge?",
+   "sentenceTranslation": "Heißt das, dass die Schule schließen muss?",
+   "options": [
+    "Betyr",
+    "Mener",
+    "Sier"
+   ],
+   "answer": "Betyr",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E07",
+   "type": "choose_word",
+   "sentence": "Svaret var veldig ___.",
+   "sentenceTranslation": "Die Antwort war sehr vage.",
+   "options": [
+    "vagt",
+    "vag",
+    "vage"
+   ],
+   "answer": "vagt",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi skal jobbe for en bedre fremtid for alle.",
+     "translation": "Wir werden für eine bessere Zukunft für alle arbeiten."
+    }
+   ],
+   "options": [
+    "Hva betyr det konkret?",
+    "Takk, det var et klart svar.",
+    "Ordet er ditt."
+   ],
+   "answer": "Hva betyr det konkret?",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Ifølge tallene har kriminaliteten økt med 50 prosent.",
+     "translation": "Laut den Zahlen ist die Kriminalität um 50 Prozent gestiegen."
+    }
+   ],
+   "options": [
+    "Hvor har du de tallene fra?",
+    "Der er vi helt enige.",
+    "Tiden er ute."
+   ],
+   "answer": "Hvor har du de tallene fra?",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E10",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Welche Frage zeigt eine Konsequenz auf?",
+   "questionLang": "de",
+   "options": [
+    "Betyr det at prisene går opp?",
+    "Hva heter du?",
+    "Kan du snakke høyere?"
+   ],
+   "answer": "Betyr det at prisene går opp?",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E11",
+   "type": "fix_error",
+   "question": "Hva mener du konkret om det?",
+   "accepted": [
+    "Hva mener du konkret med det?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "mene med.",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E12",
+   "type": "fix_error",
+   "question": "Kan du utdype om det?",
+   "accepted": [
+    "Kan du utdype det?"
+   ],
+   "errorKind": "extra",
+   "explanation": "utdype + Objekt.",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E13",
+   "type": "fix_error",
+   "question": "Hvor har du de tall fra?",
+   "accepted": [
+    "Hvor har du de tallene fra?"
+   ],
+   "errorKind": "form",
+   "explanation": "de + bestimmte Form.",
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E14",
+   "type": "translate_to_no",
+   "question": "Was verstehst du unter dem Wort «gerecht»?",
+   "accepted": [
+    "Hva legger du i ordet «rettferdig»?",
+    "Hva legger du i ordet rettferdig?"
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wenn ich dich richtig verstehe, willst du also die Steuern erhöhen?",
+   "accepted": [
+    "Så hvis jeg forstår deg riktig, vil du øke skatten?",
+    "Hvis jeg forstår deg riktig, vil du øke skatten?"
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E16",
+   "type": "translate_to_no",
+   "question": "Der Politiker wich der Frage aus.",
+   "accepted": [
+    "Politikeren unnvek spørsmålet.",
+    "Politikeren svarte ikke på spørsmålet."
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E17",
+   "type": "translate_to_de",
+   "question": "Med respekt, du svarte ikke på spørsmålet.",
+   "accepted": [
+    "Bei allem Respekt, du hast die Frage nicht beantwortet.",
+    "Bei allem Respekt, Sie haben die Frage nicht beantwortet."
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E18",
+   "type": "word_input",
+   "question": "präzisieren",
+   "accepted": [
+    "presisere"
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E19",
+   "type": "word_input",
+   "question": "ausweichen",
+   "accepted": [
+    "unnvike"
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E20",
+   "type": "word_input",
+   "question": "Kürzung",
+   "accepted": [
+    "kutt"
+   ],
+   "rule": "B2-oppfolging"
+  },
+  {
+   "id": "B2-M15-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was will die Journalistin wissen?",
+   "audio": "Blir det flere sykepleiere?",
+   "options": [
+    "Ob es mehr Pflegekräfte gibt",
+    "Wann die Wahl ist",
+    "Wie viel ein Arzt verdient"
+   ],
+   "answer": "Ob es mehr Pflegekräfte gibt"
+  },
+  {
+   "id": "B2-M15-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wer hat Vorrang?",
+   "audio": "Sykehusene med størst behov prioriteres.",
+   "options": [
+    "Krankenhäuser mit dem größten Bedarf",
+    "Große Krankenhäuser",
+    "Private Kliniken"
+   ],
+   "answer": "Krankenhäuser mit dem größten Bedarf"
+  },
+  {
+   "id": "B2-M15-L03-E23",
+   "type": "dictation",
+   "audio": "Du snakker om store kutt. Hva mener du konkret?",
+   "explanation": "Du sprichst von großen Kürzungen. Was meinst du konkret?"
+  },
+  {
+   "id": "B2-M15-L03-E24",
+   "type": "dictation",
+   "audio": "Betyr det at alle sykehus får flere ansatte?",
+   "explanation": "Heißt das, dass alle Krankenhäuser mehr Personal bekommen?"
+  },
+  {
+   "id": "B2-M15-L03-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe ein kurzes Radiointerview (8–10 Zeilen) mit einem Bürgermeister, der vage antwortet. Der Journalist fragt mindestens viermal nach (konkret, utdype, Betyr det at …, Du svarte ikke på spørsmålet, Hva bygger du det på?).",
+   "useWords": [
+    "Hva mener du konkret",
+    "Kan du utdype",
+    "Betyr det at",
+    "Du svarte ikke på spørsmålet",
+    "Hva bygger du det på"
+   ],
+   "sample": "J: Ordfører, dere vil «utvikle sentrum». Hva mener du konkret? O: Vi vil skape et levende sentrum for alle. J: Med respekt, du svarte ikke på spørsmålet. Hva skal bygges? O: Vi planlegger et nytt kulturhus. J: Kan du utdype det? Hvor stort blir det, og hva koster det? O: Det blir på 5000 kvadratmeter og koster rundt 400 millioner. J: Betyr det at skatten går opp? O: Nei, vi får statlige midler. J: Hva bygger du det på? O: Vi har fått et foreløpig tilsagn fra departementet.",
+   "criteria": [
+    "Vier Nachfragen.",
+    "Realistischer Interviewstil."
+   ]
+  },
+  {
+   "id": "B2-M15-L03-E26",
+   "type": "speak_record",
+   "text": "Med respekt, du svarte ikke på spørsmålet. Hva mener du konkret?",
+   "translation": "Bei allem Respekt, du hast die Frage nicht beantwortet. Was meinst du konkret?"
+  }
+ ]
+}

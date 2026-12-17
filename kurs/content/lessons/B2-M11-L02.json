@@ -1,0 +1,535 @@
+{
+ "id": "B2-M11-L02",
+ "level": "B2",
+ "module": 11,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Å være på bærtur: Bilder aus der Natur",
+ "objectives": [
+  "Redewendungen mit Tieren und Natur verstehen",
+  "Norwegische und deutsche Bilder vergleichen",
+  "Idiome in Gesprächen natürlich einsetzen"
+ ],
+ "prerequisites": [
+  "B2-M11-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-idiom-natur",
+   "title": "Redewendungen aus Natur und Tierwelt",
+   "explanation": [
+    "Gleiches Bild wie im Deutschen: slå to fluer i en smekk (zwei Fliegen mit einer Klappe schlagen), kjøpe katta i sekken (die Katze im Sack kaufen), ikke se skogen for bare trær (den Wald vor lauter Bäumen nicht sehen), det ligger en hund begravet (da liegt der Hund begraben).",
+    "Anderes Bild: være på bærtur (wörtl. auf Beerentour sein) = auf dem Holzweg sein, total danebenliegen. – gå over bekken etter vann (über den Bach gehen, um Wasser zu holen) = einen unnötigen Umweg machen.",
+    "ro seg i land (sich an Land rudern) = sich aus einer peinlichen Lage herauswinden. – sitte midt i smørøyet (mitten im Butterauge sitzen) = wie die Made im Speck leben.",
+    "bevege seg ut på tynn is = sich aufs Glatteis begeben. – ha mange baller i lufta = viele Dinge gleichzeitig jonglieren.",
+    "Achtung: Die Bilder stimmen nicht immer überein. Wer «auf dem Holzweg» wörtlich übersetzt (*på tømmerveien), wird nicht verstanden."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "være på bærtur",
+      "auf dem Holzweg sein"
+     ],
+     [
+      "gå over bekken etter vann",
+      "umständlich vorgehen"
+     ],
+     [
+      "ro seg i land",
+      "sich herauswinden"
+     ],
+     [
+      "midt i smørøyet",
+      "wie die Made im Speck"
+     ],
+     [
+      "bevege seg ut på tynn is",
+      "sich aufs Glatteis begeben"
+     ],
+     [
+      "slå to fluer i en smekk",
+      "zwei Fliegen mit einer Klappe"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis du tror at det blir billig, er du på bærtur.",
+     "de": "Wenn du glaubst, dass es billig wird, bist du auf dem Holzweg."
+    },
+    {
+     "no": "Politikeren prøvde å ro seg i land etter tabben.",
+     "de": "Der Politiker versuchte, sich nach dem Fehler herauszuwinden."
+    },
+    {
+     "no": "Vi slo to fluer i en smekk og handlet på veien hjem.",
+     "de": "Wir schlugen zwei Fliegen mit einer Klappe und kauften auf dem Heimweg ein."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du er på tømmerveien.",
+     "right": "Du er på bærtur.",
+     "why": "Norwegisches Bild: bærtur."
+    },
+    {
+     "wrong": "slå to fluer med en klaff",
+     "right": "slå to fluer i en smekk",
+     "why": "Feste Form."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "være på bærtur",
+   "translation": "auf dem Holzweg sein",
+   "partOfSpeech": "phrase",
+   "example": "Med det svaret er du helt på bærtur.",
+   "exampleTranslation": "Mit der Antwort liegst du völlig daneben."
+  },
+  {
+   "word": "gå over bekken etter vann",
+   "translation": "einen unnötigen Umweg machen",
+   "partOfSpeech": "phrase",
+   "example": "Hvorfor gå over bekken etter vann? Spør henne direkte!",
+   "exampleTranslation": "Warum so umständlich? Frag sie direkt!"
+  },
+  {
+   "word": "ro seg i land",
+   "translation": "sich herauswinden",
+   "partOfSpeech": "phrase",
+   "example": "Han prøvde å ro seg i land, men ingen trodde ham.",
+   "exampleTranslation": "Er versuchte, sich herauszuwinden, aber niemand glaubte ihm."
+  },
+  {
+   "word": "midt i smørøyet",
+   "translation": "wie die Made im Speck",
+   "partOfSpeech": "phrase",
+   "example": "Hun bor midt i smørøyet, rett ved stranda.",
+   "exampleTranslation": "Sie wohnt wie die Made im Speck, direkt am Strand."
+  },
+  {
+   "word": "bevege seg ut på tynn is",
+   "translation": "sich aufs Glatteis begeben",
+   "partOfSpeech": "phrase",
+   "example": "Nå beveger du deg ut på tynn is.",
+   "exampleTranslation": "Jetzt begibst du dich aufs Glatteis."
+  },
+  {
+   "word": "slå to fluer i en smekk",
+   "translation": "zwei Fliegen mit einer Klappe schlagen",
+   "partOfSpeech": "phrase",
+   "example": "Vi slo to fluer i en smekk.",
+   "exampleTranslation": "Wir schlugen zwei Fliegen mit einer Klappe."
+  },
+  {
+   "word": "kjøpe katta i sekken",
+   "translation": "die Katze im Sack kaufen",
+   "partOfSpeech": "phrase",
+   "example": "Se på bilen først – ikke kjøp katta i sekken!",
+   "exampleTranslation": "Sieh dir das Auto zuerst an – kauf nicht die Katze im Sack!"
+  },
+  {
+   "word": "ha mange baller i lufta",
+   "translation": "viele Dinge gleichzeitig machen",
+   "partOfSpeech": "phrase",
+   "example": "Hun har alltid mange baller i lufta.",
+   "exampleTranslation": "Sie jongliert immer viele Dinge gleichzeitig."
+  },
+  {
+   "word": "tabbe",
+   "gender": "m",
+   "translation": "Patzer, Fehler",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tabben",
+    "indefPl": "tabber",
+    "defPl": "tabbene"
+   },
+   "example": "Det var en skikkelig tabbe.",
+   "exampleTranslation": "Das war ein richtiger Patzer."
+  },
+  {
+   "word": "smekk",
+   "gender": "m",
+   "translation": "Klaps, Schlag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smekken",
+    "indefPl": "smekker",
+    "defPl": "smekkene"
+   },
+   "example": "Døra gikk igjen med et smekk.",
+   "exampleTranslation": "Die Tür fiel mit einem Knall zu."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg tror det ligger en hund begravet her.",
+   "de": "Ich glaube, da liegt der Hund begraben."
+  },
+  {
+   "no": "Han ser ikke skogen for bare trær.",
+   "de": "Er sieht den Wald vor lauter Bäumen nicht."
+  },
+  {
+   "no": "Med to jobber og tre barn har hun mange baller i lufta.",
+   "de": "Mit zwei Jobs und drei Kindern jongliert sie viele Dinge gleichzeitig."
+  },
+  {
+   "no": "Ikke kjøp leiligheten uten visning – da kjøper du katta i sekken.",
+   "de": "Kauf die Wohnung nicht ohne Besichtigung – dann kaufst du die Katze im Sack."
+  },
+  {
+   "no": "Pensjonisten lever midt i smørøyet i Spania.",
+   "de": "Der Rentner lebt in Spanien wie die Made im Speck."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M11-L02-E01",
+   "type": "reading",
+   "title": "Ministerens tabbe",
+   "text": [
+    {
+     "no": "I går kom samferdselsministeren med en uheldig uttalelse på TV.",
+     "de": "Gestern machte der Verkehrsminister eine unglückliche Aussage im Fernsehen."
+    },
+    {
+     "no": "Han sa at alle som tar bussen, «sitter midt i smørøyet».",
+     "de": "Er sagte, dass alle, die den Bus nehmen, «wie die Made im Speck leben»."
+    },
+    {
+     "no": "Mange pendlere mente at ministeren var helt på bærtur.",
+     "de": "Viele Pendler meinten, dass der Minister völlig auf dem Holzweg sei."
+    },
+    {
+     "no": "I dag prøvde han å ro seg i land: – Jeg mente at bussene er blitt bedre, ikke at de er perfekte.",
+     "de": "Heute versuchte er, sich herauszuwinden: – Ich meinte, dass die Busse besser geworden sind, nicht, dass sie perfekt sind."
+    },
+    {
+     "no": "Opposisjonen mener at ministeren beveget seg ut på tynn is.",
+     "de": "Die Opposition meint, dass sich der Minister aufs Glatteis begeben hat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer machte die Aussage?",
+     "options": [
+      "Der Verkehrsminister",
+      "Ein Busfahrer",
+      "Ein Journalist"
+     ],
+     "answer": "Der Verkehrsminister"
+    },
+    {
+     "q": "Was meinten viele Pendler?",
+     "options": [
+      "Dass er völlig danebenlag",
+      "Dass er recht hatte",
+      "Dass die Busse perfekt sind"
+     ],
+     "answer": "Dass er völlig danebenlag"
+    },
+    {
+     "q": "Was tat er heute?",
+     "options": [
+      "Er versuchte, sich herauszuwinden.",
+      "Er trat zurück.",
+      "Er fuhr Bus."
+     ],
+     "answer": "Er versuchte, sich herauszuwinden."
+    }
+   ]
+  },
+  {
+   "id": "B2-M11-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hvis du tror det, er du på ___.",
+   "sentenceTranslation": "Wenn du das glaubst, bist du auf dem Holzweg.",
+   "options": [
+    "bærtur",
+    "skitur",
+    "fjelltur"
+   ],
+   "answer": "bærtur",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E03",
+   "type": "choose_word",
+   "sentence": "Han prøvde å ro seg i ___.",
+   "sentenceTranslation": "Er versuchte, sich herauszuwinden.",
+   "options": [
+    "land",
+    "båt",
+    "havn"
+   ],
+   "answer": "land",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vi slo to fluer i en ___.",
+   "sentenceTranslation": "Wir schlugen zwei Fliegen mit einer Klappe.",
+   "options": [
+    "smekk",
+    "klapp",
+    "slag"
+   ],
+   "answer": "smekk",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hun bor midt i ___.",
+   "sentenceTranslation": "Sie lebt wie die Made im Speck.",
+   "options": [
+    "smørøyet",
+    "smøret",
+    "fløten"
+   ],
+   "answer": "smørøyet",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E06",
+   "type": "choose_word",
+   "sentence": "Ikke kjøp ___ i sekken!",
+   "sentenceTranslation": "Kauf nicht die Katze im Sack!",
+   "options": [
+    "katta",
+    "hunden",
+    "grisen"
+   ],
+   "answer": "katta",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E07",
+   "type": "choose_word",
+   "sentence": "Han ser ikke skogen for bare ___.",
+   "sentenceTranslation": "Er sieht den Wald vor lauter Bäumen nicht.",
+   "options": [
+    "trær",
+    "blader",
+    "busker"
+   ],
+   "answer": "trær",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «gå over bekken etter vann»?",
+   "questionLang": "de",
+   "options": [
+    "einen unnötigen Umweg machen",
+    "Wasser holen",
+    "schwimmen gehen"
+   ],
+   "answer": "einen unnötigen Umweg machen",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E09",
+   "type": "choose_word",
+   "prompt": "Situation",
+   "question": "Welches Idiom passt zu jemandem mit drei Jobs?",
+   "questionLang": "de",
+   "options": [
+    "ha mange baller i lufta",
+    "sitte midt i smørøyet",
+    "være på bærtur"
+   ],
+   "answer": "ha mange baller i lufta",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg tror sjefen kommer til å gi meg dobbel lønn.",
+     "translation": "Ich glaube, der Chef gibt mir doppeltes Gehalt."
+    }
+   ],
+   "options": [
+    "Da er du nok på bærtur.",
+    "Da slår du to fluer i en smekk.",
+    "Da ror du deg i land."
+   ],
+   "answer": "Da er du nok på bærtur.",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E11",
+   "type": "fix_error",
+   "question": "Du er helt på tømmervei med det svaret.",
+   "accepted": [
+    "Du er helt på bærtur med det svaret."
+   ],
+   "errorKind": "word",
+   "explanation": "Norwegisches Bild: bærtur.",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E12",
+   "type": "fix_error",
+   "question": "Vi slo to fluer med en klaff.",
+   "accepted": [
+    "Vi slo to fluer i en smekk."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form.",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E13",
+   "type": "fix_error",
+   "question": "Nå beveger du deg ut på glatt is.",
+   "accepted": [
+    "Nå beveger du deg ut på tynn is."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: tynn is.",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E14",
+   "type": "translate_to_no",
+   "question": "Da liegt der Hund begraben.",
+   "accepted": [
+    "Der ligger hunden begravet.",
+    "Det ligger en hund begravet her.",
+    "Det er der hunden ligger begravet."
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E15",
+   "type": "translate_to_no",
+   "question": "Wir schlugen zwei Fliegen mit einer Klappe.",
+   "accepted": [
+    "Vi slo to fluer i en smekk."
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E16",
+   "type": "translate_to_no",
+   "question": "Das war ein richtiger Patzer.",
+   "accepted": [
+    "Det var en skikkelig tabbe."
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E17",
+   "type": "translate_to_de",
+   "question": "Hvorfor gå over bekken etter vann? Spør henne direkte!",
+   "accepted": [
+    "Warum so umständlich? Frag sie direkt!",
+    "Warum so kompliziert? Frag sie direkt!"
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E18",
+   "type": "word_input",
+   "question": "auf dem Holzweg sein",
+   "accepted": [
+    "være på bærtur"
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E19",
+   "type": "word_input",
+   "question": "Patzer",
+   "accepted": [
+    "tabbe"
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E20",
+   "type": "word_input",
+   "question": "die Katze im Sack kaufen",
+   "accepted": [
+    "kjøpe katta i sekken"
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M11-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was sagte der Minister über Busfahrer?",
+   "audio": "Han sa at alle som tar bussen, sitter midt i smørøyet.",
+   "options": [
+    "Dass sie es sehr gut haben",
+    "Dass sie zu viel zahlen",
+    "Dass sie zu spät kommen"
+   ],
+   "answer": "Dass sie es sehr gut haben"
+  },
+  {
+   "id": "B2-M11-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was meint die Opposition?",
+   "audio": "Opposisjonen mener at ministeren beveget seg ut på tynn is.",
+   "options": [
+    "Er hat sich aufs Glatteis begeben.",
+    "Er hat recht.",
+    "Er sollte Bus fahren."
+   ],
+   "answer": "Er hat sich aufs Glatteis begeben."
+  },
+  {
+   "id": "B2-M11-L02-E23",
+   "type": "dictation",
+   "audio": "Med det svaret er du helt på bærtur.",
+   "explanation": "Mit der Antwort liegst du völlig daneben."
+  },
+  {
+   "id": "B2-M11-L02-E24",
+   "type": "dictation",
+   "audio": "Vi slo to fluer i en smekk.",
+   "explanation": "Wir schlugen zwei Fliegen mit einer Klappe."
+  },
+  {
+   "id": "B2-M11-L02-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8–10 Zeilen) zwischen zwei Freunden, die über einen Wohnungskauf, eine Reise oder einen neuen Job sprechen. Benutze mindestens vier Redewendungen aus dieser Lektion.",
+   "useWords": [
+    "være på bærtur",
+    "kjøpe katta i sekken",
+    "slå to fluer i en smekk",
+    "midt i smørøyet",
+    "gå over bekken etter vann"
+   ],
+   "sample": "A: Vi har funnet en leilighet på Grünerløkka! B: Så flott! Har dere vært på visning? A: Nei, vi kjøper den bare fra bildene. B: Da kjøper dere katta i sekken! A: Kanskje. Men den ligger midt i smørøyet, rett ved parken. B: Hvis dere tror at det ikke finnes problemer, er dere på bærtur. Ta med en takstmann. A: God idé. Da kan vi slå to fluer i en smekk og spørre om oppussing også. B: Akkurat. Og hvorfor gå over bekken etter vann? Ring megleren i dag.",
+   "criteria": [
+    "Vier Redewendungen.",
+    "Natürlicher Dialog."
+   ]
+  },
+  {
+   "id": "B2-M11-L02-E26",
+   "type": "speak_record",
+   "text": "Hvis du tror det blir lett, er du på bærtur.",
+   "translation": "Wenn du glaubst, dass es leicht wird, bist du auf dem Holzweg."
+  }
+ ]
+}

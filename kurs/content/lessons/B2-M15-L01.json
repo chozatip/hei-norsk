@@ -1,0 +1,560 @@
+{
+ "id": "B2-M15-L01",
+ "level": "B2",
+ "module": 15,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Ordet er ditt: eine Debatte leiten",
+ "objectives": [
+  "Wendungen der Debattenleitung verstehen und verwenden",
+  "Wortmeldungen, Repliken und Redezeit steuern",
+  "Eine Diskussion eröffnen, zusammenfassen und abschließen"
+ ],
+ "prerequisites": [
+  "B2-M14-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-debattledelse",
+   "title": "Eine Debatte leiten",
+   "explanation": [
+    "Eröffnen: Velkommen til debatt om … – Kveldens tema er … – Vi starter med deg, Kari.",
+    "Das Wort geben: Ordet er ditt. – Værsågod, Per. – Du har to minutter. – Så går ordet til Lise.",
+    "Replik (kurze Antwort auf einen Vorredner): Ønsker du en replikk? – Kort replikk, takk. – Vi tar én replikk før vi går videre.",
+    "Steuern: Kan du være kort? – Tiden er ute. – Vi må gå videre. – La oss holde oss til temaet. – Jeg må avbryte deg der.",
+    "Zusammenfassen und abschließen: Hvis jeg skal oppsummere … – Vi har hørt to syn … – Takk til alle debattantene. – Debatten er avsluttet.",
+    "In norwegischen Debatten (z. B. im Fernsehen bei NRK) gibt es oft feste Redezeiten und Repliken. In Vereinen und Elternversammlungen nennt man das «å be om ordet» (sich zu Wort melden)."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Wendung"
+    ],
+    "rows": [
+     [
+      "eröffnen",
+      "Velkommen til debatt om …"
+     ],
+     [
+      "Wort geben",
+      "Ordet er ditt. / Værsågod."
+     ],
+     [
+      "Replik",
+      "Ønsker du en replikk?"
+     ],
+     [
+      "Zeit",
+      "Tiden er ute."
+     ],
+     [
+      "unterbrechen",
+      "Jeg må avbryte deg der."
+     ],
+     [
+      "abschließen",
+      "Hvis jeg skal oppsummere …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Velkommen til kveldens debatt om skolemat.",
+     "de": "Willkommen zur heutigen Debatte über Schulessen."
+    },
+    {
+     "no": "Takk, Hansen. Ordet går til Berg.",
+     "de": "Danke, Hansen. Das Wort geht an Berg."
+    },
+    {
+     "no": "Jeg må dessverre avbryte deg der – tiden er ute.",
+     "de": "Ich muss dich leider unterbrechen – die Zeit ist um."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du har ordet nå tale!",
+     "right": "Ordet er ditt.",
+     "why": "Feste Wendung."
+    },
+    {
+     "wrong": "Jeg ber om å få ordet å si.",
+     "right": "Jeg ber om ordet.",
+     "why": "Feste Wendung: be om ordet."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ordstyrer",
+   "gender": "m",
+   "translation": "Moderator(in), Versammlungsleiter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordstyreren",
+    "indefPl": "ordstyrere",
+    "defPl": "ordstyrerne"
+   },
+   "example": "Ordstyreren ga ordet videre.",
+   "exampleTranslation": "Die Moderatorin gab das Wort weiter."
+  },
+  {
+   "word": "replikk",
+   "gender": "m",
+   "translation": "Replik, kurze Erwiderung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "replikken",
+    "indefPl": "replikker",
+    "defPl": "replikkene"
+   },
+   "example": "Han ba om en replikk.",
+   "exampleTranslation": "Er bat um eine Replik."
+  },
+  {
+   "word": "taletid",
+   "gender": "m",
+   "translation": "Redezeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "taletiden",
+    "indefPl": "taletider",
+    "defPl": "taletidene"
+   },
+   "example": "Taletiden er tre minutter.",
+   "exampleTranslation": "Die Redezeit beträgt drei Minuten."
+  },
+  {
+   "word": "debattant",
+   "gender": "m",
+   "translation": "Diskussionsteilnehmer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "debattanten",
+    "indefPl": "debattanter",
+    "defPl": "debattantene"
+   },
+   "example": "Kveldens debattanter er klare.",
+   "exampleTranslation": "Die Teilnehmer des Abends sind bereit."
+  },
+  {
+   "word": "tema",
+   "gender": "n",
+   "translation": "Thema",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "temaet",
+    "indefPl": "temaer",
+    "defPl": "temaene"
+   },
+   "example": "Kveldens tema er bolig.",
+   "exampleTranslation": "Das Thema des Abends ist Wohnen."
+  },
+  {
+   "word": "oppsummere",
+   "translation": "zusammenfassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppsummerer",
+    "preteritum": "oppsummerte",
+    "perfektum": "har oppsummert"
+   },
+   "example": "Kan du oppsummere kort?",
+   "exampleTranslation": "Kannst du kurz zusammenfassen?"
+  },
+  {
+   "word": "innlede",
+   "translation": "einleiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innleder",
+    "preteritum": "innledet",
+    "perfektum": "har innledet"
+   },
+   "example": "Hun innledet debatten.",
+   "exampleTranslation": "Sie leitete die Debatte ein."
+  },
+  {
+   "word": "be om ordet",
+   "translation": "sich zu Wort melden",
+   "partOfSpeech": "phrase",
+   "example": "Kan jeg få be om ordet?",
+   "exampleTranslation": "Darf ich mich zu Wort melden?"
+  },
+  {
+   "word": "ordet er ditt",
+   "translation": "du hast das Wort",
+   "partOfSpeech": "phrase",
+   "example": "Takk, Kari. Ordet er ditt, Per.",
+   "exampleTranslation": "Danke, Kari. Du hast das Wort, Per."
+  },
+  {
+   "word": "tiden er ute",
+   "translation": "die Zeit ist um",
+   "partOfSpeech": "phrase",
+   "example": "Beklager, tiden er ute.",
+   "exampleTranslation": "Tut mir leid, die Zeit ist um."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ordstyreren ga ordet til en mann bakerst i salen.",
+   "de": "Die Moderatorin gab einem Mann ganz hinten im Saal das Wort."
+  },
+  {
+   "no": "Vi tar én replikk før vi går videre.",
+   "de": "Wir nehmen eine Replik, bevor wir weitermachen."
+  },
+  {
+   "no": "Du har to minutter taletid.",
+   "de": "Du hast zwei Minuten Redezeit."
+  },
+  {
+   "no": "Hvis jeg skal oppsummere, er dere enige om målet, men ikke om veien.",
+   "de": "Wenn ich zusammenfassen darf: Ihr seid euch über das Ziel einig, aber nicht über den Weg."
+  },
+  {
+   "no": "Takk til alle debattantene, og takk for i kveld.",
+   "de": "Danke an alle Teilnehmer, und danke für heute Abend."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Folkemøte om ny skole",
+   "situation": "Eine Moderatorin leitet eine Bürgerversammlung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ordstyrer",
+    "B": "Innbygger"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Velkommen til folkemøte om den nye skolen. Hvem vil begynne?",
+     "translation": "Willkommen zur Bürgerversammlung über die neue Schule. Wer möchte anfangen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg ber om ordet.",
+     "translation": "Ich melde mich zu Wort."
+    },
+    {
+     "speaker": "A",
+     "text": "Værsågod. Du har to minutter.",
+     "translation": "Bitte sehr. Du hast zwei Minuten."
+    },
+    {
+     "speaker": "B",
+     "text": "Skolen blir for stor. Barna trenger trygge, små miljøer, og dessuten …",
+     "translation": "Die Schule wird zu groß. Die Kinder brauchen sichere, kleine Umgebungen, und außerdem …"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg må avbryte deg der – tiden er ute. Ønsker noen en replikk?",
+     "translation": "Ich muss dich da unterbrechen – die Zeit ist um. Möchte jemand eine Replik?"
+    },
+    {
+     "speaker": "B",
+     "text": "Kan jeg bare avslutte setningen?",
+     "translation": "Darf ich nur noch den Satz beenden?"
+    },
+    {
+     "speaker": "A",
+     "text": "Kort, takk.",
+     "translation": "Kurz, bitte."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M15-L01-E01",
+   "type": "choose_word",
+   "sentence": "Takk, Kari. Ordet er ___, Per.",
+   "sentenceTranslation": "Danke, Kari. Du hast das Wort, Per.",
+   "options": [
+    "ditt",
+    "din",
+    "deg"
+   ],
+   "answer": "ditt",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E02",
+   "type": "choose_word",
+   "sentence": "Beklager, tiden er ___.",
+   "sentenceTranslation": "Tut mir leid, die Zeit ist um.",
+   "options": [
+    "ute",
+    "over",
+    "borte"
+   ],
+   "answer": "ute",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ber om ___.",
+   "sentenceTranslation": "Ich melde mich zu Wort.",
+   "options": [
+    "ordet",
+    "ord",
+    "ordene"
+   ],
+   "answer": "ordet",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han ba om en ___.",
+   "sentenceTranslation": "Er bat um eine Replik.",
+   "options": [
+    "replikk",
+    "replik",
+    "replikken"
+   ],
+   "answer": "replikk",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E05",
+   "type": "choose_word",
+   "sentence": "Kan du ___ kort?",
+   "sentenceTranslation": "Kannst du kurz zusammenfassen?",
+   "options": [
+    "oppsummere",
+    "oppsummert",
+    "summe opp"
+   ],
+   "answer": "oppsummere",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg må ___ deg der.",
+   "sentenceTranslation": "Ich muss dich da unterbrechen.",
+   "options": [
+    "avbryte",
+    "avbryter",
+    "avbrutt"
+   ],
+   "answer": "avbryte",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E07",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Was sagt die Moderatorin, um einer Person das Wort zu geben?",
+   "questionLang": "de",
+   "options": [
+    "Værsågod, du har ordet.",
+    "Tiden er ute.",
+    "Debatten er avsluttet."
+   ],
+   "answer": "Værsågod, du har ordet.",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E08",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was ist eine «replikk»?",
+   "questionLang": "de",
+   "options": [
+    "Eine kurze Antwort auf den Vorredner",
+    "Die Eröffnungsrede",
+    "Das Schlusswort"
+   ],
+   "answer": "Eine kurze Antwort auf den Vorredner",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kan jeg få ordet?",
+     "translation": "Darf ich das Wort haben?"
+    }
+   ],
+   "options": [
+    "Værsågod, du har to minutter.",
+    "Debatten er avsluttet.",
+    "Kveldens tema er bolig."
+   ],
+   "answer": "Værsågod, du har to minutter.",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg ber om å få ordet å si noe.",
+   "accepted": [
+    "Jeg ber om ordet."
+   ],
+   "errorKind": "extra",
+   "explanation": "Feste Wendung.",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E11",
+   "type": "fix_error",
+   "question": "Tiden er over, Hansen.",
+   "accepted": [
+    "Tiden er ute, Hansen."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Wendung: tiden er ute.",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E12",
+   "type": "fix_error",
+   "question": "Takk til alle debatterne.",
+   "accepted": [
+    "Takk til alle debattantene."
+   ],
+   "errorKind": "word",
+   "explanation": "debattant.",
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E13",
+   "type": "translate_to_no",
+   "question": "Willkommen zur heutigen Debatte über Schulessen.",
+   "accepted": [
+    "Velkommen til kveldens debatt om skolemat."
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E14",
+   "type": "translate_to_no",
+   "question": "Du hast zwei Minuten Redezeit.",
+   "accepted": [
+    "Du har to minutter taletid.",
+    "Du har to minutters taletid."
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E15",
+   "type": "translate_to_no",
+   "question": "Darf ich mich zu Wort melden?",
+   "accepted": [
+    "Kan jeg få be om ordet?",
+    "Kan jeg be om ordet?",
+    "Kan jeg få ordet?"
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E16",
+   "type": "translate_to_de",
+   "question": "Hvis jeg skal oppsummere, er dere enige om målet, men ikke om veien.",
+   "accepted": [
+    "Wenn ich zusammenfassen darf: Ihr seid euch über das Ziel einig, aber nicht über den Weg.",
+    "Zusammengefasst: Ihr seid euch über das Ziel einig, aber nicht über den Weg."
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E17",
+   "type": "word_input",
+   "question": "Moderator",
+   "accepted": [
+    "ordstyrer",
+    "debattleder"
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E18",
+   "type": "word_input",
+   "question": "Redezeit",
+   "accepted": [
+    "taletid"
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E19",
+   "type": "word_input",
+   "question": "zusammenfassen",
+   "accepted": [
+    "oppsummere"
+   ],
+   "rule": "B2-debattledelse"
+  },
+  {
+   "id": "B2-M15-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Worum geht die Versammlung?",
+   "audio": "Velkommen til folkemøte om den nye skolen.",
+   "options": [
+    "Um eine neue Schule",
+    "Um eine neue Straße",
+    "Um ein Krankenhaus"
+   ],
+   "answer": "Um eine neue Schule"
+  },
+  {
+   "id": "B2-M15-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Warum unterbricht die Moderatorin?",
+   "audio": "Jeg må avbryte deg der – tiden er ute.",
+   "options": [
+    "Die Zeit ist um.",
+    "Er ist unhöflich.",
+    "Er spricht zu leise."
+   ],
+   "answer": "Die Zeit ist um."
+  },
+  {
+   "id": "B2-M15-L01-E22",
+   "type": "dictation",
+   "audio": "Takk, Hansen. Ordet går til Berg.",
+   "explanation": "Danke, Hansen. Das Wort geht an Berg."
+  },
+  {
+   "id": "B2-M15-L01-E23",
+   "type": "dictation",
+   "audio": "Vi tar én replikk før vi går videre.",
+   "explanation": "Wir nehmen eine Replik, bevor wir weitermachen."
+  },
+  {
+   "id": "B2-M15-L01-E24",
+   "type": "dialogue_build",
+   "task": "Du moderierst eine Elternversammlung zum Thema «Handyverbot in der Schule». Schreibe den Ablauf (8–10 Zeilen): Eröffnung, zwei Wortmeldungen, eine Unterbrechung wegen der Zeit, eine Replik und eine Zusammenfassung.",
+   "useWords": [
+    "Velkommen til",
+    "Ordet er ditt",
+    "Tiden er ute",
+    "replikk",
+    "Hvis jeg skal oppsummere"
+   ],
+   "sample": "Ordstyrer: Velkommen til foreldremøte om mobilforbud på skolen. Hvem vil begynne? Mor: Jeg ber om ordet. Ordstyrer: Værsågod, du har to minutter. Mor: Jeg støtter forbudet. Barna leker mer i friminuttene uten mobil. Ordstyrer: Takk. Ordet går til Jonas. Far: Jeg er uenig. Barna trenger mobilen for å kontakte oss, og dessuten … Ordstyrer: Jeg må avbryte deg der – tiden er ute. Ønsker noen en replikk? Mor: Kort replikk: Barna kan låne telefonen på kontoret. Ordstyrer: Hvis jeg skal oppsummere: Vi er enige om at barna skal være trygge, men uenige om mobilen. Takk for i kveld!",
+   "criteria": [
+    "Alle Teile der Moderation.",
+    "Feste Wendungen korrekt."
+   ]
+  },
+  {
+   "id": "B2-M15-L01-E25",
+   "type": "speak_record",
+   "text": "Takk, Kari. Ordet er ditt, Per – du har to minutter.",
+   "translation": "Danke, Kari. Du hast das Wort, Per – du hast zwei Minuten."
+  }
+ ]
+}
