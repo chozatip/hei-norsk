@@ -1,0 +1,551 @@
+{
+ "id": "B2-M29-L03",
+ "level": "B2",
+ "module": 29,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Kort fortalt: Mündlich nacherzählen",
+ "objectives": [
+  "Eine Geschichte, einen Film oder ein Erlebnis mündlich knapp nacherzählen",
+  "Erzählmarker für Anfang, Verlauf und Ende verwenden",
+  "Lange Handlungen auf das Wesentliche verdichten"
+ ],
+ "prerequisites": [
+  "B2-M29-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-gjenfortelle",
+   "title": "Knapp nacherzählen",
+   "explanation": [
+    "Einstieg: Kort fortalt handler det om … (Kurz gesagt …) – I korte trekk … (In groben Zügen) – Det er en historie om …",
+    "Anfang: Det hele begynner med at … – Utgangspunktet er at … (Ausgangspunkt) – I starten …",
+    "Verlauf: Etter hvert … (nach und nach) – Plutselig … – Det viser seg at … (es stellt sich heraus) – Samtidig … – Dette fører til at …",
+    "Ende: Til slutt … – Det ender med at … – Uten å røpe for mye kan jeg si at … (ohne zu viel zu verraten)",
+    "Verdichten: nur Hauptfiguren nennen, Nebenhandlungen weglassen, mehrere Ereignisse zusammenfassen («Etter flere mislykkede forsøk …»).",
+    "Zeit: In der mündlichen Nacherzählung ist das Präsens üblich (siehe auch historisches Präsens)."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Marker"
+    ],
+    "rows": [
+     [
+      "Überblick",
+      "Kort fortalt handler det om …"
+     ],
+     [
+      "Anfang",
+      "Det hele begynner med at …"
+     ],
+     [
+      "Wendung",
+      "Det viser seg at …"
+     ],
+     [
+      "Verlauf",
+      "Etter hvert …"
+     ],
+     [
+      "Ende",
+      "Det ender med at …"
+     ],
+     [
+      "Spoiler vermeiden",
+      "Uten å røpe for mye …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kort fortalt handler det om en jente som flytter fra Somalia til en liten bygd i Nord-Norge.",
+     "de": "Kurz gesagt geht es um ein Mädchen, das von Somalia in ein kleines Dorf in Nordnorwegen zieht."
+    },
+    {
+     "no": "Det viser seg at naboen er faren hennes.",
+     "de": "Es stellt sich heraus, dass der Nachbar ihr Vater ist."
+    },
+    {
+     "no": "Det ender med at hele bygda samles til fest.",
+     "de": "Es endet damit, dass sich das ganze Dorf zu einem Fest versammelt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det hele begynner at …",
+     "right": "Det hele begynner med at …",
+     "why": "begynne med at."
+    },
+    {
+     "wrong": "Det ender at …",
+     "right": "Det ender med at …",
+     "why": "ende med at."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kort fortalt",
+   "translation": "kurz gesagt",
+   "partOfSpeech": "phrase",
+   "example": "Kort fortalt handler det om en mann som mister alt.",
+   "exampleTranslation": "Kurz gesagt geht es um einen Mann, der alles verliert."
+  },
+  {
+   "word": "i korte trekk",
+   "translation": "in groben Zügen",
+   "partOfSpeech": "phrase",
+   "example": "Kan du fortelle i korte trekk hva som skjedde?",
+   "exampleTranslation": "Kannst du in groben Zügen erzählen, was passiert ist?"
+  },
+  {
+   "word": "det viser seg",
+   "translation": "es stellt sich heraus",
+   "partOfSpeech": "phrase",
+   "example": "Det viser seg at hun har løyet.",
+   "exampleTranslation": "Es stellt sich heraus, dass sie gelogen hat."
+  },
+  {
+   "word": "etter hvert",
+   "translation": "nach und nach",
+   "partOfSpeech": "phrase",
+   "example": "Etter hvert blir de venner.",
+   "exampleTranslation": "Nach und nach werden sie Freunde."
+  },
+  {
+   "word": "utgangspunkt",
+   "gender": "n",
+   "translation": "Ausgangspunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utgangspunktet",
+    "indefPl": "utgangspunkter",
+    "defPl": "utgangspunktene"
+   },
+   "example": "Utgangspunktet er et mord.",
+   "exampleTranslation": "Ausgangspunkt ist ein Mord."
+  },
+  {
+   "word": "vending",
+   "gender": "m",
+   "translation": "Wendung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vendingen",
+    "indefPl": "vendinger",
+    "defPl": "vendingene"
+   },
+   "example": "Historien tar en uventet vending.",
+   "exampleTranslation": "Die Geschichte nimmt eine unerwartete Wendung."
+  },
+  {
+   "word": "biperson",
+   "gender": "m",
+   "translation": "Nebenfigur",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bipersonen",
+    "indefPl": "bipersoner",
+    "defPl": "bipersonene"
+   },
+   "example": "Bipersonene er ofte morsomme.",
+   "exampleTranslation": "Die Nebenfiguren sind oft lustig."
+  },
+  {
+   "word": "forsøk",
+   "gender": "n",
+   "translation": "Versuch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forsøket",
+    "indefPl": "forsøk",
+    "defPl": "forsøkene"
+   },
+   "example": "Etter flere mislykkede forsøk gir han opp.",
+   "exampleTranslation": "Nach mehreren gescheiterten Versuchen gibt er auf."
+  },
+  {
+   "word": "ende",
+   "translation": "enden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ender",
+    "preteritum": "endte",
+    "perfektum": "har endt"
+   },
+   "example": "Det ender med at de gifter seg.",
+   "exampleTranslation": "Es endet damit, dass sie heiraten."
+  },
+  {
+   "word": "oppdage",
+   "translation": "entdecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppdager",
+    "preteritum": "oppdaget",
+    "perfektum": "har oppdaget"
+   },
+   "example": "Hun oppdager en hemmelighet.",
+   "exampleTranslation": "Sie entdeckt ein Geheimnis."
+  },
+  {
+   "word": "mislykket",
+   "translation": "gescheitert, misslungen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mislykket",
+    "plural": "mislykkede"
+   },
+   "example": "Det var et mislykket forsøk.",
+   "exampleTranslation": "Das war ein gescheiterter Versuch."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Utgangspunktet er at en ung lege får jobb på et lite sykehus i Finnmark.",
+   "de": "Ausgangspunkt ist, dass eine junge Ärztin eine Stelle in einem kleinen Krankenhaus in der Finnmark bekommt."
+  },
+  {
+   "no": "Etter hvert oppdager hun at noe er galt.",
+   "de": "Nach und nach entdeckt sie, dass etwas nicht stimmt."
+  },
+  {
+   "no": "Historien tar en uventet vending i midten.",
+   "de": "Die Geschichte nimmt in der Mitte eine unerwartete Wendung."
+  },
+  {
+   "no": "Uten å røpe for mye kan jeg si at slutten er overraskende.",
+   "de": "Ohne zu viel zu verraten, kann ich sagen, dass das Ende überraschend ist."
+  },
+  {
+   "no": "Dette fører til at hele familien må flykte.",
+   "de": "Das führt dazu, dass die ganze Familie fliehen muss."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M29-L03-E01",
+   "type": "reading",
+   "title": "Nacherzählung: «Kon-Tiki»",
+   "text": [
+    {
+     "no": "Kort fortalt handler filmen om Thor Heyerdahl og hans reise over Stillehavet i 1947.",
+     "de": "Kurz gesagt handelt der Film von Thor Heyerdahl und seiner Reise über den Pazifik im Jahr 1947."
+    },
+    {
+     "no": "Utgangspunktet er at Heyerdahl tror at Polynesia ble befolket fra Sør-Amerika, men ingen forskere tar ham på alvor.",
+     "de": "Ausgangspunkt ist, dass Heyerdahl glaubt, Polynesien sei von Südamerika aus besiedelt worden, aber kein Forscher nimmt ihn ernst."
+    },
+    {
+     "no": "For å bevise teorien bygger han en flåte av balsatre og seiler av gårde med fem andre menn.",
+     "de": "Um die Theorie zu beweisen, baut er ein Floß aus Balsaholz und segelt mit fünf anderen Männern los."
+    },
+    {
+     "no": "Etter hvert møter de stormer, haier og tvil, og det viser seg at flåten tar inn vann.",
+     "de": "Nach und nach begegnen sie Stürmen, Haien und Zweifeln, und es stellt sich heraus, dass das Floß Wasser aufnimmt."
+    },
+    {
+     "no": "Uten å røpe for mye: Det ender med at de etter 101 dager når land.",
+     "de": "Ohne zu viel zu verraten: Es endet damit, dass sie nach 101 Tagen Land erreichen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was will Heyerdahl beweisen?",
+     "options": [
+      "Dass Polynesien von Südamerika aus besiedelt wurde",
+      "Dass Flöße schneller sind als Schiffe",
+      "Dass es Haie gibt"
+     ],
+     "answer": "Dass Polynesien von Südamerika aus besiedelt wurde"
+    },
+    {
+     "q": "Woraus ist das Floß gebaut?",
+     "options": [
+      "Aus Balsaholz",
+      "Aus Plastik",
+      "Aus Metall"
+     ],
+     "answer": "Aus Balsaholz"
+    },
+    {
+     "q": "Wie lange dauert die Reise?",
+     "options": [
+      "101 Tage",
+      "47 Tage",
+      "Ein Jahr"
+     ],
+     "answer": "101 Tage"
+    }
+   ]
+  },
+  {
+   "id": "B2-M29-L03-E02",
+   "type": "choose_word",
+   "sentence": "Kort ___ handler det om en mann som mister alt.",
+   "sentenceTranslation": "Kurz gesagt geht es um einen Mann, der alles verliert.",
+   "options": [
+    "fortalt",
+    "fortelle",
+    "fortalte"
+   ],
+   "answer": "fortalt",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det hele begynner ___ at hun mister jobben.",
+   "sentenceTranslation": "Alles beginnt damit, dass sie den Job verliert.",
+   "options": [
+    "med",
+    "på",
+    "for"
+   ],
+   "answer": "med",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ seg at hun har løyet.",
+   "sentenceTranslation": "Es stellt sich heraus, dass sie gelogen hat.",
+   "options": [
+    "viser",
+    "ser",
+    "vise"
+   ],
+   "answer": "viser",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E05",
+   "type": "choose_word",
+   "sentence": "Etter ___ blir de venner.",
+   "sentenceTranslation": "Nach und nach werden sie Freunde.",
+   "options": [
+    "hvert",
+    "hver",
+    "hverandre"
+   ],
+   "answer": "hvert",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det ender ___ at de gifter seg.",
+   "sentenceTranslation": "Es endet damit, dass sie heiraten.",
+   "options": [
+    "med",
+    "til",
+    "på"
+   ],
+   "answer": "med",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E07",
+   "type": "choose_word",
+   "sentence": "Historien tar en uventet ___.",
+   "sentenceTranslation": "Die Geschichte nimmt eine unerwartete Wendung.",
+   "options": [
+    "vending",
+    "vendt",
+    "vei"
+   ],
+   "answer": "vending",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E08",
+   "type": "choose_word",
+   "prompt": "Spoiler",
+   "question": "Wie verrätst du das Ende NICHT?",
+   "questionLang": "de",
+   "options": [
+    "Uten å røpe for mye kan jeg si at slutten er overraskende.",
+    "Til slutt dør hovedpersonen.",
+    "Det ender med at morderen er naboen."
+   ],
+   "answer": "Uten å røpe for mye kan jeg si at slutten er overraskende.",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E09",
+   "type": "choose_word",
+   "prompt": "Verdichten",
+   "question": "Welcher Satz verdichtet am besten?",
+   "questionLang": "de",
+   "options": [
+    "Etter flere mislykkede forsøk lykkes han.",
+    "Først prøver han, så prøver han igjen, så prøver han en tredje gang, og så lykkes han.",
+    "Han prøver."
+   ],
+   "answer": "Etter flere mislykkede forsøk lykkes han.",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E10",
+   "type": "fix_error",
+   "question": "Det hele begynner at hun flytter.",
+   "accepted": [
+    "Det hele begynner med at hun flytter."
+   ],
+   "errorKind": "missing",
+   "explanation": "begynne med at.",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E11",
+   "type": "fix_error",
+   "question": "Det ender at alle blir glade.",
+   "accepted": [
+    "Det ender med at alle blir glade."
+   ],
+   "errorKind": "missing",
+   "explanation": "ende med at.",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E12",
+   "type": "fix_error",
+   "question": "Etter hver blir de forelsket.",
+   "accepted": [
+    "Etter hvert blir de forelsket."
+   ],
+   "errorKind": "spelling",
+   "explanation": "etter hvert.",
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ausgangspunkt ist ein Mord.",
+   "accepted": [
+    "Utgangspunktet er et mord."
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E14",
+   "type": "translate_to_no",
+   "question": "Kannst du in groben Zügen erzählen, was passiert ist?",
+   "accepted": [
+    "Kan du fortelle i korte trekk hva som skjedde?",
+    "Kan du fortelle i korte trekk hva som har skjedd?"
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E15",
+   "type": "translate_to_no",
+   "question": "Nach und nach entdeckt sie, dass etwas nicht stimmt.",
+   "accepted": [
+    "Etter hvert oppdager hun at noe er galt.",
+    "Etter hvert oppdager hun at noe ikke stemmer."
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E16",
+   "type": "translate_to_de",
+   "question": "Uten å røpe for mye kan jeg si at slutten er overraskende.",
+   "accepted": [
+    "Ohne zu viel zu verraten, kann ich sagen, dass das Ende überraschend ist."
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E17",
+   "type": "word_input",
+   "question": "Ausgangspunkt",
+   "accepted": [
+    "utgangspunkt"
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E18",
+   "type": "word_input",
+   "question": "Wendung",
+   "accepted": [
+    "vending"
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E19",
+   "type": "word_input",
+   "question": "entdecken",
+   "accepted": [
+    "oppdage"
+   ],
+   "rule": "B2-gjenfortelle"
+  },
+  {
+   "id": "B2-M29-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viele Männer segeln mit Heyerdahl?",
+   "audio": "Han seiler av gårde med fem andre menn.",
+   "options": [
+    "Fünf",
+    "Zehn",
+    "Zwei"
+   ],
+   "answer": "Fünf"
+  },
+  {
+   "id": "B2-M29-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was stellt sich heraus?",
+   "audio": "Det viser seg at flåten tar inn vann.",
+   "options": [
+    "Das Floß nimmt Wasser auf.",
+    "Die Männer sind krank.",
+    "Sie haben kein Essen."
+   ],
+   "answer": "Das Floß nimmt Wasser auf."
+  },
+  {
+   "id": "B2-M29-L03-E22",
+   "type": "dictation",
+   "audio": "Kort fortalt handler filmen om en reise over Stillehavet.",
+   "explanation": "Kurz gesagt handelt der Film von einer Reise über den Pazifik."
+  },
+  {
+   "id": "B2-M29-L03-E23",
+   "type": "dictation",
+   "audio": "Det viser seg at naboen er faren hennes.",
+   "explanation": "Es stellt sich heraus, dass der Nachbar ihr Vater ist."
+  },
+  {
+   "id": "B2-M29-L03-E24",
+   "type": "speak_record",
+   "text": "Kort fortalt handler det om en jente som flytter til en liten bygd. Det ender med at hun blir der.",
+   "translation": "Kurz gesagt geht es um ein Mädchen, das in ein kleines Dorf zieht. Es endet damit, dass sie dort bleibt."
+  },
+  {
+   "id": "B2-M29-L03-E25",
+   "type": "retell",
+   "task": "Erzähle einen Film, ein Buch oder ein Märchen, das du gut kennst, knapp nach (70–90 Wörter). Verwende die Erzählmarker und verrate das Ende nicht.",
+   "useWords": [
+    "kort fortalt",
+    "det hele begynner med at",
+    "etter hvert",
+    "det viser seg at",
+    "uten å røpe for mye"
+   ],
+   "sample": "Kort fortalt handler «Askepott» om en ung jente som blir behandlet dårlig av stemoren og stesøstrene sine. Det hele begynner med at kongen inviterer alle unge kvinner til ball, men Askepott får ikke lov til å gå. Etter hvert dukker det opp en fe som gir henne en vakker kjole og en vogn. På ballet blir prinsen forelsket i henne, men hun må dra før midnatt. Det viser seg at hun har mistet en sko. Uten å røpe for mye kan jeg si at skoen blir viktig.",
+   "criteria": [
+    "Erzählmarker.",
+    "Verdichtet.",
+    "Ende nicht verraten."
+   ]
+  }
+ ]
+}

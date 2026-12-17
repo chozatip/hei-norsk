@@ -1927,31 +1927,96 @@
      "id": "B2-M26",
      "number": 26,
      "title": "Verhandlungen und Konfliktlösung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M26-L01",
+       "title": "Møtes på halvveien: Verhandeln"
+      },
+      {
+       "id": "B2-M26-L02",
+       "title": "Jeg har krav på …: Reklamieren mit Rechten"
+      },
+      {
+       "id": "B2-M26-L03",
+       "title": "Hva skal til?: Zwischen Streitenden vermitteln"
+      }
+     ]
     },
     {
      "id": "B2-M27",
      "number": 27,
      "title": "Offizielle Briefe schreiben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M27-L01",
+       "title": "Jeg viser til …: Briefe an Behörden"
+      },
+      {
+       "id": "B2-M27-L02",
+       "title": "Jeg klager herved på vedtaket: Widerspruch einlegen"
+      },
+      {
+       "id": "B2-M27-L03",
+       "title": "Jeg søker herved om …: Anträge stellen"
+      }
+     ]
     },
     {
      "id": "B2-M28",
      "number": 28,
      "title": "Argumentative Essays schreiben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M28-L01",
+       "title": "Innledning og problemstilling: den Essay eröffnen"
+      },
+      {
+       "id": "B2-M28-L02",
+       "title": "Påstand, begrunnelse, belegg: Argumente aufbauen"
+      },
+      {
+       "id": "B2-M28-L03",
+       "title": "Alt i alt: Schluss und sprachlicher Feinschliff"
+      }
+     ]
     },
     {
      "id": "B2-M29",
      "number": 29,
      "title": "Zusammenfassen und Nacherzählen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M29-L01",
+       "title": "Sammendrag: Sachtexte zusammenfassen"
+      },
+      {
+       "id": "B2-M29-L02",
+       "title": "Hun sa at hun skulle komme dagen etter: Gespräche wiedergeben"
+      },
+      {
+       "id": "B2-M29-L03",
+       "title": "Kort fortalt: Mündlich nacherzählen"
+      }
+     ]
     },
     {
      "id": "B2-M30",
      "number": 30,
      "title": "Verschiedene Dialekte verstehen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M30-L01",
+       "title": "Øst, vest, nord og Trøndelag: Dialektgruppen"
+      },
+      {
+       "id": "B2-M30-L02",
+       "title": "Ka, kæm og kordan: Dialektwörter erkennen"
+      },
+      {
+       "id": "B2-M30-L03",
+       "title": "Kjekk i Bergen, kjekk i Oslo: Dialekte im Alltag"
+      }
+     ]
     },
     {
      "id": "B2-M31",

@@ -1,0 +1,566 @@
+{
+ "id": "B2-M26-L03",
+ "level": "B2",
+ "module": 26,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hva skal til?: Zwischen Streitenden vermitteln",
+ "objectives": [
+  "In einem Konflikt zwischen anderen vermitteln",
+  "Standpunkte neutral zusammenfassen und umformulieren",
+  "Mit Fragen zu einer Lösung führen (Hva skal til for at …?)"
+ ],
+ "prerequisites": [
+  "B2-M26-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-mekling",
+   "title": "Vermitteln: Umformulieren und lösungsorientiert fragen",
+   "explanation": [
+    "Neutral zusammenfassen: Hvis jeg forstår deg riktig, er du opptatt av at … – Så for deg er det viktigste … – Det jeg hører, er at dere begge ønsker …",
+    "Gemeinsamkeiten betonen: Dere er altså enige om at … – Begge ønsker egentlig det samme: …",
+    "Lösungsorientiert fragen: Hva skal til for at du blir fornøyd? (Was braucht es, damit …) – Hva er viktigst for deg? – Hvilke alternativer ser dere? – Kan du leve med en slik løsning? (damit leben)",
+    "Regeln aufstellen: La oss avtale at én snakker om gangen. – Prøv å beskrive hva du trenger, ikke hva den andre gjør galt.",
+    "Abschluss: Da har vi kommet fram til at … – Hvordan følger vi opp dette? – Skal vi møtes igjen om en måned og se hvordan det går?"
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "umformulieren",
+      "Hvis jeg forstår deg riktig, …"
+     ],
+     [
+      "Gemeinsames",
+      "Dere er altså enige om at …"
+     ],
+     [
+      "Bedürfnis",
+      "Hva er viktigst for deg?"
+     ],
+     [
+      "Bedingung",
+      "Hva skal til for at …?"
+     ],
+     [
+      "Akzeptanz",
+      "Kan du leve med det?"
+     ],
+     [
+      "Ergebnis",
+      "Da har vi kommet fram til at …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis jeg forstår deg riktig, er du mest opptatt av at det skal være stille etter klokka 22.",
+     "de": "Wenn ich dich richtig verstehe, ist dir am wichtigsten, dass es nach 22 Uhr ruhig ist."
+    },
+    {
+     "no": "Hva skal til for at dere kan bo ved siden av hverandre uten konflikt?",
+     "de": "Was braucht es, damit ihr ohne Konflikt nebeneinander wohnen könnt?"
+    },
+    {
+     "no": "Kan du leve med at festene slutter klokka 23 i helgene?",
+     "de": "Kannst du damit leben, dass die Feiern am Wochenende um 23 Uhr enden?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hva skal til at du blir fornøyd?",
+     "right": "Hva skal til for at du blir fornøyd?",
+     "why": "skal til for at."
+    },
+    {
+     "wrong": "Kan du leve av den løsningen?",
+     "right": "Kan du leve med den løsningen?",
+     "why": "leve med."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "mekler",
+   "gender": "m",
+   "translation": "Vermittler(in), Schlichter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mekleren",
+    "indefPl": "meklere",
+    "defPl": "meklerne"
+   },
+   "example": "En nøytral mekler hjalp partene.",
+   "exampleTranslation": "Ein neutraler Vermittler half den Parteien."
+  },
+  {
+   "word": "mekling",
+   "gender": "m",
+   "translation": "Schlichtung, Mediation",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Saken ble løst gjennom mekling.",
+   "exampleTranslation": "Die Sache wurde durch Mediation gelöst."
+  },
+  {
+   "word": "part",
+   "gender": "m",
+   "translation": "Partei (in einem Konflikt)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "parten",
+    "indefPl": "parter",
+    "defPl": "partene"
+   },
+   "example": "Begge parter må bli hørt.",
+   "exampleTranslation": "Beide Parteien müssen gehört werden."
+  },
+  {
+   "word": "standpunkt",
+   "gender": "n",
+   "translation": "Standpunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "standpunktet",
+    "indefPl": "standpunkter",
+    "defPl": "standpunktene"
+   },
+   "example": "Jeg forstår standpunktet ditt.",
+   "exampleTranslation": "Ich verstehe deinen Standpunkt."
+  },
+  {
+   "word": "alternativ",
+   "gender": "n",
+   "translation": "Alternative",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "alternativet",
+    "indefPl": "alternativer",
+    "defPl": "alternativene"
+   },
+   "example": "Hvilke alternativer ser dere?",
+   "exampleTranslation": "Welche Alternativen seht ihr?"
+  },
+  {
+   "word": "nøytral",
+   "translation": "neutral",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nøytralt",
+    "plural": "nøytrale"
+   },
+   "example": "Mekleren må være nøytral.",
+   "exampleTranslation": "Der Vermittler muss neutral sein."
+  },
+  {
+   "word": "være opptatt av",
+   "translation": "Wert legen auf, wichtig finden",
+   "partOfSpeech": "phrase",
+   "example": "Hun er opptatt av rettferdighet.",
+   "exampleTranslation": "Gerechtigkeit ist ihr wichtig."
+  },
+  {
+   "word": "mekle",
+   "translation": "vermitteln, schlichten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mekler",
+    "preteritum": "meklet",
+    "perfektum": "har meklet"
+   },
+   "example": "Rektor meklet mellom elevene.",
+   "exampleTranslation": "Die Schulleiterin vermittelte zwischen den Schülern."
+  },
+  {
+   "word": "komme fram til",
+   "translation": "zu etwas gelangen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kommer fram til",
+    "preteritum": "kom fram til",
+    "perfektum": "har kommet fram til"
+   },
+   "example": "Vi kom fram til en løsning.",
+   "exampleTranslation": "Wir sind zu einer Lösung gekommen."
+  },
+  {
+   "word": "skal til",
+   "translation": "nötig sein, brauchen",
+   "partOfSpeech": "phrase",
+   "example": "Hva skal til for at du blir fornøyd?",
+   "exampleTranslation": "Was braucht es, damit du zufrieden bist?"
+  },
+  {
+   "word": "leve med",
+   "translation": "damit leben, akzeptieren",
+   "partOfSpeech": "phrase",
+   "example": "Det kan jeg leve med.",
+   "exampleTranslation": "Damit kann ich leben."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det jeg hører, er at dere begge ønsker et godt naboskap.",
+   "de": "Was ich höre, ist, dass ihr beide eine gute Nachbarschaft wollt."
+  },
+  {
+   "no": "La oss avtale at én snakker om gangen.",
+   "de": "Lasst uns vereinbaren, dass immer nur einer spricht."
+  },
+  {
+   "no": "Prøv å beskrive hva du trenger, ikke hva den andre gjør galt.",
+   "de": "Versuch zu beschreiben, was du brauchst, nicht was der andere falsch macht."
+  },
+  {
+   "no": "Da har vi kommet fram til at hekken klippes to ganger i året.",
+   "de": "Dann sind wir zu dem Ergebnis gekommen, dass die Hecke zweimal im Jahr geschnitten wird."
+  },
+  {
+   "no": "Skal vi møtes igjen om en måned og se hvordan det går?",
+   "de": "Sollen wir uns in einem Monat wieder treffen und schauen, wie es läuft?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Nabokonflikten",
+   "situation": "Die Vorsitzende der Wohnungsgenossenschaft vermittelt zwischen zwei Nachbarn wegen Lärm.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Styreleder",
+    "B": "Nabo"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Takk for at dere kom. La oss avtale at én snakker om gangen. Per, vil du begynne?",
+     "translation": "Danke, dass ihr gekommen seid. Lasst uns vereinbaren, dass immer nur einer spricht. Per, möchtest du anfangen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg jobber tidlig og må sove klokka ti. Men nesten hver helg er det fest over meg til langt på natt.",
+     "translation": "Ich arbeite früh und muss um zehn schlafen. Aber fast jedes Wochenende ist über mir bis spät in die Nacht Party."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvis jeg forstår deg riktig, er du mest opptatt av å få sove på hverdager. Stemmer det?",
+     "translation": "Wenn ich dich richtig verstehe, ist dir am wichtigsten, unter der Woche schlafen zu können. Stimmt das?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, og at helgefestene ikke varer hele natta.",
+     "translation": "Ja, und dass die Wochenendfeiern nicht die ganze Nacht dauern."
+    },
+    {
+     "speaker": "A",
+     "text": "Lise har sagt at hun gjerne vil kunne ha venner på besøk. Hva skal til for at dere begge kan leve med situasjonen?",
+     "translation": "Lise hat gesagt, dass sie gerne Freunde zu Besuch haben möchte. Was braucht es, damit ihr beide mit der Situation leben könnt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hvis det er stille etter klokka 23 i helgene og hun sier fra på forhånd, kan jeg leve med det.",
+     "translation": "Wenn es am Wochenende nach 23 Uhr ruhig ist und sie vorher Bescheid sagt, kann ich damit leben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M26-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hvis jeg forstår deg ___, er du opptatt av ro.",
+   "sentenceTranslation": "Wenn ich dich richtig verstehe, ist dir Ruhe wichtig.",
+   "options": [
+    "riktig",
+    "rett",
+    "riktige"
+   ],
+   "answer": "riktig",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hva skal til ___ at du blir fornøyd?",
+   "sentenceTranslation": "Was braucht es, damit du zufrieden bist?",
+   "options": [
+    "for",
+    "til",
+    "om"
+   ],
+   "answer": "for",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det kan jeg leve ___.",
+   "sentenceTranslation": "Damit kann ich leben.",
+   "options": [
+    "med",
+    "av",
+    "for"
+   ],
+   "answer": "med",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vi kom ___ til en løsning.",
+   "sentenceTranslation": "Wir sind zu einer Lösung gekommen.",
+   "options": [
+    "fram",
+    "fra",
+    "opp"
+   ],
+   "answer": "fram",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E05",
+   "type": "choose_word",
+   "sentence": "Begge ___ må bli hørt.",
+   "sentenceTranslation": "Beide Parteien müssen gehört werden.",
+   "options": [
+    "parter",
+    "partier",
+    "partene"
+   ],
+   "answer": "parter",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hun er ___ av rettferdighet.",
+   "sentenceTranslation": "Gerechtigkeit ist ihr wichtig.",
+   "options": [
+    "opptatt",
+    "opptatte",
+    "oppta"
+   ],
+   "answer": "opptatt",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E07",
+   "type": "choose_word",
+   "prompt": "Neutralität",
+   "question": "Welche Äußerung ist für einen Vermittler am besten geeignet?",
+   "questionLang": "de",
+   "options": [
+    "Det jeg hører, er at dere begge ønsker ro og orden.",
+    "Per har rett, Lise tar feil.",
+    "Dere er begge umulige."
+   ],
+   "answer": "Det jeg hører, er at dere begge ønsker ro og orden.",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Hva skal til for at …?»",
+   "questionLang": "de",
+   "options": [
+    "Was braucht es, damit …?",
+    "Wohin soll das führen?",
+    "Was soll das?"
+   ],
+   "answer": "Was braucht es, damit …?",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E09",
+   "type": "fix_error",
+   "question": "Hva skal til at dere blir enige?",
+   "accepted": [
+    "Hva skal til for at dere blir enige?"
+   ],
+   "errorKind": "missing",
+   "explanation": "skal til for at.",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E10",
+   "type": "fix_error",
+   "question": "Kan du leve av en slik løsning?",
+   "accepted": [
+    "Kan du leve med en slik løsning?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "leve med.",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E11",
+   "type": "fix_error",
+   "question": "Lise har feil, men hva mener du, Per?",
+   "accepted": [
+    "Hva er viktigst for deg, Per?"
+   ],
+   "errorKind": "style",
+   "explanation": "Neutral bleiben.",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich verstehe deinen Standpunkt.",
+   "accepted": [
+    "Jeg forstår standpunktet ditt.",
+    "Jeg forstår ditt standpunkt."
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E13",
+   "type": "translate_to_no",
+   "question": "Welche Alternativen seht ihr?",
+   "accepted": [
+    "Hvilke alternativer ser dere?"
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E14",
+   "type": "translate_to_no",
+   "question": "Lasst uns vereinbaren, dass immer nur einer spricht.",
+   "accepted": [
+    "La oss avtale at én snakker om gangen.",
+    "La oss avtale at bare én snakker om gangen."
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E15",
+   "type": "translate_to_de",
+   "question": "Prøv å beskrive hva du trenger, ikke hva den andre gjør galt.",
+   "accepted": [
+    "Versuch zu beschreiben, was du brauchst, nicht was der andere falsch macht."
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E16",
+   "type": "word_input",
+   "question": "Standpunkt",
+   "accepted": [
+    "standpunkt"
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E17",
+   "type": "word_input",
+   "question": "neutral",
+   "accepted": [
+    "nøytral"
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E18",
+   "type": "word_input",
+   "question": "Vermittler",
+   "accepted": [
+    "mekler"
+   ],
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hun bråker hele tiden, og jeg er lei!",
+     "translation": "Sie macht die ganze Zeit Lärm, und ich habe es satt!"
+    }
+   ],
+   "options": [
+    "Det høres slitsomt ut. Hva er det viktigste som må endre seg?",
+    "Ja, hun er forferdelig.",
+    "Det er ikke mitt problem."
+   ],
+   "answer": "Det høres slitsomt ut. Hva er det viktigste som må endre seg?",
+   "rule": "B2-mekling"
+  },
+  {
+   "id": "B2-M26-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wann muss Per schlafen?",
+   "audio": "Jeg jobber tidlig og må sove klokka ti.",
+   "options": [
+    "Um zehn Uhr",
+    "Um elf Uhr",
+    "Um Mitternacht"
+   ],
+   "answer": "Um zehn Uhr"
+  },
+  {
+   "id": "B2-M26-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Ab wann soll es am Wochenende ruhig sein?",
+   "audio": "Hvis det er stille etter klokka 23 i helgene, kan jeg leve med det.",
+   "options": [
+    "Ab 23 Uhr",
+    "Ab 22 Uhr",
+    "Ab Mitternacht"
+   ],
+   "answer": "Ab 23 Uhr"
+  },
+  {
+   "id": "B2-M26-L03-E22",
+   "type": "dictation",
+   "audio": "Hva skal til for at dere kan bo ved siden av hverandre uten konflikt?",
+   "explanation": "Was braucht es, damit ihr ohne Konflikt nebeneinander wohnen könnt?"
+  },
+  {
+   "id": "B2-M26-L03-E23",
+   "type": "dictation",
+   "audio": "Det jeg hører, er at dere begge ønsker et godt naboskap.",
+   "explanation": "Was ich höre, ist, dass ihr beide eine gute Nachbarschaft wollt."
+  },
+  {
+   "id": "B2-M26-L03-E24",
+   "type": "retell",
+   "task": "Fasse das Schlichtungsgespräch zwischen Per und Lise als neutrales Ergebnisprotokoll zusammen (60–80 Wörter): Problem, Bedürfnisse beider Seiten, Lösung, Nachverfolgung.",
+   "useWords": [
+    "partene",
+    "opptatt av",
+    "kom fram til",
+    "leve med",
+    "følge opp"
+   ],
+   "sample": "Partene, Per og Lise, møttes for å løse en konflikt om støy. Per jobber tidlig og er opptatt av å få sove på hverdager og at festene i helgene ikke varer hele natta. Lise ønsker å kunne ha venner på besøk. Partene kom fram til at det skal være stille etter klokka 23 i helgene, og at Lise sier fra på forhånd når hun skal ha gjester. Begge kan leve med løsningen. Styret følger opp med et nytt møte om en måned.",
+   "criteria": [
+    "Neutral.",
+    "Bedürfnisse beider Seiten.",
+    "Ergebnis klar."
+   ],
+   "text": [
+    "Jeg jobber tidlig og må sove klokka ti. Men nesten hver helg er det fest over meg til langt på natt.",
+    "Hvis jeg forstår deg riktig, er du mest opptatt av å få sove på hverdager.",
+    "Lise har sagt at hun gjerne vil kunne ha venner på besøk.",
+    "Hvis det er stille etter klokka 23 i helgene og hun sier fra på forhånd, kan jeg leve med det."
+   ]
+  },
+  {
+   "id": "B2-M26-L03-E25",
+   "type": "speak_record",
+   "text": "Hva skal til for at dere begge kan leve med denne løsningen?",
+   "translation": "Was braucht es, damit ihr beide mit dieser Lösung leben könnt?"
+  }
+ ]
+}

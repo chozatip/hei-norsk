@@ -1,0 +1,578 @@
+{
+ "id": "B2-M30-L01",
+ "level": "B2",
+ "module": 30,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Øst, vest, nord og Trøndelag: Dialektgruppen",
+ "objectives": [
+  "Die vier großen Dialektgruppen Norwegens kennen",
+  "Typische Merkmale erkennen (Pronomen, Verneinung, r-Laut)",
+  "Verstehen, warum Dialekte in Norwegen so wichtig sind"
+ ],
+ "prerequisites": [
+  "B2-M29-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-dialektgrupper",
+   "title": "Die großen Dialektgruppen",
+   "explanation": [
+    "In Norwegen spricht man im Alltag, im Fernsehen und im Parlament Dialekt. Es gibt keine «offizielle» gesprochene Norm; Bokmål und Nynorsk sind Schriftsprachen.",
+    "Man unterscheidet meist vier Gruppen: østnorsk (Osten, Oslo), vestnorsk (Westen, Bergen, Stavanger), trøndersk (Trøndelag, Trondheim), nordnorsk (Nordland, Troms, Finnmark).",
+    "«ich»: jeg/jæ (Osten) – eg (Westen) – æ (Trøndelag, Norden). «nicht»: ikke (Osten) – ikkje (Westen, Teile des Nordens) – itj (Trøndelag).",
+    "r-Laut: Im Süden und Westen (Bergen, Stavanger, Kristiansand) spricht man oft ein Zäpfchen-r (skarre-r), sonst ein gerolltes Zungen-r.",
+    "Trøndelag: Endungen fallen oft weg (apokope): «Æ ska kast ballen» statt «Jeg skal kaste ballen».",
+    "Østnorsk: das «tjukke l» (ein dunkler, zurückgebogener Laut), z. B. in «sol», «gul»."
+   ],
+   "table": {
+    "head": [
+     "Bokmål",
+     "Øst",
+     "Vest",
+     "Trøndelag",
+     "Nord"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "jeg / jæ",
+      "eg",
+      "æ",
+      "æ"
+     ],
+     [
+      "ikke",
+      "ikke",
+      "ikkje",
+      "itj",
+      "ikkje / ikke"
+     ],
+     [
+      "hva",
+      "hva",
+      "kva / ka",
+      "ka",
+      "ka"
+     ],
+     [
+      "hvem",
+      "hvem",
+      "kven / kem",
+      "kæm",
+      "kem / kæm"
+     ],
+     [
+      "meg",
+      "meg",
+      "meg",
+      "mæ",
+      "mæ"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Eg veit ikkje kva du meiner. (vestnorsk)",
+     "de": "Ich weiß nicht, was du meinst. (westnorwegisch)"
+    },
+    {
+     "no": "Æ har itj tid no. (trøndersk)",
+     "de": "Ich habe jetzt keine Zeit. (trøndisch)"
+    },
+    {
+     "no": "Ka du sa? (nordnorsk)",
+     "de": "Was hast du gesagt? (nordnorwegisch)"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dialekt er feil norsk.",
+     "right": "Dialekt er vanlig og fullt akseptert i Norge.",
+     "why": "Dialekte sind anerkannt."
+    },
+    {
+     "wrong": "Bokmål er det norske talespråket.",
+     "right": "Bokmål er et skriftspråk.",
+     "why": "Schriftsprache, keine Sprechnorm."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dialekt",
+   "gender": "m",
+   "translation": "Dialekt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dialekten",
+    "indefPl": "dialekter",
+    "defPl": "dialektene"
+   },
+   "example": "Hvilken dialekt snakker du?",
+   "exampleTranslation": "Welchen Dialekt sprichst du?"
+  },
+  {
+   "word": "skriftspråk",
+   "gender": "n",
+   "translation": "Schriftsprache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skriftspråket",
+    "indefPl": "skriftspråk",
+    "defPl": "skriftspråkene"
+   },
+   "example": "Norge har to skriftspråk.",
+   "exampleTranslation": "Norwegen hat zwei Schriftsprachen."
+  },
+  {
+   "word": "talemål",
+   "gender": "n",
+   "translation": "gesprochene Sprache, Mundart",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "talemålet",
+    "indefPl": "talemål",
+    "defPl": "talemålene"
+   },
+   "example": "Talemålet varierer mye.",
+   "exampleTranslation": "Die gesprochene Sprache variiert stark."
+  },
+  {
+   "word": "uttale",
+   "gender": "m",
+   "translation": "Aussprache",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Uttalen er annerledes i Bergen.",
+   "exampleTranslation": "Die Aussprache ist in Bergen anders."
+  },
+  {
+   "word": "landsdel",
+   "gender": "m",
+   "translation": "Landesteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "landsdelen",
+    "indefPl": "landsdeler",
+    "defPl": "landsdelene"
+   },
+   "example": "Norge har fem landsdeler.",
+   "exampleTranslation": "Norwegen hat fünf Landesteile."
+  },
+  {
+   "word": "skarre-r",
+   "gender": "m",
+   "translation": "Zäpfchen-r",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "I Bergen snakker mange med skarre-r.",
+   "exampleTranslation": "In Bergen sprechen viele mit Zäpfchen-r."
+  },
+  {
+   "word": "eg",
+   "translation": "ich (Dialekt/Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Eg kjem frå Bergen.",
+   "exampleTranslation": "Ich komme aus Bergen."
+  },
+  {
+   "word": "æ",
+   "translation": "ich (Trøndelag, Nordnorwegen)",
+   "partOfSpeech": "pron",
+   "example": "Æ e fra Tromsø.",
+   "exampleTranslation": "Ich bin aus Tromsø."
+  },
+  {
+   "word": "ikkje",
+   "translation": "nicht (Westen, Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Eg veit ikkje.",
+   "exampleTranslation": "Ich weiß nicht."
+  },
+  {
+   "word": "variere",
+   "translation": "variieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "varierer",
+    "preteritum": "varierte",
+    "perfektum": "har variert"
+   },
+   "example": "Dialektene varierer fra dal til dal.",
+   "exampleTranslation": "Die Dialekte variieren von Tal zu Tal."
+  },
+  {
+   "word": "akseptert",
+   "translation": "akzeptiert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "akseptert",
+    "plural": "aksepterte"
+   },
+   "example": "Dialekt er akseptert overalt.",
+   "exampleTranslation": "Dialekt ist überall akzeptiert."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I Norge er det vanlig å snakke dialekt både på jobb og på TV.",
+   "de": "In Norwegen ist es üblich, sowohl bei der Arbeit als auch im Fernsehen Dialekt zu sprechen."
+  },
+  {
+   "no": "Dialektene varierer så mye at selv nordmenn av og til ikke forstår hverandre.",
+   "de": "Die Dialekte variieren so stark, dass selbst Norweger sich manchmal nicht verstehen."
+  },
+  {
+   "no": "Mange er stolte av dialekten sin.",
+   "de": "Viele sind stolz auf ihren Dialekt."
+  },
+  {
+   "no": "Ho er frå Voss og snakkar vossamål.",
+   "de": "Sie ist aus Voss und spricht den Voss-Dialekt."
+  },
+  {
+   "no": "Det finnes ikke én riktig måte å snakke norsk på.",
+   "de": "Es gibt nicht die eine richtige Art, Norwegisch zu sprechen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M30-L01-E01",
+   "type": "reading",
+   "title": "Dialektlandet",
+   "text": [
+    {
+     "no": "Norge er kanskje det landet i Europa der dialekter har høyest status.",
+     "de": "Norwegen ist vielleicht das Land in Europa, in dem Dialekte den höchsten Status haben."
+    },
+    {
+     "no": "Statsministre, nyhetsankere og professorer snakker ofte sin egen dialekt offentlig.",
+     "de": "Ministerpräsidenten, Nachrichtensprecher und Professoren sprechen öffentlich oft ihren eigenen Dialekt."
+    },
+    {
+     "no": "Det henger sammen med historien: Etter 400 år under Danmark ble dialektene et symbol på norsk identitet.",
+     "de": "Das hängt mit der Geschichte zusammen: Nach 400 Jahren unter Dänemark wurden die Dialekte ein Symbol norwegischer Identität."
+    },
+    {
+     "no": "Ivar Aasen samlet på 1800-tallet ord fra bygdedialektene og laget grunnlaget for nynorsk.",
+     "de": "Ivar Aasen sammelte im 19. Jahrhundert Wörter aus den Dorfdialekten und schuf die Grundlage für Nynorsk."
+    },
+    {
+     "no": "I dag lærer alle elever begge skriftspråkene, men i talen bruker de dialekten sin.",
+     "de": "Heute lernen alle Schüler beide Schriftsprachen, aber beim Sprechen benutzen sie ihren Dialekt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum sind Dialekte in Norwegen so wichtig?",
+     "options": [
+      "Sie wurden ein Symbol nationaler Identität.",
+      "Sie sind gesetzlich vorgeschrieben.",
+      "Weil es keine Schriftsprache gibt."
+     ],
+     "answer": "Sie wurden ein Symbol nationaler Identität."
+    },
+    {
+     "q": "Was tat Ivar Aasen?",
+     "options": [
+      "Er schuf die Grundlage für Nynorsk.",
+      "Er verbot Dialekte.",
+      "Er war Ministerpräsident."
+     ],
+     "answer": "Er schuf die Grundlage für Nynorsk."
+    },
+    {
+     "q": "Wer spricht öffentlich Dialekt?",
+     "options": [
+      "Auch Politiker und Nachrichtensprecher",
+      "Nur Bauern",
+      "Niemand"
+     ],
+     "answer": "Auch Politiker und Nachrichtensprecher"
+    }
+   ]
+  },
+  {
+   "id": "B2-M30-L01-E02",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "«Eg veit ikkje.» Aus welcher Region kommt das wahrscheinlich?",
+   "questionLang": "de",
+   "options": [
+    "Westnorwegen",
+    "Oslo",
+    "Trøndelag"
+   ],
+   "answer": "Westnorwegen",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E03",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "«Æ har itj tid.» Aus welcher Region kommt das?",
+   "questionLang": "de",
+   "options": [
+    "Trøndelag",
+    "Bergen",
+    "Oslo"
+   ],
+   "answer": "Trøndelag",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E04",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Ka du sa?»",
+   "questionLang": "de",
+   "options": [
+    "Was hast du gesagt?",
+    "Wer hat das gesagt?",
+    "Wo bist du?"
+   ],
+   "answer": "Was hast du gesagt?",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E05",
+   "type": "choose_word",
+   "prompt": "Aussprache",
+   "question": "Wo spricht man typischerweise ein Zäpfchen-r?",
+   "questionLang": "de",
+   "options": [
+    "In Bergen und Stavanger",
+    "In Tromsø",
+    "In Trondheim"
+   ],
+   "answer": "In Bergen und Stavanger",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E06",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was ist Bokmål?",
+   "questionLang": "de",
+   "options": [
+    "Eine Schriftsprache",
+    "Der Dialekt von Oslo",
+    "Ein Dialekt aus dem Norden"
+   ],
+   "answer": "Eine Schriftsprache",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E07",
+   "type": "choose_word",
+   "sentence": "Norge har to ___.",
+   "sentenceTranslation": "Norwegen hat zwei Schriftsprachen.",
+   "options": [
+    "skriftspråk",
+    "skriftspråkene",
+    "talemål"
+   ],
+   "answer": "skriftspråk",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E08",
+   "type": "choose_word",
+   "sentence": "Hvilken ___ snakker du?",
+   "sentenceTranslation": "Welchen Dialekt sprichst du?",
+   "options": [
+    "dialekt",
+    "dialekter",
+    "dialektet"
+   ],
+   "answer": "dialekt",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E09",
+   "type": "choose_word",
+   "sentence": "Dialektene ___ fra dal til dal.",
+   "sentenceTranslation": "Die Dialekte variieren von Tal zu Tal.",
+   "options": [
+    "varierer",
+    "varierte",
+    "variasjon"
+   ],
+   "answer": "varierer",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E10",
+   "type": "choose_word",
+   "sentence": "___ er annerledes i Bergen.",
+   "sentenceTranslation": "Die Aussprache ist in Bergen anders.",
+   "options": [
+    "Uttalen",
+    "Uttale",
+    "Utsagnet"
+   ],
+   "answer": "Uttalen",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E11",
+   "type": "fix_error",
+   "question": "Dialekt er dårlig norsk.",
+   "accepted": [
+    "Dialekt er helt vanlig norsk."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Dialekte haben hohen Status.",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E12",
+   "type": "fix_error",
+   "question": "Bokmål er dialekten i Oslo.",
+   "accepted": [
+    "Bokmål er et skriftspråk."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Bokmål ist Schriftsprache.",
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E13",
+   "type": "translate_to_de",
+   "question": "Eg veit ikkje kva du meiner.",
+   "accepted": [
+    "Ich weiß nicht, was du meinst."
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E14",
+   "type": "translate_to_de",
+   "question": "Æ har itj tid no.",
+   "accepted": [
+    "Ich habe jetzt keine Zeit."
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E15",
+   "type": "translate_to_no",
+   "question": "Welchen Dialekt sprichst du?",
+   "accepted": [
+    "Hvilken dialekt snakker du?"
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E16",
+   "type": "translate_to_no",
+   "question": "Viele sind stolz auf ihren Dialekt.",
+   "accepted": [
+    "Mange er stolte av dialekten sin."
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E17",
+   "type": "translate_to_no",
+   "question": "Es gibt nicht die eine richtige Art, Norwegisch zu sprechen.",
+   "accepted": [
+    "Det finnes ikke én riktig måte å snakke norsk på.",
+    "Det finnes ingen riktig måte å snakke norsk på."
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E18",
+   "type": "word_input",
+   "question": "Aussprache",
+   "accepted": [
+    "uttale"
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E19",
+   "type": "word_input",
+   "question": "Schriftsprache",
+   "accepted": [
+    "skriftspråk"
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E20",
+   "type": "word_input",
+   "question": "Landesteil",
+   "accepted": [
+    "landsdel"
+   ],
+   "rule": "B2-dialektgrupper"
+  },
+  {
+   "id": "B2-M30-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange war Norwegen unter Dänemark?",
+   "audio": "Etter 400 år under Danmark ble dialektene et symbol på norsk identitet.",
+   "options": [
+    "400 Jahre",
+    "100 Jahre",
+    "40 Jahre"
+   ],
+   "answer": "400 Jahre"
+  },
+  {
+   "id": "B2-M30-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was lernen alle Schüler?",
+   "audio": "I dag lærer alle elever begge skriftspråkene.",
+   "options": [
+    "Beide Schriftsprachen",
+    "Nur Bokmål",
+    "Alle Dialekte"
+   ],
+   "answer": "Beide Schriftsprachen"
+  },
+  {
+   "id": "B2-M30-L01-E23",
+   "type": "dictation",
+   "audio": "I Norge er det vanlig å snakke dialekt på jobb og på TV.",
+   "explanation": "In Norwegen ist es üblich, bei der Arbeit und im Fernsehen Dialekt zu sprechen."
+  },
+  {
+   "id": "B2-M30-L01-E24",
+   "type": "dictation",
+   "audio": "Det finnes ikke én riktig måte å snakke norsk på.",
+   "explanation": "Es gibt nicht die eine richtige Art, Norwegisch zu sprechen."
+  },
+  {
+   "id": "B2-M30-L01-E25",
+   "type": "open_question",
+   "task": "Vergleiche in 70–90 Wörtern die Rolle von Dialekten in Norwegen mit der in deinem Land. Wo und wann spricht man Dialekt? Welchen Status haben Dialekte?",
+   "useWords": [
+    "dialekt",
+    "status",
+    "skriftspråk",
+    "i motsetning til",
+    "akseptert"
+   ],
+   "sample": "I Norge snakker folk dialekt overalt, også på TV og i Stortinget. I motsetning til Norge har Tyskland en klar standard for talespråket, som brukes i nyhetene og på skolen. Mange tyskere snakker dialekt hjemme, men i jobbsammenheng bytter de ofte til standardtysk. I noen områder, for eksempel i Bayern, har dialekten høy status, men i andre deler av landet blir dialekt sett på som mindre formelt. I Norge er dialekt derimot fullt akseptert i alle sammenhenger.",
+   "criteria": [
+    "Vergleich.",
+    "Begriffe korrekt."
+   ]
+  },
+  {
+   "id": "B2-M30-L01-E26",
+   "type": "speak_record",
+   "text": "I Norge er dialekt helt vanlig, også på jobb og på TV.",
+   "translation": "In Norwegen ist Dialekt ganz normal, auch bei der Arbeit und im Fernsehen."
+  }
+ ]
+}

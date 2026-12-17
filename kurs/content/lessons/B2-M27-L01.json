@@ -1,0 +1,554 @@
+{
+ "id": "B2-M27-L01",
+ "level": "B2",
+ "module": 27,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jeg viser til …: Briefe an Behörden",
+ "objectives": [
+  "Briefe und Nachrichten an Behörden (NAV, Skatteetaten, kommunen) korrekt aufbauen",
+  "Feste Formeln für Bezug, Anliegen, Anlagen und Schluss verwenden",
+  "Ein Anliegen knapp und sachlich formulieren"
+ ],
+ "prerequisites": [
+  "B2-M26-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-offentlig-brev",
+   "title": "Formeln für Schreiben an Behörden",
+   "explanation": [
+    "Kopf: Navn, adresse, fødselsnummer (nur wenn nötig, sicher über Portal senden), dato. – Saksnummer / Deres referanse: 24/1234 (Aktenzeichen).",
+    "Betreff: «Vedrørende …» oder «Ang. …» (betreffend) – z. B. Vedrørende søknad om bostøtte, saksnummer 24/1234.",
+    "Bezug: Jeg viser til brev av 3. mars. (Ich beziehe mich auf Ihr Schreiben vom 3. März.) – Jeg viser til telefonsamtale med saksbehandler Lunde i går.",
+    "Anliegen: Jeg henvender meg til dere fordi … (Ich wende mich an Sie, weil …) – Jeg ber om at … – Jeg ber om å få opplyst … (um Auskunft bitten)",
+    "Anlagen: Vedlagt følger kopi av … (Anbei finden Sie …) – Se vedlegg.",
+    "Schluss: Jeg ser fram til et snarlig svar. – Ta gjerne kontakt hvis dere trenger flere opplysninger. – Med vennlig hilsen (Standard; «Høyaktelsesfullt» ist veraltet).",
+    "Behörden in Norwegen kommuniziert man oft digital: via Altinn, NAV.no oder «Digipost». Sensible Daten nie in normaler E-Mail."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Formel"
+    ],
+    "rows": [
+     [
+      "Betreff",
+      "Vedrørende …"
+     ],
+     [
+      "Bezug",
+      "Jeg viser til brev av …"
+     ],
+     [
+      "Anliegen",
+      "Jeg henvender meg til dere fordi …"
+     ],
+     [
+      "Bitte",
+      "Jeg ber om at …"
+     ],
+     [
+      "Anlage",
+      "Vedlagt følger …"
+     ],
+     [
+      "Schluss",
+      "Jeg ser fram til et snarlig svar."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg viser til brev av 3. mars om tilbakebetaling av bostøtte.",
+     "de": "Ich beziehe mich auf Ihr Schreiben vom 3. März zur Rückzahlung des Wohngelds."
+    },
+    {
+     "no": "Vedlagt følger kopi av arbeidskontrakten.",
+     "de": "Anbei finden Sie eine Kopie des Arbeitsvertrags."
+    },
+    {
+     "no": "Jeg ber om å få opplyst hvor lang saksbehandlingstiden er.",
+     "de": "Ich bitte um Auskunft, wie lange die Bearbeitungszeit ist."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg viser på brevet deres.",
+     "right": "Jeg viser til brevet deres.",
+     "why": "vise til."
+    },
+    {
+     "wrong": "Hei NAV! Hva skjer med saken min?",
+     "right": "Jeg ber om å få opplyst status i saken min, saksnummer 24/1234.",
+     "why": "Sachlich, mit Aktenzeichen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "saksnummer",
+   "gender": "n",
+   "translation": "Aktenzeichen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saksnummeret",
+    "indefPl": "saksnummer",
+    "defPl": "saksnumrene"
+   },
+   "example": "Oppgi alltid saksnummeret.",
+   "exampleTranslation": "Gib immer das Aktenzeichen an."
+  },
+  {
+   "word": "saksbehandler",
+   "gender": "m",
+   "translation": "Sachbearbeiter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saksbehandleren",
+    "indefPl": "saksbehandlere",
+    "defPl": "saksbehandlerne"
+   },
+   "example": "Saksbehandleren ringte meg i går.",
+   "exampleTranslation": "Die Sachbearbeiterin rief mich gestern an."
+  },
+  {
+   "word": "vedlegg",
+   "gender": "n",
+   "translation": "Anlage, Anhang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vedlegget",
+    "indefPl": "vedlegg",
+    "defPl": "vedleggene"
+   },
+   "example": "Se vedlegg.",
+   "exampleTranslation": "Siehe Anlage."
+  },
+  {
+   "word": "opplysning",
+   "gender": "m",
+   "translation": "Auskunft, Angabe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "opplysningen",
+    "indefPl": "opplysninger",
+    "defPl": "opplysningene"
+   },
+   "example": "Vi trenger flere opplysninger.",
+   "exampleTranslation": "Wir brauchen weitere Angaben."
+  },
+  {
+   "word": "etat",
+   "gender": "m",
+   "translation": "Behörde, Amt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "etaten",
+    "indefPl": "etater",
+    "defPl": "etatene"
+   },
+   "example": "Skatteetaten sender skattemeldingen i mars.",
+   "exampleTranslation": "Das Steueramt verschickt die Steuererklärung im März."
+  },
+  {
+   "word": "saksbehandlingstid",
+   "gender": "m",
+   "translation": "Bearbeitungszeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Saksbehandlingstiden er åtte uker.",
+   "exampleTranslation": "Die Bearbeitungszeit beträgt acht Wochen."
+  },
+  {
+   "word": "henvende seg",
+   "translation": "sich wenden an",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henvender seg",
+    "preteritum": "henvendte seg",
+    "perfektum": "har henvendt seg"
+   },
+   "example": "Jeg henvender meg til dere angående bostøtte.",
+   "exampleTranslation": "Ich wende mich wegen des Wohngelds an Sie."
+  },
+  {
+   "word": "vise til",
+   "translation": "sich beziehen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "viser til",
+    "preteritum": "viste til",
+    "perfektum": "har vist til"
+   },
+   "example": "Jeg viser til samtalen vår.",
+   "exampleTranslation": "Ich beziehe mich auf unser Gespräch."
+  },
+  {
+   "word": "vedrørende",
+   "translation": "betreffend, bezüglich",
+   "partOfSpeech": "prep",
+   "example": "Vedrørende søknaden din: Vi trenger mer dokumentasjon.",
+   "exampleTranslation": "Bezüglich deines Antrags: Wir brauchen mehr Unterlagen."
+  },
+  {
+   "word": "snarlig",
+   "translation": "baldig",
+   "partOfSpeech": "adj",
+   "example": "Jeg ser fram til et snarlig svar.",
+   "exampleTranslation": "Ich freue mich auf eine baldige Antwort."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg henvender meg til dere fordi jeg ikke har mottatt svar på søknaden min.",
+   "de": "Ich wende mich an Sie, weil ich keine Antwort auf meinen Antrag erhalten habe."
+  },
+  {
+   "no": "Søknaden ble sendt 10. januar via Altinn.",
+   "de": "Der Antrag wurde am 10. Januar über Altinn gesendet."
+  },
+  {
+   "no": "Ta gjerne kontakt hvis dere trenger flere opplysninger.",
+   "de": "Melden Sie sich gerne, wenn Sie weitere Angaben benötigen."
+  },
+  {
+   "no": "Jeg ber om at saken behandles så snart som mulig.",
+   "de": "Ich bitte darum, dass die Sache so bald wie möglich bearbeitet wird."
+  },
+  {
+   "no": "Med vennlig hilsen Anna Kowalski",
+   "de": "Mit freundlichen Grüßen Anna Kowalski"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M27-L01-E01",
+   "type": "reading",
+   "title": "Brev til kommunen",
+   "text": [
+    {
+     "no": "Vedrørende søknad om barnehageplass, saksnummer 24/5521.",
+     "de": "Betreff: Antrag auf einen Kindergartenplatz, Aktenzeichen 24/5521."
+    },
+    {
+     "no": "Jeg viser til søknaden min av 15. februar og til brevet deres av 2. april.",
+     "de": "Ich beziehe mich auf meinen Antrag vom 15. Februar und auf Ihr Schreiben vom 2. April."
+    },
+    {
+     "no": "I brevet står det at vi har fått plass i Solbakken barnehage fra august, men vi har ikke mottatt noe kontraktsforslag.",
+     "de": "Im Schreiben steht, dass wir ab August einen Platz im Kindergarten Solbakken bekommen haben, aber wir haben keinen Vertragsentwurf erhalten."
+    },
+    {
+     "no": "Jeg ber derfor om å få opplyst når kontrakten blir sendt, og om oppstartsdatoen er bekreftet.",
+     "de": "Ich bitte daher um Auskunft, wann der Vertrag verschickt wird und ob das Startdatum bestätigt ist."
+    },
+    {
+     "no": "Vedlagt følger kopi av brevet. Jeg ser fram til et snarlig svar.",
+     "de": "Anbei finden Sie eine Kopie des Schreibens. Ich freue mich auf eine baldige Antwort."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worum geht es?",
+     "options": [
+      "Um einen Kindergartenplatz",
+      "Um Wohngeld",
+      "Um Steuern"
+     ],
+     "answer": "Um einen Kindergartenplatz"
+    },
+    {
+     "q": "Was fehlt der Familie?",
+     "options": [
+      "Ein Vertragsentwurf",
+      "Der Platz selbst",
+      "Das Aktenzeichen"
+     ],
+     "answer": "Ein Vertragsentwurf"
+    },
+    {
+     "q": "Was liegt dem Brief bei?",
+     "options": [
+      "Eine Kopie des Schreibens der Gemeinde",
+      "Ein Arbeitsvertrag",
+      "Nichts"
+     ],
+     "answer": "Eine Kopie des Schreibens der Gemeinde"
+    }
+   ]
+  },
+  {
+   "id": "B2-M27-L01-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg viser ___ brev av 3. mars.",
+   "sentenceTranslation": "Ich beziehe mich auf Ihr Schreiben vom 3. März.",
+   "options": [
+    "til",
+    "på",
+    "om"
+   ],
+   "answer": "til",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ følger kopi av kontrakten.",
+   "sentenceTranslation": "Anbei finden Sie eine Kopie des Vertrags.",
+   "options": [
+    "Vedlagt",
+    "Vedlegg",
+    "Vedla"
+   ],
+   "answer": "Vedlagt",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ meg til dere angående bostøtte.",
+   "sentenceTranslation": "Ich wende mich wegen des Wohngelds an Sie.",
+   "options": [
+    "henvender",
+    "vender",
+    "henviser"
+   ],
+   "answer": "henvender",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E05",
+   "type": "choose_word",
+   "sentence": "Jeg ser fram til et ___ svar.",
+   "sentenceTranslation": "Ich freue mich auf eine baldige Antwort.",
+   "options": [
+    "snarlig",
+    "snart",
+    "snarest"
+   ],
+   "answer": "snarlig",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E06",
+   "type": "choose_word",
+   "sentence": "Oppgi alltid ___.",
+   "sentenceTranslation": "Gib immer das Aktenzeichen an.",
+   "options": [
+    "saksnummeret",
+    "saksnummer",
+    "sakens nummer"
+   ],
+   "answer": "saksnummeret",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg ber om å få ___ status i saken.",
+   "sentenceTranslation": "Ich bitte um Auskunft über den Stand der Sache.",
+   "options": [
+    "opplyst",
+    "opplyse",
+    "oppleve"
+   ],
+   "answer": "opplyst",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E08",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welche Grußformel ist heute in Norwegen Standard?",
+   "questionLang": "de",
+   "options": [
+    "Med vennlig hilsen",
+    "Høyaktelsesfullt",
+    "Kos og klem"
+   ],
+   "answer": "Med vennlig hilsen",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E09",
+   "type": "choose_word",
+   "prompt": "Betreff",
+   "question": "Welcher Betreff ist am besten?",
+   "questionLang": "de",
+   "options": [
+    "Vedrørende søknad om bostøtte, saksnummer 24/1234",
+    "Hei!",
+    "Spørsmål"
+   ],
+   "answer": "Vedrørende søknad om bostøtte, saksnummer 24/1234",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg viser på brevet av 3. mars.",
+   "accepted": [
+    "Jeg viser til brevet av 3. mars."
+   ],
+   "errorKind": "preposition",
+   "explanation": "vise til.",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E11",
+   "type": "fix_error",
+   "question": "Vedlegg følger kopi av passet.",
+   "accepted": [
+    "Vedlagt følger kopi av passet."
+   ],
+   "errorKind": "form",
+   "explanation": "Vedlagt følger …",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E12",
+   "type": "fix_error",
+   "question": "Hei NAV, hva skjer med saken min?",
+   "accepted": [
+    "Jeg ber om å få opplyst status i saken min."
+   ],
+   "errorKind": "style",
+   "explanation": "Sachlich-formell.",
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E13",
+   "type": "translate_to_no",
+   "question": "Siehe Anlage.",
+   "accepted": [
+    "Se vedlegg.",
+    "Se vedlagt."
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E14",
+   "type": "translate_to_no",
+   "question": "Wir brauchen weitere Angaben.",
+   "accepted": [
+    "Vi trenger flere opplysninger.",
+    "Vi trenger mer informasjon."
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Bearbeitungszeit beträgt acht Wochen.",
+   "accepted": [
+    "Saksbehandlingstiden er åtte uker.",
+    "Saksbehandlingstiden er på åtte uker."
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E16",
+   "type": "translate_to_de",
+   "question": "Ta gjerne kontakt hvis dere trenger flere opplysninger.",
+   "accepted": [
+    "Melden Sie sich gerne, wenn Sie weitere Angaben benötigen.",
+    "Kontaktieren Sie uns gerne, wenn Sie weitere Informationen brauchen."
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E17",
+   "type": "word_input",
+   "question": "Aktenzeichen",
+   "accepted": [
+    "saksnummer"
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E18",
+   "type": "word_input",
+   "question": "Anlage, Anhang",
+   "accepted": [
+    "vedlegg"
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E19",
+   "type": "word_input",
+   "question": "Sachbearbeiter",
+   "accepted": [
+    "saksbehandler"
+   ],
+   "rule": "B2-offentlig-brev"
+  },
+  {
+   "id": "B2-M27-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wann wurde der Antrag gesendet?",
+   "audio": "Søknaden ble sendt 10. januar via Altinn.",
+   "options": [
+    "Am 10. Januar",
+    "Am 15. Februar",
+    "Am 2. April"
+   ],
+   "answer": "Am 10. Januar"
+  },
+  {
+   "id": "B2-M27-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange ist die Bearbeitungszeit?",
+   "audio": "Saksbehandlingstiden er åtte uker.",
+   "options": [
+    "Acht Wochen",
+    "Acht Tage",
+    "Acht Monate"
+   ],
+   "answer": "Acht Wochen"
+  },
+  {
+   "id": "B2-M27-L01-E22",
+   "type": "dictation",
+   "audio": "Jeg viser til brev av tredje mars.",
+   "explanation": "Ich beziehe mich auf Ihr Schreiben vom dritten März."
+  },
+  {
+   "id": "B2-M27-L01-E23",
+   "type": "dictation",
+   "audio": "Vedlagt følger kopi av arbeidskontrakten.",
+   "explanation": "Anbei finden Sie eine Kopie des Arbeitsvertrags."
+  },
+  {
+   "id": "B2-M27-L01-E24",
+   "type": "write_letter",
+   "task": "Schreibe an Skatteetaten (80–100 Wörter): Du bist im Oktober nach Bergen gezogen, aber die Steuerkarte ist noch auf die alte Gemeinde ausgestellt, und du zahlst zu viel Steuer. Beziehe dich auf ein Telefonat, bitte um Korrektur und lege die Mietvertragskopie bei.",
+   "useWords": [
+    "vedrørende",
+    "jeg viser til",
+    "jeg henvender meg",
+    "jeg ber om at",
+    "vedlagt følger",
+    "snarlig svar"
+   ],
+   "sample": "Vedrørende skattekort for 2025. Jeg viser til telefonsamtale med Skatteetaten 12. november. Jeg henvender meg til dere fordi jeg flyttet fra Ålesund til Bergen 1. oktober, men skattekortet mitt er fortsatt registrert på Ålesund kommune. Siden skattetrekket er for høyt, betaler jeg mer skatt enn nødvendig hver måned. Jeg ber derfor om at skattekortet endres så snart som mulig. Vedlagt følger kopi av leiekontrakten. Ta gjerne kontakt hvis dere trenger flere opplysninger. Jeg ser fram til et snarlig svar. Med vennlig hilsen Anna Kowalski",
+   "criteria": [
+    "Aufbau korrekt.",
+    "Feste Formeln.",
+    "Sachlich und knapp."
+   ],
+   "minWords": 70
+  },
+  {
+   "id": "B2-M27-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg viser til brev av tredje mars og ber om et snarlig svar.",
+   "translation": "Ich beziehe mich auf Ihr Schreiben vom dritten März und bitte um eine baldige Antwort."
+  }
+ ]
+}

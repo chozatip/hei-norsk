@@ -1,0 +1,552 @@
+{
+ "id": "B2-M30-L03",
+ "level": "B2",
+ "module": 30,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Kjekk i Bergen, kjekk i Oslo: Dialekte im Alltag",
+ "objectives": [
+  "Strategien anwenden, um Dialektsprecher zu verstehen",
+  "Wörter kennen, die in verschiedenen Regionen unterschiedlich verwendet werden",
+  "Höflich nachfragen, ohne den Dialekt zu kritisieren"
+ ],
+ "prerequisites": [
+  "B2-M30-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-dialektstrategi",
+   "title": "Dialekte verstehen: Strategien und regionale Wörter",
+   "explanation": [
+    "Nachfragen ist völlig normal: Unnskyld, kan du si det en gang til? – Hva betyr «…»? – Kan du snakke litt saktere? – Jeg er ikke vant til dialekten din ennå.",
+    "Vermeiden: Kan du snakke ordentlig norsk? (wirkt beleidigend – Dialekt IST richtiges Norwegisch).",
+    "Regionale Bedeutungsunterschiede: kjekk = nett, angenehm (Westen) / gutaussehend (Osten) – tøs = Mädchen (Trøndelag, Norden; im Osten abwertend!) – gut = Junge (Westen/Norden, Bokmål: gutt).",
+    "Weitere: artig = lustig (fast überall), flink = tüchtig, fyrstikk/fyrstikke, «Æ e så gla i dæ» (Ich hab dich so gern, Norden/Trøndelag).",
+    "Strategie: Auf Schlüsselwörter achten, Kontext nutzen, nach dem Thema fragen; durch Radio (NRK P1-Distriktsprogramme) und Serien regelmäßig hören."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Westen/Norden",
+     "Osten"
+    ],
+    "rows": [
+     [
+      "kjekk",
+      "nett, angenehm",
+      "gutaussehend"
+     ],
+     [
+      "tøs",
+      "Mädchen (neutral, Norden/Trøndelag)",
+      "abwertend"
+     ],
+     [
+      "gut",
+      "Junge",
+      "(gutt)"
+     ],
+     [
+      "å kose seg",
+      "es sich gemütlich machen",
+      "gleich"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var en kjekk tur! (vestnorsk)",
+     "de": "Das war eine schöne Tour! (West)"
+    },
+    {
+     "no": "Han er en kjekk fyr. (østnorsk)",
+     "de": "Er ist ein gutaussehender Typ. (Ost)"
+    },
+    {
+     "no": "Unnskyld, jeg er ikke vant til dialekten din ennå. Kan du si det en gang til?",
+     "de": "Entschuldigung, ich bin an deinen Dialekt noch nicht gewöhnt. Kannst du das noch einmal sagen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kan du snakke ordentlig norsk?",
+     "right": "Kan du si det litt saktere?",
+     "why": "Dialekt ist richtiges Norwegisch."
+    },
+    {
+     "wrong": "Hun er en tøs. (sagt i Oslo)",
+     "right": "Hun er en hyggelig jente.",
+     "why": "tøs kann im Osten abwertend sein."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kjekk",
+   "translation": "nett, angenehm (W); gutaussehend (O)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kjekt",
+    "plural": "kjekke"
+   },
+   "example": "Det var kjekt å se deg!",
+   "exampleTranslation": "Es war schön, dich zu sehen!"
+  },
+  {
+   "word": "være vant til",
+   "translation": "gewohnt sein an",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er ikke vant til dialekten.",
+   "exampleTranslation": "Ich bin an den Dialekt nicht gewöhnt."
+  },
+  {
+   "word": "saktere",
+   "translation": "langsamer",
+   "partOfSpeech": "adv",
+   "example": "Kan du snakke litt saktere?",
+   "exampleTranslation": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "word": "tøs",
+   "gender": "m",
+   "translation": "Mädchen (Norden/Trøndelag); abwertend (Osten)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tøsen",
+    "indefPl": "tøser",
+    "defPl": "tøsene",
+    "defSgAlt": "tøsa"
+   },
+   "example": "Ho e ei flink tøs. (trøndersk)",
+   "exampleTranslation": "Sie ist ein tüchtiges Mädchen. (trøndisch)"
+  },
+  {
+   "word": "gut",
+   "translation": "Junge (Dialekt; Bokmål: gutt)",
+   "partOfSpeech": "subst",
+   "example": "Han e ein snill gut. (vest)",
+   "exampleTranslation": "Er ist ein lieber Junge. (West)"
+  },
+  {
+   "word": "misforståelse",
+   "gender": "m",
+   "translation": "Missverständnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "misforståelsen",
+    "indefPl": "misforståelser",
+    "defPl": "misforståelsene"
+   },
+   "example": "Det var bare en misforståelse.",
+   "exampleTranslation": "Das war nur ein Missverständnis."
+  },
+  {
+   "word": "venne seg til",
+   "translation": "sich gewöhnen an",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "venner seg til",
+    "preteritum": "vente seg til",
+    "perfektum": "har vent seg til"
+   },
+   "example": "Du venner deg fort til dialekten.",
+   "exampleTranslation": "Du gewöhnst dich schnell an den Dialekt."
+  },
+  {
+   "word": "misforstå",
+   "translation": "missverstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "misforstår",
+    "preteritum": "misforstod",
+    "perfektum": "har misforstått"
+   },
+   "example": "Jeg misforstod hva hun sa.",
+   "exampleTranslation": "Ich habe missverstanden, was sie sagte."
+  },
+  {
+   "word": "en gang til",
+   "translation": "noch einmal",
+   "partOfSpeech": "phrase",
+   "example": "Kan du si det en gang til?",
+   "exampleTranslation": "Kannst du das noch einmal sagen?"
+  },
+  {
+   "word": "det går seg til",
+   "translation": "das wird schon",
+   "partOfSpeech": "phrase",
+   "example": "Det er vanskelig nå, men det går seg til.",
+   "exampleTranslation": "Es ist jetzt schwer, aber das wird schon."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg flyttet til Bergen for et år siden, og nå har jeg vent meg til dialekten.",
+   "de": "Ich bin vor einem Jahr nach Bergen gezogen, und jetzt habe ich mich an den Dialekt gewöhnt."
+  },
+  {
+   "no": "Hva betyr «kjekt» her?",
+   "de": "Was bedeutet «kjekt» hier?"
+  },
+  {
+   "no": "Det var bare en misforståelse – hun mente det som et kompliment.",
+   "de": "Das war nur ein Missverständnis – sie meinte es als Kompliment."
+  },
+  {
+   "no": "Hør på lokalradio for å bli vant til dialekten.",
+   "de": "Hör Lokalradio, um dich an den Dialekt zu gewöhnen."
+  },
+  {
+   "no": "Det er vanskelig i begynnelsen, men det går seg til.",
+   "de": "Am Anfang ist es schwer, aber das wird schon."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M30-L03-E01",
+   "type": "reading",
+   "title": "Ny i Trondheim",
+   "text": [
+    {
+     "no": "Da Lukas begynte å jobbe i Trondheim, forstod han nesten ingenting i lunsjpausen.",
+     "de": "Als Lukas anfing, in Trondheim zu arbeiten, verstand er in der Mittagspause fast nichts."
+    },
+    {
+     "no": "Kollegene sa «itj» i stedet for «ikke» og «æ» i stedet for «jeg», og endelsene forsvant.",
+     "de": "Die Kollegen sagten «itj» statt «ikke» und «æ» statt «jeg», und die Endungen verschwanden."
+    },
+    {
+     "no": "En dag sa en kollega at datteren hans var «ei flink tøs», og Lukas ble forskrekket, fordi han hadde lært at «tøs» var et negativt ord.",
+     "de": "Eines Tages sagte ein Kollege, seine Tochter sei «ei flink tøs», und Lukas erschrak, weil er gelernt hatte, dass «tøs» ein negatives Wort sei."
+    },
+    {
+     "no": "Kollegaen lo og forklarte at «tøs» bare betyr «jente» i Trøndelag.",
+     "de": "Der Kollege lachte und erklärte, dass «tøs» in Trøndelag einfach «Mädchen» bedeutet."
+    },
+    {
+     "no": "I dag, et år senere, har Lukas vent seg til dialekten og sier til og med «itj» selv.",
+     "de": "Heute, ein Jahr später, hat sich Lukas an den Dialekt gewöhnt und sagt sogar selbst «itj»."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum erschrak Lukas?",
+     "options": [
+      "Er hielt «tøs» für ein negatives Wort.",
+      "Der Kollege war wütend.",
+      "Er hatte seine Tochter vergessen."
+     ],
+     "answer": "Er hielt «tøs» für ein negatives Wort."
+    },
+    {
+     "q": "Was bedeutet «tøs» in Trøndelag?",
+     "options": [
+      "Mädchen",
+      "Frau",
+      "Tochter (abwertend)"
+     ],
+     "answer": "Mädchen"
+    },
+    {
+     "q": "Wie ist es heute für Lukas?",
+     "options": [
+      "Er hat sich an den Dialekt gewöhnt.",
+      "Er versteht immer noch nichts.",
+      "Er ist weggezogen."
+     ],
+     "answer": "Er hat sich an den Dialekt gewöhnt."
+    }
+   ]
+  },
+  {
+   "id": "B2-M30-L03-E02",
+   "type": "choose_word",
+   "sentence": "Kan du si det en gang ___?",
+   "sentenceTranslation": "Kannst du das noch einmal sagen?",
+   "options": [
+    "til",
+    "mer",
+    "igjen til"
+   ],
+   "answer": "til",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg er ikke ___ til dialekten din ennå.",
+   "sentenceTranslation": "Ich bin an deinen Dialekt noch nicht gewöhnt.",
+   "options": [
+    "vant",
+    "vent",
+    "vane"
+   ],
+   "answer": "vant",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E04",
+   "type": "choose_word",
+   "sentence": "Du ___ deg fort til dialekten.",
+   "sentenceTranslation": "Du gewöhnst dich schnell an den Dialekt.",
+   "options": [
+    "venner",
+    "vant",
+    "vender"
+   ],
+   "answer": "venner",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E05",
+   "type": "choose_word",
+   "sentence": "Kan du snakke litt ___?",
+   "sentenceTranslation": "Kannst du etwas langsamer sprechen?",
+   "options": [
+    "saktere",
+    "sakte",
+    "saktest"
+   ],
+   "answer": "saktere",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var bare en ___.",
+   "sentenceTranslation": "Das war nur ein Missverständnis.",
+   "options": [
+    "misforståelse",
+    "misforstått",
+    "forståelse"
+   ],
+   "answer": "misforståelse",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det er vanskelig nå, men det går seg ___.",
+   "sentenceTranslation": "Es ist jetzt schwer, aber das wird schon.",
+   "options": [
+    "til",
+    "på",
+    "ut"
+   ],
+   "answer": "til",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Eine Bergenserin sagt: «Det var en kjekk kveld!» Was meint sie?",
+   "questionLang": "de",
+   "options": [
+    "Es war ein schöner Abend.",
+    "Es war ein gutaussehender Abend.",
+    "Es war ein kalter Abend."
+   ],
+   "answer": "Es war ein schöner Abend.",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E09",
+   "type": "choose_word",
+   "prompt": "Höflichkeit",
+   "question": "Wie fragst du höflich nach, wenn du einen Dialekt nicht verstehst?",
+   "questionLang": "de",
+   "options": [
+    "Unnskyld, kan du si det en gang til?",
+    "Kan du snakke ordentlig norsk?",
+    "Hva er feil med deg?"
+   ],
+   "answer": "Unnskyld, kan du si det en gang til?",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E10",
+   "type": "fix_error",
+   "question": "Kan du snakke ordentlig norsk?",
+   "accepted": [
+    "Kan du snakke litt saktere?"
+   ],
+   "errorKind": "style",
+   "explanation": "Nicht den Dialekt kritisieren.",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E11",
+   "type": "fix_error",
+   "question": "Jeg er ikke vant med dialekten.",
+   "accepted": [
+    "Jeg er ikke vant til dialekten."
+   ],
+   "errorKind": "preposition",
+   "explanation": "vant til.",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E12",
+   "type": "fix_error",
+   "question": "Jeg har vant meg til dialekten.",
+   "accepted": [
+    "Jeg har vent meg til dialekten."
+   ],
+   "errorKind": "form",
+   "explanation": "venne seg – har vent seg.",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E13",
+   "type": "translate_to_no",
+   "question": "Kannst du das noch einmal sagen?",
+   "accepted": [
+    "Kan du si det en gang til?"
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E14",
+   "type": "translate_to_no",
+   "question": "Ich habe missverstanden, was sie sagte.",
+   "accepted": [
+    "Jeg misforstod hva hun sa.",
+    "Jeg misforsto hva hun sa."
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E15",
+   "type": "translate_to_no",
+   "question": "Es war schön, dich zu sehen!",
+   "accepted": [
+    "Det var kjekt å se deg!",
+    "Det var hyggelig å se deg!",
+    "Det var fint å se deg!"
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E16",
+   "type": "translate_to_de",
+   "question": "Hør på lokalradio for å bli vant til dialekten.",
+   "accepted": [
+    "Hör Lokalradio, um dich an den Dialekt zu gewöhnen."
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E17",
+   "type": "word_input",
+   "question": "Missverständnis",
+   "accepted": [
+    "misforståelse"
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E18",
+   "type": "word_input",
+   "question": "missverstehen",
+   "accepted": [
+    "misforstå"
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E19",
+   "type": "word_input",
+   "question": "sich gewöhnen an",
+   "accepted": [
+    "venne seg til"
+   ],
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E20",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Æ trur itj det bli regn i dag.",
+     "translation": "Ich glaube nicht, dass es heute regnet."
+    }
+   ],
+   "options": [
+    "Unnskyld, kan du si det en gang til? Jeg er ikke vant til dialekten ennå.",
+    "Snakk norsk!",
+    "Hva er feil med deg?"
+   ],
+   "answer": "Unnskyld, kan du si det en gang til? Jeg er ikke vant til dialekten ennå.",
+   "rule": "B2-dialektstrategi"
+  },
+  {
+   "id": "B2-M30-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was verstand Lukas am Anfang?",
+   "audio": "Da Lukas begynte å jobbe i Trondheim, forstod han nesten ingenting.",
+   "options": [
+    "Fast nichts",
+    "Alles",
+    "Die Hälfte"
+   ],
+   "answer": "Fast nichts"
+  },
+  {
+   "id": "B2-M30-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was sagt Lukas heute selbst?",
+   "audio": "I dag sier Lukas til og med itj selv.",
+   "options": [
+    "«itj»",
+    "«eg»",
+    "«kva»"
+   ],
+   "answer": "«itj»"
+  },
+  {
+   "id": "B2-M30-L03-E23",
+   "type": "dictation",
+   "audio": "Unnskyld, kan du snakke litt saktere?",
+   "explanation": "Entschuldigung, kannst du etwas langsamer sprechen?"
+  },
+  {
+   "id": "B2-M30-L03-E24",
+   "type": "dictation",
+   "audio": "Det er vanskelig i begynnelsen, men det går seg til.",
+   "explanation": "Am Anfang ist es schwer, aber das wird schon."
+  },
+  {
+   "id": "B2-M30-L03-E25",
+   "type": "retell",
+   "task": "Erzähle in 60–80 Wörtern von einem sprachlichen Missverständnis, das du (oder jemand, den du kennst) erlebt hast – mit Dialekt, einer Fremdsprache oder einem Wort mit doppelter Bedeutung.",
+   "useWords": [
+    "misforståelse",
+    "misforstå",
+    "vant til",
+    "det viste seg at",
+    "betyr"
+   ],
+   "sample": "Da jeg var ny i Bergen, sa en kollega at det hadde vært en «kjekk» fest. Jeg trodde hun mente at alle gjestene var pene, og spurte hvem hun hadde snakket med. Hun så rart på meg. Det viste seg at «kjekk» i Bergen bare betyr «hyggelig». Vi lo lenge av misforståelsen. Nå er jeg vant til dialekten, og jeg sier selv at det var kjekt å møte deg.",
+   "criteria": [
+    "Klare Erzählung.",
+    "Missverständnis erklärt."
+   ],
+   "text": [
+    "Da Lukas begynte å jobbe i Trondheim, forstod han nesten ingenting i lunsjpausen.",
+    "En dag sa en kollega at datteren hans var «ei flink tøs».",
+    "Kollegaen lo og forklarte at «tøs» bare betyr «jente» i Trøndelag."
+   ]
+  },
+  {
+   "id": "B2-M30-L03-E26",
+   "type": "speak_record",
+   "text": "Unnskyld, jeg er ikke vant til dialekten din ennå. Kan du si det en gang til?",
+   "translation": "Entschuldigung, ich bin an deinen Dialekt noch nicht gewöhnt. Kannst du das noch einmal sagen?"
+  }
+ ]
+}

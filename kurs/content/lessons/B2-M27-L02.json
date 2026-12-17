@@ -1,0 +1,564 @@
+{
+ "id": "B2-M27-L02",
+ "level": "B2",
+ "module": 27,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Jeg klager herved på vedtaket: Widerspruch einlegen",
+ "objectives": [
+  "Gegen einen Bescheid einer Behörde Widerspruch einlegen",
+  "Einen Widerspruch klar begründen (feil faktum, feil regelbruk)",
+  "Die Begriffe vedtak, klagefrist, omgjøre, begrunnelse sicher verwenden"
+ ],
+ "prerequisites": [
+  "B2-M27-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-klage-vedtak",
+   "title": "Widerspruch gegen einen Bescheid",
+   "explanation": [
+    "Ein «vedtak» ist ein behördlicher Bescheid. Laut forvaltningsloven darf man fast immer «klage» (Widerspruch einlegen). Die klagefrist ist meist 3 uker (drei Wochen) ab Erhalt.",
+    "Aufbau: 1. Hvilket vedtak? (Datum, Aktenzeichen) – 2. Jeg klager herved på … – 3. Begrunnelse: Warum ist der Bescheid falsch? – 4. Hva ønsker du? (Jeg ber om at vedtaket omgjøres.) – 5. Dokumentation.",
+    "Typische Begründungen: Vedtaket bygger på feil opplysninger / feil faktum. – Det er ikke tatt hensyn til … – Dere har lagt til grunn at …, men det stemmer ikke. (Sie sind davon ausgegangen, dass …)",
+    "Wünsche: Jeg ber om at vedtaket omgjøres. (geändert / aufgehoben wird) – Jeg ber om utsatt iverksettelse. (Aufschub der Vollziehung) – Jeg ber om innsyn i saksdokumentene. (Akteneinsicht)",
+    "Wenn die Frist knapp ist: Jeg ber om utsatt klagefrist. – Eine kurze Klage einreichen und die Begründung nachreichen."
+   ],
+   "table": {
+    "head": [
+     "Begriff",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "vedtak",
+      "Bescheid"
+     ],
+     [
+      "klage på et vedtak",
+      "Widerspruch einlegen"
+     ],
+     [
+      "klagefrist",
+      "Widerspruchsfrist"
+     ],
+     [
+      "begrunnelse",
+      "Begründung"
+     ],
+     [
+      "omgjøre",
+      "ändern, aufheben"
+     ],
+     [
+      "innsyn",
+      "Einsicht"
+     ],
+     [
+      "avslag",
+      "Ablehnung"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg klager herved på vedtaket av 4. mai om avslag på bostøtte.",
+     "de": "Hiermit lege ich Widerspruch gegen den Bescheid vom 4. Mai über die Ablehnung des Wohngelds ein."
+    },
+    {
+     "no": "Vedtaket bygger på feil opplysninger om inntekten min.",
+     "de": "Der Bescheid beruht auf falschen Angaben zu meinem Einkommen."
+    },
+    {
+     "no": "Jeg ber om at vedtaket omgjøres.",
+     "de": "Ich bitte darum, dass der Bescheid geändert wird."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg klager over vedtaket.",
+     "right": "Jeg klager på vedtaket.",
+     "why": "klage på et vedtak."
+    },
+    {
+     "wrong": "Jeg ber om at vedtaket gjøres om igjen.",
+     "right": "Jeg ber om at vedtaket omgjøres.",
+     "why": "omgjøres."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vedtak",
+   "gender": "n",
+   "translation": "Bescheid, Beschluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vedtaket",
+    "indefPl": "vedtak",
+    "defPl": "vedtakene"
+   },
+   "example": "Vi har mottatt vedtaket.",
+   "exampleTranslation": "Wir haben den Bescheid erhalten."
+  },
+  {
+   "word": "klagefrist",
+   "gender": "m",
+   "translation": "Widerspruchsfrist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klagefristen",
+    "indefPl": "klagefrister",
+    "defPl": "klagefristene"
+   },
+   "example": "Klagefristen er tre uker.",
+   "exampleTranslation": "Die Widerspruchsfrist beträgt drei Wochen."
+  },
+  {
+   "word": "begrunnelse",
+   "gender": "m",
+   "translation": "Begründung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "begrunnelsen",
+    "indefPl": "begrunnelser",
+    "defPl": "begrunnelsene"
+   },
+   "example": "Vedtaket mangler begrunnelse.",
+   "exampleTranslation": "Dem Bescheid fehlt eine Begründung."
+  },
+  {
+   "word": "avslag",
+   "gender": "n",
+   "translation": "Ablehnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avslaget",
+    "indefPl": "avslag",
+    "defPl": "avslagene"
+   },
+   "example": "Jeg fikk avslag på søknaden.",
+   "exampleTranslation": "Mein Antrag wurde abgelehnt."
+  },
+  {
+   "word": "innsyn",
+   "gender": "n",
+   "translation": "Einsicht",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg ber om innsyn i saken.",
+   "exampleTranslation": "Ich bitte um Akteneinsicht."
+  },
+  {
+   "word": "dokumentasjon",
+   "gender": "m",
+   "translation": "Unterlagen, Nachweis",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Send dokumentasjon på inntekten.",
+   "exampleTranslation": "Schicke einen Einkommensnachweis."
+  },
+  {
+   "word": "omgjøre",
+   "translation": "ändern, aufheben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "omgjør",
+    "preteritum": "omgjorde",
+    "perfektum": "har omgjort"
+   },
+   "example": "NAV omgjorde vedtaket.",
+   "exampleTranslation": "NAV änderte den Bescheid."
+  },
+  {
+   "word": "begrunne",
+   "translation": "begründen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begrunner",
+    "preteritum": "begrunnet",
+    "perfektum": "har begrunnet"
+   },
+   "example": "Klagen må begrunnes.",
+   "exampleTranslation": "Der Widerspruch muss begründet werden."
+  },
+  {
+   "word": "avslå",
+   "translation": "ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avslår",
+    "preteritum": "avslo",
+    "perfektum": "har avslått"
+   },
+   "example": "Søknaden ble avslått.",
+   "exampleTranslation": "Der Antrag wurde abgelehnt."
+  },
+  {
+   "word": "herved",
+   "translation": "hiermit",
+   "partOfSpeech": "adv",
+   "example": "Jeg klager herved på vedtaket.",
+   "exampleTranslation": "Hiermit lege ich Widerspruch gegen den Bescheid ein."
+  },
+  {
+   "word": "legge til grunn",
+   "translation": "zugrunde legen, davon ausgehen",
+   "partOfSpeech": "phrase",
+   "example": "Dere har lagt til grunn at jeg jobber fullt.",
+   "exampleTranslation": "Sie sind davon ausgegangen, dass ich Vollzeit arbeite."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Klagen må sendes innen tre uker etter at du mottok vedtaket.",
+   "de": "Der Widerspruch muss innerhalb von drei Wochen nach Erhalt des Bescheids gesendet werden."
+  },
+  {
+   "no": "Dere har lagt til grunn at jeg bor alene, men vi er tre i husstanden.",
+   "de": "Sie sind davon ausgegangen, dass ich allein wohne, aber wir sind drei im Haushalt."
+  },
+  {
+   "no": "Det er ikke tatt hensyn til at jeg var sykmeldt i perioden.",
+   "de": "Es wurde nicht berücksichtigt, dass ich in dem Zeitraum krankgeschrieben war."
+  },
+  {
+   "no": "Jeg ber om innsyn i saksdokumentene.",
+   "de": "Ich bitte um Einsicht in die Akten."
+  },
+  {
+   "no": "Hvis vedtaket ikke omgjøres, sendes klagen videre til klageinstansen.",
+   "de": "Wenn der Bescheid nicht geändert wird, wird der Widerspruch an die Widerspruchsbehörde weitergeleitet."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M27-L02-E01",
+   "type": "reading",
+   "title": "Klage på avslag",
+   "text": [
+    {
+     "no": "Jeg klager herved på NAVs vedtak av 4. mai, saksnummer 24/7781, om avslag på arbeidsavklaringspenger.",
+     "de": "Hiermit lege ich Widerspruch gegen den Bescheid von NAV vom 4. Mai, Aktenzeichen 24/7781, über die Ablehnung des Arbeitsabklärungsgeldes ein."
+    },
+    {
+     "no": "I vedtaket legger NAV til grunn at jeg kan jobbe fullt.",
+     "de": "Im Bescheid geht NAV davon aus, dass ich Vollzeit arbeiten kann."
+    },
+    {
+     "no": "Dette stemmer ikke. Det er ikke tatt hensyn til den nye legeerklæringen av 20. april, som viser at jeg maksimalt kan jobbe 50 prosent.",
+     "de": "Das stimmt nicht. Die neue ärztliche Bescheinigung vom 20. April wurde nicht berücksichtigt, die zeigt, dass ich maximal 50 Prozent arbeiten kann."
+    },
+    {
+     "no": "Vedtaket bygger dermed på feil faktum.",
+     "de": "Der Bescheid beruht damit auf einem falschen Sachverhalt."
+    },
+    {
+     "no": "Jeg ber om at vedtaket omgjøres. Legeerklæringen følger vedlagt.",
+     "de": "Ich bitte darum, dass der Bescheid geändert wird. Die ärztliche Bescheinigung liegt bei."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wogegen legt die Person Widerspruch ein?",
+     "options": [
+      "Gegen eine Ablehnung von NAV",
+      "Gegen eine Steuerforderung",
+      "Gegen eine Kündigung"
+     ],
+     "answer": "Gegen eine Ablehnung von NAV"
+    },
+    {
+     "q": "Wovon ging NAV aus?",
+     "options": [
+      "Dass die Person Vollzeit arbeiten kann",
+      "Dass die Person krank ist",
+      "Dass die Person umgezogen ist"
+     ],
+     "answer": "Dass die Person Vollzeit arbeiten kann"
+    },
+    {
+     "q": "Was wurde nicht berücksichtigt?",
+     "options": [
+      "Eine neue ärztliche Bescheinigung",
+      "Der Arbeitsvertrag",
+      "Die Miete"
+     ],
+     "answer": "Eine neue ärztliche Bescheinigung"
+    }
+   ]
+  },
+  {
+   "id": "B2-M27-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg klager herved ___ vedtaket.",
+   "sentenceTranslation": "Hiermit lege ich Widerspruch gegen den Bescheid ein.",
+   "options": [
+    "på",
+    "over",
+    "mot"
+   ],
+   "answer": "på",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ber om at vedtaket ___.",
+   "sentenceTranslation": "Ich bitte darum, dass der Bescheid geändert wird.",
+   "options": [
+    "omgjøres",
+    "omgjør",
+    "omgjort"
+   ],
+   "answer": "omgjøres",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ er tre uker.",
+   "sentenceTranslation": "Die Widerspruchsfrist beträgt drei Wochen.",
+   "options": [
+    "Klagefristen",
+    "Klagefrist",
+    "Klagetiden er"
+   ],
+   "answer": "Klagefristen",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E05",
+   "type": "choose_word",
+   "sentence": "Søknaden ble ___.",
+   "sentenceTranslation": "Der Antrag wurde abgelehnt.",
+   "options": [
+    "avslått",
+    "avslo",
+    "avslag"
+   ],
+   "answer": "avslått",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E06",
+   "type": "choose_word",
+   "sentence": "Dere har lagt til ___ at jeg bor alene.",
+   "sentenceTranslation": "Sie sind davon ausgegangen, dass ich allein wohne.",
+   "options": [
+    "grunn",
+    "grunnen",
+    "grunns"
+   ],
+   "answer": "grunn",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E07",
+   "type": "choose_word",
+   "sentence": "Jeg ber om ___ i saksdokumentene.",
+   "sentenceTranslation": "Ich bitte um Einsicht in die Akten.",
+   "options": [
+    "innsyn",
+    "innsikt",
+    "oversyn"
+   ],
+   "answer": "innsyn",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist die übliche Widerspruchsfrist in Norwegen?",
+   "questionLang": "de",
+   "options": [
+    "Drei Wochen",
+    "Drei Monate",
+    "Ein Jahr"
+   ],
+   "answer": "Drei Wochen",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E09",
+   "type": "choose_word",
+   "prompt": "Begründung",
+   "question": "Welche Begründung ist am stärksten?",
+   "questionLang": "de",
+   "options": [
+    "Vedtaket bygger på feil opplysninger: Inntekten min var 280 000, ikke 380 000.",
+    "Jeg synes vedtaket er urettferdig.",
+    "Jeg trenger pengene."
+   ],
+   "answer": "Vedtaket bygger på feil opplysninger: Inntekten min var 280 000, ikke 380 000.",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg klager over vedtaket av 4. mai.",
+   "accepted": [
+    "Jeg klager på vedtaket av 4. mai."
+   ],
+   "errorKind": "preposition",
+   "explanation": "klage på.",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg ber om at vedtaket blir gjort om igjen.",
+   "accepted": [
+    "Jeg ber om at vedtaket omgjøres."
+   ],
+   "errorKind": "style",
+   "explanation": "Fachbegriff: omgjøres.",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E12",
+   "type": "fix_error",
+   "question": "Vedtaket bygger på feile opplysninger.",
+   "accepted": [
+    "Vedtaket bygger på feil opplysninger."
+   ],
+   "errorKind": "form",
+   "explanation": "feil ist unveränderlich.",
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E13",
+   "type": "translate_to_no",
+   "question": "Mein Antrag wurde abgelehnt.",
+   "accepted": [
+    "Jeg fikk avslag på søknaden.",
+    "Søknaden min ble avslått."
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E14",
+   "type": "translate_to_no",
+   "question": "Der Widerspruch muss begründet werden.",
+   "accepted": [
+    "Klagen må begrunnes.",
+    "Klagen må bli begrunnet."
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E15",
+   "type": "translate_to_no",
+   "question": "Dem Bescheid fehlt eine Begründung.",
+   "accepted": [
+    "Vedtaket mangler begrunnelse.",
+    "Vedtaket mangler en begrunnelse."
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E16",
+   "type": "translate_to_de",
+   "question": "Det er ikke tatt hensyn til at jeg var sykmeldt i perioden.",
+   "accepted": [
+    "Es wurde nicht berücksichtigt, dass ich in dem Zeitraum krankgeschrieben war."
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E17",
+   "type": "word_input",
+   "question": "Bescheid",
+   "accepted": [
+    "vedtak"
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E18",
+   "type": "word_input",
+   "question": "Begründung",
+   "accepted": [
+    "begrunnelse"
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E19",
+   "type": "word_input",
+   "question": "hiermit",
+   "accepted": [
+    "herved"
+   ],
+   "rule": "B2-klage-vedtak"
+  },
+  {
+   "id": "B2-M27-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viel kann die Person maximal arbeiten?",
+   "audio": "Legeerklæringen viser at jeg maksimalt kan jobbe 50 prosent.",
+   "options": [
+    "50 Prozent",
+    "100 Prozent",
+    "20 Prozent"
+   ],
+   "answer": "50 Prozent"
+  },
+  {
+   "id": "B2-M27-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wohin geht der Widerspruch, wenn der Bescheid nicht geändert wird?",
+   "audio": "Hvis vedtaket ikke omgjøres, sendes klagen videre til klageinstansen.",
+   "options": [
+    "An die Widerspruchsbehörde",
+    "An die Polizei",
+    "Zurück an den Absender"
+   ],
+   "answer": "An die Widerspruchsbehörde"
+  },
+  {
+   "id": "B2-M27-L02-E22",
+   "type": "dictation",
+   "audio": "Jeg klager herved på vedtaket av fjerde mai.",
+   "explanation": "Hiermit lege ich Widerspruch gegen den Bescheid vom vierten Mai ein."
+  },
+  {
+   "id": "B2-M27-L02-E23",
+   "type": "dictation",
+   "audio": "Vedtaket bygger på feil opplysninger om inntekten min.",
+   "explanation": "Der Bescheid beruht auf falschen Angaben zu meinem Einkommen."
+  },
+  {
+   "id": "B2-M27-L02-E24",
+   "type": "write_letter",
+   "task": "Schreibe einen Widerspruch (100–120 Wörter): Die Gemeinde hat deinen Antrag auf einen Parkausweis für Behinderte (parkeringstillatelse for forflytningshemmede) abgelehnt, weil «keine Dokumentation» vorlag. Du hattest aber eine ärztliche Bescheinigung geschickt.",
+   "useWords": [
+    "jeg klager herved på",
+    "saksnummer",
+    "legge til grunn",
+    "feil faktum",
+    "omgjøres",
+    "vedlagt følger"
+   ],
+   "sample": "Klage på vedtak om parkeringstillatelse, saksnummer 25/0342. Jeg klager herved på vedtaket av 2. juni, der søknaden min om parkeringstillatelse for forflytningshemmede ble avslått. I vedtaket legger kommunen til grunn at søknaden manglet dokumentasjon. Dette stemmer ikke. Jeg sendte legeerklæring fra fastlegen min sammen med søknaden 10. mai, og jeg fikk bekreftelse på at den var mottatt. Vedtaket bygger derfor på feil faktum. Legeerklæringen viser at jeg ikke kan gå mer enn 100 meter. Jeg ber om at vedtaket omgjøres og at jeg får parkeringstillatelse. Vedlagt følger en ny kopi av legeerklæringen og mottaksbekreftelsen. Med vennlig hilsen Leif Olsen",
+   "criteria": [
+    "Bescheid genau benannt.",
+    "Klare Begründung.",
+    "Forderung und Anlage."
+   ],
+   "minWords": 85
+  },
+  {
+   "id": "B2-M27-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg klager herved på vedtaket og ber om at det omgjøres.",
+   "translation": "Hiermit lege ich Widerspruch gegen den Bescheid ein und bitte um Änderung."
+  }
+ ]
+}

@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 16944 Texte der 306 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 17762 Texte der 321 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -36,7 +36,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | A1 | 15 | 15 | 69 |
 | A2 | 24 | 24 | 72 |
 | B1 | 30 | 30 | 90 |
-| B2 | 34 | 25 | 75 |
+| B2 | 34 | 30 | 90 |
 
 - A1 M01 Alphabet und Aussprache: 7 (Das norwegische Alphabet, Die Buchstaben Æ, Ø und Å, Vokale: lang und kurz, Diphthonge: ei, øy, au, kj, skj, sj, ng und andere Verbindungen, Stumme Buchstaben, Betonung und Sprachmelodie)
 - A1 M02 Erste Wörter und Ausdrücke: 5 (Begrüßen, Sich verabschieden, Danken und sich entschuldigen, Höflich bitten und nachfragen, Kennenlernen)
@@ -132,7 +132,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - B2 M23 Kultur und Kunst: 3 (Terningkast fem: Rezensionen lesen und schreiben, Ibsen, Munch og Fosse: Kulturgeschichte, Den traff meg: Eindrücke von Musik, Film und Serien)
 - B2 M24 Psychologie und zwischenmenschliche Beziehungen: 3 (Flau, lettet, oppgitt: Gefühle präzise benennen, Psykisk helse: Einfühlsam sprechen, Jeg opplever at …: Konflikte konstruktiv lösen)
 - B2 M25 Berufliche Kommunikation: 3 (Neste punkt på dagsorden: Besprechungen, Som dere ser av grafen: Präsentationen halten, Tilbakemeldinger: Feedback geben und annehmen)
-- Einzigartige Wörter: 2319 · von Hand geschriebene Übungen: 6858 (28 Typen) · Audioaufnahmen: 16944
+- B2 M26 Verhandlungen und Konfliktlösung: 3 (Møtes på halvveien: Verhandeln, Jeg har krav på …: Reklamieren mit Rechten, Hva skal til?: Zwischen Streitenden vermitteln)
+- B2 M27 Offizielle Briefe schreiben: 3 (Jeg viser til …: Briefe an Behörden, Jeg klager herved på vedtaket: Widerspruch einlegen, Jeg søker herved om …: Anträge stellen)
+- B2 M28 Argumentative Essays schreiben: 3 (Innledning og problemstilling: den Essay eröffnen, Påstand, begrunnelse, belegg: Argumente aufbauen, Alt i alt: Schluss und sprachlicher Feinschliff)
+- B2 M29 Zusammenfassen und Nacherzählen: 3 (Sammendrag: Sachtexte zusammenfassen, Hun sa at hun skulle komme dagen etter: Gespräche wiedergeben, Kort fortalt: Mündlich nacherzählen)
+- B2 M30 Verschiedene Dialekte verstehen: 3 (Øst, vest, nord og Trøndelag: Dialektgruppen, Ka, kæm og kordan: Dialektwörter erkennen, Kjekk i Bergen, kjekk i Oslo: Dialekte im Alltag)
+- Einzigartige Wörter: 2418 · von Hand geschriebene Übungen: 7238 (28 Typen) · Audioaufnahmen: 17762
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

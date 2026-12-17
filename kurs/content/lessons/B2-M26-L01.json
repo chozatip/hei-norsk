@@ -1,0 +1,567 @@
+{
+ "id": "B2-M26-L01",
+ "level": "B2",
+ "module": 26,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Møtes på halvveien: Verhandeln",
+ "objectives": [
+  "Bei Gehalts- und Preisverhandlungen Forderungen höflich stellen",
+  "Angebote an Bedingungen knüpfen (forutsatt at, på betingelse av at)",
+  "Kompromisse vorschlagen und Grenzen benennen"
+ ],
+ "prerequisites": [
+  "B2-M25-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-forhandling",
+   "title": "Verhandeln: Forderung, Bedingung, Kompromiss",
+   "explanation": [
+    "Forderung höflich: Jeg hadde sett for meg … (Ich hatte mir … vorgestellt) – Jeg mener det er rimelig med … (angemessen) – Basert på erfaringen min forventer jeg …",
+    "Bedingung: forutsatt at (vorausgesetzt, dass) – på betingelse av at (unter der Bedingung, dass) – så lenge (solange) – hvis dere til gjengjeld … (wenn ihr im Gegenzug …)",
+    "Kompromiss: Hva om vi møtes på halvveien? (auf halbem Weg treffen) – Det kan jeg strekke meg til. (So weit kann ich gehen.) – Kan vi bli enige om …? – Jeg kan gå med på det hvis … (zustimmen)",
+    "Grenze: Det er dessverre min smertegrense. (meine Schmerzgrenze) – Lenger kan jeg ikke gå. – Da må jeg takke nei.",
+    "Zeit gewinnen: Det må jeg tenke over. – Kan jeg komme tilbake til deg i morgen? – La meg sjekke med ledelsen."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Forderung",
+      "Jeg hadde sett for meg …"
+     ],
+     [
+      "Bedingung",
+      "forutsatt at …"
+     ],
+     [
+      "Gegenleistung",
+      "til gjengjeld"
+     ],
+     [
+      "Kompromiss",
+      "møtes på halvveien"
+     ],
+     [
+      "Zustimmung",
+      "gå med på"
+     ],
+     [
+      "Grenze",
+      "Det er min smertegrense."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg hadde sett for meg en lønn på 620 000 kroner.",
+     "de": "Ich hatte mir ein Gehalt von 620 000 Kronen vorgestellt."
+    },
+    {
+     "no": "Vi kan gi 10 prosent rabatt, forutsatt at dere bestiller 500 stykker.",
+     "de": "Wir können 10 Prozent Rabatt geben, vorausgesetzt, dass Sie 500 Stück bestellen."
+    },
+    {
+     "no": "Hva om vi møtes på halvveien og sier 600 000?",
+     "de": "Wie wäre es, wenn wir uns auf halbem Weg treffen und 600 000 sagen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "forutsatt om at …",
+     "right": "forutsatt at …",
+     "why": "Ohne «om»."
+    },
+    {
+     "wrong": "Vi møtes i halvveien.",
+     "right": "Vi møtes på halvveien.",
+     "why": "på halvveien."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "forhandling",
+   "gender": "m",
+   "translation": "Verhandlung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forhandlingen",
+    "indefPl": "forhandlinger",
+    "defPl": "forhandlingene",
+    "defSgAlt": "forhandlinga"
+   },
+   "example": "Forhandlingene tok to uker.",
+   "exampleTranslation": "Die Verhandlungen dauerten zwei Wochen."
+  },
+  {
+   "word": "tilbud",
+   "gender": "n",
+   "translation": "Angebot",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilbudet",
+    "indefPl": "tilbud",
+    "defPl": "tilbudene"
+   },
+   "example": "Vi har fått et godt tilbud.",
+   "exampleTranslation": "Wir haben ein gutes Angebot bekommen."
+  },
+  {
+   "word": "betingelse",
+   "gender": "m",
+   "translation": "Bedingung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "betingelsen",
+    "indefPl": "betingelser",
+    "defPl": "betingelsene"
+   },
+   "example": "Hva er betingelsene?",
+   "exampleTranslation": "Was sind die Bedingungen?"
+  },
+  {
+   "word": "rabatt",
+   "gender": "m",
+   "translation": "Rabatt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rabatten",
+    "indefPl": "rabatter",
+    "defPl": "rabattene"
+   },
+   "example": "Kan vi få rabatt?",
+   "exampleTranslation": "Können wir Rabatt bekommen?"
+  },
+  {
+   "word": "smertegrense",
+   "gender": "m",
+   "translation": "Schmerzgrenze",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smertegrensen",
+    "indefPl": "smertegrenser",
+    "defPl": "smertegrensene"
+   },
+   "example": "Det er min smertegrense.",
+   "exampleTranslation": "Das ist meine Schmerzgrenze."
+  },
+  {
+   "word": "rimelig",
+   "translation": "angemessen; günstig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rimelig",
+    "plural": "rimelige"
+   },
+   "example": "Det er et rimelig krav.",
+   "exampleTranslation": "Das ist eine angemessene Forderung."
+  },
+  {
+   "word": "gå med på",
+   "translation": "zustimmen, eingehen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går med på",
+    "preteritum": "gikk med på",
+    "perfektum": "har gått med på"
+   },
+   "example": "Sjefen gikk med på forslaget.",
+   "exampleTranslation": "Die Chefin ging auf den Vorschlag ein."
+  },
+  {
+   "word": "strekke seg",
+   "translation": "entgegenkommen, sich strecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "strekker seg",
+    "preteritum": "strakk seg",
+    "perfektum": "har strukket seg"
+   },
+   "example": "Vi har strukket oss langt.",
+   "exampleTranslation": "Wir sind weit entgegengekommen."
+  },
+  {
+   "word": "takke nei",
+   "translation": "ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "takker nei",
+    "preteritum": "takket nei",
+    "perfektum": "har takket nei"
+   },
+   "example": "Hun takket nei til tilbudet.",
+   "exampleTranslation": "Sie lehnte das Angebot ab."
+  },
+  {
+   "word": "forutsatt at",
+   "translation": "vorausgesetzt, dass",
+   "partOfSpeech": "phrase",
+   "example": "Det går fint, forutsatt at du er ferdig i tide.",
+   "exampleTranslation": "Das geht, vorausgesetzt, dass du rechtzeitig fertig bist."
+  },
+  {
+   "word": "til gjengjeld",
+   "translation": "im Gegenzug",
+   "partOfSpeech": "phrase",
+   "example": "Til gjengjeld jobber jeg hjemmefra på fredager.",
+   "exampleTranslation": "Im Gegenzug arbeite ich freitags von zu Hause."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Basert på erfaringen min mener jeg det er rimelig med en høyere lønn.",
+   "de": "Aufgrund meiner Erfahrung halte ich ein höheres Gehalt für angemessen."
+  },
+  {
+   "no": "Jeg kan gå med på det hvis jeg får en ekstra ferieuke til gjengjeld.",
+   "de": "Ich kann dem zustimmen, wenn ich im Gegenzug eine zusätzliche Urlaubswoche bekomme."
+  },
+  {
+   "no": "Det må jeg tenke over. Kan jeg komme tilbake til deg i morgen?",
+   "de": "Darüber muss ich nachdenken. Kann ich mich morgen bei Ihnen melden?"
+  },
+  {
+   "no": "Lenger kan vi dessverre ikke gå.",
+   "de": "Weiter können wir leider nicht gehen."
+  },
+  {
+   "no": "Da har vi en avtale.",
+   "de": "Dann haben wir eine Vereinbarung."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Lønnsforhandlingen",
+   "situation": "Eine Ingenieurin verhandelt nach dem Jobangebot über ihr Gehalt.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "HR",
+    "B": "Søker"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi kan tilby deg en startlønn på 580 000 kroner.",
+     "translation": "Wir können Ihnen ein Anfangsgehalt von 580 000 Kronen anbieten."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk for tilbudet. Basert på erfaringen min hadde jeg sett for meg 640 000.",
+     "translation": "Danke für das Angebot. Aufgrund meiner Erfahrung hatte ich mir 640 000 vorgestellt."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er mer enn vi har budsjettert med. Hva om vi møtes på halvveien og sier 610 000?",
+     "translation": "Das ist mehr, als wir eingeplant haben. Wie wäre es, wenn wir uns auf halbem Weg treffen und 610 000 sagen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg kan gå med på 610 000, forutsatt at vi tar en ny lønnssamtale etter seks måneder.",
+     "translation": "Ich kann 610 000 zustimmen, vorausgesetzt, dass wir nach sechs Monaten ein neues Gehaltsgespräch führen."
+    },
+    {
+     "speaker": "A",
+     "text": "Det kan vi strekke oss til. Da har vi en avtale.",
+     "translation": "Dazu können wir uns bereit erklären. Dann haben wir eine Vereinbarung."
+    },
+    {
+     "speaker": "B",
+     "text": "Flott, da ser jeg fram til å begynne.",
+     "translation": "Prima, dann freue ich mich darauf anzufangen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M26-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg hadde sett ___ meg en lønn på 620 000.",
+   "sentenceTranslation": "Ich hatte mir ein Gehalt von 620 000 vorgestellt.",
+   "options": [
+    "for",
+    "på",
+    "til"
+   ],
+   "answer": "for",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hva om vi møtes på ___?",
+   "sentenceTranslation": "Wie wäre es, wenn wir uns auf halbem Weg treffen?",
+   "options": [
+    "halvveien",
+    "halvveis",
+    "halve veien"
+   ],
+   "answer": "halvveien",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi gir rabatt, ___ at dere bestiller 500 stykker.",
+   "sentenceTranslation": "Wir geben Rabatt, vorausgesetzt, dass Sie 500 Stück bestellen.",
+   "options": [
+    "forutsatt",
+    "forutsett",
+    "forutsetning"
+   ],
+   "answer": "forutsatt",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E04",
+   "type": "choose_word",
+   "sentence": "Sjefen gikk med ___ forslaget.",
+   "sentenceTranslation": "Die Chefin ging auf den Vorschlag ein.",
+   "options": [
+    "på",
+    "til",
+    "for"
+   ],
+   "answer": "på",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E05",
+   "type": "choose_word",
+   "sentence": "Til ___ jobber jeg hjemmefra på fredager.",
+   "sentenceTranslation": "Im Gegenzug arbeite ich freitags von zu Hause.",
+   "options": [
+    "gjengjeld",
+    "gjeld",
+    "gjengivelse"
+   ],
+   "answer": "gjengjeld",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hun takket ___ til tilbudet.",
+   "sentenceTranslation": "Sie lehnte das Angebot ab.",
+   "options": [
+    "nei",
+    "ja",
+    "av"
+   ],
+   "answer": "nei",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E07",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Welcher Satz knüpft ein Angebot an eine Bedingung?",
+   "questionLang": "de",
+   "options": [
+    "Vi kan gi rabatt, forutsatt at dere betaler i dag.",
+    "Vi gir rabatt.",
+    "Det er min smertegrense."
+   ],
+   "answer": "Vi kan gi rabatt, forutsatt at dere betaler i dag.",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E08",
+   "type": "choose_word",
+   "prompt": "Strategie",
+   "question": "Wie gewinnst du höflich Zeit?",
+   "questionLang": "de",
+   "options": [
+    "Det må jeg tenke over. Kan jeg komme tilbake til deg i morgen?",
+    "Nei!",
+    "Ja, greit, uansett."
+   ],
+   "answer": "Det må jeg tenke over. Kan jeg komme tilbake til deg i morgen?",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E09",
+   "type": "fix_error",
+   "question": "Vi gir rabatt forutsatt om at dere bestiller mye.",
+   "accepted": [
+    "Vi gir rabatt forutsatt at dere bestiller mye."
+   ],
+   "errorKind": "extra",
+   "explanation": "forutsatt at – ohne «om».",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E10",
+   "type": "fix_error",
+   "question": "Hva om vi møtes i halvveien?",
+   "accepted": [
+    "Hva om vi møtes på halvveien?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "på halvveien.",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg kan gå med til det.",
+   "accepted": [
+    "Jeg kan gå med på det."
+   ],
+   "errorKind": "preposition",
+   "explanation": "gå med på.",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E12",
+   "type": "translate_to_no",
+   "question": "Was sind die Bedingungen?",
+   "accepted": [
+    "Hva er betingelsene?"
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E13",
+   "type": "translate_to_no",
+   "question": "Das ist eine angemessene Forderung.",
+   "accepted": [
+    "Det er et rimelig krav."
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E14",
+   "type": "translate_to_no",
+   "question": "Weiter können wir leider nicht gehen.",
+   "accepted": [
+    "Lenger kan vi dessverre ikke gå.",
+    "Vi kan dessverre ikke gå lenger."
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E15",
+   "type": "translate_to_de",
+   "question": "Jeg kan gå med på det hvis jeg får en ekstra ferieuke til gjengjeld.",
+   "accepted": [
+    "Ich kann dem zustimmen, wenn ich im Gegenzug eine zusätzliche Urlaubswoche bekomme."
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E16",
+   "type": "word_input",
+   "question": "Angebot",
+   "accepted": [
+    "tilbud"
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E17",
+   "type": "word_input",
+   "question": "Bedingung",
+   "accepted": [
+    "betingelse"
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E18",
+   "type": "word_input",
+   "question": "angemessen",
+   "accepted": [
+    "rimelig"
+   ],
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi kan tilby 550 000 kroner.",
+     "translation": "Wir können 550 000 Kronen anbieten."
+    }
+   ],
+   "options": [
+    "Takk. Jeg hadde sett for meg noe høyere, rundt 600 000.",
+    "Nei, det er for lite, ha det.",
+    "Ja, uansett hva."
+   ],
+   "answer": "Takk. Jeg hadde sett for meg noe høyere, rundt 600 000.",
+   "rule": "B2-forhandling"
+  },
+  {
+   "id": "B2-M26-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Welches Gehalt bietet HR zuerst an?",
+   "audio": "Vi kan tilby deg en startlønn på 580 000 kroner.",
+   "options": [
+    "580 000",
+    "610 000",
+    "640 000"
+   ],
+   "answer": "580 000"
+  },
+  {
+   "id": "B2-M26-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Welche Bedingung stellt die Bewerberin?",
+   "audio": "Forutsatt at vi tar en ny lønnssamtale etter seks måneder.",
+   "options": [
+    "Ein neues Gehaltsgespräch nach sechs Monaten",
+    "Mehr Urlaub",
+    "Ein Firmenauto"
+   ],
+   "answer": "Ein neues Gehaltsgespräch nach sechs Monaten"
+  },
+  {
+   "id": "B2-M26-L01-E22",
+   "type": "dictation",
+   "audio": "Hva om vi møtes på halvveien?",
+   "explanation": "Wie wäre es, wenn wir uns auf halbem Weg treffen?"
+  },
+  {
+   "id": "B2-M26-L01-E23",
+   "type": "dictation",
+   "audio": "Vi kan gi rabatt, forutsatt at dere bestiller fem hundre stykker.",
+   "explanation": "Wir können Rabatt geben, vorausgesetzt, dass Sie fünfhundert Stück bestellen."
+  },
+  {
+   "id": "B2-M26-L01-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Verhandlungsgespräch (8–10 Repliken): Du willst eine Wohnung mieten; die Miete ist 14 000 kr, du bietest 12 500. Ihr findet einen Kompromiss mit einer Bedingung.",
+   "useWords": [
+    "jeg hadde sett for meg",
+    "møtes på halvveien",
+    "forutsatt at",
+    "til gjengjeld",
+    "gå med på"
+   ],
+   "sample": "L: Leien er 14 000 kroner i måneden. – S: Leiligheten er fin, men jeg hadde sett for meg rundt 12 500. – L: Det er litt lavt. Andre leiligheter i området koster mer. – S: Det forstår jeg. Til gjengjeld kan jeg skrive under på tre år. – L: Hmm. Hva om vi møtes på halvveien og sier 13 300? – S: Jeg kan gå med på 13 300, forutsatt at strøm og internett er inkludert. – L: Internett kan jeg inkludere, men ikke strømmen. Det er min smertegrense. – S: Greit, da har vi en avtale. – L: Flott, jeg sender kontrakten i dag.",
+   "criteria": [
+    "Forderung, Bedingung, Kompromiss.",
+    "Natürliche Verhandlungssprache."
+   ]
+  },
+  {
+   "id": "B2-M26-L01-E25",
+   "type": "speak_record",
+   "text": "Jeg kan gå med på det, forutsatt at vi tar en ny samtale om et halvt år.",
+   "translation": "Ich kann dem zustimmen, vorausgesetzt, dass wir in einem halben Jahr erneut sprechen."
+  }
+ ]
+}

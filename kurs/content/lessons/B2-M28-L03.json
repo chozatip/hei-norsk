@@ -1,0 +1,558 @@
+{
+ "id": "B2-M28-L03",
+ "level": "B2",
+ "module": 28,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Alt i alt: Schluss und sprachlicher Feinschliff",
+ "objectives": [
+  "Einen überzeugenden Schluss schreiben",
+  "Wiederholungen durch Synonyme und Satzvariation vermeiden",
+  "Den eigenen Text systematisch überarbeiten"
+ ],
+ "prerequisites": [
+  "B2-M28-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-avslutning",
+   "title": "Schluss und Überarbeitung",
+   "explanation": [
+    "Schluss (avslutning): die Fragestellung beantworten, die wichtigsten Punkte kurz bündeln, eigene Meinung begründen – KEINE neuen Argumente.",
+    "Formeln: Alt i alt … (Alles in allem) – Samlet sett … (Insgesamt) – På bakgrunn av drøftingen mener jeg at … – Etter min vurdering veier argumentene for … tyngst. (wiegen am schwersten)",
+    "Abrundung: Rückbezug auf den Einstieg («Legg vekk mobilen!» blir kanskje snart en setning lærerne ikke trenger å si.) oder ein Blick nach vorne.",
+    "Wiederholungen vermeiden: Synonyme (viktig → vesentlig, sentral, avgjørende), Pronomen (dette, denne utviklingen), Satzanfänge variieren (Samtidig … / Likevel … / I tillegg …).",
+    "Überarbeiten (å revidere / korrekturlese): 1. Beantwortet der Schluss die Fragestellung? 2. Hat jeder Absatz ein Thema? 3. V2-Wortstellung? 4. Kongruenz der Adjektive? 5. Überflüssige Wörter streichen."
+   ],
+   "table": {
+    "head": [
+     "Statt …",
+     "Variante"
+    ],
+    "rows": [
+     [
+      "viktig",
+      "vesentlig, sentral, avgjørende"
+     ],
+     [
+      "mange",
+      "et flertall, en stor andel"
+     ],
+     [
+      "også",
+      "i tillegg, dessuten"
+     ],
+     [
+      "men",
+      "likevel, derimot, imidlertid"
+     ],
+     [
+      "til slutt",
+      "alt i alt, samlet sett"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Alt i alt mener jeg at fordelene veier tyngre enn ulempene.",
+     "de": "Alles in allem meine ich, dass die Vorteile schwerer wiegen als die Nachteile."
+    },
+    {
+     "no": "På bakgrunn av drøftingen mener jeg at et moderat forbud er den beste løsningen.",
+     "de": "Auf Grundlage der Erörterung meine ich, dass ein moderates Verbot die beste Lösung ist."
+    },
+    {
+     "no": "Det er avgjørende at tiltaket oppleves som rettferdig.",
+     "de": "Es ist entscheidend, dass die Maßnahme als gerecht empfunden wird."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Til slutt vil jeg nevne et nytt argument: …",
+     "right": "Alt i alt viser drøftingen at …",
+     "why": "Keine neuen Argumente im Schluss."
+    },
+    {
+     "wrong": "Samlet sett jeg mener …",
+     "right": "Samlet sett mener jeg …",
+     "why": "V2."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "avslutning",
+   "gender": "m",
+   "translation": "Schluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avslutningen",
+    "indefPl": "avslutninger",
+    "defPl": "avslutningene",
+    "defSgAlt": "avslutninga"
+   },
+   "example": "Avslutningen skal svare på problemstillingen.",
+   "exampleTranslation": "Der Schluss soll die Fragestellung beantworten."
+  },
+  {
+   "word": "synonym",
+   "gender": "n",
+   "translation": "Synonym",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "synonymet",
+    "indefPl": "synonymer",
+    "defPl": "synonymene"
+   },
+   "example": "Bruk synonymer for å unngå gjentakelser.",
+   "exampleTranslation": "Benutze Synonyme, um Wiederholungen zu vermeiden."
+  },
+  {
+   "word": "gjentakelse",
+   "gender": "m",
+   "translation": "Wiederholung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gjentakelsen",
+    "indefPl": "gjentakelser",
+    "defPl": "gjentakelsene"
+   },
+   "example": "Teksten har for mange gjentakelser.",
+   "exampleTranslation": "Der Text hat zu viele Wiederholungen."
+  },
+  {
+   "word": "vurdering",
+   "gender": "m",
+   "translation": "Einschätzung, Bewertung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vurderingen",
+    "indefPl": "vurderinger",
+    "defPl": "vurderingene",
+    "defSgAlt": "vurderinga"
+   },
+   "example": "Etter min vurdering er dette riktig.",
+   "exampleTranslation": "Nach meiner Einschätzung ist das richtig."
+  },
+  {
+   "word": "vesentlig",
+   "translation": "wesentlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vesentlig",
+    "plural": "vesentlige"
+   },
+   "example": "Det er en vesentlig forskjell.",
+   "exampleTranslation": "Das ist ein wesentlicher Unterschied."
+  },
+  {
+   "word": "avgjørende",
+   "translation": "entscheidend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "avgjørende",
+    "plural": "avgjørende"
+   },
+   "example": "Tiden er avgjørende.",
+   "exampleTranslation": "Die Zeit ist entscheidend."
+  },
+  {
+   "word": "revidere",
+   "translation": "überarbeiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reviderer",
+    "preteritum": "reviderte",
+    "perfektum": "har revidert"
+   },
+   "example": "Revider teksten før du leverer.",
+   "exampleTranslation": "Überarbeite den Text, bevor du ihn abgibst."
+  },
+  {
+   "word": "korrekturlese",
+   "translation": "Korrektur lesen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "korrekturleser",
+    "preteritum": "korrekturleste",
+    "perfektum": "har korrekturlest"
+   },
+   "example": "Kan du korrekturlese essayet mitt?",
+   "exampleTranslation": "Kannst du meinen Essay Korrektur lesen?"
+  },
+  {
+   "word": "veie",
+   "translation": "wiegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "veier",
+    "preteritum": "veide",
+    "perfektum": "har veid"
+   },
+   "example": "Dette argumentet veier tyngst.",
+   "exampleTranslation": "Dieses Argument wiegt am schwersten."
+  },
+  {
+   "word": "alt i alt",
+   "translation": "alles in allem",
+   "partOfSpeech": "phrase",
+   "example": "Alt i alt er jeg fornøyd.",
+   "exampleTranslation": "Alles in allem bin ich zufrieden."
+  },
+  {
+   "word": "samlet sett",
+   "translation": "insgesamt",
+   "partOfSpeech": "phrase",
+   "example": "Samlet sett er resultatet positivt.",
+   "exampleTranslation": "Insgesamt ist das Ergebnis positiv."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Etter min vurdering veier helseargumentet tyngst.",
+   "de": "Nach meiner Einschätzung wiegt das Gesundheitsargument am schwersten."
+  },
+  {
+   "no": "Samtidig må vi ikke glemme hvem som betaler.",
+   "de": "Gleichzeitig dürfen wir nicht vergessen, wer bezahlt."
+  },
+  {
+   "no": "Denne utviklingen vil trolig fortsette.",
+   "de": "Diese Entwicklung wird sich wahrscheinlich fortsetzen."
+  },
+  {
+   "no": "Les teksten høyt; da hører du gjentakelsene.",
+   "de": "Lies den Text laut vor; dann hörst du die Wiederholungen."
+  },
+  {
+   "no": "Kanskje er «Legg vekk mobilen!» snart en setning lærerne ikke trenger å si.",
+   "de": "Vielleicht ist «Leg das Handy weg!» bald ein Satz, den Lehrer nicht mehr sagen müssen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M28-L03-E01",
+   "type": "reading",
+   "title": "En avslutning",
+   "text": [
+    {
+     "no": "Alt i alt viser drøftingen at et mobilforbud har både fordeler og ulemper.",
+     "de": "Alles in allem zeigt die Erörterung, dass ein Handyverbot sowohl Vor- als auch Nachteile hat."
+    },
+    {
+     "no": "Forbudet kan gi mer ro og bedre konsentrasjon, men det løser ikke alene utfordringene med skjermbruk.",
+     "de": "Das Verbot kann mehr Ruhe und bessere Konzentration bringen, aber es löst allein nicht die Herausforderungen der Bildschirmnutzung."
+    },
+    {
+     "no": "Etter min vurdering veier argumentet om læring likevel tyngst.",
+     "de": "Nach meiner Einschätzung wiegt das Argument des Lernens dennoch am schwersten."
+    },
+    {
+     "no": "På bakgrunn av dette mener jeg at skolene bør innføre forbud, men samtidig lære elevene å bruke digitale verktøy kritisk.",
+     "de": "Auf dieser Grundlage meine ich, dass die Schulen ein Verbot einführen, gleichzeitig aber den Schülern beibringen sollten, digitale Werkzeuge kritisch zu nutzen."
+    },
+    {
+     "no": "Kanskje er «Legg vekk mobilen!» snart en setning lærerne ikke trenger å si.",
+     "de": "Vielleicht ist «Leg das Handy weg!» bald ein Satz, den Lehrer nicht mehr sagen müssen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bringt der Schluss neue Argumente?",
+     "options": [
+      "Nein, er bündelt und bewertet.",
+      "Ja, zwei neue.",
+      "Ja, eine Statistik."
+     ],
+     "answer": "Nein, er bündelt und bewertet."
+    },
+    {
+     "q": "Welches Argument wiegt für den Autor am schwersten?",
+     "options": [
+      "Das Lernen",
+      "Die Kosten",
+      "Die Freiheit"
+     ],
+     "answer": "Das Lernen"
+    },
+    {
+     "q": "Womit endet der Text?",
+     "options": [
+      "Mit einem Rückbezug auf den Einstieg",
+      "Mit einer Frage an den Leser",
+      "Mit einer Statistik"
+     ],
+     "answer": "Mit einem Rückbezug auf den Einstieg"
+    }
+   ]
+  },
+  {
+   "id": "B2-M28-L03-E02",
+   "type": "choose_word",
+   "sentence": "Alt i ___ mener jeg at fordelene er størst.",
+   "sentenceTranslation": "Alles in allem meine ich, dass die Vorteile am größten sind.",
+   "options": [
+    "alt",
+    "alle",
+    "alls"
+   ],
+   "answer": "alt",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E03",
+   "type": "choose_word",
+   "sentence": "Samlet sett ___ jeg at forbudet er riktig.",
+   "sentenceTranslation": "Insgesamt meine ich, dass das Verbot richtig ist.",
+   "options": [
+    "mener",
+    "jeg mener",
+    "mente"
+   ],
+   "answer": "mener",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E04",
+   "type": "choose_word",
+   "sentence": "Etter min ___ veier helse tyngst.",
+   "sentenceTranslation": "Nach meiner Einschätzung wiegt Gesundheit am schwersten.",
+   "options": [
+    "vurdering",
+    "vurdere",
+    "verdi"
+   ],
+   "answer": "vurdering",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E05",
+   "type": "choose_word",
+   "sentence": "Dette argumentet ___ tyngst.",
+   "sentenceTranslation": "Dieses Argument wiegt am schwersten.",
+   "options": [
+    "veier",
+    "vier",
+    "veide"
+   ],
+   "answer": "veier",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det er en ___ forskjell.",
+   "sentenceTranslation": "Das ist ein wesentlicher Unterschied.",
+   "options": [
+    "vesentlig",
+    "vesentlige",
+    "vesen"
+   ],
+   "answer": "vesentlig",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E07",
+   "type": "choose_word",
+   "sentence": "___ teksten før du leverer.",
+   "sentenceTranslation": "Überarbeite den Text, bevor du ihn abgibst.",
+   "options": [
+    "Revider",
+    "Revidere",
+    "Revisjon"
+   ],
+   "answer": "Revider",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E08",
+   "type": "choose_word",
+   "prompt": "Aufbau",
+   "question": "Was gehört NICHT in den Schluss?",
+   "questionLang": "de",
+   "options": [
+    "Ein neues Argument",
+    "Eine Antwort auf die Fragestellung",
+    "Die eigene begründete Meinung"
+   ],
+   "answer": "Ein neues Argument",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E09",
+   "type": "choose_word",
+   "prompt": "Synonym",
+   "question": "Welches Wort ersetzt «viktig» am besten in «Det er viktig at alle får samme mulighet»?",
+   "questionLang": "de",
+   "options": [
+    "avgjørende",
+    "tung",
+    "stor"
+   ],
+   "answer": "avgjørende",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E10",
+   "type": "fix_error",
+   "question": "Samlet sett jeg mener at forbudet er bra.",
+   "accepted": [
+    "Samlet sett mener jeg at forbudet er bra."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E11",
+   "type": "fix_error",
+   "question": "Til slutt vil jeg ta opp et helt nytt argument om økonomi.",
+   "accepted": [
+    "Alt i alt viser drøftingen at fordelene veier tyngst."
+   ],
+   "errorKind": "style",
+   "explanation": "Keine neuen Argumente im Schluss.",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E12",
+   "type": "fix_error",
+   "question": "Det er viktig å ha viktige regler fordi det er viktig for elevene.",
+   "accepted": [
+    "Det er avgjørende med tydelige regler, fordi de gir elevene trygghet."
+   ],
+   "errorKind": "style",
+   "explanation": "Wiederholung vermeiden.",
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E13",
+   "type": "translate_to_no",
+   "question": "Der Schluss soll die Fragestellung beantworten.",
+   "accepted": [
+    "Avslutningen skal svare på problemstillingen.",
+    "Avslutningen bør svare på problemstillingen."
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E14",
+   "type": "translate_to_no",
+   "question": "Insgesamt ist das Ergebnis positiv.",
+   "accepted": [
+    "Samlet sett er resultatet positivt."
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E15",
+   "type": "translate_to_no",
+   "question": "Kannst du meinen Essay Korrektur lesen?",
+   "accepted": [
+    "Kan du korrekturlese essayet mitt?",
+    "Kan du korrekturlese teksten min?"
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E16",
+   "type": "translate_to_de",
+   "question": "På bakgrunn av drøftingen mener jeg at et moderat forbud er den beste løsningen.",
+   "accepted": [
+    "Auf Grundlage der Erörterung meine ich, dass ein moderates Verbot die beste Lösung ist."
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E17",
+   "type": "word_input",
+   "question": "Wiederholung",
+   "accepted": [
+    "gjentakelse"
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E18",
+   "type": "word_input",
+   "question": "entscheidend",
+   "accepted": [
+    "avgjørende"
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E19",
+   "type": "word_input",
+   "question": "überarbeiten",
+   "accepted": [
+    "revidere"
+   ],
+   "rule": "B2-avslutning"
+  },
+  {
+   "id": "B2-M28-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was soll die Schule laut Schluss gleichzeitig tun?",
+   "audio": "Skolene bør samtidig lære elevene å bruke digitale verktøy kritisk.",
+   "options": [
+    "Kritischen Umgang mit digitalen Werkzeugen lehren",
+    "Alle Computer abschaffen",
+    "Längere Pausen einführen"
+   ],
+   "answer": "Kritischen Umgang mit digitalen Werkzeugen lehren"
+  },
+  {
+   "id": "B2-M28-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was hilft, Wiederholungen zu hören?",
+   "audio": "Les teksten høyt; da hører du gjentakelsene.",
+   "options": [
+    "Den Text laut lesen",
+    "Den Text kürzen",
+    "Den Text übersetzen"
+   ],
+   "answer": "Den Text laut lesen"
+  },
+  {
+   "id": "B2-M28-L03-E22",
+   "type": "dictation",
+   "audio": "Alt i alt mener jeg at fordelene veier tyngre enn ulempene.",
+   "explanation": "Alles in allem meine ich, dass die Vorteile schwerer wiegen als die Nachteile."
+  },
+  {
+   "id": "B2-M28-L03-E23",
+   "type": "dictation",
+   "audio": "Etter min vurdering veier helseargumentet tyngst.",
+   "explanation": "Nach meiner Einschätzung wiegt das Gesundheitsargument am schwersten."
+  },
+  {
+   "id": "B2-M28-L03-E24",
+   "type": "write_essay",
+   "task": "Schreibe den Schluss (70–90 Wörter) zu deinem Text «Sollte Fliegen innerhalb Norwegens teurer werden?». Beantworte die Fragestellung, bündele die Argumente, begründe deine Meinung und runde mit einem Rückbezug ab – ohne neue Argumente.",
+   "useWords": [
+    "alt i alt",
+    "samlet sett",
+    "på bakgrunn av drøftingen",
+    "veier tyngst",
+    "samtidig"
+   ],
+   "sample": "Alt i alt viser drøftingen at en høyere flyavgift kan redusere utslippene, men at den også kan ramme folk som ikke har andre alternativer. Etter min vurdering veier klimaargumentet likevel tyngst. På bakgrunn av drøftingen mener jeg derfor at avgiften bør innføres, samtidig som ruter uten tog eller buss får unntak. Da blir tiltaket både effektivt og rettferdig. Kanskje blir sju timer med tog fra Oslo til Bergen en dag ikke et offer, men en ferie i seg selv.",
+   "criteria": [
+    "Beantwortet die Fragestellung.",
+    "Keine neuen Argumente.",
+    "Abrundung."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M28-L03-E25",
+   "type": "speak_record",
+   "text": "Alt i alt veier fordelene tyngre enn ulempene.",
+   "translation": "Alles in allem wiegen die Vorteile schwerer als die Nachteile."
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "id": "B2-M29-L01",
+ "level": "B2",
+ "module": 29,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Sammendrag: Sachtexte zusammenfassen",
+ "objectives": [
+  "Einen Sachtext in eigenen Worten zusammenfassen",
+  "Hauptaussagen von Details unterscheiden",
+  "Mit Redemitteln die Quelle markieren (Artikkelen handler om …, Forfatteren peker på …)"
+ ],
+ "prerequisites": [
+  "B2-M28-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-sammendrag",
+   "title": "Regeln für eine Zusammenfassung",
+   "explanation": [
+    "Ein sammendrag ist kurz (etwa ein Viertel bis ein Drittel des Originals), sachlich und in eigenen Worten.",
+    "Einleitungssatz: Artikkelen «…» av … (navn), publisert i … (dato), handler om … – Teksten tar opp … (behandelt)",
+    "Hauptaussagen wiedergeben: Forfatteren hevder / mener / peker på at … (weist darauf hin) – Ifølge artikkelen … – Hovedpoenget er at … – Videre skriver hun at … – Avslutningsvis konkluderer forfatteren med at …",
+    "Zeit: Präsens (Forfatteren skriver …), auch wenn der Text alt ist.",
+    "Weglassen: Beispiele, Zitate, Zahlen im Detail, Wiederholungen – und deine eigene Meinung!",
+    "Verdichten: Statt «Lena, Ali og Per syklet, gikk eller tok bussen» → «Flere elever brukte miljøvennlig transport.»"
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Redemittel"
+    ],
+    "rows": [
+     [
+      "Thema",
+      "Artikkelen handler om …"
+     ],
+     [
+      "Hauptaussage",
+      "Hovedpoenget er at …"
+     ],
+     [
+      "Autorposition",
+      "Forfatteren peker på at …"
+     ],
+     [
+      "Weiterführung",
+      "Videre skriver hun at …"
+     ],
+     [
+      "Schluss",
+      "Forfatteren konkluderer med at …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Artikkelen «Ungdom sover for lite» fra Aftenposten handler om søvnvaner blant tenåringer.",
+     "de": "Der Artikel «Jugendliche schlafen zu wenig» aus der Aftenposten handelt von Schlafgewohnheiten Jugendlicher."
+    },
+    {
+     "no": "Forfatteren peker på at skjermbruk om kvelden er en viktig årsak.",
+     "de": "Die Autorin weist darauf hin, dass Bildschirmnutzung am Abend eine wichtige Ursache ist."
+    },
+    {
+     "no": "Avslutningsvis konkluderer hun med at skolen bør starte senere.",
+     "de": "Abschließend kommt sie zu dem Schluss, dass die Schule später beginnen sollte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg synes artikkelen er bra og at forfatteren har rett.",
+     "right": "Forfatteren mener at …",
+     "why": "Keine eigene Meinung im Sammendrag."
+    },
+    {
+     "wrong": "Forfatteren skrev at …",
+     "right": "Forfatteren skriver at …",
+     "why": "Präsens."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sammendrag",
+   "gender": "n",
+   "translation": "Zusammenfassung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sammendraget",
+    "indefPl": "sammendrag",
+    "defPl": "sammendragene"
+   },
+   "example": "Skriv et sammendrag på 100 ord.",
+   "exampleTranslation": "Schreibe eine Zusammenfassung von 100 Wörtern."
+  },
+  {
+   "word": "hovedpoeng",
+   "gender": "n",
+   "translation": "Hauptpunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hovedpoenget",
+    "indefPl": "hovedpoeng",
+    "defPl": "hovedpoengene"
+   },
+   "example": "Hva er hovedpoenget i teksten?",
+   "exampleTranslation": "Was ist der Hauptpunkt des Textes?"
+  },
+  {
+   "word": "forfatter",
+   "gender": "m",
+   "translation": "Autor(in), Verfasser(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forfatteren",
+    "indefPl": "forfattere",
+    "defPl": "forfatterne"
+   },
+   "example": "Forfatteren er lege.",
+   "exampleTranslation": "Die Verfasserin ist Ärztin."
+  },
+  {
+   "word": "detalj",
+   "gender": "m",
+   "translation": "Detail",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "detaljen",
+    "indefPl": "detaljer",
+    "defPl": "detaljene"
+   },
+   "example": "Hopp over detaljene.",
+   "exampleTranslation": "Lass die Details weg."
+  },
+  {
+   "word": "fagtekst",
+   "gender": "m",
+   "translation": "Sachtext",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fagteksten",
+    "indefPl": "fagtekster",
+    "defPl": "fagtekstene"
+   },
+   "example": "En fagtekst skal informere.",
+   "exampleTranslation": "Ein Sachtext soll informieren."
+  },
+  {
+   "word": "peke på",
+   "translation": "hinweisen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "peker på",
+    "preteritum": "pekte på",
+    "perfektum": "har pekt på"
+   },
+   "example": "Hun peker på flere årsaker.",
+   "exampleTranslation": "Sie weist auf mehrere Ursachen hin."
+  },
+  {
+   "word": "sammenfatte",
+   "translation": "zusammenfassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sammenfatter",
+    "preteritum": "sammenfattet",
+    "perfektum": "har sammenfattet"
+   },
+   "example": "Kan du sammenfatte teksten i tre setninger?",
+   "exampleTranslation": "Kannst du den Text in drei Sätzen zusammenfassen?"
+  },
+  {
+   "word": "ta opp",
+   "translation": "aufgreifen, behandeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar opp",
+    "preteritum": "tok opp",
+    "perfektum": "har tatt opp"
+   },
+   "example": "Artikkelen tar opp et viktig tema.",
+   "exampleTranslation": "Der Artikel greift ein wichtiges Thema auf."
+  },
+  {
+   "word": "utelate",
+   "translation": "weglassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utelater",
+    "preteritum": "utelot",
+    "perfektum": "har utelatt"
+   },
+   "example": "Utelat eksemplene.",
+   "exampleTranslation": "Lass die Beispiele weg."
+  },
+  {
+   "word": "saklig",
+   "translation": "sachlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "saklig",
+    "plural": "saklige"
+   },
+   "example": "Et sammendrag skal være saklig.",
+   "exampleTranslation": "Eine Zusammenfassung soll sachlich sein."
+  },
+  {
+   "word": "med egne ord",
+   "translation": "mit eigenen Worten",
+   "partOfSpeech": "phrase",
+   "example": "Skriv med egne ord.",
+   "exampleTranslation": "Schreib mit eigenen Worten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Teksten tar opp hvordan klimaendringer påvirker fiskeriene.",
+   "de": "Der Text behandelt, wie Klimaveränderungen die Fischerei beeinflussen."
+  },
+  {
+   "no": "Ifølge artikkelen har torsken flyttet nordover.",
+   "de": "Laut dem Artikel ist der Kabeljau nach Norden gewandert."
+  },
+  {
+   "no": "Videre skriver forfatteren at mange små fiskevær kan forsvinne.",
+   "de": "Weiter schreibt der Verfasser, dass viele kleine Fischerdörfer verschwinden könnten."
+  },
+  {
+   "no": "Hovedpoenget er at næringen må tilpasse seg.",
+   "de": "Der Hauptpunkt ist, dass sich die Branche anpassen muss."
+  },
+  {
+   "no": "Et sammendrag skal ikke inneholde egne meninger.",
+   "de": "Eine Zusammenfassung soll keine eigenen Meinungen enthalten."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M29-L01-E01",
+   "type": "reading",
+   "title": "Originaltekst: Firedagersuke",
+   "text": [
+    {
+     "no": "Tidligere i år testet 30 norske bedrifter fire dagers arbeidsuke i seks måneder, med full lønn.",
+     "de": "Anfang des Jahres testeten 30 norwegische Unternehmen sechs Monate lang die Vier-Tage-Woche bei vollem Lohn."
+    },
+    {
+     "no": "Ifølge forskeren Ingrid Lie, som har ledet prosjektet, gikk sykefraværet ned med nesten en tredjedel, og de ansatte rapporterte mindre stress.",
+     "de": "Laut der Forscherin Ingrid Lie, die das Projekt geleitet hat, sank der Krankenstand um fast ein Drittel, und die Beschäftigten berichteten von weniger Stress."
+    },
+    {
+     "no": "Produktiviteten holdt seg stort sett stabil, men i bedrifter med kundekontakt, som butikker og sykehjem, ble det vanskelig å få turnusen til å gå opp.",
+     "de": "Die Produktivität blieb im Großen und Ganzen stabil, aber in Unternehmen mit Kundenkontakt wie Läden und Pflegeheimen war es schwierig, den Schichtplan aufgehen zu lassen."
+    },
+    {
+     "no": "Lie mener derfor at ordningen passer best for kontorarbeid.",
+     "de": "Lie meint daher, dass die Regelung am besten für Büroarbeit passt."
+    },
+    {
+     "no": "Hun konkluderer med at firedagersuka ikke er en løsning for alle, men at flere bør få prøve den.",
+     "de": "Sie kommt zu dem Schluss, dass die Vier-Tage-Woche keine Lösung für alle ist, aber mehr Betriebe sie ausprobieren sollten."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist die wichtigste Aussage?",
+     "options": [
+      "Die Vier-Tage-Woche hat Vorteile, passt aber nicht für alle.",
+      "Alle sollten sofort vier Tage arbeiten.",
+      "Die Vier-Tage-Woche ist gescheitert."
+     ],
+     "answer": "Die Vier-Tage-Woche hat Vorteile, passt aber nicht für alle."
+    },
+    {
+     "q": "Welches Detail würde man in einer kurzen Zusammenfassung eher weglassen?",
+     "options": [
+      "Dass es Läden und Pflegeheime waren",
+      "Dass der Krankenstand sank",
+      "Das Fazit der Forscherin"
+     ],
+     "answer": "Dass es Läden und Pflegeheime waren"
+    },
+    {
+     "q": "Wo passt die Regelung laut Lie am besten?",
+     "options": [
+      "Bei Büroarbeit",
+      "In Pflegeheimen",
+      "In Läden"
+     ],
+     "answer": "Bei Büroarbeit"
+    }
+   ]
+  },
+  {
+   "id": "B2-M29-L01-E02",
+   "type": "choose_word",
+   "sentence": "Artikkelen ___ om søvnvaner.",
+   "sentenceTranslation": "Der Artikel handelt von Schlafgewohnheiten.",
+   "options": [
+    "handler",
+    "handlet",
+    "handles"
+   ],
+   "answer": "handler",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E03",
+   "type": "choose_word",
+   "sentence": "Forfatteren peker ___ flere årsaker.",
+   "sentenceTranslation": "Die Verfasserin weist auf mehrere Ursachen hin.",
+   "options": [
+    "på",
+    "til",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ er at næringen må tilpasse seg.",
+   "sentenceTranslation": "Der Hauptpunkt ist, dass sich die Branche anpassen muss.",
+   "options": [
+    "Hovedpoenget",
+    "Hovedpoeng",
+    "Hovedpunktene"
+   ],
+   "answer": "Hovedpoenget",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hun konkluderer ___ at ordningen bør utvides.",
+   "sentenceTranslation": "Sie kommt zu dem Schluss, dass die Regelung ausgeweitet werden sollte.",
+   "options": [
+    "med",
+    "om",
+    "til"
+   ],
+   "answer": "med",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E06",
+   "type": "choose_word",
+   "sentence": "Et sammendrag skal være ___.",
+   "sentenceTranslation": "Eine Zusammenfassung soll sachlich sein.",
+   "options": [
+    "saklig",
+    "saklige",
+    "sakte"
+   ],
+   "answer": "saklig",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E07",
+   "type": "choose_word",
+   "sentence": "___ eksemplene.",
+   "sentenceTranslation": "Lass die Beispiele weg.",
+   "options": [
+    "Utelat",
+    "Utelate",
+    "Utelot"
+   ],
+   "answer": "Utelat",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E08",
+   "type": "choose_word",
+   "prompt": "Sammendrag",
+   "question": "Welcher Satz passt in ein Sammendrag?",
+   "questionLang": "de",
+   "options": [
+    "Forfatteren mener at ordningen passer best for kontorarbeid.",
+    "Jeg er helt enig med forfatteren.",
+    "Dette er en fantastisk artikkel!"
+   ],
+   "answer": "Forfatteren mener at ordningen passer best for kontorarbeid.",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E09",
+   "type": "choose_word",
+   "prompt": "Zeitform",
+   "question": "Welche Zeitform benutzt man in einem Sammendrag?",
+   "questionLang": "de",
+   "options": [
+    "Präsens",
+    "Präteritum",
+    "Futur"
+   ],
+   "answer": "Präsens",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E10",
+   "type": "fix_error",
+   "question": "Forfatteren skrev at sykefraværet gikk ned.",
+   "accepted": [
+    "Forfatteren skriver at sykefraværet gikk ned."
+   ],
+   "errorKind": "form",
+   "explanation": "Präsens für den Autor.",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E11",
+   "type": "fix_error",
+   "question": "Artikkelen handler om firedagersuke, og jeg synes det er en kjempegod idé.",
+   "accepted": [
+    "Artikkelen handler om firedagersuke."
+   ],
+   "errorKind": "extra",
+   "explanation": "Keine eigene Meinung.",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E12",
+   "type": "fix_error",
+   "question": "Forfatteren peker til at stress er farlig.",
+   "accepted": [
+    "Forfatteren peker på at stress er farlig."
+   ],
+   "errorKind": "preposition",
+   "explanation": "peke på.",
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E13",
+   "type": "translate_to_no",
+   "question": "Was ist der Hauptpunkt des Textes?",
+   "accepted": [
+    "Hva er hovedpoenget i teksten?",
+    "Hva er hovedpoenget med teksten?"
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E14",
+   "type": "translate_to_no",
+   "question": "Schreib mit eigenen Worten.",
+   "accepted": [
+    "Skriv med egne ord.",
+    "Skriv med dine egne ord."
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E15",
+   "type": "translate_to_no",
+   "question": "Der Artikel greift ein wichtiges Thema auf.",
+   "accepted": [
+    "Artikkelen tar opp et viktig tema."
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E16",
+   "type": "translate_to_de",
+   "question": "Videre skriver forfatteren at mange små fiskevær kan forsvinne.",
+   "accepted": [
+    "Weiter schreibt der Verfasser, dass viele kleine Fischerdörfer verschwinden könnten.",
+    "Weiter schreibt die Verfasserin, dass viele kleine Fischerdörfer verschwinden können."
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E17",
+   "type": "word_input",
+   "question": "Zusammenfassung",
+   "accepted": [
+    "sammendrag"
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E18",
+   "type": "word_input",
+   "question": "sachlich",
+   "accepted": [
+    "saklig"
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E19",
+   "type": "word_input",
+   "question": "weglassen",
+   "accepted": [
+    "utelate"
+   ],
+   "rule": "B2-sammendrag"
+  },
+  {
+   "id": "B2-M29-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viele Unternehmen nahmen teil?",
+   "audio": "Tidligere i år testet 30 norske bedrifter fire dagers arbeidsuke.",
+   "options": [
+    "30",
+    "13",
+    "300"
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "B2-M29-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Um wie viel sank der Krankenstand?",
+   "audio": "Sykefraværet gikk ned med nesten en tredjedel.",
+   "options": [
+    "Um fast ein Drittel",
+    "Um die Hälfte",
+    "Gar nicht"
+   ],
+   "answer": "Um fast ein Drittel"
+  },
+  {
+   "id": "B2-M29-L01-E22",
+   "type": "dictation",
+   "audio": "Artikkelen handler om søvnvaner blant tenåringer.",
+   "explanation": "Der Artikel handelt von Schlafgewohnheiten Jugendlicher."
+  },
+  {
+   "id": "B2-M29-L01-E23",
+   "type": "dictation",
+   "audio": "Hovedpoenget er at næringen må tilpasse seg.",
+   "explanation": "Der Hauptpunkt ist, dass sich die Branche anpassen muss."
+  },
+  {
+   "id": "B2-M29-L01-E24",
+   "type": "retell",
+   "task": "Fasse den Text über die Vier-Tage-Woche in 50–70 Wörtern zusammen: Einleitungssatz, Hauptergebnisse, Fazit der Forscherin. Keine eigene Meinung.",
+   "useWords": [
+    "teksten handler om",
+    "ifølge",
+    "videre",
+    "hun konkluderer med at"
+   ],
+   "sample": "Teksten handler om et forsøk der 30 norske bedrifter prøvde fire dagers arbeidsuke med full lønn i et halvt år. Ifølge forskeren Ingrid Lie gikk sykefraværet ned, og de ansatte opplevde mindre stress, mens produktiviteten holdt seg stabil. Videre peker hun på at ordningen var vanskelig å gjennomføre i yrker med kundekontakt. Hun konkluderer med at firedagersuka ikke passer for alle, men at flere bør få prøve den.",
+   "criteria": [
+    "Kurz.",
+    "Eigene Worte.",
+    "Präsens, keine Meinung."
+   ],
+   "text": [
+    "Tidligere i år testet 30 norske bedrifter fire dagers arbeidsuke i seks måneder, med full lønn.",
+    "Ifølge forskeren Ingrid Lie, som har ledet prosjektet, gikk sykefraværet ned med nesten en tredjedel, og de ansatte rapporterte mindre stress.",
+    "Produktiviteten holdt seg stort sett stabil, men i bedrifter med kundekontakt, som butikker og sykehjem, ble det vanskelig å få turnusen til å gå opp.",
+    "Lie mener derfor at ordningen passer best for kontorarbeid.",
+    "Hun konkluderer med at firedagersuka ikke er en løsning for alle, men at flere bør få prøve den."
+   ]
+  },
+  {
+   "id": "B2-M29-L01-E25",
+   "type": "speak_record",
+   "text": "Artikkelen handler om firedagersuke. Hovedpoenget er at den ikke passer for alle.",
+   "translation": "Der Artikel handelt von der Vier-Tage-Woche. Der Hauptpunkt ist, dass sie nicht für alle passt."
+  }
+ ]
+}
