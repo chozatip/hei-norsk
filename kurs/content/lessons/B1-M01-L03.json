@@ -1,0 +1,502 @@
+{
+ "id": "B1-M01-L03",
+ "level": "B1",
+ "module": 1,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Å fortelle en historie",
+ "objectives": [
+  "Eine zusammenhängende Geschichte in der Vergangenheit erzählen",
+  "Hintergrund und Handlung unterscheiden",
+  "Erzählwörter (plutselig, etterpå, til slutt) benutzen"
+ ],
+ "prerequisites": [
+  "B1-M01-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-fortelling",
+   "title": "Erzählen: Handlung, Hintergrund, Reihenfolge",
+   "explanation": [
+    "Haupterzählzeit ist das Präteritum: Vi dro, vi kom fram, vi spiste.",
+    "Hintergrund (was gerade lief): Verlaufsform: Vi satt og spiste da det plutselig banket på døra.",
+    "Vorher geschehen: Plusquamperfekt: Vi hadde nettopp lagt oss da telefonen ringte.",
+    "Reihenfolge: først, så, deretter (danach), etterpå (hinterher), plutselig (plötzlich), med en gang (sofort), etter en stund (nach einer Weile), til slutt (schließlich), heldigvis (zum Glück), dessverre.",
+    "Lebendiges Erzählen: Manchmal Präsens für Spannung (historisches Präsens): Og så – hva skjer? Døra går opp!"
+   ],
+   "examples": [
+    {
+     "no": "Vi hadde nettopp sovnet da brannalarmen gikk.",
+     "de": "Wir waren gerade eingeschlafen, als der Feueralarm losging."
+    },
+    {
+     "no": "Plutselig hørte vi et smell.",
+     "de": "Plötzlich hörten wir einen Knall."
+    },
+    {
+     "no": "Til slutt fant vi veien hjem.",
+     "de": "Schließlich fanden wir den Weg nach Hause."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Plutselig vi hørte et smell.",
+     "right": "Plutselig hørte vi et smell.",
+     "why": "V2 nach Adverb."
+    },
+    {
+     "wrong": "Etter en stund vi fant veien.",
+     "right": "Etter en stund fant vi veien.",
+     "why": "V2."
+    },
+    {
+     "wrong": "Vi har nettopp sovnet da alarmen gikk.",
+     "right": "Vi hadde nettopp sovnet da alarmen gikk.",
+     "why": "Vorvergangenheit → hadde."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "plutselig",
+   "translation": "plötzlich",
+   "partOfSpeech": "adverb",
+   "example": "Plutselig ble det mørkt.",
+   "exampleTranslation": "Plötzlich wurde es dunkel."
+  },
+  {
+   "word": "deretter",
+   "translation": "danach, darauf",
+   "partOfSpeech": "adverb",
+   "example": "Deretter dro vi hjem.",
+   "exampleTranslation": "Danach fuhren wir nach Hause."
+  },
+  {
+   "word": "heldigvis",
+   "translation": "zum Glück",
+   "partOfSpeech": "adverb",
+   "example": "Heldigvis ble ingen skadet.",
+   "exampleTranslation": "Zum Glück wurde niemand verletzt."
+  },
+  {
+   "word": "etter en stund",
+   "translation": "nach einer Weile",
+   "partOfSpeech": "phrase",
+   "example": "Etter en stund kom politiet.",
+   "exampleTranslation": "Nach einer Weile kam die Polizei."
+  },
+  {
+   "word": "med en gang",
+   "translation": "sofort",
+   "partOfSpeech": "phrase",
+   "example": "Jeg ringte med en gang.",
+   "exampleTranslation": "Ich rief sofort an."
+  },
+  {
+   "word": "smell",
+   "gender": "n",
+   "translation": "Knall",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smellet",
+    "indefPl": "smell",
+    "defPl": "smellene"
+   },
+   "example": "Vi hørte et høyt smell.",
+   "exampleTranslation": "Wir hörten einen lauten Knall."
+  },
+  {
+   "word": "sovne",
+   "translation": "einschlafen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sovner",
+    "preteritum": "sovnet",
+    "perfektum": "har sovnet"
+   },
+   "example": "Jeg sovnet foran TV-en.",
+   "exampleTranslation": "Ich bin vor dem Fernseher eingeschlafen."
+  },
+  {
+   "word": "skje",
+   "translation": "geschehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skjer",
+    "preteritum": "skjedde",
+    "perfektum": "har skjedd"
+   },
+   "example": "Hva skjedde egentlig?",
+   "exampleTranslation": "Was ist eigentlich passiert?"
+  },
+  {
+   "word": "oppdage",
+   "translation": "entdecken, bemerken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppdager",
+    "preteritum": "oppdaget",
+    "perfektum": "har oppdaget"
+   },
+   "example": "Da oppdaget jeg at lommeboka var borte.",
+   "exampleTranslation": "Da bemerkte ich, dass das Portemonnaie weg war."
+  },
+  {
+   "word": "redde",
+   "translation": "retten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "redder",
+    "preteritum": "reddet",
+    "perfektum": "har reddet"
+   },
+   "example": "Naboen reddet katten.",
+   "exampleTranslation": "Der Nachbar rettete die Katze."
+  },
+  {
+   "word": "skadet",
+   "translation": "verletzt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skadet",
+    "plural": "skadde"
+   },
+   "example": "Ingen ble skadet.",
+   "exampleTranslation": "Niemand wurde verletzt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi var på vei hjem fra hytta da det begynte å snø.",
+   "de": "Wir waren auf dem Heimweg von der Hütte, als es zu schneien begann."
+  },
+  {
+   "no": "Først trodde vi at det var en spøk.",
+   "de": "Zuerst dachten wir, es wäre ein Scherz."
+  },
+  {
+   "no": "Etter en stund oppdaget vi at vi hadde kjørt feil.",
+   "de": "Nach einer Weile merkten wir, dass wir falsch gefahren waren."
+  },
+  {
+   "no": "Heldigvis hadde vi tatt med ekstra mat.",
+   "de": "Zum Glück hatten wir extra Essen mitgenommen."
+  },
+  {
+   "no": "Til slutt kom vi fram klokka tre om natta.",
+   "de": "Schließlich kamen wir um drei Uhr nachts an."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M01-L03-E01",
+   "type": "reading",
+   "title": "En natt på fjellet",
+   "text": [
+    {
+     "no": "I fjor høst gikk Jonas og Lise på tur i Jotunheimen.",
+     "de": "Letzten Herbst wanderten Jonas und Lise in Jotunheimen."
+    },
+    {
+     "no": "De hadde planlagt å gå til en hytte, men de startet for sent.",
+     "de": "Sie hatten geplant, zu einer Hütte zu gehen, aber sie starteten zu spät."
+    },
+    {
+     "no": "Mens de gikk over en stor slette, kom tåka plutselig.",
+     "de": "Während sie über eine große Ebene gingen, kam plötzlich der Nebel."
+    },
+    {
+     "no": "Etter en stund oppdaget de at de hadde mistet stien.",
+     "de": "Nach einer Weile merkten sie, dass sie den Weg verloren hatten."
+    },
+    {
+     "no": "Heldigvis hadde Lise tatt med telt og sovepose, så de slo opp teltet og ventet.",
+     "de": "Zum Glück hatte Lise Zelt und Schlafsack mitgenommen, also bauten sie das Zelt auf und warteten."
+    },
+    {
+     "no": "Neste morgen var tåka borte, og etter to timer kom de fram til hytta. Der satt de andre og spiste frokost.",
+     "de": "Am nächsten Morgen war der Nebel weg, und nach zwei Stunden erreichten sie die Hütte. Dort saßen die anderen beim Frühstück."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was war das Problem am Anfang?",
+     "options": [
+      "Sie starteten zu spät.",
+      "Sie hatten kein Essen.",
+      "Lise war krank."
+     ],
+     "answer": "Sie starteten zu spät."
+    },
+    {
+     "q": "Was passierte im Nebel?",
+     "options": [
+      "Sie verloren den Weg.",
+      "Sie fanden die Hütte.",
+      "Sie trafen andere Wanderer."
+     ],
+     "answer": "Sie verloren den Weg."
+    },
+    {
+     "q": "Warum war die Nacht kein Problem?",
+     "options": [
+      "Lise hatte Zelt und Schlafsack dabei.",
+      "Sie fanden eine andere Hütte.",
+      "Ein Hubschrauber holte sie."
+     ],
+     "answer": "Lise hatte Zelt und Schlafsack dabei."
+    }
+   ]
+  },
+  {
+   "id": "B1-M01-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi hadde nettopp ___ da telefonen ringte.",
+   "sentenceTranslation": "Wir waren gerade eingeschlafen, als das Telefon klingelte.",
+   "options": [
+    "sovnet",
+    "sovner",
+    "sovne"
+   ],
+   "answer": "sovnet",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E03",
+   "type": "choose_word",
+   "sentence": "Plutselig ___ vi et høyt smell.",
+   "sentenceTranslation": "Plötzlich hörten wir einen lauten Knall.",
+   "options": [
+    "hørte",
+    "vi hørte",
+    "har hørt"
+   ],
+   "answer": "hørte",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E04",
+   "type": "choose_word",
+   "sentence": "___ ble ingen skadet.",
+   "sentenceTranslation": "Zum Glück wurde niemand verletzt.",
+   "options": [
+    "Heldigvis",
+    "Dessverre",
+    "Plutselig"
+   ],
+   "answer": "Heldigvis",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E05",
+   "type": "choose_word",
+   "sentence": "Til ___ fant vi veien.",
+   "sentenceTranslation": "Schließlich fanden wir den Weg.",
+   "options": [
+    "slutt",
+    "sist",
+    "slutten"
+   ],
+   "answer": "slutt",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hva ___ egentlig i går?",
+   "sentenceTranslation": "Was ist gestern eigentlich passiert?",
+   "options": [
+    "skjedde",
+    "har skjedd",
+    "skjer"
+   ],
+   "answer": "skjedde",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E07",
+   "type": "choose_word",
+   "sentence": "Mens de ___ over sletta, kom tåka.",
+   "sentenceTranslation": "Während sie über die Ebene gingen, kam der Nebel.",
+   "options": [
+    "gikk",
+    "går",
+    "hadde gått"
+   ],
+   "answer": "gikk",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E08",
+   "type": "fix_error",
+   "question": "Etter en stund vi kom fram.",
+   "accepted": [
+    "Etter en stund kom vi fram."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Verb nach der Zeitangabe.",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E09",
+   "type": "fix_error",
+   "question": "Vi har spist da gjestene kom.",
+   "accepted": [
+    "Vi hadde spist da gjestene kom."
+   ],
+   "errorKind": "form",
+   "explanation": "Vorvergangenheit: hadde + Partizip.",
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E10",
+   "type": "build_sentence",
+   "question": "Zum Glück hatten wir eine Karte mitgenommen.",
+   "tokens": [
+    "Heldigvis",
+    "hadde",
+    "vi",
+    "tatt",
+    "med",
+    "et",
+    "kart",
+    "."
+   ],
+   "distractors": [
+    "har",
+    "vi hadde"
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E11",
+   "type": "translate_to_no",
+   "question": "Plötzlich wurde es dunkel.",
+   "accepted": [
+    "Plutselig ble det mørkt."
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E12",
+   "type": "translate_to_no",
+   "question": "Nach einer Weile kam die Polizei.",
+   "accepted": [
+    "Etter en stund kom politiet."
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E13",
+   "type": "translate_to_no",
+   "question": "Da bemerkte ich, dass mein Portemonnaie weg war.",
+   "accepted": [
+    "Da oppdaget jeg at lommeboka mi var borte.",
+    "Da oppdaget jeg at lommeboka var borte.",
+    "Da oppdaget jeg at lommeboken min var borte."
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E14",
+   "type": "translate_to_de",
+   "question": "Først trodde vi at det var en spøk.",
+   "accepted": [
+    "Zuerst dachten wir, es wäre ein Scherz.",
+    "Zuerst dachten wir, dass es ein Scherz war."
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E15",
+   "type": "word_input",
+   "question": "plötzlich",
+   "accepted": [
+    "plutselig"
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E16",
+   "type": "word_input",
+   "question": "zum Glück",
+   "accepted": [
+    "heldigvis"
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E17",
+   "type": "word_input",
+   "question": "entdecken, bemerken",
+   "accepted": [
+    "oppdage"
+   ],
+   "rule": "B1-fortelling"
+  },
+  {
+   "id": "B1-M01-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was war am nächsten Morgen?",
+   "audio": "Neste morgen var tåka borte.",
+   "options": [
+    "Der Nebel war weg.",
+    "Es schneite.",
+    "Sie hatten kein Essen mehr."
+   ],
+   "answer": "Der Nebel war weg."
+  },
+  {
+   "id": "B1-M01-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was machten die anderen in der Hütte?",
+   "audio": "Der satt de andre og spiste frokost.",
+   "options": [
+    "Sie frühstückten.",
+    "Sie schliefen.",
+    "Sie suchten Jonas und Lise."
+   ],
+   "answer": "Sie frühstückten."
+  },
+  {
+   "id": "B1-M01-L03-E20",
+   "type": "dictation",
+   "audio": "Vi var på vei hjem da det begynte å snø.",
+   "explanation": "Wir waren auf dem Heimweg, als es zu schneien begann."
+  },
+  {
+   "id": "B1-M01-L03-E21",
+   "type": "dictation",
+   "audio": "Heldigvis hadde vi tatt med ekstra mat.",
+   "explanation": "Zum Glück hatten wir extra Essen mitgenommen."
+  },
+  {
+   "id": "B1-M01-L03-E22",
+   "type": "retell",
+   "task": "Erzähle die Geschichte «En natt på fjellet» mit eigenen Worten nach (80–120 Wörter). Verwende Erzählwörter und Plusquamperfekt.",
+   "useWords": [
+    "i fjor høst",
+    "de hadde planlagt",
+    "plutselig",
+    "etter en stund",
+    "heldigvis",
+    "til slutt"
+   ],
+   "sample": "I fjor høst dro Jonas og Lise på tur i Jotunheimen. De hadde planlagt å gå til en hytte, men de startet altfor sent. Mens de gikk over en stor slette, kom det plutselig tett tåke. Etter en stund skjønte de at de hadde gått seg bort. Heldigvis hadde Lise pakket telt og sovepose, så de overnattet ute. Neste morgen var tåka borte. Til slutt kom de fram til hytta, der vennene deres satt og spiste frokost.",
+   "criteria": [
+    "Präteritum als Erzählzeit.",
+    "Plusquamperfekt für Vorvergangenheit.",
+    "Erzählwörter mit V2."
+   ]
+  },
+  {
+   "id": "B1-M01-L03-E23",
+   "type": "speak_record",
+   "text": "Vi hadde nettopp sovnet da det plutselig banket på døra.",
+   "translation": "Wir waren gerade eingeschlafen, als es plötzlich an der Tür klopfte."
+  }
+ ]
+}

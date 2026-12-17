@@ -1,0 +1,530 @@
+{
+ "id": "B1-M01-L01",
+ "level": "B1",
+ "module": 1,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Preteritum eller perfektum?",
+ "objectives": [
+  "Präteritum und Perfekt auch in schwierigen Fällen richtig wählen",
+  "Zeitangaben richtig mit der Zeitform kombinieren",
+  "Den Unterschied zum Deutschen verstehen"
+ ],
+ "prerequisites": [
+  "A2-M24-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-pret-perf",
+   "title": "Präteritum oder Perfekt – die Feinheiten",
+   "explanation": [
+    "Im Deutschen erzählt man mündlich meist im Perfekt. Im Norwegischen NICHT: Ist der Zeitpunkt in der Vergangenheit genannt oder klar, steht immer Präteritum: I går kjøpte jeg en sykkel (nicht: har kjøpt).",
+    "Perfekt = Verbindung zur Gegenwart: (1) Erfahrung ohne Zeitpunkt: Jeg har vært i Japan. (2) Dauer bis jetzt: Hun har jobbet her i ti år. (3) Ergebnis jetzt wichtig: Jeg har mistet nøkkelen (= ich habe ihn jetzt nicht).",
+    "Signalwörter Präteritum: i går, i fjor, for … siden, da, i 2010, forrige uke, den gangen.",
+    "Signalwörter Perfekt: noen gang, aldri, ennå / enda ikke, allerede, nettopp (gerade eben), i det siste (in letzter Zeit), siden (seit), hittil (bisher).",
+    "Achtung bei «i»: Jeg har bodd her i to år (und wohne noch hier) – Jeg bodde der i to år (abgeschlossen)."
+   ],
+   "table": {
+    "head": [
+     "Satz",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "Jeg bodde i Bergen i to år.",
+      "Abgeschlossen, ich wohne nicht mehr dort."
+     ],
+     [
+      "Jeg har bodd i Bergen i to år.",
+      "Ich wohne seit zwei Jahren (noch) dort."
+     ],
+     [
+      "Har du sett filmen?",
+      "Kennst du den Film (irgendwann)?"
+     ],
+     [
+      "Så du filmen i går?",
+      "Bestimmter Zeitpunkt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har nettopp spist.",
+     "de": "Ich habe gerade gegessen."
+    },
+    {
+     "no": "Han flyttet til Norge for åtte år siden og har bodd her siden.",
+     "de": "Er zog vor acht Jahren nach Norwegen und wohnt seitdem hier."
+    },
+    {
+     "no": "Har du noen gang smakt lutefisk?",
+     "de": "Hast du jemals Lutefisk probiert?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I går har jeg vært på kino.",
+     "right": "I går var jeg på kino.",
+     "why": "Zeitpunkt genannt → Präteritum."
+    },
+    {
+     "wrong": "Jeg bor her i fem år.",
+     "right": "Jeg har bodd her i fem år.",
+     "why": "Dauer bis jetzt → Perfekt."
+    },
+    {
+     "wrong": "Da jeg har kommet hjem, …",
+     "right": "Da jeg kom hjem, …",
+     "why": "Nach «da» (als) Präteritum."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "nettopp",
+   "translation": "gerade eben",
+   "partOfSpeech": "adverb",
+   "example": "Toget har nettopp gått.",
+   "exampleTranslation": "Der Zug ist gerade abgefahren."
+  },
+  {
+   "word": "hittil",
+   "translation": "bisher",
+   "partOfSpeech": "adverb",
+   "example": "Hittil har alt gått bra.",
+   "exampleTranslation": "Bisher ist alles gut gegangen."
+  },
+  {
+   "word": "i det siste",
+   "translation": "in letzter Zeit",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har sovet dårlig i det siste.",
+   "exampleTranslation": "Ich habe in letzter Zeit schlecht geschlafen."
+  },
+  {
+   "word": "noen gang",
+   "translation": "jemals",
+   "partOfSpeech": "phrase",
+   "example": "Har du noen gang vært på Svalbard?",
+   "exampleTranslation": "Warst du jemals auf Spitzbergen?"
+  },
+  {
+   "word": "den gangen",
+   "translation": "damals",
+   "partOfSpeech": "phrase",
+   "example": "Den gangen hadde vi ikke mobiltelefon.",
+   "exampleTranslation": "Damals hatten wir kein Handy."
+  },
+  {
+   "word": "allerede",
+   "translation": "schon, bereits",
+   "partOfSpeech": "adverb",
+   "example": "Jeg har allerede betalt.",
+   "exampleTranslation": "Ich habe schon bezahlt."
+  },
+  {
+   "word": "oppleve",
+   "translation": "erleben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplever",
+    "preteritum": "opplevde",
+    "perfektum": "har opplevd"
+   },
+   "example": "Vi har opplevd mye sammen.",
+   "exampleTranslation": "Wir haben viel zusammen erlebt."
+  },
+  {
+   "word": "miste",
+   "translation": "verlieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mister",
+    "preteritum": "mistet",
+    "perfektum": "har mistet"
+   },
+   "example": "Jeg har mistet lommeboka.",
+   "exampleTranslation": "Ich habe mein Portemonnaie verloren."
+  },
+  {
+   "word": "opplevelse",
+   "gender": "m",
+   "translation": "Erlebnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "opplevelsen",
+    "indefPl": "opplevelser",
+    "defPl": "opplevelsene"
+   },
+   "example": "Det var en fantastisk opplevelse.",
+   "exampleTranslation": "Es war ein fantastisches Erlebnis."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har du lest boka? – Ja, jeg leste den i sommer.",
+   "de": "Hast du das Buch gelesen? – Ja, ich habe es im Sommer gelesen."
+  },
+  {
+   "no": "Vi har hatt mye regn i det siste.",
+   "de": "Wir hatten in letzter Zeit viel Regen."
+  },
+  {
+   "no": "Hun studerte medisin i Trondheim og jobbet deretter i Tromsø.",
+   "de": "Sie studierte Medizin in Trondheim und arbeitete danach in Tromsø."
+  },
+  {
+   "no": "Hittil har over tusen personer meldt seg på.",
+   "de": "Bisher haben sich über tausend Personen angemeldet."
+  },
+  {
+   "no": "Jeg har allerede sett den filmen to ganger.",
+   "de": "Ich habe diesen Film schon zweimal gesehen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M01-L01-E01",
+   "type": "reading",
+   "title": "Et intervju med en innvandrer",
+   "text": [
+    {
+     "no": "– Hvor lenge har du bodd i Norge?",
+     "de": "– Wie lange wohnst du schon in Norwegen?"
+    },
+    {
+     "no": "– I elleve år. Jeg kom hit i 2014, rett etter at jeg hadde tatt eksamen i Warszawa.",
+     "de": "– Seit elf Jahren. Ich kam 2014 hierher, direkt nachdem ich in Warschau meinen Abschluss gemacht hatte."
+    },
+    {
+     "no": "– Hva var det vanskeligste i begynnelsen?",
+     "de": "– Was war am Anfang das Schwierigste?"
+    },
+    {
+     "no": "– Mørket. Den første vinteren var jeg nesten deprimert. Men jeg har lært å like vinteren.",
+     "de": "– Die Dunkelheit. Im ersten Winter war ich fast depressiv. Aber ich habe gelernt, den Winter zu mögen."
+    },
+    {
+     "no": "– Har du noen gang tenkt på å flytte tilbake?",
+     "de": "– Hast du jemals daran gedacht zurückzuziehen?"
+    },
+    {
+     "no": "– Ja, i 2020, under pandemien. Men nå har jeg funnet min plass her.",
+     "de": "– Ja, 2020, während der Pandemie. Aber jetzt habe ich hier meinen Platz gefunden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann kam die Person nach Norwegen?",
+     "options": [
+      "2014",
+      "2020",
+      "Vor elf Monaten"
+     ],
+     "answer": "2014"
+    },
+    {
+     "q": "Was war am Anfang schwierig?",
+     "options": [
+      "Die Dunkelheit",
+      "Die Sprache",
+      "Die Arbeit"
+     ],
+     "answer": "Die Dunkelheit"
+    },
+    {
+     "q": "Warum steht «har lært» im Perfekt?",
+     "options": [
+      "Das Ergebnis gilt bis heute.",
+      "Es ist ein bestimmter Zeitpunkt.",
+      "Nach «men» steht immer Perfekt."
+     ],
+     "answer": "Das Ergebnis gilt bis heute."
+    }
+   ]
+  },
+  {
+   "id": "B1-M01-L01-E02",
+   "type": "choose_word",
+   "sentence": "I går ___ jeg en gammel venn.",
+   "sentenceTranslation": "Gestern habe ich einen alten Freund getroffen.",
+   "options": [
+    "traff",
+    "har truffet",
+    "treffer"
+   ],
+   "answer": "traff",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ aldri vært i Nord-Norge.",
+   "sentenceTranslation": "Ich war noch nie in Nordnorwegen.",
+   "options": [
+    "har",
+    "var",
+    "hadde"
+   ],
+   "answer": "har",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun ___ i banken siden 2015.",
+   "sentenceTranslation": "Sie arbeitet seit 2015 in der Bank.",
+   "options": [
+    "har jobbet",
+    "jobbet",
+    "jobber"
+   ],
+   "answer": "har jobbet",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E05",
+   "type": "choose_word",
+   "sentence": "Toget har ___ gått.",
+   "sentenceTranslation": "Der Zug ist gerade abgefahren.",
+   "options": [
+    "nettopp",
+    "i går",
+    "for lenge siden"
+   ],
+   "answer": "nettopp",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E06",
+   "type": "choose_word",
+   "sentence": "Da jeg ___ hjem, var middagen klar.",
+   "sentenceTranslation": "Als ich nach Hause kam, war das Abendessen fertig.",
+   "options": [
+    "kom",
+    "har kommet",
+    "kommer"
+   ],
+   "answer": "kom",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E07",
+   "type": "choose_word",
+   "sentence": "Vi ___ i Spania i tre år, men nå bor vi i Norge.",
+   "sentenceTranslation": "Wir wohnten drei Jahre in Spanien, aber jetzt wohnen wir in Norwegen.",
+   "options": [
+    "bodde",
+    "har bodd",
+    "bor"
+   ],
+   "answer": "bodde",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E08",
+   "type": "choose_word",
+   "sentence": "Har du ___ gang spist reinsdyr?",
+   "sentenceTranslation": "Hast du jemals Rentier gegessen?",
+   "options": [
+    "noen",
+    "en",
+    "ingen"
+   ],
+   "answer": "noen",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E09",
+   "type": "fix_error",
+   "question": "Forrige uke har vi vært på hytta.",
+   "accepted": [
+    "Forrige uke var vi på hytta."
+   ],
+   "errorKind": "form",
+   "explanation": "Zeitpunkt genannt → Präteritum.",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg kjenner henne i ti år.",
+   "accepted": [
+    "Jeg har kjent henne i ti år."
+   ],
+   "errorKind": "form",
+   "explanation": "Dauer bis jetzt → Perfekt.",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E11",
+   "type": "fix_error",
+   "question": "Har du sett nyhetene i går kveld?",
+   "accepted": [
+    "Så du nyhetene i går kveld?"
+   ],
+   "errorKind": "form",
+   "explanation": "«i går kveld» → Präteritum.",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E12",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Welcher Satz bedeutet, dass die Person immer noch in Oslo wohnt?",
+   "questionLang": "de",
+   "options": [
+    "Hun har bodd i Oslo i seks år.",
+    "Hun bodde i Oslo i seks år.",
+    "Hun bodde i Oslo for seks år siden."
+   ],
+   "answer": "Hun har bodd i Oslo i seks år.",
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E13",
+   "type": "change_tense",
+   "question": "Jeg spiser frokost.",
+   "questionNote": "Präteritum (i morges)",
+   "accepted": [
+    "I morges spiste jeg frokost.",
+    "Jeg spiste frokost i morges."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E14",
+   "type": "change_tense",
+   "question": "Vi ser filmen.",
+   "questionNote": "Perfekt (allerede)",
+   "accepted": [
+    "Vi har allerede sett filmen.",
+    "Vi har sett filmen allerede."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich habe in letzter Zeit viel gearbeitet.",
+   "accepted": [
+    "Jeg har jobbet mye i det siste.",
+    "Jeg har arbeidet mye i det siste."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E16",
+   "type": "translate_to_no",
+   "question": "Gestern habe ich mein Handy verloren.",
+   "accepted": [
+    "I går mistet jeg mobilen min.",
+    "Jeg mistet mobilen min i går.",
+    "I går mistet jeg telefonen min."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E17",
+   "type": "translate_to_no",
+   "question": "Ich habe schon bezahlt.",
+   "accepted": [
+    "Jeg har allerede betalt.",
+    "Jeg har betalt allerede."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E18",
+   "type": "translate_to_de",
+   "question": "Han flyttet til Norge for åtte år siden og har bodd her siden.",
+   "accepted": [
+    "Er zog vor acht Jahren nach Norwegen und wohnt seitdem hier.",
+    "Er ist vor acht Jahren nach Norwegen gezogen und wohnt seitdem hier."
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E19",
+   "type": "word_input",
+   "question": "Erlebnis",
+   "accepted": [
+    "opplevelse"
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E20",
+   "type": "word_input",
+   "question": "bisher",
+   "accepted": [
+    "hittil"
+   ],
+   "rule": "B1-pret-perf"
+  },
+  {
+   "id": "B1-M01-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wann hat die Person die Prüfung gemacht?",
+   "audio": "Jeg kom hit i 2014, rett etter at jeg hadde tatt eksamen i Warszawa.",
+   "options": [
+    "Kurz bevor sie 2014 nach Norwegen kam",
+    "2020",
+    "Nach elf Jahren in Norwegen"
+   ],
+   "answer": "Kurz bevor sie 2014 nach Norwegen kam"
+  },
+  {
+   "id": "B1-M01-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Person über den Winter heute?",
+   "audio": "Men jeg har lært å like vinteren.",
+   "options": [
+    "Sie hat gelernt, ihn zu mögen.",
+    "Sie hasst ihn immer noch.",
+    "Sie fährt im Winter weg."
+   ],
+   "answer": "Sie hat gelernt, ihn zu mögen."
+  },
+  {
+   "id": "B1-M01-L01-E23",
+   "type": "dictation",
+   "audio": "Har du noen gang tenkt på å flytte tilbake?",
+   "explanation": "Hast du jemals daran gedacht zurückzuziehen?"
+  },
+  {
+   "id": "B1-M01-L01-E24",
+   "type": "dictation",
+   "audio": "Jeg har sovet dårlig i det siste.",
+   "explanation": "Ich habe in letzter Zeit schlecht geschlafen."
+  },
+  {
+   "id": "B1-M01-L01-E25",
+   "type": "write_essay",
+   "task": "Schreibe einen kurzen Text: «Mitt liv med norsk». Wann und warum hast du angefangen, was hast du bisher erlebt und gelernt, was hast du noch nie gemacht? Mische bewusst Präteritum und Perfekt.",
+   "useWords": [
+    "jeg begynte",
+    "for … siden",
+    "hittil har jeg",
+    "jeg har aldri",
+    "i det siste"
+   ],
+   "sample": "Jeg begynte å lære norsk for to år siden, da jeg fikk jobb i et norsk firma. Det første kurset tok jeg på nettet. Hittil har jeg lest tre romaner på norsk, og i det siste har jeg begynt å se norske serier uten tekst. Jeg har aldri vært i Nord-Norge, men jeg har planlagt en tur til Lofoten. I fjor besøkte jeg Bergen, og der snakket jeg bare norsk i en hel uke.",
+   "criteria": [
+    "Präteritum mit Zeitpunkt.",
+    "Perfekt für Erfahrungen und Dauer."
+   ],
+   "minWords": 70
+  },
+  {
+   "id": "B1-M01-L01-E26",
+   "type": "speak_record",
+   "text": "Jeg har bodd her i fem år, men jeg flyttet til Oslo i fjor.",
+   "translation": "Ich wohne seit fünf Jahren hier, aber ich bin letztes Jahr nach Oslo gezogen."
+  }
+ ]
+}

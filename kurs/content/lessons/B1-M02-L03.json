@@ -1,0 +1,496 @@
+{
+ "id": "B1-M02-L03",
+ "level": "B1",
+ "module": 2,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hva hadde skjedd? Rapporter og nyheter",
+ "objectives": [
+  "Kurze Nachrichten- und Polizeiberichte verstehen",
+  "Einen Vorfall sachlich berichten",
+  "Passende Wörter für Unfälle und Vorfälle kennen"
+ ],
+ "prerequisites": [
+  "B1-M02-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-rapport",
+   "title": "Sachlich berichten",
+   "explanation": [
+    "Nachrichten und Berichte: Präteritum für das Ereignis, Plusquamperfekt für die Vorgeschichte: Mannen hadde drukket før han kjørte.",
+    "Typische Wendungen: ifølge politiet (laut Polizei), det er uklart om … (es ist unklar, ob …), ingen personer ble skadet, en mann i 40-årene (ein Mann in den Vierzigern).",
+    "Ort und Zeit zuerst: Natt til søndag (in der Nacht zu Sonntag) kjørte en bil av veien i Asker.",
+    "Ein eigener Bericht (z. B. für die Versicherung) beantwortet: Hva skjedde? Når? Hvor? Hvem var involvert? Hva hadde skjedd før?"
+   ],
+   "examples": [
+    {
+     "no": "Ifølge politiet hadde sjåføren sovnet bak rattet.",
+     "de": "Laut Polizei war der Fahrer am Steuer eingeschlafen."
+    },
+    {
+     "no": "Natt til lørdag brøt det ut brann i et bolighus.",
+     "de": "In der Nacht zu Samstag brach in einem Wohnhaus ein Feuer aus."
+    },
+    {
+     "no": "Det er fortsatt uklart hva som hadde skjedd.",
+     "de": "Es ist weiterhin unklar, was passiert war."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ifølge til politiet …",
+     "right": "Ifølge politiet …",
+     "why": "ifølge ohne zusätzliche Präposition."
+    },
+    {
+     "wrong": "En mann i 40-årene alder",
+     "right": "En mann i 40-årene",
+     "why": "Ohne «alder»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ifølge",
+   "translation": "laut, gemäß",
+   "partOfSpeech": "preposition",
+   "example": "Ifølge NRK var det over tusen mennesker der.",
+   "exampleTranslation": "Laut NRK waren über tausend Menschen dort."
+  },
+  {
+   "word": "ulykke",
+   "gender": "m",
+   "translation": "Unfall, Unglück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulykken",
+    "indefPl": "ulykker",
+    "defPl": "ulykkene"
+   },
+   "example": "Det skjedde en ulykke på E6.",
+   "exampleTranslation": "Auf der E6 gab es einen Unfall."
+  },
+  {
+   "word": "brann",
+   "gender": "m",
+   "translation": "Brand",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "brannen",
+    "indefPl": "branner",
+    "defPl": "brannene"
+   },
+   "example": "Brannen startet på kjøkkenet.",
+   "exampleTranslation": "Der Brand begann in der Küche."
+  },
+  {
+   "word": "sjåfør",
+   "gender": "m",
+   "translation": "Fahrer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sjåføren",
+    "indefPl": "sjåfører",
+    "defPl": "sjåførene"
+   },
+   "example": "Sjåføren ble ikke skadet.",
+   "exampleTranslation": "Der Fahrer wurde nicht verletzt."
+  },
+  {
+   "word": "vitne",
+   "gender": "n",
+   "translation": "Zeuge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vitnet",
+    "indefPl": "vitner",
+    "defPl": "vitnene"
+   },
+   "example": "Politiet leter etter vitner.",
+   "exampleTranslation": "Die Polizei sucht Zeugen."
+  },
+  {
+   "word": "innbrudd",
+   "gender": "n",
+   "translation": "Einbruch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innbruddet",
+    "indefPl": "innbrudd",
+    "defPl": "innbruddene"
+   },
+   "example": "Det var innbrudd i kjelleren i natt.",
+   "exampleTranslation": "Heute Nacht wurde in den Keller eingebrochen."
+  },
+  {
+   "word": "bryte ut",
+   "translation": "ausbrechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bryter ut",
+    "preteritum": "brøt ut",
+    "perfektum": "har brutt ut"
+   },
+   "example": "Brannen brøt ut klokka to.",
+   "exampleTranslation": "Der Brand brach um zwei Uhr aus."
+  },
+  {
+   "word": "kollidere",
+   "translation": "zusammenstoßen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kolliderer",
+    "preteritum": "kolliderte",
+    "perfektum": "har kollidert"
+   },
+   "example": "To biler kolliderte i krysset.",
+   "exampleTranslation": "Zwei Autos stießen auf der Kreuzung zusammen."
+  },
+  {
+   "word": "melde",
+   "translation": "melden, anzeigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "melder",
+    "preteritum": "meldte",
+    "perfektum": "har meldt"
+   },
+   "example": "Vi meldte tyveriet til politiet.",
+   "exampleTranslation": "Wir haben den Diebstahl bei der Polizei angezeigt."
+  },
+  {
+   "word": "uklar",
+   "translation": "unklar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uklart",
+    "plural": "uklare"
+   },
+   "example": "Årsaken er fortsatt uklar.",
+   "exampleTranslation": "Die Ursache ist noch unklar."
+  },
+  {
+   "word": "natt til søndag",
+   "translation": "in der Nacht zu Sonntag",
+   "partOfSpeech": "phrase",
+   "example": "Natt til søndag var det uvær.",
+   "exampleTranslation": "In der Nacht zu Sonntag gab es ein Unwetter."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ingen personer ble skadet i ulykken.",
+   "de": "Bei dem Unfall wurde niemand verletzt."
+  },
+  {
+   "no": "Politiet ber vitner om å ta kontakt.",
+   "de": "Die Polizei bittet Zeugen, sich zu melden."
+  },
+  {
+   "no": "En kvinne i 30-årene ble kjørt til sykehus.",
+   "de": "Eine Frau in den Dreißigern wurde ins Krankenhaus gebracht."
+  },
+  {
+   "no": "Det viste seg at noen hadde glemt å skru av komfyren.",
+   "de": "Es stellte sich heraus, dass jemand vergessen hatte, den Herd auszuschalten."
+  },
+  {
+   "no": "Vi meldte innbruddet til forsikringsselskapet.",
+   "de": "Wir meldeten den Einbruch der Versicherung."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M02-L03-E01",
+   "type": "reading",
+   "title": "Nyhetsmelding: Brann i Trondheim",
+   "text": [
+    {
+     "no": "Natt til søndag brøt det ut brann i en leilighet på Møllenberg i Trondheim.",
+     "de": "In der Nacht zu Sonntag brach in einer Wohnung in Møllenberg in Trondheim ein Feuer aus."
+    },
+    {
+     "no": "Ifølge brannvesenet hadde beboeren sovnet med et stearinlys tent.",
+     "de": "Laut Feuerwehr war der Bewohner mit einer brennenden Kerze eingeschlafen."
+    },
+    {
+     "no": "En nabo hadde hørt røykvarsleren og ringte 110 klokka 02.15.",
+     "de": "Ein Nachbar hatte den Rauchmelder gehört und rief um 2.15 Uhr die 110 an."
+    },
+    {
+     "no": "Alle beboerne kom seg ut, men en mann i 50-årene ble sendt til sykehus med lettere skader.",
+     "de": "Alle Bewohner kamen hinaus, aber ein Mann in den Fünfzigern wurde mit leichten Verletzungen ins Krankenhaus gebracht."
+    },
+    {
+     "no": "Brannvesenet minner om at man aldri bør forlate levende lys.",
+     "de": "Die Feuerwehr erinnert daran, dass man brennende Kerzen nie unbeaufsichtigt lassen sollte."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was war die Ursache des Brandes?",
+     "options": [
+      "Eine brennende Kerze",
+      "Ein defekter Herd",
+      "Ein Kurzschluss"
+     ],
+     "answer": "Eine brennende Kerze"
+    },
+    {
+     "q": "Wer alarmierte die Feuerwehr?",
+     "options": [
+      "Ein Nachbar",
+      "Der Bewohner selbst",
+      "Die Polizei"
+     ],
+     "answer": "Ein Nachbar"
+    },
+    {
+     "q": "Wurde jemand verletzt?",
+     "options": [
+      "Ja, ein Mann leicht",
+      "Nein, niemand",
+      "Ja, mehrere schwer"
+     ],
+     "answer": "Ja, ein Mann leicht"
+    }
+   ]
+  },
+  {
+   "id": "B1-M02-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ politiet var sjåføren full.",
+   "sentenceTranslation": "Laut Polizei war der Fahrer betrunken.",
+   "options": [
+    "Ifølge",
+    "Etter",
+    "Fra"
+   ],
+   "answer": "Ifølge",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E03",
+   "type": "choose_word",
+   "sentence": "To biler ___ i krysset.",
+   "sentenceTranslation": "Zwei Autos stießen auf der Kreuzung zusammen.",
+   "options": [
+    "kolliderte",
+    "kolliderer",
+    "kollidert"
+   ],
+   "answer": "kolliderte",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E04",
+   "type": "choose_word",
+   "sentence": "Brannen ___ ut klokka to.",
+   "sentenceTranslation": "Der Brand brach um zwei Uhr aus.",
+   "options": [
+    "brøt",
+    "brutt",
+    "bryter"
+   ],
+   "answer": "brøt",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E05",
+   "type": "choose_word",
+   "sentence": "Politiet leter etter ___.",
+   "sentenceTranslation": "Die Polizei sucht Zeugen.",
+   "options": [
+    "vitner",
+    "vitnene",
+    "vitne"
+   ],
+   "answer": "vitner",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E06",
+   "type": "choose_word",
+   "sentence": "Årsaken er fortsatt ___.",
+   "sentenceTranslation": "Die Ursache ist noch unklar.",
+   "options": [
+    "uklar",
+    "uklart",
+    "uklare"
+   ],
+   "answer": "uklar",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det viste seg at sjåføren ___ sovnet.",
+   "sentenceTranslation": "Es stellte sich heraus, dass der Fahrer eingeschlafen war.",
+   "options": [
+    "hadde",
+    "har",
+    "ble"
+   ],
+   "answer": "hadde",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E08",
+   "type": "fix_error",
+   "question": "Ifølge til NRK kom det mange.",
+   "accepted": [
+    "Ifølge NRK kom det mange."
+   ],
+   "errorKind": "extra",
+   "explanation": "«ifølge» braucht keine weitere Präposition.",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «natt til søndag»?",
+   "questionLang": "de",
+   "options": [
+    "In der Nacht von Samstag auf Sonntag",
+    "In der Nacht von Sonntag auf Montag",
+    "Jeden Sonntag in der Nacht"
+   ],
+   "answer": "In der Nacht von Samstag auf Sonntag",
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E10",
+   "type": "translate_to_no",
+   "question": "Bei dem Unfall wurde niemand verletzt.",
+   "accepted": [
+    "Ingen ble skadet i ulykken.",
+    "Ingen personer ble skadet i ulykken."
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E11",
+   "type": "translate_to_no",
+   "question": "Wir haben den Einbruch der Polizei gemeldet.",
+   "accepted": [
+    "Vi meldte innbruddet til politiet.",
+    "Vi har meldt innbruddet til politiet."
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die Polizei bittet Zeugen, sich zu melden.",
+   "accepted": [
+    "Politiet ber vitner om å ta kontakt.",
+    "Politiet ber vitner ta kontakt.",
+    "Politiet ber vitner om å melde seg."
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E13",
+   "type": "translate_to_de",
+   "question": "Det viste seg at noen hadde glemt å skru av komfyren.",
+   "accepted": [
+    "Es stellte sich heraus, dass jemand vergessen hatte, den Herd auszuschalten."
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E14",
+   "type": "word_input",
+   "question": "Unfall",
+   "accepted": [
+    "ulykke"
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E15",
+   "type": "word_input",
+   "question": "Einbruch",
+   "accepted": [
+    "innbrudd"
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E16",
+   "type": "word_input",
+   "question": "Zeuge",
+   "accepted": [
+    "vitne"
+   ],
+   "rule": "B1-rapport"
+  },
+  {
+   "id": "B1-M02-L03-E17",
+   "type": "listen_choice",
+   "prompt": "Wann rief der Nachbar an?",
+   "audio": "En nabo hadde hørt røykvarsleren og ringte 110 klokka 02.15.",
+   "options": [
+    "Um 2.15 Uhr",
+    "Um 12.15 Uhr",
+    "Um 1.10 Uhr"
+   ],
+   "answer": "Um 2.15 Uhr"
+  },
+  {
+   "id": "B1-M02-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Woran erinnert die Feuerwehr?",
+   "audio": "Brannvesenet minner om at man aldri bør forlate levende lys.",
+   "options": [
+    "Kerzen nie unbeaufsichtigt lassen",
+    "Rauchmelder testen",
+    "Immer 112 anrufen"
+   ],
+   "answer": "Kerzen nie unbeaufsichtigt lassen"
+  },
+  {
+   "id": "B1-M02-L03-E19",
+   "type": "dictation",
+   "audio": "Natt til lørdag brøt det ut brann i et bolighus.",
+   "explanation": "In der Nacht zu Samstag brach in einem Wohnhaus ein Feuer aus."
+  },
+  {
+   "id": "B1-M02-L03-E20",
+   "type": "dictation",
+   "audio": "Ifølge politiet hadde sjåføren sovnet bak rattet.",
+   "explanation": "Laut Polizei war der Fahrer am Steuer eingeschlafen."
+  },
+  {
+   "id": "B1-M02-L03-E21",
+   "type": "write_letter",
+   "task": "Dein Fahrrad wurde aus dem Keller gestohlen. Schreibe eine Schadensmeldung an deine Versicherung (80–100 Wörter): wann, wo, was war vorher (abgeschlossen? Keller offen?), wann hast du es bemerkt, Wert, Polizeianzeige.",
+   "useWords": [
+    "jeg viser til",
+    "natt til",
+    "jeg hadde låst",
+    "da jeg kom",
+    "jeg meldte",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Skademelding – stjålet sykkel, polise 55 0123\n\nHei,\n\njeg vil melde et tyveri. Natt til fredag 14. mars ble sykkelen min stjålet fra sykkelboden i Fjellveien 4. Jeg hadde låst sykkelen med en solid lås, og boden var også låst. Da jeg kom ned klokka sju om morgenen, var døra brutt opp. Sykkelen er en blå Trek, kjøpt i fjor for 12 000 kroner. Jeg meldte tyveriet til politiet samme dag. Anmeldelsen og kvitteringen ligger ved.\n\nMed vennlig hilsen\nLukas Becker",
+   "criteria": [
+    "Alle W-Fragen beantwortet.",
+    "Plusquamperfekt für die Vorgeschichte.",
+    "Sachlicher, formeller Ton."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M02-L03-E22",
+   "type": "speak_record",
+   "text": "Ifølge politiet hadde sjåføren sovnet bak rattet.",
+   "translation": "Laut Polizei war der Fahrer am Steuer eingeschlafen."
+  }
+ ]
+}

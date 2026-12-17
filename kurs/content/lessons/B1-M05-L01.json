@@ -1,0 +1,518 @@
+{
+ "id": "B1-M05-L01",
+ "level": "B1",
+ "module": 5,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Han må ha glemt det: Vermutungen",
+ "objectives": [
+  "Vermutungen über Gegenwart und Vergangenheit ausdrücken",
+  "Modalverben + «ha» + Partizip benutzen (må ha, kan ha)",
+  "Sicherheitsgrade mit nok, sikkert, visst, vel unterscheiden"
+ ],
+ "prerequisites": [
+  "B1-M04-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-antakelse",
+   "title": "Vermutungen: må ha, kan ha, nok, vel",
+   "explanation": [
+    "Über jetzt: Hun må være syk. (Sie muss krank sein.) Han kan være på jobb. (Er könnte bei der Arbeit sein.)",
+    "Über die Vergangenheit: Modalverb + ha + Partizip: Han må ha glemt det. (Er muss es vergessen haben.) De kan ha tatt feil buss. (Sie könnten den falschen Bus genommen haben.)",
+    "Kan ikke ha = kann nicht … haben: Hun kan ikke ha sett meg.",
+    "Adverbien: sikkert (sicher, sehr wahrscheinlich), nok (wohl – ziemlich sicher), vel (wohl – fragend, Bestätigung erwartend), visst (anscheinend, wie man hört), kanskje (vielleicht), muligens (möglicherweise).",
+    "Beispiel: Det blir nok regn. Du er vel sulten? Han har visst flyttet."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Sicherheit",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "må ha gjort",
+      "sehr hoch",
+      "muss … getan haben"
+     ],
+     [
+      "har sikkert gjort",
+      "hoch",
+      "hat sicher … getan"
+     ],
+     [
+      "har nok gjort",
+      "ziemlich",
+      "hat wohl … getan"
+     ],
+     [
+      "kan ha gjort",
+      "möglich",
+      "könnte … getan haben"
+     ],
+     [
+      "har visst gjort",
+      "Hörensagen",
+      "hat anscheinend … getan"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Lyset er på. De må være hjemme.",
+     "de": "Das Licht ist an. Sie müssen zu Hause sein."
+    },
+    {
+     "no": "Han svarer ikke. Han kan ha sovnet.",
+     "de": "Er antwortet nicht. Er könnte eingeschlafen sein."
+    },
+    {
+     "no": "Du er vel trøtt etter turen?",
+     "de": "Du bist wohl müde nach der Reise?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han må har glemt det.",
+     "right": "Han må ha glemt det.",
+     "why": "Nach Modalverb Infinitiv «ha»."
+    },
+    {
+     "wrong": "Han kan ha glemte det.",
+     "right": "Han kan ha glemt det.",
+     "why": "ha + Partizip."
+    },
+    {
+     "wrong": "Det blir sikker regn.",
+     "right": "Det blir sikkert regn.",
+     "why": "Adverb: sikkert."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "nok",
+   "translation": "wohl, wahrscheinlich",
+   "partOfSpeech": "adverb",
+   "example": "Hun kommer nok snart.",
+   "exampleTranslation": "Sie kommt wohl bald."
+  },
+  {
+   "word": "vel",
+   "translation": "wohl, doch (Bestätigung)",
+   "partOfSpeech": "adverb",
+   "example": "Du kommer vel i kveld?",
+   "exampleTranslation": "Du kommst doch heute Abend?"
+  },
+  {
+   "word": "visst",
+   "translation": "anscheinend, wie es heißt",
+   "partOfSpeech": "adverb",
+   "example": "De har visst fått barn.",
+   "exampleTranslation": "Sie haben anscheinend ein Kind bekommen."
+  },
+  {
+   "word": "muligens",
+   "translation": "möglicherweise",
+   "partOfSpeech": "adverb",
+   "example": "Det er muligens en feil.",
+   "exampleTranslation": "Das ist möglicherweise ein Fehler."
+  },
+  {
+   "word": "åpenbart",
+   "translation": "offensichtlich",
+   "partOfSpeech": "adverb",
+   "example": "Han har åpenbart ikke lest e-posten.",
+   "exampleTranslation": "Er hat offensichtlich die E-Mail nicht gelesen."
+  },
+  {
+   "word": "forklaring",
+   "gender": "m",
+   "translation": "Erklärung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forklaringen",
+    "indefPl": "forklaringer",
+    "defPl": "forklaringene"
+   },
+   "example": "Det må finnes en forklaring.",
+   "exampleTranslation": "Es muss eine Erklärung geben."
+  },
+  {
+   "word": "antakelse",
+   "gender": "m",
+   "translation": "Annahme, Vermutung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "antakelsen",
+    "indefPl": "antakelser",
+    "defPl": "antakelsene"
+   },
+   "example": "Det er bare en antakelse.",
+   "exampleTranslation": "Das ist nur eine Vermutung."
+  },
+  {
+   "word": "anta",
+   "translation": "annehmen, vermuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "antar",
+    "preteritum": "antok",
+    "perfektum": "har antatt"
+   },
+   "example": "Jeg antar at du er sulten.",
+   "exampleTranslation": "Ich nehme an, dass du hungrig bist."
+  },
+  {
+   "word": "gjette",
+   "translation": "raten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjetter",
+    "preteritum": "gjettet",
+    "perfektum": "har gjettet"
+   },
+   "example": "Gjett hvem jeg møtte!",
+   "exampleTranslation": "Rate mal, wen ich getroffen habe!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Døra er låst. De må ha gått ut.",
+   "de": "Die Tür ist verschlossen. Sie müssen hinausgegangen sein."
+  },
+  {
+   "no": "Hun kan ikke ha sett meldingen min.",
+   "de": "Sie kann meine Nachricht nicht gesehen haben."
+  },
+  {
+   "no": "Det har visst vært en ulykke på E18.",
+   "de": "Auf der E18 soll es einen Unfall gegeben haben."
+  },
+  {
+   "no": "Jeg antar at toget er forsinket.",
+   "de": "Ich nehme an, dass der Zug Verspätung hat."
+  },
+  {
+   "no": "Det må finnes en logisk forklaring.",
+   "de": "Es muss eine logische Erklärung geben."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er Anders?",
+   "situation": "Kollegen warten auf einen Kollegen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mona",
+    "B": "Petter"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Møtet begynte for tjue minutter siden. Hvor er Anders?",
+     "translation": "Die Besprechung hat vor zwanzig Minuten angefangen. Wo ist Anders?"
+    },
+    {
+     "speaker": "B",
+     "text": "Han må ha glemt det. Han har mye å gjøre for tiden.",
+     "translation": "Er muss es vergessen haben. Er hat zurzeit viel zu tun."
+    },
+    {
+     "speaker": "A",
+     "text": "Eller han kan ha blitt syk. Han hostet mye i går.",
+     "translation": "Oder er könnte krank geworden sein. Er hat gestern viel gehustet."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er visst mye influensa nå.",
+     "translation": "Es soll gerade viel Grippe herumgehen."
+    },
+    {
+     "speaker": "A",
+     "text": "Men han ville vel ha sagt fra?",
+     "translation": "Aber er hätte doch Bescheid gesagt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Sikkert. Jeg sjekker e-posten … Jo, han skrev klokka sju at han er syk. Vi har bare ikke lest den.",
+     "translation": "Sicher. Ich schaue in die E-Mails … Ja, er hat um sieben geschrieben, dass er krank ist. Wir haben sie nur nicht gelesen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M05-L01-E01",
+   "type": "choose_word",
+   "sentence": "Han svarer ikke. Han ___ ha sovnet.",
+   "sentenceTranslation": "Er antwortet nicht. Er könnte eingeschlafen sein.",
+   "options": [
+    "kan",
+    "må å",
+    "skal"
+   ],
+   "answer": "kan",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E02",
+   "type": "choose_word",
+   "sentence": "Lyset er på. De ___ være hjemme.",
+   "sentenceTranslation": "Das Licht ist an. Sie müssen zu Hause sein.",
+   "options": [
+    "må",
+    "kan ikke",
+    "skulle"
+   ],
+   "answer": "må",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E03",
+   "type": "choose_word",
+   "sentence": "Han må ha ___ det.",
+   "sentenceTranslation": "Er muss es vergessen haben.",
+   "options": [
+    "glemt",
+    "glemte",
+    "glemme"
+   ],
+   "answer": "glemt",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E04",
+   "type": "choose_word",
+   "sentence": "Du er ___ sulten etter turen?",
+   "sentenceTranslation": "Du bist doch sicher hungrig nach der Tour?",
+   "options": [
+    "vel",
+    "visst",
+    "muligens"
+   ],
+   "answer": "vel",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det har ___ vært en ulykke på E6.",
+   "sentenceTranslation": "Auf der E6 soll es einen Unfall gegeben haben.",
+   "options": [
+    "visst",
+    "vel",
+    "nok ikke"
+   ],
+   "answer": "visst",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hun kan ikke ___ sett meg.",
+   "sentenceTranslation": "Sie kann mich nicht gesehen haben.",
+   "options": [
+    "ha",
+    "har",
+    "hadde"
+   ],
+   "answer": "ha",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E07",
+   "type": "fix_error",
+   "question": "Han må har tatt bussen.",
+   "accepted": [
+    "Han må ha tatt bussen."
+   ],
+   "errorKind": "form",
+   "explanation": "Modalverb + ha (Infinitiv).",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E08",
+   "type": "fix_error",
+   "question": "De kan ha reiste allerede.",
+   "accepted": [
+    "De kan ha reist allerede."
+   ],
+   "errorKind": "form",
+   "explanation": "ha + Partizip.",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E09",
+   "type": "make_question",
+   "prompt": "Vermutung",
+   "question": "Det er sannsynlig at hun har glemt nøkkelen. (må)",
+   "questionNote": "Formuliere mit «må ha».",
+   "accepted": [
+    "Hun må ha glemt nøkkelen."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E10",
+   "type": "make_question",
+   "prompt": "Vermutung",
+   "question": "Det er mulig at de tok feil vei. (kan)",
+   "questionNote": "Formuliere mit «kan ha».",
+   "accepted": [
+    "De kan ha tatt feil vei."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E11",
+   "type": "choose_word",
+   "prompt": "Sicherheit",
+   "question": "Welcher Satz drückt die größte Sicherheit aus?",
+   "questionLang": "de",
+   "options": [
+    "Han må ha glemt det.",
+    "Han kan ha glemt det.",
+    "Han har muligens glemt det."
+   ],
+   "answer": "Han må ha glemt det.",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E12",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Han har visst flyttet»?",
+   "questionLang": "de",
+   "options": [
+    "Man sagt, dass er umgezogen ist.",
+    "Er ist sicher nicht umgezogen.",
+    "Er will umziehen."
+   ],
+   "answer": "Man sagt, dass er umgezogen ist.",
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E13",
+   "type": "translate_to_no",
+   "question": "Sie muss den Zug verpasst haben.",
+   "accepted": [
+    "Hun må ha mistet toget.",
+    "Hun må ha gått glipp av toget."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E14",
+   "type": "translate_to_no",
+   "question": "Ich nehme an, dass du müde bist.",
+   "accepted": [
+    "Jeg antar at du er trøtt.",
+    "Jeg antar at du er sliten."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E15",
+   "type": "translate_to_no",
+   "question": "Es muss eine Erklärung geben.",
+   "accepted": [
+    "Det må finnes en forklaring.",
+    "Det må være en forklaring."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E16",
+   "type": "translate_to_de",
+   "question": "Hun kan ikke ha sett meldingen min.",
+   "accepted": [
+    "Sie kann meine Nachricht nicht gesehen haben."
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E17",
+   "type": "word_input",
+   "question": "Erklärung",
+   "accepted": [
+    "forklaring"
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E18",
+   "type": "word_input",
+   "question": "annehmen, vermuten",
+   "accepted": [
+    "anta"
+   ],
+   "rule": "B1-antakelse"
+  },
+  {
+   "id": "B1-M05-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was vermutet Mona zuerst?",
+   "audio": "Eller han kan ha blitt syk. Han hostet mye i går.",
+   "options": [
+    "Er könnte krank sein.",
+    "Er hat verschlafen.",
+    "Er ist im Urlaub."
+   ],
+   "answer": "Er könnte krank sein."
+  },
+  {
+   "id": "B1-M05-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was war die Lösung?",
+   "audio": "Han skrev klokka sju at han er syk. Vi har bare ikke lest den.",
+   "options": [
+    "Er hatte eine E-Mail geschickt.",
+    "Er hatte angerufen.",
+    "Er kam doch noch."
+   ],
+   "answer": "Er hatte eine E-Mail geschickt."
+  },
+  {
+   "id": "B1-M05-L01-E21",
+   "type": "dictation",
+   "audio": "Døra er låst. De må ha gått ut.",
+   "explanation": "Die Tür ist verschlossen. Sie müssen hinausgegangen sein."
+  },
+  {
+   "id": "B1-M05-L01-E22",
+   "type": "dictation",
+   "audio": "Det har visst vært en ulykke på E18.",
+   "explanation": "Auf der E18 soll es einen Unfall gegeben haben."
+  },
+  {
+   "id": "B1-M05-L01-E23",
+   "type": "describe_situation",
+   "task": "Du kommst nach Hause: Die Tür steht offen, auf dem Tisch stehen zwei Tassen, die Katze ist weg und es riecht nach Kuchen. Stelle mindestens fünf Vermutungen an.",
+   "useWords": [
+    "noen må ha",
+    "det kan ha vært",
+    "kanskje",
+    "sikkert",
+    "kan ikke ha"
+   ],
+   "sample": "Døra står åpen, så noen må ha vært her. Det står to kopper på bordet, så det må ha vært to personer. Det lukter kake – mamma kan ha vært på besøk, hun har jo nøkkel. Hun har sikkert bakt eplekake. Katten kan ha løpt ut gjennom den åpne døra. Det kan ikke ha vært tyver, for ingenting mangler.",
+   "criteria": [
+    "Modalverb + ha + Partizip.",
+    "Verschiedene Sicherheitsgrade."
+   ]
+  },
+  {
+   "id": "B1-M05-L01-E24",
+   "type": "speak_record",
+   "text": "Han svarer ikke på telefonen. Han må ha glemt den hjemme.",
+   "translation": "Er geht nicht ans Telefon. Er muss es zu Hause vergessen haben."
+  }
+ ]
+}

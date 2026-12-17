@@ -1,0 +1,471 @@
+{
+ "id": "B1-M05-L02",
+ "level": "B1",
+ "module": 5,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Som om, tenk om, hva om",
+ "objectives": [
+  "Vergleiche mit «som om» (als ob) bilden",
+  "Hypothesen mit «tenk om» und «hva om» aufstellen",
+  "Über Alternativen und Möglichkeiten diskutieren"
+ ],
+ "prerequisites": [
+  "B1-M05-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-som-om",
+   "title": "som om / tenk om / hva om",
+   "explanation": [
+    "som om (als ob) + meist Präteritum: Han oppfører seg som om han var sjefen. (… als wäre er der Chef.)",
+    "Vergangenheit: som om + Plusquamperfekt: Hun så ut som om hun hadde sett et spøkelse.",
+    "ser ut som om / høres ut som om (sieht/hört sich so an, als ob): Det ser ut som om det blir regn. (Hier reale Vermutung → Präsens möglich.)",
+    "tenk om (stell dir vor, wenn): Tenk om vi vant i Lotto! / Tenk om det skjer noe! (auch: Sorge)",
+    "hva om (was wäre, wenn / wie wäre es, wenn): Hva om vi tok toget i stedet? – auch Vorschlag.",
+    "Kein Konjunktiv nötig: Norwegisch benutzt einfach Präteritum oder Plusquamperfekt."
+   ],
+   "examples": [
+    {
+     "no": "Hun snakker som om hun var norsk.",
+     "de": "Sie spricht, als wäre sie Norwegerin."
+    },
+    {
+     "no": "Tenk om vi hadde bodd ved havet!",
+     "de": "Stell dir vor, wir hätten am Meer gewohnt!"
+    },
+    {
+     "no": "Hva om vi flyttet til Bergen?",
+     "de": "Was wäre, wenn wir nach Bergen ziehen würden?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han gjør som om han er syk. (vorgetäuscht)",
+     "right": "Han later som om han er syk.",
+     "why": "so tun, als ob = late som (om)."
+    },
+    {
+     "wrong": "Tenk hvis vi vinner!",
+     "right": "Tenk om vi vant! / Tenk om vi vinner!",
+     "why": "Feste Wendung: tenk om."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "som om",
+   "translation": "als ob",
+   "partOfSpeech": "phrase",
+   "example": "Det føles som om det var i går.",
+   "exampleTranslation": "Es fühlt sich an, als wäre es gestern gewesen."
+  },
+  {
+   "word": "tenk om",
+   "translation": "stell dir vor, wenn",
+   "partOfSpeech": "phrase",
+   "example": "Tenk om du hadde rett!",
+   "exampleTranslation": "Stell dir vor, du hättest recht!"
+  },
+  {
+   "word": "hva om",
+   "translation": "was wäre, wenn; wie wäre es",
+   "partOfSpeech": "phrase",
+   "example": "Hva om vi startet på nytt?",
+   "exampleTranslation": "Wie wäre es, wenn wir neu anfangen würden?"
+  },
+  {
+   "word": "late som",
+   "translation": "so tun, als ob",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "later som",
+    "preteritum": "lot som",
+    "perfektum": "har latt som"
+   },
+   "example": "Han lot som om han ikke så meg.",
+   "exampleTranslation": "Er tat so, als ob er mich nicht sähe."
+  },
+  {
+   "word": "oppføre seg",
+   "translation": "sich benehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppfører seg",
+    "preteritum": "oppførte seg",
+    "perfektum": "har oppført seg"
+   },
+   "example": "Barna oppførte seg fint.",
+   "exampleTranslation": "Die Kinder haben sich gut benommen."
+  },
+  {
+   "word": "føles",
+   "translation": "sich anfühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føles",
+    "preteritum": "føltes",
+    "perfektum": "har føltes"
+   },
+   "example": "Det føles rart.",
+   "exampleTranslation": "Es fühlt sich komisch an."
+  },
+  {
+   "word": "spøkelse",
+   "gender": "n",
+   "translation": "Gespenst",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "spøkelset",
+    "indefPl": "spøkelser",
+    "defPl": "spøkelsene"
+   },
+   "example": "Hun ble blek som et spøkelse.",
+   "exampleTranslation": "Sie wurde blass wie ein Gespenst."
+  },
+  {
+   "word": "mulighet",
+   "gender": "m",
+   "translation": "Möglichkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "muligheten",
+    "indefPl": "muligheter",
+    "defPl": "mulighetene"
+   },
+   "example": "Vi har flere muligheter.",
+   "exampleTranslation": "Wir haben mehrere Möglichkeiten."
+  },
+  {
+   "word": "alternativ",
+   "gender": "n",
+   "translation": "Alternative",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "alternativet",
+    "indefPl": "alternativer",
+    "defPl": "alternativene"
+   },
+   "example": "Finnes det et billigere alternativ?",
+   "exampleTranslation": "Gibt es eine günstigere Alternative?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Han later som om han ikke forstår.",
+   "de": "Er tut so, als würde er nicht verstehen."
+  },
+  {
+   "no": "Det høres ut som om du er forkjølet.",
+   "de": "Du klingst, als wärst du erkältet."
+  },
+  {
+   "no": "Tenk om vi aldri hadde møttes!",
+   "de": "Stell dir vor, wir hätten uns nie getroffen!"
+  },
+  {
+   "no": "Hva om vi spurte naboen om hjelp?",
+   "de": "Wie wäre es, wenn wir den Nachbarn um Hilfe bitten würden?"
+  },
+  {
+   "no": "Det er som om tiden har stått stille her.",
+   "de": "Es ist, als wäre die Zeit hier stehengeblieben."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M05-L02-E01",
+   "type": "reading",
+   "title": "Tilbake i barndomsbyen",
+   "text": [
+    {
+     "no": "Etter tjue år kom Mari tilbake til Røros, byen der hun vokste opp.",
+     "de": "Nach zwanzig Jahren kam Mari zurück nach Røros, in die Stadt, in der sie aufgewachsen war."
+    },
+    {
+     "no": "Det var som om ingenting hadde forandret seg: de samme trehusene, den samme kirken, den samme kafeen.",
+     "de": "Es war, als hätte sich nichts verändert: dieselben Holzhäuser, dieselbe Kirche, dasselbe Café."
+    },
+    {
+     "no": "Damen bak disken så på henne som om hun kjente henne igjen.",
+     "de": "Die Frau hinter der Theke sah sie an, als würde sie sie wiedererkennen."
+    },
+    {
+     "no": "«Tenk om det er fru Haugen fra skolen», tenkte Mari. Og det var det!",
+     "de": "«Stell dir vor, das ist Frau Haugen aus der Schule», dachte Mari. Und so war es!"
+    },
+    {
+     "no": "De pratet i to timer, som om de hadde sett hverandre i går.",
+     "de": "Sie plauderten zwei Stunden, als hätten sie sich gestern gesehen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange war Mari weg?",
+     "options": [
+      "Zwanzig Jahre",
+      "Zwei Jahre",
+      "Zwölf Jahre"
+     ],
+     "answer": "Zwanzig Jahre"
+    },
+    {
+     "q": "Wie wirkte die Stadt auf sie?",
+     "options": [
+      "Als hätte sich nichts verändert",
+      "Völlig neu",
+      "Leer und verlassen"
+     ],
+     "answer": "Als hätte sich nichts verändert"
+    },
+    {
+     "q": "Wer war die Frau im Café?",
+     "options": [
+      "Ihre ehemalige Lehrerin",
+      "Ihre Tante",
+      "Eine Fremde"
+     ],
+     "answer": "Ihre ehemalige Lehrerin"
+    }
+   ]
+  },
+  {
+   "id": "B1-M05-L02-E02",
+   "type": "choose_word",
+   "sentence": "Han oppfører seg som om han ___ sjefen.",
+   "sentenceTranslation": "Er benimmt sich, als wäre er der Chef.",
+   "options": [
+    "var",
+    "er",
+    "ville være"
+   ],
+   "answer": "var",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun så ut som om hun ___ sett et spøkelse.",
+   "sentenceTranslation": "Sie sah aus, als hätte sie ein Gespenst gesehen.",
+   "options": [
+    "hadde",
+    "har",
+    "ville"
+   ],
+   "answer": "hadde",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ om vi vant i Lotto!",
+   "sentenceTranslation": "Stell dir vor, wir würden im Lotto gewinnen!",
+   "options": [
+    "Tenk",
+    "Hva",
+    "Som"
+   ],
+   "answer": "Tenk",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ om vi tok toget i stedet?",
+   "sentenceTranslation": "Wie wäre es, wenn wir stattdessen den Zug nehmen würden?",
+   "options": [
+    "Hva",
+    "Tenk",
+    "Hvis"
+   ],
+   "answer": "Hva",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E06",
+   "type": "choose_word",
+   "sentence": "Han ___ som om han ikke så meg.",
+   "sentenceTranslation": "Er tat so, als sähe er mich nicht.",
+   "options": [
+    "lot",
+    "later",
+    "latt"
+   ],
+   "answer": "lot",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E07",
+   "type": "choose_word",
+   "sentence": "Det ___ rart å være tilbake.",
+   "sentenceTranslation": "Es fühlt sich komisch an, zurück zu sein.",
+   "options": [
+    "føles",
+    "føler",
+    "følte seg"
+   ],
+   "answer": "føles",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E08",
+   "type": "fix_error",
+   "question": "Han gjør som om han sover.",
+   "accepted": [
+    "Han later som om han sover."
+   ],
+   "errorKind": "word",
+   "explanation": "so tun, als ob = late som (om).",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E09",
+   "type": "fix_error",
+   "question": "Hun snakker som om hun er norsk. (sie ist es nicht)",
+   "accepted": [
+    "Hun snakker som om hun var norsk."
+   ],
+   "errorKind": "form",
+   "explanation": "Irrealer Vergleich: Präteritum.",
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E10",
+   "type": "make_question",
+   "prompt": "Vorschlag",
+   "question": "Vi kunne kanskje sykle. (Vorschlag)",
+   "questionNote": "Mache einen Vorschlag mit «Hva om …?».",
+   "accepted": [
+    "Hva om vi syklet?"
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E11",
+   "type": "translate_to_no",
+   "question": "Er tut so, als würde er nicht verstehen.",
+   "accepted": [
+    "Han later som om han ikke forstår.",
+    "Han later som han ikke forstår."
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E12",
+   "type": "translate_to_no",
+   "question": "Es fühlt sich an, als wäre es gestern gewesen.",
+   "accepted": [
+    "Det føles som om det var i går."
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E13",
+   "type": "translate_to_no",
+   "question": "Stell dir vor, wir hätten uns nie getroffen!",
+   "accepted": [
+    "Tenk om vi aldri hadde møttes!",
+    "Tenk om vi aldri hadde truffet hverandre!"
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E14",
+   "type": "translate_to_de",
+   "question": "Det er som om tiden har stått stille her.",
+   "accepted": [
+    "Es ist, als wäre die Zeit hier stehengeblieben.",
+    "Es ist, als ob die Zeit hier stillgestanden hätte."
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E15",
+   "type": "word_input",
+   "question": "Möglichkeit",
+   "accepted": [
+    "mulighet"
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E16",
+   "type": "word_input",
+   "question": "sich benehmen",
+   "accepted": [
+    "oppføre seg"
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E17",
+   "type": "word_input",
+   "question": "Gespenst",
+   "accepted": [
+    "spøkelse"
+   ],
+   "rule": "B1-som-om"
+  },
+  {
+   "id": "B1-M05-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wie plauderten sie?",
+   "audio": "De pratet i to timer, som om de hadde sett hverandre i går.",
+   "options": [
+    "Als hätten sie sich gestern gesehen",
+    "Sehr steif und formell",
+    "Nur ein paar Minuten"
+   ],
+   "answer": "Als hätten sie sich gestern gesehen"
+  },
+  {
+   "id": "B1-M05-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was blieb gleich?",
+   "audio": "De samme trehusene, den samme kirken, den samme kafeen.",
+   "options": [
+    "Holzhäuser, Kirche und Café",
+    "Nur die Kirche",
+    "Die Schule"
+   ],
+   "answer": "Holzhäuser, Kirche und Café"
+  },
+  {
+   "id": "B1-M05-L02-E20",
+   "type": "dictation",
+   "audio": "Tenk om vi aldri hadde møttes!",
+   "explanation": "Stell dir vor, wir hätten uns nie getroffen!"
+  },
+  {
+   "id": "B1-M05-L02-E21",
+   "type": "dictation",
+   "audio": "Han later som om han ikke forstår.",
+   "explanation": "Er tut so, als würde er nicht verstehen."
+  },
+  {
+   "id": "B1-M05-L02-E22",
+   "type": "open_question",
+   "task": "«Tenk om …» – Schreibe 5–6 Sätze über ein Leben, das du dir vorstellst (anderes Land, anderer Beruf). Beginne mit «Tenk om …» und benutze mindestens einmal «som om».",
+   "useWords": [
+    "tenk om",
+    "da ville jeg",
+    "hva om",
+    "som om"
+   ],
+   "sample": "Tenk om jeg hadde vært fisker i Lofoten! Da ville jeg stått opp klokka fire hver morgen og kjørt båten ut på havet. Om vinteren ville jeg sett nordlyset fra dekket. Det høres ut som om det er et romantisk liv, men det er sikkert hardt og kaldt. Hva om jeg prøvde det i en uke i sommer? Kanskje jeg ville likt det.",
+   "criteria": [
+    "Hypothesen korrekt (Präteritum/Plusquamperfekt).",
+    "som om richtig."
+   ]
+  },
+  {
+   "id": "B1-M05-L02-E23",
+   "type": "speak_record",
+   "text": "Tenk om vi flyttet til Lofoten! Hva om vi prøvde det i et år?",
+   "translation": "Stell dir vor, wir würden auf die Lofoten ziehen! Wie wäre es, wenn wir es ein Jahr probieren würden?"
+  }
+ ]
+}

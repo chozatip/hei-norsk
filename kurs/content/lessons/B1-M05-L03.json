@@ -1,0 +1,490 @@
+{
+ "id": "B1-M05-L03",
+ "level": "B1",
+ "module": 5,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ville det vært mulig …? Höfliche Anfragen",
+ "objectives": [
+  "Sehr höfliche Bitten und Vorschläge formulieren",
+  "Hypothetische Formen für Höflichkeit nutzen",
+  "Angebote annehmen und höflich ablehnen"
+ ],
+ "prerequisites": [
+  "B1-M05-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-hoflighet",
+   "title": "Höflichkeit durch hypothetische Formen",
+   "explanation": [
+    "Je «hypothetischer», desto höflicher: Kan du …? → Kunne du …? → Ville det vært mulig å …? → Hadde det vært mulig å …?",
+    "Wünsche: Jeg skulle gjerne hatt … (Ich hätte gern …) – Jeg hadde tenkt å spørre om … (Ich wollte fragen, ob …)",
+    "Einladungen: Kunne du tenke deg å …? (Hättest du Lust …?) – Har du lyst til å …?",
+    "Höflich ablehnen: Det hadde vært hyggelig, men dessverre … / Jeg skulle gjerne ha kommet, men … / Takk, men jeg må dessverre stå over. (… muss leider passen.)",
+    "Weichmacher: kanskje, litt, egentlig, bare: Jeg lurte bare på om …"
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Höflich"
+    ],
+    "rows": [
+     [
+      "Kan jeg få …?",
+      "Kunne jeg fått …?"
+     ],
+     [
+      "Gi meg …",
+      "Jeg skulle gjerne hatt …"
+     ],
+     [
+      "Er det mulig?",
+      "Ville det vært mulig?"
+     ],
+     [
+      "Vil du komme?",
+      "Kunne du tenke deg å komme?"
+     ],
+     [
+      "Nei.",
+      "Det hadde vært hyggelig, men …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ville det vært mulig å flytte møtet til fredag?",
+     "de": "Wäre es möglich, die Besprechung auf Freitag zu verschieben?"
+    },
+    {
+     "no": "Kunne du tenke deg å bli med på konsert?",
+     "de": "Hättest du Lust, mit aufs Konzert zu kommen?"
+    },
+    {
+     "no": "Det hadde vært hyggelig, men jeg har allerede planer.",
+     "de": "Das wäre nett gewesen, aber ich habe schon Pläne."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ville det være mulig at du hjelper?",
+     "right": "Ville det vært mulig at du hjalp meg? / Kunne du hjulpet meg?",
+     "why": "Hypothetische Form durchziehen."
+    },
+    {
+     "wrong": "Jeg skulle gjerne ha en kaffe. (sehr höflich)",
+     "right": "Jeg skulle gjerne hatt en kaffe.",
+     "why": "Feste Form: skulle gjerne hatt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kunne du tenke deg",
+   "translation": "hättest du Lust; könntest du dir vorstellen",
+   "partOfSpeech": "phrase",
+   "example": "Kunne du tenke deg å jobbe i Bergen?",
+   "exampleTranslation": "Könntest du dir vorstellen, in Bergen zu arbeiten?"
+  },
+  {
+   "word": "stå over",
+   "translation": "aussetzen, passen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg står over denne gangen.",
+   "exampleTranslation": "Ich setze diesmal aus."
+  },
+  {
+   "word": "jeg lurte på om",
+   "translation": "ich wollte fragen, ob",
+   "partOfSpeech": "phrase",
+   "example": "Jeg lurte på om du hadde tid i morgen.",
+   "exampleTranslation": "Ich wollte fragen, ob du morgen Zeit hast."
+  },
+  {
+   "word": "forespørsel",
+   "gender": "m",
+   "translation": "Anfrage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forespørselen",
+    "indefPl": "forespørsler",
+    "defPl": "forespørslene"
+   },
+   "example": "Takk for forespørselen.",
+   "exampleTranslation": "Danke für die Anfrage."
+  },
+  {
+   "word": "tilbud",
+   "gender": "n",
+   "translation": "Angebot",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilbudet",
+    "indefPl": "tilbud",
+    "defPl": "tilbudene"
+   },
+   "example": "Det er et fint tilbud.",
+   "exampleTranslation": "Das ist ein schönes Angebot."
+  },
+  {
+   "word": "takke nei",
+   "translation": "dankend ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "takker nei",
+    "preteritum": "takket nei",
+    "perfektum": "har takket nei"
+   },
+   "example": "Jeg må dessverre takke nei.",
+   "exampleTranslation": "Ich muss leider absagen."
+  },
+  {
+   "word": "takke ja",
+   "translation": "dankend annehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "takker ja",
+    "preteritum": "takket ja",
+    "perfektum": "har takket ja"
+   },
+   "example": "Hun takket ja til jobben.",
+   "exampleTranslation": "Sie hat die Stelle angenommen."
+  },
+  {
+   "word": "hyggelig",
+   "translation": "nett, angenehm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hyggelig",
+    "plural": "hyggelige"
+   },
+   "example": "Det var hyggelig å møte deg.",
+   "exampleTranslation": "Es war nett, dich kennenzulernen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg lurte på om du kunne hjelpe meg med flyttingen.",
+   "de": "Ich wollte fragen, ob du mir beim Umzug helfen könntest."
+  },
+  {
+   "no": "Jeg skulle gjerne hatt en time hos legen i dag.",
+   "de": "Ich hätte heute gern einen Termin beim Arzt."
+  },
+  {
+   "no": "Takk for tilbudet, men jeg må dessverre takke nei.",
+   "de": "Danke für das Angebot, aber ich muss leider ablehnen."
+  },
+  {
+   "no": "Hadde det passet om jeg kom litt senere?",
+   "de": "Würde es passen, wenn ich etwas später käme?"
+  },
+  {
+   "no": "Det hadde vært fint om du kunne svare innen fredag.",
+   "de": "Es wäre schön, wenn du bis Freitag antworten könntest."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "En invitasjon",
+   "situation": "Ein Kollege lädt eine neue Kollegin ein.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Morten",
+    "B": "Yasmin"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kunne du tenke deg å bli med på hyttetur med avdelingen i helgen?",
+     "translation": "Hättest du Lust, am Wochenende mit der Abteilung auf Hüttentour zu gehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Å, så hyggelig! Det hadde vært gøy, men jeg har dessverre besøk fra Marokko.",
+     "translation": "Oh, wie nett! Das wäre schön gewesen, aber ich habe leider Besuch aus Marokko."
+    },
+    {
+     "speaker": "A",
+     "text": "Så synd. Neste gang, kanskje?",
+     "translation": "Wie schade. Vielleicht nächstes Mal?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne! Forresten, jeg lurte på om du kunne vise meg det nye systemet en dag?",
+     "translation": "Gern! Übrigens, ich wollte fragen, ob du mir an einem Tag das neue System zeigen könntest?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Hadde det passet på torsdag etter lunsj?",
+     "translation": "Natürlich. Würde es am Donnerstag nach dem Mittagessen passen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det passer perfekt. Tusen takk!",
+     "translation": "Das passt perfekt. Tausend Dank!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M05-L03-E01",
+   "type": "choose_word",
+   "sentence": "Ville det ___ mulig å flytte møtet?",
+   "sentenceTranslation": "Wäre es möglich, die Besprechung zu verschieben?",
+   "options": [
+    "vært",
+    "være",
+    "var"
+   ],
+   "answer": "vært",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg skulle gjerne ___ en kopp te.",
+   "sentenceTranslation": "Ich hätte gern eine Tasse Tee.",
+   "options": [
+    "hatt",
+    "ha",
+    "har"
+   ],
+   "answer": "hatt",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E03",
+   "type": "choose_word",
+   "sentence": "Kunne du tenke ___ å bli med?",
+   "sentenceTranslation": "Hättest du Lust mitzukommen?",
+   "options": [
+    "deg",
+    "seg",
+    "du"
+   ],
+   "answer": "deg",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg må dessverre takke ___.",
+   "sentenceTranslation": "Ich muss leider ablehnen.",
+   "options": [
+    "nei",
+    "ja",
+    "ikke"
+   ],
+   "answer": "nei",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E05",
+   "type": "choose_word",
+   "sentence": "Jeg ___ på om du hadde tid.",
+   "sentenceTranslation": "Ich wollte fragen, ob du Zeit hast.",
+   "options": [
+    "lurte",
+    "lurer seg",
+    "spurte meg"
+   ],
+   "answer": "lurte",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det ___ vært hyggelig, men jeg har planer.",
+   "sentenceTranslation": "Das wäre nett gewesen, aber ich habe Pläne.",
+   "options": [
+    "hadde",
+    "har",
+    "ville"
+   ],
+   "answer": "hadde",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E07",
+   "type": "choose_word",
+   "prompt": "Höflichkeit",
+   "question": "Welche Bitte ist am höflichsten?",
+   "questionLang": "de",
+   "options": [
+    "Ville det vært mulig å låne bilen din?",
+    "Kan jeg låne bilen din?",
+    "Lån meg bilen din."
+   ],
+   "answer": "Ville det vært mulig å låne bilen din?",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kunne du tenke deg å komme på middag på lørdag?",
+     "translation": "Hättest du Lust, am Samstag zum Abendessen zu kommen?"
+    }
+   ],
+   "options": [
+    "Det hadde vært hyggelig, men jeg er dessverre bortreist.",
+    "Nei, jeg vil ikke.",
+    "Ja, jeg tenker meg."
+   ],
+   "answer": "Det hadde vært hyggelig, men jeg er dessverre bortreist.",
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E09",
+   "type": "make_question",
+   "prompt": "Höflicher",
+   "question": "Kan du hjelpe meg?",
+   "questionNote": "Mache die Bitte höflicher.",
+   "accepted": [
+    "Kunne du hjulpet meg?",
+    "Kunne du hjelpe meg?",
+    "Ville det vært mulig at du hjalp meg?"
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E10",
+   "type": "make_question",
+   "prompt": "Höflicher",
+   "question": "Jeg vil ha et glass vann.",
+   "questionNote": "Mache den Wunsch höflicher.",
+   "accepted": [
+    "Jeg skulle gjerne hatt et glass vann."
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E11",
+   "type": "translate_to_no",
+   "question": "Wäre es möglich, früher anzufangen?",
+   "accepted": [
+    "Ville det vært mulig å begynne tidligere?",
+    "Hadde det vært mulig å begynne tidligere?",
+    "Ville det vært mulig å starte tidligere?"
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E12",
+   "type": "translate_to_no",
+   "question": "Danke für das Angebot, aber ich muss leider ablehnen.",
+   "accepted": [
+    "Takk for tilbudet, men jeg må dessverre takke nei."
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E13",
+   "type": "translate_to_no",
+   "question": "Würde es passen, wenn ich morgen käme?",
+   "accepted": [
+    "Hadde det passet om jeg kom i morgen?",
+    "Ville det passet om jeg kom i morgen?",
+    "Hadde det passet hvis jeg kom i morgen?"
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E14",
+   "type": "translate_to_de",
+   "question": "Det hadde vært fint om du kunne svare innen fredag.",
+   "accepted": [
+    "Es wäre schön, wenn du bis Freitag antworten könntest."
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E15",
+   "type": "word_input",
+   "question": "Angebot",
+   "accepted": [
+    "tilbud"
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E16",
+   "type": "word_input",
+   "question": "Anfrage",
+   "accepted": [
+    "forespørsel"
+   ],
+   "rule": "B1-hoflighet"
+  },
+  {
+   "id": "B1-M05-L03-E17",
+   "type": "listen_choice",
+   "prompt": "Warum kann Yasmin nicht mitkommen?",
+   "audio": "Det hadde vært gøy, men jeg har dessverre besøk fra Marokko.",
+   "options": [
+    "Sie hat Besuch aus Marokko.",
+    "Sie ist krank.",
+    "Sie muss arbeiten."
+   ],
+   "answer": "Sie hat Besuch aus Marokko."
+  },
+  {
+   "id": "B1-M05-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Wann zeigt Morten ihr das System?",
+   "audio": "Hadde det passet på torsdag etter lunsj?",
+   "options": [
+    "Donnerstag nach dem Mittagessen",
+    "Freitag früh",
+    "Am Wochenende"
+   ],
+   "answer": "Donnerstag nach dem Mittagessen"
+  },
+  {
+   "id": "B1-M05-L03-E19",
+   "type": "dictation",
+   "audio": "Ville det vært mulig å flytte møtet til fredag?",
+   "explanation": "Wäre es möglich, die Besprechung auf Freitag zu verschieben?"
+  },
+  {
+   "id": "B1-M05-L03-E20",
+   "type": "dictation",
+   "audio": "Jeg lurte på om du kunne hjelpe meg med flyttingen.",
+   "explanation": "Ich wollte fragen, ob du mir beim Umzug helfen könntest."
+  },
+  {
+   "id": "B1-M05-L03-E21",
+   "type": "write_letter",
+   "task": "Schreibe eine sehr höfliche E-Mail an deine Chefin: Du möchtest nächsten Freitag frei nehmen (Hochzeit eines Freundes) und fragst, ob du die Stunden später nacharbeiten kannst.",
+   "useWords": [
+    "jeg lurte på om",
+    "ville det vært mulig",
+    "hadde det passet",
+    "jeg skulle gjerne",
+    "med vennlig hilsen"
+   ],
+   "sample": "Hei Kristin,\n\njeg lurte på om det ville vært mulig å ta fri fredag 23. mai. En god venn av meg skal gifte seg i Ålesund, og jeg skulle gjerne ha reist dit allerede fredag morgen. Jeg kan selvfølgelig jobbe inn timene. Hadde det passet om jeg jobbet to timer ekstra mandag og tirsdag uka før? Gi meg gjerne beskjed om hva du synes.\n\nMed vennlig hilsen\nDaniel",
+   "criteria": [
+    "Hypothetische Höflichkeitsformen.",
+    "Klares Anliegen mit Angebot."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B1-M05-L03-E22",
+   "type": "speak_record",
+   "text": "Kunne du tenke deg å bli med på konsert på lørdag?",
+   "translation": "Hättest du Lust, am Samstag mit aufs Konzert zu kommen?"
+  }
+ ]
+}

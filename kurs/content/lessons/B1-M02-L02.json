@@ -1,0 +1,505 @@
+{
+ "id": "B1-M02-L02",
+ "level": "B1",
+ "module": 2,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Etter at han hadde …: Zeitenfolge",
+ "objectives": [
+  "Plusquamperfekt in Nebensätzen mit «etter at», «da», «fordi», «før» benutzen",
+  "Indirekt über Vergangenes berichten",
+  "Zeitenfolge in längeren Sätzen beherrschen"
+ ],
+ "prerequisites": [
+  "B1-M02-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-pluskv-bruk",
+   "title": "Zeitenfolge: Präteritum + Plusquamperfekt",
+   "explanation": [
+    "Zwei Ereignisse in der Vergangenheit: das frühere im Plusquamperfekt, das spätere im Präteritum.",
+    "etter at + Plusquamperfekt: Etter at vi hadde spist, gikk vi en tur.",
+    "da / når (als) + Präteritum, Hauptsatz + Plusquamperfekt: Da jeg våknet, hadde det snødd.",
+    "før (bevor) + Präteritum: Hun hadde lært litt norsk før hun flyttet hit.",
+    "Berichten: sa at / fortalte at / trodde at + Plusquamperfekt: Han sa at han hadde vært syk. (Er sagte, er sei krank gewesen.)",
+    "Im Nebensatz steht «ikke» vor «hadde»: … fordi hun ikke hadde fått beskjed."
+   ],
+   "examples": [
+    {
+     "no": "Etter at hun hadde fullført studiet, reiste hun til Asia.",
+     "de": "Nachdem sie das Studium abgeschlossen hatte, reiste sie nach Asien."
+    },
+    {
+     "no": "Han fortalte at han hadde mistet jobben.",
+     "de": "Er erzählte, dass er seinen Job verloren hatte."
+    },
+    {
+     "no": "Jeg kom for sent fordi jeg ikke hadde hørt vekkerklokka.",
+     "de": "Ich kam zu spät, weil ich den Wecker nicht gehört hatte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Etter at vi spiste, …",
+     "right": "Etter at vi hadde spist, …",
+     "why": "Nach «etter at» meist Plusquamperfekt."
+    },
+    {
+     "wrong": "… fordi hun hadde ikke fått beskjed.",
+     "right": "… fordi hun ikke hadde fått beskjed.",
+     "why": "Nebensatz: ikke vor dem Verb."
+    },
+    {
+     "wrong": "Han sa at han har vært syk.",
+     "right": "Han sa at han hadde vært syk.",
+     "why": "Nach Präteritum im Hauptsatz: Rückverschiebung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "etter at",
+   "translation": "nachdem",
+   "partOfSpeech": "phrase",
+   "example": "Etter at vi hadde ryddet, la vi oss.",
+   "exampleTranslation": "Nachdem wir aufgeräumt hatten, gingen wir ins Bett."
+  },
+  {
+   "word": "fortelle",
+   "translation": "erzählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forteller",
+    "preteritum": "fortalte",
+    "perfektum": "har fortalt"
+   },
+   "example": "Hun fortalte at hun hadde flyttet.",
+   "exampleTranslation": "Sie erzählte, dass sie umgezogen war."
+  },
+  {
+   "word": "innse",
+   "translation": "einsehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innser",
+    "preteritum": "innså",
+    "perfektum": "har innsett"
+   },
+   "example": "Han innså at han hadde tatt feil.",
+   "exampleTranslation": "Er sah ein, dass er sich geirrt hatte."
+  },
+  {
+   "word": "våkne",
+   "translation": "aufwachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "våkner",
+    "preteritum": "våknet",
+    "perfektum": "har våknet"
+   },
+   "example": "Da jeg våknet, hadde alle gått.",
+   "exampleTranslation": "Als ich aufwachte, waren alle gegangen."
+  },
+  {
+   "word": "rydde",
+   "translation": "aufräumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rydder",
+    "preteritum": "ryddet",
+    "perfektum": "har ryddet"
+   },
+   "example": "Har du ryddet rommet ditt?",
+   "exampleTranslation": "Hast du dein Zimmer aufgeräumt?"
+  },
+  {
+   "word": "vekkerklokke",
+   "gender": "m",
+   "translation": "Wecker",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vekkerklokka",
+    "indefPl": "vekkerklokker",
+    "defPl": "vekkerklokkene",
+    "defSgAlt": "vekkerklokken"
+   },
+   "example": "Vekkerklokka ringte ikke.",
+   "exampleTranslation": "Der Wecker klingelte nicht."
+  },
+  {
+   "word": "beskjed",
+   "gender": "m",
+   "translation": "Nachricht, Bescheid",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beskjeden",
+    "indefPl": "beskjeder",
+    "defPl": "beskjedene"
+   },
+   "example": "Vi hadde ikke fått beskjed.",
+   "exampleTranslation": "Wir hatten keinen Bescheid bekommen."
+  },
+  {
+   "word": "ta feil",
+   "translation": "sich irren",
+   "partOfSpeech": "phrase",
+   "example": "Beklager, jeg tok feil.",
+   "exampleTranslation": "Entschuldigung, ich habe mich geirrt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Etter at gjestene hadde gått, ryddet vi kjøkkenet.",
+   "de": "Nachdem die Gäste gegangen waren, räumten wir die Küche auf."
+  },
+  {
+   "no": "Da jeg våknet, hadde det snødd en halv meter.",
+   "de": "Als ich aufwachte, hatte es einen halben Meter geschneit."
+  },
+  {
+   "no": "Hun visste ikke at møtet hadde blitt avlyst.",
+   "de": "Sie wusste nicht, dass die Besprechung abgesagt worden war."
+  },
+  {
+   "no": "Jeg trodde at du hadde reist allerede.",
+   "de": "Ich dachte, du wärst schon abgereist."
+  },
+  {
+   "no": "Før han begynte på universitetet, hadde han jobbet et år i butikk.",
+   "de": "Bevor er mit dem Studium anfing, hatte er ein Jahr in einem Geschäft gearbeitet."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M02-L02-E01",
+   "type": "reading",
+   "title": "Et brev fra mormor",
+   "text": [
+    {
+     "no": "Kjære Emma! Du spurte meg hvordan jeg møtte morfar.",
+     "de": "Liebe Emma! Du hast mich gefragt, wie ich Opa kennengelernt habe."
+    },
+    {
+     "no": "Det var i 1968. Jeg hadde nettopp flyttet til Bergen og hadde ikke noen venner der.",
+     "de": "Es war 1968. Ich war gerade nach Bergen gezogen und hatte dort keine Freunde."
+    },
+    {
+     "no": "En søndag gikk jeg på kino alene. Da filmen var slutt, oppdaget jeg at noen hadde tatt paraplyen min.",
+     "de": "Eines Sonntags ging ich allein ins Kino. Als der Film zu Ende war, merkte ich, dass jemand meinen Regenschirm genommen hatte."
+    },
+    {
+     "no": "Utenfor regnet det, selvfølgelig. En ung mann sa at han hadde sett hvem som tok den, og han tilbød meg sin.",
+     "de": "Draußen regnete es natürlich. Ein junger Mann sagte, er habe gesehen, wer ihn genommen hatte, und bot mir seinen an."
+    },
+    {
+     "no": "Etter at han hadde fulgt meg hjem, spurte han om vi kunne ses igjen. Resten vet du!",
+     "de": "Nachdem er mich nach Hause begleitet hatte, fragte er, ob wir uns wiedersehen könnten. Den Rest kennst du!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum hatte die Großmutter keine Freunde in Bergen?",
+     "options": [
+      "Sie war gerade erst dorthin gezogen.",
+      "Sie war sehr schüchtern.",
+      "Sie arbeitete zu viel."
+     ],
+     "answer": "Sie war gerade erst dorthin gezogen."
+    },
+    {
+     "q": "Was war nach dem Film passiert?",
+     "options": [
+      "Jemand hatte ihren Regenschirm genommen.",
+      "Sie hatte ihre Tasche vergessen.",
+      "Der Bus war weg."
+     ],
+     "answer": "Jemand hatte ihren Regenschirm genommen."
+    },
+    {
+     "q": "Was tat der junge Mann?",
+     "options": [
+      "Er lieh ihr seinen Schirm und begleitete sie nach Hause.",
+      "Er rief die Polizei.",
+      "Er fand den Dieb."
+     ],
+     "answer": "Er lieh ihr seinen Schirm und begleitete sie nach Hause."
+    }
+   ]
+  },
+  {
+   "id": "B1-M02-L02-E02",
+   "type": "choose_word",
+   "sentence": "Etter at vi ___ spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "hadde",
+    "har",
+    "hadde ha"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E03",
+   "type": "choose_word",
+   "sentence": "Da jeg våknet, ___ det snødd.",
+   "sentenceTranslation": "Als ich aufwachte, hatte es geschneit.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E04",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ vært syk.",
+   "sentenceTranslation": "Er sagte, er sei krank gewesen.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg kom for sent fordi jeg ___ hørt vekkerklokka.",
+   "sentenceTranslation": "Ich kam zu spät, weil ich den Wecker nicht gehört hatte.",
+   "options": [
+    "ikke hadde",
+    "hadde ikke",
+    "ikke har"
+   ],
+   "answer": "ikke hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun hadde lært norsk ___ hun flyttet hit.",
+   "sentenceTranslation": "Sie hatte Norwegisch gelernt, bevor sie hierher zog.",
+   "options": [
+    "før",
+    "etter at",
+    "da"
+   ],
+   "answer": "før",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E07",
+   "type": "choose_word",
+   "sentence": "Jeg trodde at du ___ reist.",
+   "sentenceTranslation": "Ich dachte, du wärst abgereist.",
+   "options": [
+    "hadde",
+    "har",
+    "skulle"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E08",
+   "type": "fix_error",
+   "question": "Han fortalte at han har mistet jobben.",
+   "accepted": [
+    "Han fortalte at han hadde mistet jobben."
+   ],
+   "errorKind": "form",
+   "explanation": "Rückverschiebung nach «fortalte».",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E09",
+   "type": "fix_error",
+   "question": "Vi var sultne fordi vi hadde ikke spist.",
+   "accepted": [
+    "Vi var sultne fordi vi ikke hadde spist."
+   ],
+   "errorKind": "order",
+   "explanation": "Im Nebensatz steht «ikke» vor «hadde».",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E10",
+   "type": "fix_error",
+   "question": "Etter at hun hadde ringt, hun gikk ut.",
+   "accepted": [
+    "Etter at hun hadde ringt, gikk hun ut."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt das Verb.",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E11",
+   "type": "build_sentence",
+   "question": "Nachdem die Gäste gegangen waren, räumten wir auf.",
+   "tokens": [
+    "Etter",
+    "at",
+    "gjestene",
+    "hadde",
+    "gått",
+    ",",
+    "ryddet",
+    "vi",
+    "."
+   ],
+   "distractors": [
+    "har",
+    "vi ryddet"
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E12",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Hun sa: «Jeg har vært i Paris.»",
+   "questionNote": "Gib es indirekt wieder.",
+   "accepted": [
+    "Hun sa at hun hadde vært i Paris."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E13",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Han sa: «Jeg har ikke fått e-posten.»",
+   "questionNote": "Gib es indirekt wieder.",
+   "accepted": [
+    "Han sa at han ikke hadde fått e-posten."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E14",
+   "type": "translate_to_no",
+   "question": "Er sah ein, dass er sich geirrt hatte.",
+   "accepted": [
+    "Han innså at han hadde tatt feil."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E15",
+   "type": "translate_to_no",
+   "question": "Sie wusste nicht, dass der Kurs abgesagt worden war.",
+   "accepted": [
+    "Hun visste ikke at kurset hadde blitt avlyst.",
+    "Hun visste ikke at kurset var avlyst."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E16",
+   "type": "translate_to_no",
+   "question": "Als wir ankamen, waren alle schon gegangen.",
+   "accepted": [
+    "Da vi kom fram, hadde alle allerede gått.",
+    "Da vi kom, hadde alle allerede gått.",
+    "Da vi kom fram, hadde alle gått allerede."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E17",
+   "type": "translate_to_de",
+   "question": "Før han begynte på universitetet, hadde han jobbet et år i butikk.",
+   "accepted": [
+    "Bevor er mit dem Studium anfing, hatte er ein Jahr in einem Geschäft gearbeitet.",
+    "Bevor er an die Universität ging, hatte er ein Jahr im Laden gearbeitet."
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E18",
+   "type": "word_input",
+   "question": "aufwachen",
+   "accepted": [
+    "våkne"
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E19",
+   "type": "word_input",
+   "question": "sich irren",
+   "accepted": [
+    "ta feil"
+   ],
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M02-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wann ist die Großmutter nach Bergen gezogen?",
+   "audio": "Det var i 1968. Jeg hadde nettopp flyttet til Bergen.",
+   "options": [
+    "Kurz vor 1968",
+    "1986",
+    "Lange vor 1968"
+   ],
+   "answer": "Kurz vor 1968"
+  },
+  {
+   "id": "B1-M02-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was fragte der junge Mann am Ende?",
+   "audio": "Etter at han hadde fulgt meg hjem, spurte han om vi kunne ses igjen.",
+   "options": [
+    "Ob sie sich wiedersehen könnten",
+    "Ob er den Schirm zurückbekommt",
+    "Wo sie wohnt"
+   ],
+   "answer": "Ob sie sich wiedersehen könnten"
+  },
+  {
+   "id": "B1-M02-L02-E22",
+   "type": "dictation",
+   "audio": "Etter at gjestene hadde gått, ryddet vi kjøkkenet.",
+   "explanation": "Nachdem die Gäste gegangen waren, räumten wir die Küche auf."
+  },
+  {
+   "id": "B1-M02-L02-E23",
+   "type": "dictation",
+   "audio": "Han fortalte at han hadde mistet jobben.",
+   "explanation": "Er erzählte, dass er seinen Job verloren hatte."
+  },
+  {
+   "id": "B1-M02-L02-E24",
+   "type": "retell",
+   "task": "Erzähle die Geschichte der Großmutter aus der Sicht des Großvaters (80–100 Wörter). Benutze «etter at», «da» und «sa at» mit Plusquamperfekt.",
+   "useWords": [
+    "det var i 1968",
+    "jeg hadde",
+    "da filmen var slutt",
+    "jeg hadde sett",
+    "etter at jeg hadde"
+   ],
+   "sample": "Det var i 1968. Jeg hadde gått på kino med en venn, men han hadde gått tidlig hjem. Da filmen var slutt, så jeg en ung kvinne som lette etter noe. Jeg hadde sett at en mann tok paraplyen hennes. Jeg fortalte henne det og ga henne min. Etter at jeg hadde fulgt henne hjem, spurte jeg om vi kunne treffes igjen. Hun sa ja – og vi har vært sammen siden.",
+   "criteria": [
+    "Plusquamperfekt für Vorvergangenheit.",
+    "Wortstellung nach Nebensatz."
+   ]
+  },
+  {
+   "id": "B1-M02-L02-E25",
+   "type": "speak_record",
+   "text": "Etter at vi hadde spist, gikk vi en lang tur.",
+   "translation": "Nachdem wir gegessen hatten, machten wir einen langen Spaziergang."
+  }
+ ]
+}

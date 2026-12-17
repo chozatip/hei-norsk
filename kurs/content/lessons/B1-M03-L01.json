@@ -1,0 +1,439 @@
+{
+ "id": "B1-M03-L01",
+ "level": "B1",
+ "module": 3,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Vi skulle reise …: Pläne in der Vergangenheit",
+ "objectives": [
+  "Vergangene Pläne mit «skulle» ausdrücken",
+  "Über Pläne sprechen, die nicht geklappt haben",
+  "«skulle» als Präteritum von «skal» richtig deuten"
+ ],
+ "prerequisites": [
+  "B1-M02-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-skulle",
+   "title": "skulle: geplante Zukunft aus Sicht der Vergangenheit",
+   "explanation": [
+    "skal (Plan jetzt) → skulle (Plan damals): I går sa hun: «Jeg skal reise.» → Hun skulle reise dagen etter.",
+    "Oft: Plan, der nicht klappte: Vi skulle gå på tur, men det regnet. (Wir wollten wandern gehen, aber es regnete.)",
+    "Deutsch oft «wollte / sollte / hatte vor»: Jeg skulle akkurat ringe deg! (Ich wollte dich gerade anrufen!)",
+    "Frage nach Plänen in der Vergangenheit: Hva skulle du gjøre i helgen? (Was hattest du am Wochenende vor?)",
+    "skulle ha + Partizip = hätte sollen / war geplant (nicht passiert): Toget skulle ha gått klokka åtte."
+   ],
+   "formula": "skulle + Infinitiv  (Plan aus Sicht der Vergangenheit)",
+   "examples": [
+    {
+     "no": "Vi skulle grille, men så begynte det å regne.",
+     "de": "Wir wollten grillen, aber dann fing es an zu regnen."
+    },
+    {
+     "no": "Jeg skulle akkurat til å ringe deg!",
+     "de": "Ich wollte dich gerade anrufen!"
+    },
+    {
+     "no": "Møtet skulle ha startet for en halvtime siden.",
+     "de": "Die Besprechung hätte vor einer halben Stunde anfangen sollen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi ville reise i går, men flyet ble innstilt. (geplant)",
+     "right": "Vi skulle reise i går, men flyet ble innstilt.",
+     "why": "Fester Plan: skulle; «ville» betont den Wunsch."
+    },
+    {
+     "wrong": "Hun skulle å komme.",
+     "right": "Hun skulle komme.",
+     "why": "Modalverb ohne «å»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "skulle",
+   "translation": "sollen, wollen (Plan; Präteritum von «skal»)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skal",
+    "preteritum": "skulle",
+    "perfektum": "har skullet"
+   },
+   "example": "Vi skulle møtes klokka åtte.",
+   "exampleTranslation": "Wir wollten uns um acht treffen."
+  },
+  {
+   "word": "utsette",
+   "translation": "verschieben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utsetter",
+    "preteritum": "utsatte",
+    "perfektum": "har utsatt"
+   },
+   "example": "Turen ble utsatt til neste uke.",
+   "exampleTranslation": "Die Tour wurde auf nächste Woche verschoben."
+  },
+  {
+   "word": "endre",
+   "translation": "ändern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "endrer",
+    "preteritum": "endret",
+    "perfektum": "har endret"
+   },
+   "example": "Vi måtte endre planene.",
+   "exampleTranslation": "Wir mussten die Pläne ändern."
+  },
+  {
+   "word": "avreise",
+   "gender": "m",
+   "translation": "Abreise",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avreisen",
+    "indefPl": "avreiser",
+    "defPl": "avreisene"
+   },
+   "example": "Avreisen skulle være klokka seks.",
+   "exampleTranslation": "Die Abreise sollte um sechs sein."
+  },
+  {
+   "word": "bryllup",
+   "gender": "n",
+   "translation": "Hochzeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bryllupet",
+    "indefPl": "bryllup",
+    "defPl": "bryllupene"
+   },
+   "example": "Bryllupet skulle være i juni.",
+   "exampleTranslation": "Die Hochzeit sollte im Juni sein."
+  },
+  {
+   "word": "egentlig",
+   "translation": "eigentlich",
+   "partOfSpeech": "adverb",
+   "example": "Egentlig skulle jeg jobbe i dag.",
+   "exampleTranslation": "Eigentlich sollte ich heute arbeiten."
+  },
+  {
+   "word": "likevel",
+   "translation": "trotzdem; doch",
+   "partOfSpeech": "adverb",
+   "example": "Det regnet, men vi gikk likevel.",
+   "exampleTranslation": "Es regnete, aber wir gingen trotzdem."
+  },
+  {
+   "word": "i stedet",
+   "translation": "stattdessen",
+   "partOfSpeech": "phrase",
+   "example": "Vi så film i stedet.",
+   "exampleTranslation": "Wir haben stattdessen einen Film geschaut."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Egentlig skulle vi på hytta i helgen, men bilen var på verksted.",
+   "de": "Eigentlich wollten wir am Wochenende zur Hütte, aber das Auto war in der Werkstatt."
+  },
+  {
+   "no": "Hva skulle du si?",
+   "de": "Was wolltest du sagen?"
+  },
+  {
+   "no": "Bryllupet skulle være i juni, men det ble utsatt.",
+   "de": "Die Hochzeit sollte im Juni sein, wurde aber verschoben."
+  },
+  {
+   "no": "Vi skulle bare ta en kaffe, men vi ble sittende i tre timer.",
+   "de": "Wir wollten nur einen Kaffee trinken, blieben aber drei Stunden sitzen."
+  },
+  {
+   "no": "Toget skulle ha kommet klokka ti.",
+   "de": "Der Zug hätte um zehn ankommen sollen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Helgeplaner som sprakk",
+   "situation": "Zwei Kollegen am Montagmorgen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Rune",
+    "B": "Fatima"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan var helgen? Du skulle jo til Bergen?",
+     "translation": "Wie war das Wochenende? Du wolltest doch nach Bergen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det var planen. Men toget ble innstilt på grunn av ras.",
+     "translation": "Ja, das war der Plan. Aber der Zug fiel wegen eines Erdrutschs aus."
+    },
+    {
+     "speaker": "A",
+     "text": "Å nei. Hva gjorde du i stedet?",
+     "translation": "Oh nein. Was hast du stattdessen gemacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi skulle leie bil, men alle bilene var utleid. Så vi ble hjemme.",
+     "translation": "Wir wollten ein Auto mieten, aber alle Autos waren vermietet. Also sind wir zu Hause geblieben."
+    },
+    {
+     "speaker": "A",
+     "text": "Kjedelig. Skal dere prøve igjen?",
+     "translation": "Langweilig. Wollt ihr es nochmal versuchen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, vi har utsatt turen til neste helg.",
+     "translation": "Ja, wir haben die Reise auf nächstes Wochenende verschoben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M03-L01-E01",
+   "type": "choose_word",
+   "sentence": "Vi ___ grille, men det begynte å regne.",
+   "sentenceTranslation": "Wir wollten grillen, aber es fing an zu regnen.",
+   "options": [
+    "skulle",
+    "skal",
+    "skulle å"
+   ],
+   "answer": "skulle",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hva ___ du si?",
+   "sentenceTranslation": "Was wolltest du sagen?",
+   "options": [
+    "skulle",
+    "skal",
+    "ville ha"
+   ],
+   "answer": "skulle",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E03",
+   "type": "choose_word",
+   "sentence": "Toget skulle ___ kommet klokka ti.",
+   "sentenceTranslation": "Der Zug hätte um zehn ankommen sollen.",
+   "options": [
+    "ha",
+    "har",
+    "hatt"
+   ],
+   "answer": "ha",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E04",
+   "type": "choose_word",
+   "sentence": "Turen ble ___ til neste uke.",
+   "sentenceTranslation": "Die Tour wurde auf nächste Woche verschoben.",
+   "options": [
+    "utsatt",
+    "utsette",
+    "utsetter"
+   ],
+   "answer": "utsatt",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi så film i ___.",
+   "sentenceTranslation": "Wir haben stattdessen einen Film geschaut.",
+   "options": [
+    "stedet",
+    "sted",
+    "steden"
+   ],
+   "answer": "stedet",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det regnet, men vi gikk ___.",
+   "sentenceTranslation": "Es regnete, aber wir gingen trotzdem.",
+   "options": [
+    "likevel",
+    "egentlig",
+    "i stedet"
+   ],
+   "answer": "likevel",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E07",
+   "type": "fix_error",
+   "question": "Vi skulle å reise i går.",
+   "accepted": [
+    "Vi skulle reise i går."
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach «skulle» kein «å».",
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E08",
+   "type": "make_question",
+   "prompt": "Plan in der Vergangenheit",
+   "question": "I fredags sa Per: «Jeg skal male huset i helgen.»",
+   "questionNote": "Was war Pers Plan? Antworte mit «skulle».",
+   "accepted": [
+    "Per skulle male huset i helgen."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E09",
+   "type": "make_question",
+   "prompt": "Plan in der Vergangenheit",
+   "question": "Planen var å spise ute, men restauranten var stengt.",
+   "questionNote": "Formuliere mit «Vi skulle …».",
+   "accepted": [
+    "Vi skulle spise ute, men restauranten var stengt."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E10",
+   "type": "translate_to_no",
+   "question": "Eigentlich sollte ich heute arbeiten.",
+   "accepted": [
+    "Egentlig skulle jeg jobbe i dag.",
+    "Egentlig skulle jeg arbeide i dag."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E11",
+   "type": "translate_to_no",
+   "question": "Wir mussten die Pläne ändern.",
+   "accepted": [
+    "Vi måtte endre planene.",
+    "Vi måtte endre planene våre."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E12",
+   "type": "translate_to_no",
+   "question": "Die Hochzeit sollte im Juni sein.",
+   "accepted": [
+    "Bryllupet skulle være i juni."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E13",
+   "type": "translate_to_de",
+   "question": "Vi skulle bare ta en kaffe, men vi ble sittende i tre timer.",
+   "accepted": [
+    "Wir wollten nur einen Kaffee trinken, blieben aber drei Stunden sitzen.",
+    "Wir wollten nur einen Kaffee trinken, aber wir saßen drei Stunden da."
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E14",
+   "type": "word_input",
+   "question": "verschieben",
+   "accepted": [
+    "utsette"
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E15",
+   "type": "word_input",
+   "question": "stattdessen",
+   "accepted": [
+    "i stedet"
+   ],
+   "rule": "B1-skulle"
+  },
+  {
+   "id": "B1-M03-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Warum fiel der Zug aus?",
+   "audio": "Men toget ble innstilt på grunn av ras.",
+   "options": [
+    "Wegen eines Erdrutschs",
+    "Wegen eines Streiks",
+    "Wegen Schnee"
+   ],
+   "answer": "Wegen eines Erdrutschs"
+  },
+  {
+   "id": "B1-M03-L01-E17",
+   "type": "listen_choice",
+   "prompt": "Was haben sie mit der Reise gemacht?",
+   "audio": "Vi har utsatt turen til neste helg.",
+   "options": [
+    "Auf nächstes Wochenende verschoben",
+    "Ganz abgesagt",
+    "Mit dem Auto gemacht"
+   ],
+   "answer": "Auf nächstes Wochenende verschoben"
+  },
+  {
+   "id": "B1-M03-L01-E18",
+   "type": "dictation",
+   "audio": "Egentlig skulle vi på hytta i helgen.",
+   "explanation": "Eigentlich wollten wir am Wochenende zur Hütte."
+  },
+  {
+   "id": "B1-M03-L01-E19",
+   "type": "dictation",
+   "audio": "Møtet skulle ha startet for en halvtime siden.",
+   "explanation": "Die Besprechung hätte vor einer halben Stunde anfangen sollen."
+  },
+  {
+   "id": "B1-M03-L01-E20",
+   "type": "open_question",
+   "task": "Erzähle von einem Plan, der nicht geklappt hat (Urlaub, Fest, Ausflug). Was wolltet ihr machen, was ist passiert, was habt ihr stattdessen gemacht? (5–7 Sätze)",
+   "useWords": [
+    "vi skulle",
+    "egentlig",
+    "men så",
+    "i stedet",
+    "likevel"
+   ],
+   "sample": "I fjor sommer skulle vi feire bursdagen til mamma på en restaurant i sentrum. Vi hadde bestilt bord for tolv personer. Men samme morgen ringte restauranten og sa at kjøkkenet var stengt på grunn av en vannlekkasje. Egentlig var vi skuffet, men vi lagde mat hjemme i stedet. Det ble likevel en veldig hyggelig kveld.",
+   "criteria": [
+    "skulle für den ursprünglichen Plan.",
+    "Logische Abfolge."
+   ]
+  },
+  {
+   "id": "B1-M03-L01-E21",
+   "type": "speak_record",
+   "text": "Egentlig skulle vi reise til Bergen, men toget ble innstilt.",
+   "translation": "Eigentlich wollten wir nach Bergen fahren, aber der Zug fiel aus."
+  }
+ ]
+}

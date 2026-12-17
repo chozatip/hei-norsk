@@ -1,0 +1,489 @@
+{
+ "id": "B1-M03-L03",
+ "level": "B1",
+ "module": 3,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Han lovet at han skulle komme",
+ "objectives": [
+  "Versprechen und Ankündigungen indirekt wiedergeben",
+  "Zwischen «skulle» und «ville» in der indirekten Rede unterscheiden",
+  "Über erfüllte und gebrochene Versprechen sprechen"
+ ],
+ "prerequisites": [
+  "B1-M03-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-fremtid-indirekte",
+   "title": "Zukunft in der indirekten Rede",
+   "explanation": [
+    "Direkte Rede mit «skal» → indirekt «skulle»: Han sa: «Jeg skal ringe.» → Han sa at han skulle ringe.",
+    "Direkte Rede mit «vil» (Wille/Prognose) → «ville»: Hun sa: «Det vil bli vanskelig.» → Hun sa at det ville bli vanskelig.",
+    "«kommer til å» → «kom til å»: De sa: «Vi kommer til å vinne.» → De sa at de kom til å vinne.",
+    "lover / lovte at …: Han lovte at han skulle hjelpe oss. (Er versprach, dass er uns helfen würde.)",
+    "Achtung bei Pronomen und Zeitangaben: «i morgen» → «dagen etter», «neste uke» → «uka etter»."
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Indirekt (nach sa/lovte)"
+    ],
+    "rows": [
+     [
+      "«Jeg skal komme.»",
+      "at han skulle komme"
+     ],
+     [
+      "«Det vil regne.»",
+      "at det ville regne"
+     ],
+     [
+      "«Vi kommer til å tape.»",
+      "at de kom til å tape"
+     ],
+     [
+      "i morgen",
+      "dagen etter"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun lovte at hun skulle betale tilbake pengene.",
+     "de": "Sie versprach, das Geld zurückzuzahlen."
+    },
+    {
+     "no": "Meteorologen sa at det ville bli storm.",
+     "de": "Der Meteorologe sagte, es würde Sturm geben."
+    },
+    {
+     "no": "Han sa at han skulle komme dagen etter.",
+     "de": "Er sagte, er würde am nächsten Tag kommen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han lovte at han skal komme.",
+     "right": "Han lovte at han skulle komme.",
+     "why": "Nach Präteritum im Hauptsatz: skulle."
+    },
+    {
+     "wrong": "Hun sa at hun skulle komme i morgen. (vor einer Woche gesagt)",
+     "right": "Hun sa at hun skulle komme dagen etter.",
+     "why": "Zeitangabe anpassen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "love",
+   "translation": "versprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lover",
+    "preteritum": "lovte",
+    "perfektum": "har lovt"
+   },
+   "example": "Du lovte å hjelpe meg!",
+   "exampleTranslation": "Du hast versprochen, mir zu helfen!"
+  },
+  {
+   "word": "holde",
+   "translation": "halten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "holder",
+    "preteritum": "holdt",
+    "perfektum": "har holdt"
+   },
+   "example": "Han holdt løftet sitt.",
+   "exampleTranslation": "Er hielt sein Versprechen."
+  },
+  {
+   "word": "bryte",
+   "translation": "brechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bryter",
+    "preteritum": "brøt",
+    "perfektum": "har brutt"
+   },
+   "example": "Hun brøt løftet.",
+   "exampleTranslation": "Sie brach das Versprechen."
+  },
+  {
+   "word": "kunngjøre",
+   "translation": "bekanntgeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kunngjør",
+    "preteritum": "kunngjorde",
+    "perfektum": "har kunngjort"
+   },
+   "example": "Regjeringen kunngjorde nye tiltak.",
+   "exampleTranslation": "Die Regierung gab neue Maßnahmen bekannt."
+  },
+  {
+   "word": "løfte",
+   "gender": "n",
+   "translation": "Versprechen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "løftet",
+    "indefPl": "løfter",
+    "defPl": "løftene"
+   },
+   "example": "Det er et løfte.",
+   "exampleTranslation": "Das ist ein Versprechen."
+  },
+  {
+   "word": "prognose",
+   "gender": "m",
+   "translation": "Prognose",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "prognosen",
+    "indefPl": "prognoser",
+    "defPl": "prognosene"
+   },
+   "example": "Prognosen var feil.",
+   "exampleTranslation": "Die Prognose war falsch."
+  },
+  {
+   "word": "valg",
+   "gender": "n",
+   "translation": "Wahl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "valget",
+    "indefPl": "valg",
+    "defPl": "valgene"
+   },
+   "example": "Partiet lovte lavere skatt før valget.",
+   "exampleTranslation": "Die Partei versprach vor der Wahl niedrigere Steuern."
+  },
+  {
+   "word": "dagen etter",
+   "translation": "am nächsten Tag",
+   "partOfSpeech": "phrase",
+   "example": "Hun ringte dagen etter.",
+   "exampleTranslation": "Sie rief am nächsten Tag an."
+  },
+  {
+   "word": "uka etter",
+   "translation": "in der Woche darauf",
+   "partOfSpeech": "phrase",
+   "example": "Pakken kom uka etter.",
+   "exampleTranslation": "Das Paket kam in der Woche darauf."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Partiet lovte før valget at de skulle bygge flere sykehjem.",
+   "de": "Die Partei versprach vor der Wahl, mehr Pflegeheime zu bauen."
+  },
+  {
+   "no": "Ingen trodde at prisene ville stige så mye.",
+   "de": "Niemand glaubte, dass die Preise so stark steigen würden."
+  },
+  {
+   "no": "Du lovte at du skulle rydde rommet!",
+   "de": "Du hast versprochen, dein Zimmer aufzuräumen!"
+  },
+  {
+   "no": "Han holdt ikke løftet sitt.",
+   "de": "Er hielt sein Versprechen nicht."
+  },
+  {
+   "no": "Legen sa at det ville ta noen uker.",
+   "de": "Der Arzt sagte, es würde ein paar Wochen dauern."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Løfter",
+   "situation": "Eine Mutter und ihr Sohn im Teenageralter.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mor",
+    "B": "Jonas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jonas, du lovte at du skulle rydde rommet ditt i går.",
+     "translation": "Jonas, du hast versprochen, gestern dein Zimmer aufzuräumen."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vet. Men jeg sa også at jeg skulle gjøre leksene først.",
+     "translation": "Ich weiß. Aber ich habe auch gesagt, dass ich zuerst die Hausaufgaben machen würde."
+    },
+    {
+     "speaker": "A",
+     "text": "Og gjorde du det?",
+     "translation": "Und hast du das gemacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nesten. Læreren sa at prøven ville bli vanskelig, så jeg måtte øve.",
+     "translation": "Fast. Die Lehrerin sagte, die Prüfung würde schwierig werden, also musste ich üben."
+    },
+    {
+     "speaker": "A",
+     "text": "Greit. Men i dag holder du løftet ditt, ok?",
+     "translation": "Na gut. Aber heute hältst du dein Versprechen, okay?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg lover! Det skal være ryddig før middag.",
+     "translation": "Versprochen! Vor dem Abendessen ist es aufgeräumt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M03-L03-E01",
+   "type": "choose_word",
+   "sentence": "Han lovte at han ___ komme.",
+   "sentenceTranslation": "Er versprach zu kommen.",
+   "options": [
+    "skulle",
+    "skal",
+    "kommer"
+   ],
+   "answer": "skulle",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E02",
+   "type": "choose_word",
+   "sentence": "Meteorologen sa at det ___ bli storm.",
+   "sentenceTranslation": "Der Meteorologe sagte, es würde Sturm geben.",
+   "options": [
+    "ville",
+    "vil",
+    "blir"
+   ],
+   "answer": "ville",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E03",
+   "type": "choose_word",
+   "sentence": "De sa at de ___ til å vinne.",
+   "sentenceTranslation": "Sie sagten, sie würden gewinnen.",
+   "options": [
+    "kom",
+    "kommer",
+    "skulle"
+   ],
+   "answer": "kom",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hun ringte dagen ___.",
+   "sentenceTranslation": "Sie rief am nächsten Tag an.",
+   "options": [
+    "etter",
+    "etterpå",
+    "neste"
+   ],
+   "answer": "etter",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E05",
+   "type": "choose_word",
+   "sentence": "Han holdt ikke ___ sitt.",
+   "sentenceTranslation": "Er hielt sein Versprechen nicht.",
+   "options": [
+    "løftet",
+    "løfte",
+    "løfter"
+   ],
+   "answer": "løftet",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E06",
+   "type": "fix_error",
+   "question": "Hun sa at hun skal ringe meg.",
+   "accepted": [
+    "Hun sa at hun skulle ringe meg."
+   ],
+   "errorKind": "form",
+   "explanation": "Rückverschiebung: skal → skulle.",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E07",
+   "type": "fix_error",
+   "question": "Legen sa at det vil ta to uker.",
+   "accepted": [
+    "Legen sa at det ville ta to uker."
+   ],
+   "errorKind": "form",
+   "explanation": "Rückverschiebung: vil → ville.",
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E08",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Per sa: «Jeg skal hjelpe deg i morgen.»",
+   "questionNote": "Gib es indirekt wieder (eine Woche später erzählt).",
+   "accepted": [
+    "Per sa at han skulle hjelpe meg dagen etter.",
+    "Per sa at han skulle hjelpe meg neste dag."
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E09",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Statsministeren sa: «Prisene vil gå ned.»",
+   "questionNote": "Gib es indirekt wieder.",
+   "accepted": [
+    "Statsministeren sa at prisene ville gå ned."
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E10",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Lærerne sa: «Vi kommer til å streike.»",
+   "questionNote": "Gib es indirekt wieder.",
+   "accepted": [
+    "Lærerne sa at de kom til å streike."
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E11",
+   "type": "translate_to_no",
+   "question": "Du hast versprochen, mir zu helfen!",
+   "accepted": [
+    "Du lovte å hjelpe meg!",
+    "Du lovte at du skulle hjelpe meg!"
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E12",
+   "type": "translate_to_no",
+   "question": "Niemand glaubte, dass es so teuer werden würde.",
+   "accepted": [
+    "Ingen trodde at det ville bli så dyrt."
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E13",
+   "type": "translate_to_de",
+   "question": "Partiet lovte før valget at de skulle bygge flere sykehjem.",
+   "accepted": [
+    "Die Partei versprach vor der Wahl, mehr Pflegeheime zu bauen.",
+    "Die Partei versprach vor der Wahl, dass sie mehr Pflegeheime bauen würde."
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E14",
+   "type": "word_input",
+   "question": "Versprechen",
+   "accepted": [
+    "løfte"
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E15",
+   "type": "word_input",
+   "question": "versprechen",
+   "accepted": [
+    "love"
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E16",
+   "type": "word_input",
+   "question": "Wahl",
+   "accepted": [
+    "valg"
+   ],
+   "rule": "B1-fremtid-indirekte"
+  },
+  {
+   "id": "B1-M03-L03-E17",
+   "type": "listen_choice",
+   "prompt": "Was hatte die Lehrerin gesagt?",
+   "audio": "Læreren sa at prøven ville bli vanskelig.",
+   "options": [
+    "Die Prüfung würde schwierig werden.",
+    "Es gäbe keine Prüfung.",
+    "Die Prüfung würde verschoben."
+   ],
+   "answer": "Die Prüfung würde schwierig werden."
+  },
+  {
+   "id": "B1-M03-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was verspricht Jonas am Ende?",
+   "audio": "Jeg lover! Det skal være ryddig før middag.",
+   "options": [
+    "Vor dem Abendessen aufzuräumen",
+    "Morgen aufzuräumen",
+    "Die Hausaufgaben zu machen"
+   ],
+   "answer": "Vor dem Abendessen aufzuräumen"
+  },
+  {
+   "id": "B1-M03-L03-E19",
+   "type": "dictation",
+   "audio": "Hun lovte at hun skulle betale tilbake pengene.",
+   "explanation": "Sie versprach, das Geld zurückzuzahlen."
+  },
+  {
+   "id": "B1-M03-L03-E20",
+   "type": "dictation",
+   "audio": "Ingen trodde at prisene ville stige så mye.",
+   "explanation": "Niemand glaubte, dass die Preise so stark steigen würden."
+  },
+  {
+   "id": "B1-M03-L03-E21",
+   "type": "open_question",
+   "task": "Denke an ein Versprechen oder eine Ankündigung (von einem Freund, einer Firma, einer Partei). Was wurde gesagt (indirekt!), und wurde es gehalten? 5–6 Sätze.",
+   "useWords": [
+    "lovte at",
+    "skulle",
+    "sa at … ville",
+    "holdt løftet",
+    "brøt løftet"
+   ],
+   "sample": "Da jeg kjøpte en ny vaskemaskin, lovte butikken at den skulle bli levert dagen etter. Selgeren sa også at det ville være gratis installasjon. Men maskinen kom ikke før uka etter, og montøren sa at installasjonen ville koste 800 kroner. Butikken holdt altså ikke løftet sitt. Jeg klagde, og til slutt fikk jeg pengene tilbake.",
+   "criteria": [
+    "Rückverschiebung korrekt.",
+    "Zeitangaben angepasst."
+   ]
+  },
+  {
+   "id": "B1-M03-L03-E22",
+   "type": "speak_record",
+   "text": "Han lovte at han skulle komme dagen etter, men han kom aldri.",
+   "translation": "Er versprach, am nächsten Tag zu kommen, aber er kam nie."
+  }
+ ]
+}

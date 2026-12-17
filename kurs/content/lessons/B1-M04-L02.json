@@ -1,0 +1,515 @@
+{
+ "id": "B1-M04-L02",
+ "level": "B1",
+ "module": 4,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hvis jeg var deg …",
+ "objectives": [
+  "Irreale Bedingungen in der Gegenwart bilden",
+  "Ratschläge mit «Hvis jeg var deg» geben",
+  "«ville», «skulle» und «kunne» im Hauptsatz benutzen"
+ ],
+ "prerequisites": [
+  "B1-M04-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-irreal-naa",
+   "title": "Irreale Bedingung (Gegenwart/Zukunft)",
+   "explanation": [
+    "Bedingung, die (jetzt) nicht wahr ist: Hvis + Präteritum …, ville/skulle/kunne + Infinitiv.",
+    "Hvis jeg hadde bil, ville jeg kjørt / kjøre til jobben. (Wenn ich ein Auto hätte, würde ich zur Arbeit fahren.) Im Hauptsatz ist auch «ville ha + Partizip» bzw. kurz «ville + Partizip» sehr häufig.",
+    "Rat: Hvis jeg var deg, ville jeg … (Wenn ich du wäre, würde ich …) – oder kurz: Jeg ville … (Ich würde …).",
+    "kunne = könnte: Hvis vi bodde nærmere, kunne vi ses oftere.",
+    "Wortstellung: Nebensatz vorn → Hauptsatz mit Verb zuerst: Hvis jeg var rik, ville jeg …"
+   ],
+   "formula": "Hvis + Präteritum, ville/kunne + Infinitiv",
+   "table": {
+    "head": [
+     "Real",
+     "Irreal"
+    ],
+    "rows": [
+     [
+      "Hvis jeg har tid, kommer jeg.",
+      "Hvis jeg hadde tid, ville jeg komme."
+     ],
+     [
+      "Hvis det er fint, går vi ut.",
+      "Hvis det var fint, kunne vi gå ut."
+     ],
+     [
+      "Hvis du vil, kan du bli.",
+      "Hvis du ville, kunne du bli."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis jeg var deg, ville jeg snakke med sjefen.",
+     "de": "Wenn ich du wäre, würde ich mit dem Chef sprechen."
+    },
+    {
+     "no": "Hvis vi hadde mer plass, kunne vi ha en hund.",
+     "de": "Wenn wir mehr Platz hätten, könnten wir einen Hund haben."
+    },
+    {
+     "no": "Jeg ville ikke kjøpt den bilen.",
+     "de": "Ich würde dieses Auto nicht kaufen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis jeg er deg, ville jeg …",
+     "right": "Hvis jeg var deg, ville jeg …",
+     "why": "Irreal: Präteritum im hvis-Satz."
+    },
+    {
+     "wrong": "Hvis jeg hadde penger, jeg ville reise.",
+     "right": "Hvis jeg hadde penger, ville jeg reise.",
+     "why": "Verb vor Subjekt im Hauptsatz."
+    },
+    {
+     "wrong": "Hvis jeg ville ha tid, …",
+     "right": "Hvis jeg hadde tid, …",
+     "why": "Im hvis-Satz kein «ville»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "råd",
+   "gender": "n",
+   "translation": "Rat, Ratschlag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rådet",
+    "indefPl": "råd",
+    "defPl": "rådene"
+   },
+   "example": "Kan du gi meg et råd?",
+   "exampleTranslation": "Kannst du mir einen Rat geben?"
+  },
+  {
+   "word": "situasjon",
+   "gender": "m",
+   "translation": "Situation",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "situasjonen",
+    "indefPl": "situasjoner",
+    "defPl": "situasjonene"
+   },
+   "example": "Hva ville du gjort i min situasjon?",
+   "exampleTranslation": "Was würdest du in meiner Situation tun?"
+  },
+  {
+   "word": "lønn",
+   "gender": "m",
+   "translation": "Lohn, Gehalt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lønnen",
+    "indefPl": "lønner",
+    "defPl": "lønnene"
+   },
+   "example": "Hvis lønnen var høyere, ville jeg blitt.",
+   "exampleTranslation": "Wenn das Gehalt höher wäre, würde ich bleiben."
+  },
+  {
+   "word": "anbefale",
+   "translation": "empfehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anbefaler",
+    "preteritum": "anbefalte",
+    "perfektum": "har anbefalt"
+   },
+   "example": "Jeg ville anbefale deg å vente.",
+   "exampleTranslation": "Ich würde dir empfehlen zu warten."
+  },
+  {
+   "word": "si opp",
+   "translation": "kündigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sier opp",
+    "preteritum": "sa opp",
+    "perfektum": "har sagt opp"
+   },
+   "example": "Hvis jeg var deg, ville jeg sagt opp.",
+   "exampleTranslation": "Wenn ich du wäre, würde ich kündigen."
+  },
+  {
+   "word": "forhandle",
+   "translation": "verhandeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forhandler",
+    "preteritum": "forhandlet",
+    "perfektum": "har forhandlet"
+   },
+   "example": "Du burde forhandle om lønna.",
+   "exampleTranslation": "Du solltest über das Gehalt verhandeln."
+  },
+  {
+   "word": "fornuftig",
+   "translation": "vernünftig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fornuftig",
+    "plural": "fornuftige"
+   },
+   "example": "Det ville vært fornuftig å spare.",
+   "exampleTranslation": "Es wäre vernünftig zu sparen."
+  },
+  {
+   "word": "i ditt sted",
+   "translation": "an deiner Stelle",
+   "partOfSpeech": "phrase",
+   "example": "I ditt sted ville jeg ventet.",
+   "exampleTranslation": "An deiner Stelle würde ich warten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva ville du gjort hvis du vant en million?",
+   "de": "Was würdest du tun, wenn du eine Million gewinnen würdest?"
+  },
+  {
+   "no": "Hvis jeg kunne fly, ville jeg besøkt deg hver dag.",
+   "de": "Wenn ich fliegen könnte, würde ich dich jeden Tag besuchen."
+  },
+  {
+   "no": "I ditt sted ville jeg søkt på den stillingen.",
+   "de": "An deiner Stelle würde ich mich auf diese Stelle bewerben."
+  },
+  {
+   "no": "Det ville vært fint om du kunne komme.",
+   "de": "Es wäre schön, wenn du kommen könntest."
+  },
+  {
+   "no": "Hvis bussen gikk oftere, ville flere latt bilen stå.",
+   "de": "Wenn der Bus öfter führe, würden mehr Leute das Auto stehen lassen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Et råd",
+   "situation": "Selma erzählt ihrem Freund von ihrem Job.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Selma",
+    "B": "Erik"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg trives ikke på jobben. Sjefen er sur, og lønnen er lav. Hva ville du gjort i min situasjon?",
+     "translation": "Ich fühle mich bei der Arbeit nicht wohl. Der Chef ist mürrisch und das Gehalt niedrig. Was würdest du in meiner Situation tun?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hvis jeg var deg, ville jeg snakket med sjefen først.",
+     "translation": "Wenn ich du wäre, würde ich zuerst mit dem Chef sprechen."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvis det ikke hjelper?",
+     "translation": "Und wenn das nicht hilft?"
+    },
+    {
+     "speaker": "B",
+     "text": "Da ville jeg begynt å søke på andre jobber. Men jeg ville ikke sagt opp før jeg hadde noe nytt.",
+     "translation": "Dann würde ich anfangen, mich auf andere Stellen zu bewerben. Aber ich würde nicht kündigen, bevor ich etwas Neues hätte."
+    },
+    {
+     "speaker": "A",
+     "text": "Det høres fornuftig ut.",
+     "translation": "Das klingt vernünftig."
+    },
+    {
+     "speaker": "B",
+     "text": "Og hvis du kunne velge fritt, hva ville du helst jobbet med?",
+     "translation": "Und wenn du frei wählen könntest, was würdest du am liebsten arbeiten?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M04-L02-E01",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ deg, ville jeg ringt legen.",
+   "sentenceTranslation": "Wenn ich du wäre, würde ich den Arzt anrufen.",
+   "options": [
+    "var",
+    "er",
+    "ville være"
+   ],
+   "answer": "var",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hvis vi hadde hage, ___ vi dyrke grønnsaker.",
+   "sentenceTranslation": "Wenn wir einen Garten hätten, könnten wir Gemüse anbauen.",
+   "options": [
+    "kunne",
+    "kan",
+    "vil"
+   ],
+   "answer": "kunne",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hvis jeg hadde tid, ___ jeg hjulpet deg.",
+   "sentenceTranslation": "Wenn ich Zeit hätte, würde ich dir helfen.",
+   "options": [
+    "ville",
+    "vil",
+    "skal"
+   ],
+   "answer": "ville",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hva ville du gjort hvis du ___ en million?",
+   "sentenceTranslation": "Was würdest du tun, wenn du eine Million gewinnen würdest?",
+   "options": [
+    "vant",
+    "vinner",
+    "ville vinne"
+   ],
+   "answer": "vant",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E05",
+   "type": "choose_word",
+   "sentence": "I ditt ___ ville jeg ventet.",
+   "sentenceTranslation": "An deiner Stelle würde ich warten.",
+   "options": [
+    "sted",
+    "plass",
+    "stedet"
+   ],
+   "answer": "sted",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E06",
+   "type": "choose_word",
+   "sentence": "Det ville ___ fint om du kunne komme.",
+   "sentenceTranslation": "Es wäre schön, wenn du kommen könntest.",
+   "options": [
+    "vært",
+    "være",
+    "var"
+   ],
+   "answer": "vært",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E07",
+   "type": "fix_error",
+   "question": "Hvis jeg er rik, ville jeg kjøpt en båt.",
+   "accepted": [
+    "Hvis jeg var rik, ville jeg kjøpt en båt."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreal: hvis + Präteritum.",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E08",
+   "type": "fix_error",
+   "question": "Hvis jeg hadde bil, jeg ville kjørt.",
+   "accepted": [
+    "Hvis jeg hadde bil, ville jeg kjørt."
+   ],
+   "errorKind": "order",
+   "explanation": "Hauptsatz nach Nebensatz: Verb zuerst.",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E09",
+   "type": "fix_error",
+   "question": "Hvis du ville komme, ville vi vært glade.",
+   "accepted": [
+    "Hvis du kom, ville vi vært glade."
+   ],
+   "errorKind": "form",
+   "explanation": "Kein «ville» im hvis-Satz.",
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E10",
+   "type": "make_question",
+   "prompt": "Hvis …",
+   "question": "Jeg har ikke tid, så jeg kan ikke hjelpe deg.",
+   "questionNote": "Mache eine irreale Bedingung.",
+   "accepted": [
+    "Hvis jeg hadde tid, kunne jeg hjulpet deg.",
+    "Hvis jeg hadde tid, kunne jeg hjelpe deg.",
+    "Hvis jeg hadde tid, ville jeg hjulpet deg.",
+    "Hvis jeg hadde tid, ville jeg hjelpe deg."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E11",
+   "type": "make_question",
+   "prompt": "Hvis …",
+   "question": "Det regner, så vi kan ikke grille.",
+   "questionNote": "Mache eine irreale Bedingung.",
+   "accepted": [
+    "Hvis det ikke regnet, kunne vi grillet.",
+    "Hvis det ikke regnet, kunne vi grille.",
+    "Hvis det ikke regnet, ville vi grillet."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E12",
+   "type": "translate_to_no",
+   "question": "Wenn ich du wäre, würde ich kündigen.",
+   "accepted": [
+    "Hvis jeg var deg, ville jeg sagt opp.",
+    "Hvis jeg var deg, ville jeg si opp.",
+    "Hvis jeg var deg, ville jeg ha sagt opp."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E13",
+   "type": "translate_to_no",
+   "question": "Was würdest du in meiner Situation tun?",
+   "accepted": [
+    "Hva ville du gjort i min situasjon?",
+    "Hva ville du ha gjort i min situasjon?",
+    "Hva ville du gjøre i min situasjon?",
+    "Hva ville du gjort i situasjonen min?"
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E14",
+   "type": "translate_to_no",
+   "question": "Es wäre vernünftig zu sparen.",
+   "accepted": [
+    "Det ville vært fornuftig å spare.",
+    "Det ville være fornuftig å spare."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E15",
+   "type": "translate_to_de",
+   "question": "Hvis bussen gikk oftere, ville flere latt bilen stå.",
+   "accepted": [
+    "Wenn der Bus öfter führe, würden mehr Leute das Auto stehen lassen.",
+    "Wenn der Bus häufiger fahren würde, würden mehr Menschen das Auto stehen lassen."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E16",
+   "type": "word_input",
+   "question": "empfehlen",
+   "accepted": [
+    "anbefale"
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E17",
+   "type": "word_input",
+   "question": "kündigen",
+   "accepted": [
+    "si opp"
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E18",
+   "type": "word_input",
+   "question": "vernünftig",
+   "accepted": [
+    "fornuftig"
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M04-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was würde Erik zuerst tun?",
+   "audio": "Hvis jeg var deg, ville jeg snakket med sjefen først.",
+   "options": [
+    "Mit dem Chef sprechen",
+    "Sofort kündigen",
+    "Eine neue Stelle suchen"
+   ],
+   "answer": "Mit dem Chef sprechen"
+  },
+  {
+   "id": "B1-M04-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was würde Erik nicht tun?",
+   "audio": "Men jeg ville ikke sagt opp før jeg hadde noe nytt.",
+   "options": [
+    "Kündigen, bevor er etwas Neues hat",
+    "Bewerbungen schreiben",
+    "Über das Gehalt reden"
+   ],
+   "answer": "Kündigen, bevor er etwas Neues hat"
+  },
+  {
+   "id": "B1-M04-L02-E21",
+   "type": "dictation",
+   "audio": "Hvis jeg var deg, ville jeg snakket med sjefen.",
+   "explanation": "Wenn ich du wäre, würde ich mit dem Chef sprechen."
+  },
+  {
+   "id": "B1-M04-L02-E22",
+   "type": "dictation",
+   "audio": "Hva ville du gjort hvis du vant en million?",
+   "explanation": "Was würdest du tun, wenn du eine Million gewinnen würdest?"
+  },
+  {
+   "id": "B1-M04-L02-E23",
+   "type": "write_message",
+   "task": "Eine Freundin schreibt dir: «Jeg har fått tilbud om jobb i Tromsø, men kjæresten min vil bli i Oslo. Hva skal jeg gjøre?» Antworte mit Ratschlägen (mindestens drei irreale Sätze).",
+   "useWords": [
+    "hvis jeg var deg",
+    "jeg ville",
+    "i ditt sted",
+    "hvis du",
+    "det ville vært"
+   ],
+   "sample": "Hei Kari! For en vanskelig situasjon. Hvis jeg var deg, ville jeg først snakket ordentlig med kjæresten din. Kanskje han ville vært åpen for å prøve Tromsø i ett år? I ditt sted ville jeg også spurt om du kan jobbe noe hjemmefra. Hvis det var mulig, kunne dere besøke hverandre annenhver helg. Men det ville vært synd å si nei til drømmejobben! Klem, Anna",
+   "criteria": [
+    "Irreale Formen korrekt.",
+    "Freundlicher Ton."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B1-M04-L02-E24",
+   "type": "speak_record",
+   "text": "Hvis jeg var deg, ville jeg tatt den jobben.",
+   "translation": "Wenn ich du wäre, würde ich den Job annehmen."
+  }
+ ]
+}

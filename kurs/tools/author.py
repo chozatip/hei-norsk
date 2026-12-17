@@ -191,6 +191,7 @@ class Lesson:
         return self._open('write_essay', task, use, sample, criteria, minWords=minWords)
 
     def retell(self, task, use, sample, criteria, text=None):
+        assert text is None or isinstance(text, (list, tuple)), 'retell text muss eine Satzliste sein'
         return self._open('retell', task, use, sample, criteria, text=text)
 
     def dbuild(self, task, use, sample, criteria):
