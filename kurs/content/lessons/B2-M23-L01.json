@@ -1,0 +1,567 @@
+{
+ "id": "B2-M23-L01",
+ "level": "B2",
+ "module": 23,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Terningkast fem: Rezensionen lesen und schreiben",
+ "objectives": [
+  "Rezensionen von Büchern, Filmen und Theaterstücken verstehen",
+  "Differenziert bewerten (gripende, forutsigbar, langtekkelig …)",
+  "Eine eigene Rezension mit Begründung schreiben"
+ ],
+ "prerequisites": [
+  "B2-M22-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-anmeldelse",
+   "title": "Eine Rezension aufbauen und nuanciert bewerten",
+   "explanation": [
+    "In norwegischen Zeitungen wird mit «terningkast» (Würfelwurf) von 1 bis 6 bewertet: Filmen får terningkast fem.",
+    "Aufbau: 1. Einleitung (tittel, forfatter/regissør, sjanger) – 2. kort handlingsreferat (Handlung, ohne das Ende zu verraten = uten å røpe slutten) – 3. Bewertung (karakterer, språk, spenning, tema) – 4. Fazit mit Empfehlung.",
+    "Positiv: gripende (ergreifend), overbevisende (überzeugend), tankevekkende (zum Nachdenken anregend), velskrevet, spennende fra første side, troverdige karakterer.",
+    "Negativ: forutsigbar (vorhersehbar), langtekkelig (langatmig), overfladisk (oberflächlich), klisjéfylt, karakterene er flate (eindimensional).",
+    "Abgestuft bewerten: Boka er ikke uten svakheter, men … – Til tross for en treg start … – Det eneste som trekker ned, er … (Das Einzige, was abwertet, ist …)"
+   ],
+   "table": {
+    "head": [
+     "Positiv",
+     "Negativ"
+    ],
+    "rows": [
+     [
+      "gripende",
+      "kjedelig"
+     ],
+     [
+      "overbevisende",
+      "lite troverdig"
+     ],
+     [
+      "tankevekkende",
+      "overfladisk"
+     ],
+     [
+      "originalt",
+      "forutsigbart"
+     ],
+     [
+      "velskrevet",
+      "langtekkelig"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Romanen er gripende og velskrevet. Terningkast fem.",
+     "de": "Der Roman ist ergreifend und gut geschrieben. Würfelwurf fünf."
+    },
+    {
+     "no": "Det eneste som trekker ned, er den forutsigbare slutten.",
+     "de": "Das Einzige, was abwertet, ist das vorhersehbare Ende."
+    },
+    {
+     "no": "Til tross for en treg start blir filmen etter hvert svært spennende.",
+     "de": "Trotz eines langsamen Anfangs wird der Film nach und nach sehr spannend."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Boka var veldig langtekkelig, jeg anbefaler den varmt.",
+     "right": "Boka var dessverre langtekkelig, så jeg kan ikke anbefale den.",
+     "why": "Bewertung und Empfehlung müssen passen."
+    },
+    {
+     "wrong": "Filmen fikk terning fem.",
+     "right": "Filmen fikk terningkast fem.",
+     "why": "terningkast."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "anmeldelse",
+   "gender": "m",
+   "translation": "Rezension, Kritik",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "anmeldelsen",
+    "indefPl": "anmeldelser",
+    "defPl": "anmeldelsene"
+   },
+   "example": "Har du lest anmeldelsen i Dagbladet?",
+   "exampleTranslation": "Hast du die Rezension im Dagbladet gelesen?"
+  },
+  {
+   "word": "roman",
+   "gender": "m",
+   "translation": "Roman",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "romanen",
+    "indefPl": "romaner",
+    "defPl": "romanene"
+   },
+   "example": "Romanen kom ut i fjor.",
+   "exampleTranslation": "Der Roman erschien letztes Jahr."
+  },
+  {
+   "word": "handling",
+   "gender": "m",
+   "translation": "Handlung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "handlingen",
+    "indefPl": "handlinger",
+    "defPl": "handlingene",
+    "defSgAlt": "handlinga"
+   },
+   "example": "Handlingen foregår i Bergen.",
+   "exampleTranslation": "Die Handlung spielt in Bergen."
+  },
+  {
+   "word": "hovedperson",
+   "gender": "m",
+   "translation": "Hauptfigur",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hovedpersonen",
+    "indefPl": "hovedpersoner",
+    "defPl": "hovedpersonene"
+   },
+   "example": "Hovedpersonen er en ung lege.",
+   "exampleTranslation": "Die Hauptfigur ist eine junge Ärztin."
+  },
+  {
+   "word": "sjanger",
+   "gender": "m",
+   "translation": "Genre, Gattung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sjangeren",
+    "indefPl": "sjangere",
+    "defPl": "sjangerne"
+   },
+   "example": "Krim er en populær sjanger i Norge.",
+   "exampleTranslation": "Krimi ist in Norwegen ein beliebtes Genre."
+  },
+  {
+   "word": "terningkast",
+   "gender": "n",
+   "translation": "Würfelwurf (Bewertung)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "terningkastet",
+    "indefPl": "terningkast",
+    "defPl": "terningkastene"
+   },
+   "example": "Forestillingen får terningkast seks.",
+   "exampleTranslation": "Die Vorstellung bekommt Würfelwurf sechs."
+  },
+  {
+   "word": "gripende",
+   "translation": "ergreifend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gripende",
+    "plural": "gripende"
+   },
+   "example": "Det er en gripende historie.",
+   "exampleTranslation": "Das ist eine ergreifende Geschichte."
+  },
+  {
+   "word": "forutsigbar",
+   "translation": "vorhersehbar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forutsigbart",
+    "plural": "forutsigbare"
+   },
+   "example": "Slutten var forutsigbar.",
+   "exampleTranslation": "Das Ende war vorhersehbar."
+  },
+  {
+   "word": "langtekkelig",
+   "translation": "langatmig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "langtekkelig",
+    "plural": "langtekkelige"
+   },
+   "example": "Midtpartiet er litt langtekkelig.",
+   "exampleTranslation": "Der Mittelteil ist etwas langatmig."
+  },
+  {
+   "word": "tankevekkende",
+   "translation": "zum Nachdenken anregend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tankevekkende",
+    "plural": "tankevekkende"
+   },
+   "example": "En tankevekkende film om skyld.",
+   "exampleTranslation": "Ein Film über Schuld, der zum Nachdenken anregt."
+  },
+  {
+   "word": "røpe",
+   "translation": "verraten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "røper",
+    "preteritum": "røpet",
+    "perfektum": "har røpet"
+   },
+   "example": "Jeg skal ikke røpe slutten.",
+   "exampleTranslation": "Ich werde das Ende nicht verraten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Forfatteren skildrer livet på bygda med stor varme.",
+   "de": "Der Autor schildert das Leben auf dem Land mit großer Wärme."
+  },
+  {
+   "no": "Karakterene er troverdige, og dialogene føles ekte.",
+   "de": "Die Figuren sind glaubwürdig, und die Dialoge wirken echt."
+  },
+  {
+   "no": "Boka er ikke uten svakheter, men den er absolutt verdt å lese.",
+   "de": "Das Buch ist nicht ohne Schwächen, aber es ist absolut lesenswert."
+  },
+  {
+   "no": "Filmen er basert på en sann historie.",
+   "de": "Der Film beruht auf einer wahren Geschichte."
+  },
+  {
+   "no": "Jeg anbefaler den varmt til alle som liker krim.",
+   "de": "Ich empfehle ihn wärmstens allen, die Krimis mögen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M23-L01-E01",
+   "type": "reading",
+   "title": "Anmeldelse: «Snøen som ble borte»",
+   "text": [
+    {
+     "no": "Ingrid Sæther debuterer med en stille, men gripende roman om sorg.",
+     "de": "Ingrid Sæther debütiert mit einem stillen, aber ergreifenden Roman über Trauer."
+    },
+    {
+     "no": "Hovedpersonen Mari flytter tilbake til Vesterålen etter at broren har omkommet i en ulykke.",
+     "de": "Die Hauptfigur Mari zieht zurück auf die Vesterålen, nachdem ihr Bruder bei einem Unfall ums Leben gekommen ist."
+    },
+    {
+     "no": "Språket er enkelt og presist, og naturskildringene er blant det beste jeg har lest på lenge.",
+     "de": "Die Sprache ist einfach und präzise, und die Naturschilderungen gehören zum Besten, was ich seit Langem gelesen habe."
+    },
+    {
+     "no": "Det eneste som trekker ned, er et noe langtekkelig midtparti og en litt forutsigbar slutt.",
+     "de": "Das Einzige, was abwertet, ist ein etwas langatmiger Mittelteil und ein etwas vorhersehbares Ende."
+    },
+    {
+     "no": "Likevel: Dette er en tankevekkende debut som fortjener mange lesere. Terningkast fem.",
+     "de": "Trotzdem: Das ist ein zum Nachdenken anregendes Debüt, das viele Leser verdient. Würfelwurf fünf."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worum geht es im Roman?",
+     "options": [
+      "Um Trauer",
+      "Um einen Kriminalfall",
+      "Um eine Liebesgeschichte in Oslo"
+     ],
+     "answer": "Um Trauer"
+    },
+    {
+     "q": "Was lobt der Rezensent besonders?",
+     "options": [
+      "Die Naturschilderungen",
+      "Das Ende",
+      "Den Mittelteil"
+     ],
+     "answer": "Die Naturschilderungen"
+    },
+    {
+     "q": "Welche Bewertung bekommt das Buch?",
+     "options": [
+      "Fünf",
+      "Sechs",
+      "Drei"
+     ],
+     "answer": "Fünf"
+    }
+   ]
+  },
+  {
+   "id": "B2-M23-L01-E02",
+   "type": "choose_word",
+   "sentence": "Slutten var dessverre ___.",
+   "sentenceTranslation": "Das Ende war leider vorhersehbar.",
+   "options": [
+    "forutsigbar",
+    "forutsigbart",
+    "forutsett"
+   ],
+   "answer": "forutsigbar",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det er en ___ historie om sorg.",
+   "sentenceTranslation": "Das ist eine ergreifende Geschichte über Trauer.",
+   "options": [
+    "gripende",
+    "grepet",
+    "gripe"
+   ],
+   "answer": "gripende",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg skal ikke ___ slutten.",
+   "sentenceTranslation": "Ich werde das Ende nicht verraten.",
+   "options": [
+    "røpe",
+    "rope",
+    "røpet"
+   ],
+   "answer": "røpe",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ foregår i Bergen.",
+   "sentenceTranslation": "Die Handlung spielt in Bergen.",
+   "options": [
+    "Handlingen",
+    "Handelen",
+    "Hendelsen"
+   ],
+   "answer": "Handlingen",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det eneste som trekker ___, er slutten.",
+   "sentenceTranslation": "Das Einzige, was abwertet, ist das Ende.",
+   "options": [
+    "ned",
+    "opp",
+    "ut"
+   ],
+   "answer": "ned",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E07",
+   "type": "choose_word",
+   "sentence": "Boka er ikke ___ svakheter.",
+   "sentenceTranslation": "Das Buch ist nicht ohne Schwächen.",
+   "options": [
+    "uten",
+    "uden",
+    "utenom"
+   ],
+   "answer": "uten",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E08",
+   "type": "choose_word",
+   "prompt": "Bewertung",
+   "question": "Welche Bewertung ist am negativsten?",
+   "questionLang": "de",
+   "options": [
+    "Filmen er langtekkelig og overfladisk.",
+    "Filmen er ikke uten svakheter.",
+    "Filmen har en treg start."
+   ],
+   "answer": "Filmen er langtekkelig og overfladisk.",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E09",
+   "type": "choose_word",
+   "prompt": "Aufbau",
+   "question": "Was gehört NICHT in ein Handlungsreferat einer Rezension?",
+   "questionLang": "de",
+   "options": [
+    "Das Ende verraten",
+    "Die Hauptfigur vorstellen",
+    "Den Ort der Handlung nennen"
+   ],
+   "answer": "Das Ende verraten",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E10",
+   "type": "fix_error",
+   "question": "Filmen fikk terning fem i VG.",
+   "accepted": [
+    "Filmen fikk terningkast fem i VG."
+   ],
+   "errorKind": "word",
+   "explanation": "terningkast.",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E11",
+   "type": "fix_error",
+   "question": "Karakterene er troende.",
+   "accepted": [
+    "Karakterene er troverdige."
+   ],
+   "errorKind": "word",
+   "explanation": "glaubwürdig = troverdig.",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E12",
+   "type": "fix_error",
+   "question": "Den var forutsigbart.",
+   "accepted": [
+    "Den var forutsigbar."
+   ],
+   "errorKind": "form",
+   "explanation": "Bezug auf m/f: ohne -t.",
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich werde das Ende nicht verraten.",
+   "accepted": [
+    "Jeg skal ikke røpe slutten.",
+    "Jeg vil ikke røpe slutten."
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E14",
+   "type": "translate_to_no",
+   "question": "Die Hauptfigur ist eine junge Ärztin.",
+   "accepted": [
+    "Hovedpersonen er en ung lege."
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E15",
+   "type": "translate_to_no",
+   "question": "Das Buch ist absolut lesenswert.",
+   "accepted": [
+    "Boka er absolutt verdt å lese.",
+    "Boken er absolutt verdt å lese."
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E16",
+   "type": "translate_to_de",
+   "question": "Til tross for en treg start blir filmen etter hvert svært spennende.",
+   "accepted": [
+    "Trotz eines langsamen Anfangs wird der Film nach und nach sehr spannend."
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E17",
+   "type": "word_input",
+   "question": "Rezension",
+   "accepted": [
+    "anmeldelse"
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E18",
+   "type": "word_input",
+   "question": "vorhersehbar",
+   "accepted": [
+    "forutsigbar"
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E19",
+   "type": "word_input",
+   "question": "langatmig",
+   "accepted": [
+    "langtekkelig"
+   ],
+   "rule": "B2-anmeldelse"
+  },
+  {
+   "id": "B2-M23-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wohin zieht die Hauptfigur?",
+   "audio": "Hovedpersonen Mari flytter tilbake til Vesterålen.",
+   "options": [
+    "Auf die Vesterålen",
+    "Nach Oslo",
+    "Nach Bergen"
+   ],
+   "answer": "Auf die Vesterålen"
+  },
+  {
+   "id": "B2-M23-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was wertet das Buch ab?",
+   "audio": "Det eneste som trekker ned, er et noe langtekkelig midtparti.",
+   "options": [
+    "Ein langatmiger Mittelteil",
+    "Die Sprache",
+    "Die Naturschilderungen"
+   ],
+   "answer": "Ein langatmiger Mittelteil"
+  },
+  {
+   "id": "B2-M23-L01-E22",
+   "type": "dictation",
+   "audio": "Karakterene er troverdige, og dialogene føles ekte.",
+   "explanation": "Die Figuren sind glaubwürdig, und die Dialoge wirken echt."
+  },
+  {
+   "id": "B2-M23-L01-E23",
+   "type": "dictation",
+   "audio": "Boka er ikke uten svakheter, men den er verdt å lese.",
+   "explanation": "Das Buch ist nicht ohne Schwächen, aber es ist lesenswert."
+  },
+  {
+   "id": "B2-M23-L01-E24",
+   "type": "write_essay",
+   "task": "Schreibe eine Rezension (120–150 Wörter) eines Buches, Films oder einer Serie, die du kennst. Folge dem Aufbau: Einleitung, kurze Handlung ohne Ende, Bewertung, Fazit mit Würfelwurf.",
+   "useWords": [
+    "handlingen foregår",
+    "hovedpersonen",
+    "gripende / forutsigbar",
+    "det eneste som trekker ned",
+    "terningkast"
+   ],
+   "sample": "Serien «Lilyhammer» handler om en amerikansk mafiaboss som blir vitne for politiet og får en ny identitet i Lillehammer. Handlingen foregår i en liten norsk by, og humoren kommer av møtet mellom to helt ulike kulturer. Hovedpersonen Frank er både brutal og sjarmerende, og Steven Van Zandt spiller ham overbevisende. Serien gir et morsomt og litt ironisk bilde av norsk byråkrati og janteloven. Det eneste som trekker ned, er at enkelte episoder i den siste sesongen blir forutsigbare. Likevel er serien underholdende fra første episode, og den viser Norge fra en uvanlig vinkel. Jeg anbefaler den til alle som liker svart humor. Terningkast fem.",
+   "criteria": [
+    "Aufbau eingehalten.",
+    "Nuancierte Bewertung.",
+    "Ende nicht verraten."
+   ],
+   "minWords": 110
+  },
+  {
+   "id": "B2-M23-L01-E25",
+   "type": "speak_record",
+   "text": "Romanen er gripende og velskrevet, men slutten er litt forutsigbar.",
+   "translation": "Der Roman ist ergreifend und gut geschrieben, aber das Ende ist etwas vorhersehbar."
+  }
+ ]
+}

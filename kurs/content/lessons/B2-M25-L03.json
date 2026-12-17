@@ -1,0 +1,562 @@
+{
+ "id": "B2-M25-L03",
+ "level": "B2",
+ "module": 25,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Tilbakemeldinger: Feedback geben und annehmen",
+ "objectives": [
+  "Am Arbeitsplatz konstruktives Feedback geben",
+  "Feedback annehmen und darauf reagieren",
+  "Höfliche, direkte Bitten im norwegischen Arbeitsstil formulieren"
+ ],
+ "prerequisites": [
+  "B2-M25-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tilbakemelding",
+   "title": "Feedback und höfliche Direktheit",
+   "explanation": [
+    "Feedback geben: Jeg setter stor pris på … (Ich schätze sehr …) – Det du gjør veldig bra, er … – En ting du kan jobbe videre med, er … – Neste gang kunne du kanskje …",
+    "Konkret statt allgemein: nicht «Rapporten var dårlig», sondern «Rapporten manglet en oppsummering, så det var vanskelig å se hovedpoengene.»",
+    "Feedback annehmen: Takk for tilbakemeldingen. – Det er nyttig å høre. – Kan du gi et eksempel? – Det skal jeg ta med meg. (Das nehme ich mit.)",
+    "Höfliche Bitten (norwegischer Stil: direkt, aber freundlich): Har du mulighet til å …? – Kunne du sett på dette innen fredag? – Det hadde vært fint om … – Gi gjerne beskjed hvis … (Sag gern Bescheid, wenn …)",
+    "Arbeitskultur: Man duzt alle, auch die Chefin. Zu viel Förmlichkeit («De», «Høyaktelsesfullt») wirkt altmodisch; sehr direktes Kommandieren wirkt aber unhöflich."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "loben",
+      "Jeg setter stor pris på …"
+     ],
+     [
+      "Verbesserung",
+      "En ting du kan jobbe videre med, er …"
+     ],
+     [
+      "vorschlagen",
+      "Neste gang kunne du kanskje …"
+     ],
+     [
+      "bitten",
+      "Har du mulighet til å …?"
+     ],
+     [
+      "annehmen",
+      "Takk, det skal jeg ta med meg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg setter stor pris på at du alltid stiller opp.",
+     "de": "Ich schätze es sehr, dass du immer einspringst."
+    },
+    {
+     "no": "En ting du kan jobbe videre med, er å holde presentasjonene kortere.",
+     "de": "Etwas, woran du noch arbeiten kannst, ist, die Präsentationen kürzer zu halten."
+    },
+    {
+     "no": "Har du mulighet til å se på dette før lunsj?",
+     "de": "Hast du die Möglichkeit, dir das vor dem Mittagessen anzusehen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg setter pris for hjelpen.",
+     "right": "Jeg setter pris på hjelpen.",
+     "why": "sette pris på."
+    },
+    {
+     "wrong": "Gjør dette nå!",
+     "right": "Har du mulighet til å gjøre dette nå?",
+     "why": "Zu direkt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tilbakemelding",
+   "gender": "m",
+   "translation": "Rückmeldung, Feedback",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilbakemeldingen",
+    "indefPl": "tilbakemeldinger",
+    "defPl": "tilbakemeldingene",
+    "defSgAlt": "tilbakemeldinga"
+   },
+   "example": "Takk for tilbakemeldingen!",
+   "exampleTranslation": "Danke für das Feedback!"
+  },
+  {
+   "word": "medarbeidersamtale",
+   "gender": "m",
+   "translation": "Mitarbeitergespräch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "medarbeidersamtalen",
+    "indefPl": "medarbeidersamtaler",
+    "defPl": "medarbeidersamtalene"
+   },
+   "example": "Vi har medarbeidersamtale en gang i året.",
+   "exampleTranslation": "Wir haben einmal im Jahr ein Mitarbeitergespräch."
+  },
+  {
+   "word": "forbedring",
+   "gender": "m",
+   "translation": "Verbesserung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forbedringen",
+    "indefPl": "forbedringer",
+    "defPl": "forbedringene",
+    "defSgAlt": "forbedringa"
+   },
+   "example": "Det er rom for forbedring.",
+   "exampleTranslation": "Es gibt Raum für Verbesserungen."
+  },
+  {
+   "word": "styrke",
+   "gender": "m",
+   "translation": "Stärke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "styrken",
+    "indefPl": "styrker",
+    "defPl": "styrkene"
+   },
+   "example": "Hva er dine styrker?",
+   "exampleTranslation": "Was sind deine Stärken?"
+  },
+  {
+   "word": "beskjed",
+   "gender": "m",
+   "translation": "Bescheid, Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beskjeden",
+    "indefPl": "beskjeder",
+    "defPl": "beskjedene"
+   },
+   "example": "Gi beskjed hvis du blir syk.",
+   "exampleTranslation": "Sag Bescheid, wenn du krank wirst."
+  },
+  {
+   "word": "nyttig",
+   "translation": "nützlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nyttig",
+    "plural": "nyttige"
+   },
+   "example": "Det var nyttig å høre.",
+   "exampleTranslation": "Das war nützlich zu hören."
+  },
+  {
+   "word": "konstruktiv",
+   "translation": "konstruktiv",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "konstruktivt",
+    "plural": "konstruktive"
+   },
+   "example": "Kritikken var konstruktiv.",
+   "exampleTranslation": "Die Kritik war konstruktiv."
+  },
+  {
+   "word": "sette pris på",
+   "translation": "schätzen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg setter pris på hjelpen din.",
+   "exampleTranslation": "Ich schätze deine Hilfe."
+  },
+  {
+   "word": "stille opp",
+   "translation": "einspringen, zur Stelle sein",
+   "partOfSpeech": "phrase",
+   "example": "Hun stiller alltid opp for kollegene.",
+   "exampleTranslation": "Sie ist immer für die Kollegen da."
+  },
+  {
+   "word": "ta med seg",
+   "translation": "mitnehmen (auch: beherzigen)",
+   "partOfSpeech": "phrase",
+   "example": "Det skal jeg ta med meg til neste gang.",
+   "exampleTranslation": "Das nehme ich mir für das nächste Mal mit."
+  },
+  {
+   "word": "rose",
+   "translation": "loben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "roser",
+    "preteritum": "roste",
+    "perfektum": "har rost"
+   },
+   "example": "Sjefen roste hele teamet.",
+   "exampleTranslation": "Die Chefin lobte das ganze Team."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det du gjør veldig bra, er å forklare kompliserte ting enkelt.",
+   "de": "Was du sehr gut machst, ist, komplizierte Dinge einfach zu erklären."
+  },
+  {
+   "no": "Rapporten manglet en oppsummering, så det var vanskelig å se hovedpoengene.",
+   "de": "Dem Bericht fehlte eine Zusammenfassung, sodass es schwer war, die Hauptpunkte zu sehen."
+  },
+  {
+   "no": "Kan du gi et eksempel?",
+   "de": "Kannst du ein Beispiel geben?"
+  },
+  {
+   "no": "Det hadde vært fint om du sendte agendaen dagen før.",
+   "de": "Es wäre schön, wenn du die Agenda am Vortag schicken würdest."
+  },
+  {
+   "no": "Gi gjerne beskjed hvis du trenger hjelp.",
+   "de": "Sag gern Bescheid, wenn du Hilfe brauchst."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Medarbeidersamtalen",
+   "situation": "Eine Teamleiterin gibt einer neuen Kollegin Feedback.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Leder",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Først vil jeg si at jeg setter stor pris på innsatsen din. Kundene er veldig fornøyde med deg.",
+     "translation": "Zuerst möchte ich sagen, dass ich deinen Einsatz sehr schätze. Die Kunden sind sehr zufrieden mit dir."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk, det er godt å høre!",
+     "translation": "Danke, das ist schön zu hören!"
+    },
+    {
+     "speaker": "A",
+     "text": "En ting du kan jobbe videre med, er å si fra tidligere når du har for mye å gjøre.",
+     "translation": "Etwas, woran du noch arbeiten kannst, ist, früher Bescheid zu sagen, wenn du zu viel zu tun hast."
+    },
+    {
+     "speaker": "B",
+     "text": "Kan du gi et eksempel?",
+     "translation": "Kannst du ein Beispiel geben?"
+    },
+    {
+     "speaker": "A",
+     "text": "Forrige uke ble rapporten to dager forsinket, og vi fikk vite det samme dag som fristen.",
+     "translation": "Letzte Woche kam der Bericht zwei Tage zu spät, und wir haben es erst am Tag der Frist erfahren."
+    },
+    {
+     "speaker": "B",
+     "text": "Det stemmer. Det skal jeg ta med meg. Neste gang gir jeg beskjed med en gang.",
+     "translation": "Das stimmt. Das nehme ich mir zu Herzen. Nächstes Mal sage ich sofort Bescheid."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M25-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Jeg setter stor pris ___ innsatsen din.",
+   "sentenceTranslation": "Ich schätze deinen Einsatz sehr.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E02",
+   "type": "choose_word",
+   "sentence": "Har du ___ til å se på dette før lunsj?",
+   "sentenceTranslation": "Hast du die Möglichkeit, dir das vor dem Mittagessen anzusehen?",
+   "options": [
+    "mulighet",
+    "mulig",
+    "muligens"
+   ],
+   "answer": "mulighet",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E03",
+   "type": "choose_word",
+   "sentence": "Takk for ___!",
+   "sentenceTranslation": "Danke für das Feedback!",
+   "options": [
+    "tilbakemeldingen",
+    "tilbakemelding",
+    "tilbakemeldt"
+   ],
+   "answer": "tilbakemeldingen",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det skal jeg ta med ___.",
+   "sentenceTranslation": "Das nehme ich mir zu Herzen.",
+   "options": [
+    "meg",
+    "seg",
+    "deg"
+   ],
+   "answer": "meg",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det er rom for ___.",
+   "sentenceTranslation": "Es gibt Raum für Verbesserungen.",
+   "options": [
+    "forbedring",
+    "forbedre",
+    "forbedret"
+   ],
+   "answer": "forbedring",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E06",
+   "type": "choose_word",
+   "sentence": "Gi gjerne ___ hvis du trenger hjelp.",
+   "sentenceTranslation": "Sag gern Bescheid, wenn du Hilfe brauchst.",
+   "options": [
+    "beskjed",
+    "besked",
+    "melding om"
+   ],
+   "answer": "beskjed",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E07",
+   "type": "choose_word",
+   "prompt": "Feedback",
+   "question": "Welches Feedback ist am konstruktivsten?",
+   "questionLang": "de",
+   "options": [
+    "Rapporten manglet en oppsummering, så hovedpoengene ble uklare.",
+    "Rapporten var dårlig.",
+    "Du skriver aldri bra."
+   ],
+   "answer": "Rapporten manglet en oppsummering, så hovedpoengene ble uklare.",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E08",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welche Bitte passt am besten zum norwegischen Arbeitsstil?",
+   "questionLang": "de",
+   "options": [
+    "Har du mulighet til å sende meg tallene i dag?",
+    "Send meg tallene!",
+    "Høyaktelsesfullt ber jeg Dem sende tallene."
+   ],
+   "answer": "Har du mulighet til å sende meg tallene i dag?",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg setter pris for at du hjalp meg.",
+   "accepted": [
+    "Jeg setter pris på at du hjalp meg."
+   ],
+   "errorKind": "preposition",
+   "explanation": "sette pris på.",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E10",
+   "type": "fix_error",
+   "question": "Presentasjonen din var dårlig.",
+   "accepted": [
+    "Presentasjonen din var litt lang; neste gang kunne du kanskje kutte noen lysbilder."
+   ],
+   "errorKind": "style",
+   "explanation": "Konkret und konstruktiv.",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E11",
+   "type": "fix_error",
+   "question": "Takk for tilbakemelding, det var nyttig å hør.",
+   "accepted": [
+    "Takk for tilbakemeldingen, det var nyttig å høre."
+   ],
+   "errorKind": "form",
+   "explanation": "tilbakemeldingen; å høre.",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E12",
+   "type": "translate_to_no",
+   "question": "Sag Bescheid, wenn du krank wirst.",
+   "accepted": [
+    "Gi beskjed hvis du blir syk.",
+    "Si fra hvis du blir syk."
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E13",
+   "type": "translate_to_no",
+   "question": "Die Chefin lobte das ganze Team.",
+   "accepted": [
+    "Sjefen roste hele teamet.",
+    "Sjefen roste hele gruppen."
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E14",
+   "type": "translate_to_no",
+   "question": "Kannst du ein Beispiel geben?",
+   "accepted": [
+    "Kan du gi et eksempel?"
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E15",
+   "type": "translate_to_de",
+   "question": "Det hadde vært fint om du sendte agendaen dagen før.",
+   "accepted": [
+    "Es wäre schön, wenn du die Agenda am Vortag schicken würdest.",
+    "Es wäre schön, wenn du die Tagesordnung am Tag davor schicken würdest."
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E16",
+   "type": "word_input",
+   "question": "Feedback, Rückmeldung",
+   "accepted": [
+    "tilbakemelding"
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E17",
+   "type": "word_input",
+   "question": "loben",
+   "accepted": [
+    "rose"
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E18",
+   "type": "word_input",
+   "question": "Mitarbeitergespräch",
+   "accepted": [
+    "medarbeidersamtale"
+   ],
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "En ting du kan jobbe videre med, er å møte presis.",
+     "translation": "Etwas, woran du noch arbeiten kannst, ist, pünktlich zu kommen."
+    }
+   ],
+   "options": [
+    "Takk, det skal jeg ta med meg.",
+    "Det er ikke mitt problem.",
+    "Du er alltid sen selv!"
+   ],
+   "answer": "Takk, det skal jeg ta med meg.",
+   "rule": "B2-tilbakemelding"
+  },
+  {
+   "id": "B2-M25-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Womit sind die Kunden zufrieden?",
+   "audio": "Kundene er veldig fornøyde med deg.",
+   "options": [
+    "Mit der neuen Kollegin",
+    "Mit dem Preis",
+    "Mit der Lieferzeit"
+   ],
+   "answer": "Mit der neuen Kollegin"
+  },
+  {
+   "id": "B2-M25-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie viel zu spät war der Bericht?",
+   "audio": "Forrige uke ble rapporten to dager forsinket.",
+   "options": [
+    "Zwei Tage",
+    "Zwei Wochen",
+    "Zwei Stunden"
+   ],
+   "answer": "Zwei Tage"
+  },
+  {
+   "id": "B2-M25-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg setter stor pris på at du alltid stiller opp.",
+   "explanation": "Ich schätze es sehr, dass du immer einspringst."
+  },
+  {
+   "id": "B2-M25-L03-E23",
+   "type": "dictation",
+   "audio": "Har du mulighet til å se på dette før lunsj?",
+   "explanation": "Hast du die Möglichkeit, dir das vor dem Mittagessen anzusehen?"
+  },
+  {
+   "id": "B2-M25-L03-E24",
+   "type": "write_message",
+   "task": "Ein Kollege hat dir seinen Projektbericht zur Durchsicht geschickt. Der Inhalt ist gut, aber es fehlt eine Zusammenfassung und er ist zu lang. Schreibe ihm eine freundliche, konstruktive Rückmeldung (60–80 Wörter).",
+   "useWords": [
+    "jeg setter pris på",
+    "det du gjør bra",
+    "en ting du kan jobbe videre med",
+    "kanskje",
+    "gi beskjed"
+   ],
+   "sample": "Hei Anders! Takk for at jeg fikk lese rapporten. Jeg setter stor pris på hvor grundig du har vært, og det du gjør veldig bra, er analysen av kundetallene. En ting du kan jobbe videre med, er lengden: Rapporten er på 25 sider, og ledelsen leser sjelden så mye. Kanskje du kunne lagt til en kort oppsummering på første side? Gi gjerne beskjed hvis du vil at vi ser på det sammen. Hilsen Nina",
+   "criteria": [
+    "Lob zuerst.",
+    "Konkrete Verbesserung.",
+    "Freundlicher Ton."
+   ],
+   "minWords": 55
+  },
+  {
+   "id": "B2-M25-L03-E25",
+   "type": "speak_record",
+   "text": "Takk for tilbakemeldingen. Det skal jeg ta med meg.",
+   "translation": "Danke für das Feedback. Das nehme ich mir zu Herzen."
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "id": "B2-M22-L01",
+ "level": "B2",
+ "module": 22,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Innen 2030: Klimaziele verstehen",
+ "objectives": [
+  "Klimanachrichten und Klimaziele verstehen",
+  "Zeit- und Vergleichsangaben präzise verwenden (innen, sammenlignet med, med … prosent)",
+  "Über Ursachen und Folgen des Klimawandels sprechen"
+ ],
+ "prerequisites": [
+  "B2-M21-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-klimamaal",
+   "title": "Ziele, Fristen und Vergleiche",
+   "explanation": [
+    "Frist: innen 2030 (bis spätestens 2030) – innen utgangen av året (bis Jahresende) – fram til 2050 (bis 2050, Zeitraum).",
+    "Vergleich: sammenlignet med 1990-nivå (im Vergleich zum Niveau von 1990) – i forhold til i fjor (im Verhältnis zu) – mot (gegenüber): 3 prosent mot 5 prosent i fjor.",
+    "Differenz mit «med»: Utslippene skal kuttes med 55 prosent. – Temperaturen har steget med 1,2 grader. (um) – Endwert mit «til»: redusere til netto null (auf).",
+    "Wortschatz: utslipp (Emissionen), klimagasser (Treibhausgase), CO₂ (sprich: se-o-to), fornybar energi, fossilt brensel, global oppvarming, havnivå, ekstremvær, netto null (Nettonull), karbonfangst (CO₂-Abscheidung).",
+    "Norwegisches Paradox: Norge har nesten bare fornybar strøm, men eksporterer olje og gass. Dies ist ein häufiges Debattenthema."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "innen 2030",
+      "bis (spätestens) 2030"
+     ],
+     [
+      "sammenlignet med",
+      "im Vergleich zu"
+     ],
+     [
+      "kutte med 55 prosent",
+      "um 55 Prozent senken"
+     ],
+     [
+      "redusere til netto null",
+      "auf Nettonull senken"
+     ],
+     [
+      "stige med 1,2 grader",
+      "um 1,2 Grad steigen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Norge skal kutte utslippene med 55 prosent innen 2030.",
+     "de": "Norwegen soll die Emissionen bis 2030 um 55 Prozent senken."
+    },
+    {
+     "no": "Sammenlignet med 1990 har utslippene bare gått litt ned.",
+     "de": "Im Vergleich zu 1990 sind die Emissionen nur wenig gesunken."
+    },
+    {
+     "no": "Havnivået kan stige med en meter innen år 2100.",
+     "de": "Der Meeresspiegel kann bis zum Jahr 2100 um einen Meter steigen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi skal kutte utslippene til 55 prosent (= um).",
+     "right": "Vi skal kutte utslippene med 55 prosent.",
+     "why": "med = um."
+    },
+    {
+     "wrong": "Til 2030 skal vi være ferdige.",
+     "right": "Innen 2030 skal vi være ferdige.",
+     "why": "Frist = innen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "utslipp",
+   "gender": "n",
+   "translation": "Emission, Ausstoß",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utslippet",
+    "indefPl": "utslipp",
+    "defPl": "utslippene"
+   },
+   "example": "Utslippene må ned.",
+   "exampleTranslation": "Die Emissionen müssen sinken."
+  },
+  {
+   "word": "klimagass",
+   "gender": "m",
+   "translation": "Treibhausgas",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klimagassen",
+    "indefPl": "klimagasser",
+    "defPl": "klimagassene"
+   },
+   "example": "Metan er en sterk klimagass.",
+   "exampleTranslation": "Methan ist ein starkes Treibhausgas."
+  },
+  {
+   "word": "global oppvarming",
+   "gender": "m",
+   "translation": "Erderwärmung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Global oppvarming fører til mer ekstremvær.",
+   "exampleTranslation": "Die Erderwärmung führt zu mehr Extremwetter."
+  },
+  {
+   "word": "ekstremvær",
+   "gender": "n",
+   "translation": "Extremwetter",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Ekstremværet «Hans» førte til store flommer.",
+   "exampleTranslation": "Das Unwetter «Hans» führte zu großen Überschwemmungen."
+  },
+  {
+   "word": "havnivå",
+   "gender": "n",
+   "translation": "Meeresspiegel",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Havnivået stiger.",
+   "exampleTranslation": "Der Meeresspiegel steigt."
+  },
+  {
+   "word": "fornybar",
+   "translation": "erneuerbar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fornybart",
+    "plural": "fornybare"
+   },
+   "example": "Vi trenger mer fornybar energi.",
+   "exampleTranslation": "Wir brauchen mehr erneuerbare Energie."
+  },
+  {
+   "word": "fossil",
+   "translation": "fossil",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fossilt",
+    "plural": "fossile"
+   },
+   "example": "Fossilt brensel gir store utslipp.",
+   "exampleTranslation": "Fossile Brennstoffe verursachen große Emissionen."
+  },
+  {
+   "word": "kutte",
+   "translation": "kürzen, senken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kutter",
+    "preteritum": "kuttet",
+    "perfektum": "har kuttet"
+   },
+   "example": "Vi må kutte utslippene raskt.",
+   "exampleTranslation": "Wir müssen die Emissionen schnell senken."
+  },
+  {
+   "word": "redusere",
+   "translation": "reduzieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reduserer",
+    "preteritum": "reduserte",
+    "perfektum": "har redusert"
+   },
+   "example": "Byen har redusert biltrafikken.",
+   "exampleTranslation": "Die Stadt hat den Autoverkehr reduziert."
+  },
+  {
+   "word": "innen",
+   "translation": "bis (spätestens), innerhalb",
+   "partOfSpeech": "prep",
+   "example": "Svar innen fredag.",
+   "exampleTranslation": "Antworte bis Freitag."
+  },
+  {
+   "word": "sammenlignet med",
+   "translation": "im Vergleich zu",
+   "partOfSpeech": "phrase",
+   "example": "Sammenlignet med i fjor er det kaldere.",
+   "exampleTranslation": "Im Vergleich zum letzten Jahr ist es kälter."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Temperaturen har steget med 1,2 grader siden førindustriell tid.",
+   "de": "Die Temperatur ist seit vorindustrieller Zeit um 1,2 Grad gestiegen."
+  },
+  {
+   "no": "Målet er netto null utslipp innen 2050.",
+   "de": "Das Ziel sind Nettonull-Emissionen bis 2050."
+  },
+  {
+   "no": "Utslippene fra veitrafikken falt med 4 prosent i fjor.",
+   "de": "Die Emissionen aus dem Straßenverkehr sanken im letzten Jahr um 4 Prozent."
+  },
+  {
+   "no": "Norge eksporterer olje og gass, men bruker selv nesten bare fornybar strøm.",
+   "de": "Norwegen exportiert Öl und Gas, nutzt selbst aber fast nur erneuerbaren Strom."
+  },
+  {
+   "no": "Ekstremvær blir vanligere i takt med global oppvarming.",
+   "de": "Extremwetter wird im Takt mit der Erderwärmung häufiger."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M22-L01-E01",
+   "type": "reading",
+   "title": "Klimaregnskapet",
+   "text": [
+    {
+     "no": "Norges utslipp av klimagasser var i fjor 46 millioner tonn CO₂-ekvivalenter.",
+     "de": "Norwegens Treibhausgasemissionen lagen letztes Jahr bei 46 Millionen Tonnen CO₂-Äquivalenten."
+    },
+    {
+     "no": "Sammenlignet med 1990 er det en nedgang på rundt 11 prosent.",
+     "de": "Im Vergleich zu 1990 ist das ein Rückgang von rund 11 Prozent."
+    },
+    {
+     "no": "Målet er å kutte utslippene med 55 prosent innen 2030, så det gjenstår mye.",
+     "de": "Das Ziel ist, die Emissionen bis 2030 um 55 Prozent zu senken, es bleibt also viel zu tun."
+    },
+    {
+     "no": "Størst nedgang har det vært i veitrafikken, fordi så mange har kjøpt elbil.",
+     "de": "Den größten Rückgang gab es im Straßenverkehr, weil so viele ein E-Auto gekauft haben."
+    },
+    {
+     "no": "Olje- og gassproduksjonen står fortsatt for omtrent en fjerdedel av utslippene.",
+     "de": "Die Öl- und Gasförderung ist weiterhin für etwa ein Viertel der Emissionen verantwortlich."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Um wie viel sind die Emissionen seit 1990 gesunken?",
+     "options": [
+      "Rund 11 Prozent",
+      "Rund 55 Prozent",
+      "Gar nicht"
+     ],
+     "answer": "Rund 11 Prozent"
+    },
+    {
+     "q": "Was ist das Ziel für 2030?",
+     "options": [
+      "Minus 55 Prozent",
+      "Minus 11 Prozent",
+      "Nettonull"
+     ],
+     "answer": "Minus 55 Prozent"
+    },
+    {
+     "q": "Wo gab es den größten Rückgang?",
+     "options": [
+      "Im Straßenverkehr",
+      "In der Ölförderung",
+      "In der Landwirtschaft"
+     ],
+     "answer": "Im Straßenverkehr"
+    }
+   ]
+  },
+  {
+   "id": "B2-M22-L01-E02",
+   "type": "choose_preposition",
+   "sentence": "Vi skal kutte utslippene ___ 55 prosent.",
+   "sentenceTranslation": "Wir sollen die Emissionen um 55 Prozent senken.",
+   "options": [
+    "med",
+    "til",
+    "på"
+   ],
+   "answer": "med",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E03",
+   "type": "choose_preposition",
+   "sentence": "Målet skal nås ___ 2030.",
+   "sentenceTranslation": "Das Ziel soll bis 2030 erreicht werden.",
+   "options": [
+    "innen",
+    "til",
+    "på"
+   ],
+   "answer": "innen",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E04",
+   "type": "choose_preposition",
+   "sentence": "Utslippene skal reduseres ___ netto null.",
+   "sentenceTranslation": "Die Emissionen sollen auf Nettonull gesenkt werden.",
+   "options": [
+    "til",
+    "med",
+    "innen"
+   ],
+   "answer": "til",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ med 1990 har utslippene gått litt ned.",
+   "sentenceTranslation": "Im Vergleich zu 1990 sind die Emissionen etwas gesunken.",
+   "options": [
+    "Sammenlignet",
+    "Sammenligning",
+    "Sammenlign"
+   ],
+   "answer": "Sammenlignet",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vi trenger mer ___ energi.",
+   "sentenceTranslation": "Wir brauchen mehr erneuerbare Energie.",
+   "options": [
+    "fornybar",
+    "fornybart",
+    "fossil"
+   ],
+   "answer": "fornybar",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E07",
+   "type": "choose_word",
+   "sentence": "___ stiger.",
+   "sentenceTranslation": "Der Meeresspiegel steigt.",
+   "options": [
+    "Havnivået",
+    "Havnivå",
+    "Havet nivå"
+   ],
+   "answer": "Havnivået",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E08",
+   "type": "choose_word",
+   "prompt": "Präposition",
+   "question": "Temperatur 2020: 14,8 °C, 2024: 15,3 °C. Welcher Satz stimmt?",
+   "questionLang": "de",
+   "options": [
+    "Temperaturen steg med 0,5 grader.",
+    "Temperaturen steg til 0,5 grader.",
+    "Temperaturen steg innen 0,5 grader."
+   ],
+   "answer": "Temperaturen steg med 0,5 grader.",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E09",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist das «norwegische Paradox» in der Klimadebatte?",
+   "questionLang": "de",
+   "options": [
+    "Fast nur erneuerbarer Strom, aber Export von Öl und Gas",
+    "Viel Kohlestrom, aber keine Autos",
+    "Keine Wasserkraft, aber viele E-Autos"
+   ],
+   "answer": "Fast nur erneuerbarer Strom, aber Export von Öl und Gas",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E10",
+   "type": "fix_error",
+   "question": "Vi skal kutte utslippene til 55 prosent innen 2030.",
+   "accepted": [
+    "Vi skal kutte utslippene med 55 prosent innen 2030."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Differenz: med.",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E11",
+   "type": "fix_error",
+   "question": "Til 2050 skal Norge være klimanøytralt.",
+   "accepted": [
+    "Innen 2050 skal Norge være klimanøytralt."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Frist: innen.",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E12",
+   "type": "fix_error",
+   "question": "Sammenlignet til i fjor er det varmere.",
+   "accepted": [
+    "Sammenlignet med i fjor er det varmere."
+   ],
+   "errorKind": "preposition",
+   "explanation": "sammenlignet med.",
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E13",
+   "type": "translate_to_no",
+   "question": "Die Emissionen müssen sinken.",
+   "accepted": [
+    "Utslippene må ned.",
+    "Utslippene må gå ned.",
+    "Utslippene må reduseres."
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E14",
+   "type": "translate_to_no",
+   "question": "Norwegen soll die Emissionen bis 2030 um 55 Prozent senken.",
+   "accepted": [
+    "Norge skal kutte utslippene med 55 prosent innen 2030.",
+    "Norge skal redusere utslippene med 55 prosent innen 2030."
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E15",
+   "type": "translate_to_no",
+   "question": "Methan ist ein starkes Treibhausgas.",
+   "accepted": [
+    "Metan er en sterk klimagass."
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E16",
+   "type": "translate_to_de",
+   "question": "Ekstremvær blir vanligere i takt med global oppvarming.",
+   "accepted": [
+    "Extremwetter wird im Takt mit der Erderwärmung häufiger.",
+    "Extremwetter wird mit der globalen Erwärmung häufiger."
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E17",
+   "type": "word_input",
+   "question": "Emission",
+   "accepted": [
+    "utslipp"
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E18",
+   "type": "word_input",
+   "question": "erneuerbar",
+   "accepted": [
+    "fornybar"
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E19",
+   "type": "word_input",
+   "question": "Treibhausgas",
+   "accepted": [
+    "klimagass"
+   ],
+   "rule": "B2-klimamaal"
+  },
+  {
+   "id": "B2-M22-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viel der Emissionen stammt aus Öl und Gas?",
+   "audio": "Olje- og gassproduksjonen står fortsatt for omtrent en fjerdedel av utslippene.",
+   "options": [
+    "Etwa ein Viertel",
+    "Etwa die Hälfte",
+    "Fast nichts"
+   ],
+   "answer": "Etwa ein Viertel"
+  },
+  {
+   "id": "B2-M22-L01-E21",
+   "type": "listen_input",
+   "prompt": "Um wie viel Prozent sanken die Emissionen im Straßenverkehr? Schreibe die Zahl.",
+   "audio": "Utslippene fra veitrafikken falt med fire prosent i fjor.",
+   "accepted": [
+    "4",
+    "fire"
+   ]
+  },
+  {
+   "id": "B2-M22-L01-E22",
+   "type": "dictation",
+   "audio": "Norge skal kutte utslippene med femtifem prosent innen 2030.",
+   "explanation": "Norwegen soll die Emissionen bis 2030 um fünfundfünfzig Prozent senken."
+  },
+  {
+   "id": "B2-M22-L01-E23",
+   "type": "dictation",
+   "audio": "Sammenlignet med i fjor er utslippene lavere.",
+   "explanation": "Im Vergleich zum letzten Jahr sind die Emissionen niedriger."
+  },
+  {
+   "id": "B2-M22-L01-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe die (erfundenen) Klimadaten einer Stadt in 70–90 Wörtern: Emissionen 1990: 400 000 t, 2024: 300 000 t, Ziel 2030: 180 000 t. Verkehr: −35 % seit 2015, Gebäude: +5 %.",
+   "useWords": [
+    "sammenlignet med",
+    "med … prosent",
+    "innen",
+    "til",
+    "gjenstår"
+   ],
+   "sample": "Byens utslipp var 400 000 tonn i 1990. I 2024 var de 300 000 tonn, altså en nedgang på 25 prosent sammenlignet med 1990. Målet er å redusere utslippene til 180 000 tonn innen 2030. Det betyr at utslippene må kuttes med ytterligere 40 prosent på bare seks år, så det gjenstår mye. Utslippene fra trafikken har falt med 35 prosent siden 2015, mens utslippene fra bygg har økt med 5 prosent. Byen bør derfor satse mer på energieffektive bygg.",
+   "criteria": [
+    "med/til/innen korrekt.",
+    "Vergleiche präzise."
+   ]
+  },
+  {
+   "id": "B2-M22-L01-E25",
+   "type": "speak_record",
+   "text": "Utslippene skal kuttes med femtifem prosent innen 2030.",
+   "translation": "Die Emissionen sollen bis 2030 um fünfundfünfzig Prozent gesenkt werden."
+  }
+ ]
+}

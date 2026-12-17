@@ -1,0 +1,579 @@
+{
+ "id": "B2-M25-L01",
+ "level": "B2",
+ "module": 25,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Neste punkt på dagsorden: Besprechungen",
+ "objectives": [
+  "Besprechungen leiten und sich aktiv beteiligen",
+  "Die feste Sprache von Tagesordnung, Protokoll und Aufgabenverteilung verwenden",
+  "Ergebnisse zusammenfassen und Verantwortliche festlegen"
+ ],
+ "prerequisites": [
+  "B2-M24-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-mote",
+   "title": "Sprache in Besprechungen",
+   "explanation": [
+    "Eröffnen: Velkommen, alle sammen. Vi har en time, så la oss starte. – Har alle fått dagsorden? – Er det noen saker til eventuelt? (Verschiedenes)",
+    "Durch die Tagesordnung: Første punkt er … – Da går vi videre til neste punkt. – Det tar vi opp under eventuelt. – Den saken utsetter vi til neste møte.",
+    "Beteiligen: Kan jeg få ordet? – Jeg vil gjerne legge til noe. – Bare et kort innspill: … – Hvis jeg kan skyte inn noe … (kurz einwerfen)",
+    "Entscheiden und verteilen: Er vi enige om det? – Da konkluderer vi med at … – Hvem tar ansvar for det? – Kari følger opp. – Frist: innen fredag.",
+    "Schließen: For å oppsummere: … – Referatet sendes ut i morgen. – Neste møte blir … – Takk for et godt møte.",
+    "Norwegische Besprechungskultur: flache Hierarchie, man duzt die Chefin, Pünktlichkeit ist wichtig, und alle sollen zu Wort kommen."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Tagesordnung",
+      "dagsorden / saksliste"
+     ],
+     [
+      "Verschiedenes",
+      "eventuelt"
+     ],
+     [
+      "Protokoll",
+      "referat"
+     ],
+     [
+      "Wort bitten",
+      "Kan jeg få ordet?"
+     ],
+     [
+      "vertagen",
+      "utsette til neste møte"
+     ],
+     [
+      "nachverfolgen",
+      "følge opp"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Da går vi videre til punkt tre på dagsorden.",
+     "de": "Dann gehen wir weiter zu Punkt drei der Tagesordnung."
+    },
+    {
+     "no": "Hvem tar ansvar for å kontakte kunden?",
+     "de": "Wer übernimmt die Verantwortung, den Kunden zu kontaktieren?"
+    },
+    {
+     "no": "For å oppsummere: Vi lanserer produktet i mai.",
+     "de": "Zusammenfassend: Wir bringen das Produkt im Mai auf den Markt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kan jeg ta ordet?",
+     "right": "Kan jeg få ordet?",
+     "why": "få ordet."
+    },
+    {
+     "wrong": "Vi tar det opp under diverse.",
+     "right": "Vi tar det opp under eventuelt.",
+     "why": "eventuelt = Verschiedenes."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "møte",
+   "gender": "n",
+   "translation": "Besprechung, Sitzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "møtet",
+    "indefPl": "møter",
+    "defPl": "møtene"
+   },
+   "example": "Møtet starter klokka ni.",
+   "exampleTranslation": "Die Besprechung beginnt um neun Uhr."
+  },
+  {
+   "word": "dagsorden",
+   "gender": "m",
+   "translation": "Tagesordnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dagsordenen",
+    "indefPl": "dagsordener",
+    "defPl": "dagsordenene"
+   },
+   "example": "Hva står på dagsorden i dag?",
+   "exampleTranslation": "Was steht heute auf der Tagesordnung?"
+  },
+  {
+   "word": "referat",
+   "gender": "n",
+   "translation": "Protokoll",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "referatet",
+    "indefPl": "referater",
+    "defPl": "referatene"
+   },
+   "example": "Hvem skriver referat?",
+   "exampleTranslation": "Wer schreibt das Protokoll?"
+  },
+  {
+   "word": "innspill",
+   "gender": "n",
+   "translation": "Beitrag, Anregung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innspillet",
+    "indefPl": "innspill",
+    "defPl": "innspillene"
+   },
+   "example": "Takk for et godt innspill.",
+   "exampleTranslation": "Danke für den guten Beitrag."
+  },
+  {
+   "word": "frist",
+   "gender": "m",
+   "translation": "Frist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fristen",
+    "indefPl": "frister",
+    "defPl": "fristene"
+   },
+   "example": "Fristen er fredag.",
+   "exampleTranslation": "Die Frist ist Freitag."
+  },
+  {
+   "word": "møteleder",
+   "gender": "m",
+   "translation": "Sitzungsleiter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "møtelederen",
+    "indefPl": "møteledere",
+    "defPl": "møtelederne"
+   },
+   "example": "Hun er møteleder i dag.",
+   "exampleTranslation": "Sie leitet heute die Sitzung."
+  },
+  {
+   "word": "utsette",
+   "translation": "verschieben, vertagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utsetter",
+    "preteritum": "utsatte",
+    "perfektum": "har utsatt"
+   },
+   "example": "Vi utsetter saken til neste møte.",
+   "exampleTranslation": "Wir vertagen die Sache auf die nächste Sitzung."
+  },
+  {
+   "word": "følge opp",
+   "translation": "nachverfolgen, sich kümmern um",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "følger opp",
+    "preteritum": "fulgte opp",
+    "perfektum": "har fulgt opp"
+   },
+   "example": "Jeg følger opp med kunden.",
+   "exampleTranslation": "Ich kümmere mich weiter um den Kunden."
+  },
+  {
+   "word": "oppsummere",
+   "translation": "zusammenfassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppsummerer",
+    "preteritum": "oppsummerte",
+    "perfektum": "har oppsummert"
+   },
+   "example": "Kan du oppsummere?",
+   "exampleTranslation": "Kannst du zusammenfassen?"
+  },
+  {
+   "word": "konkludere",
+   "translation": "zu einem Schluss kommen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "konkluderer",
+    "preteritum": "konkluderte",
+    "perfektum": "har konkludert"
+   },
+   "example": "Vi konkluderer med at prosjektet fortsetter.",
+   "exampleTranslation": "Wir kommen zu dem Schluss, dass das Projekt weitergeht."
+  },
+  {
+   "word": "få ordet",
+   "translation": "das Wort bekommen",
+   "partOfSpeech": "phrase",
+   "example": "Kan jeg få ordet et øyeblikk?",
+   "exampleTranslation": "Darf ich kurz etwas sagen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Er det noen saker til eventuelt?",
+   "de": "Gibt es Themen unter Verschiedenes?"
+  },
+  {
+   "no": "Jeg vil gjerne legge til en ting før vi går videre.",
+   "de": "Ich möchte gerne noch etwas ergänzen, bevor wir weitergehen."
+  },
+  {
+   "no": "Det tar vi opp under eventuelt.",
+   "de": "Das besprechen wir unter Verschiedenes."
+  },
+  {
+   "no": "Referatet sendes ut i morgen.",
+   "de": "Das Protokoll wird morgen verschickt."
+  },
+  {
+   "no": "Da er vi enige. Takk for et godt møte.",
+   "de": "Dann sind wir uns einig. Danke für die gute Besprechung."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Avdelingsmøtet",
+   "situation": "Eine Abteilungsleiterin leitet die Montagsbesprechung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Leder",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "God morgen, alle sammen. Vi har en halvtime, så la oss starte. Første punkt er kundeundersøkelsen.",
+     "translation": "Guten Morgen, alle zusammen. Wir haben eine halbe Stunde, also fangen wir an. Erster Punkt ist die Kundenumfrage."
+    },
+    {
+     "speaker": "B",
+     "text": "Kan jeg få ordet? Resultatene viser at kundene er misfornøyde med svartiden.",
+     "translation": "Darf ich etwas sagen? Die Ergebnisse zeigen, dass die Kunden mit der Antwortzeit unzufrieden sind."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk for innspillet. Hvem tar ansvar for å lage et forslag til forbedringer?",
+     "translation": "Danke für den Beitrag. Wer übernimmt es, einen Verbesserungsvorschlag zu machen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg kan gjøre det, men jeg trenger hjelp fra IT.",
+     "translation": "Ich kann das machen, aber ich brauche Hilfe von der IT."
+    },
+    {
+     "speaker": "A",
+     "text": "Fint. Da følger du opp med IT, og fristen er fredag. Budsjettet utsetter vi til neste møte.",
+     "translation": "Gut. Dann kümmerst du dich mit der IT darum, und die Frist ist Freitag. Das Budget vertagen wir auf die nächste Sitzung."
+    },
+    {
+     "speaker": "A",
+     "text": "For å oppsummere: Svartiden skal ned, forslaget kommer fredag. Referatet sendes ut i dag. Takk for et godt møte.",
+     "translation": "Zusammenfassend: Die Antwortzeit soll sinken, der Vorschlag kommt am Freitag. Das Protokoll wird heute verschickt. Danke für die gute Besprechung."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M25-L01-E01",
+   "type": "choose_word",
+   "sentence": "Kan jeg få ___?",
+   "sentenceTranslation": "Darf ich etwas sagen?",
+   "options": [
+    "ordet",
+    "ord",
+    "ordene"
+   ],
+   "answer": "ordet",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det tar vi opp under ___.",
+   "sentenceTranslation": "Das besprechen wir unter Verschiedenes.",
+   "options": [
+    "eventuelt",
+    "diverse",
+    "annet"
+   ],
+   "answer": "eventuelt",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ saken til neste møte.",
+   "sentenceTranslation": "Wir vertagen die Sache auf die nächste Sitzung.",
+   "options": [
+    "utsetter",
+    "utsatt",
+    "setter ut"
+   ],
+   "answer": "utsetter",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hvem tar ___ for det?",
+   "sentenceTranslation": "Wer übernimmt die Verantwortung dafür?",
+   "options": [
+    "ansvar",
+    "ansvaret",
+    "ansvarlig"
+   ],
+   "answer": "ansvar",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hvem skriver ___?",
+   "sentenceTranslation": "Wer schreibt das Protokoll?",
+   "options": [
+    "referat",
+    "referanse",
+    "rapport"
+   ],
+   "answer": "referat",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg følger ___ med kunden.",
+   "sentenceTranslation": "Ich kümmere mich weiter um den Kunden.",
+   "options": [
+    "opp",
+    "med",
+    "etter"
+   ],
+   "answer": "opp",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E07",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Wie beendet eine Sitzungsleiterin typischerweise die Besprechung?",
+   "questionLang": "de",
+   "options": [
+    "For å oppsummere: … Takk for et godt møte.",
+    "Kan jeg få ordet?",
+    "Første punkt er …"
+   ],
+   "answer": "For å oppsummere: … Takk for et godt møte.",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist typisch für die norwegische Besprechungskultur?",
+   "questionLang": "de",
+   "options": [
+    "Flache Hierarchie, alle sollen zu Wort kommen",
+    "Nur der Chef spricht",
+    "Man siezt die Vorgesetzten"
+   ],
+   "answer": "Flache Hierarchie, alle sollen zu Wort kommen",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E09",
+   "type": "fix_error",
+   "question": "Kan jeg ta ordet et øyeblikk?",
+   "accepted": [
+    "Kan jeg få ordet et øyeblikk?"
+   ],
+   "errorKind": "word",
+   "explanation": "få ordet.",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E10",
+   "type": "fix_error",
+   "question": "Vi utsetter saken på neste møte.",
+   "accepted": [
+    "Vi utsetter saken til neste møte."
+   ],
+   "errorKind": "preposition",
+   "explanation": "utsette til.",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E11",
+   "type": "fix_error",
+   "question": "Vi konkluderer at prosjektet fortsetter.",
+   "accepted": [
+    "Vi konkluderer med at prosjektet fortsetter."
+   ],
+   "errorKind": "missing",
+   "explanation": "konkludere med.",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E12",
+   "type": "translate_to_no",
+   "question": "Die Frist ist Freitag.",
+   "accepted": [
+    "Fristen er fredag.",
+    "Fristen er på fredag."
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E13",
+   "type": "translate_to_no",
+   "question": "Das Protokoll wird morgen verschickt.",
+   "accepted": [
+    "Referatet sendes ut i morgen.",
+    "Referatet blir sendt ut i morgen."
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E14",
+   "type": "translate_to_no",
+   "question": "Kannst du zusammenfassen?",
+   "accepted": [
+    "Kan du oppsummere?"
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E15",
+   "type": "translate_to_de",
+   "question": "Jeg vil gjerne legge til en ting før vi går videre.",
+   "accepted": [
+    "Ich möchte gerne noch etwas ergänzen, bevor wir weitergehen."
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E16",
+   "type": "word_input",
+   "question": "Tagesordnung",
+   "accepted": [
+    "dagsorden",
+    "saksliste"
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E17",
+   "type": "word_input",
+   "question": "Frist",
+   "accepted": [
+    "frist"
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E18",
+   "type": "word_input",
+   "question": "zusammenfassen",
+   "accepted": [
+    "oppsummere"
+   ],
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er det noen saker til eventuelt?",
+     "translation": "Gibt es Themen unter Verschiedenes?"
+    }
+   ],
+   "options": [
+    "Ja, jeg vil gjerne si noe om sommerfesten.",
+    "Ja, jeg har eventuelt.",
+    "Kan jeg få referatet?"
+   ],
+   "answer": "Ja, jeg vil gjerne si noe om sommerfesten.",
+   "rule": "B2-mote"
+  },
+  {
+   "id": "B2-M25-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Womit sind die Kunden unzufrieden?",
+   "audio": "Resultatene viser at kundene er misfornøyde med svartiden.",
+   "options": [
+    "Mit der Antwortzeit",
+    "Mit dem Preis",
+    "Mit der Qualität"
+   ],
+   "answer": "Mit der Antwortzeit"
+  },
+  {
+   "id": "B2-M25-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was wird vertagt?",
+   "audio": "Budsjettet utsetter vi til neste møte.",
+   "options": [
+    "Das Budget",
+    "Die Kundenumfrage",
+    "Die Sommerfeier"
+   ],
+   "answer": "Das Budget"
+  },
+  {
+   "id": "B2-M25-L01-E22",
+   "type": "dictation",
+   "audio": "Da går vi videre til punkt tre på dagsorden.",
+   "explanation": "Dann gehen wir weiter zu Punkt drei der Tagesordnung."
+  },
+  {
+   "id": "B2-M25-L01-E23",
+   "type": "dictation",
+   "audio": "Hvem tar ansvar for å kontakte kunden?",
+   "explanation": "Wer übernimmt die Verantwortung, den Kunden zu kontaktieren?"
+  },
+  {
+   "id": "B2-M25-L01-E24",
+   "type": "write_letter",
+   "task": "Schreibe ein kurzes Protokoll (70–90 Wörter) der Abteilungsbesprechung oben: Datum, Teilnehmer, Punkte, Beschlüsse, Verantwortliche, Fristen.",
+   "useWords": [
+    "referat",
+    "til stede",
+    "vedtak",
+    "ansvar",
+    "frist",
+    "utsatt"
+   ],
+   "sample": "Referat fra avdelingsmøte, mandag 3. mars. Til stede: Hanne (møteleder), Ali, Sofie og Per. Sak 1: Kundeundersøkelsen. Resultatene viser at kundene er misfornøyde med svartiden. Vedtak: Ali lager et forslag til forbedringer i samarbeid med IT. Ansvar: Ali. Frist: fredag 7. mars. Sak 2: Budsjett. Saken ble utsatt til neste møte. Eventuelt: Ingen saker. Neste møte: mandag 10. mars kl. 09.00. Referent: Sofie.",
+   "criteria": [
+    "Klare Struktur.",
+    "Beschlüsse und Fristen.",
+    "Protokollstil."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M25-L01-E25",
+   "type": "speak_record",
+   "text": "Kan jeg få ordet? Jeg vil gjerne legge til noe.",
+   "translation": "Darf ich etwas sagen? Ich möchte gerne etwas ergänzen."
+  }
+ ]
+}

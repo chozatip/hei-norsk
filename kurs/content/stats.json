@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T06:32:29.840Z",
- "lessons": 291,
- "uniqueWords": 2194,
- "handExercises": 6482,
+ "generatedAt": "2026-12-17T06:48:39.774Z",
+ "lessons": 306,
+ "uniqueWords": 2319,
+ "handExercises": 6858,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 534,
-  "choose_word": 1609,
-  "listen_input": 43,
-  "speak_record": 300,
-  "open_question": 105,
-  "word_input": 500,
-  "fix_error": 665,
+  "listen_choice": 563,
+  "choose_word": 1711,
+  "listen_input": 44,
+  "speak_record": 315,
+  "open_question": 107,
+  "word_input": 545,
+  "fix_error": 710,
   "choose_translation": 8,
-  "dictation": 552,
-  "translate_to_de": 242,
-  "translate_to_no": 884,
-  "build_sentence": 120,
-  "dialogue_continue": 87,
-  "dialogue_build": 26,
-  "write_message": 41,
-  "describe_situation": 42,
-  "choose_preposition": 56,
+  "dictation": 582,
+  "translate_to_de": 257,
+  "translate_to_no": 929,
+  "build_sentence": 122,
+  "dialogue_continue": 94,
+  "dialogue_build": 27,
+  "write_message": 45,
+  "describe_situation": 44,
+  "choose_preposition": 72,
   "gap_fill": 27,
-  "reading": 116,
+  "reading": 124,
   "verb_conjugation": 134,
   "noun_form": 41,
-  "retell": 18,
-  "make_question": 176,
+  "retell": 20,
+  "make_question": 177,
   "make_negation": 10,
   "adjective_agreement": 57,
   "change_tense": 37,
-  "write_essay": 33,
-  "write_letter": 19
+  "write_essay": 36,
+  "write_letter": 20
  },
  "byLevel": {
   "A1": {
@@ -126,7 +126,7 @@
    "exercises": 2247
   },
   "B2": {
-   "lessons": 60,
+   "lessons": 75,
    "modules": [
     1,
     2,
@@ -147,10 +147,15 @@
     17,
     18,
     19,
-    20
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
    ],
-   "words": 588,
-   "exercises": 1545
+   "words": 741,
+   "exercises": 1921
   }
  },
  "lessonList": [
@@ -2190,6 +2195,111 @@
    "words": 11,
    "exercises": 25,
    "dialogues": 0
+  },
+  {
+   "id": "B2-M21-L01",
+   "title": "Ny studie viser …: Forschung verstehen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M21-L02",
+   "title": "Kunstig intelligens: Chancen und Risiken",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M21-L03",
+   "title": "Slik fungerer det: Prozesse beschreiben",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M22-L01",
+   "title": "Innen 2030: Klimaziele verstehen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M22-L02",
+   "title": "Miljøvennlig og plastfri: Umweltwortschatz bilden",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M22-L03",
+   "title": "Vindkraft eller villmark? Interessen abwägen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M23-L01",
+   "title": "Terningkast fem: Rezensionen lesen und schreiben",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M23-L02",
+   "title": "Ibsen, Munch og Fosse: Kulturgeschichte",
+   "words": 11,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M23-L03",
+   "title": "Den traff meg: Eindrücke von Musik, Film und Serien",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M24-L01",
+   "title": "Flau, lettet, oppgitt: Gefühle präzise benennen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M24-L02",
+   "title": "Psykisk helse: Einfühlsam sprechen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M24-L03",
+   "title": "Jeg opplever at …: Konflikte konstruktiv lösen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M25-L01",
+   "title": "Neste punkt på dagsorden: Besprechungen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M25-L02",
+   "title": "Som dere ser av grafen: Präsentationen halten",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M25-L03",
+   "title": "Tilbakemeldinger: Feedback geben und annehmen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
   }
  ]
 }

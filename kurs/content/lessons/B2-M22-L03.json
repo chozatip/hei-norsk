@@ -1,0 +1,561 @@
+{
+ "id": "B2-M22-L03",
+ "level": "B2",
+ "module": 22,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Vindkraft eller villmark? Interessen abwägen",
+ "objectives": [
+  "Interessenkonflikte in Natur- und Umweltfragen verstehen",
+  "Abwägungen sprachlich ausdrücken (veie opp mot, gå på bekostning av, ta hensyn til)",
+  "Einen ausgewogenen Standpunkt formulieren"
+ ],
+ "prerequisites": [
+  "B2-M22-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-avveining",
+   "title": "Abwägen: Interessen gegeneinander stellen",
+   "explanation": [
+    "veie noe opp mot noe (etwas gegen etwas abwägen): Vi må veie behovet for strøm opp mot naturverdiene.",
+    "gå på bekostning av (auf Kosten von … gehen): Vindkraft skal ikke gå på bekostning av reindrifta.",
+    "ta hensyn til (Rücksicht nehmen auf) – hensynet til … (die Rücksicht auf …): Av hensyn til naturen … (aus Rücksicht auf)",
+    "til fordel for (zugunsten von) – til skade for (zum Schaden von) – på den ene siden … på den andre siden …",
+    "Ausgewogener Schluss: Det finnes ingen enkle svar. – Det handler om å finne en balanse mellom … og … – Etter en samlet vurdering mener jeg …",
+    "Hintergrund: Der Fosen-Fall – das Oberste Gericht (Høyesterett) entschied 2021, dass Windkraftanlagen die Rechte der samischen Rentierzüchter verletzten."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "veie opp mot",
+      "abwägen gegen"
+     ],
+     [
+      "gå på bekostning av",
+      "auf Kosten gehen von"
+     ],
+     [
+      "ta hensyn til",
+      "Rücksicht nehmen auf"
+     ],
+     [
+      "av hensyn til",
+      "aus Rücksicht auf"
+     ],
+     [
+      "til fordel for",
+      "zugunsten"
+     ],
+     [
+      "finne en balanse mellom",
+      "eine Balance finden zwischen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi må veie fordelene opp mot ulempene.",
+     "de": "Wir müssen die Vorteile gegen die Nachteile abwägen."
+    },
+    {
+     "no": "Utbyggingen gikk på bekostning av viktige beiteområder.",
+     "de": "Der Ausbau ging auf Kosten wichtiger Weidegebiete."
+    },
+    {
+     "no": "Av hensyn til fuglelivet ble prosjektet stoppet.",
+     "de": "Aus Rücksicht auf die Vogelwelt wurde das Projekt gestoppt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi må ta hensyn på naturen.",
+     "right": "Vi må ta hensyn til naturen.",
+     "why": "hensyn til."
+    },
+    {
+     "wrong": "Det går på kostnad av naturen.",
+     "right": "Det går på bekostning av naturen.",
+     "why": "på bekostning av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vindkraft",
+   "gender": "m",
+   "translation": "Windkraft",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vindkraft er omstridt i Norge.",
+   "exampleTranslation": "Windkraft ist in Norwegen umstritten."
+  },
+  {
+   "word": "villmark",
+   "gender": "m",
+   "translation": "Wildnis",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det finnes lite urørt villmark igjen.",
+   "exampleTranslation": "Es gibt nur noch wenig unberührte Wildnis."
+  },
+  {
+   "word": "reindrift",
+   "gender": "m",
+   "translation": "Rentierzucht",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Reindrift er viktig for samisk kultur.",
+   "exampleTranslation": "Rentierzucht ist wichtig für die samische Kultur."
+  },
+  {
+   "word": "hensyn",
+   "gender": "n",
+   "translation": "Rücksicht, Gesichtspunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hensynet",
+    "indefPl": "hensyn",
+    "defPl": "hensynene"
+   },
+   "example": "Vi må ta mange hensyn.",
+   "exampleTranslation": "Wir müssen auf vieles Rücksicht nehmen."
+  },
+  {
+   "word": "inngrep",
+   "gender": "n",
+   "translation": "Eingriff",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "inngrepet",
+    "indefPl": "inngrep",
+    "defPl": "inngrepene"
+   },
+   "example": "Veien er et stort inngrep i naturen.",
+   "exampleTranslation": "Die Straße ist ein großer Eingriff in die Natur."
+  },
+  {
+   "word": "ulempe",
+   "gender": "m",
+   "translation": "Nachteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulempen",
+    "indefPl": "ulemper",
+    "defPl": "ulempene"
+   },
+   "example": "Hva er ulempene?",
+   "exampleTranslation": "Was sind die Nachteile?"
+  },
+  {
+   "word": "omstridt",
+   "translation": "umstritten",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "omstridt",
+    "plural": "omstridte"
+   },
+   "example": "Saken er svært omstridt.",
+   "exampleTranslation": "Die Sache ist sehr umstritten."
+  },
+  {
+   "word": "urørt",
+   "translation": "unberührt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "urørt",
+    "plural": "urørte"
+   },
+   "example": "Vi vil bevare urørt natur.",
+   "exampleTranslation": "Wir wollen unberührte Natur bewahren."
+  },
+  {
+   "word": "bevare",
+   "translation": "bewahren, erhalten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bevarer",
+    "preteritum": "bevarte",
+    "perfektum": "har bevart"
+   },
+   "example": "Vi må bevare naturen for framtidige generasjoner.",
+   "exampleTranslation": "Wir müssen die Natur für künftige Generationen bewahren."
+  },
+  {
+   "word": "veie opp mot",
+   "translation": "abwägen gegen",
+   "partOfSpeech": "phrase",
+   "example": "Fordelene må veies opp mot ulempene.",
+   "exampleTranslation": "Die Vorteile müssen gegen die Nachteile abgewogen werden."
+  },
+  {
+   "word": "gå på bekostning av",
+   "translation": "auf Kosten von etwas gehen",
+   "partOfSpeech": "phrase",
+   "example": "Det skal ikke gå på bekostning av sikkerheten.",
+   "exampleTranslation": "Das soll nicht auf Kosten der Sicherheit gehen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det handler om å finne en balanse mellom vern og bruk.",
+   "de": "Es geht darum, eine Balance zwischen Schutz und Nutzung zu finden."
+  },
+  {
+   "no": "Høyesterett slo fast at turbinene var ulovlige.",
+   "de": "Das Oberste Gericht stellte fest, dass die Turbinen rechtswidrig waren."
+  },
+  {
+   "no": "Mange mener at havvind er et bedre alternativ enn vindkraft på land.",
+   "de": "Viele meinen, dass Offshore-Wind eine bessere Alternative ist als Windkraft an Land."
+  },
+  {
+   "no": "Beslutningen ble tatt til fordel for industrien.",
+   "de": "Die Entscheidung wurde zugunsten der Industrie getroffen."
+  },
+  {
+   "no": "Det finnes ingen enkle svar på dette.",
+   "de": "Darauf gibt es keine einfachen Antworten."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Folkemøtet",
+   "situation": "Auf einer Bürgerversammlung wird über einen Windpark diskutiert.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Utbygger",
+    "B": "Innbygger"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vindparken vil gi strøm til 40 000 husstander og 30 nye arbeidsplasser.",
+     "translation": "Der Windpark wird Strom für 40 000 Haushalte und 30 neue Arbeitsplätze bringen."
+    },
+    {
+     "speaker": "B",
+     "text": "Men det går på bekostning av et av de siste urørte områdene i kommunen.",
+     "translation": "Aber das geht auf Kosten eines der letzten unberührten Gebiete der Gemeinde."
+    },
+    {
+     "speaker": "A",
+     "text": "Vi har tatt hensyn til det. Turbinene plasseres langt fra turstiene.",
+     "translation": "Darauf haben wir Rücksicht genommen. Die Turbinen werden weit von den Wanderwegen aufgestellt."
+    },
+    {
+     "speaker": "B",
+     "text": "Og reindrifta? Området er vinterbeite for reinen.",
+     "translation": "Und die Rentierzucht? Das Gebiet ist Winterweide für die Rentiere."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er et viktig hensyn som må veies opp mot behovet for fornybar energi.",
+     "translation": "Das ist ein wichtiger Gesichtspunkt, der gegen den Bedarf an erneuerbarer Energie abgewogen werden muss."
+    },
+    {
+     "speaker": "B",
+     "text": "Etter Fosen-dommen burde dere vite at det ikke er nok å love noe.",
+     "translation": "Nach dem Fosen-Urteil solltet ihr wissen, dass es nicht reicht, etwas zu versprechen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M22-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Vi må ta hensyn ___ naturen.",
+   "sentenceTranslation": "Wir müssen Rücksicht auf die Natur nehmen.",
+   "options": [
+    "til",
+    "på",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Det skal ikke gå på bekostning ___ sikkerheten.",
+   "sentenceTranslation": "Das soll nicht auf Kosten der Sicherheit gehen.",
+   "options": [
+    "av",
+    "for",
+    "til"
+   ],
+   "answer": "av",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E03",
+   "type": "choose_preposition",
+   "sentence": "Fordelene må veies opp ___ ulempene.",
+   "sentenceTranslation": "Die Vorteile müssen gegen die Nachteile abgewogen werden.",
+   "options": [
+    "mot",
+    "med",
+    "til"
+   ],
+   "answer": "mot",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E04",
+   "type": "choose_preposition",
+   "sentence": "Beslutningen ble tatt til fordel ___ industrien.",
+   "sentenceTranslation": "Die Entscheidung wurde zugunsten der Industrie getroffen.",
+   "options": [
+    "for",
+    "av",
+    "til"
+   ],
+   "answer": "for",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E05",
+   "type": "choose_word",
+   "sentence": "Av ___ til fuglelivet ble prosjektet stoppet.",
+   "sentenceTranslation": "Aus Rücksicht auf die Vogelwelt wurde das Projekt gestoppt.",
+   "options": [
+    "hensyn",
+    "hensynet",
+    "hensikt"
+   ],
+   "answer": "hensyn",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E06",
+   "type": "choose_word",
+   "sentence": "Saken er svært ___.",
+   "sentenceTranslation": "Die Sache ist sehr umstritten.",
+   "options": [
+    "omstridt",
+    "omstridd",
+    "omstrid"
+   ],
+   "answer": "omstridt",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E07",
+   "type": "choose_word",
+   "prompt": "Haltung",
+   "question": "Welcher Satz drückt eine ausgewogene Haltung aus?",
+   "questionLang": "de",
+   "options": [
+    "Det handler om å finne en balanse mellom vern og bruk.",
+    "Natur er viktigere enn alt.",
+    "Vi må bygge overalt."
+   ],
+   "answer": "Det handler om å finne en balanse mellom vern og bruk.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Worum ging es im Fosen-Fall?",
+   "questionLang": "de",
+   "options": [
+    "Windkraftanlagen verletzten Rechte samischer Rentierzüchter.",
+    "Eine Ölplattform explodierte.",
+    "Ein Nationalpark wurde gegründet."
+   ],
+   "answer": "Windkraftanlagen verletzten Rechte samischer Rentierzüchter.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E09",
+   "type": "fix_error",
+   "question": "Vi må ta hensyn på de som bor der.",
+   "accepted": [
+    "Vi må ta hensyn til de som bor der."
+   ],
+   "errorKind": "preposition",
+   "explanation": "hensyn til.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E10",
+   "type": "fix_error",
+   "question": "Det går på kostnad av naturen.",
+   "accepted": [
+    "Det går på bekostning av naturen."
+   ],
+   "errorKind": "word",
+   "explanation": "på bekostning av.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E11",
+   "type": "fix_error",
+   "question": "Vi må veie fordelene mot opp ulempene.",
+   "accepted": [
+    "Vi må veie fordelene opp mot ulempene."
+   ],
+   "errorKind": "order",
+   "explanation": "veie … opp mot.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die Straße ist ein großer Eingriff in die Natur.",
+   "accepted": [
+    "Veien er et stort inngrep i naturen."
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E13",
+   "type": "translate_to_no",
+   "question": "Was sind die Nachteile?",
+   "accepted": [
+    "Hva er ulempene?"
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E14",
+   "type": "translate_to_no",
+   "question": "Wir müssen die Natur für künftige Generationen bewahren.",
+   "accepted": [
+    "Vi må bevare naturen for framtidige generasjoner.",
+    "Vi må bevare naturen for fremtidige generasjoner."
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E15",
+   "type": "translate_to_de",
+   "question": "Det handler om å finne en balanse mellom vern og bruk.",
+   "accepted": [
+    "Es geht darum, eine Balance zwischen Schutz und Nutzung zu finden."
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E16",
+   "type": "word_input",
+   "question": "Eingriff",
+   "accepted": [
+    "inngrep"
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E17",
+   "type": "word_input",
+   "question": "umstritten",
+   "accepted": [
+    "omstridt"
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E18",
+   "type": "word_input",
+   "question": "Nachteil",
+   "accepted": [
+    "ulempe"
+   ],
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vindkraft er jo fornybar. Hvorfor er du imot?",
+     "translation": "Windkraft ist doch erneuerbar. Warum bist du dagegen?"
+    }
+   ],
+   "options": [
+    "Jeg er ikke imot, men det må ikke gå på bekostning av urørt natur.",
+    "Fordi jeg liker vind.",
+    "Det har jeg ikke hensyn til."
+   ],
+   "answer": "Jeg er ikke imot, men det må ikke gå på bekostning av urørt natur.",
+   "rule": "B2-avveining"
+  },
+  {
+   "id": "B2-M22-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie viele Haushalte soll der Windpark versorgen?",
+   "audio": "Vindparken vil gi strøm til 40 000 husstander.",
+   "options": [
+    "40 000",
+    "4000",
+    "400 000"
+   ],
+   "answer": "40 000"
+  },
+  {
+   "id": "B2-M22-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wofür ist das Gebiet wichtig?",
+   "audio": "Området er vinterbeite for reinen.",
+   "options": [
+    "Als Winterweide für Rentiere",
+    "Als Skigebiet",
+    "Als Fischgebiet"
+   ],
+   "answer": "Als Winterweide für Rentiere"
+  },
+  {
+   "id": "B2-M22-L03-E22",
+   "type": "dictation",
+   "audio": "Vi må veie fordelene opp mot ulempene.",
+   "explanation": "Wir müssen die Vorteile gegen die Nachteile abwägen."
+  },
+  {
+   "id": "B2-M22-L03-E23",
+   "type": "dictation",
+   "audio": "Av hensyn til fuglelivet ble prosjektet stoppet.",
+   "explanation": "Aus Rücksicht auf die Vogelwelt wurde das Projekt gestoppt."
+  },
+  {
+   "id": "B2-M22-L03-E24",
+   "type": "write_essay",
+   "task": "Soll in einem unberührten Berggebiet ein Windpark gebaut werden? Schreibe einen ausgewogenen Text (120–150 Wörter), der Interessen abwägt und mit einer begründeten Meinung endet.",
+   "useWords": [
+    "veie opp mot",
+    "gå på bekostning av",
+    "ta hensyn til",
+    "til fordel for",
+    "finne en balanse",
+    "etter en samlet vurdering"
+   ],
+   "sample": "Norge trenger mer fornybar energi for å nå klimamålene, og vindkraft kan gi mye strøm. En vindpark kan også gi nye arbeidsplasser og inntekter til kommunen. På den andre siden er utbyggingen et stort inngrep i naturen. Veier, turbiner og kraftlinjer går på bekostning av urørte områder, fugleliv og friluftsliv. I mange områder må man også ta hensyn til reindrifta og samiske rettigheter, slik Fosen-saken viste. Vi må derfor veie behovet for strøm opp mot verdien av naturen. Etter en samlet vurdering mener jeg at vi ikke bør bygge i de siste urørte områdene. Det er bedre å satse på havvind, energieffektivisering og områder som allerede er bygget ut. Det handler om å finne en balanse mellom vern og bruk.",
+   "criteria": [
+    "Beide Seiten.",
+    "Abwägungsausdrücke.",
+    "Begründeter Schluss."
+   ],
+   "minWords": 110
+  },
+  {
+   "id": "B2-M22-L03-E25",
+   "type": "speak_record",
+   "text": "Vi må veie behovet for strøm opp mot verdien av naturen.",
+   "translation": "Wir müssen den Strombedarf gegen den Wert der Natur abwägen."
+  }
+ ]
+}
