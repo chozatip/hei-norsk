@@ -1,0 +1,576 @@
+{
+ "id": "B2-M13-L02",
+ "level": "B2",
+ "module": 13,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Få eller motta? Wörter in zwei Registern",
+ "objectives": [
+  "Formelle und informelle Synonyme unterscheiden",
+  "Wörter passend für Behördenbrief oder Gespräch wählen",
+  "Formelle Texte verstehen und in Alltagssprache übertragen"
+ ],
+ "prerequisites": [
+  "B2-M13-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-register-ord",
+   "title": "Formelle und informelle Wortpaare",
+   "explanation": [
+    "Viele Alltagswörter haben ein formelleres Gegenstück: få → motta (erhalten), kjøpe → anskaffe (anschaffen), hjelpe → bistå (beistehen), begynne → påbegynne (beginnen), slutte → avslutte (beenden), spørre → forespørre (anfragen).",
+    "Weitere: før → tidligere / forut for; nå → for tiden / per i dag; fordi → ettersom / da; men → imidlertid; derfor → følgelig; om → angående / vedrørende (betreffend).",
+    "Das formelle Register findet man in Gesetzen, Behördenbriefen, Verträgen und wissenschaftlichen Texten.",
+    "Im modernen Norwegisch (Klarspråk) bevorzugt man auch in offiziellen Texten oft die einfache Form. Zu viele formelle Wörter wirken bürokratisch.",
+    "Für B2 wichtig: die formellen Wörter VERSTEHEN und in eigenen formellen Texten gezielt (nicht übertrieben) einsetzen."
+   ],
+   "table": {
+    "head": [
+     "informell",
+     "formell",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "få",
+      "motta",
+      "erhalten"
+     ],
+     [
+      "hjelpe",
+      "bistå",
+      "unterstützen"
+     ],
+     [
+      "kjøpe",
+      "anskaffe",
+      "anschaffen"
+     ],
+     [
+      "om",
+      "angående / vedrørende",
+      "betreffend"
+     ],
+     [
+      "men",
+      "imidlertid",
+      "jedoch"
+     ],
+     [
+      "derfor",
+      "følgelig",
+      "folglich"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har mottatt Deres henvendelse angående husleie.",
+     "de": "Wir haben Ihre Anfrage bezüglich der Miete erhalten."
+    },
+    {
+     "no": "Kommunen kan bistå med søknaden.",
+     "de": "Die Gemeinde kann beim Antrag unterstützen."
+    },
+    {
+     "no": "Søknaden ble imidlertid avslått.",
+     "de": "Der Antrag wurde jedoch abgelehnt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hei Ola! Jeg har mottatt meldingen din vedrørende pizza i kveld.",
+     "right": "Hei Ola! Jeg fikk meldingen din om pizza i kveld.",
+     "why": "Formelle Wörter wirken unter Freunden komisch."
+    },
+    {
+     "wrong": "Imidlertid jeg er syk.",
+     "right": "Jeg er imidlertid syk.",
+     "why": "imidlertid steht meist im Mittelfeld."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "motta",
+   "translation": "erhalten (formell)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mottar",
+    "preteritum": "mottok",
+    "perfektum": "har mottatt"
+   },
+   "example": "Vi har mottatt betalingen.",
+   "exampleTranslation": "Wir haben die Zahlung erhalten."
+  },
+  {
+   "word": "bistå",
+   "translation": "beistehen, unterstützen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bistår",
+    "preteritum": "bisto",
+    "perfektum": "har bistått"
+   },
+   "example": "Advokaten bistår deg i saken.",
+   "exampleTranslation": "Der Anwalt unterstützt dich in dem Fall."
+  },
+  {
+   "word": "anskaffe",
+   "translation": "anschaffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anskaffer",
+    "preteritum": "anskaffet",
+    "perfektum": "har anskaffet"
+   },
+   "example": "Skolen skal anskaffe nye PC-er.",
+   "exampleTranslation": "Die Schule soll neue PCs anschaffen."
+  },
+  {
+   "word": "avslutte",
+   "translation": "beenden, abschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avslutter",
+    "preteritum": "avsluttet",
+    "perfektum": "har avsluttet"
+   },
+   "example": "Møtet ble avsluttet klokka tre.",
+   "exampleTranslation": "Die Sitzung wurde um drei beendet."
+  },
+  {
+   "word": "avslå",
+   "translation": "ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avslår",
+    "preteritum": "avslo",
+    "perfektum": "har avslått"
+   },
+   "example": "Søknaden ble avslått.",
+   "exampleTranslation": "Der Antrag wurde abgelehnt."
+  },
+  {
+   "word": "imidlertid",
+   "translation": "jedoch",
+   "partOfSpeech": "adv",
+   "example": "Det er imidlertid for sent.",
+   "exampleTranslation": "Es ist jedoch zu spät."
+  },
+  {
+   "word": "følgelig",
+   "translation": "folglich",
+   "partOfSpeech": "adv",
+   "example": "Følgelig må vi endre planen.",
+   "exampleTranslation": "Folglich müssen wir den Plan ändern."
+  },
+  {
+   "word": "angående",
+   "translation": "betreffend, bezüglich",
+   "partOfSpeech": "prep",
+   "example": "Jeg skriver angående fakturaen.",
+   "exampleTranslation": "Ich schreibe bezüglich der Rechnung."
+  },
+  {
+   "word": "ettersom",
+   "translation": "da, weil (formell)",
+   "partOfSpeech": "konj",
+   "example": "Ettersom fristen er ute, kan vi ikke behandle saken.",
+   "exampleTranslation": "Da die Frist abgelaufen ist, können wir den Fall nicht bearbeiten."
+  },
+  {
+   "word": "henvendelse",
+   "gender": "m",
+   "translation": "Anfrage, Anliegen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "henvendelsen",
+    "indefPl": "henvendelser",
+    "defPl": "henvendelsene"
+   },
+   "example": "Takk for din henvendelse.",
+   "exampleTranslation": "Danke für Ihre Anfrage."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ettersom du ikke har betalt, sender vi en purring.",
+   "de": "Da Sie nicht bezahlt haben, schicken wir eine Mahnung."
+  },
+  {
+   "no": "Angående møtet: Vi flytter det til torsdag.",
+   "de": "Bezüglich der Besprechung: Wir verlegen sie auf Donnerstag."
+  },
+  {
+   "no": "Kurset avsluttes med en eksamen.",
+   "de": "Der Kurs schließt mit einer Prüfung ab."
+  },
+  {
+   "no": "Vi har imidlertid ikke mottatt dokumentene.",
+   "de": "Wir haben die Unterlagen jedoch nicht erhalten."
+  },
+  {
+   "no": "Følgelig blir prisen høyere.",
+   "de": "Folglich wird der Preis höher."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M13-L02-E01",
+   "type": "reading",
+   "title": "Brev fra Lånekassen",
+   "text": [
+    {
+     "no": "Vi viser til din henvendelse angående tilbakebetaling av studielån.",
+     "de": "Wir beziehen uns auf Ihre Anfrage bezüglich der Rückzahlung des Studienkredits."
+    },
+    {
+     "no": "Vi har mottatt dokumentasjon på at du er arbeidsledig.",
+     "de": "Wir haben Unterlagen erhalten, dass Sie arbeitslos sind."
+    },
+    {
+     "no": "Ettersom inntekten din er lav, kan du søke om betalingsutsettelse.",
+     "de": "Da Ihr Einkommen niedrig ist, können Sie einen Zahlungsaufschub beantragen."
+    },
+    {
+     "no": "Søknaden må imidlertid sendes innen 30 dager.",
+     "de": "Der Antrag muss jedoch innerhalb von 30 Tagen gesendet werden."
+    },
+    {
+     "no": "Har du spørsmål, kan saksbehandleren bistå deg.",
+     "de": "Wenn Sie Fragen haben, kann der Sachbearbeiter Ihnen helfen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worum geht es in dem Brief?",
+     "options": [
+      "Um die Rückzahlung eines Studienkredits",
+      "Um eine Steuererklärung",
+      "Um eine Wohnung"
+     ],
+     "answer": "Um die Rückzahlung eines Studienkredits"
+    },
+    {
+     "q": "Was kann man beantragen?",
+     "options": [
+      "Einen Zahlungsaufschub",
+      "Einen neuen Kredit",
+      "Ein Stipendium"
+     ],
+     "answer": "Einen Zahlungsaufschub"
+    },
+    {
+     "q": "Was bedeutet «bistå» hier?",
+     "options": [
+      "helfen",
+      "ablehnen",
+      "bezahlen"
+     ],
+     "answer": "helfen"
+    }
+   ]
+  },
+  {
+   "id": "B2-M13-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi har ___ betalingen. (formell)",
+   "sentenceTranslation": "Wir haben die Zahlung erhalten.",
+   "options": [
+    "mottatt",
+    "fått tak i",
+    "tatt"
+   ],
+   "answer": "mottatt",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg skriver ___ fakturaen.",
+   "sentenceTranslation": "Ich schreibe bezüglich der Rechnung.",
+   "options": [
+    "angående",
+    "angå",
+    "om å"
+   ],
+   "answer": "angående",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E04",
+   "type": "choose_word",
+   "sentence": "Søknaden ble ___.",
+   "sentenceTranslation": "Der Antrag wurde abgelehnt.",
+   "options": [
+    "avslått",
+    "avslutt",
+    "avslo"
+   ],
+   "answer": "avslått",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er ___ for sent.",
+   "sentenceTranslation": "Es ist jedoch zu spät.",
+   "options": [
+    "imidlertid",
+    "følgelig",
+    "ettersom"
+   ],
+   "answer": "imidlertid",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E06",
+   "type": "choose_word",
+   "sentence": "___ fristen er ute, kan vi ikke hjelpe.",
+   "sentenceTranslation": "Da die Frist abgelaufen ist, können wir nicht helfen.",
+   "options": [
+    "Ettersom",
+    "Imidlertid",
+    "Angående"
+   ],
+   "answer": "Ettersom",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E07",
+   "type": "choose_word",
+   "sentence": "Takk for din ___.",
+   "sentenceTranslation": "Danke für Ihre Anfrage.",
+   "options": [
+    "henvendelse",
+    "henvisning",
+    "vending"
+   ],
+   "answer": "henvendelse",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E08",
+   "type": "word_input",
+   "question": "formell für «hjelpe»",
+   "questionNote": "informell → formell",
+   "accepted": [
+    "bistå"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E09",
+   "type": "word_input",
+   "question": "formell für «kjøpe»",
+   "questionNote": "informell → formell",
+   "accepted": [
+    "anskaffe"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E10",
+   "type": "word_input",
+   "question": "formell für «derfor»",
+   "questionNote": "informell → formell",
+   "accepted": [
+    "følgelig"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E11",
+   "type": "make_question",
+   "prompt": "informell",
+   "question": "Vi har mottatt Deres henvendelse angående parkering.",
+   "questionNote": "Schreibe in Alltagssprache (du-Form).",
+   "accepted": [
+    "Vi har fått spørsmålet ditt om parkering.",
+    "Vi har fått meldingen din om parkering.",
+    "Vi har fått henvendelsen din om parkering."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E12",
+   "type": "make_question",
+   "prompt": "informell",
+   "question": "Ettersom du ikke har betalt, påløper et gebyr.",
+   "questionNote": "Schreibe in Alltagssprache.",
+   "accepted": [
+    "Fordi du ikke har betalt, må du betale et gebyr.",
+    "Siden du ikke har betalt, må du betale et gebyr.",
+    "Du har ikke betalt, så du må betale et gebyr."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E13",
+   "type": "fix_error",
+   "question": "Hei mamma! Jeg har mottatt pakken din, følgelig er jeg glad.",
+   "accepted": [
+    "Hei mamma! Jeg har fått pakken din, så jeg er glad."
+   ],
+   "errorKind": "style",
+   "explanation": "Familie: informell.",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E14",
+   "type": "fix_error",
+   "question": "Imidlertid vi har ikke fått svar.",
+   "accepted": [
+    "Vi har imidlertid ikke fått svar."
+   ],
+   "errorKind": "order",
+   "explanation": "imidlertid im Mittelfeld.",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E15",
+   "type": "fix_error",
+   "question": "Jeg skriver angående om leiligheten.",
+   "accepted": [
+    "Jeg skriver angående leiligheten."
+   ],
+   "errorKind": "extra",
+   "explanation": "angående = om.",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E16",
+   "type": "translate_to_no",
+   "question": "Wir haben die Unterlagen jedoch nicht erhalten.",
+   "accepted": [
+    "Vi har imidlertid ikke mottatt dokumentene."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E17",
+   "type": "translate_to_no",
+   "question": "Der Anwalt unterstützt dich.",
+   "accepted": [
+    "Advokaten bistår deg."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E18",
+   "type": "translate_to_no",
+   "question": "Folglich müssen wir den Plan ändern.",
+   "accepted": [
+    "Følgelig må vi endre planen."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E19",
+   "type": "translate_to_de",
+   "question": "Ettersom inntekten din er lav, kan du søke om betalingsutsettelse.",
+   "accepted": [
+    "Da dein Einkommen niedrig ist, kannst du einen Zahlungsaufschub beantragen.",
+    "Da Ihr Einkommen niedrig ist, können Sie einen Zahlungsaufschub beantragen."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E20",
+   "type": "word_input",
+   "question": "Anfrage",
+   "accepted": [
+    "henvendelse"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E21",
+   "type": "word_input",
+   "question": "ablehnen",
+   "accepted": [
+    "avslå"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E22",
+   "type": "word_input",
+   "question": "jedoch",
+   "accepted": [
+    "imidlertid"
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M13-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Was kann man laut Brief beantragen?",
+   "audio": "Du kan søke om betalingsutsettelse.",
+   "options": [
+    "Zahlungsaufschub",
+    "Neues Darlehen",
+    "Steuerrückzahlung"
+   ],
+   "answer": "Zahlungsaufschub"
+  },
+  {
+   "id": "B2-M13-L02-E24",
+   "type": "listen_choice",
+   "prompt": "Bis wann muss der Antrag kommen?",
+   "audio": "Søknaden må imidlertid sendes innen 30 dager.",
+   "options": [
+    "Innerhalb von 30 Tagen",
+    "Innerhalb von 3 Tagen",
+    "Bis Jahresende"
+   ],
+   "answer": "Innerhalb von 30 Tagen"
+  },
+  {
+   "id": "B2-M13-L02-E25",
+   "type": "dictation",
+   "audio": "Vi har imidlertid ikke mottatt dokumentene.",
+   "explanation": "Wir haben die Unterlagen jedoch nicht erhalten."
+  },
+  {
+   "id": "B2-M13-L02-E26",
+   "type": "dictation",
+   "audio": "Jeg skriver angående fakturaen fra mars.",
+   "explanation": "Ich schreibe bezüglich der Rechnung vom März."
+  },
+  {
+   "id": "B2-M13-L02-E27",
+   "type": "retell",
+   "task": "Erkläre einer Freundin den Brief von Lånekassen in einfacher Alltagssprache (5–6 Sätze, du-Form, ohne formelle Wörter).",
+   "useWords": [
+    "fått",
+    "fordi",
+    "men",
+    "hjelpe",
+    "om"
+   ],
+   "sample": "Du har fått et brev fra Lånekassen om studielånet ditt. De har fått papirene som viser at du er arbeidsledig. Fordi du tjener lite nå, kan du søke om å vente med å betale. Men du må sende søknaden innen 30 dager. Hvis du lurer på noe, kan du ringe dem, og de hjelper deg.",
+   "criteria": [
+    "Alle Informationen.",
+    "Konsequent informell."
+   ],
+   "text": [
+    "Vi viser til din henvendelse angående tilbakebetaling av studielån.",
+    "Vi har mottatt dokumentasjon på at du er arbeidsledig.",
+    "Ettersom inntekten din er lav, kan du søke om betalingsutsettelse.",
+    "Søknaden må imidlertid sendes innen 30 dager.",
+    "Har du spørsmål, kan saksbehandleren bistå deg."
+   ]
+  },
+  {
+   "id": "B2-M13-L02-E28",
+   "type": "speak_record",
+   "text": "Vi har imidlertid ikke mottatt svar angående søknaden.",
+   "translation": "Wir haben jedoch keine Antwort bezüglich des Antrags erhalten."
+  }
+ ]
+}

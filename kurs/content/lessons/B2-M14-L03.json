@@ -1,0 +1,577 @@
+{
+ "id": "B2-M14-L03",
+ "level": "B2",
+ "module": 14,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hersketeknikker og stråmenn",
+ "objectives": [
+  "Unfaire Argumentationsstrategien erkennen",
+  "Die fünf «Herrschaftstechniken» nach Berit Ås kennen",
+  "Sachlich auf unfaire Argumente reagieren"
+ ],
+ "prerequisites": [
+  "B2-M14-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-argumentfeil",
+   "title": "Schwache Argumente und Herrschaftstechniken",
+   "explanation": [
+    "Stråmann (Strohmann): Man verzerrt das Argument des Gegners und greift die Verzerrung an. – A: Vi bør ha færre biler i sentrum. B: Så du vil forby alle biler?",
+    "Generalisering: Ein Einzelfall wird verallgemeinert: Naboen min fikk aldri jobb, så utdanning er bortkastet.",
+    "Angrep på personen (ad hominem): Hva vet du om det? Du er jo bare student.",
+    "«Alle vet at …»: eine Behauptung ohne Beleg, die als selbstverständlich hingestellt wird.",
+    "Die norwegische Sozialpsychologin Berit Ås beschrieb fünf Hersketeknikker (Herrschaftstechniken): usynliggjøring (unsichtbar machen), latterliggjøring (lächerlich machen), tilbakeholdelse av informasjon (Informationen zurückhalten), fordobbelt avstraffelse (doppelte Bestrafung: man macht es nie richtig), påføring av skyld og skam (Schuld und Scham zuweisen).",
+    "Reagieren: Det var ikke det jeg sa. – La meg få snakke ferdig. – Kan vi holde oss til saken? – Hva er belegget for det?"
+   ],
+   "table": {
+    "head": [
+     "Technik",
+     "Beispiel",
+     "Reaktion"
+    ],
+    "rows": [
+     [
+      "Stråmann",
+      "Så du vil forby alt?",
+      "Det var ikke det jeg sa."
+     ],
+     [
+      "Generalisering",
+      "Alle innvandrere …",
+      "Det gjelder ikke alle."
+     ],
+     [
+      "Personangriff",
+      "Du er jo bare student.",
+      "Kan vi holde oss til saken?"
+     ],
+     [
+      "Latterliggjøring",
+      "Hehe, søtt forslag.",
+      "Jeg mener det seriøst."
+     ],
+     [
+      "Usynliggjøring",
+      "überhören, ignorieren",
+      "Jeg sa det samme for fem minutter siden."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Du vil altså at alle skal sykle til jobb? – Nei, det var ikke det jeg sa.",
+     "de": "– Du willst also, dass alle mit dem Rad zur Arbeit fahren? – Nein, das habe ich nicht gesagt."
+    },
+    {
+     "no": "Kan vi holde oss til saken i stedet for å angripe hverandre?",
+     "de": "Können wir bei der Sache bleiben, statt uns gegenseitig anzugreifen?"
+    },
+    {
+     "no": "Hva er belegget for at «alle vet» det?",
+     "de": "Was ist der Beleg dafür, dass «alle es wissen»?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du er dum, derfor tar du feil.",
+     "right": "Jeg er uenig, fordi tallene viser noe annet.",
+     "why": "Sachlich statt persönlich."
+    },
+    {
+     "wrong": "Alle vet at …",
+     "right": "Ifølge en studie fra …",
+     "why": "Beleg statt Behauptung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hersketeknikk",
+   "gender": "m",
+   "translation": "Herrschaftstechnik",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hersketeknikken",
+    "indefPl": "hersketeknikker",
+    "defPl": "hersketeknikkene"
+   },
+   "example": "Latterliggjøring er en hersketeknikk.",
+   "exampleTranslation": "Lächerlichmachen ist eine Herrschaftstechnik."
+  },
+  {
+   "word": "stråmann",
+   "gender": "m",
+   "translation": "Strohmann(-argument)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stråmannen",
+    "indefPl": "stråmenn",
+    "defPl": "stråmennene"
+   },
+   "example": "Det er et klassisk stråmannsargument.",
+   "exampleTranslation": "Das ist ein klassisches Strohmann-Argument."
+  },
+  {
+   "word": "generalisering",
+   "gender": "m",
+   "translation": "Verallgemeinerung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "generaliseringen",
+    "indefPl": "generaliseringer",
+    "defPl": "generaliseringene"
+   },
+   "example": "Det er en grov generalisering.",
+   "exampleTranslation": "Das ist eine grobe Verallgemeinerung."
+  },
+  {
+   "word": "sak",
+   "gender": "m",
+   "translation": "Sache, Angelegenheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saken",
+    "indefPl": "saker",
+    "defPl": "sakene"
+   },
+   "example": "La oss holde oss til saken.",
+   "exampleTranslation": "Lass uns bei der Sache bleiben."
+  },
+  {
+   "word": "latterliggjøre",
+   "translation": "lächerlich machen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "latterliggjør",
+    "preteritum": "latterliggjorde",
+    "perfektum": "har latterliggjort"
+   },
+   "example": "Han latterliggjorde forslaget.",
+   "exampleTranslation": "Er machte den Vorschlag lächerlich."
+  },
+  {
+   "word": "avbryte",
+   "translation": "unterbrechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avbryter",
+    "preteritum": "avbrøt",
+    "perfektum": "har avbrutt"
+   },
+   "example": "Ikke avbryt meg!",
+   "exampleTranslation": "Unterbrich mich nicht!"
+  },
+  {
+   "word": "angripe",
+   "translation": "angreifen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "angriper",
+    "preteritum": "angrep",
+    "perfektum": "har angrepet"
+   },
+   "example": "Hun angrep motstanderen personlig.",
+   "exampleTranslation": "Sie griff den Gegner persönlich an."
+  },
+  {
+   "word": "overse",
+   "translation": "übersehen, ignorieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overser",
+    "preteritum": "overså",
+    "perfektum": "har oversett"
+   },
+   "example": "Forslaget hennes ble oversett.",
+   "exampleTranslation": "Ihr Vorschlag wurde ignoriert."
+  },
+  {
+   "word": "saklig",
+   "translation": "sachlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "saklig",
+    "plural": "saklige"
+   },
+   "example": "Vær saklig!",
+   "exampleTranslation": "Bleib sachlich!"
+  },
+  {
+   "word": "holde seg til saken",
+   "translation": "bei der Sache bleiben",
+   "partOfSpeech": "phrase",
+   "example": "Kan vi holde oss til saken?",
+   "exampleTranslation": "Können wir bei der Sache bleiben?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "La meg få snakke ferdig, er du snill.",
+   "de": "Lass mich bitte ausreden."
+  },
+  {
+   "no": "Det er en grov generalisering å si at alle unge er late.",
+   "de": "Es ist eine grobe Verallgemeinerung zu sagen, dass alle Jungen faul sind."
+  },
+  {
+   "no": "Han latterliggjorde forslaget i stedet for å diskutere det.",
+   "de": "Er machte den Vorschlag lächerlich, statt ihn zu diskutieren."
+  },
+  {
+   "no": "Debatten ble usaklig da de begynte å angripe hverandre.",
+   "de": "Die Debatte wurde unsachlich, als sie anfingen, sich anzugreifen."
+  },
+  {
+   "no": "Jeg sa det samme for fem minutter siden, men det ble oversett.",
+   "de": "Ich habe vor fünf Minuten dasselbe gesagt, aber es wurde übersehen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M14-L03-E01",
+   "type": "reading",
+   "title": "Møtet som gikk galt",
+   "text": [
+    {
+     "no": "På avdelingsmøtet foreslo Amina at teamet skulle prøve hjemmekontor én dag i uka.",
+     "de": "In der Abteilungsbesprechung schlug Amina vor, dass das Team einen Tag pro Woche Homeoffice ausprobieren sollte."
+    },
+    {
+     "no": "Sjefen smilte: – Hehe, så du vil ligge på sofaen hele uka?",
+     "de": "Der Chef lächelte: – Hehe, du willst also die ganze Woche auf dem Sofa liegen?"
+    },
+    {
+     "no": "Amina svarte rolig: – Det var ikke det jeg sa. Jeg foreslo én dag i uka.",
+     "de": "Amina antwortete ruhig: – Das habe ich nicht gesagt. Ich habe einen Tag pro Woche vorgeschlagen."
+    },
+    {
+     "no": "Ti minutter senere foreslo kollegaen Petter det samme, og sjefen syntes det var en god idé.",
+     "de": "Zehn Minuten später schlug der Kollege Petter dasselbe vor, und der Chef fand es eine gute Idee."
+    },
+    {
+     "no": "Etter møtet sa Amina til en kollega: – Det var både stråmann, latterliggjøring og usynliggjøring på én gang!",
+     "de": "Nach der Besprechung sagte Amina zu einer Kollegin: – Das waren Strohmann, Lächerlichmachen und Unsichtbarmachen auf einmal!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was schlug Amina vor?",
+     "options": [
+      "Einen Tag Homeoffice pro Woche",
+      "Eine längere Mittagspause",
+      "Mehr Gehalt"
+     ],
+     "answer": "Einen Tag Homeoffice pro Woche"
+    },
+    {
+     "q": "Welche Technik benutzte der Chef zuerst?",
+     "options": [
+      "Strohmann und Lächerlichmachen",
+      "Informationen zurückhalten",
+      "Doppelte Bestrafung"
+     ],
+     "answer": "Strohmann und Lächerlichmachen"
+    },
+    {
+     "q": "Was passierte zehn Minuten später?",
+     "options": [
+      "Petter schlug dasselbe vor und bekam Zustimmung.",
+      "Amina verließ die Besprechung.",
+      "Der Chef entschuldigte sich."
+     ],
+     "answer": "Petter schlug dasselbe vor und bekam Zustimmung."
+    }
+   ]
+  },
+  {
+   "id": "B2-M14-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det var ikke det jeg ___.",
+   "sentenceTranslation": "Das habe ich nicht gesagt.",
+   "options": [
+    "sa",
+    "si",
+    "sier"
+   ],
+   "answer": "sa",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E03",
+   "type": "choose_word",
+   "sentence": "Kan vi holde oss til ___?",
+   "sentenceTranslation": "Können wir bei der Sache bleiben?",
+   "options": [
+    "saken",
+    "sakene",
+    "sak"
+   ],
+   "answer": "saken",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E04",
+   "type": "choose_word",
+   "sentence": "La meg få snakke ___.",
+   "sentenceTranslation": "Lass mich ausreden.",
+   "options": [
+    "ferdig",
+    "ferdige",
+    "slutt"
+   ],
+   "answer": "ferdig",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E05",
+   "type": "choose_word",
+   "sentence": "Ikke ___ meg!",
+   "sentenceTranslation": "Unterbrich mich nicht!",
+   "options": [
+    "avbryt",
+    "avbryte",
+    "avbrøt"
+   ],
+   "answer": "avbryt",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vær ___!",
+   "sentenceTranslation": "Bleib sachlich!",
+   "options": [
+    "saklig",
+    "sakelig",
+    "saken"
+   ],
+   "answer": "saklig",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E07",
+   "type": "choose_word",
+   "sentence": "Forslaget hennes ble ___.",
+   "sentenceTranslation": "Ihr Vorschlag wurde ignoriert.",
+   "options": [
+    "oversett",
+    "oversatt",
+    "oversa"
+   ],
+   "answer": "oversett",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E08",
+   "type": "choose_word",
+   "prompt": "Technik",
+   "question": "A: «Vi bør spise mindre kjøtt.» B: «Så du vil at alle skal bli veganere?» Welche Technik ist das?",
+   "questionLang": "de",
+   "options": [
+    "Strohmann",
+    "Generalisierung",
+    "Beleg"
+   ],
+   "answer": "Strohmann",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E09",
+   "type": "choose_word",
+   "prompt": "Technik",
+   "question": "«Hva vet du om økonomi? Du er jo sykepleier.» Welche Technik ist das?",
+   "questionLang": "de",
+   "options": [
+    "Angriff auf die Person",
+    "Strohmann",
+    "Konzession"
+   ],
+   "answer": "Angriff auf die Person",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E10",
+   "type": "choose_word",
+   "prompt": "Reaktion",
+   "question": "Welche Reaktion ist am sachlichsten?",
+   "questionLang": "de",
+   "options": [
+    "Hva er belegget for det?",
+    "Du er bare dum.",
+    "Alle vet at du tar feil."
+   ],
+   "answer": "Hva er belegget for det?",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Så du mener at vi skal stenge alle skolene?",
+     "translation": "Du meinst also, wir sollen alle Schulen schließen?"
+    }
+   ],
+   "options": [
+    "Nei, det var ikke det jeg sa.",
+    "Ja, alle vet det.",
+    "Du er jo bare lærer."
+   ],
+   "answer": "Nei, det var ikke det jeg sa.",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E12",
+   "type": "fix_error",
+   "question": "Du er jo bare student, så du tar feil.",
+   "accepted": [
+    "Jeg er uenig, fordi tallene viser noe annet."
+   ],
+   "errorKind": "style",
+   "explanation": "Sachlich statt persönlich.",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E13",
+   "type": "fix_error",
+   "question": "Alle vet at elbiler er dårlige.",
+   "accepted": [
+    "Ifølge en ny studie har elbiler noen ulemper."
+   ],
+   "errorKind": "style",
+   "explanation": "Beleg statt «alle vet».",
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E14",
+   "type": "translate_to_no",
+   "question": "Können wir bei der Sache bleiben?",
+   "accepted": [
+    "Kan vi holde oss til saken?"
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E15",
+   "type": "translate_to_no",
+   "question": "Lass mich bitte ausreden.",
+   "accepted": [
+    "La meg få snakke ferdig, er du snill.",
+    "La meg snakke ferdig, er du snill.",
+    "La meg få snakke ferdig."
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E16",
+   "type": "translate_to_no",
+   "question": "Das ist eine grobe Verallgemeinerung.",
+   "accepted": [
+    "Det er en grov generalisering."
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E17",
+   "type": "translate_to_de",
+   "question": "Han latterliggjorde forslaget i stedet for å diskutere det.",
+   "accepted": [
+    "Er machte den Vorschlag lächerlich, statt ihn zu diskutieren.",
+    "Er machte den Vorschlag lächerlich, anstatt ihn zu diskutieren."
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E18",
+   "type": "word_input",
+   "question": "Herrschaftstechnik",
+   "accepted": [
+    "hersketeknikk"
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E19",
+   "type": "word_input",
+   "question": "sachlich",
+   "accepted": [
+    "saklig"
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E20",
+   "type": "word_input",
+   "question": "lächerlich machen",
+   "accepted": [
+    "latterliggjøre"
+   ],
+   "rule": "B2-argumentfeil"
+  },
+  {
+   "id": "B2-M14-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie reagierte der Chef zuerst?",
+   "audio": "Hehe, så du vil ligge på sofaen hele uka?",
+   "options": [
+    "Er machte sich lustig.",
+    "Er stimmte zu.",
+    "Er fragte nach Zahlen."
+   ],
+   "answer": "Er machte sich lustig."
+  },
+  {
+   "id": "B2-M14-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wie antwortete Amina?",
+   "audio": "Det var ikke det jeg sa. Jeg foreslo én dag i uka.",
+   "options": [
+    "Ruhig und sachlich",
+    "Wütend",
+    "Gar nicht"
+   ],
+   "answer": "Ruhig und sachlich"
+  },
+  {
+   "id": "B2-M14-L03-E23",
+   "type": "dictation",
+   "audio": "Kan vi holde oss til saken?",
+   "explanation": "Können wir bei der Sache bleiben?"
+  },
+  {
+   "id": "B2-M14-L03-E24",
+   "type": "dictation",
+   "audio": "Det er en grov generalisering å si at alle unge er late.",
+   "explanation": "Es ist eine grobe Verallgemeinerung zu sagen, dass alle Jungen faul sind."
+  },
+  {
+   "id": "B2-M14-L03-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8–10 Zeilen) aus einer Diskussion (Arbeit, Familie, Verein), in der eine Person unfaire Techniken benutzt (Strohmann, Personangriff, Lächerlichmachen) und die andere jedes Mal sachlich reagiert.",
+   "useWords": [
+    "Det var ikke det jeg sa",
+    "Kan vi holde oss til saken?",
+    "La meg få snakke ferdig",
+    "Hva er belegget for det?"
+   ],
+   "sample": "A: Jeg synes vi bør ha flere grønnsaker i kantina. B: Så du vil at vi bare skal spise gress? A: Det var ikke det jeg sa. Jeg foreslår ett vegetarisk alternativ hver dag. B: Hehe, typisk deg. Du er jo så opptatt av helse. A: Kan vi holde oss til saken? B: Alle vet at folk vil ha kjøtt. A: Hva er belegget for det? I fjor svarte 60 prosent i undersøkelsen at de ønsker mer grønt. B: Men … A: La meg få snakke ferdig. Ett alternativ koster ikke mer og gir folk et valg.",
+   "criteria": [
+    "Drei unfaire Techniken.",
+    "Sachliche Reaktionen.",
+    "Realistischer Dialog."
+   ]
+  },
+  {
+   "id": "B2-M14-L03-E26",
+   "type": "speak_record",
+   "text": "Det var ikke det jeg sa. Kan vi holde oss til saken?",
+   "translation": "Das habe ich nicht gesagt. Können wir bei der Sache bleiben?"
+  }
+ ]
+}

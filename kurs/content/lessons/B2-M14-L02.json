@@ -1,0 +1,543 @@
+{
+ "id": "B2-M14-L02",
+ "level": "B2",
+ "module": 14,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Riktignok … men: Gegenargumente aufgreifen",
+ "objectives": [
+  "Gegenargumente einräumen und widerlegen",
+  "Konzessive Ausdrücke (riktignok, selv om, til tross for) sicher verwenden",
+  "Ausgewogen und überzeugend argumentieren"
+ ],
+ "prerequisites": [
+  "B2-M14-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-innrømmelse",
+   "title": "Einräumen und Widerlegen",
+   "explanation": [
+    "Wer ein Gegenargument zuerst einräumt und dann widerlegt, wirkt fair und überzeugend.",
+    "Einräumen: riktignok … men (zwar … aber): Det er riktignok dyrt, men det lønner seg. – Det er sant at … men … – Man kan hevde at … – Noen vil kanskje si at …",
+    "Widerlegen: men – likevel – på den annen side – derimot – det betyr ikke at … – Dette argumentet holder ikke, fordi …",
+    "Konzessive Konjunktionen: selv om (obwohl) + Nebensatz: Selv om det er dyrt, bør vi gjøre det. – til tross for (trotz) + Substantiv: Til tross for prisen kjøpte vi det.",
+    "Achtung Wortstellung: «riktignok» steht im Mittelfeld wie ikke: Det er riktignok dyrt. Am Satzanfang: Riktignok er det dyrt, men …"
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "einräumen",
+      "riktignok … men",
+      "Det er riktignok dyrt, men …"
+     ],
+     [
+      "einräumen",
+      "Det er sant at …",
+      "Det er sant at det tar tid."
+     ],
+     [
+      "Gegenposition",
+      "Noen vil si at …",
+      "Noen vil si at det er urealistisk."
+     ],
+     [
+      "widerlegen",
+      "Det betyr ikke at …",
+      "Det betyr ikke at det er umulig."
+     ],
+     [
+      "obwohl",
+      "selv om",
+      "Selv om det regner, går vi."
+     ],
+     [
+      "trotz",
+      "til tross for",
+      "Til tross for regnet gikk vi."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Elbiler er riktignok dyre, men de er billige i drift.",
+     "de": "E-Autos sind zwar teuer, aber im Betrieb günstig."
+    },
+    {
+     "no": "Noen vil si at bompenger rammer de fattige. Det betyr likevel ikke at vi bør fjerne dem.",
+     "de": "Manche werden sagen, dass Mautgebühren die Armen treffen. Das heißt aber nicht, dass wir sie abschaffen sollten."
+    },
+    {
+     "no": "Til tross for kritikken gikk prosjektet videre.",
+     "de": "Trotz der Kritik wurde das Projekt fortgesetzt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Til tross for at det regner. (ohne Hauptsatz)",
+     "right": "Til tross for at det regner, går vi ut.",
+     "why": "Hauptsatz fehlt."
+    },
+    {
+     "wrong": "Selv om det er dyrt, vi kjøper det.",
+     "right": "Selv om det er dyrt, kjøper vi det.",
+     "why": "Hauptsatz nach Nebensatz: Inversion."
+    },
+    {
+     "wrong": "Til tross for det regner …",
+     "right": "Til tross for at det regner …",
+     "why": "til tross for + at + Satz."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "riktignok",
+   "translation": "zwar",
+   "partOfSpeech": "adv",
+   "example": "Det er riktignok langt, men vakkert.",
+   "exampleTranslation": "Es ist zwar weit, aber schön."
+  },
+  {
+   "word": "derimot",
+   "translation": "dagegen, hingegen",
+   "partOfSpeech": "adv",
+   "example": "Han liker kaffe. Hun derimot drikker te.",
+   "exampleTranslation": "Er mag Kaffee. Sie hingegen trinkt Tee."
+  },
+  {
+   "word": "til tross for",
+   "translation": "trotz",
+   "partOfSpeech": "phrase",
+   "example": "Til tross for været dro vi på tur.",
+   "exampleTranslation": "Trotz des Wetters machten wir eine Tour."
+  },
+  {
+   "word": "på den annen side",
+   "translation": "andererseits",
+   "partOfSpeech": "phrase",
+   "example": "På den annen side er det dyrt.",
+   "exampleTranslation": "Andererseits ist es teuer."
+  },
+  {
+   "word": "det betyr ikke at",
+   "translation": "das heißt nicht, dass",
+   "partOfSpeech": "phrase",
+   "example": "Det betyr ikke at det er umulig.",
+   "exampleTranslation": "Das heißt nicht, dass es unmöglich ist."
+  },
+  {
+   "word": "innrømme",
+   "translation": "zugeben, einräumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innrømmer",
+    "preteritum": "innrømmet",
+    "perfektum": "har innrømmet"
+   },
+   "example": "Jeg må innrømme at du har et poeng.",
+   "exampleTranslation": "Ich muss zugeben, dass du einen Punkt hast."
+  },
+  {
+   "word": "motbevise",
+   "translation": "widerlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "motbeviser",
+    "preteritum": "motbeviste",
+    "perfektum": "har motbevist"
+   },
+   "example": "Studien motbeviste teorien.",
+   "exampleTranslation": "Die Studie widerlegte die Theorie."
+  },
+  {
+   "word": "ramme",
+   "translation": "treffen (negativ)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rammer",
+    "preteritum": "rammet",
+    "perfektum": "har rammet"
+   },
+   "example": "Krisen rammer de svakeste.",
+   "exampleTranslation": "Die Krise trifft die Schwächsten."
+  },
+  {
+   "word": "motargument",
+   "gender": "n",
+   "translation": "Gegenargument",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "motargumentet",
+    "indefPl": "motargumenter",
+    "defPl": "motargumentene"
+   },
+   "example": "Hva er ditt motargument?",
+   "exampleTranslation": "Was ist dein Gegenargument?"
+  },
+  {
+   "word": "bompenger",
+   "translation": "Mautgebühren",
+   "partOfSpeech": "phrase",
+   "example": "Bompengene har økt.",
+   "exampleTranslation": "Die Mautgebühren sind gestiegen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg må innrømme at motargumentet ditt er godt.",
+   "de": "Ich muss zugeben, dass dein Gegenargument gut ist."
+  },
+  {
+   "no": "Selv om forslaget er dyrt, vil det spare penger på sikt.",
+   "de": "Obwohl der Vorschlag teuer ist, wird er langfristig Geld sparen."
+  },
+  {
+   "no": "Byen har riktignok mange problemer, men den har også mange muligheter.",
+   "de": "Die Stadt hat zwar viele Probleme, aber sie hat auch viele Möglichkeiten."
+  },
+  {
+   "no": "I Oslo øker prisene. I distriktene derimot står de stille.",
+   "de": "In Oslo steigen die Preise. In den ländlichen Gebieten dagegen stagnieren sie."
+  },
+  {
+   "no": "Det er sant at det tar tid, men det er verdt det.",
+   "de": "Es stimmt, dass es Zeit braucht, aber es lohnt sich."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Debatt om bompenger",
+   "situation": "Zwei Politiker diskutieren im Radio.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hansen",
+    "B": "Berg"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Bompenger rammer de som har dårligst råd. Det er urettferdig.",
+     "translation": "Mautgebühren treffen die, die am wenigsten Geld haben. Das ist ungerecht."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er riktignok et poeng. Men uten bompenger får vi ikke bygd nye veier.",
+     "translation": "Das ist zwar ein Punkt. Aber ohne Mautgebühren können wir keine neuen Straßen bauen."
+    },
+    {
+     "speaker": "A",
+     "text": "Selv om veiene trengs, kan staten betale dem over skatten.",
+     "translation": "Auch wenn die Straßen nötig sind, kann der Staat sie über die Steuer bezahlen."
+    },
+    {
+     "speaker": "B",
+     "text": "Det er sant at det er mulig. Det betyr likevel ikke at det er klokt. Bompenger reduserer også trafikken.",
+     "translation": "Es stimmt, dass das möglich ist. Das heißt aber nicht, dass es klug ist. Mautgebühren reduzieren auch den Verkehr."
+    },
+    {
+     "speaker": "A",
+     "text": "Til tross for bompengene har trafikken økt i mange byer.",
+     "translation": "Trotz der Mautgebühren ist der Verkehr in vielen Städten gestiegen."
+    },
+    {
+     "speaker": "B",
+     "text": "Den har økt mindre enn den ellers ville gjort.",
+     "translation": "Er ist weniger gestiegen, als er es sonst getan hätte."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M14-L02-E01",
+   "type": "choose_word",
+   "sentence": "Det er ___ dyrt, men det lønner seg.",
+   "sentenceTranslation": "Es ist zwar teuer, aber es lohnt sich.",
+   "options": [
+    "riktignok",
+    "derimot",
+    "til tross"
+   ],
+   "answer": "riktignok",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ for regnet gikk vi ut.",
+   "sentenceTranslation": "Trotz des Regens gingen wir hinaus.",
+   "options": [
+    "Til tross",
+    "Selv om",
+    "Riktignok"
+   ],
+   "answer": "Til tross",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E03",
+   "type": "choose_word",
+   "sentence": "Selv om det er dyrt, ___ vi det.",
+   "sentenceTranslation": "Obwohl es teuer ist, kaufen wir es.",
+   "options": [
+    "kjøper",
+    "vi kjøper",
+    "kjøpe"
+   ],
+   "answer": "kjøper",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E04",
+   "type": "choose_word",
+   "sentence": "Han liker kaffe. Hun ___ drikker te.",
+   "sentenceTranslation": "Er mag Kaffee. Sie hingegen trinkt Tee.",
+   "options": [
+    "derimot",
+    "riktignok",
+    "selv om"
+   ],
+   "answer": "derimot",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det betyr ___ at det er umulig.",
+   "sentenceTranslation": "Das heißt nicht, dass es unmöglich ist.",
+   "options": [
+    "ikke",
+    "aldri",
+    "ingen"
+   ],
+   "answer": "ikke",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg må ___ at du har rett.",
+   "sentenceTranslation": "Ich muss zugeben, dass du recht hast.",
+   "options": [
+    "innrømme",
+    "innrømmet",
+    "innrømmelse"
+   ],
+   "answer": "innrømme",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E07",
+   "type": "build_sentence",
+   "question": "Obwohl es regnet, gehen wir spazieren.",
+   "tokens": [
+    "Selv",
+    "om",
+    "det",
+    "regner",
+    ",",
+    "går",
+    "vi",
+    "tur",
+    "."
+   ],
+   "distractors": [
+    "vi går",
+    "til tross"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E08",
+   "type": "build_sentence",
+   "question": "Es ist zwar weit, aber schön.",
+   "tokens": [
+    "Det",
+    "er",
+    "riktignok",
+    "langt",
+    ",",
+    "men",
+    "vakkert",
+    "."
+   ],
+   "distractors": [
+    "derimot",
+    "selv"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E09",
+   "type": "fix_error",
+   "question": "Selv om det er kaldt, vi bader.",
+   "accepted": [
+    "Selv om det er kaldt, bader vi."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion im Hauptsatz.",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E10",
+   "type": "fix_error",
+   "question": "Til tross for det regnet, gikk vi.",
+   "accepted": [
+    "Til tross for at det regnet, gikk vi.",
+    "Til tross for regnet gikk vi."
+   ],
+   "errorKind": "missing",
+   "explanation": "til tross for at + Satz.",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E11",
+   "type": "fix_error",
+   "question": "Riktignok det er dyrt, men bra.",
+   "accepted": [
+    "Riktignok er det dyrt, men bra."
+   ],
+   "errorKind": "order",
+   "explanation": "Inversion nach riktignok.",
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E12",
+   "type": "translate_to_no",
+   "question": "Trotz der Kritik wurde das Projekt fortgesetzt.",
+   "accepted": [
+    "Til tross for kritikken gikk prosjektet videre.",
+    "Til tross for kritikken ble prosjektet videreført."
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich muss zugeben, dass du einen Punkt hast.",
+   "accepted": [
+    "Jeg må innrømme at du har et poeng."
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E14",
+   "type": "translate_to_no",
+   "question": "Was ist dein Gegenargument?",
+   "accepted": [
+    "Hva er motargumentet ditt?",
+    "Hva er ditt motargument?"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E15",
+   "type": "translate_to_de",
+   "question": "Det er sant at det tar tid, men det er verdt det.",
+   "accepted": [
+    "Es stimmt, dass es Zeit braucht, aber es lohnt sich.",
+    "Es stimmt, dass es Zeit kostet, aber es ist es wert."
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E16",
+   "type": "word_input",
+   "question": "zwar",
+   "accepted": [
+    "riktignok"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E17",
+   "type": "word_input",
+   "question": "widerlegen",
+   "accepted": [
+    "motbevise"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E18",
+   "type": "word_input",
+   "question": "Gegenargument",
+   "accepted": [
+    "motargument"
+   ],
+   "rule": "B2-innrømmelse"
+  },
+  {
+   "id": "B2-M14-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was räumt Berg ein?",
+   "audio": "Det er riktignok et poeng.",
+   "options": [
+    "Dass Hansen einen Punkt hat",
+    "Dass Maut abgeschafft wird",
+    "Dass er sich geirrt hat"
+   ],
+   "answer": "Dass Hansen einen Punkt hat"
+  },
+  {
+   "id": "B2-M14-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Welchen Vorteil der Maut nennt Berg zusätzlich?",
+   "audio": "Bompenger reduserer også trafikken.",
+   "options": [
+    "Weniger Verkehr",
+    "Mehr Steuern",
+    "Schnellere Autos"
+   ],
+   "answer": "Weniger Verkehr"
+  },
+  {
+   "id": "B2-M14-L02-E21",
+   "type": "dictation",
+   "audio": "Elbiler er riktignok dyre, men de er billige i drift.",
+   "explanation": "E-Autos sind zwar teuer, aber im Betrieb günstig."
+  },
+  {
+   "id": "B2-M14-L02-E22",
+   "type": "dictation",
+   "audio": "Til tross for kritikken gikk prosjektet videre.",
+   "explanation": "Trotz der Kritik wurde das Projekt fortgesetzt."
+  },
+  {
+   "id": "B2-M14-L02-E23",
+   "type": "write_essay",
+   "task": "Sollte man in Städten Autos ganz verbieten? Schreibe 100–130 Wörter. Nimm Stellung, räume mindestens zwei Gegenargumente ein (riktignok, det er sant at, noen vil si at) und widerlege sie (men, likevel, det betyr ikke at).",
+   "useWords": [
+    "riktignok",
+    "noen vil si at",
+    "det betyr ikke at",
+    "selv om",
+    "til tross for"
+   ],
+   "sample": "Jeg mener at bilen bør forbys i sentrum av store byer. Noen vil si at det rammer folk som trenger bilen for å jobbe. Det er riktignok et viktig poeng, men håndverkere og funksjonshemmede kan få unntak. Andre hevder at butikkene vil miste kunder. Det betyr likevel ikke at handelen dør: I Oslo sentrum har mange butikker fått flere kunder etter at gatene ble bilfrie. Selv om endringen tar tid, blir byen roligere, renere og tryggere. Til tross for motstanden i starten er de fleste fornøyde i dag. Alt i alt er fordelene større enn ulempene.",
+   "criteria": [
+    "Zwei Gegenargumente eingeräumt.",
+    "Überzeugend widerlegt.",
+    "Korrekte Wortstellung."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M14-L02-E24",
+   "type": "speak_record",
+   "text": "Det er riktignok dyrt, men det betyr ikke at det er feil.",
+   "translation": "Es ist zwar teuer, aber das heißt nicht, dass es falsch ist."
+  }
+ ]
+}

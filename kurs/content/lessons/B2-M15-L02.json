@@ -1,0 +1,559 @@
+{
+ "id": "B2-M15-L02",
+ "level": "B2",
+ "module": 15,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Delvis enig: Standpunkte nuancieren",
+ "objectives": [
+  "Grade der Zustimmung und Ablehnung präzise ausdrücken",
+  "Eine Position nuancieren statt nur Ja oder Nein zu sagen",
+  "Höflich und klar widersprechen"
+ ],
+ "prerequisites": [
+  "B2-M15-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-nyansert-standpunkt",
+   "title": "Nuancierte Standpunkte",
+   "explanation": [
+    "Volle Zustimmung: Jeg er helt enig. – Der er vi enige. – Det kunne ikke vært sagt bedre.",
+    "Teilweise Zustimmung: Jeg er delvis enig. – Jeg er langt på vei enig, men … – Jeg ser poenget ditt, men … – Til en viss grad har du rett.",
+    "Nuancieren: Jeg vil gjerne nyansere det litt. – Det er ikke så enkelt. – Det kommer an på … – Det er både og.",
+    "Höfliche Ablehnung: Jeg er ikke helt enig. – Jeg ser det litt annerledes. – Der må jeg si meg uenig.",
+    "Klare Ablehnung: Jeg er helt uenig. – Der er vi grunnleggende uenige. – Det stemmer rett og slett ikke.",
+    "Norweger formulieren Widerspruch oft weich (Jeg ser det litt annerledes). Ein direktes «Det er feil!» kann aggressiv wirken."
+   ],
+   "table": {
+    "head": [
+     "Grad",
+     "Wendung"
+    ],
+    "rows": [
+     [
+      "100 %",
+      "Jeg er helt enig."
+     ],
+     [
+      "ca. 70 %",
+      "Jeg er langt på vei enig, men …"
+     ],
+     [
+      "ca. 50 %",
+      "Jeg er delvis enig. / Det er både og."
+     ],
+     [
+      "weich nein",
+      "Jeg ser det litt annerledes."
+     ],
+     [
+      "klar nein",
+      "Der er vi grunnleggende uenige."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er langt på vei enig, men jeg tror du undervurderer kostnadene.",
+     "de": "Ich stimme weitgehend zu, aber ich glaube, du unterschätzt die Kosten."
+    },
+    {
+     "no": "Det er ikke så svart-hvitt. Det kommer an på situasjonen.",
+     "de": "Das ist nicht so schwarz-weiß. Es kommt auf die Situation an."
+    },
+    {
+     "no": "Jeg ser det litt annerledes enn deg.",
+     "de": "Ich sehe das etwas anders als du."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er delvis enig med deg i noe.",
+     "right": "Jeg er delvis enig med deg.",
+     "why": "Doppelt gemoppelt."
+    },
+    {
+     "wrong": "Jeg har enig.",
+     "right": "Jeg er enig.",
+     "why": "være enig."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "langt på vei",
+   "translation": "weitgehend",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er langt på vei enig.",
+   "exampleTranslation": "Ich stimme weitgehend zu."
+  },
+  {
+   "word": "til en viss grad",
+   "translation": "bis zu einem gewissen Grad",
+   "partOfSpeech": "phrase",
+   "example": "Til en viss grad har du rett.",
+   "exampleTranslation": "Bis zu einem gewissen Grad hast du recht."
+  },
+  {
+   "word": "det kommer an på",
+   "translation": "es kommt darauf an",
+   "partOfSpeech": "phrase",
+   "example": "Det kommer an på prisen.",
+   "exampleTranslation": "Es kommt auf den Preis an."
+  },
+  {
+   "word": "både og",
+   "translation": "sowohl als auch",
+   "partOfSpeech": "phrase",
+   "example": "– Er det bra eller dårlig? – Det er både og.",
+   "exampleTranslation": "– Ist es gut oder schlecht? – Sowohl als auch."
+  },
+  {
+   "word": "rett og slett",
+   "translation": "schlicht und einfach",
+   "partOfSpeech": "phrase",
+   "example": "Det stemmer rett og slett ikke.",
+   "exampleTranslation": "Das stimmt schlicht und einfach nicht."
+  },
+  {
+   "word": "nyansere",
+   "translation": "nuancieren, differenzieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "nyanserer",
+    "preteritum": "nyanserte",
+    "perfektum": "har nyansert"
+   },
+   "example": "Jeg vil gjerne nyansere bildet.",
+   "exampleTranslation": "Ich möchte das Bild gern differenzieren."
+  },
+  {
+   "word": "undervurdere",
+   "translation": "unterschätzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "undervurderer",
+    "preteritum": "undervurderte",
+    "perfektum": "har undervurdert"
+   },
+   "example": "Ikke undervurder problemet.",
+   "exampleTranslation": "Unterschätze das Problem nicht."
+  },
+  {
+   "word": "overdrive",
+   "translation": "übertreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overdriver",
+    "preteritum": "overdrev",
+    "perfektum": "har overdrevet"
+   },
+   "example": "Nå overdriver du!",
+   "exampleTranslation": "Jetzt übertreibst du!"
+  },
+  {
+   "word": "grunnleggende",
+   "translation": "grundlegend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "grunnleggende",
+    "plural": "grunnleggende"
+   },
+   "example": "Vi er grunnleggende uenige.",
+   "exampleTranslation": "Wir sind grundlegend anderer Meinung."
+  },
+  {
+   "word": "nyansert",
+   "translation": "differenziert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nyansert",
+    "plural": "nyanserte"
+   },
+   "example": "Hun har et nyansert syn.",
+   "exampleTranslation": "Sie hat eine differenzierte Sicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Til en viss grad har du rett, men det gjelder ikke alle.",
+   "de": "Bis zu einem gewissen Grad hast du recht, aber das gilt nicht für alle."
+  },
+  {
+   "no": "Det er både og – noen ganger fungerer det, andre ganger ikke.",
+   "de": "Sowohl als auch – manchmal funktioniert es, manchmal nicht."
+  },
+  {
+   "no": "Der er vi grunnleggende uenige.",
+   "de": "Da sind wir grundlegend anderer Meinung."
+  },
+  {
+   "no": "Nå tror jeg du overdriver litt.",
+   "de": "Jetzt, glaube ich, übertreibst du ein bisschen."
+  },
+  {
+   "no": "Jeg vil gjerne nyansere det du sa.",
+   "de": "Ich möchte das, was du gesagt hast, gern etwas differenzieren."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M15-L02-E01",
+   "type": "reading",
+   "title": "Debatt: Hjemmekontor",
+   "text": [
+    {
+     "no": "Leder A: Hjemmekontor gjør folk mer produktive. Det viser flere studier.",
+     "de": "Chef A: Homeoffice macht Menschen produktiver. Das zeigen mehrere Studien."
+    },
+    {
+     "no": "Leder B: Jeg er langt på vei enig, men jeg vil nyansere det litt.",
+     "de": "Chef B: Ich stimme weitgehend zu, aber ich möchte das etwas differenzieren."
+    },
+    {
+     "no": "Det kommer an på typen arbeid. Konsentrert arbeid går bedre hjemme, men samarbeid går bedre på kontoret.",
+     "de": "Es kommt auf die Art der Arbeit an. Konzentrierte Arbeit klappt besser zu Hause, aber Zusammenarbeit besser im Büro."
+    },
+    {
+     "no": "Leder A: Til en viss grad har du rett. Men digitale møter fungerer også fint.",
+     "de": "Chef A: Bis zu einem gewissen Grad hast du recht. Aber digitale Besprechungen funktionieren auch gut."
+    },
+    {
+     "no": "Leder B: Der ser jeg det litt annerledes. Nye medarbeidere lærer mye av å sitte sammen med erfarne kolleger.",
+     "de": "Chef B: Da sehe ich das etwas anders. Neue Mitarbeiter lernen viel davon, mit erfahrenen Kollegen zusammenzusitzen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie reagiert B auf die erste Aussage?",
+     "options": [
+      "Weitgehend zustimmend, aber differenzierend",
+      "Vollständig ablehnend",
+      "Vollständig zustimmend"
+     ],
+     "answer": "Weitgehend zustimmend, aber differenzierend"
+    },
+    {
+     "q": "Was klappt laut B besser im Büro?",
+     "options": [
+      "Zusammenarbeit",
+      "Konzentrierte Arbeit",
+      "Pausen"
+     ],
+     "answer": "Zusammenarbeit"
+    },
+    {
+     "q": "Wer profitiert laut B vom Büro?",
+     "options": [
+      "Neue Mitarbeiter",
+      "Chefs",
+      "Kunden"
+     ],
+     "answer": "Neue Mitarbeiter"
+    }
+   ]
+  },
+  {
+   "id": "B2-M15-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ på vei enig.",
+   "sentenceTranslation": "Ich stimme weitgehend zu.",
+   "options": [
+    "langt",
+    "lang",
+    "lenge"
+   ],
+   "answer": "langt",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E03",
+   "type": "choose_word",
+   "sentence": "Til en viss ___ har du rett.",
+   "sentenceTranslation": "Bis zu einem gewissen Grad hast du recht.",
+   "options": [
+    "grad",
+    "grade",
+    "gang"
+   ],
+   "answer": "grad",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det kommer ___ på prisen.",
+   "sentenceTranslation": "Es kommt auf den Preis an.",
+   "options": [
+    "an",
+    "opp",
+    "inn"
+   ],
+   "answer": "an",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E05",
+   "type": "choose_word",
+   "sentence": "Der er vi ___ uenige.",
+   "sentenceTranslation": "Da sind wir grundlegend anderer Meinung.",
+   "options": [
+    "grunnleggende",
+    "grunnlegg",
+    "grunnlagt"
+   ],
+   "answer": "grunnleggende",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E06",
+   "type": "choose_word",
+   "sentence": "Nå ___ du!",
+   "sentenceTranslation": "Jetzt übertreibst du!",
+   "options": [
+    "overdriver",
+    "overdrev",
+    "overdrive"
+   ],
+   "answer": "overdriver",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E07",
+   "type": "choose_word",
+   "sentence": "Det stemmer rett og ___ ikke.",
+   "sentenceTranslation": "Das stimmt schlicht und einfach nicht.",
+   "options": [
+    "slett",
+    "slet",
+    "slik"
+   ],
+   "answer": "slett",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E08",
+   "type": "choose_word",
+   "prompt": "Grad",
+   "question": "Welche Antwort ist die weichste Ablehnung?",
+   "questionLang": "de",
+   "options": [
+    "Jeg ser det litt annerledes.",
+    "Det er feil.",
+    "Der er vi grunnleggende uenige."
+   ],
+   "answer": "Jeg ser det litt annerledes.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Det er både og»?",
+   "questionLang": "de",
+   "options": [
+    "Es stimmt teilweise.",
+    "Es ist völlig falsch.",
+    "Es ist ganz sicher."
+   ],
+   "answer": "Es stimmt teilweise.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Alle unge er avhengige av mobilen.",
+     "translation": "Alle Jungen sind vom Handy abhängig."
+    }
+   ],
+   "options": [
+    "Nå tror jeg du overdriver litt.",
+    "Der kunne ikke vært sagt bedre.",
+    "Ordet er ditt."
+   ],
+   "answer": "Nå tror jeg du overdriver litt.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E11",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er sosiale medier bra eller dårlige for barn?",
+     "translation": "Sind soziale Medien gut oder schlecht für Kinder?"
+    }
+   ],
+   "options": [
+    "Det er både og. Det kommer an på bruken.",
+    "Jeg har enig.",
+    "Tiden er ute."
+   ],
+   "answer": "Det er både og. Det kommer an på bruken.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg har delvis enig.",
+   "accepted": [
+    "Jeg er delvis enig."
+   ],
+   "errorKind": "form",
+   "explanation": "være enig.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E13",
+   "type": "fix_error",
+   "question": "Det kommer på an prisen.",
+   "accepted": [
+    "Det kommer an på prisen."
+   ],
+   "errorKind": "order",
+   "explanation": "komme an på.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E14",
+   "type": "fix_error",
+   "question": "Jeg er lang på vei enig.",
+   "accepted": [
+    "Jeg er langt på vei enig."
+   ],
+   "errorKind": "form",
+   "explanation": "langt på vei.",
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich sehe das etwas anders.",
+   "accepted": [
+    "Jeg ser det litt annerledes."
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E16",
+   "type": "translate_to_no",
+   "question": "Unterschätze das Problem nicht.",
+   "accepted": [
+    "Ikke undervurder problemet."
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E17",
+   "type": "translate_to_no",
+   "question": "Es kommt auf die Situation an.",
+   "accepted": [
+    "Det kommer an på situasjonen."
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E18",
+   "type": "translate_to_de",
+   "question": "Jeg er langt på vei enig, men jeg tror du undervurderer kostnadene.",
+   "accepted": [
+    "Ich stimme weitgehend zu, aber ich glaube, du unterschätzt die Kosten.",
+    "Ich bin weitgehend einverstanden, aber ich glaube, du unterschätzt die Kosten."
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E19",
+   "type": "word_input",
+   "question": "weitgehend",
+   "accepted": [
+    "langt på vei"
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E20",
+   "type": "word_input",
+   "question": "übertreiben",
+   "accepted": [
+    "overdrive"
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E21",
+   "type": "word_input",
+   "question": "differenziert",
+   "accepted": [
+    "nyansert"
+   ],
+   "rule": "B2-nyansert-standpunkt"
+  },
+  {
+   "id": "B2-M15-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wie antwortet Chef B zuerst?",
+   "audio": "Jeg er langt på vei enig, men jeg vil nyansere det litt.",
+   "options": [
+    "Weitgehend einverstanden, aber differenzierend",
+    "Völlig dagegen",
+    "Ohne Meinung"
+   ],
+   "answer": "Weitgehend einverstanden, aber differenzierend"
+  },
+  {
+   "id": "B2-M15-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Worauf kommt es laut B an?",
+   "audio": "Det kommer an på typen arbeid.",
+   "options": [
+    "Auf die Art der Arbeit",
+    "Auf das Gehalt",
+    "Auf das Wetter"
+   ],
+   "answer": "Auf die Art der Arbeit"
+  },
+  {
+   "id": "B2-M15-L02-E24",
+   "type": "dictation",
+   "audio": "Til en viss grad har du rett, men det gjelder ikke alle.",
+   "explanation": "Bis zu einem gewissen Grad hast du recht, aber das gilt nicht für alle."
+  },
+  {
+   "id": "B2-M15-L02-E25",
+   "type": "dictation",
+   "audio": "Jeg ser det litt annerledes enn deg.",
+   "explanation": "Ich sehe das etwas anders als du."
+  },
+  {
+   "id": "B2-M15-L02-E26",
+   "type": "open_question",
+   "task": "Reagiere auf diese fünf Aussagen jeweils mit einem anderen Grad der Zustimmung (helt enig, langt på vei enig, delvis/både og, litt annerledes, grunnleggende uenig) und einer Begründung: 1. Alle burde sykle til jobben. 2. Norsk er et lett språk. 3. Barn bør ikke ha mobil før de er tolv. 4. Det er for dyrt å bo i Oslo. 5. Vinteren er den beste årstiden.",
+   "useWords": [
+    "helt enig",
+    "langt på vei",
+    "både og",
+    "litt annerledes",
+    "grunnleggende uenig"
+   ],
+   "sample": "1. Jeg er langt på vei enig, men det kommer an på hvor langt man har til jobben. 2. Det er både og: Grammatikken er lett, men uttalen er vanskelig. 3. Jeg er helt enig – de trenger tid til å leke. 4. Der er jeg helt enig; husprisene er altfor høye. 5. Jeg ser det litt annerledes. Jeg synes våren er best, fordi lyset kommer tilbake.",
+   "criteria": [
+    "Fünf verschiedene Grade.",
+    "Begründungen."
+   ]
+  },
+  {
+   "id": "B2-M15-L02-E27",
+   "type": "speak_record",
+   "text": "Jeg er langt på vei enig, men det kommer an på situasjonen.",
+   "translation": "Ich stimme weitgehend zu, aber es kommt auf die Situation an."
+  }
+ ]
+}

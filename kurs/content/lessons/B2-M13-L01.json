@@ -1,0 +1,545 @@
+{
+ "id": "B2-M13-L01",
+ "level": "B2",
+ "module": 13,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Du, De eller dere? Anrede im Norwegischen",
+ "objectives": [
+  "Die norwegische Du-Kultur und ihre Ausnahmen verstehen",
+  "Anrede, Gruß und Abschluss in E-Mails passend wählen",
+  "Höflichkeit ohne «Sie» ausdrücken"
+ ],
+ "prerequisites": [
+  "B2-M12-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tiltale",
+   "title": "Anrede und Höflichkeit",
+   "explanation": [
+    "In Norwegen duzt man fast alle: Kollegen, Chefs, Ärzte, Lehrer, Behörden. Man benutzt meist den Vornamen.",
+    "«De» (groß geschrieben, = Sie) ist heute sehr selten: nur noch in sehr formellen Briefen, gegenüber sehr alten Menschen oder bei der Königsfamilie. Viele junge Norweger empfinden «De» als steif.",
+    "«dere» = ihr (Plural) – auch höflich gegenüber einer Firma oder Gruppe: Takk for at dere tok kontakt.",
+    "Höflichkeit entsteht durch andere Mittel: Modalverben (Kunne du …?), «gjerne», «vær så snill», Präteritum (Jeg skulle gjerne …), «takk» – und durch einen freundlichen Ton.",
+    "E-Mail-Anrede: Hei! / Hei, Kari! (Standard) – Kjære Kari (persönlich, warm) – God dag (formell, selten). Abschluss: Hilsen / Vennlig hilsen / Med vennlig hilsen (formell).",
+    "Titel (herr, fru, doktor) benutzt man im Alltag kaum. «Herr Hansen» klingt altmodisch oder ironisch."
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Anrede",
+     "Abschluss"
+    ],
+    "rows": [
+     [
+      "Kollege",
+      "Hei, Ola!",
+      "Hilsen Kari"
+     ],
+     [
+      "Behörde (unbekannt)",
+      "Hei!",
+      "Vennlig hilsen"
+     ],
+     [
+      "sehr formell",
+      "God dag / Til …",
+      "Med vennlig hilsen"
+     ],
+     [
+      "Freund",
+      "Hei! / Heisann!",
+      "Klem / Snakkes!"
+     ],
+     [
+      "Firma",
+      "Hei! (… dere …)",
+      "Med vennlig hilsen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hei, Lise! Kunne du sende meg rapporten i dag?",
+     "de": "Hallo Lise! Könntest du mir heute den Bericht schicken?"
+    },
+    {
+     "no": "Takk for at dere svarte så raskt.",
+     "de": "Danke, dass Sie (Ihre Firma) so schnell geantwortet haben."
+    },
+    {
+     "no": "Kunne De vennligst bekrefte mottakelsen?",
+     "de": "Könnten Sie bitte den Empfang bestätigen? (sehr formell)"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Sehr geehrter Herr Hansen → Høyt ærede herr Hansen",
+     "right": "Hei, Per! / God dag!",
+     "why": "Wörtliche Übersetzung wirkt seltsam."
+    },
+    {
+     "wrong": "Kan De hjelpe meg? (zu einer Kollegin)",
+     "right": "Kan du hjelpe meg?",
+     "why": "Kolleginnen duzt man."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vær så snill",
+   "translation": "bitte (Bitte)",
+   "partOfSpeech": "phrase",
+   "example": "Kan du hjelpe meg, vær så snill?",
+   "exampleTranslation": "Kannst du mir bitte helfen?"
+  },
+  {
+   "word": "vennligst",
+   "translation": "bitte (formell, schriftlich)",
+   "partOfSpeech": "phrase",
+   "example": "Vennligst svar innen fredag.",
+   "exampleTranslation": "Bitte antworten Sie bis Freitag."
+  },
+  {
+   "word": "med vennlig hilsen",
+   "translation": "mit freundlichen Grüßen",
+   "partOfSpeech": "phrase",
+   "example": "Med vennlig hilsen, Kari Nordmann",
+   "exampleTranslation": "Mit freundlichen Grüßen, Kari Nordmann"
+  },
+  {
+   "word": "klem",
+   "translation": "Umarmung; liebe Grüße (unter Freunden)",
+   "partOfSpeech": "phrase",
+   "example": "Gleder meg til å se deg! Klem, Siri",
+   "exampleTranslation": "Freue mich, dich zu sehen! Liebe Grüße, Siri"
+  },
+  {
+   "word": "snakkes",
+   "translation": "bis bald, man hört sich",
+   "partOfSpeech": "phrase",
+   "example": "Ha det, snakkes!",
+   "exampleTranslation": "Tschüss, bis bald!"
+  },
+  {
+   "word": "tiltale",
+   "gender": "m",
+   "translation": "Anrede",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tiltalen",
+    "indefPl": "tiltaler",
+    "defPl": "tiltalene"
+   },
+   "example": "Hvilken tiltale bruker man i e-post?",
+   "exampleTranslation": "Welche Anrede benutzt man in E-Mails?"
+  },
+  {
+   "word": "mottaker",
+   "gender": "m",
+   "translation": "Empfänger(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mottakeren",
+    "indefPl": "mottakere",
+    "defPl": "mottakerne"
+   },
+   "example": "Skriv navnet på mottakeren.",
+   "exampleTranslation": "Schreib den Namen des Empfängers."
+  },
+  {
+   "word": "stiv",
+   "translation": "steif",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stivt",
+    "plural": "stive"
+   },
+   "example": "Det høres litt stivt ut.",
+   "exampleTranslation": "Das klingt etwas steif."
+  },
+  {
+   "word": "uformell",
+   "translation": "informell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uformelt",
+    "plural": "uformelle"
+   },
+   "example": "Tonen er uformell på kontoret.",
+   "exampleTranslation": "Der Ton im Büro ist informell."
+  },
+  {
+   "word": "være dus",
+   "translation": "per du sein",
+   "partOfSpeech": "phrase",
+   "example": "Vi er dus med sjefen.",
+   "exampleTranslation": "Wir duzen den Chef."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I Norge er man dus med nesten alle.",
+   "de": "In Norwegen duzt man fast alle."
+  },
+  {
+   "no": "Hei! Jeg lurer på om dere har ledige rom i juli.",
+   "de": "Hallo! Ich wollte fragen, ob Sie im Juli freie Zimmer haben."
+  },
+  {
+   "no": "Vennligst ta med legitimasjon.",
+   "de": "Bitte bringen Sie einen Ausweis mit."
+  },
+  {
+   "no": "Tusen takk for hjelpen! Hilsen Jan",
+   "de": "Vielen Dank für die Hilfe! Gruß Jan"
+  },
+  {
+   "no": "«De» høres stivt ut for mange unge.",
+   "de": "«De» klingt für viele junge Leute steif."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M13-L01-E01",
+   "type": "reading",
+   "title": "Kulturforskjeller",
+   "text": [
+    {
+     "no": "Da Laura begynte å jobbe i Oslo, skrev hun «Sehr geehrte Frau Berg» på norsk: «Høyt ærede fru Berg».",
+     "de": "Als Laura in Oslo zu arbeiten anfing, schrieb sie «Sehr geehrte Frau Berg» auf Norwegisch: «Høyt ærede fru Berg»."
+    },
+    {
+     "no": "Kollegaen hennes lo: – Her sier vi bare «Hei, Anne!»",
+     "de": "Ihre Kollegin lachte: – Hier sagen wir einfach «Hei, Anne!»"
+    },
+    {
+     "no": "Laura syntes det var uhøflig å bruke fornavn til sjefen.",
+     "de": "Laura fand es unhöflich, die Chefin mit Vornamen anzusprechen."
+    },
+    {
+     "no": "Men hun lærte fort at høflighet i Norge ligger i tonen, ikke i titlene.",
+     "de": "Aber sie lernte schnell, dass Höflichkeit in Norwegen im Ton liegt, nicht in den Titeln."
+    },
+    {
+     "no": "Nå skriver hun «Hei, Anne! Kunne du se på dette når du har tid? Hilsen Laura».",
+     "de": "Jetzt schreibt sie «Hallo Anne! Könntest du dir das ansehen, wenn du Zeit hast? Gruß Laura»."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie schrieb Laura zuerst?",
+     "options": [
+      "Sehr förmlich",
+      "Sehr locker",
+      "Auf Deutsch"
+     ],
+     "answer": "Sehr förmlich"
+    },
+    {
+     "q": "Was fand Laura unhöflich?",
+     "options": [
+      "Die Chefin mit Vornamen anzusprechen",
+      "Lange E-Mails",
+      "Keine Grüße"
+     ],
+     "answer": "Die Chefin mit Vornamen anzusprechen"
+    },
+    {
+     "q": "Wo liegt Höflichkeit in Norwegen laut Text?",
+     "options": [
+      "Im Ton",
+      "In den Titeln",
+      "In langen Sätzen"
+     ],
+     "answer": "Im Ton"
+    }
+   ]
+  },
+  {
+   "id": "B2-M13-L01-E02",
+   "type": "choose_word",
+   "sentence": "Takk for at ___ svarte så raskt. (an eine Firma)",
+   "sentenceTranslation": "Danke, dass Sie so schnell geantwortet haben.",
+   "options": [
+    "dere",
+    "De",
+    "du"
+   ],
+   "answer": "dere",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ svar innen fredag. (formell, schriftlich)",
+   "sentenceTranslation": "Bitte antworten Sie bis Freitag.",
+   "options": [
+    "Vennligst",
+    "Snakkes",
+    "Klem"
+   ],
+   "answer": "Vennligst",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vi er ___ med sjefen.",
+   "sentenceTranslation": "Wir duzen den Chef.",
+   "options": [
+    "dus",
+    "du",
+    "dusse"
+   ],
+   "answer": "dus",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det høres litt ___ ut.",
+   "sentenceTranslation": "Das klingt etwas steif.",
+   "options": [
+    "stivt",
+    "stiv",
+    "stive"
+   ],
+   "answer": "stivt",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E06",
+   "type": "choose_word",
+   "sentence": "Med vennlig ___",
+   "sentenceTranslation": "Mit freundlichen Grüßen",
+   "options": [
+    "hilsen",
+    "hilse",
+    "hils"
+   ],
+   "answer": "hilsen",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E07",
+   "type": "choose_word",
+   "sentence": "Ha det, ___!",
+   "sentenceTranslation": "Tschüss, bis bald!",
+   "options": [
+    "snakkes",
+    "snakker",
+    "snakk"
+   ],
+   "answer": "snakkes",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E08",
+   "type": "choose_word",
+   "prompt": "Anrede",
+   "question": "Wie beginnt man eine E-Mail an eine unbekannte Sachbearbeiterin bei NAV?",
+   "questionLang": "de",
+   "options": [
+    "Hei!",
+    "Høyt ærede frue!",
+    "Heisann, jenta mi!"
+   ],
+   "answer": "Hei!",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E09",
+   "type": "choose_word",
+   "prompt": "Abschluss",
+   "question": "Welcher Abschluss passt an einen guten Freund?",
+   "questionLang": "de",
+   "options": [
+    "Klem",
+    "Med vennlig hilsen",
+    "Vennligst"
+   ],
+   "answer": "Klem",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E10",
+   "type": "choose_word",
+   "prompt": "Gebrauch",
+   "question": "Wann benutzt man heute noch «De»?",
+   "questionLang": "de",
+   "options": [
+    "In sehr formellen Briefen",
+    "Mit Kollegen",
+    "Beim Arzt"
+   ],
+   "answer": "In sehr formellen Briefen",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E11",
+   "type": "fix_error",
+   "question": "Høyt ærede herr Olsen, jeg søker jobben.",
+   "accepted": [
+    "Hei! Jeg søker stillingen.",
+    "Hei, Per! Jeg søker stillingen."
+   ],
+   "errorKind": "style",
+   "explanation": "Keine wörtliche deutsche Anrede.",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E12",
+   "type": "fix_error",
+   "question": "Kan De gi meg saltet? (beim Familienessen)",
+   "accepted": [
+    "Kan du sende meg saltet?"
+   ],
+   "errorKind": "style",
+   "explanation": "Familie: du.",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E13",
+   "type": "fix_error",
+   "question": "Med vennlig hilsen og klem, Ola (E-Mail an die Bank)",
+   "accepted": [
+    "Med vennlig hilsen, Ola"
+   ],
+   "errorKind": "style",
+   "explanation": "Kein «klem» an die Bank.",
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E14",
+   "type": "translate_to_no",
+   "question": "Könntest du mir heute den Bericht schicken?",
+   "accepted": [
+    "Kunne du sende meg rapporten i dag?"
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E15",
+   "type": "translate_to_no",
+   "question": "Bitte bringen Sie einen Ausweis mit.",
+   "accepted": [
+    "Vennligst ta med legitimasjon.",
+    "Ta med legitimasjon, er du snill."
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E16",
+   "type": "translate_to_no",
+   "question": "In Norwegen duzt man fast alle.",
+   "accepted": [
+    "I Norge er man dus med nesten alle.",
+    "I Norge sier man du til nesten alle."
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E17",
+   "type": "translate_to_de",
+   "question": "Høflighet i Norge ligger i tonen, ikke i titlene.",
+   "accepted": [
+    "Höflichkeit liegt in Norwegen im Ton, nicht in den Titeln.",
+    "In Norwegen liegt Höflichkeit im Ton, nicht in den Titeln."
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E18",
+   "type": "word_input",
+   "question": "Anrede",
+   "accepted": [
+    "tiltale"
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E19",
+   "type": "word_input",
+   "question": "Empfänger",
+   "accepted": [
+    "mottaker"
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E20",
+   "type": "word_input",
+   "question": "informell",
+   "accepted": [
+    "uformell"
+   ],
+   "rule": "B2-tiltale"
+  },
+  {
+   "id": "B2-M13-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was sagte die Kollegin zu Laura?",
+   "audio": "Her sier vi bare «Hei, Anne!»",
+   "options": [
+    "Hier sagt man einfach «Hei, Anne!»",
+    "Schreib förmlicher!",
+    "Benutz «De»!"
+   ],
+   "answer": "Hier sagt man einfach «Hei, Anne!»"
+  },
+  {
+   "id": "B2-M13-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wie bittet Laura heute?",
+   "audio": "Kunne du se på dette når du har tid?",
+   "options": [
+    "Könntest du dir das ansehen?",
+    "Mach das sofort!",
+    "Ich brauche das jetzt."
+   ],
+   "answer": "Könntest du dir das ansehen?"
+  },
+  {
+   "id": "B2-M13-L01-E23",
+   "type": "dictation",
+   "audio": "I Norge er man dus med nesten alle.",
+   "explanation": "In Norwegen duzt man fast alle."
+  },
+  {
+   "id": "B2-M13-L01-E24",
+   "type": "dictation",
+   "audio": "Takk for at dere svarte så raskt.",
+   "explanation": "Danke, dass Sie so schnell geantwortet haben."
+  },
+  {
+   "id": "B2-M13-L01-E25",
+   "type": "write_message",
+   "task": "Schreibe drei kurze E-Mails (je 2–3 Sätze) mit passender Anrede und passendem Abschluss: 1. an deine Kollegin Marte (Bitte um Unterlagen), 2. an ein Hotel (Frage nach freien Zimmern), 3. an eine Freundin (Einladung zum Essen).",
+   "useWords": [
+    "Hei, …!",
+    "Kunne du …",
+    "dere",
+    "Vennlig hilsen",
+    "Klem"
+   ],
+   "sample": "1. Hei, Marte! Kunne du sende meg referatet fra møtet i går? Takk! Hilsen Jan. – 2. Hei! Jeg lurer på om dere har et ledig dobbeltrom fra 12. til 14. juli. Hva koster det per natt? Vennlig hilsen Jan Weber. – 3. Hei, Silje! Har du lyst til å komme på middag på lørdag? Jeg lager lasagne. Klem, Jan",
+   "criteria": [
+    "Passende Anrede.",
+    "Passender Abschluss.",
+    "Höflich ohne «De»."
+   ],
+   "minWords": 40
+  },
+  {
+   "id": "B2-M13-L01-E26",
+   "type": "speak_record",
+   "text": "Hei, Kari! Kunne du sende meg rapporten? Vennlig hilsen Jan.",
+   "translation": "Hallo Kari! Könntest du mir den Bericht schicken? Freundliche Grüße, Jan."
+  }
+ ]
+}

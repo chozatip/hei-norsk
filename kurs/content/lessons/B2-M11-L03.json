@@ -1,0 +1,542 @@
+{
+ "id": "B2-M11-L03",
+ "level": "B2",
+ "module": 11,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Øvelse gjør mester: Sprichwörter",
+ "objectives": [
+  "Bekannte norwegische Sprichwörter verstehen",
+  "Sprichwörter im Gespräch passend zitieren",
+  "Abgewandelte Sprichwörter in Medien erkennen"
+ ],
+ "prerequisites": [
+  "B2-M11-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-ordtak",
+   "title": "Norwegische Sprichwörter",
+   "explanation": [
+    "Viele Sprichwörter entsprechen den deutschen: Øvelse gjør mester (Übung macht den Meister), Morgenstund har gull i munn (Morgenstund hat Gold im Mund), Når katten er borte, danser musene på bordet.",
+    "Typisch norwegisch: Det finnes ikke dårlig vær, bare dårlige klær. (Es gibt kein schlechtes Wetter, nur falsche Kleidung.) – Ut på tur, aldri sur. (Wer wandert, ist nie schlecht gelaunt.)",
+    "Weitere: Mange bekker små gjør en stor å. (Kleinvieh macht auch Mist.) – Bedre føre var enn etter snar. (Vorsicht ist besser als Nachsicht.) – Man skal ikke skue hunden på hårene. (Man soll nicht nach dem Äußeren urteilen.)",
+    "Im Gespräch oft nur halb zitiert: «Ja, du vet hva de sier: Øvelse gjør …» – der andere ergänzt.",
+    "Zeitungen wandeln Sprichwörter gern ab: «Det finnes ikke dårlig vær, bare dårlige veier» (über Straßen)."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsche Entsprechung"
+    ],
+    "rows": [
+     [
+      "Øvelse gjør mester.",
+      "Übung macht den Meister."
+     ],
+     [
+      "Mange bekker små gjør en stor å.",
+      "Kleinvieh macht auch Mist."
+     ],
+     [
+      "Bedre føre var enn etter snar.",
+      "Vorsicht ist besser als Nachsicht."
+     ],
+     [
+      "Man skal ikke skue hunden på hårene.",
+      "Man soll nicht nach dem Äußeren urteilen."
+     ],
+     [
+      "Det finnes ikke dårlig vær, bare dårlige klær.",
+      "Es gibt kein schlechtes Wetter, nur falsche Kleidung."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Jeg snakker fortsatt dårlig norsk. – Øvelse gjør mester!",
+     "de": "– Ich spreche noch schlecht Norwegisch. – Übung macht den Meister!"
+    },
+    {
+     "no": "Jeg sparer hundre kroner i uka. Mange bekker små gjør en stor å.",
+     "de": "Ich spare hundert Kronen pro Woche. Kleinvieh macht auch Mist."
+    },
+    {
+     "no": "Ta med regnjakke – bedre føre var enn etter snar.",
+     "de": "Nimm eine Regenjacke mit – Vorsicht ist besser als Nachsicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det finnes ikke dårlig vær, bare feil klær.",
+     "right": "Det finnes ikke dårlig vær, bare dårlige klær.",
+     "why": "Feste Form."
+    },
+    {
+     "wrong": "Øving gjør mesteren.",
+     "right": "Øvelse gjør mester.",
+     "why": "Feste Form."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "øvelse gjør mester",
+   "translation": "Übung macht den Meister",
+   "partOfSpeech": "phrase",
+   "example": "Ikke gi opp – øvelse gjør mester!",
+   "exampleTranslation": "Gib nicht auf – Übung macht den Meister!"
+  },
+  {
+   "word": "morgenstund har gull i munn",
+   "translation": "Morgenstund hat Gold im Mund",
+   "partOfSpeech": "phrase",
+   "example": "Jeg står opp klokka fem. Morgenstund har gull i munn!",
+   "exampleTranslation": "Ich stehe um fünf auf. Morgenstund hat Gold im Mund!"
+  },
+  {
+   "word": "mange bekker små gjør en stor å",
+   "translation": "Kleinvieh macht auch Mist",
+   "partOfSpeech": "phrase",
+   "example": "Spar litt hver måned – mange bekker små gjør en stor å.",
+   "exampleTranslation": "Spar jeden Monat ein bisschen – Kleinvieh macht auch Mist."
+  },
+  {
+   "word": "bedre føre var enn etter snar",
+   "translation": "Vorsicht ist besser als Nachsicht",
+   "partOfSpeech": "phrase",
+   "example": "Vi tar med ekstra mat. Bedre føre var enn etter snar.",
+   "exampleTranslation": "Wir nehmen extra Essen mit. Vorsicht ist besser als Nachsicht."
+  },
+  {
+   "word": "man skal ikke skue hunden på hårene",
+   "translation": "man soll nicht nach dem Äußeren urteilen",
+   "partOfSpeech": "phrase",
+   "example": "Han ser streng ut, men man skal ikke skue hunden på hårene.",
+   "exampleTranslation": "Er sieht streng aus, aber man soll nicht nach dem Äußeren urteilen."
+  },
+  {
+   "word": "ut på tur, aldri sur",
+   "translation": "wer wandert, ist nie schlecht gelaunt",
+   "partOfSpeech": "phrase",
+   "example": "Kom igjen, ut på tur, aldri sur!",
+   "exampleTranslation": "Komm schon, raus in die Natur!"
+  },
+  {
+   "word": "når katten er borte, danser musene på bordet",
+   "translation": "wenn die Katze aus dem Haus ist, tanzen die Mäuse",
+   "partOfSpeech": "phrase",
+   "example": "Sjefen er på ferie – når katten er borte …",
+   "exampleTranslation": "Der Chef ist im Urlaub – wenn die Katze aus dem Haus ist …"
+  },
+  {
+   "word": "ordtak",
+   "gender": "n",
+   "translation": "Sprichwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordtaket",
+    "indefPl": "ordtak",
+    "defPl": "ordtakene"
+   },
+   "example": "Kjenner du dette ordtaket?",
+   "exampleTranslation": "Kennst du dieses Sprichwort?"
+  },
+  {
+   "word": "skue",
+   "translation": "schauen, beurteilen (alt)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skuer",
+    "preteritum": "skuet",
+    "perfektum": "har skuet"
+   },
+   "example": "Man skal ikke skue hunden på hårene.",
+   "exampleTranslation": "Man soll nicht nach dem Äußeren urteilen."
+  },
+  {
+   "word": "sitere",
+   "translation": "zitieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "siterer",
+    "preteritum": "siterte",
+    "perfektum": "har sitert"
+   },
+   "example": "Hun siterte et gammelt ordtak.",
+   "exampleTranslation": "Sie zitierte ein altes Sprichwort."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det regner, men det finnes ikke dårlig vær, bare dårlige klær.",
+   "de": "Es regnet, aber es gibt kein schlechtes Wetter, nur falsche Kleidung."
+  },
+  {
+   "no": "Lærerne var på kurs, og elevene festet – når katten er borte …",
+   "de": "Die Lehrer waren auf Fortbildung, und die Schüler feierten – wenn die Katze aus dem Haus ist …"
+  },
+  {
+   "no": "Huset så lite ut, men man skal ikke skue hunden på hårene.",
+   "de": "Das Haus sah klein aus, aber man soll nicht nach dem Äußeren urteilen."
+  },
+  {
+   "no": "Bestefar sier alltid: Ut på tur, aldri sur.",
+   "de": "Opa sagt immer: Wer wandert, ist nie schlecht gelaunt."
+  },
+  {
+   "no": "Det finnes et ordtak for nesten alt.",
+   "de": "Es gibt für fast alles ein Sprichwort."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M11-L03-E01",
+   "type": "reading",
+   "title": "Bestemors ordtak",
+   "text": [
+    {
+     "no": "Bestemor hadde et ordtak for enhver situasjon.",
+     "de": "Oma hatte für jede Situation ein Sprichwort."
+    },
+    {
+     "no": "Når vi klaget over regnet, sa hun: «Det finnes ikke dårlig vær, bare dårlige klær.»",
+     "de": "Wenn wir uns über den Regen beschwerten, sagte sie: «Es gibt kein schlechtes Wetter, nur falsche Kleidung.»"
+    },
+    {
+     "no": "Når vi ville sove lenge, sa hun: «Morgenstund har gull i munn.»",
+     "de": "Wenn wir lange schlafen wollten, sagte sie: «Morgenstund hat Gold im Mund.»"
+    },
+    {
+     "no": "Og når vi sparte til en sykkel, sa hun: «Mange bekker små gjør en stor å.»",
+     "de": "Und wenn wir auf ein Fahrrad sparten, sagte sie: «Kleinvieh macht auch Mist.»"
+    },
+    {
+     "no": "Hun hadde nesten alltid rett. Det irriterte oss litt – men i dag siterer jeg henne selv.",
+     "de": "Sie hatte fast immer recht. Das ärgerte uns ein bisschen – aber heute zitiere ich sie selbst."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was sagte Oma, wenn es regnete?",
+     "options": [
+      "Es gibt kein schlechtes Wetter, nur falsche Kleidung.",
+      "Morgenstund hat Gold im Mund.",
+      "Übung macht den Meister."
+     ],
+     "answer": "Es gibt kein schlechtes Wetter, nur falsche Kleidung."
+    },
+    {
+     "q": "Worauf sparten die Kinder?",
+     "options": [
+      "Auf ein Fahrrad",
+      "Auf ein Auto",
+      "Auf eine Reise"
+     ],
+     "answer": "Auf ein Fahrrad"
+    },
+    {
+     "q": "Was tut die erzählende Person heute?",
+     "options": [
+      "Sie zitiert die Oma selbst.",
+      "Sie vergisst die Sprichwörter.",
+      "Sie lacht über die Oma."
+     ],
+     "answer": "Sie zitiert die Oma selbst."
+    }
+   ]
+  },
+  {
+   "id": "B2-M11-L03-E02",
+   "type": "choose_word",
+   "sentence": "Øvelse gjør ___.",
+   "sentenceTranslation": "Übung macht den Meister.",
+   "options": [
+    "mester",
+    "mesteren",
+    "master"
+   ],
+   "answer": "mester",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det finnes ikke dårlig vær, bare dårlige ___.",
+   "sentenceTranslation": "Es gibt kein schlechtes Wetter, nur falsche Kleidung.",
+   "options": [
+    "klær",
+    "sko",
+    "folk"
+   ],
+   "answer": "klær",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E04",
+   "type": "choose_word",
+   "sentence": "Mange bekker små gjør en stor ___.",
+   "sentenceTranslation": "Kleinvieh macht auch Mist.",
+   "options": [
+    "å",
+    "sjø",
+    "elv"
+   ],
+   "answer": "å",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E05",
+   "type": "choose_word",
+   "sentence": "Bedre føre var enn etter ___.",
+   "sentenceTranslation": "Vorsicht ist besser als Nachsicht.",
+   "options": [
+    "snar",
+    "snart",
+    "senere"
+   ],
+   "answer": "snar",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E06",
+   "type": "choose_word",
+   "sentence": "Ut på tur, aldri ___.",
+   "sentenceTranslation": "Wer wandert, ist nie schlecht gelaunt.",
+   "options": [
+    "sur",
+    "sliten",
+    "syk"
+   ],
+   "answer": "sur",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E07",
+   "type": "choose_word",
+   "sentence": "Morgenstund har gull i ___.",
+   "sentenceTranslation": "Morgenstund hat Gold im Mund.",
+   "options": [
+    "munn",
+    "hånd",
+    "lomma"
+   ],
+   "answer": "munn",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg klarer aldri å spille denne sangen riktig.",
+     "translation": "Ich schaffe es nie, dieses Lied richtig zu spielen."
+    }
+   ],
+   "options": [
+    "Øvelse gjør mester!",
+    "Morgenstund har gull i munn!",
+    "Bedre føre var enn etter snar!"
+   ],
+   "answer": "Øvelse gjør mester!",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Han ser så streng ut, den nye læreren.",
+     "translation": "Er sieht so streng aus, der neue Lehrer."
+    }
+   ],
+   "options": [
+    "Man skal ikke skue hunden på hårene.",
+    "Ut på tur, aldri sur.",
+    "Mange bekker små gjør en stor å."
+   ],
+   "answer": "Man skal ikke skue hunden på hårene.",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E10",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi ta med førstehjelpsskrin på turen?",
+     "translation": "Sollen wir einen Erste-Hilfe-Kasten auf die Tour mitnehmen?"
+    }
+   ],
+   "options": [
+    "Ja, bedre føre var enn etter snar.",
+    "Nei, øvelse gjør mester.",
+    "Når katten er borte …"
+   ],
+   "answer": "Ja, bedre føre var enn etter snar.",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E11",
+   "type": "fix_error",
+   "question": "Det finnes ikke dårlig vær, bare feil klær.",
+   "accepted": [
+    "Det finnes ikke dårlig vær, bare dårlige klær."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: dårlige klær.",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E12",
+   "type": "fix_error",
+   "question": "Øving gjør mesteren.",
+   "accepted": [
+    "Øvelse gjør mester."
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Form.",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E13",
+   "type": "fix_error",
+   "question": "Når katten er borte, synger musene på bordet.",
+   "accepted": [
+    "Når katten er borte, danser musene på bordet."
+   ],
+   "errorKind": "word",
+   "explanation": "Feste Form: danser.",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E14",
+   "type": "translate_to_no",
+   "question": "Übung macht den Meister.",
+   "accepted": [
+    "Øvelse gjør mester."
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E15",
+   "type": "translate_to_no",
+   "question": "Kennst du dieses Sprichwort?",
+   "accepted": [
+    "Kjenner du dette ordtaket?"
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E16",
+   "type": "translate_to_no",
+   "question": "Vorsicht ist besser als Nachsicht.",
+   "accepted": [
+    "Bedre føre var enn etter snar."
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E17",
+   "type": "translate_to_de",
+   "question": "Huset så lite ut, men man skal ikke skue hunden på hårene.",
+   "accepted": [
+    "Das Haus sah klein aus, aber man soll nicht nach dem Äußeren urteilen."
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E18",
+   "type": "word_input",
+   "question": "Sprichwort",
+   "accepted": [
+    "ordtak"
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E19",
+   "type": "word_input",
+   "question": "zitieren",
+   "accepted": [
+    "sitere"
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E20",
+   "type": "word_input",
+   "question": "Morgenstund hat Gold im Mund",
+   "accepted": [
+    "morgenstund har gull i munn"
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M11-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was sagte Oma, wenn die Kinder lange schlafen wollten?",
+   "audio": "Morgenstund har gull i munn.",
+   "options": [
+    "Morgenstund hat Gold im Mund.",
+    "Übung macht den Meister.",
+    "Kleinvieh macht auch Mist."
+   ],
+   "answer": "Morgenstund hat Gold im Mund."
+  },
+  {
+   "id": "B2-M11-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was gibt es laut Sprichwort nicht?",
+   "audio": "Det finnes ikke dårlig vær, bare dårlige klær.",
+   "options": [
+    "Schlechtes Wetter",
+    "Schlechte Kleidung",
+    "Gutes Wetter"
+   ],
+   "answer": "Schlechtes Wetter"
+  },
+  {
+   "id": "B2-M11-L03-E23",
+   "type": "dictation",
+   "audio": "Øvelse gjør mester.",
+   "explanation": "Übung macht den Meister."
+  },
+  {
+   "id": "B2-M11-L03-E24",
+   "type": "dictation",
+   "audio": "Mange bekker små gjør en stor å.",
+   "explanation": "Kleinvieh macht auch Mist."
+  },
+  {
+   "id": "B2-M11-L03-E25",
+   "type": "write_essay",
+   "task": "Wähle ein norwegisches Sprichwort und schreibe 100–120 Wörter darüber: Was bedeutet es? Gibt es ein deutsches Gegenstück? Erzähle eine Situation, in der es für dich gepasst hat. Benutze mindestens zwei weitere Sprichwörter oder Redewendungen.",
+   "useWords": [
+    "ordtak",
+    "bety",
+    "tilsvarende",
+    "en gang",
+    "sitere"
+   ],
+   "sample": "Mitt favorittordtak er «Det finnes ikke dårlig vær, bare dårlige klær». Det betyr at man ikke skal skylde på været, men kle seg riktig. På tysk har vi et lignende ordtak, men i Norge hører man det mye oftere. Første vinteren i Trondheim gikk jeg i en tynn jakke og frøs hele tiden. En kollega sa bare: «Ut på tur, aldri sur – men med ull!» Jeg kjøpte ullundertøy, og plutselig var vinteren mye hyggeligere. Nå går jeg tur i all slags vær. Bedre føre var enn etter snar, så jeg har alltid en ekstra genser i sekken.",
+   "criteria": [
+    "Bedeutung erklärt.",
+    "Persönliches Beispiel.",
+    "Weitere Sprichwörter."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M11-L03-E26",
+   "type": "speak_record",
+   "text": "Det finnes ikke dårlig vær, bare dårlige klær – og øvelse gjør mester.",
+   "translation": "Es gibt kein schlechtes Wetter, nur falsche Kleidung – und Übung macht den Meister."
+  }
+ ]
+}

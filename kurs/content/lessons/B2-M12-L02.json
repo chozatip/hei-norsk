@@ -1,0 +1,558 @@
+{
+ "id": "B2-M12-L02",
+ "level": "B2",
+ "module": 12,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Digg, sykt, chille: Jugendsprache",
+ "objectives": [
+  "Gängige Slangwörter der norwegischen Jugendsprache verstehen",
+  "Englische Einflüsse und ihre Anpassung erkennen",
+  "Einschätzen, wann Slang passt und wann nicht"
+ ],
+ "prerequisites": [
+  "B2-M12-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-slang",
+   "title": "Slang und Jugendsprache",
+   "explanation": [
+    "Positiv: digg (lecker, toll), kult (cool), rå (krass gut), fett (geil, ugs.), nice (gesprochen wie im Englischen), sykt bra (krass gut).",
+    "Verstärker: sykt (wörtl. krank) = extrem: sykt kaldt, sykt morsomt. – kjempe- (Kinder und Erwachsene): kjempegøy. – mega-: megakult.",
+    "Verben: chille (chillen), digge (mögen, feiern: Jeg digger den sangen), kødde (veräppeln: Du kødder!), stresse (Stress machen), henge (abhängen: Vi henger hos Ola).",
+    "Englische Wörter werden norwegisch gebeugt: chiller, chillet, har chillet – en crush, crushen – å date, datet.",
+    "Register: Slang ist für Freunde, SMS und soziale Medien. In der Arbeit, bei Behörden oder mit älteren Unbekannten wirkt er unpassend.",
+    "Slang ändert sich schnell. Was heute «sykt» ist, klingt in zehn Jahren vielleicht altmodisch."
+   ],
+   "table": {
+    "head": [
+     "Slang",
+     "Standard",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "digg",
+      "god, deilig",
+      "lecker, toll"
+     ],
+     [
+      "rå",
+      "veldig bra",
+      "krass gut"
+     ],
+     [
+      "sykt",
+      "veldig",
+      "extrem"
+     ],
+     [
+      "chille",
+      "slappe av",
+      "chillen"
+     ],
+     [
+      "kødde",
+      "tulle, spøke",
+      "veräppeln"
+     ],
+     [
+      "henge",
+      "være sammen",
+      "abhängen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Den burgeren var sykt digg!",
+     "de": "Der Burger war mega lecker!"
+    },
+    {
+     "no": "Vi bare chillet hjemme i helgen.",
+     "de": "Wir haben am Wochenende nur zu Hause gechillt."
+    },
+    {
+     "no": "Kødder du? Har du vunnet?",
+     "de": "Veräppelst du mich? Hast du gewonnen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Søknaden min: Jeg er en sykt rå medarbeider.",
+     "right": "Søknaden min: Jeg er en svært dyktig medarbeider.",
+     "why": "In der Bewerbung kein Slang."
+    },
+    {
+     "wrong": "Vi chilla i går. (schriftlich, Standard)",
+     "right": "Vi slappet av i går.",
+     "why": "Standard: slappe av."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "digg",
+   "translation": "lecker, toll (ugs.)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "digg",
+    "plural": "digge"
+   },
+   "example": "Pizzaen var digg!",
+   "exampleTranslation": "Die Pizza war lecker!"
+  },
+  {
+   "word": "kul",
+   "translation": "cool",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kult",
+    "plural": "kule"
+   },
+   "example": "For en kul jakke!",
+   "exampleTranslation": "Was für eine coole Jacke!"
+  },
+  {
+   "word": "rå",
+   "translation": "krass gut (ugs.); roh",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rått",
+    "plural": "rå"
+   },
+   "example": "Konserten var rå!",
+   "exampleTranslation": "Das Konzert war krass!"
+  },
+  {
+   "word": "sykt",
+   "translation": "extrem, krass (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Det var sykt morsomt.",
+   "exampleTranslation": "Es war extrem lustig."
+  },
+  {
+   "word": "chille",
+   "translation": "chillen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "chiller",
+    "preteritum": "chillet",
+    "perfektum": "har chillet"
+   },
+   "example": "Vi chiller på stranda.",
+   "exampleTranslation": "Wir chillen am Strand."
+  },
+  {
+   "word": "digge",
+   "translation": "mögen, feiern (ugs.)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "digger",
+    "preteritum": "digget",
+    "perfektum": "har digget"
+   },
+   "example": "Jeg digger den sangen.",
+   "exampleTranslation": "Ich feiere das Lied."
+  },
+  {
+   "word": "kødde",
+   "translation": "veräppeln (ugs.)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kødder",
+    "preteritum": "køddet",
+    "perfektum": "har køddet"
+   },
+   "example": "Slutt å kødde!",
+   "exampleTranslation": "Hör auf, mich zu veräppeln!"
+  },
+  {
+   "word": "henge",
+   "translation": "abhängen (ugs.)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henger",
+    "preteritum": "hang",
+    "perfektum": "har hengt"
+   },
+   "example": "Vi henger hos Sara i kveld.",
+   "exampleTranslation": "Wir hängen heute Abend bei Sara ab."
+  },
+  {
+   "word": "slappe av",
+   "translation": "sich entspannen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slapper av",
+    "preteritum": "slappet av",
+    "perfektum": "har slappet av"
+   },
+   "example": "Jeg vil bare slappe av.",
+   "exampleTranslation": "Ich will mich nur entspannen."
+  },
+  {
+   "word": "slang",
+   "gender": "m",
+   "translation": "Slang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "slangen",
+    "indefPl": "slanger",
+    "defPl": "slangene"
+   },
+   "example": "Ungdomsslangen endrer seg raskt.",
+   "exampleTranslation": "Die Jugendsprache ändert sich schnell."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Den nye serien er helt rå!",
+   "de": "Die neue Serie ist total krass!"
+  },
+  {
+   "no": "Jeg digger at du alltid er så positiv.",
+   "de": "Ich finde es super, dass du immer so positiv bist."
+  },
+  {
+   "no": "Vi henger på kjøpesenteret etter skolen.",
+   "de": "Wir hängen nach der Schule im Einkaufszentrum ab."
+  },
+  {
+   "no": "Ikke stress, vi rekker det.",
+   "de": "Stress nicht, wir schaffen das."
+  },
+  {
+   "no": "Det var sykt kaldt på fjellet.",
+   "de": "Es war extrem kalt auf dem Berg."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M12-L02-E01",
+   "type": "reading",
+   "title": "Ungdomsspråk – forfall eller fornyelse?",
+   "text": [
+    {
+     "no": "Mange voksne klager over at ungdom «ødelegger språket».",
+     "de": "Viele Erwachsene klagen, dass die Jugend «die Sprache kaputt macht»."
+    },
+    {
+     "no": "Ord som «sykt», «digg» og «chille» høres ut som forfall for noen.",
+     "de": "Wörter wie «sykt», «digg» und «chille» klingen für manche nach Verfall."
+    },
+    {
+     "no": "Språkforskere er uenige. De mener at ungdomsspråk alltid har fornyet språket.",
+     "de": "Sprachforscher sind anderer Meinung. Sie meinen, dass Jugendsprache die Sprache schon immer erneuert hat."
+    },
+    {
+     "no": "Ordet «kul» var for eksempel slang på 1960-tallet, men i dag bruker til og med besteforeldre det.",
+     "de": "Das Wort «kul» war zum Beispiel in den 1960er Jahren Slang, aber heute benutzen es sogar Großeltern."
+    },
+    {
+     "no": "Dessuten kan de fleste unge veksle mellom slang og standardspråk når det trengs.",
+     "de": "Außerdem können die meisten Jugendlichen zwischen Slang und Standardsprache wechseln, wenn es nötig ist."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was meinen viele Erwachsene?",
+     "options": [
+      "Die Jugend macht die Sprache kaputt.",
+      "Jugendsprache ist schön.",
+      "Slang ist neu."
+     ],
+     "answer": "Die Jugend macht die Sprache kaputt."
+    },
+    {
+     "q": "Was sagen Sprachforscher?",
+     "options": [
+      "Jugendsprache erneuert die Sprache.",
+      "Slang ist gefährlich.",
+      "Man sollte Slang verbieten."
+     ],
+     "answer": "Jugendsprache erneuert die Sprache."
+    },
+    {
+     "q": "Welches Wort war in den 1960ern Slang?",
+     "options": [
+      "kul",
+      "sykt",
+      "digg"
+     ],
+     "answer": "kul"
+    }
+   ]
+  },
+  {
+   "id": "B2-M12-L02-E02",
+   "type": "choose_word",
+   "sentence": "Den burgeren var sykt ___!",
+   "sentenceTranslation": "Der Burger war mega lecker!",
+   "options": [
+    "digg",
+    "diggen",
+    "digget"
+   ],
+   "answer": "digg",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi bare ___ hjemme i helgen.",
+   "sentenceTranslation": "Wir haben am Wochenende nur gechillt.",
+   "options": [
+    "chillet",
+    "chilla seg",
+    "chille"
+   ],
+   "answer": "chillet",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ du? Har du vunnet?",
+   "sentenceTranslation": "Veräppelst du mich? Hast du gewonnen?",
+   "options": [
+    "Kødder",
+    "Chiller",
+    "Digger"
+   ],
+   "answer": "Kødder",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg ___ den sangen.",
+   "sentenceTranslation": "Ich feiere das Lied.",
+   "options": [
+    "digger",
+    "digg",
+    "diggs"
+   ],
+   "answer": "digger",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vi ___ hos Sara i kveld.",
+   "sentenceTranslation": "Wir hängen heute Abend bei Sara ab.",
+   "options": [
+    "henger",
+    "hengte",
+    "hang seg"
+   ],
+   "answer": "henger",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E07",
+   "type": "choose_word",
+   "sentence": "For en ___ jakke!",
+   "sentenceTranslation": "Was für eine coole Jacke!",
+   "options": [
+    "kul",
+    "kult",
+    "kule"
+   ],
+   "answer": "kul",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E08",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Wo ist «sykt bra» unpassend?",
+   "questionLang": "de",
+   "options": [
+    "In einem Arbeitszeugnis",
+    "In einer SMS an einen Freund",
+    "Auf Instagram"
+   ],
+   "answer": "In einem Arbeitszeugnis",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E09",
+   "type": "choose_word",
+   "prompt": "Standard",
+   "question": "Was ist die Standardform von «chille»?",
+   "questionLang": "de",
+   "options": [
+    "slappe av",
+    "stresse",
+    "henge"
+   ],
+   "answer": "slappe av",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E10",
+   "type": "fix_error",
+   "question": "Kjære rektor, festen var sykt rå. (Brief an den Schulleiter)",
+   "accepted": [
+    "Kjære rektor, festen var svært vellykket.",
+    "Kjære rektor, festen var veldig vellykket."
+   ],
+   "errorKind": "style",
+   "explanation": "Formell: kein Slang.",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E11",
+   "type": "fix_error",
+   "question": "Vi har chilla hele dagen. (Standard)",
+   "accepted": [
+    "Vi har slappet av hele dagen.",
+    "Vi har chillet hele dagen."
+   ],
+   "errorKind": "form",
+   "explanation": "Standard-Partizip: chillet / slappet av.",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E12",
+   "type": "fix_error",
+   "question": "Den filmen var sykt bra film.",
+   "accepted": [
+    "Den filmen var sykt bra."
+   ],
+   "errorKind": "extra",
+   "explanation": "Doppeltes Substantiv.",
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wir chillen am Strand.",
+   "accepted": [
+    "Vi chiller på stranda.",
+    "Vi chiller på stranden."
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E14",
+   "type": "translate_to_no",
+   "question": "Das Konzert war krass!",
+   "accepted": [
+    "Konserten var rå!",
+    "Konserten var sykt bra!"
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich will mich nur entspannen.",
+   "accepted": [
+    "Jeg vil bare slappe av."
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E16",
+   "type": "translate_to_de",
+   "question": "Ordet «kul» var slang på 1960-tallet, men i dag bruker til og med besteforeldre det.",
+   "accepted": [
+    "Das Wort «kul» war in den 1960er Jahren Slang, aber heute benutzen es sogar Großeltern."
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E17",
+   "type": "word_input",
+   "question": "lecker (ugs.)",
+   "accepted": [
+    "digg"
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E18",
+   "type": "word_input",
+   "question": "veräppeln",
+   "accepted": [
+    "kødde"
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E19",
+   "type": "word_input",
+   "question": "sich entspannen",
+   "accepted": [
+    "slappe av"
+   ],
+   "rule": "B2-slang"
+  },
+  {
+   "id": "B2-M12-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Worüber klagen viele Erwachsene?",
+   "audio": "Mange voksne klager over at ungdom ødelegger språket.",
+   "options": [
+    "Die Jugend macht die Sprache kaputt.",
+    "Die Jugend liest zu wenig.",
+    "Die Jugend ist zu laut."
+   ],
+   "answer": "Die Jugend macht die Sprache kaputt."
+  },
+  {
+   "id": "B2-M12-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was können die meisten Jugendlichen?",
+   "audio": "De fleste unge kan veksle mellom slang og standardspråk.",
+   "options": [
+    "Zwischen Slang und Standard wechseln",
+    "Nur Slang sprechen",
+    "Kein Englisch"
+   ],
+   "answer": "Zwischen Slang und Standard wechseln"
+  },
+  {
+   "id": "B2-M12-L02-E22",
+   "type": "dictation",
+   "audio": "Den burgeren var sykt digg!",
+   "explanation": "Der Burger war mega lecker!"
+  },
+  {
+   "id": "B2-M12-L02-E23",
+   "type": "dictation",
+   "audio": "Vi bare chillet hjemme i helgen.",
+   "explanation": "Wir haben am Wochenende nur zu Hause gechillt."
+  },
+  {
+   "id": "B2-M12-L02-E24",
+   "type": "open_question",
+   "task": "Schreibe eine kurze Nachricht an einen Freund über dein Wochenende (4–5 Sätze, mit Slang). Schreibe dann dieselbe Information als kurze, neutrale E-Mail an eine Kollegin (4–5 Sätze, ohne Slang).",
+   "useWords": [
+    "digg",
+    "sykt",
+    "chille",
+    "henge",
+    "slappe av",
+    "veldig"
+   ],
+   "sample": "SMS: Helgen var sykt nice! Vi hang hos Kristian på lørdag og lagde digg taco. Søndag bare chillet jeg på sofaen. Du må bli med neste gang! – E-post: Hei Marit! Helgen var veldig fin. På lørdag var jeg hos noen venner og spiste taco. Søndag slappet jeg av hjemme. Håper du også hadde en god helg!",
+   "criteria": [
+    "Zwei klar unterschiedliche Register.",
+    "Slang korrekt gebeugt."
+   ]
+  },
+  {
+   "id": "B2-M12-L02-E25",
+   "type": "speak_record",
+   "text": "Det var sykt digg, og etterpå chillet vi på stranda.",
+   "translation": "Es war mega lecker, und danach chillten wir am Strand."
+  }
+ ]
+}

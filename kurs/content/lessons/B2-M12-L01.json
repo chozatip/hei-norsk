@@ -1,0 +1,546 @@
+{
+ "id": "B2-M12-L01",
+ "level": "B2",
+ "module": 12,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Altså, liksom, sånn: wie Norweger wirklich reden",
+ "objectives": [
+  "Füllwörter und Diskursmarker der gesprochenen Sprache verstehen",
+  "Die Funktion von altså, liksom, sånn, ass, ikke sant erkennen",
+  "Füllwörter sparsam und natürlich einsetzen"
+ ],
+ "prerequisites": [
+  "B2-M11-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-fyllord",
+   "title": "Füllwörter und Diskursmarker",
+   "explanation": [
+    "altså: 1. also, das heißt (Erklärung): Vi møtes klokka sju, altså om en time. 2. am Satzende (ugs. «ass») zur Verstärkung: Det var kaldt, altså! / Det var kaldt ass!",
+    "liksom: 1. gleichsam, irgendwie (Abschwächung): Han var liksom litt rar. 2. Jugendsprache: Füllwort wie «halt», «so»: Hun bare, liksom, gikk.",
+    "sånn: so, solch (Hinweis, Unschärfe): Det koster sånn hundre kroner. (so ungefähr) – Sånn er det bare.",
+    "ikke sant? = nicht wahr? (Bestätigung): Du kommer i morgen, ikke sant? – Als Antwort: Ikke sant! = Genau!",
+    "Andere: altså … – vel … – nei, men … (Überraschung) – ja vel (na gut) – akkurat (genau) – herregud (Mensch!, ugs.).",
+    "Im Schriftlichen (außer Chat) lässt man Füllwörter weg. Zu viele wirken unsicher oder sehr jugendlich."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Funktion",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "altså",
+      "Erklärung / Verstärkung",
+      "Det var dyrt, altså!"
+     ],
+     [
+      "liksom",
+      "Abschwächung / Füllwort",
+      "Det var liksom ikke så farlig."
+     ],
+     [
+      "sånn",
+      "ungefähr",
+      "sånn ti minutter"
+     ],
+     [
+      "ikke sant",
+      "Bestätigung",
+      "Du er fra Bergen, ikke sant?"
+     ],
+     [
+      "ja vel",
+      "Akzeptanz",
+      "Ja vel, da gjør vi det."
+     ],
+     [
+      "akkurat",
+      "Zustimmung",
+      "– Han var sen. – Akkurat."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var en lang dag, altså.",
+     "de": "Das war ein langer Tag, echt."
+    },
+    {
+     "no": "Vi var der sånn halv åtte.",
+     "de": "Wir waren so gegen halb acht da."
+    },
+    {
+     "no": "Du har vært i Tromsø, ikke sant?",
+     "de": "Du warst in Tromsø, nicht wahr?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Med vennlig hilsen, liksom, Anna (formelle E-Mail)",
+     "right": "Med vennlig hilsen, Anna",
+     "why": "Keine Füllwörter in formellen Texten."
+    },
+    {
+     "wrong": "Ikke sant? (als Antwort auf eine Frage nach Informationen)",
+     "right": "Ja. / Nei.",
+     "why": "ikke sant bestätigt, beantwortet keine Frage."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "altså",
+   "translation": "also; echt (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Det var morsomt, altså!",
+   "exampleTranslation": "Das war echt lustig!"
+  },
+  {
+   "word": "liksom",
+   "translation": "irgendwie, sozusagen; halt (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Det var liksom ikke min greie.",
+   "exampleTranslation": "Das war irgendwie nicht mein Ding."
+  },
+  {
+   "word": "sånn",
+   "translation": "so, ungefähr",
+   "partOfSpeech": "adv",
+   "example": "Det tar sånn en time.",
+   "exampleTranslation": "Es dauert so ungefähr eine Stunde."
+  },
+  {
+   "word": "akkurat",
+   "translation": "genau",
+   "partOfSpeech": "adv",
+   "example": "– Vi må gå nå. – Akkurat.",
+   "exampleTranslation": "– Wir müssen jetzt gehen. – Genau."
+  },
+  {
+   "word": "ikke sant",
+   "translation": "nicht wahr; genau!",
+   "partOfSpeech": "phrase",
+   "example": "Det var en fin film, ikke sant?",
+   "exampleTranslation": "Das war ein schöner Film, oder?"
+  },
+  {
+   "word": "ja vel",
+   "translation": "na gut, ach so",
+   "partOfSpeech": "phrase",
+   "example": "Ja vel, da tar vi bussen.",
+   "exampleTranslation": "Na gut, dann nehmen wir den Bus."
+  },
+  {
+   "word": "nei, men",
+   "translation": "ach, na so was",
+   "partOfSpeech": "phrase",
+   "example": "Nei, men hei! Lenge siden!",
+   "exampleTranslation": "Ach, hallo! Lange nicht gesehen!"
+  },
+  {
+   "word": "greie",
+   "translation": "Ding, Sache (ugs.)",
+   "partOfSpeech": "phrase",
+   "example": "Golf er ikke min greie.",
+   "exampleTranslation": "Golf ist nicht mein Ding."
+  },
+  {
+   "word": "nøle",
+   "translation": "zögern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "nøler",
+    "preteritum": "nølte",
+    "perfektum": "har nølt"
+   },
+   "example": "Hun nølte litt før hun svarte.",
+   "exampleTranslation": "Sie zögerte etwas, bevor sie antwortete."
+  },
+  {
+   "word": "fyllord",
+   "gender": "n",
+   "translation": "Füllwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fyllordet",
+    "indefPl": "fyllord",
+    "defPl": "fyllordene"
+   },
+   "example": "Han bruker mange fyllord.",
+   "exampleTranslation": "Er benutzt viele Füllwörter."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Nei, men hei! Er du her?",
+   "de": "Ach, hallo! Bist du hier?"
+  },
+  {
+   "no": "Hun var liksom litt sur hele kvelden.",
+   "de": "Sie war irgendwie den ganzen Abend etwas schlecht gelaunt."
+  },
+  {
+   "no": "Det koster sånn tre hundre kroner.",
+   "de": "Es kostet so ungefähr dreihundert Kronen."
+  },
+  {
+   "no": "Vi drar i morgen, altså fredag.",
+   "de": "Wir fahren morgen, also Freitag."
+  },
+  {
+   "no": "– Bussen er alltid sen! – Ikke sant!",
+   "de": "– Der Bus ist immer spät! – Genau!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På bussen",
+   "situation": "Zwei Freundinnen erzählen von einer Party.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ida",
+    "B": "Malin"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Nei, men hei! Hvordan var festen i går?",
+     "translation": "Ach, hallo! Wie war die Party gestern?"
+    },
+    {
+     "speaker": "B",
+     "text": "Den var helt sånn … rar, altså.",
+     "translation": "Die war total so … seltsam, echt."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva mener du?",
+     "translation": "Was meinst du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det var liksom ingen musikk, og alle satt bare med mobilen.",
+     "translation": "Es gab irgendwie keine Musik, und alle saßen nur mit dem Handy da."
+    },
+    {
+     "speaker": "A",
+     "text": "Ikke sant, sånn er det på alle fester nå.",
+     "translation": "Genau, so ist es jetzt auf allen Partys."
+    },
+    {
+     "speaker": "B",
+     "text": "Akkurat. Neste gang har vi mobilforbud.",
+     "translation": "Genau. Nächstes Mal gibt es Handyverbot."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja vel! Da kommer jeg.",
+     "translation": "Na gut! Dann komme ich."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M12-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det var kaldt, ___!",
+   "sentenceTranslation": "Das war echt kalt!",
+   "options": [
+    "altså",
+    "liksom",
+    "sånn"
+   ],
+   "answer": "altså",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det koster ___ hundre kroner.",
+   "sentenceTranslation": "Es kostet so ungefähr hundert Kronen.",
+   "options": [
+    "sånn",
+    "altså",
+    "akkurat"
+   ],
+   "answer": "sånn",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E03",
+   "type": "choose_word",
+   "sentence": "Du kommer fra Bergen, ___?",
+   "sentenceTranslation": "Du kommst aus Bergen, nicht wahr?",
+   "options": [
+    "ikke sant",
+    "ja vel",
+    "akkurat"
+   ],
+   "answer": "ikke sant",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han var ___ litt rar.",
+   "sentenceTranslation": "Er war irgendwie etwas seltsam.",
+   "options": [
+    "liksom",
+    "altså",
+    "ikke sant"
+   ],
+   "answer": "liksom",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E05",
+   "type": "choose_word",
+   "sentence": "___, da tar vi bussen.",
+   "sentenceTranslation": "Na gut, dann nehmen wir den Bus.",
+   "options": [
+    "Ja vel",
+    "Ikke sant",
+    "Sånn"
+   ],
+   "answer": "Ja vel",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E06",
+   "type": "choose_word",
+   "sentence": "Golf er ikke min ___.",
+   "sentenceTranslation": "Golf ist nicht mein Ding.",
+   "options": [
+    "greie",
+    "grei",
+    "greit"
+   ],
+   "answer": "greie",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Bussen er alltid forsinket!",
+     "translation": "Der Bus hat immer Verspätung!"
+    }
+   ],
+   "options": [
+    "Ikke sant!",
+    "Ja vel?",
+    "Sånn ti."
+   ],
+   "answer": "Ikke sant!",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi må dessverre ta toget i stedet.",
+     "translation": "Wir müssen leider stattdessen den Zug nehmen."
+    }
+   ],
+   "options": [
+    "Ja vel, det går fint.",
+    "Ikke sant?",
+    "Altså?"
+   ],
+   "answer": "Ja vel, det går fint.",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E09",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Wo passt «liksom» am wenigsten?",
+   "questionLang": "de",
+   "options": [
+    "In einer Bewerbung",
+    "Im Gespräch mit Freunden",
+    "In einer SMS"
+   ],
+   "answer": "In einer Bewerbung",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E10",
+   "type": "choose_word",
+   "prompt": "Funktion",
+   "question": "Was bedeutet «Vi drar i morgen, altså fredag»?",
+   "questionLang": "de",
+   "options": [
+    "Wir fahren morgen, das heißt Freitag.",
+    "Wir fahren morgen, also echt Freitag!",
+    "Wir fahren morgen oder Freitag."
+   ],
+   "answer": "Wir fahren morgen, das heißt Freitag.",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E11",
+   "type": "fix_error",
+   "question": "Kjære kunde, vi har liksom mottatt klagen din, altså.",
+   "accepted": [
+    "Kjære kunde, vi har mottatt klagen din."
+   ],
+   "errorKind": "style",
+   "explanation": "Formell: ohne Füllwörter.",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E12",
+   "type": "fix_error",
+   "question": "– Hvor gammel er du? – Ikke sant.",
+   "accepted": [
+    "– Hvor gammel er du? – Jeg er tretti."
+   ],
+   "errorKind": "meaning",
+   "explanation": "ikke sant beantwortet keine Frage.",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E13",
+   "type": "translate_to_no",
+   "question": "Das war irgendwie nicht mein Ding.",
+   "accepted": [
+    "Det var liksom ikke min greie."
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E14",
+   "type": "translate_to_no",
+   "question": "Es dauert so ungefähr eine Stunde.",
+   "accepted": [
+    "Det tar sånn en time.",
+    "Det tar sånn cirka en time."
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ach, hallo! Lange nicht gesehen!",
+   "accepted": [
+    "Nei, men hei! Lenge siden!"
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E16",
+   "type": "translate_to_de",
+   "question": "Hun var liksom litt sur hele kvelden.",
+   "accepted": [
+    "Sie war irgendwie den ganzen Abend etwas schlecht gelaunt.",
+    "Sie war irgendwie den ganzen Abend etwas sauer."
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E17",
+   "type": "word_input",
+   "question": "zögern",
+   "accepted": [
+    "nøle"
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E18",
+   "type": "word_input",
+   "question": "Füllwort",
+   "accepted": [
+    "fyllord"
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E19",
+   "type": "word_input",
+   "question": "genau (Zustimmung)",
+   "accepted": [
+    "akkurat",
+    "ikke sant",
+    "nettopp"
+   ],
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M12-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie war die Party?",
+   "audio": "Den var helt sånn … rar, altså.",
+   "options": [
+    "Seltsam",
+    "Toll",
+    "Langweilig und laut"
+   ],
+   "answer": "Seltsam"
+  },
+  {
+   "id": "B2-M12-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was machten alle auf der Party?",
+   "audio": "Det var liksom ingen musikk, og alle satt bare med mobilen.",
+   "options": [
+    "Sie saßen mit dem Handy da.",
+    "Sie tanzten.",
+    "Sie sangen."
+   ],
+   "answer": "Sie saßen mit dem Handy da."
+  },
+  {
+   "id": "B2-M12-L01-E22",
+   "type": "dictation",
+   "audio": "Det var en lang dag, altså.",
+   "explanation": "Das war ein langer Tag, echt."
+  },
+  {
+   "id": "B2-M12-L01-E23",
+   "type": "dictation",
+   "audio": "Du har vært i Tromsø, ikke sant?",
+   "explanation": "Du warst in Tromsø, nicht wahr?"
+  },
+  {
+   "id": "B2-M12-L01-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe einen kurzen, lockeren Dialog (8–10 Zeilen) zwischen zwei Freunden über ein Konzert, einen Film oder ein Spiel. Benutze mindestens fünf verschiedene Füllwörter und Diskursmarker natürlich.",
+   "useWords": [
+    "altså",
+    "liksom",
+    "sånn",
+    "ikke sant",
+    "ja vel",
+    "akkurat",
+    "nei, men"
+   ],
+   "sample": "A: Nei, men hei! Var du på konserten i går? B: Ja! Den var helt rå, altså. A: Hvor lenge spilte de? B: Sånn to timer, tror jeg. A: Og lyden? Den er liksom alltid dårlig i den hallen. B: Ikke sant! Men i går var den faktisk bra. A: Ja vel? Da må jeg kanskje gå neste gang. B: Akkurat. De kommer tilbake i mars.",
+   "criteria": [
+    "Fünf Füllwörter natürlich eingesetzt.",
+    "Lockerer Ton."
+   ]
+  },
+  {
+   "id": "B2-M12-L01-E25",
+   "type": "speak_record",
+   "text": "Nei, men hei! Det var en fin fest, ikke sant?",
+   "translation": "Ach, hallo! Das war eine schöne Party, oder?"
+  }
+ ]
+}

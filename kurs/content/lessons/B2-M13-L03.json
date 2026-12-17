@@ -1,0 +1,560 @@
+{
+ "id": "B2-M13-L03",
+ "level": "B2",
+ "module": 13,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Stilbrudd: den Ton treffen",
+ "objectives": [
+  "Stilbrüche in Texten erkennen",
+  "Ein Register im ganzen Text konsequent halten",
+  "Texte gezielt in ein anderes Register übertragen"
+ ],
+ "prerequisites": [
+  "B2-M13-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-stilbrudd",
+   "title": "Stilbrüche vermeiden",
+   "explanation": [
+    "Ein Stilbruch entsteht, wenn formelle und informelle Elemente gemischt werden: «Vi viser til Deres henvendelse og synes det er sykt kult at du tok kontakt.»",
+    "Prüfe vor dem Schreiben: Wer liest? (Freund, Kollege, Behörde) – Welche Textsorte? (SMS, E-Mail, Brief, Bericht) – Welcher Zweck? (informieren, bitten, beschweren)",
+    "Konsistenz bei: Anrede (du/dere/De), Wortwahl (få/motta), Satzlänge, Füllwörter, Emojis, Abkürzungen, Gruß.",
+    "Neutraler Standard (für die meisten E-Mails richtig): du-Form, klare Sätze, keine Slangwörter, keine übertrieben formellen Wörter.",
+    "Bewusster Stilbruch ist ein Stilmittel in Werbung, Humor und Kolumnen – aber nur, wenn man das Register sicher beherrscht."
+   ],
+   "table": {
+    "head": [
+     "Element",
+     "formell",
+     "neutral",
+     "informell"
+    ],
+    "rows": [
+     [
+      "Anrede",
+      "God dag",
+      "Hei!",
+      "Heisann!"
+     ],
+     [
+      "erhalten",
+      "motta",
+      "få",
+      "få"
+     ],
+     [
+      "sehr",
+      "særdeles",
+      "veldig",
+      "sykt"
+     ],
+     [
+      "Gruß",
+      "Med vennlig hilsen",
+      "Vennlig hilsen",
+      "Klem"
+     ],
+     [
+      "Emoji",
+      "nein",
+      "selten",
+      "ja"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Stilbrudd: «Kjære kunde! Takk for ordren din, den er megakul! Med vennlig hilsen»",
+     "de": "Stilbruch: «Liebe Kundin! Danke für deine Bestellung, die ist megacool! Mit freundlichen Grüßen»"
+    },
+    {
+     "no": "Konsistent: «Hei! Takk for bestillingen. Den blir sendt i morgen. Vennlig hilsen»",
+     "de": "Konsistent: «Hallo! Danke für die Bestellung. Sie wird morgen verschickt. Freundliche Grüße»"
+    },
+    {
+     "no": "Konsistent informell: «Hei! Pakka di kommer i morra! Klem»",
+     "de": "Konsistent informell: «Hey! Dein Paket kommt morgen 😊 Liebe Grüße»"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ærede mottaker, det var digg å få brevet ditt.",
+     "right": "Hei! Takk for brevet ditt.",
+     "why": "Stilmischung."
+    },
+    {
+     "wrong": "Hei! Vennligst bekreft deltakelse snarest. Klem",
+     "right": "Hei! Kan du bekrefte at du kommer? Klem",
+     "why": "Konsistent informell."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stilbrudd",
+   "gender": "n",
+   "translation": "Stilbruch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stilbruddet",
+    "indefPl": "stilbrudd",
+    "defPl": "stilbruddene"
+   },
+   "example": "Teksten har flere stilbrudd.",
+   "exampleTranslation": "Der Text hat mehrere Stilbrüche."
+  },
+  {
+   "word": "register",
+   "gender": "n",
+   "translation": "Register, Sprachebene",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "registeret",
+    "indefPl": "registre",
+    "defPl": "registrene"
+   },
+   "example": "Velg riktig register.",
+   "exampleTranslation": "Wähle das richtige Register."
+  },
+  {
+   "word": "tekstsjanger",
+   "gender": "m",
+   "translation": "Textsorte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tekstsjangeren",
+    "indefPl": "tekstsjangre",
+    "defPl": "tekstsjangrene"
+   },
+   "example": "E-post er en egen tekstsjanger.",
+   "exampleTranslation": "E-Mail ist eine eigene Textsorte."
+  },
+  {
+   "word": "bestilling",
+   "gender": "m",
+   "translation": "Bestellung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bestillingen",
+    "indefPl": "bestillinger",
+    "defPl": "bestillingene"
+   },
+   "example": "Takk for bestillingen!",
+   "exampleTranslation": "Danke für die Bestellung!"
+  },
+  {
+   "word": "konsekvent",
+   "translation": "konsequent",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "konsekvent",
+    "plural": "konsekvente"
+   },
+   "example": "Vær konsekvent i stilen.",
+   "exampleTranslation": "Sei konsequent im Stil."
+  },
+  {
+   "word": "nøytral",
+   "translation": "neutral",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nøytralt",
+    "plural": "nøytrale"
+   },
+   "example": "En nøytral tone passer best.",
+   "exampleTranslation": "Ein neutraler Ton passt am besten."
+  },
+  {
+   "word": "passende",
+   "translation": "passend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "passende",
+    "plural": "passende"
+   },
+   "example": "Finn et passende ord.",
+   "exampleTranslation": "Finde ein passendes Wort."
+  },
+  {
+   "word": "blande",
+   "translation": "mischen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blander",
+    "preteritum": "blandet",
+    "perfektum": "har blandet"
+   },
+   "example": "Ikke bland formelt og uformelt.",
+   "exampleTranslation": "Misch nicht formell und informell."
+  },
+  {
+   "word": "tilpasse",
+   "translation": "anpassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tilpasser",
+    "preteritum": "tilpasset",
+    "perfektum": "har tilpasset"
+   },
+   "example": "Tilpass språket til mottakeren.",
+   "exampleTranslation": "Passe die Sprache an den Empfänger an."
+  },
+  {
+   "word": "treffe tonen",
+   "translation": "den richtigen Ton treffen",
+   "partOfSpeech": "phrase",
+   "example": "Det er ikke lett å treffe tonen.",
+   "exampleTranslation": "Es ist nicht leicht, den richtigen Ton zu treffen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Tilpass språket til mottakeren og situasjonen.",
+   "de": "Passe die Sprache an den Empfänger und die Situation an."
+  },
+  {
+   "no": "Reklamen bruker bevisst stilbrudd for å være morsom.",
+   "de": "Die Werbung benutzt bewusst Stilbrüche, um witzig zu sein."
+  },
+  {
+   "no": "I en jobbsøknad bør tonen være nøytral og positiv.",
+   "de": "In einer Bewerbung sollte der Ton neutral und positiv sein."
+  },
+  {
+   "no": "Han blandet engelsk og norsk i hver setning.",
+   "de": "Er mischte in jedem Satz Englisch und Norwegisch."
+  },
+  {
+   "no": "Hun traff tonen perfekt i talen.",
+   "de": "Sie traf in der Rede genau den richtigen Ton."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M13-L03-E01",
+   "type": "reading",
+   "title": "En e-post med problemer",
+   "text": [
+    {
+     "no": "Ærede kundeservice!",
+     "de": "Geehrter Kundenservice!"
+    },
+    {
+     "no": "Jeg har mottatt en pakke fra dere, men den var helt ræva.",
+     "de": "Ich habe ein Paket von Ihnen erhalten, aber es war total Schrott."
+    },
+    {
+     "no": "Imidlertid er jeg sykt skuffa, ass.",
+     "de": "Jedoch bin ich mega enttäuscht, echt."
+    },
+    {
+     "no": "Vennligst send en ny asap!!!",
+     "de": "Bitte schicken Sie asap ein neues!!!"
+    },
+    {
+     "no": "Klem fra Kim",
+     "de": "Liebe Grüße von Kim"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist das Problem dieser E-Mail?",
+     "options": [
+      "Sie mischt formelle und sehr informelle Sprache.",
+      "Sie ist zu lang.",
+      "Sie hat keine Anrede."
+     ],
+     "answer": "Sie mischt formelle und sehr informelle Sprache."
+    },
+    {
+     "q": "Welches Wort ist vulgär?",
+     "options": [
+      "ræva",
+      "imidlertid",
+      "vennligst"
+     ],
+     "answer": "ræva"
+    },
+    {
+     "q": "Welcher Gruß passt besser?",
+     "options": [
+      "Vennlig hilsen Kim",
+      "Klem fra Kim",
+      "Snakkes, Kim"
+     ],
+     "answer": "Vennlig hilsen Kim"
+    }
+   ]
+  },
+  {
+   "id": "B2-M13-L03-E02",
+   "type": "choose_word",
+   "sentence": "Teksten har flere ___.",
+   "sentenceTranslation": "Der Text hat mehrere Stilbrüche.",
+   "options": [
+    "stilbrudd",
+    "stilbrud",
+    "stilbrytninger"
+   ],
+   "answer": "stilbrudd",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E03",
+   "type": "choose_word",
+   "sentence": "Tilpass språket til ___.",
+   "sentenceTranslation": "Passe die Sprache an den Empfänger an.",
+   "options": [
+    "mottakeren",
+    "avsenderen",
+    "leseren sin"
+   ],
+   "answer": "mottakeren",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vær ___ i stilen.",
+   "sentenceTranslation": "Sei konsequent im Stil.",
+   "options": [
+    "konsekvent",
+    "konsekvens",
+    "konsekvente"
+   ],
+   "answer": "konsekvent",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E05",
+   "type": "choose_word",
+   "sentence": "En ___ tone passer best.",
+   "sentenceTranslation": "Ein neutraler Ton passt am besten.",
+   "options": [
+    "nøytral",
+    "nøytralt",
+    "nøytrale"
+   ],
+   "answer": "nøytral",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E06",
+   "type": "choose_word",
+   "sentence": "Ikke ___ formelt og uformelt.",
+   "sentenceTranslation": "Misch nicht formell und informell.",
+   "options": [
+    "bland",
+    "blande",
+    "blandet"
+   ],
+   "answer": "bland",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det er ikke lett å treffe ___.",
+   "sentenceTranslation": "Es ist nicht leicht, den richtigen Ton zu treffen.",
+   "options": [
+    "tonen",
+    "tone",
+    "lyden"
+   ],
+   "answer": "tonen",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E08",
+   "type": "choose_word",
+   "prompt": "Stilbruch",
+   "question": "Welcher Satz passt NICHT in einen formellen Brief?",
+   "questionLang": "de",
+   "options": [
+    "Det var helt rått!",
+    "Vi viser til brevet av 3. mai.",
+    "Vi ber om svar innen fredag."
+   ],
+   "answer": "Det var helt rått!",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E09",
+   "type": "choose_word",
+   "prompt": "Konsistenz",
+   "question": "Welche E-Mail ist konsistent neutral?",
+   "questionLang": "de",
+   "options": [
+    "Hei! Takk for svaret. Jeg kommer gjerne på møtet. Vennlig hilsen Ola",
+    "Ærede herr! Takk ass. Klem Ola",
+    "Heisann! Vi viser til Deres henvendelse. Mvh"
+   ],
+   "answer": "Hei! Takk for svaret. Jeg kommer gjerne på møtet. Vennlig hilsen Ola",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E10",
+   "type": "fix_error",
+   "question": "Vi viser til Deres brev og synes det er sykt kult.",
+   "accepted": [
+    "Vi viser til Deres brev og setter stor pris på henvendelsen.",
+    "Vi viser til brevet ditt og setter stor pris på det."
+   ],
+   "errorKind": "style",
+   "explanation": "Stilbruch vermeiden.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E11",
+   "type": "fix_error",
+   "question": "Hei Siri! Følgelig blir det fest på lørdag!",
+   "accepted": [
+    "Hei Siri! Så det blir fest på lørdag!"
+   ],
+   "errorKind": "style",
+   "explanation": "Informell: så statt følgelig.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E12",
+   "type": "fix_error",
+   "question": "Med vennlig hilsen og masse klemmer, direktør Olsen",
+   "accepted": [
+    "Med vennlig hilsen, Per Olsen"
+   ],
+   "errorKind": "style",
+   "explanation": "Konsistent formell.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E13",
+   "type": "translate_to_no",
+   "question": "Passe die Sprache an den Empfänger an.",
+   "accepted": [
+    "Tilpass språket til mottakeren."
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E14",
+   "type": "translate_to_no",
+   "question": "Der Text hat mehrere Stilbrüche.",
+   "accepted": [
+    "Teksten har flere stilbrudd."
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E15",
+   "type": "translate_to_no",
+   "question": "Danke für die Bestellung!",
+   "accepted": [
+    "Takk for bestillingen!"
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E16",
+   "type": "translate_to_de",
+   "question": "Reklamen bruker bevisst stilbrudd for å være morsom.",
+   "accepted": [
+    "Die Werbung benutzt bewusst Stilbrüche, um witzig zu sein."
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E17",
+   "type": "word_input",
+   "question": "Stilbruch",
+   "accepted": [
+    "stilbrudd"
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E18",
+   "type": "word_input",
+   "question": "anpassen",
+   "accepted": [
+    "tilpasse"
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E19",
+   "type": "word_input",
+   "question": "Textsorte",
+   "accepted": [
+    "tekstsjanger",
+    "sjanger"
+   ],
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M13-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was will Kim?",
+   "audio": "Vennligst send en ny så snart som mulig.",
+   "options": [
+    "Ein neues Paket",
+    "Geld zurück",
+    "Einen Anruf"
+   ],
+   "answer": "Ein neues Paket"
+  },
+  {
+   "id": "B2-M13-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was sollte man laut Lektion tun?",
+   "audio": "Tilpass språket til mottakeren og situasjonen.",
+   "options": [
+    "Die Sprache an Empfänger und Situation anpassen",
+    "Immer formell schreiben",
+    "Immer Emojis benutzen"
+   ],
+   "answer": "Die Sprache an Empfänger und Situation anpassen"
+  },
+  {
+   "id": "B2-M13-L03-E22",
+   "type": "dictation",
+   "audio": "Tilpass språket til mottakeren og situasjonen.",
+   "explanation": "Passe die Sprache an den Empfänger und die Situation an."
+  },
+  {
+   "id": "B2-M13-L03-E23",
+   "type": "dictation",
+   "audio": "I en jobbsøknad bør tonen være nøytral og positiv.",
+   "explanation": "In einer Bewerbung sollte der Ton neutral und positiv sein."
+  },
+  {
+   "id": "B2-M13-L03-E24",
+   "type": "write_letter",
+   "task": "Schreibe die E-Mail von Kim an den Kundenservice neu (60–80 Wörter), konsequent in neutralem, höflichem Stil: Anrede, Problem, Bitte, Gruß.",
+   "useWords": [
+    "Hei!",
+    "Jeg har fått",
+    "dessverre",
+    "Kan dere",
+    "Vennlig hilsen"
+   ],
+   "sample": "Hei! Jeg har fått pakken med ordrenummer 45821 fra dere, men dessverre var innholdet ødelagt. Kaffetrakteren har en sprekk, og glasskanna er knust. Jeg er ganske skuffet, fordi jeg har ventet på den i to uker. Kan dere sende meg en ny så snart som mulig? Jeg legger ved bilder av skaden. Takk på forhånd for hjelpen. Vennlig hilsen Kim Larsen",
+   "criteria": [
+    "Konsequent neutral.",
+    "Kein Slang, keine Emojis.",
+    "Klare Bitte."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M13-L03-E25",
+   "type": "speak_record",
+   "text": "Tilpass språket til mottakeren, og ikke bland formelt og uformelt.",
+   "translation": "Passe die Sprache an den Empfänger an und misch nicht formell und informell."
+  }
+ ]
+}

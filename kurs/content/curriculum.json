@@ -1642,31 +1642,96 @@
      "id": "B2-M11",
      "number": 11,
      "title": "Idiomatische Ausdrücke",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M11-L01",
+       "title": "Is i magen: Redewendungen mit Körperteilen"
+      },
+      {
+       "id": "B2-M11-L02",
+       "title": "Å være på bærtur: Bilder aus der Natur"
+      },
+      {
+       "id": "B2-M11-L03",
+       "title": "Øvelse gjør mester: Sprichwörter"
+      }
+     ]
     },
     {
      "id": "B2-M12",
      "number": 12,
      "title": "Umgangssprache",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M12-L01",
+       "title": "Altså, liksom, sånn: wie Norweger wirklich reden"
+      },
+      {
+       "id": "B2-M12-L02",
+       "title": "Digg, sykt, chille: Jugendsprache"
+      },
+      {
+       "id": "B2-M12-L03",
+       "title": "Har'kke tid, mvh: gesprochene Kurzformen und Chat"
+      }
+     ]
     },
     {
      "id": "B2-M13",
      "number": 13,
      "title": "Formelles und informelles Register",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M13-L01",
+       "title": "Du, De eller dere? Anrede im Norwegischen"
+      },
+      {
+       "id": "B2-M13-L02",
+       "title": "Få eller motta? Wörter in zwei Registern"
+      },
+      {
+       "id": "B2-M13-L03",
+       "title": "Stilbrudd: den Ton treffen"
+      }
+     ]
     },
     {
      "id": "B2-M14",
      "number": 14,
      "title": "Argumentation und Gegenargumentation",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M14-L01",
+       "title": "Påstand, begrunnelse, eksempel"
+      },
+      {
+       "id": "B2-M14-L02",
+       "title": "Riktignok … men: Gegenargumente aufgreifen"
+      },
+      {
+       "id": "B2-M14-L03",
+       "title": "Hersketeknikker og stråmenn"
+      }
+     ]
     },
     {
      "id": "B2-M15",
      "number": 15,
      "title": "Diskussionen und Debatten",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M15-L01",
+       "title": "Ordet er ditt: eine Debatte leiten"
+      },
+      {
+       "id": "B2-M15-L02",
+       "title": "Delvis enig: Standpunkte nuancieren"
+      },
+      {
+       "id": "B2-M15-L03",
+       "title": "Hva mener du konkret? Nachfragen in Debatten"
+      }
+     ]
     },
     {
      "id": "B2-M16",

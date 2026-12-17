@@ -1,0 +1,528 @@
+{
+ "id": "B2-M12-L03",
+ "level": "B2",
+ "module": 12,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Har'kke tid, mvh: gesprochene Kurzformen und Chat",
+ "objectives": [
+  "Typische Verkürzungen der gesprochenen Sprache verstehen",
+  "Gängige Abkürzungen in Chat und E-Mail kennen",
+  "Zwischen Chat-Stil und Standard bewusst wechseln"
+ ],
+ "prerequisites": [
+  "B2-M12-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-muntlig-reduksjon",
+   "title": "Reduktionen und Abkürzungen",
+   "explanation": [
+    "Gesprochen wird «ikke» nach Verben oft zu 'kke: Jeg har'kke tid. – Det er'kke sant. – Vi kan'kke komme.",
+    "Pronomen verkürzt: hun → a (Jeg så'a i går), han → n (Har du sett'n?), det → d'.",
+    "Weitere Reduktionen: jeg → je/æ (Dialekt), meg/deg → mæ/dæ (Dialekt), hva → hæ (Wie bitte?), ikke noe → ikkeno.",
+    "Chat-Abkürzungen: mvh = med vennlig hilsen; iaf = i hvert fall (jedenfalls); btw = übrigens; d = det; e = er; morra = i morgen; haha/hehe = Lachen.",
+    "Häufig auch: åssen (hvordan), åffer (hvorfor), ka (hva, westnorwegisch).",
+    "Im Schriftlichen außer Chat schreibt man immer die vollen Formen. «mvh» ist in E-Mails akzeptiert, aber in sehr formellen Briefen schreibt man aus: Med vennlig hilsen."
+   ],
+   "table": {
+    "head": [
+     "gesprochen / Chat",
+     "Standard",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "har'kke",
+      "har ikke",
+      "habe nicht"
+     ],
+     [
+      "så'a",
+      "så henne",
+      "sah sie"
+     ],
+     [
+      "hæ?",
+      "hva?",
+      "was? / wie bitte?"
+     ],
+     [
+      "åssen",
+      "hvordan",
+      "wie"
+     ],
+     [
+      "mvh",
+      "med vennlig hilsen",
+      "mit freundlichen Grüßen"
+     ],
+     [
+      "iaf",
+      "i hvert fall",
+      "jedenfalls"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Kommer du? – Nei, har'kke tid.",
+     "de": "– Kommst du? – Nein, hab keine Zeit."
+    },
+    {
+     "no": "Åssen går det?",
+     "de": "Wie geht's?"
+    },
+    {
+     "no": "Takk for møtet. Mvh Per",
+     "de": "Danke für die Besprechung. MfG Per"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Søknad: Jeg har'kke erfaring med Excel, men lærer fort.",
+     "right": "Søknad: Jeg har ikke erfaring med Excel, men lærer fort.",
+     "why": "Schriftlich: volle Form."
+    },
+    {
+     "wrong": "Hæ? (zum Chef in einer Besprechung)",
+     "right": "Unnskyld, hva sa du?",
+     "why": "Höflich nachfragen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "åssen",
+   "translation": "wie (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Åssen gikk eksamen?",
+   "exampleTranslation": "Wie lief die Prüfung?"
+  },
+  {
+   "word": "åffer",
+   "translation": "warum (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Åffer kom du ikke?",
+   "exampleTranslation": "Warum bist du nicht gekommen?"
+  },
+  {
+   "word": "i hvert fall",
+   "translation": "jedenfalls, zumindest",
+   "partOfSpeech": "adv",
+   "example": "Jeg kommer i hvert fall i morgen.",
+   "exampleTranslation": "Ich komme jedenfalls morgen."
+  },
+  {
+   "word": "forresten",
+   "translation": "übrigens",
+   "partOfSpeech": "adv",
+   "example": "Forresten, har du sett Ola?",
+   "exampleTranslation": "Übrigens, hast du Ola gesehen?"
+  },
+  {
+   "word": "hæ?",
+   "translation": "was? wie bitte? (ugs.)",
+   "partOfSpeech": "phrase",
+   "example": "Hæ? Hva sa du?",
+   "exampleTranslation": "Hä? Was hast du gesagt?"
+  },
+  {
+   "word": "mvh",
+   "translation": "MfG (med vennlig hilsen)",
+   "partOfSpeech": "phrase",
+   "example": "Takk for svar. Mvh Kari",
+   "exampleTranslation": "Danke für die Antwort. MfG Kari"
+  },
+  {
+   "word": "unnskyld, hva sa du?",
+   "translation": "Entschuldigung, was hast du gesagt?",
+   "partOfSpeech": "phrase",
+   "example": "Unnskyld, hva sa du? Jeg hørte det ikke.",
+   "exampleTranslation": "Entschuldigung, was hast du gesagt? Ich habe es nicht gehört."
+  },
+  {
+   "word": "forkortelse",
+   "gender": "m",
+   "translation": "Abkürzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forkortelsen",
+    "indefPl": "forkortelser",
+    "defPl": "forkortelsene"
+   },
+   "example": "Hva betyr denne forkortelsen?",
+   "exampleTranslation": "Was bedeutet diese Abkürzung?"
+  },
+  {
+   "word": "melding",
+   "gender": "m",
+   "translation": "Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "meldingen",
+    "indefPl": "meldinger",
+    "defPl": "meldingene"
+   },
+   "example": "Jeg sendte deg en melding.",
+   "exampleTranslation": "Ich habe dir eine Nachricht geschickt."
+  },
+  {
+   "word": "forkorte",
+   "translation": "abkürzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forkorter",
+    "preteritum": "forkortet",
+    "perfektum": "har forkortet"
+   },
+   "example": "Mange forkorter ord i chat.",
+   "exampleTranslation": "Viele kürzen Wörter im Chat ab."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har'kke peiling.",
+   "de": "Hab keine Ahnung."
+  },
+  {
+   "no": "Så du'n på festen?",
+   "de": "Hast du ihn auf der Party gesehen?"
+  },
+  {
+   "no": "Åffer svarer du ikke på meldingene mine?",
+   "de": "Warum antwortest du nicht auf meine Nachrichten?"
+  },
+  {
+   "no": "Btw, jeg kommer litt sent iaf.",
+   "de": "Übrigens, ich komme jedenfalls etwas später."
+  },
+  {
+   "no": "Forresten, takk for sist!",
+   "de": "Übrigens, danke für das letzte Treffen!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Chat mellom venner",
+   "situation": "Zwei Freunde schreiben sich Nachrichten.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Emil",
+    "B": "Sofie"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "hei! åssen går d?",
+     "translation": "Hey! Wie geht's?"
+    },
+    {
+     "speaker": "B",
+     "text": "bra! har'kke sett deg på lenge",
+     "translation": "Gut! Hab dich lange nicht gesehen."
+    },
+    {
+     "speaker": "A",
+     "text": "ikke sant. vil du ta en kaffe i morra?",
+     "translation": "Genau. Willst du morgen einen Kaffee trinken?"
+    },
+    {
+     "speaker": "B",
+     "text": "kan'kke i morra, men lørdag iaf",
+     "translation": "Morgen kann ich nicht, aber jedenfalls Samstag."
+    },
+    {
+     "speaker": "A",
+     "text": "nice! btw, har du sett ole? han svarer'kke",
+     "translation": "Super! Übrigens, hast du Ole gesehen? Er antwortet nicht."
+    },
+    {
+     "speaker": "B",
+     "text": "hæ, vet du ikke? han er i thailand haha",
+     "translation": "Hä, weißt du das nicht? Er ist in Thailand, haha."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M12-L03-E01",
+   "type": "choose_word",
+   "sentence": "Nei, jeg har'___ tid.",
+   "sentenceTranslation": "Nein, ich habe keine Zeit.",
+   "options": [
+    "kke",
+    "ke",
+    "ikk"
+   ],
+   "answer": "kke",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ går det? (ugs.)",
+   "sentenceTranslation": "Wie geht's?",
+   "options": [
+    "Åssen",
+    "Åffer",
+    "Hæ"
+   ],
+   "answer": "Åssen",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E03",
+   "type": "choose_word",
+   "sentence": "Takk for svar. ___ Kari",
+   "sentenceTranslation": "Danke für die Antwort. MfG Kari",
+   "options": [
+    "Mvh",
+    "Btw",
+    "Iaf"
+   ],
+   "answer": "Mvh",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg kommer i hvert ___ i morgen.",
+   "sentenceTranslation": "Ich komme jedenfalls morgen.",
+   "options": [
+    "fall",
+    "fal",
+    "falle"
+   ],
+   "answer": "fall",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E05",
+   "type": "choose_word",
+   "sentence": "___, har du sett Ola?",
+   "sentenceTranslation": "Übrigens, hast du Ola gesehen?",
+   "options": [
+    "Forresten",
+    "Forrest",
+    "Foran"
+   ],
+   "answer": "Forresten",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hva betyr denne ___?",
+   "sentenceTranslation": "Was bedeutet diese Abkürzung?",
+   "options": [
+    "forkortelsen",
+    "forkortingen",
+    "forkortet"
+   ],
+   "answer": "forkortelsen",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E07",
+   "type": "make_question",
+   "prompt": "Standard",
+   "question": "har'kke peiling",
+   "questionNote": "Schreibe in Standardsprache.",
+   "accepted": [
+    "Jeg har ikke peiling.",
+    "Jeg har ingen peiling."
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E08",
+   "type": "make_question",
+   "prompt": "Standard",
+   "question": "åffer kom du'kke?",
+   "questionNote": "Schreibe in Standardsprache.",
+   "accepted": [
+    "Hvorfor kom du ikke?"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E09",
+   "type": "make_question",
+   "prompt": "Standard",
+   "question": "så du'a i går?",
+   "questionNote": "Schreibe in Standardsprache.",
+   "accepted": [
+    "Så du henne i går?"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E10",
+   "type": "fix_error",
+   "question": "Hei Per! Jeg kan'kke komme på møtet. Mvh Anna (E-Mail an den Chef)",
+   "accepted": [
+    "Hei Per! Jeg kan ikke komme på møtet. Mvh Anna"
+   ],
+   "errorKind": "style",
+   "explanation": "Schriftlich: volle Form.",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E11",
+   "type": "fix_error",
+   "question": "Hæ? Kan du gjenta det, herr direktør?",
+   "accepted": [
+    "Unnskyld, kan du gjenta det?"
+   ],
+   "errorKind": "style",
+   "explanation": "Höflich nachfragen.",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E12",
+   "type": "fix_error",
+   "question": "Åssen søker man om bostøtte? (Brief an die Gemeinde)",
+   "accepted": [
+    "Hvordan søker man om bostøtte?"
+   ],
+   "errorKind": "style",
+   "explanation": "Standard: hvordan.",
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E13",
+   "type": "translate_to_no",
+   "question": "Hab keine Ahnung. (Standard)",
+   "accepted": [
+    "Jeg har ikke peiling.",
+    "Jeg har ingen peiling.",
+    "Jeg aner ikke."
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E14",
+   "type": "translate_to_no",
+   "question": "Übrigens, danke für das letzte Treffen!",
+   "accepted": [
+    "Forresten, takk for sist!"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E15",
+   "type": "translate_to_no",
+   "question": "Entschuldigung, was hast du gesagt?",
+   "accepted": [
+    "Unnskyld, hva sa du?"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E16",
+   "type": "translate_to_de",
+   "question": "Btw, jeg kommer litt sent iaf.",
+   "accepted": [
+    "Übrigens, ich komme jedenfalls etwas später.",
+    "Übrigens komme ich jedenfalls etwas später."
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E17",
+   "type": "word_input",
+   "question": "übrigens",
+   "accepted": [
+    "forresten",
+    "btw"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E18",
+   "type": "word_input",
+   "question": "jedenfalls",
+   "accepted": [
+    "i hvert fall"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E19",
+   "type": "word_input",
+   "question": "Abkürzung",
+   "accepted": [
+    "forkortelse"
+   ],
+   "rule": "B2-muntlig-reduksjon"
+  },
+  {
+   "id": "B2-M12-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wann kann Sofie sich treffen?",
+   "audio": "Jeg kan ikke i morgen, men lørdag i hvert fall.",
+   "options": [
+    "Am Samstag",
+    "Morgen",
+    "Gar nicht"
+   ],
+   "answer": "Am Samstag"
+  },
+  {
+   "id": "B2-M12-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wo ist Ole?",
+   "audio": "Han er i Thailand.",
+   "options": [
+    "In Thailand",
+    "In Tromsø",
+    "Zu Hause"
+   ],
+   "answer": "In Thailand"
+  },
+  {
+   "id": "B2-M12-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg har ikke tid i morgen, men lørdag i hvert fall.",
+   "explanation": "Ich habe morgen keine Zeit, aber jedenfalls Samstag."
+  },
+  {
+   "id": "B2-M12-L03-E23",
+   "type": "dictation",
+   "audio": "Forresten, takk for sist!",
+   "explanation": "Übrigens, danke für das letzte Treffen!"
+  },
+  {
+   "id": "B2-M12-L03-E24",
+   "type": "write_message",
+   "task": "Übersetze diesen Chat in eine kurze, höfliche Standard-E-Mail an eine Kollegin (50–70 Wörter): «hei! kan'kke komme på møtet i morra, er syk :( åssen blir d med presentasjonen? btw har'kke fått tallene fra per. mvh tom»",
+   "useWords": [
+    "kan ikke",
+    "hvordan",
+    "forresten",
+    "har ikke",
+    "Med vennlig hilsen"
+   ],
+   "sample": "Hei Lise! Jeg kan dessverre ikke komme på møtet i morgen fordi jeg er syk. Hvordan gjør vi det med presentasjonen? Kan du eventuelt ta den alene, eller skal vi utsette den? Forresten har jeg ikke fått tallene fra Per ennå, så de mangler fortsatt. Jeg håper å være tilbake på torsdag. Med vennlig hilsen Tom",
+   "criteria": [
+    "Alle Kurzformen aufgelöst.",
+    "Höflicher Ton.",
+    "Vollständig."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B2-M12-L03-E25",
+   "type": "speak_record",
+   "text": "Jeg har ikke tid i dag, men forresten, hvordan går det?",
+   "translation": "Ich habe heute keine Zeit, aber übrigens, wie geht es dir?"
+  }
+ ]
+}
