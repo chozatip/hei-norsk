@@ -1,0 +1,542 @@
+{
+ "id": "A2-M23-L01",
+ "level": "A2",
+ "module": 23,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Livet mitt så langt",
+ "objectives": [
+  "Den eigenen Lebenslauf erzählen",
+  "Zeitliche Abfolgen mit «etter at», «før», «mens», «siden» ausdrücken",
+  "Präteritum und Perfekt sicher unterscheiden"
+ ],
+ "prerequisites": [
+  "A2-M22-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-tidskonj",
+   "title": "Zeitkonjunktionen: før, etter at, mens, siden, til",
+   "explanation": [
+    "før (bevor): Jeg spiste frokost før jeg gikk. – etter at (nachdem): Etter at jeg flyttet, begynte jeg på kurs.",
+    "mens (während): Jeg hørte på radio mens jeg lagde mat. – til (bis): Vi ventet til bussen kom.",
+    "siden (seit; auch: da/weil): Jeg har bodd her siden jeg var tjue. Siden det regner, blir vi hjemme.",
+    "Es sind Nebensätze: Steht der Nebensatz vorn, kommt danach das Verb des Hauptsatzes (V2): Etter at vi giftet oss, flyttet vi til Bergen.",
+    "Zeitpunkt abgeschlossen → Präteritum (I 2015 flyttet jeg). Bis heute → Perfekt (Jeg har bodd her i fem år)."
+   ],
+   "table": {
+    "head": [
+     "Konjunktion",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "før",
+      "bevor",
+      "før jeg kom til Norge"
+     ],
+     [
+      "etter at",
+      "nachdem",
+      "etter at jeg var ferdig"
+     ],
+     [
+      "mens",
+      "während",
+      "mens jeg studerte"
+     ],
+     [
+      "siden",
+      "seit",
+      "siden jeg var barn"
+     ],
+     [
+      "til",
+      "bis",
+      "til jeg fikk jobb"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Før jeg kom til Norge, jobbet jeg som sykepleier i Polen.",
+     "de": "Bevor ich nach Norwegen kam, arbeitete ich als Krankenschwester in Polen."
+    },
+    {
+     "no": "Mens jeg studerte, jobbet jeg på en kafé.",
+     "de": "Während ich studierte, arbeitete ich in einem Café."
+    },
+    {
+     "no": "Jeg har bodd i Norge siden 2019.",
+     "de": "Ich wohne seit 2019 in Norwegen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Etter jeg flyttet, …",
+     "right": "Etter at jeg flyttet, …",
+     "why": "Konjunktion «nachdem» = etter at."
+    },
+    {
+     "wrong": "Før jeg kom til Norge, jeg jobbet i Polen.",
+     "right": "Før jeg kom til Norge, jobbet jeg i Polen.",
+     "why": "Nach dem Nebensatz: Verb vor Subjekt."
+    },
+    {
+     "wrong": "Jeg bor her siden tre år.",
+     "right": "Jeg har bodd her i tre år.",
+     "why": "Dauer bis heute: Perfekt + i."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "før",
+   "translation": "bevor; früher",
+   "partOfSpeech": "conjunction",
+   "example": "Vask hendene før du spiser.",
+   "exampleTranslation": "Wasch die Hände, bevor du isst."
+  },
+  {
+   "word": "etter at",
+   "translation": "nachdem",
+   "partOfSpeech": "phrase",
+   "example": "Etter at filmen var slutt, gikk vi hjem.",
+   "exampleTranslation": "Nachdem der Film zu Ende war, gingen wir nach Hause."
+  },
+  {
+   "word": "mens",
+   "translation": "während",
+   "partOfSpeech": "conjunction",
+   "example": "Hun leste mens jeg kjørte.",
+   "exampleTranslation": "Sie las, während ich fuhr."
+  },
+  {
+   "word": "siden",
+   "translation": "seit; da",
+   "partOfSpeech": "conjunction",
+   "example": "Vi har kjent hverandre siden skolen.",
+   "exampleTranslation": "Wir kennen uns seit der Schule."
+  },
+  {
+   "word": "vokse opp",
+   "translation": "aufwachsen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vokser opp",
+    "preteritum": "vokste opp",
+    "perfektum": "har vokst opp"
+   },
+   "example": "Jeg vokste opp i en liten by.",
+   "exampleTranslation": "Ich bin in einer kleinen Stadt aufgewachsen."
+  },
+  {
+   "word": "gifte seg",
+   "translation": "heiraten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gifter seg",
+    "preteritum": "giftet seg",
+    "perfektum": "har giftet seg"
+   },
+   "example": "De giftet seg i 2018.",
+   "exampleTranslation": "Sie haben 2018 geheiratet."
+  },
+  {
+   "word": "fullføre",
+   "translation": "abschließen, beenden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fullfører",
+    "preteritum": "fullførte",
+    "perfektum": "har fullført"
+   },
+   "example": "Hun fullførte studiet i fjor.",
+   "exampleTranslation": "Sie hat das Studium letztes Jahr abgeschlossen."
+  },
+  {
+   "word": "flytte",
+   "translation": "umziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flytter",
+    "preteritum": "flyttet",
+    "perfektum": "har flyttet"
+   },
+   "example": "Vi flyttet til Norge for fem år siden.",
+   "exampleTranslation": "Wir sind vor fünf Jahren nach Norwegen gezogen."
+  },
+  {
+   "word": "barndom",
+   "gender": "m",
+   "translation": "Kindheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barndommen",
+    "indefPl": "barndommer",
+    "defPl": "barndommene"
+   },
+   "example": "Jeg hadde en fin barndom.",
+   "exampleTranslation": "Ich hatte eine schöne Kindheit."
+  },
+  {
+   "word": "ungdom",
+   "gender": "m",
+   "translation": "Jugend",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ungdommen",
+    "indefPl": "ungdommer",
+    "defPl": "ungdommene"
+   },
+   "example": "I ungdommen spilte jeg i et band.",
+   "exampleTranslation": "In meiner Jugend habe ich in einer Band gespielt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg er født i 1990 og vokste opp i Hamburg.",
+   "de": "Ich bin 1990 geboren und in Hamburg aufgewachsen."
+  },
+  {
+   "no": "Etter at jeg var ferdig med skolen, studerte jeg økonomi.",
+   "de": "Nachdem ich mit der Schule fertig war, studierte ich Wirtschaft."
+  },
+  {
+   "no": "For fem år siden flyttet vi til Trondheim.",
+   "de": "Vor fünf Jahren zogen wir nach Trondheim."
+  },
+  {
+   "no": "Siden da har jeg jobbet på sykehuset.",
+   "de": "Seitdem arbeite ich im Krankenhaus."
+  },
+  {
+   "no": "Vi ventet til regnet stoppet.",
+   "de": "Wir warteten, bis der Regen aufhörte."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M23-L01-E01",
+   "type": "reading",
+   "title": "Fra Syria til Steinkjer",
+   "text": [
+    {
+     "no": "Omar er født i Aleppo i 1988. Han vokste opp med tre søsken.",
+     "de": "Omar wurde 1988 in Aleppo geboren. Er wuchs mit drei Geschwistern auf."
+    },
+    {
+     "no": "Etter at han fullførte videregående, studerte han til å bli ingeniør.",
+     "de": "Nachdem er das Gymnasium abgeschlossen hatte, studierte er, um Ingenieur zu werden."
+    },
+    {
+     "no": "I 2015 kom han til Norge. Før han fikk jobb, gikk han på norskkurs i to år.",
+     "de": "2015 kam er nach Norwegen. Bevor er Arbeit bekam, ging er zwei Jahre in einen Norwegischkurs."
+    },
+    {
+     "no": "Mens han gikk på kurset, jobbet han frivillig i en sportsklubb.",
+     "de": "Während er den Kurs besuchte, arbeitete er ehrenamtlich in einem Sportverein."
+    },
+    {
+     "no": "Siden 2018 har han jobbet hos et byggefirma i Steinkjer, og i fjor giftet han seg.",
+     "de": "Seit 2018 arbeitet er bei einer Baufirma in Steinkjer, und letztes Jahr hat er geheiratet."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was hat Omar studiert?",
+     "options": [
+      "Ingenieurwesen",
+      "Medizin",
+      "Sport"
+     ],
+     "answer": "Ingenieurwesen"
+    },
+    {
+     "q": "Was machte er, während er den Kurs besuchte?",
+     "options": [
+      "Ehrenamtliche Arbeit im Sportverein",
+      "Er arbeitete auf dem Bau",
+      "Er studierte noch einmal"
+     ],
+     "answer": "Ehrenamtliche Arbeit im Sportverein"
+    },
+    {
+     "q": "Seit wann arbeitet er in Steinkjer?",
+     "options": [
+      "Seit 2018",
+      "Seit 2015",
+      "Seit letztem Jahr"
+     ],
+     "answer": "Seit 2018"
+    }
+   ]
+  },
+  {
+   "id": "A2-M23-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ jeg kom til Norge, bodde jeg i Berlin.",
+   "sentenceTranslation": "Bevor ich nach Norwegen kam, wohnte ich in Berlin.",
+   "options": [
+    "Før",
+    "Etter at",
+    "Mens"
+   ],
+   "answer": "Før",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ at vi giftet oss, flyttet vi til Bergen.",
+   "sentenceTranslation": "Nachdem wir geheiratet hatten, zogen wir nach Bergen.",
+   "options": [
+    "Etter",
+    "Før",
+    "Siden"
+   ],
+   "answer": "Etter",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg hørte på musikk ___ jeg vasket opp.",
+   "sentenceTranslation": "Ich hörte Musik, während ich abwusch.",
+   "options": [
+    "mens",
+    "før",
+    "til"
+   ],
+   "answer": "mens",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E05",
+   "type": "choose_word",
+   "sentence": "Jeg har bodd her ___ 2019.",
+   "sentenceTranslation": "Ich wohne seit 2019 hier.",
+   "options": [
+    "siden",
+    "i",
+    "for"
+   ],
+   "answer": "siden",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vi ventet ___ bussen kom.",
+   "sentenceTranslation": "Wir warteten, bis der Bus kam.",
+   "options": [
+    "til",
+    "mens",
+    "før"
+   ],
+   "answer": "til",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E07",
+   "type": "choose_word",
+   "sentence": "Før jeg kom hit, ___ jeg som lærer.",
+   "sentenceTranslation": "Bevor ich herkam, arbeitete ich als Lehrer.",
+   "options": [
+    "jobbet",
+    "jeg jobbet",
+    "har jobbet"
+   ],
+   "answer": "jobbet",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E08",
+   "type": "fix_error",
+   "question": "Etter jeg spiste, gikk jeg en tur.",
+   "accepted": [
+    "Etter at jeg spiste, gikk jeg en tur."
+   ],
+   "errorKind": "missing",
+   "explanation": "nachdem = etter at.",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E09",
+   "type": "fix_error",
+   "question": "Mens jeg studerte, jeg jobbet på en kafé.",
+   "accepted": [
+    "Mens jeg studerte, jobbet jeg på en kafé."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach vorangestelltem Nebensatz kommt das Verb.",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg bor i Norge siden fem år.",
+   "accepted": [
+    "Jeg har bodd i Norge i fem år."
+   ],
+   "errorKind": "form",
+   "explanation": "Dauer bis jetzt: Perfekt + i + Zeitraum.",
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E11",
+   "type": "build_sentence",
+   "question": "Nachdem ich die Schule beendet hatte, zog ich nach Oslo.",
+   "tokens": [
+    "Etter",
+    "at",
+    "jeg",
+    "fullførte",
+    "skolen",
+    ",",
+    "flyttet",
+    "jeg",
+    "til",
+    "Oslo",
+    "."
+   ],
+   "distractors": [
+    "jeg flyttet"
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich bin in einer kleinen Stadt aufgewachsen.",
+   "accepted": [
+    "Jeg vokste opp i en liten by.",
+    "Jeg har vokst opp i en liten by."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E13",
+   "type": "translate_to_no",
+   "question": "Während ich studierte, wohnte ich bei meiner Tante.",
+   "accepted": [
+    "Mens jeg studerte, bodde jeg hos tanta mi.",
+    "Mens jeg studerte, bodde jeg hos tanten min."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E14",
+   "type": "translate_to_no",
+   "question": "Sie haben 2018 geheiratet.",
+   "accepted": [
+    "De giftet seg i 2018."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E15",
+   "type": "translate_to_de",
+   "question": "Siden da har jeg jobbet på sykehuset.",
+   "accepted": [
+    "Seitdem arbeite ich im Krankenhaus.",
+    "Seitdem habe ich im Krankenhaus gearbeitet."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E16",
+   "type": "change_tense",
+   "question": "Vi flytter til Trondheim.",
+   "questionNote": "Präteritum",
+   "accepted": [
+    "Vi flyttet til Trondheim."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E17",
+   "type": "word_input",
+   "question": "aufwachsen",
+   "accepted": [
+    "vokse opp"
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E18",
+   "type": "word_input",
+   "question": "Kindheit",
+   "accepted": [
+    "barndom"
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M23-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Wann kam Omar nach Norwegen?",
+   "audio": "I 2015 kom han til Norge.",
+   "options": [
+    "2015",
+    "2018",
+    "1988"
+   ],
+   "answer": "2015"
+  },
+  {
+   "id": "A2-M23-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was passierte letztes Jahr?",
+   "audio": "I fjor giftet han seg.",
+   "options": [
+    "Er hat geheiratet.",
+    "Er ist umgezogen.",
+    "Er hat eine Arbeit gefunden."
+   ],
+   "answer": "Er hat geheiratet."
+  },
+  {
+   "id": "A2-M23-L01-E21",
+   "type": "dictation",
+   "audio": "Etter at jeg var ferdig med skolen, studerte jeg økonomi.",
+   "explanation": "Nachdem ich mit der Schule fertig war, studierte ich Wirtschaft."
+  },
+  {
+   "id": "A2-M23-L01-E22",
+   "type": "dictation",
+   "audio": "Jeg vokste opp i en liten by ved sjøen.",
+   "explanation": "Ich bin in einer kleinen Stadt am Meer aufgewachsen."
+  },
+  {
+   "id": "A2-M23-L01-E23",
+   "type": "write_essay",
+   "task": "Erzähle deine Lebensgeschichte bis heute (Geburt, Kindheit, Schule/Ausbildung, Arbeit, wichtige Ereignisse). Benutze mindestens drei Zeitkonjunktionen.",
+   "useWords": [
+    "jeg er født",
+    "jeg vokste opp",
+    "etter at",
+    "før",
+    "mens",
+    "siden"
+   ],
+   "sample": "Jeg er født i 1985 i Leipzig, og jeg vokste opp med en eldre bror. Etter at jeg var ferdig med skolen, utdannet jeg meg til kokk. Mens jeg jobbet på en restaurant i Berlin, møtte jeg kona mi. Hun er norsk. Før vi flyttet til Norge, lærte vi begge å snakke norsk. Vi kom til Stavanger i 2020. Siden da har jeg jobbet på et hotell, og nå har vi to barn.",
+   "criteria": [
+    "Präteritum für abgeschlossene Ereignisse.",
+    "Perfekt mit «siden».",
+    "Wortstellung nach Nebensätzen."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M23-L01-E24",
+   "type": "speak_record",
+   "text": "Før jeg kom til Norge, jobbet jeg som kokk.",
+   "translation": "Bevor ich nach Norwegen kam, arbeitete ich als Koch."
+  }
+ ]
+}

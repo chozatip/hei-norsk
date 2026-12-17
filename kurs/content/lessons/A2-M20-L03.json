@@ -1,0 +1,481 @@
+{
+ "id": "A2-M20-L03",
+ "level": "A2",
+ "module": 20,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Avtaler: flytte og avlyse",
+ "objectives": [
+  "Einen Termin vereinbaren",
+  "Einen Termin verschieben oder absagen",
+  "Kurze SMS und Nachrichten schreiben"
+ ],
+ "prerequisites": [
+  "A2-M20-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-avtale",
+   "title": "Termine vereinbaren und ändern",
+   "explanation": [
+    "vereinbaren: avtale en time (beim Arzt, Friseur), avtale et møte. Passer det på tirsdag? (Passt es am Dienstag?) – Det passer fint / dårlig.",
+    "verschieben: flytte timen / møtet (til torsdag). Kan vi flytte det til neste uke?",
+    "absagen: avlyse (eine Veranstaltung, ein Treffen), avbestille (eine Buchung, einen Termin stornieren).",
+    "Gründe: Jeg har dessverre fått forfall. (Mir ist leider etwas dazwischengekommen.) Jeg er syk. Det har kommet noe i veien."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "vereinbaren",
+      "avtale"
+     ],
+     [
+      "verschieben",
+      "flytte"
+     ],
+     [
+      "absagen (Treffen)",
+      "avlyse"
+     ],
+     [
+      "stornieren (Buchung)",
+      "avbestille"
+     ],
+     [
+      "passen",
+      "passe"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kan vi flytte møtet til torsdag?",
+     "de": "Können wir die Besprechung auf Donnerstag verschieben?"
+    },
+    {
+     "no": "Konserten er avlyst.",
+     "de": "Das Konzert ist abgesagt."
+    },
+    {
+     "no": "Jeg må dessverre avbestille timen min.",
+     "de": "Ich muss leider meinen Termin absagen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kan vi skyve møtet?",
+     "right": "Kan vi flytte møtet?",
+     "why": "Termin verschieben = flytte."
+    },
+    {
+     "wrong": "Det passer meg ikke godt. → Det passer ikke så bra for meg.",
+     "right": "Det passer dårlig for meg.",
+     "why": "Idiomatisch: Det passer dårlig."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "avtale",
+   "gender": "m",
+   "translation": "Verabredung, Vereinbarung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avtalen",
+    "indefPl": "avtaler",
+    "defPl": "avtalene"
+   },
+   "example": "Vi har en avtale klokka tre.",
+   "exampleTranslation": "Wir haben um drei Uhr eine Verabredung."
+  },
+  {
+   "word": "time",
+   "gender": "m",
+   "translation": "Termin (Arzt, Friseur); Stunde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "timen",
+    "indefPl": "timer",
+    "defPl": "timene"
+   },
+   "example": "Jeg har time hos frisøren.",
+   "exampleTranslation": "Ich habe einen Friseurtermin."
+  },
+  {
+   "word": "forfall",
+   "gender": "n",
+   "translation": "Verhinderung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg har dessverre fått forfall.",
+   "exampleTranslation": "Mir ist leider etwas dazwischengekommen."
+  },
+  {
+   "word": "avtale",
+   "translation": "vereinbaren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avtaler",
+    "preteritum": "avtalte",
+    "perfektum": "har avtalt"
+   },
+   "example": "Vi avtalte å møtes klokka sju.",
+   "exampleTranslation": "Wir haben vereinbart, uns um sieben zu treffen."
+  },
+  {
+   "word": "flytte",
+   "translation": "verschieben; umziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flytter",
+    "preteritum": "flyttet",
+    "perfektum": "har flyttet"
+   },
+   "example": "Kan vi flytte timen?",
+   "exampleTranslation": "Können wir den Termin verschieben?"
+  },
+  {
+   "word": "avlyse",
+   "translation": "absagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avlyser",
+    "preteritum": "avlyste",
+    "perfektum": "har avlyst"
+   },
+   "example": "Kampen ble avlyst på grunn av været.",
+   "exampleTranslation": "Das Spiel wurde wegen des Wetters abgesagt."
+  },
+  {
+   "word": "avbestille",
+   "translation": "stornieren, absagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avbestiller",
+    "preteritum": "avbestilte",
+    "perfektum": "har avbestilt"
+   },
+   "example": "Jeg vil avbestille rommet.",
+   "exampleTranslation": "Ich möchte das Zimmer stornieren."
+  },
+  {
+   "word": "passe",
+   "translation": "passen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "passer",
+    "preteritum": "passet",
+    "perfektum": "har passet"
+   },
+   "example": "Passer det på fredag?",
+   "exampleTranslation": "Passt es am Freitag?"
+  },
+  {
+   "word": "bekrefte",
+   "translation": "bestätigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekrefter",
+    "preteritum": "bekreftet",
+    "perfektum": "har bekreftet"
+   },
+   "example": "Kan du bekrefte timen?",
+   "exampleTranslation": "Kannst du den Termin bestätigen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken dag passer best for deg?",
+   "de": "Welcher Tag passt dir am besten?"
+  },
+  {
+   "no": "Torsdag passer dårlig, men fredag går fint.",
+   "de": "Donnerstag passt schlecht, aber Freitag geht gut."
+  },
+  {
+   "no": "Beklager kort varsel, men jeg må avlyse i kveld.",
+   "de": "Entschuldige die kurzfristige Absage, aber ich muss heute Abend absagen."
+  },
+  {
+   "no": "Du har time hos tannlegen tirsdag 4. mai kl. 10.15.",
+   "de": "Du hast am Dienstag, 4. Mai, um 10.15 Uhr einen Termin beim Zahnarzt."
+  },
+  {
+   "no": "Svar JA for å bekrefte.",
+   "de": "Antworte JA zur Bestätigung."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Flytte en time",
+   "situation": "Telefonat mit der Zahnarztpraxis.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pasient",
+    "B": "Tannlegekontor"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Tannlegene i Storgata, god morgen.",
+     "translation": "Zahnärzte in der Storgata, guten Morgen."
+    },
+    {
+     "speaker": "A",
+     "text": "God morgen. Jeg har time på torsdag klokka ni, men jeg må dessverre flytte den.",
+     "translation": "Guten Morgen. Ich habe am Donnerstag um neun einen Termin, muss ihn aber leider verschieben."
+    },
+    {
+     "speaker": "B",
+     "text": "Det går fint. Passer det mandag klokka to?",
+     "translation": "Kein Problem. Passt es Montag um zwei?"
+    },
+    {
+     "speaker": "A",
+     "text": "Mandag passer dårlig. Har dere noe på tirsdag?",
+     "translation": "Montag passt schlecht. Habt ihr etwas am Dienstag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Tirsdag klokka åtte er ledig.",
+     "translation": "Dienstag um acht ist frei."
+    },
+    {
+     "speaker": "A",
+     "text": "Perfekt, den tar jeg.",
+     "translation": "Perfekt, den nehme ich."
+    },
+    {
+     "speaker": "B",
+     "text": "Da har du time tirsdag klokka åtte. Du får en SMS som bekreftelse.",
+     "translation": "Dann hast du Dienstag um acht einen Termin. Du bekommst eine SMS zur Bestätigung."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M20-L03-E01",
+   "type": "choose_word",
+   "sentence": "Kan vi ___ møtet til fredag?",
+   "sentenceTranslation": "Können wir die Besprechung auf Freitag verschieben?",
+   "options": [
+    "flytte",
+    "avlyse",
+    "passe"
+   ],
+   "answer": "flytte",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E02",
+   "type": "choose_word",
+   "sentence": "Konserten er ___ på grunn av sykdom.",
+   "sentenceTranslation": "Das Konzert ist wegen Krankheit abgesagt.",
+   "options": [
+    "avlyst",
+    "avbestilt",
+    "flyttet"
+   ],
+   "answer": "avlyst",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ hotellrommet.",
+   "sentenceTranslation": "Ich möchte das Hotelzimmer stornieren.",
+   "options": [
+    "avbestille",
+    "avlyse",
+    "flytte"
+   ],
+   "answer": "avbestille",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E04",
+   "type": "choose_word",
+   "sentence": "Torsdag passer ___ for meg.",
+   "sentenceTranslation": "Donnerstag passt mir schlecht.",
+   "options": [
+    "dårlig",
+    "ikke godt",
+    "vondt"
+   ],
+   "answer": "dårlig",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E05",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ hos legen klokka tre.",
+   "sentenceTranslation": "Ich habe um drei einen Arzttermin.",
+   "options": [
+    "time",
+    "tid",
+    "avtale"
+   ],
+   "answer": "time",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Passer det på mandag?",
+     "translation": "Passt es am Montag?"
+    }
+   ],
+   "options": [
+    "Mandag passer dårlig. Hva med tirsdag?",
+    "Mandag passer vondt.",
+    "Ja, jeg har avlyst mandag."
+   ],
+   "answer": "Mandag passer dårlig. Hva med tirsdag?",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E07",
+   "type": "fix_error",
+   "question": "Kan vi skyve timen min?",
+   "accepted": [
+    "Kan vi flytte timen min?"
+   ],
+   "errorKind": "word",
+   "explanation": "Einen Termin verschieben = flytte.",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E08",
+   "type": "translate_to_no",
+   "question": "Mir ist leider etwas dazwischengekommen.",
+   "accepted": [
+    "Jeg har dessverre fått forfall.",
+    "Det har dessverre kommet noe i veien."
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E09",
+   "type": "translate_to_no",
+   "question": "Welcher Tag passt dir am besten?",
+   "accepted": [
+    "Hvilken dag passer best for deg?",
+    "Hvilken dag passer deg best?"
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E10",
+   "type": "translate_to_no",
+   "question": "Ich muss leider meinen Termin absagen.",
+   "accepted": [
+    "Jeg må dessverre avbestille timen min.",
+    "Jeg må dessverre avlyse timen min."
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E11",
+   "type": "translate_to_de",
+   "question": "Beklager kort varsel, men jeg må avlyse i kveld.",
+   "accepted": [
+    "Entschuldige die kurzfristige Absage, aber ich muss heute Abend absagen.",
+    "Sorry für die kurzfristige Nachricht, aber ich muss heute Abend absagen."
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E12",
+   "type": "change_tense",
+   "question": "Vi avtaler å møtes klokka sju.",
+   "questionNote": "Preteritum",
+   "accepted": [
+    "Vi avtalte å møtes klokka sju."
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E13",
+   "type": "word_input",
+   "question": "bestätigen",
+   "accepted": [
+    "bekrefte"
+   ],
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M20-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Welcher Termin wird am Ende vereinbart?",
+   "audio": "Da har du time tirsdag klokka åtte.",
+   "options": [
+    "Dienstag, 8 Uhr",
+    "Montag, 14 Uhr",
+    "Donnerstag, 9 Uhr"
+   ],
+   "answer": "Dienstag, 8 Uhr"
+  },
+  {
+   "id": "A2-M20-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Warum passt Montag nicht?",
+   "audio": "Mandag passer dårlig. Har dere noe på tirsdag?",
+   "options": [
+    "Montag passt schlecht.",
+    "Die Praxis ist geschlossen.",
+    "Der Patient ist krank."
+   ],
+   "answer": "Montag passt schlecht."
+  },
+  {
+   "id": "A2-M20-L03-E16",
+   "type": "dictation",
+   "audio": "Kan vi flytte møtet til neste uke?",
+   "explanation": "Können wir die Besprechung auf nächste Woche verschieben?"
+  },
+  {
+   "id": "A2-M20-L03-E17",
+   "type": "dictation",
+   "audio": "Jeg har dessverre fått forfall.",
+   "explanation": "Mir ist leider etwas dazwischengekommen."
+  },
+  {
+   "id": "A2-M20-L03-E18",
+   "type": "write_message",
+   "task": "Schreibe eine SMS an eine Freundin: Ihr wolltet heute Abend ins Kino. Sage ab, nenne einen Grund und schlage einen neuen Tag vor.",
+   "useWords": [
+    "beklager",
+    "jeg må dessverre avlyse",
+    "passer det",
+    "hva med"
+   ],
+   "sample": "Hei Ida! Beklager kort varsel, men jeg må dessverre avlyse kinoen i kveld. Sønnen min er syk, og jeg må være hjemme med ham. Passer det på lørdag i stedet? Eller hva med søndag ettermiddag? Klem, Maria",
+   "criteria": [
+    "Grund genannt.",
+    "Neuer Vorschlag.",
+    "Lockerer Ton."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M20-L03-E19",
+   "type": "speak_record",
+   "text": "Jeg har time på torsdag, men jeg må dessverre flytte den.",
+   "translation": "Ich habe am Donnerstag einen Termin, muss ihn aber leider verschieben."
+  }
+ ]
+}

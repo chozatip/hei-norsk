@@ -1,0 +1,494 @@
+{
+ "id": "A2-M22-L03",
+ "level": "A2",
+ "module": 22,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hva foretrekker du?",
+ "objectives": [
+  "Vorlieben vergleichen: liker best, foretrekker, heller",
+  "Meinungen begründen",
+  "Über Hobbys und Geschmack sprechen"
+ ],
+ "prerequisites": [
+  "A2-M22-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-preferanse",
+   "title": "Vorlieben: liker bedre / best, foretrekker, heller",
+   "explanation": [
+    "like – like bedre – like best: Jeg liker te bedre enn kaffe. Jeg liker vinteren best.",
+    "foretrekke (bevorzugen): Jeg foretrekker tog framfor fly. / Jeg foretrekker å lese.",
+    "heller (lieber): Jeg vil heller gå enn å kjøre. Skal vi heller ta bussen?",
+    "Begründen: Jeg synes (at) … fordi … / Det beste med … er at … / Det verste med … er …",
+    "Egal: Det spiller ingen rolle (Das spielt keine Rolle). Det er det samme for meg."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "liker … bedre enn",
+      "mag … lieber als"
+     ],
+     [
+      "liker … best",
+      "mag … am liebsten"
+     ],
+     [
+      "foretrekker … framfor",
+      "bevorzuge … gegenüber"
+     ],
+     [
+      "vil heller … enn",
+      "würde lieber … als"
+     ],
+     [
+      "det spiller ingen rolle",
+      "es ist egal"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg liker fisk bedre enn kjøtt.",
+     "de": "Ich mag Fisch lieber als Fleisch."
+    },
+    {
+     "no": "Jeg foretrekker å jobbe hjemmefra.",
+     "de": "Ich arbeite lieber von zu Hause aus."
+    },
+    {
+     "no": "Skal vi heller gå på kafé?",
+     "de": "Sollen wir lieber ins Café gehen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg liker te mer bedre.",
+     "right": "Jeg liker te bedre.",
+     "why": "bedre ist schon Komparativ."
+    },
+    {
+     "wrong": "Jeg foretrekker te enn kaffe.",
+     "right": "Jeg foretrekker te framfor kaffe.",
+     "why": "foretrekke … framfor."
+    },
+    {
+     "wrong": "Jeg liker mest vinteren.",
+     "right": "Jeg liker vinteren best.",
+     "why": "liker … best."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "foretrekke",
+   "translation": "bevorzugen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "foretrekker",
+    "preteritum": "foretrakk",
+    "perfektum": "har foretrukket"
+   },
+   "example": "Hun foretrekker å sykle til jobben.",
+   "exampleTranslation": "Sie fährt lieber mit dem Rad zur Arbeit."
+  },
+  {
+   "word": "heller",
+   "translation": "lieber, eher",
+   "partOfSpeech": "adverb",
+   "example": "Jeg vil heller bli hjemme.",
+   "exampleTranslation": "Ich bleibe lieber zu Hause."
+  },
+  {
+   "word": "framfor",
+   "translation": "gegenüber, statt",
+   "partOfSpeech": "preposition",
+   "example": "Jeg velger tog framfor fly.",
+   "exampleTranslation": "Ich wähle den Zug statt des Flugzeugs."
+  },
+  {
+   "word": "smak",
+   "gender": "m",
+   "translation": "Geschmack",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smaken",
+    "indefPl": "smaker",
+    "defPl": "smakene"
+   },
+   "example": "Det er en smakssak.",
+   "exampleTranslation": "Das ist Geschmackssache."
+  },
+  {
+   "word": "hobby",
+   "gender": "m",
+   "translation": "Hobby",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hobbyen",
+    "indefPl": "hobbyer",
+    "defPl": "hobbyene"
+   },
+   "example": "Hva er hobbyene dine?",
+   "exampleTranslation": "Was sind deine Hobbys?"
+  },
+  {
+   "word": "fordel",
+   "gender": "m",
+   "translation": "Vorteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fordelen",
+    "indefPl": "fordeler",
+    "defPl": "fordelene"
+   },
+   "example": "En fordel med tog er at man kan lese.",
+   "exampleTranslation": "Ein Vorteil des Zuges ist, dass man lesen kann."
+  },
+  {
+   "word": "ulempe",
+   "gender": "m",
+   "translation": "Nachteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ulempen",
+    "indefPl": "ulemper",
+    "defPl": "ulempene"
+   },
+   "example": "Ulempen er at det tar lang tid.",
+   "exampleTranslation": "Der Nachteil ist, dass es lange dauert."
+  },
+  {
+   "word": "velge",
+   "translation": "wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "velger",
+    "preteritum": "valgte",
+    "perfektum": "har valgt"
+   },
+   "example": "Jeg valgte den røde.",
+   "exampleTranslation": "Ich habe die rote gewählt."
+  },
+  {
+   "word": "det spiller ingen rolle",
+   "translation": "das ist egal",
+   "partOfSpeech": "phrase",
+   "example": "Det spiller ingen rolle for meg.",
+   "exampleTranslation": "Das ist mir egal."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva liker du best: å lese eller å se på film?",
+   "de": "Was machst du lieber: lesen oder Filme schauen?"
+  },
+  {
+   "no": "Det beste med å bo på landet er roen.",
+   "de": "Das Beste am Leben auf dem Land ist die Ruhe."
+  },
+  {
+   "no": "Jeg vil heller gå tur enn å sitte inne.",
+   "de": "Ich gehe lieber spazieren, als drinnen zu sitzen."
+  },
+  {
+   "no": "Fordelen med byen er at alt er i nærheten.",
+   "de": "Der Vorteil der Stadt ist, dass alles in der Nähe ist."
+  },
+  {
+   "no": "Vi kan spise pizza eller sushi – det er det samme for meg.",
+   "de": "Wir können Pizza oder Sushi essen – mir ist es egal."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "By eller land?",
+   "situation": "Zwei Freunde diskutieren, wo sie wohnen möchten.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Nora",
+    "B": "Ali"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vil du heller bo i byen eller på landet?",
+     "translation": "Würdest du lieber in der Stadt oder auf dem Land wohnen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg foretrekker byen. Det er mer liv, og jeg trenger ikke bil.",
+     "translation": "Ich bevorzuge die Stadt. Da ist mehr los, und ich brauche kein Auto."
+    },
+    {
+     "speaker": "A",
+     "text": "Men ulempen er at det er dyrt og mye bråk.",
+     "translation": "Aber der Nachteil ist, dass es teuer und laut ist."
+    },
+    {
+     "speaker": "B",
+     "text": "Det stemmer. Hva liker du best med landet?",
+     "translation": "Das stimmt. Was magst du am meisten am Land?"
+    },
+    {
+     "speaker": "A",
+     "text": "Roen og naturen. Jeg liker skogen bedre enn kafeer.",
+     "translation": "Die Ruhe und die Natur. Ich mag den Wald lieber als Cafés."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det er en smakssak.",
+     "translation": "Ja, das ist Geschmackssache."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M22-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg liker te ___ enn kaffe.",
+   "sentenceTranslation": "Ich mag Tee lieber als Kaffee.",
+   "options": [
+    "bedre",
+    "best",
+    "mer"
+   ],
+   "answer": "bedre",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg liker sommeren ___.",
+   "sentenceTranslation": "Ich mag den Sommer am liebsten.",
+   "options": [
+    "best",
+    "bedre",
+    "mest"
+   ],
+   "answer": "best",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg foretrekker tog ___ fly.",
+   "sentenceTranslation": "Ich ziehe den Zug dem Flugzeug vor.",
+   "options": [
+    "framfor",
+    "enn",
+    "som"
+   ],
+   "answer": "framfor",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ bli hjemme i kveld.",
+   "sentenceTranslation": "Ich bleibe heute Abend lieber zu Hause.",
+   "options": [
+    "heller",
+    "bedre",
+    "gjerne"
+   ],
+   "answer": "heller",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det spiller ingen ___.",
+   "sentenceTranslation": "Das ist egal.",
+   "options": [
+    "rolle",
+    "roll",
+    "sak"
+   ],
+   "answer": "rolle",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hun ___ å sykle før hun begynte å jobbe hjemme.",
+   "sentenceTranslation": "Sie fuhr lieber Rad, bevor sie anfing, von zu Hause zu arbeiten.",
+   "options": [
+    "foretrakk",
+    "foretrekker",
+    "foretrukket"
+   ],
+   "answer": "foretrakk",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E07",
+   "type": "fix_error",
+   "question": "Jeg foretrekker kaffe enn te.",
+   "accepted": [
+    "Jeg foretrekker kaffe framfor te."
+   ],
+   "errorKind": "word",
+   "explanation": "foretrekke … framfor.",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E08",
+   "type": "fix_error",
+   "question": "Jeg liker mest pizza.",
+   "accepted": [
+    "Jeg liker pizza best."
+   ],
+   "errorKind": "word",
+   "explanation": "liker … best.",
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E09",
+   "type": "verb_conjugation",
+   "question": "foretrekke – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "foretrakk"
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E10",
+   "type": "translate_to_no",
+   "question": "Ich mag Fisch lieber als Fleisch.",
+   "accepted": [
+    "Jeg liker fisk bedre enn kjøtt."
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E11",
+   "type": "translate_to_no",
+   "question": "Sollen wir lieber den Bus nehmen?",
+   "accepted": [
+    "Skal vi heller ta bussen?"
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E12",
+   "type": "translate_to_no",
+   "question": "Der Vorteil ist, dass es billig ist.",
+   "accepted": [
+    "Fordelen er at det er billig."
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E13",
+   "type": "translate_to_de",
+   "question": "Det beste med å bo på landet er roen.",
+   "accepted": [
+    "Das Beste am Leben auf dem Land ist die Ruhe.",
+    "Das Beste daran, auf dem Land zu wohnen, ist die Ruhe."
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E14",
+   "type": "word_input",
+   "question": "Nachteil",
+   "accepted": [
+    "ulempe"
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E15",
+   "type": "word_input",
+   "question": "Vorteil",
+   "accepted": [
+    "fordel"
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E16",
+   "type": "word_input",
+   "question": "bevorzugen",
+   "accepted": [
+    "foretrekke"
+   ],
+   "rule": "A2-preferanse"
+  },
+  {
+   "id": "A2-M22-L03-E17",
+   "type": "listen_choice",
+   "prompt": "Warum mag Ali die Stadt?",
+   "audio": "Det er mer liv, og jeg trenger ikke bil.",
+   "options": [
+    "Mehr los und kein Auto nötig",
+    "Günstige Wohnungen",
+    "Viel Ruhe"
+   ],
+   "answer": "Mehr los und kein Auto nötig"
+  },
+  {
+   "id": "A2-M22-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Was mag Nora am Land?",
+   "audio": "Roen og naturen.",
+   "options": [
+    "Die Ruhe und die Natur",
+    "Die Cafés",
+    "Die Nachbarn"
+   ],
+   "answer": "Die Ruhe und die Natur"
+  },
+  {
+   "id": "A2-M22-L03-E19",
+   "type": "dictation",
+   "audio": "Jeg vil heller gå tur enn å sitte inne.",
+   "explanation": "Ich gehe lieber spazieren, als drinnen zu sitzen."
+  },
+  {
+   "id": "A2-M22-L03-E20",
+   "type": "dictation",
+   "audio": "Fordelen med byen er at alt er i nærheten.",
+   "explanation": "Der Vorteil der Stadt ist, dass alles in der Nähe ist."
+  },
+  {
+   "id": "A2-M22-L03-E21",
+   "type": "write_essay",
+   "task": "Stadt oder Land? Schreibe, wo du lieber wohnst. Nenne mindestens zwei Vorteile und einen Nachteil und begründe deine Meinung.",
+   "useWords": [
+    "jeg foretrekker",
+    "fordelen med … er at",
+    "ulempen er at",
+    "jeg liker … bedre enn",
+    "derfor"
+   ],
+   "sample": "Jeg foretrekker å bo i byen. Fordelen med byen er at alt er i nærheten: butikker, jobben og venner. En annen fordel er at jeg ikke trenger bil, fordi bussen går hvert tiende minutt. Ulempen er at leilighetene er dyre og at det er mye bråk om natta. Likevel liker jeg byen bedre enn landet, fordi jeg liker å gå på kafé og konserter. Derfor vil jeg bli boende i byen.",
+   "criteria": [
+    "Vorteile und Nachteil.",
+    "Vergleichsformen korrekt.",
+    "Begründung mit fordi/derfor."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M22-L03-E22",
+   "type": "speak_record",
+   "text": "Jeg foretrekker byen, men jeg liker naturen bedre enn kafeer.",
+   "translation": "Ich bevorzuge die Stadt, aber ich mag die Natur lieber als Cafés."
+  }
+ ]
+}

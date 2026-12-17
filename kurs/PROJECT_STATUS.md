@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 6851 Texte der 126 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 7610 Texte der 141 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -34,7 +34,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | Niveau | Module gesamt | Module mit Lektionen | Lektionen |
 |---|---|---|---|
 | A1 | 15 | 15 | 69 |
-| A2 | 24 | 19 | 57 |
+| A2 | 24 | 24 | 72 |
 | B1 | 30 | 0 | 0 |
 | B2 | 34 | 0 | 0 |
 
@@ -72,7 +72,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - A2 M17 Arbeit und Ausbildung: 3 (Hva jobber du som? Beruf und Arbeitsplatz, Søke jobb: Stellenanzeige und Bewerbung, Skole og utdanning: Ausbildung in Norwegen)
 - A2 M18 Reisen und Hotels: 3 (En tur til Nord-Norge: eine Reise planen, På hotellet: einchecken, fragen, reklamieren, Forsinket og kansellert: Probleme unterwegs)
 - A2 M19 Wohnen und Alltagssituationen: 3 (Leilighet til leie: Wohnungssuche, Naboer og husordensregler, Bank, post og offentlige kontorer)
-- Einzigartige Wörter: 1065 · von Hand geschriebene Übungen: 2361 (28 Typen) · Audioaufnahmen: 6851
+- A2 M20 Telefonate und Schriftverkehr: 3 (I telefonen: Telefonieren, E-post og brev, Avtaler: flytte og avlyse)
+- A2 M21 Wetter und Natur: 3 (Hvordan er været?, Årstidene i Norge, Ut i naturen: friluftsliv)
+- A2 M22 Gefühle, Wünsche und Vorlieben: 3 (Hvordan har du det? Følelser, Ønsker og drømmer, Hva foretrekker du?)
+- A2 M23 Über Vergangenes erzählen und Zukunft planen: 3 (Livet mitt så langt, Da jeg var liten, Planer for framtida)
+- A2 M24 Wiederholung und Prüfung A2: 3 (Wiederholung: Grammatik A2, Wiederholung: Alltag und Kommunikation A2, Probeprüfung A2)
+- Einzigartige Wörter: 1141 · von Hand geschriebene Übungen: 2690 (28 Typen) · Audioaufnahmen: 7610
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

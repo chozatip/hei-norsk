@@ -1,0 +1,550 @@
+{
+ "id": "A2-M22-L01",
+ "level": "A2",
+ "module": 22,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hvordan har du det? Følelser",
+ "objectives": [
+  "Gefühle benennen",
+  "Sagen, worüber man sich freut oder ärgert (Präpositionen)",
+  "«bli» + Adjektiv für Gefühlsänderungen benutzen"
+ ],
+ "prerequisites": [
+  "A2-M21-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-folelser",
+   "title": "Gefühle mit Präpositionen",
+   "explanation": [
+    "være glad for (sich freuen über): Jeg er glad for gaven. – være glad i (gern haben, lieben): Jeg er glad i deg.",
+    "være lei seg (traurig sein): Hun er lei seg. – være lei av (genug haben von): Jeg er lei av regnet.",
+    "være sint på (wütend auf jdn.): Han er sint på meg. – sint for (wegen): Hun er sint for at jeg kom for sent.",
+    "være redd for (Angst haben vor), være skuffet over (enttäuscht von), være stolt av (stolz auf), være fornøyd med (zufrieden mit), være nervøs for (nervös wegen).",
+    "Veränderung: bli + Adjektiv: Jeg ble glad / sint / redd. (Ich wurde … / Ich habe mich gefreut …)"
+   ],
+   "table": {
+    "head": [
+     "Gefühl",
+     "Präposition",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "glad",
+      "for / i",
+      "glad for hjelpen / glad i deg"
+     ],
+     [
+      "lei seg",
+      "(over)",
+      "lei seg over det som skjedde"
+     ],
+     [
+      "sint",
+      "på",
+      "sint på sjefen"
+     ],
+     [
+      "redd",
+      "for",
+      "redd for hunder"
+     ],
+     [
+      "stolt",
+      "av",
+      "stolt av barna"
+     ],
+     [
+      "fornøyd",
+      "med",
+      "fornøyd med jobben"
+     ],
+     [
+      "skuffet",
+      "over",
+      "skuffet over resultatet"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er så glad for at du kom!",
+     "de": "Ich freue mich so, dass du gekommen bist!"
+    },
+    {
+     "no": "Hun er redd for edderkopper.",
+     "de": "Sie hat Angst vor Spinnen."
+    },
+    {
+     "no": "Vi er veldig stolte av deg.",
+     "de": "Wir sind sehr stolz auf dich."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er glad i gaven.",
+     "right": "Jeg er glad for gaven.",
+     "why": "glad i = jemanden/etwas lieben; glad for = sich freuen über."
+    },
+    {
+     "wrong": "Han er sint med meg.",
+     "right": "Han er sint på meg.",
+     "why": "sint på + Person."
+    },
+    {
+     "wrong": "Jeg er lei.",
+     "right": "Jeg er lei meg.",
+     "why": "Traurig = lei seg (mit Reflexivpronomen)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "glad",
+   "translation": "froh, glücklich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "glad",
+    "plural": "glade"
+   },
+   "example": "Hun ble glad da hun så meg.",
+   "exampleTranslation": "Sie hat sich gefreut, als sie mich sah."
+  },
+  {
+   "word": "sint",
+   "translation": "wütend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sint",
+    "plural": "sinte"
+   },
+   "example": "Han er sint på naboen.",
+   "exampleTranslation": "Er ist wütend auf den Nachbarn."
+  },
+  {
+   "word": "redd",
+   "translation": "ängstlich, erschrocken",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "redd",
+    "plural": "redde"
+   },
+   "example": "Barnet er redd for mørket.",
+   "exampleTranslation": "Das Kind hat Angst vor der Dunkelheit."
+  },
+  {
+   "word": "skuffet",
+   "translation": "enttäuscht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skuffet",
+    "plural": "skuffede"
+   },
+   "example": "Jeg er skuffet over filmen.",
+   "exampleTranslation": "Ich bin vom Film enttäuscht."
+  },
+  {
+   "word": "stolt",
+   "translation": "stolz",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stolt",
+    "plural": "stolte"
+   },
+   "example": "Hun er stolt av sønnen sin.",
+   "exampleTranslation": "Sie ist stolz auf ihren Sohn."
+  },
+  {
+   "word": "fornøyd",
+   "translation": "zufrieden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fornøyd",
+    "plural": "fornøyde"
+   },
+   "example": "Er du fornøyd med den nye jobben?",
+   "exampleTranslation": "Bist du mit dem neuen Job zufrieden?"
+  },
+  {
+   "word": "nervøs",
+   "translation": "nervös",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nervøst",
+    "plural": "nervøse"
+   },
+   "example": "Jeg er nervøs for eksamen.",
+   "exampleTranslation": "Ich bin wegen der Prüfung nervös."
+  },
+  {
+   "word": "ensom",
+   "translation": "einsam",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ensomt",
+    "plural": "ensomme"
+   },
+   "example": "Han følte seg ensom i den nye byen.",
+   "exampleTranslation": "Er fühlte sich in der neuen Stadt einsam."
+  },
+  {
+   "word": "være lei seg",
+   "translation": "traurig sein",
+   "partOfSpeech": "phrase",
+   "example": "Hun er lei seg fordi katten er syk.",
+   "exampleTranslation": "Sie ist traurig, weil die Katze krank ist."
+  },
+  {
+   "word": "være glad i",
+   "translation": "gern haben, lieben",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er glad i deg.",
+   "exampleTranslation": "Ich hab dich lieb."
+  },
+  {
+   "word": "føle seg",
+   "translation": "sich fühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føler seg",
+    "preteritum": "følte seg",
+    "perfektum": "har følt seg"
+   },
+   "example": "Jeg føler meg mye bedre i dag.",
+   "exampleTranslation": "Ich fühle mich heute viel besser."
+  },
+  {
+   "word": "glede",
+   "gender": "m",
+   "translation": "Freude",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Til min store glede vant vi.",
+   "exampleTranslation": "Zu meiner großen Freude haben wir gewonnen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg ble så glad da jeg fikk jobben!",
+   "de": "Ich habe mich so gefreut, als ich den Job bekam!"
+  },
+  {
+   "no": "Hvorfor er du lei deg?",
+   "de": "Warum bist du traurig?"
+  },
+  {
+   "no": "Jeg er lei av å vente.",
+   "de": "Ich habe es satt zu warten."
+  },
+  {
+   "no": "Mamma ble sint fordi vi kom hjem for sent.",
+   "de": "Mama wurde wütend, weil wir zu spät nach Hause kamen."
+  },
+  {
+   "no": "Hun føler seg ensom etter flyttingen.",
+   "de": "Sie fühlt sich nach dem Umzug einsam."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva er i veien?",
+   "situation": "Eine Freundin bemerkt, dass Tom traurig ist.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ella",
+    "B": "Tom"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du ser lei deg ut. Er det noe i veien?",
+     "translation": "Du siehst traurig aus. Ist etwas los?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, litt. Jeg fikk ikke jobben jeg søkte på.",
+     "translation": "Ja, ein bisschen. Ich habe den Job nicht bekommen, auf den ich mich beworben habe."
+    },
+    {
+     "speaker": "A",
+     "text": "Å nei, det var leit. Du må være skuffet.",
+     "translation": "Oh nein, das tut mir leid. Du musst enttäuscht sein."
+    },
+    {
+     "speaker": "B",
+     "text": "Veldig. Jeg var så sikker på at intervjuet gikk bra.",
+     "translation": "Sehr. Ich war mir so sicher, dass das Vorstellungsgespräch gut lief."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg er stolt av deg uansett. Du kommer til å finne noe bedre.",
+     "translation": "Ich bin trotzdem stolz auf dich. Du wirst etwas Besseres finden."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk, det er godt å høre. Jeg er glad for at du er her.",
+     "translation": "Danke, das tut gut zu hören. Ich bin froh, dass du da bist."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M22-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er glad ___ gaven.",
+   "sentenceTranslation": "Ich freue mich über das Geschenk.",
+   "options": [
+    "for",
+    "i",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er så glad ___ deg.",
+   "sentenceTranslation": "Ich hab dich so lieb.",
+   "options": [
+    "i",
+    "for",
+    "av"
+   ],
+   "answer": "i",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E03",
+   "type": "choose_word",
+   "sentence": "Sjefen er sint ___ meg.",
+   "sentenceTranslation": "Der Chef ist wütend auf mich.",
+   "options": [
+    "på",
+    "med",
+    "for"
+   ],
+   "answer": "på",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun er redd ___ hunder.",
+   "sentenceTranslation": "Sie hat Angst vor Hunden.",
+   "options": [
+    "for",
+    "av",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi er stolte ___ deg.",
+   "sentenceTranslation": "Wir sind stolz auf dich.",
+   "options": [
+    "av",
+    "på",
+    "over"
+   ],
+   "answer": "av",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E06",
+   "type": "choose_word",
+   "sentence": "Er du fornøyd ___ hotellet?",
+   "sentenceTranslation": "Bist du mit dem Hotel zufrieden?",
+   "options": [
+    "med",
+    "av",
+    "for"
+   ],
+   "answer": "med",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg er skuffet ___ resultatet.",
+   "sentenceTranslation": "Ich bin vom Ergebnis enttäuscht.",
+   "options": [
+    "over",
+    "på",
+    "i"
+   ],
+   "answer": "over",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E08",
+   "type": "choose_word",
+   "sentence": "Hvorfor er du lei ___?",
+   "sentenceTranslation": "Warum bist du traurig?",
+   "options": [
+    "deg",
+    "seg",
+    "du"
+   ],
+   "answer": "deg",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg er glad i hjelpen din.",
+   "accepted": [
+    "Jeg er glad for hjelpen din."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Sich über etwas freuen = glad for.",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E10",
+   "type": "fix_error",
+   "question": "Hun er sint med kjæresten sin.",
+   "accepted": [
+    "Hun er sint på kjæresten sin."
+   ],
+   "errorKind": "preposition",
+   "explanation": "sint på + Person.",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E11",
+   "type": "adjective_agreement",
+   "question": "Vi er ___ (stolt) av barna våre.",
+   "questionNote": "Plural",
+   "accepted": [
+    "stolte"
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich habe mich so gefreut, als ich den Brief bekam.",
+   "accepted": [
+    "Jeg ble så glad da jeg fikk brevet."
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe den Regen satt.",
+   "accepted": [
+    "Jeg er lei av regnet."
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E14",
+   "type": "translate_to_no",
+   "question": "Er fühlt sich einsam.",
+   "accepted": [
+    "Han føler seg ensom."
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E15",
+   "type": "translate_to_de",
+   "question": "Jeg er nervøs for eksamen i morgen.",
+   "accepted": [
+    "Ich bin wegen der Prüfung morgen nervös.",
+    "Ich bin nervös wegen der Prüfung morgen."
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E16",
+   "type": "word_input",
+   "question": "enttäuscht",
+   "accepted": [
+    "skuffet"
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E17",
+   "type": "word_input",
+   "question": "zufrieden",
+   "accepted": [
+    "fornøyd"
+   ],
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M22-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Warum ist Tom traurig?",
+   "audio": "Jeg fikk ikke jobben jeg søkte på.",
+   "options": [
+    "Er hat den Job nicht bekommen.",
+    "Er hat seine Wohnung verloren.",
+    "Seine Freundin ist weggezogen."
+   ],
+   "answer": "Er hat den Job nicht bekommen."
+  },
+  {
+   "id": "A2-M22-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was sagt Ella?",
+   "audio": "Jeg er stolt av deg uansett.",
+   "options": [
+    "Sie ist trotzdem stolz auf ihn.",
+    "Sie ist auch enttäuscht.",
+    "Sie ist wütend auf den Chef."
+   ],
+   "answer": "Sie ist trotzdem stolz auf ihn."
+  },
+  {
+   "id": "A2-M22-L01-E20",
+   "type": "dictation",
+   "audio": "Jeg er så glad for at du kom.",
+   "explanation": "Ich freue mich so, dass du gekommen bist."
+  },
+  {
+   "id": "A2-M22-L01-E21",
+   "type": "dictation",
+   "audio": "Hun er redd for mørket.",
+   "explanation": "Sie hat Angst vor der Dunkelheit."
+  },
+  {
+   "id": "A2-M22-L01-E22",
+   "type": "open_question",
+   "task": "Schreibe über drei Situationen: Wann hast du dich zuletzt gefreut, geärgert und wann warst du nervös? (ble glad / sint / nervøs … da …)",
+   "useWords": [
+    "jeg ble glad da",
+    "jeg ble sint fordi",
+    "jeg var nervøs for",
+    "stolt av"
+   ],
+   "sample": "Jeg ble veldig glad da søsteren min fikk en baby i mars. Forrige uke ble jeg sint fordi bussen ikke kom, og jeg kom for sent på jobb. Jeg var nervøs for norskprøven, men det gikk bra. Nå er jeg stolt av meg selv.",
+   "criteria": [
+    "Richtige Präpositionen.",
+    "bli/være richtig verwendet."
+   ]
+  },
+  {
+   "id": "A2-M22-L01-E23",
+   "type": "speak_record",
+   "text": "Jeg er glad for at du er her.",
+   "translation": "Ich bin froh, dass du da bist."
+  }
+ ]
+}

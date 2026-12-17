@@ -1,0 +1,516 @@
+{
+ "id": "A2-M21-L02",
+ "level": "A2",
+ "module": 21,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Årstidene i Norge",
+ "objectives": [
+  "Über die Jahreszeiten sprechen",
+  "«om vinteren» und «i vinter» unterscheiden",
+  "Typische norwegische Jahreszeit-Aktivitäten beschreiben"
+ ],
+ "prerequisites": [
+  "A2-M21-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-aarstid",
+   "title": "Jahreszeiten: om vinteren / i vinter / i fjor vinter",
+   "explanation": [
+    "Jahreszeiten: vår (Frühling), sommer, høst (Herbst), vinter – alle maskulin: våren, sommeren, høsten, vinteren.",
+    "Regelmäßig/immer: om + bestimmte Form: om vinteren (im Winter, jeden Winter), om sommeren.",
+    "Diese Jahreszeit (jetzt / kommend): i + unbestimmte Form: i vinter (diesen Winter), i sommer.",
+    "Vergangen: i fjor sommer (letzten Sommer), forrige vinter. Kommend: neste vår, til sommeren (kommenden Sommer).",
+    "Genauso bei Tageszeiten: om morgenen (morgens, immer) – i morgen (morgen), i morges (heute früh)."
+   ],
+   "table": {
+    "head": [
+     "Bedeutung",
+     "Form",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "jedes Jahr",
+      "om + bestimmt",
+      "Om vinteren går vi på ski."
+     ],
+     [
+      "dieses Jahr",
+      "i + unbestimmt",
+      "I vinter skal vi til Lillehammer."
+     ],
+     [
+      "letztes Jahr",
+      "i fjor + unbestimmt",
+      "I fjor sommer var vi i Lofoten."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Om sommeren er det lyst hele natta i Nord-Norge.",
+     "de": "Im Sommer ist es in Nordnorwegen die ganze Nacht hell."
+    },
+    {
+     "no": "I sommer skal vi til Lofoten.",
+     "de": "Diesen Sommer fahren wir auf die Lofoten."
+    },
+    {
+     "no": "I fjor høst regnet det nesten hver dag.",
+     "de": "Letzten Herbst hat es fast jeden Tag geregnet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Om vinter går vi på ski.",
+     "right": "Om vinteren går vi på ski.",
+     "why": "om + bestimmte Form."
+    },
+    {
+     "wrong": "I vinteren skal vi til Tromsø.",
+     "right": "I vinter skal vi til Tromsø.",
+     "why": "i + unbestimmte Form für «diesen Winter»."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vår",
+   "gender": "m",
+   "translation": "Frühling",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "våren",
+    "indefPl": "vårer",
+    "defPl": "vårene"
+   },
+   "example": "Om våren blir dagene lengre.",
+   "exampleTranslation": "Im Frühling werden die Tage länger."
+  },
+  {
+   "word": "høst",
+   "gender": "m",
+   "translation": "Herbst",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "høsten",
+    "indefPl": "høster",
+    "defPl": "høstene"
+   },
+   "example": "Høsten er fin i Norge.",
+   "exampleTranslation": "Der Herbst ist schön in Norwegen."
+  },
+  {
+   "word": "årstid",
+   "gender": "m",
+   "translation": "Jahreszeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "årstiden",
+    "indefPl": "årstider",
+    "defPl": "årstidene"
+   },
+   "example": "Hvilken årstid liker du best?",
+   "exampleTranslation": "Welche Jahreszeit magst du am liebsten?"
+  },
+  {
+   "word": "mørketid",
+   "gender": "m",
+   "translation": "Polarnacht, dunkle Zeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "I mørketida er sola borte i flere uker.",
+   "exampleTranslation": "In der Polarnacht ist die Sonne mehrere Wochen weg."
+  },
+  {
+   "word": "midnattssol",
+   "gender": "m",
+   "translation": "Mitternachtssonne",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi så midnattssola i Bodø.",
+   "exampleTranslation": "Wir haben in Bodø die Mitternachtssonne gesehen."
+  },
+  {
+   "word": "nordlys",
+   "gender": "n",
+   "translation": "Nordlicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nordlyset",
+    "indefPl": "nordlys",
+    "defPl": "nordlysene"
+   },
+   "example": "I går kveld så vi nordlyset.",
+   "exampleTranslation": "Gestern Abend haben wir das Nordlicht gesehen."
+  },
+  {
+   "word": "blad",
+   "gender": "n",
+   "translation": "Blatt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bladet",
+    "indefPl": "blader",
+    "defPl": "bladene"
+   },
+   "example": "Om høsten blir bladene gule og røde.",
+   "exampleTranslation": "Im Herbst werden die Blätter gelb und rot."
+  },
+  {
+   "word": "lys",
+   "translation": "hell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lyst",
+    "plural": "lyse"
+   },
+   "example": "Det er lyst til klokka elleve om kvelden.",
+   "exampleTranslation": "Es ist bis elf Uhr abends hell."
+  },
+  {
+   "word": "mørk",
+   "translation": "dunkel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "mørkt",
+    "plural": "mørke"
+   },
+   "example": "Om vinteren er det mørkt klokka fire.",
+   "exampleTranslation": "Im Winter ist es um vier Uhr dunkel."
+  },
+  {
+   "word": "smelte",
+   "translation": "schmelzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smelter",
+    "preteritum": "smeltet",
+    "perfektum": "har smeltet"
+   },
+   "example": "Snøen smelter i april.",
+   "exampleTranslation": "Der Schnee schmilzt im April."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilken årstid liker du best, og hvorfor?",
+   "de": "Welche Jahreszeit magst du am liebsten, und warum?"
+  },
+  {
+   "no": "Om høsten plukker vi bær og sopp.",
+   "de": "Im Herbst sammeln wir Beeren und Pilze."
+  },
+  {
+   "no": "I vinter har det vært uvanlig lite snø.",
+   "de": "Diesen Winter gab es ungewöhnlich wenig Schnee."
+  },
+  {
+   "no": "Om våren smelter snøen, og elvene blir store.",
+   "de": "Im Frühling schmilzt der Schnee, und die Flüsse werden groß."
+  },
+  {
+   "no": "Til sommeren skal vi leie en hytte.",
+   "de": "Kommenden Sommer mieten wir eine Hütte."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M21-L02-E01",
+   "type": "reading",
+   "title": "Et år i Tromsø",
+   "text": [
+    {
+     "no": "Om vinteren er det mørketid i Tromsø. Fra slutten av november til midten av januar kommer ikke sola over horisonten.",
+     "de": "Im Winter ist in Tromsø Polarnacht. Von Ende November bis Mitte Januar kommt die Sonne nicht über den Horizont."
+    },
+    {
+     "no": "Men det er ikke helt mørkt: snøen lyser, og ofte ser man nordlys.",
+     "de": "Aber es ist nicht ganz dunkel: Der Schnee leuchtet, und oft sieht man Nordlicht."
+    },
+    {
+     "no": "Om sommeren er det motsatt. Fra mai til juli går sola aldri ned.",
+     "de": "Im Sommer ist es umgekehrt. Von Mai bis Juli geht die Sonne nie unter."
+    },
+    {
+     "no": "Mange har problemer med å sove, så de har mørke gardiner på soverommet.",
+     "de": "Viele haben Probleme beim Schlafen, deshalb haben sie dunkle Vorhänge im Schlafzimmer."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann gibt es in Tromsø keine Sonne?",
+     "options": [
+      "Ende November bis Mitte Januar",
+      "Mai bis Juli",
+      "Den ganzen Winter von Oktober bis April"
+     ],
+     "answer": "Ende November bis Mitte Januar"
+    },
+    {
+     "q": "Warum ist es in der Polarnacht nicht ganz dunkel?",
+     "options": [
+      "Der Schnee leuchtet und es gibt Nordlicht.",
+      "Die Straßenlampen sind sehr hell.",
+      "Die Sonne scheint mittags kurz."
+     ],
+     "answer": "Der Schnee leuchtet und es gibt Nordlicht."
+    },
+    {
+     "q": "Wozu haben viele dunkle Vorhänge?",
+     "options": [
+      "Um im Sommer schlafen zu können",
+      "Gegen die Kälte",
+      "Für das Nordlicht"
+     ],
+     "answer": "Um im Sommer schlafen zu können"
+    }
+   ]
+  },
+  {
+   "id": "A2-M21-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ vinteren går vi på ski hver helg.",
+   "sentenceTranslation": "Im Winter fahren wir jedes Wochenende Ski.",
+   "options": [
+    "Om",
+    "I",
+    "På"
+   ],
+   "answer": "Om",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E03",
+   "type": "choose_word",
+   "sentence": "I ___ skal vi til Lofoten.",
+   "sentenceTranslation": "Diesen Sommer fahren wir auf die Lofoten.",
+   "options": [
+    "sommer",
+    "sommeren",
+    "somrene"
+   ],
+   "answer": "sommer",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E04",
+   "type": "choose_word",
+   "sentence": "Om ___ blir bladene røde.",
+   "sentenceTranslation": "Im Herbst werden die Blätter rot.",
+   "options": [
+    "høsten",
+    "høst",
+    "høster"
+   ],
+   "answer": "høsten",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E05",
+   "type": "choose_word",
+   "sentence": "I ___ sommer var vi i Bergen.",
+   "sentenceTranslation": "Letzten Sommer waren wir in Bergen.",
+   "options": [
+    "fjor",
+    "forrige",
+    "går"
+   ],
+   "answer": "fjor",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E06",
+   "type": "choose_word",
+   "sentence": "Om vinteren er det ___ klokka fire.",
+   "sentenceTranslation": "Im Winter ist es um vier dunkel.",
+   "options": [
+    "mørkt",
+    "mørk",
+    "mørke"
+   ],
+   "answer": "mørkt",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "«i vinter» bedeutet …",
+   "questionLang": "de",
+   "options": [
+    "diesen Winter",
+    "jeden Winter",
+    "letzten Winter"
+   ],
+   "answer": "diesen Winter",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "«om sommeren» bedeutet …",
+   "questionLang": "de",
+   "options": [
+    "im Sommer (immer, regelmäßig)",
+    "diesen Sommer",
+    "nächsten Sommer"
+   ],
+   "answer": "im Sommer (immer, regelmäßig)",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E09",
+   "type": "fix_error",
+   "question": "Om vinter er det kaldt i Norge.",
+   "accepted": [
+    "Om vinteren er det kaldt i Norge."
+   ],
+   "errorKind": "form",
+   "explanation": "om + bestimmte Form.",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E10",
+   "type": "fix_error",
+   "question": "I sommeren skal vi til Spania.",
+   "accepted": [
+    "I sommer skal vi til Spania."
+   ],
+   "errorKind": "form",
+   "explanation": "i + unbestimmte Form = diesen Sommer.",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E11",
+   "type": "translate_to_no",
+   "question": "Im Frühling schmilzt der Schnee.",
+   "accepted": [
+    "Om våren smelter snøen."
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E12",
+   "type": "translate_to_no",
+   "question": "Letzten Herbst hat es viel geregnet.",
+   "accepted": [
+    "I fjor høst regnet det mye.",
+    "I fjor høst regnet det veldig mye."
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E13",
+   "type": "translate_to_no",
+   "question": "Welche Jahreszeit magst du am liebsten?",
+   "accepted": [
+    "Hvilken årstid liker du best?"
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E14",
+   "type": "translate_to_de",
+   "question": "Om sommeren er det lyst hele natta i Nord-Norge.",
+   "accepted": [
+    "Im Sommer ist es in Nordnorwegen die ganze Nacht hell."
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E15",
+   "type": "noun_form",
+   "question": "blad",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "blader"
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E16",
+   "type": "word_input",
+   "question": "Nordlicht",
+   "accepted": [
+    "nordlys"
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E17",
+   "type": "word_input",
+   "question": "Jahreszeit",
+   "accepted": [
+    "årstid"
+   ],
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M21-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wann geht die Sonne in Tromsø nie unter?",
+   "audio": "Fra mai til juli går sola aldri ned.",
+   "options": [
+    "Von Mai bis Juli",
+    "Von November bis Januar",
+    "Nur im Juni"
+   ],
+   "answer": "Von Mai bis Juli"
+  },
+  {
+   "id": "A2-M21-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was machen die Leute im Herbst?",
+   "audio": "Om høsten plukker vi bær og sopp.",
+   "options": [
+    "Beeren und Pilze sammeln",
+    "Ski fahren",
+    "Baden gehen"
+   ],
+   "answer": "Beeren und Pilze sammeln"
+  },
+  {
+   "id": "A2-M21-L02-E20",
+   "type": "dictation",
+   "audio": "Om vinteren er det mørkt klokka fire.",
+   "explanation": "Im Winter ist es um vier Uhr dunkel."
+  },
+  {
+   "id": "A2-M21-L02-E21",
+   "type": "dictation",
+   "audio": "I fjor sommer var vi i Lofoten.",
+   "explanation": "Letzten Sommer waren wir auf den Lofoten."
+  },
+  {
+   "id": "A2-M21-L02-E22",
+   "type": "open_question",
+   "task": "Welche Jahreszeit magst du am liebsten? Schreibe 5–6 Sätze: was man in dieser Jahreszeit macht (om …) und was du diesen Winter/Sommer planst (i …).",
+   "useWords": [
+    "jeg liker best",
+    "om sommeren / om vinteren",
+    "i sommer / i vinter skal jeg",
+    "fordi"
+   ],
+   "sample": "Jeg liker vinteren best. Om vinteren går jeg på ski i skogen hver søndag. Jeg liker snøen og den friske lufta. Det er mørkt mye av dagen, men det er koselig med lys og stearinlys. I vinter skal jeg til Tromsø for å se nordlyset. I fjor vinter var det for lite snø.",
+   "criteria": [
+    "om + bestimmt / i + unbestimmt richtig.",
+    "Begründung mit fordi."
+   ]
+  },
+  {
+   "id": "A2-M21-L02-E23",
+   "type": "speak_record",
+   "text": "Om vinteren går vi på ski, og i sommer skal vi til Lofoten.",
+   "translation": "Im Winter fahren wir Ski, und diesen Sommer fahren wir auf die Lofoten."
+  }
+ ]
+}

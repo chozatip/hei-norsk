@@ -1,0 +1,620 @@
+{
+ "id": "A2-M21-L01",
+ "level": "A2",
+ "module": 21,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hvordan er været?",
+ "objectives": [
+  "Über das Wetter sprechen",
+  "Einen Wetterbericht verstehen",
+  "Temperaturen angeben"
+ ],
+ "prerequisites": [
+  "A2-M20-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-vaer",
+   "title": "Wetter: «det» als formales Subjekt",
+   "explanation": [
+    "Wetterverben brauchen «det»: Det regner. Det snør. Det blåser. (Es regnet / schneit / ist windig.) Det tordner og lyner. (Es donnert und blitzt.)",
+    "Det er + Adjektiv: Det er kaldt / varmt / fint / overskyet (bewölkt) / tåkete (neblig) / glatt (glatt).",
+    "Temperatur: Det er fem grader. Det er minus ti (grader). Det er tjue varmegrader / to kuldegrader.",
+    "Wetterbericht: sol, regn, snø, vind, skyer; byger (Schauer), opphold (trockene Phasen), oppklarnende (aufklarend). Det blir sol i morgen. (Morgen wird es sonnig.)",
+    "Auch bei Inversion bleibt «det»: I dag regner det. I morgen blir det kaldt."
+   ],
+   "formula": "(Zeit) + Verb + det …   |   Det + Verb …",
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Det regner.",
+      "Es regnet."
+     ],
+     [
+      "Det snør.",
+      "Es schneit."
+     ],
+     [
+      "Det blåser.",
+      "Es ist windig."
+     ],
+     [
+      "Sola skinner.",
+      "Die Sonne scheint."
+     ],
+     [
+      "Det er overskyet.",
+      "Es ist bewölkt."
+     ],
+     [
+      "Det er minus fem.",
+      "Es ist minus fünf Grad."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "I dag regner det hele dagen.",
+     "de": "Heute regnet es den ganzen Tag."
+    },
+    {
+     "no": "I morgen blir det sol og fem grader.",
+     "de": "Morgen gibt es Sonne und fünf Grad."
+    },
+    {
+     "no": "Det er glatt på veiene.",
+     "de": "Die Straßen sind glatt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I dag det regner.",
+     "right": "I dag regner det.",
+     "why": "V2: Verb an zweiter Stelle, «det» danach."
+    },
+    {
+     "wrong": "Er kaldt i dag.",
+     "right": "Det er kaldt i dag.",
+     "why": "«det» darf nicht fehlen."
+    },
+    {
+     "wrong": "Det er veldig vind.",
+     "right": "Det blåser mye.",
+     "why": "Wind: det blåser."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vær",
+   "gender": "n",
+   "translation": "Wetter",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Været er fint i dag.",
+   "exampleTranslation": "Das Wetter ist heute schön."
+  },
+  {
+   "word": "regn",
+   "gender": "n",
+   "translation": "Regen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det kommer mye regn i Bergen.",
+   "exampleTranslation": "In Bergen kommt viel Regen."
+  },
+  {
+   "word": "snø",
+   "gender": "m",
+   "translation": "Schnee",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det ligger mye snø på fjellet.",
+   "exampleTranslation": "Auf dem Berg liegt viel Schnee."
+  },
+  {
+   "word": "vind",
+   "gender": "m",
+   "translation": "Wind",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det er sterk vind ved kysten.",
+   "exampleTranslation": "An der Küste ist starker Wind."
+  },
+  {
+   "word": "sky",
+   "gender": "m",
+   "translation": "Wolke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skyen",
+    "indefPl": "skyer",
+    "defPl": "skyene"
+   },
+   "example": "Det er mange skyer i dag.",
+   "exampleTranslation": "Heute sind viele Wolken da."
+  },
+  {
+   "word": "grad",
+   "gender": "m",
+   "translation": "Grad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "graden",
+    "indefPl": "grader",
+    "defPl": "gradene"
+   },
+   "example": "Det er tjue grader.",
+   "exampleTranslation": "Es sind zwanzig Grad."
+  },
+  {
+   "word": "værmelding",
+   "gender": "m",
+   "translation": "Wetterbericht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "værmeldingen",
+    "indefPl": "værmeldinger",
+    "defPl": "værmeldingene"
+   },
+   "example": "Har du sett værmeldingen?",
+   "exampleTranslation": "Hast du den Wetterbericht gesehen?"
+  },
+  {
+   "word": "regne",
+   "translation": "regnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "regner",
+    "preteritum": "regnet",
+    "perfektum": "har regnet"
+   },
+   "example": "Det har regnet hele uka.",
+   "exampleTranslation": "Es hat die ganze Woche geregnet."
+  },
+  {
+   "word": "snø",
+   "translation": "schneien",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "snør",
+    "preteritum": "snødde",
+    "perfektum": "har snødd"
+   },
+   "example": "Det snødde i natt.",
+   "exampleTranslation": "Es hat heute Nacht geschneit."
+  },
+  {
+   "word": "blåse",
+   "translation": "wehen, windig sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blåser",
+    "preteritum": "blåste",
+    "perfektum": "har blåst"
+   },
+   "example": "Det blåser kaldt fra nord.",
+   "exampleTranslation": "Es weht kalt aus Norden."
+  },
+  {
+   "word": "skinne",
+   "translation": "scheinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skinner",
+    "preteritum": "skinte",
+    "perfektum": "har skint"
+   },
+   "example": "Sola skinner.",
+   "exampleTranslation": "Die Sonne scheint."
+  },
+  {
+   "word": "overskyet",
+   "translation": "bewölkt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "overskyet",
+    "plural": "overskyede"
+   },
+   "example": "Det er overskyet hele dagen.",
+   "exampleTranslation": "Es ist den ganzen Tag bewölkt."
+  },
+  {
+   "word": "glatt",
+   "translation": "glatt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "glatt",
+    "plural": "glatte"
+   },
+   "example": "Pass på, det er glatt!",
+   "exampleTranslation": "Pass auf, es ist glatt!"
+  },
+  {
+   "word": "tåkete",
+   "translation": "neblig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tåkete",
+    "plural": "tåkete"
+   },
+   "example": "Det var tåkete i morges.",
+   "exampleTranslation": "Heute Morgen war es neblig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvordan blir været i helgen?",
+   "de": "Wie wird das Wetter am Wochenende?"
+  },
+  {
+   "no": "Det blir regnbyger på Vestlandet.",
+   "de": "In Westnorwegen gibt es Regenschauer."
+  },
+  {
+   "no": "I Tromsø var det minus femten grader i går.",
+   "de": "In Tromsø waren es gestern minus fünfzehn Grad."
+  },
+  {
+   "no": "Det finnes ikke dårlig vær, bare dårlige klær.",
+   "de": "Es gibt kein schlechtes Wetter, nur schlechte Kleidung."
+  },
+  {
+   "no": "Sola skinner, men det er kaldt.",
+   "de": "Die Sonne scheint, aber es ist kalt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Tur i morgen?",
+   "situation": "Zwei Freunde planen einen Ausflug.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lars",
+    "B": "Mina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Skal vi gå på tur i morgen?",
+     "translation": "Sollen wir morgen wandern gehen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne, men hvordan blir været?",
+     "translation": "Gern, aber wie wird das Wetter?"
+    },
+    {
+     "speaker": "A",
+     "text": "Værmeldingen sier sol om formiddagen og regn fra klokka tre.",
+     "translation": "Der Wetterbericht sagt Sonne am Vormittag und Regen ab drei Uhr."
+    },
+    {
+     "speaker": "B",
+     "text": "Da må vi starte tidlig. Hvor kaldt blir det?",
+     "translation": "Dann müssen wir früh starten. Wie kalt wird es?"
+    },
+    {
+     "speaker": "A",
+     "text": "Rundt fem grader, og det blåser litt på toppen.",
+     "translation": "Um fünf Grad, und oben ist es etwas windig."
+    },
+    {
+     "speaker": "B",
+     "text": "Ok, jeg tar med ull og regnjakke.",
+     "translation": "Okay, ich nehme Wolle und eine Regenjacke mit."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M21-L01-E01",
+   "type": "reading",
+   "title": "Værmeldingen for i morgen",
+   "text": [
+    {
+     "no": "Østlandet: Sol og opphold det meste av dagen. Mellom åtte og tolv grader.",
+     "de": "Ostnorwegen: Sonne und trocken fast den ganzen Tag. Zwischen acht und zwölf Grad."
+    },
+    {
+     "no": "Vestlandet: Regn, til tider kraftig. Frisk bris fra sørvest.",
+     "de": "Westnorwegen: Regen, zeitweise stark. Frische Brise aus Südwest."
+    },
+    {
+     "no": "Trøndelag: Skyet, noen byger. Rundt seks grader.",
+     "de": "Trøndelag: Bewölkt, einige Schauer. Um sechs Grad."
+    },
+    {
+     "no": "Nord-Norge: Snø i høyden og glatte veier. Ned mot minus tre.",
+     "de": "Nordnorwegen: Schnee in höheren Lagen und glatte Straßen. Bis minus drei Grad."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wo wird es am schönsten?",
+     "options": [
+      "Ostnorwegen",
+      "Westnorwegen",
+      "Nordnorwegen"
+     ],
+     "answer": "Ostnorwegen"
+    },
+    {
+     "q": "Wo sollte man vorsichtig Auto fahren?",
+     "options": [
+      "Nordnorwegen",
+      "Ostnorwegen",
+      "Trøndelag"
+     ],
+     "answer": "Nordnorwegen"
+    },
+    {
+     "q": "Wie wird es in Westnorwegen?",
+     "options": [
+      "Regnerisch und windig",
+      "Sonnig und warm",
+      "Schnee und Frost"
+     ],
+     "answer": "Regnerisch und windig"
+    }
+   ]
+  },
+  {
+   "id": "A2-M21-L01-E02",
+   "type": "choose_word",
+   "sentence": "I dag ___ det.",
+   "sentenceTranslation": "Heute regnet es.",
+   "options": [
+    "regner",
+    "regn",
+    "regne"
+   ],
+   "answer": "regner",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E03",
+   "type": "choose_word",
+   "sentence": "I morgen blir ___ kaldt.",
+   "sentenceTranslation": "Morgen wird es kalt.",
+   "options": [
+    "det",
+    "den",
+    "han"
+   ],
+   "answer": "det",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ hele natta.",
+   "sentenceTranslation": "Es hat die ganze Nacht geschneit.",
+   "options": [
+    "snødde",
+    "snødd",
+    "snør"
+   ],
+   "answer": "snødde",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det er minus ti ___.",
+   "sentenceTranslation": "Es ist minus zehn Grad.",
+   "options": [
+    "grader",
+    "grad",
+    "graden"
+   ],
+   "answer": "grader",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E06",
+   "type": "choose_word",
+   "sentence": "Sola ___, men det er kaldt.",
+   "sentenceTranslation": "Die Sonne scheint, aber es ist kalt.",
+   "options": [
+    "skinner",
+    "skinte",
+    "skinn"
+   ],
+   "answer": "skinner",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E07",
+   "type": "choose_word",
+   "sentence": "Pass på, det er ___ på fortauet!",
+   "sentenceTranslation": "Pass auf, der Gehweg ist glatt!",
+   "options": [
+    "glatt",
+    "glatte",
+    "tåke"
+   ],
+   "answer": "glatt",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E08",
+   "type": "fix_error",
+   "question": "I dag det regner mye.",
+   "accepted": [
+    "I dag regner det mye."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Nach «I dag» kommt das Verb, dann «det».",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E09",
+   "type": "fix_error",
+   "question": "Er veldig kaldt i dag.",
+   "accepted": [
+    "Det er veldig kaldt i dag."
+   ],
+   "errorKind": "missing",
+   "explanation": "Das formale Subjekt «det» fehlt.",
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E10",
+   "type": "build_sentence",
+   "question": "Morgen wird es sonnig.",
+   "tokens": [
+    "I",
+    "morgen",
+    "blir",
+    "det",
+    "sol",
+    "."
+   ],
+   "distractors": [
+    "det er"
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E11",
+   "type": "translate_to_no",
+   "question": "Es ist windig und bewölkt.",
+   "accepted": [
+    "Det blåser og er overskyet.",
+    "Det blåser, og det er overskyet."
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E12",
+   "type": "translate_to_no",
+   "question": "Wie wird das Wetter am Wochenende?",
+   "accepted": [
+    "Hvordan blir været i helgen?",
+    "Hvordan blir været i helga?"
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E13",
+   "type": "translate_to_no",
+   "question": "Gestern hat es den ganzen Tag geregnet.",
+   "accepted": [
+    "I går regnet det hele dagen.",
+    "Det regnet hele dagen i går."
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E14",
+   "type": "translate_to_de",
+   "question": "Det finnes ikke dårlig vær, bare dårlige klær.",
+   "accepted": [
+    "Es gibt kein schlechtes Wetter, nur schlechte Kleidung."
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E15",
+   "type": "change_tense",
+   "question": "Det snør i fjellet.",
+   "questionNote": "Perfektum",
+   "accepted": [
+    "Det har snødd i fjellet."
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E16",
+   "type": "word_input",
+   "question": "Wetterbericht",
+   "accepted": [
+    "værmelding"
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E17",
+   "type": "word_input",
+   "question": "bewölkt",
+   "accepted": [
+    "overskyet"
+   ],
+   "rule": "A2-vaer"
+  },
+  {
+   "id": "A2-M21-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Wann soll es regnen?",
+   "audio": "Værmeldingen sier sol om formiddagen og regn fra klokka tre.",
+   "options": [
+    "Ab 15 Uhr",
+    "Am Vormittag",
+    "Die ganze Nacht"
+   ],
+   "answer": "Ab 15 Uhr"
+  },
+  {
+   "id": "A2-M21-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was nimmt Mina mit?",
+   "audio": "Ok, jeg tar med ull og regnjakke.",
+   "options": [
+    "Wolle und eine Regenjacke",
+    "Einen Regenschirm",
+    "Sonnencreme"
+   ],
+   "answer": "Wolle und eine Regenjacke"
+  },
+  {
+   "id": "A2-M21-L01-E20",
+   "type": "dictation",
+   "audio": "Det blåser kaldt fra nord.",
+   "explanation": "Es weht kalt aus Norden."
+  },
+  {
+   "id": "A2-M21-L01-E21",
+   "type": "dictation",
+   "audio": "I morgen blir det sol og fem grader.",
+   "explanation": "Morgen gibt es Sonne und fünf Grad."
+  },
+  {
+   "id": "A2-M21-L01-E22",
+   "type": "describe_situation",
+   "task": "Beschreibe das Wetter heute dort, wo du bist, und wie es morgen werden soll (4–5 Sätze).",
+   "useWords": [
+    "i dag",
+    "det er … grader",
+    "det regner / snør / blåser",
+    "i morgen blir det"
+   ],
+   "sample": "I dag er det overskyet og ganske kaldt, bare tre grader. Det blåser litt fra nord. I morges var det tåkete og glatt på veiene. I morgen blir det sol, men fortsatt kaldt. Jeg skal ta på meg varme klær.",
+   "criteria": [
+    "«det» als Subjekt.",
+    "V2 nach Zeitangaben."
+   ]
+  },
+  {
+   "id": "A2-M21-L01-E23",
+   "type": "speak_record",
+   "text": "I dag regner det, men i morgen blir det sol.",
+   "translation": "Heute regnet es, aber morgen wird es sonnig."
+  }
+ ]
+}

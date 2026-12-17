@@ -1,0 +1,327 @@
+{
+ "id": "A2-M24-L02",
+ "level": "A2",
+ "module": 24,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Wiederholung: Alltag und Kommunikation A2",
+ "objectives": [
+  "In typischen A2-Situationen sicher reagieren",
+  "Arzt, Arbeit, Wohnen, Reisen, Telefon und E-Mail"
+ ],
+ "prerequisites": [
+  "A2-M24-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Wichtige Redemittel A2",
+   "text": [
+    "Gesundheit: Jeg har vondt i … Jeg har hatt feber siden i går. Kan jeg få time hos legen?",
+    "Arbeit: Jeg har erfaring med … Jeg viser til stillingsannonsen … Jeg jobber deltid / heltid.",
+    "Wohnen: Er strøm inkludert? Når er leiligheten ledig? Unnskyld at jeg forstyrrer, men …",
+    "Reisen: Jeg vil gjerne bestille et dobbeltrom. Toget er forsinket. Jeg har mistet bagasjen min.",
+    "Telefon & E-Mail: Kan jeg få snakke med …? Vil du legge igjen en beskjed? Jeg ser fram til å høre fra deg. Med vennlig hilsen",
+    "Meinung & Gefühle: Jeg synes at … Jeg foretrekker … Jeg er glad for … Jeg skulle ønske …"
+   ],
+   "examples": [
+    {
+     "no": "Jeg har hatt vondt i halsen i tre dager.",
+     "de": "Ich habe seit drei Tagen Halsschmerzen."
+    },
+    {
+     "no": "Kan vi flytte møtet til torsdag?",
+     "de": "Können wir die Besprechung auf Donnerstag verschieben?"
+    },
+    {
+     "no": "Er det lov å ha husdyr?",
+     "de": "Sind Haustiere erlaubt?"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "forresten",
+   "translation": "übrigens",
+   "partOfSpeech": "adverb",
+   "example": "Forresten, har du hørt fra Kari?",
+   "exampleTranslation": "Übrigens, hast du von Kari gehört?"
+  }
+ ],
+ "examples": [],
+ "dialogues": [
+  {
+   "title": "Første arbeidsdag",
+   "situation": "Lea fängt in einer neuen Firma an und spricht mit einem Kollegen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kollega",
+    "B": "Lea"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, du må være Lea! Velkommen. Hvordan har du det?",
+     "translation": "Hallo, du musst Lea sein! Willkommen. Wie geht es dir?"
+    },
+    {
+     "speaker": "B",
+     "text": "Takk! Litt nervøs, men jeg gleder meg.",
+     "translation": "Danke! Ein bisschen nervös, aber ich freue mich."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvor lenge har du bodd i Norge?",
+     "translation": "Wie lange wohnst du schon in Norwegen?"
+    },
+    {
+     "speaker": "B",
+     "text": "I to år. Før jeg kom hit, jobbet jeg i et IT-firma i München.",
+     "translation": "Seit zwei Jahren. Bevor ich herkam, habe ich bei einer IT-Firma in München gearbeitet."
+    },
+    {
+     "speaker": "A",
+     "text": "Så spennende. Forresten, vi spiser lunsj sammen klokka halv tolv. Vil du bli med?",
+     "translation": "Wie spannend. Übrigens, wir essen um halb zwölf zusammen zu Mittag. Möchtest du mitkommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, gjerne! Hvis jeg er ferdig med kurset, kommer jeg.",
+     "translation": "Ja, gern! Wenn ich mit der Schulung fertig bin, komme ich."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M24-L02-E01",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva feiler det deg?",
+     "translation": "Was fehlt Ihnen?"
+    }
+   ],
+   "options": [
+    "Jeg har hatt vondt i ryggen siden mandag.",
+    "Jeg har vondt i ryggen siden mandag i går.",
+    "Jeg feiler ryggen."
+   ],
+   "answer": "Jeg har hatt vondt i ryggen siden mandag.",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M24-L02-E02",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Han er i et møte. Vil du legge igjen en beskjed?",
+     "translation": "Er ist in einer Besprechung. Möchtest du eine Nachricht hinterlassen?"
+    }
+   ],
+   "options": [
+    "Ja takk, kan han ringe meg tilbake?",
+    "Ja, jeg legger meg.",
+    "Nei, jeg er i møtet."
+   ],
+   "answer": "Ja takk, kan han ringe meg tilbake?",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M24-L02-E03",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Er strøm inkludert i husleia?",
+     "translation": "Ist Strom in der Miete enthalten?"
+    }
+   ],
+   "options": [
+    "Nei, den kommer i tillegg.",
+    "Ja, den er ledig fra mai.",
+    "Nei, det er ikke lov."
+   ],
+   "answer": "Nei, den kommer i tillegg.",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M24-L02-E04",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Toget er dessverre innstilt.",
+     "translation": "Der Zug fällt leider aus."
+    }
+   ],
+   "options": [
+    "Går det en buss i stedet?",
+    "Så fint, takk!",
+    "Jeg har innstilt toget."
+   ],
+   "answer": "Går det en buss i stedet?",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M24-L02-E05",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Passer det på mandag?",
+     "translation": "Passt es am Montag?"
+    }
+   ],
+   "options": [
+    "Mandag passer dårlig. Hva med tirsdag?",
+    "Mandag er passet.",
+    "Ja, jeg passer på mandag."
+   ],
+   "answer": "Mandag passer dårlig. Hva med tirsdag?",
+   "rule": "A2-avtale"
+  },
+  {
+   "id": "A2-M24-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvorfor søker du denne stillingen?",
+     "translation": "Warum bewirbst du dich auf diese Stelle?"
+    }
+   ],
+   "options": [
+    "Fordi jeg har erfaring med kundeservice og liker å jobbe med mennesker.",
+    "Fordi jeg har ikke jobb.",
+    "Jeg søker i fjor."
+   ],
+   "answer": "Fordi jeg har erfaring med kundeservice og liker å jobbe med mennesker.",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M24-L02-E07",
+   "type": "choose_word",
+   "prompt": "Formell",
+   "question": "Welche Grußformel passt in einer E-Mail an eine Behörde?",
+   "questionLang": "de",
+   "options": [
+    "Med vennlig hilsen",
+    "Klem",
+    "Ha det bra!"
+   ],
+   "answer": "Med vennlig hilsen",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M24-L02-E08",
+   "type": "translate_to_no",
+   "question": "Ich möchte gern ein Doppelzimmer für zwei Nächte buchen.",
+   "accepted": [
+    "Jeg vil gjerne bestille et dobbeltrom for to netter.",
+    "Jeg vil gjerne bestille et dobbeltrom i to netter."
+   ],
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M24-L02-E09",
+   "type": "translate_to_no",
+   "question": "Entschuldige die Störung, aber die Musik ist sehr laut.",
+   "accepted": [
+    "Unnskyld at jeg forstyrrer, men musikken er veldig høy."
+   ],
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M24-L02-E10",
+   "type": "translate_to_no",
+   "question": "Ich freue mich auf deine Antwort.",
+   "accepted": [
+    "Jeg ser fram til å høre fra deg.",
+    "Jeg gleder meg til å høre fra deg."
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M24-L02-E11",
+   "type": "translate_to_no",
+   "question": "Du solltest einen warmen Pullover mitnehmen.",
+   "accepted": [
+    "Du bør ta med en varm genser.",
+    "Du bør ta med deg en varm genser."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M24-L02-E12",
+   "type": "listen_choice",
+   "prompt": "Wie lange wohnt Lea schon in Norwegen?",
+   "audio": "I to år. Før jeg kom hit, jobbet jeg i et IT-firma i München.",
+   "options": [
+    "Seit zwei Jahren",
+    "Seit zehn Jahren",
+    "Seit zwei Monaten"
+   ],
+   "answer": "Seit zwei Jahren"
+  },
+  {
+   "id": "A2-M24-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Wann ist das Mittagessen?",
+   "audio": "Vi spiser lunsj sammen klokka halv tolv.",
+   "options": [
+    "Um 11:30",
+    "Um 12:30",
+    "Um 12:00"
+   ],
+   "answer": "Um 11:30"
+  },
+  {
+   "id": "A2-M24-L02-E14",
+   "type": "dictation",
+   "audio": "Kan vi flytte møtet til torsdag?",
+   "explanation": "Können wir die Besprechung auf Donnerstag verschieben?"
+  },
+  {
+   "id": "A2-M24-L02-E15",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Telefonat (8–10 Zeilen): Du rufst beim Arzt an, beschreibst deine Beschwerden und bekommst einen Termin. Am Ende musst du ihn verschieben, weil du an dem Tag arbeitest.",
+   "useWords": [
+    "jeg har hatt … siden",
+    "kan jeg få time",
+    "passer det",
+    "kan vi flytte",
+    "takk for hjelpen"
+   ],
+   "sample": [
+    "A: Legekontoret, god morgen.",
+    "B: God morgen. Jeg har hatt feber og vondt i halsen siden lørdag. Kan jeg få time?",
+    "A: Ja. Passer det på torsdag klokka ti?",
+    "B: Unnskyld, torsdag passer dårlig. Jeg jobber da. Kan vi flytte det til fredag?",
+    "A: Fredag klokka åtte er ledig.",
+    "B: Perfekt, den tar jeg.",
+    "A: Hva er fødselsnummeret ditt?",
+    "B: Det er 120590 12345.",
+    "A: Takk, da ses vi på fredag.",
+    "B: Takk for hjelpen. Ha en fin dag!"
+   ],
+   "criteria": [
+    "Beschwerden mit Perfekt + siden.",
+    "Termin vereinbart und verschoben.",
+    "Höfliche Formeln."
+   ]
+  },
+  {
+   "id": "A2-M24-L02-E16",
+   "type": "speak_record",
+   "text": "Jeg har hatt vondt i halsen siden lørdag. Kan jeg få time i dag?",
+   "translation": "Ich habe seit Samstag Halsschmerzen. Kann ich heute einen Termin bekommen?"
+  }
+ ]
+}
