@@ -1,0 +1,600 @@
+{
+ "id": "B2-M09-L01",
+ "level": "B2",
+ "module": 9,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Se, kikke, stirre, glo",
+ "objectives": [
+  "Synonyme Verben des Sehens und Sprechens unterscheiden",
+  "Die passende Nuance für Situation und Stil wählen",
+  "Erzählungen lebendiger gestalten"
+ ],
+ "prerequisites": [
+  "B2-M08-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-synonym-verb",
+   "title": "Bedeutungsnuancen bei Verben",
+   "explanation": [
+    "Sehen: se (neutral) – kikke (kurz, neugierig gucken) – titte (verstohlen, oft Kinder) – stirre (starren) – glo (glotzen, unhöflich) – betrakte (betrachten, gehoben) – skimte (schemenhaft erkennen).",
+    "Sagen: si (neutral) – fortelle (erzählen) – påstå (behaupten) – mumle (murmeln) – hviske (flüstern) – rope (rufen) – skrike (schreien) – kjefte (schimpfen) – bemerke (bemerken, gehoben).",
+    "Gehen: gå – rusle (schlendern) – spasere (spazieren) – trampe (stapfen) – snike seg (schleichen) – vralte (watscheln).",
+    "Wähle das Verb nach Situation: In einem Bericht «sa», in einer Erzählung lieber «hvisket», «mumlet», «ropte» – das zeigt, WIE etwas gesagt wird.",
+    "Register: glo, kjefte, rusle sind umgangssprachlich; betrakte, bemerke, spasere eher gehoben."
+   ],
+   "table": {
+    "head": [
+     "neutral",
+     "Nuance",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "se",
+      "stirre",
+      "starren"
+     ],
+     [
+      "se",
+      "glo",
+      "glotzen (unhöflich)"
+     ],
+     [
+      "se",
+      "kikke",
+      "kurz gucken"
+     ],
+     [
+      "si",
+      "hviske",
+      "flüstern"
+     ],
+     [
+      "si",
+      "mumle",
+      "murmeln"
+     ],
+     [
+      "gå",
+      "rusle",
+      "schlendern"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ikke glo sånn på folk!",
+     "de": "Glotz die Leute nicht so an!"
+    },
+    {
+     "no": "Hun kikket raskt på klokka.",
+     "de": "Sie warf einen schnellen Blick auf die Uhr."
+    },
+    {
+     "no": "– Jeg er redd, hvisket gutten.",
+     "de": "– Ich habe Angst, flüsterte der Junge."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han glodde på maleriet i museet med stor interesse.",
+     "right": "Han betraktet maleriet i museet med stor interesse.",
+     "why": "glo ist abwertend."
+    },
+    {
+     "wrong": "Hun hvisket høyt.",
+     "right": "Hun ropte høyt.",
+     "why": "hviske = leise."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kikke",
+   "translation": "gucken, kurz schauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kikker",
+    "preteritum": "kikket",
+    "perfektum": "har kikket"
+   },
+   "example": "Kan du kikke på dette?",
+   "exampleTranslation": "Kannst du dir das mal ansehen?"
+  },
+  {
+   "word": "stirre",
+   "translation": "starren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stirrer",
+    "preteritum": "stirret",
+    "perfektum": "har stirret"
+   },
+   "example": "Han stirret ut av vinduet.",
+   "exampleTranslation": "Er starrte aus dem Fenster."
+  },
+  {
+   "word": "glo",
+   "translation": "glotzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glor",
+    "preteritum": "glodde",
+    "perfektum": "har glodd"
+   },
+   "example": "Hva glor du på?",
+   "exampleTranslation": "Was glotzt du so?"
+  },
+  {
+   "word": "betrakte",
+   "translation": "betrachten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betrakter",
+    "preteritum": "betraktet",
+    "perfektum": "har betraktet"
+   },
+   "example": "Hun betraktet utsikten i stillhet.",
+   "exampleTranslation": "Sie betrachtete schweigend die Aussicht."
+  },
+  {
+   "word": "hviske",
+   "translation": "flüstern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hvisker",
+    "preteritum": "hvisket",
+    "perfektum": "har hvisket"
+   },
+   "example": "Hun hvisket noe i øret hans.",
+   "exampleTranslation": "Sie flüsterte ihm etwas ins Ohr."
+  },
+  {
+   "word": "mumle",
+   "translation": "murmeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mumler",
+    "preteritum": "mumlet",
+    "perfektum": "har mumlet"
+   },
+   "example": "Han mumlet et svar.",
+   "exampleTranslation": "Er murmelte eine Antwort."
+  },
+  {
+   "word": "kjefte",
+   "translation": "schimpfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjefter",
+    "preteritum": "kjeftet",
+    "perfektum": "har kjeftet"
+   },
+   "example": "Mamma kjeftet på oss.",
+   "exampleTranslation": "Mama hat mit uns geschimpft."
+  },
+  {
+   "word": "rusle",
+   "translation": "schlendern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rusler",
+    "preteritum": "ruslet",
+    "perfektum": "har ruslet"
+   },
+   "example": "Vi ruslet langs stranda.",
+   "exampleTranslation": "Wir schlenderten am Strand entlang."
+  },
+  {
+   "word": "snike seg",
+   "translation": "sich schleichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sniker seg",
+    "preteritum": "snek seg",
+    "perfektum": "har sneket seg"
+   },
+   "example": "Katten snek seg inn.",
+   "exampleTranslation": "Die Katze schlich sich herein."
+  },
+  {
+   "word": "skimte",
+   "translation": "schemenhaft erkennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skimter",
+    "preteritum": "skimtet",
+    "perfektum": "har skimtet"
+   },
+   "example": "Vi skimtet en båt i tåka.",
+   "exampleTranslation": "Wir erkannten schemenhaft ein Boot im Nebel."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Barna tittet fram bak gardinen.",
+   "de": "Die Kinder lugten hinter dem Vorhang hervor."
+  },
+  {
+   "no": "Han stirret på meg uten å si noe.",
+   "de": "Er starrte mich an, ohne etwas zu sagen."
+  },
+  {
+   "no": "– Unnskyld, mumlet hun og gikk.",
+   "de": "– Entschuldigung, murmelte sie und ging."
+  },
+  {
+   "no": "Vi ruslet rundt i gamlebyen hele ettermiddagen.",
+   "de": "Wir schlenderten den ganzen Nachmittag durch die Altstadt."
+  },
+  {
+   "no": "Tyven snek seg inn gjennom kjellervinduet.",
+   "de": "Der Dieb schlich sich durch das Kellerfenster hinein."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M09-L01-E01",
+   "type": "reading",
+   "title": "En natt på hytta",
+   "text": [
+    {
+     "no": "Det var midnatt, og alle sov. Bare Emma lå våken.",
+     "de": "Es war Mitternacht, und alle schliefen. Nur Emma lag wach."
+    },
+    {
+     "no": "Plutselig hørte hun noe utenfor. Hun snek seg bort til vinduet og kikket ut.",
+     "de": "Plötzlich hörte sie etwas draußen. Sie schlich zum Fenster und guckte hinaus."
+    },
+    {
+     "no": "I måneskinnet skimtet hun en stor skygge ved vedskjulet.",
+     "de": "Im Mondlicht erkannte sie schemenhaft einen großen Schatten beim Holzschuppen."
+    },
+    {
+     "no": "– Pappa, hvisket hun, det er noen ute!",
+     "de": "– Papa, flüsterte sie, da ist jemand draußen!"
+    },
+    {
+     "no": "Faren mumlet noe og snudde seg. Emma stirret ut i mørket.",
+     "de": "Der Vater murmelte etwas und drehte sich um. Emma starrte in die Dunkelheit."
+    },
+    {
+     "no": "Så kom skyggen ut i lyset: Det var en elg som ruslet rolig forbi.",
+     "de": "Dann trat der Schatten ins Licht: Es war ein Elch, der ruhig vorbeischlenderte."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was machte Emma am Fenster?",
+     "options": [
+      "Sie guckte hinaus.",
+      "Sie öffnete es.",
+      "Sie schrie."
+     ],
+     "answer": "Sie guckte hinaus."
+    },
+    {
+     "q": "Wie reagierte der Vater?",
+     "options": [
+      "Er murmelte etwas und drehte sich um.",
+      "Er stand sofort auf.",
+      "Er rief die Polizei."
+     ],
+     "answer": "Er murmelte etwas und drehte sich um."
+    },
+    {
+     "q": "Was war der Schatten?",
+     "options": [
+      "Ein Elch",
+      "Ein Dieb",
+      "Ein Bär"
+     ],
+     "answer": "Ein Elch"
+    }
+   ]
+  },
+  {
+   "id": "B2-M09-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hva ___ du på? Har du aldri sett en turist før?",
+   "sentenceTranslation": "Was glotzt du so? Hast du noch nie einen Touristen gesehen?",
+   "options": [
+    "glor",
+    "betrakter",
+    "skimter"
+   ],
+   "answer": "glor",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun ___ noe i øret hans.",
+   "sentenceTranslation": "Sie flüsterte ihm etwas ins Ohr.",
+   "options": [
+    "hvisket",
+    "skrek",
+    "kjeftet"
+   ],
+   "answer": "hvisket",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E04",
+   "type": "choose_word",
+   "sentence": "Kan du ___ på dette brevet?",
+   "sentenceTranslation": "Kannst du dir diesen Brief mal ansehen?",
+   "options": [
+    "kikke",
+    "glo",
+    "stirre"
+   ],
+   "answer": "kikke",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi ___ langs stranda i solnedgangen.",
+   "sentenceTranslation": "Wir schlenderten bei Sonnenuntergang am Strand entlang.",
+   "options": [
+    "ruslet",
+    "trampet",
+    "snek oss"
+   ],
+   "answer": "ruslet",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vi ___ en båt i tåka.",
+   "sentenceTranslation": "Wir erkannten schemenhaft ein Boot im Nebel.",
+   "options": [
+    "skimtet",
+    "stirret",
+    "glodde"
+   ],
+   "answer": "skimtet",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E07",
+   "type": "choose_word",
+   "sentence": "Katten ___ seg inn på kjøkkenet.",
+   "sentenceTranslation": "Die Katze schlich sich in die Küche.",
+   "options": [
+    "snek",
+    "ruslet",
+    "spaserte"
+   ],
+   "answer": "snek",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E08",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welches Verb passt in einen Museumsführer?",
+   "questionLang": "de",
+   "options": [
+    "betrakte",
+    "glo",
+    "kikke"
+   ],
+   "answer": "betrakte",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Welches Verb beschreibt lautes, wütendes Sprechen?",
+   "questionLang": "de",
+   "options": [
+    "kjefte",
+    "mumle",
+    "hviske"
+   ],
+   "answer": "kjefte",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E10",
+   "type": "verb_conjugation",
+   "question": "snike seg → Präteritum",
+   "questionLang": "de",
+   "questionNote": "starkes Verb",
+   "accepted": [
+    "snek seg"
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E11",
+   "type": "verb_conjugation",
+   "question": "glo → Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "glodde"
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E12",
+   "type": "fix_error",
+   "question": "Turistene glodde beundrende på katedralen.",
+   "accepted": [
+    "Turistene betraktet katedralen beundrende.",
+    "Turistene så beundrende på katedralen."
+   ],
+   "errorKind": "style",
+   "explanation": "glo ist abwertend.",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E13",
+   "type": "fix_error",
+   "question": "– Pst, ropte hun, babyen sover.",
+   "accepted": [
+    "– Pst, hvisket hun, babyen sover."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Leise: hviske.",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E14",
+   "type": "fix_error",
+   "question": "Tyven ruslet seg inn i huset.",
+   "accepted": [
+    "Tyven snek seg inn i huset."
+   ],
+   "errorKind": "word",
+   "explanation": "heimlich: snike seg.",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E15",
+   "type": "translate_to_no",
+   "question": "Er starrte aus dem Fenster.",
+   "accepted": [
+    "Han stirret ut av vinduet.",
+    "Han stirret ut gjennom vinduet."
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E16",
+   "type": "translate_to_no",
+   "question": "Er murmelte eine Antwort.",
+   "accepted": [
+    "Han mumlet et svar."
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E17",
+   "type": "translate_to_no",
+   "question": "Mama hat mit uns geschimpft.",
+   "accepted": [
+    "Mamma kjeftet på oss.",
+    "Mamma har kjeftet på oss."
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E18",
+   "type": "translate_to_de",
+   "question": "Barna tittet fram bak gardinen.",
+   "accepted": [
+    "Die Kinder lugten hinter dem Vorhang hervor.",
+    "Die Kinder guckten hinter dem Vorhang hervor."
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E19",
+   "type": "word_input",
+   "question": "flüstern",
+   "accepted": [
+    "hviske"
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E20",
+   "type": "word_input",
+   "question": "starren",
+   "accepted": [
+    "stirre"
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E21",
+   "type": "word_input",
+   "question": "schlendern",
+   "accepted": [
+    "rusle"
+   ],
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M09-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was erkannte Emma im Mondlicht?",
+   "audio": "I måneskinnet skimtet hun en stor skygge ved vedskjulet.",
+   "options": [
+    "Einen großen Schatten",
+    "Ein Licht",
+    "Ein Auto"
+   ],
+   "answer": "Einen großen Schatten"
+  },
+  {
+   "id": "B2-M09-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Wie sprach Emma?",
+   "audio": "Pappa, hvisket hun, det er noen ute!",
+   "options": [
+    "Sie flüsterte.",
+    "Sie schrie.",
+    "Sie sang."
+   ],
+   "answer": "Sie flüsterte."
+  },
+  {
+   "id": "B2-M09-L01-E24",
+   "type": "dictation",
+   "audio": "Hun snek seg bort til vinduet og kikket ut.",
+   "explanation": "Sie schlich zum Fenster und guckte hinaus."
+  },
+  {
+   "id": "B2-M09-L01-E25",
+   "type": "dictation",
+   "audio": "– Unnskyld, mumlet han og gikk.",
+   "explanation": "– Entschuldigung, murmelte er und ging."
+  },
+  {
+   "id": "B2-M09-L01-E26",
+   "type": "retell",
+   "task": "Erzähle die Geschichte «En natt på hytta» in 6–8 Sätzen nach – aber aus der Sicht des Elchs oder des Vaters. Benutze mindestens fünf verschiedene Verben aus der Lektion (snike seg, kikke, stirre, skimte, hviske, mumle, rusle …).",
+   "useWords": [
+    "snike seg",
+    "kikke",
+    "stirre",
+    "skimte",
+    "hviske",
+    "mumle",
+    "rusle"
+   ],
+   "sample": "Jeg lå og sov godt da Emma plutselig hvisket at det var noen ute. Jeg var så trøtt at jeg bare mumlet «sov nå» og snudde meg. Men hun ga seg ikke. Hun sto ved vinduet og stirret ut i mørket. Til slutt reiste jeg meg og kikket ut jeg også. Først skimtet jeg bare en skygge ved vedskjulet. Så ruslet en stor elg rolig ut i måneskinnet. Vi sto der lenge og så på den, før vi snek oss tilbake til sengs.",
+   "criteria": [
+    "Fünf verschiedene Verben.",
+    "Perspektivwechsel.",
+    "Lebendige Erzählung."
+   ],
+   "text": [
+    "Det var midnatt, og alle sov. Bare Emma lå våken.",
+    "Plutselig hørte hun noe utenfor. Hun snek seg bort til vinduet og kikket ut.",
+    "I måneskinnet skimtet hun en stor skygge ved vedskjulet.",
+    "– Pappa, hvisket hun, det er noen ute!",
+    "Faren mumlet noe og snudde seg. Emma stirret ut i mørket.",
+    "Så kom skyggen ut i lyset: Det var en elg som ruslet rolig forbi."
+   ]
+  },
+  {
+   "id": "B2-M09-L01-E27",
+   "type": "speak_record",
+   "text": "Hun snek seg bort til vinduet, kikket ut og hvisket: Det er noen der!",
+   "translation": "Sie schlich zum Fenster, guckte hinaus und flüsterte: Da ist jemand!"
+  }
+ ]
+}

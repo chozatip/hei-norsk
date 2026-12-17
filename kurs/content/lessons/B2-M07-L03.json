@@ -1,0 +1,537 @@
+{
+ "id": "B2-M07-L03",
+ "level": "B2",
+ "module": 7,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det å reise: Substantivierung",
+ "objectives": [
+  "Infinitive mit «det å» als Subjekt und Objekt verwenden",
+  "Substantivierte Adjektive (de eldre, det beste, noe nytt) richtig bilden",
+  "Abstrakte Aussagen elegant formulieren"
+ ],
+ "prerequisites": [
+  "B2-M07-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-substantivering",
+   "title": "Substantivierte Infinitive und Adjektive",
+   "explanation": [
+    "«det å» + Infinitiv als Substantiv: Det å lære et nytt språk tar tid. (Das Erlernen einer neuen Sprache braucht Zeit.) – Jeg liker det å være ute.",
+    "Ohne «det» nach Präposition: Hun er flink til å lage mat. – Etter å ha spist gikk vi.",
+    "Substantivierte Adjektive (bestimmt, Singular: Abstraktes): det gode, det beste, det viktigste, det nye. – Det viktigste er å ha det gøy.",
+    "Personen (Plural): de eldre (die Älteren), de unge, de syke, de fattige. – De eldre trenger mer hjelp.",
+    "Nach noe/ingenting steht das Adjektiv im Neutrum: noe nytt, ingenting spesielt, noe godt.",
+    "Im Deutschen großgeschrieben («das Gute»), im Norwegischen klein: det gode."
+   ],
+   "table": {
+    "head": [
+     "Typ",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "det å + Inf.",
+      "Det å svømme er sunt.",
+      "Schwimmen ist gesund."
+     ],
+     [
+      "det + Adj.",
+      "Det beste er å vente.",
+      "Das Beste ist zu warten."
+     ],
+     [
+      "de + Adj.",
+      "de eldre",
+      "die Älteren"
+     ],
+     [
+      "noe + Adj.",
+      "noe nytt",
+      "etwas Neues"
+     ],
+     [
+      "ingenting + Adj.",
+      "ingenting spesielt",
+      "nichts Besonderes"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det å flytte til et nytt land er en stor overgang.",
+     "de": "In ein neues Land zu ziehen, ist ein großer Übergang."
+    },
+    {
+     "no": "Det viktigste er at alle er trygge.",
+     "de": "Das Wichtigste ist, dass alle in Sicherheit sind."
+    },
+    {
+     "no": "Har du hørt noe nytt?",
+     "de": "Hast du etwas Neues gehört?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Har du hørt noe ny?",
+     "right": "Har du hørt noe nytt?",
+     "why": "noe + Neutrum."
+    },
+    {
+     "wrong": "Det Gode med Norge …",
+     "right": "Det gode med Norge …",
+     "why": "Kleinschreibung."
+    },
+    {
+     "wrong": "Å lære språk det tar tid.",
+     "right": "Det å lære språk tar tid.",
+     "why": "det å + Inf. als Subjekt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "overgang",
+   "gender": "m",
+   "translation": "Übergang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "overgangen",
+    "indefPl": "overganger",
+    "defPl": "overgangene"
+   },
+   "example": "Overgangen var vanskelig.",
+   "exampleTranslation": "Der Übergang war schwierig."
+  },
+  {
+   "word": "trygghet",
+   "gender": "m",
+   "translation": "Sicherheit, Geborgenheit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Barn trenger trygghet.",
+   "exampleTranslation": "Kinder brauchen Geborgenheit."
+  },
+  {
+   "word": "fattig",
+   "translation": "arm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fattig",
+    "plural": "fattige"
+   },
+   "example": "De fattige ble enda fattigere.",
+   "exampleTranslation": "Die Armen wurden noch ärmer."
+  },
+  {
+   "word": "ensom",
+   "translation": "einsam",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ensomt",
+    "plural": "ensomme"
+   },
+   "example": "Mange eldre er ensomme.",
+   "exampleTranslation": "Viele Ältere sind einsam."
+  },
+  {
+   "word": "spesiell",
+   "translation": "besonders",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "spesielt",
+    "plural": "spesielle"
+   },
+   "example": "Det skjedde ingenting spesielt.",
+   "exampleTranslation": "Es ist nichts Besonderes passiert."
+  },
+  {
+   "word": "de eldre",
+   "translation": "die Älteren, die Senioren",
+   "partOfSpeech": "phrase",
+   "example": "Kommunen satser på de eldre.",
+   "exampleTranslation": "Die Gemeinde setzt auf die Senioren."
+  },
+  {
+   "word": "det viktigste",
+   "translation": "das Wichtigste",
+   "partOfSpeech": "phrase",
+   "example": "Det viktigste er helsa.",
+   "exampleTranslation": "Das Wichtigste ist die Gesundheit."
+  },
+  {
+   "word": "noe nytt",
+   "translation": "etwas Neues",
+   "partOfSpeech": "phrase",
+   "example": "Jeg vil prøve noe nytt.",
+   "exampleTranslation": "Ich will etwas Neues ausprobieren."
+  },
+  {
+   "word": "savne",
+   "translation": "vermissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "savner",
+    "preteritum": "savnet",
+    "perfektum": "har savnet"
+   },
+   "example": "Jeg savner det å gå i fjellet.",
+   "exampleTranslation": "Ich vermisse es, in die Berge zu gehen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det å være ensom er et stort problem for mange eldre.",
+   "de": "Einsam zu sein, ist für viele Ältere ein großes Problem."
+  },
+  {
+   "no": "Det beste med jobben er kollegaene.",
+   "de": "Das Beste an der Arbeit sind die Kollegen."
+  },
+  {
+   "no": "De unge flytter til byene.",
+   "de": "Die Jungen ziehen in die Städte."
+  },
+  {
+   "no": "Vi gjorde ingenting spesielt i helgen.",
+   "de": "Wir haben am Wochenende nichts Besonderes gemacht."
+  },
+  {
+   "no": "Jeg savner det å kunne snakke morsmålet mitt hver dag.",
+   "de": "Ich vermisse es, jeden Tag meine Muttersprache sprechen zu können."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M07-L03-E01",
+   "type": "reading",
+   "title": "Det å bli eldre",
+   "text": [
+    {
+     "no": "Det å bli gammel i Norge er ikke alltid lett.",
+     "de": "In Norwegen alt zu werden, ist nicht immer leicht."
+    },
+    {
+     "no": "Mange eldre bor alene, og det å være ensom kan gjøre en syk.",
+     "de": "Viele Ältere wohnen allein, und einsam zu sein, kann einen krank machen."
+    },
+    {
+     "no": "Det viktigste for de fleste er å kunne bo hjemme så lenge som mulig.",
+     "de": "Das Wichtigste für die meisten ist, so lange wie möglich zu Hause wohnen zu können."
+    },
+    {
+     "no": "Mange kommuner prøver derfor noe nytt: unge studenter bor gratis hos eldre mot å hjelpe litt til i huset.",
+     "de": "Viele Gemeinden versuchen deshalb etwas Neues: Junge Studenten wohnen kostenlos bei Älteren und helfen dafür etwas im Haus."
+    },
+    {
+     "no": "Det beste med ordningen er at både de unge og de eldre får noe positivt ut av den.",
+     "de": "Das Beste an dem Modell ist, dass sowohl die Jungen als auch die Älteren etwas Positives daraus ziehen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist für die meisten Älteren das Wichtigste?",
+     "options": [
+      "So lange wie möglich zu Hause zu wohnen",
+      "Viel zu reisen",
+      "Mehr Geld zu haben"
+     ],
+     "answer": "So lange wie möglich zu Hause zu wohnen"
+    },
+    {
+     "q": "Was versuchen viele Gemeinden?",
+     "options": [
+      "Studenten wohnen kostenlos bei Älteren",
+      "Neue Altenheime",
+      "Höhere Renten"
+     ],
+     "answer": "Studenten wohnen kostenlos bei Älteren"
+    },
+    {
+     "q": "Was ist das Beste an dem Modell?",
+     "options": [
+      "Beide Seiten profitieren",
+      "Es ist billig",
+      "Es ist neu"
+     ],
+     "answer": "Beide Seiten profitieren"
+    }
+   ]
+  },
+  {
+   "id": "B2-M07-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ å lære et språk tar tid.",
+   "sentenceTranslation": "Eine Sprache zu lernen, braucht Zeit.",
+   "options": [
+    "Det",
+    "Den",
+    "Et"
+   ],
+   "answer": "Det",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E03",
+   "type": "choose_word",
+   "sentence": "Har du hørt noe ___?",
+   "sentenceTranslation": "Hast du etwas Neues gehört?",
+   "options": [
+    "nytt",
+    "ny",
+    "nye"
+   ],
+   "answer": "nytt",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ er at alle er trygge.",
+   "sentenceTranslation": "Das Wichtigste ist, dass alle sicher sind.",
+   "options": [
+    "viktigste",
+    "viktigst",
+    "viktige"
+   ],
+   "answer": "viktigste",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E05",
+   "type": "choose_word",
+   "sentence": "De ___ trenger mer hjelp.",
+   "sentenceTranslation": "Die Älteren brauchen mehr Hilfe.",
+   "options": [
+    "eldre",
+    "eldste",
+    "gamle mennesker"
+   ],
+   "answer": "eldre",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vi gjorde ingenting ___.",
+   "sentenceTranslation": "Wir haben nichts Besonderes gemacht.",
+   "options": [
+    "spesielt",
+    "spesiell",
+    "spesielle"
+   ],
+   "answer": "spesielt",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E07",
+   "type": "choose_word",
+   "sentence": "Mange eldre er ___.",
+   "sentenceTranslation": "Viele Ältere sind einsam.",
+   "options": [
+    "ensomme",
+    "ensomt",
+    "ensom"
+   ],
+   "answer": "ensomme",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E08",
+   "type": "adjective_agreement",
+   "question": "noe ___ (god)",
+   "questionNote": "nach noe: Neutrum",
+   "accepted": [
+    "godt"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E09",
+   "type": "adjective_agreement",
+   "question": "de ___ (fattig)",
+   "questionNote": "substantiviert, Plural",
+   "accepted": [
+    "fattige"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E10",
+   "type": "adjective_agreement",
+   "question": "det ___ (best)",
+   "questionNote": "substantiviert, bestimmt",
+   "accepted": [
+    "beste"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E11",
+   "type": "fix_error",
+   "question": "Jeg vil prøve noe ny.",
+   "accepted": [
+    "Jeg vil prøve noe nytt."
+   ],
+   "errorKind": "form",
+   "explanation": "noe + Neutrum.",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E12",
+   "type": "fix_error",
+   "question": "Å reise det er dyrt.",
+   "accepted": [
+    "Det å reise er dyrt."
+   ],
+   "errorKind": "order",
+   "explanation": "det å + Inf. als Subjekt.",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E13",
+   "type": "fix_error",
+   "question": "De gamle mennesker trenger hjelp.",
+   "accepted": [
+    "De gamle trenger hjelp.",
+    "De eldre trenger hjelp.",
+    "Gamle mennesker trenger hjelp."
+   ],
+   "errorKind": "extra",
+   "explanation": "Substantiviertes Adjektiv ohne Substantiv.",
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E14",
+   "type": "translate_to_no",
+   "question": "Schwimmen ist gesund.",
+   "accepted": [
+    "Det å svømme er sunt.",
+    "Å svømme er sunt."
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E15",
+   "type": "translate_to_no",
+   "question": "Das Beste ist zu warten.",
+   "accepted": [
+    "Det beste er å vente."
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E16",
+   "type": "translate_to_no",
+   "question": "Ich will etwas Neues ausprobieren.",
+   "accepted": [
+    "Jeg vil prøve noe nytt."
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E17",
+   "type": "translate_to_de",
+   "question": "Det å flytte til et nytt land er en stor overgang.",
+   "accepted": [
+    "In ein neues Land zu ziehen, ist ein großer Übergang.",
+    "Der Umzug in ein neues Land ist ein großer Übergang."
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E18",
+   "type": "word_input",
+   "question": "einsam",
+   "accepted": [
+    "ensom"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E19",
+   "type": "word_input",
+   "question": "Übergang",
+   "accepted": [
+    "overgang"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E20",
+   "type": "word_input",
+   "question": "vermissen",
+   "accepted": [
+    "savne"
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M07-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was kann krank machen?",
+   "audio": "Det å være ensom kan gjøre en syk.",
+   "options": [
+    "Einsam zu sein",
+    "Zu viel zu arbeiten",
+    "Schlecht zu essen"
+   ],
+   "answer": "Einsam zu sein"
+  },
+  {
+   "id": "B2-M07-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wer wohnt bei den Älteren?",
+   "audio": "Unge studenter bor gratis hos eldre.",
+   "options": [
+    "Junge Studenten",
+    "Krankenpfleger",
+    "Ihre Enkel"
+   ],
+   "answer": "Junge Studenten"
+  },
+  {
+   "id": "B2-M07-L03-E23",
+   "type": "dictation",
+   "audio": "Det å lære et nytt språk tar tid.",
+   "explanation": "Eine neue Sprache zu lernen, braucht Zeit."
+  },
+  {
+   "id": "B2-M07-L03-E24",
+   "type": "dictation",
+   "audio": "Det viktigste er at alle er trygge.",
+   "explanation": "Das Wichtigste ist, dass alle in Sicherheit sind."
+  },
+  {
+   "id": "B2-M07-L03-E25",
+   "type": "write_essay",
+   "task": "Was ist das Beste und das Schwierigste daran, in einem neuen Land zu leben? Schreibe 100–120 Wörter. Benutze mindestens dreimal «det å …», zwei substantivierte Adjektive (det beste, det vanskeligste, de unge …) und «noe/ingenting + Adjektiv».",
+   "useWords": [
+    "det å",
+    "det beste",
+    "det vanskeligste",
+    "noe nytt",
+    "de eldre / de unge"
+   ],
+   "sample": "Det å flytte til et nytt land er en stor overgang. Det beste er at man hver dag lærer noe nytt: nye ord, nye vaner, ny mat. Det å oppdage en annen kultur gjør livet rikere. Det vanskeligste for meg var det å ikke forstå hva folk sa. Jeg følte meg ofte dum, selv om jeg ikke var det. Jeg savner også det å kunne spøke på morsmålet mitt. Jeg har merket at de unge ofte er mer åpne enn de eldre, men alle har vært vennlige. Det viktigste er å være tålmodig. Ingenting skjer over natta, men det blir bedre.",
+   "criteria": [
+    "Dreimal det å.",
+    "Substantivierte Adjektive.",
+    "noe/ingenting + Neutrum."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M07-L03-E26",
+   "type": "speak_record",
+   "text": "Det å lære et nytt språk tar tid, men det beste er at man lærer noe nytt hver dag.",
+   "translation": "Eine neue Sprache zu lernen, braucht Zeit, aber das Beste ist, dass man jeden Tag etwas Neues lernt."
+  }
+ ]
+}

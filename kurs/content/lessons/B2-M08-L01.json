@@ -1,0 +1,556 @@
+{
+ "id": "B2-M08-L01",
+ "level": "B2",
+ "module": 8,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Det sies at …: unpersönliches Passiv",
+ "objectives": [
+  "Unpersönliche Passivkonstruktionen mit «det» verwenden",
+  "Die Konstruktion «Han sies å være …» verstehen und bilden",
+  "Distanz und Objektivität in Sachtexten ausdrücken"
+ ],
+ "prerequisites": [
+  "B2-M07-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-upersonlig-passiv",
+   "title": "Unpersönliches Passiv",
+   "explanation": [
+    "«det» + s-Passiv eines Verbs des Sagens/Denkens: Det sies at … (Man sagt, dass …), Det antas at … (Es wird angenommen, dass …), Det forventes at … (Es wird erwartet, dass …), Det hevdes at … (Es wird behauptet, dass …).",
+    "Persönliche Variante mit Infinitiv: Han sies å være rik. (Er soll reich sein.) – Prisene forventes å stige. (Es wird erwartet, dass die Preise steigen.) – Hun regnes som en av de beste.",
+    "Mit Perfekt-Infinitiv: Bygningen antas å ha blitt bygget på 1600-tallet. (Das Gebäude wurde vermutlich im 17. Jh. gebaut.)",
+    "Passiv ohne Subjekt für Tätigkeiten: Det ble danset og sunget hele natta. (Es wurde die ganze Nacht getanzt und gesungen.) – Her røykes det ikke. (Hier wird nicht geraucht.)",
+    "Stil: typisch für Nachrichten und Fachtexte – der Schreiber nennt keine Quelle und nimmt Abstand."
+   ],
+   "table": {
+    "head": [
+     "Konstruktion",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Det + s-Passiv + at",
+      "Det antas at 200 omkom.",
+      "Es wird angenommen, dass 200 starben."
+     ],
+     [
+      "Subjekt + s-Passiv + å",
+      "Hun sies å være syk.",
+      "Sie soll krank sein."
+     ],
+     [
+      "… å ha + Partizip",
+      "Huset antas å ha brent ned.",
+      "Das Haus ist vermutlich abgebrannt."
+     ],
+     [
+      "Det ble + Partizip",
+      "Det ble danset.",
+      "Es wurde getanzt."
+     ],
+     [
+      "Her + s-Passiv + det",
+      "Her snakkes det norsk.",
+      "Hier wird Norwegisch gesprochen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det forventes at renten går ned i høst.",
+     "de": "Es wird erwartet, dass der Zins im Herbst sinkt."
+    },
+    {
+     "no": "Maleriet antas å være over 300 år gammelt.",
+     "de": "Das Gemälde ist vermutlich über 300 Jahre alt."
+    },
+    {
+     "no": "Det ble spist, drukket og ledd til langt på natt.",
+     "de": "Es wurde bis spät in die Nacht gegessen, getrunken und gelacht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han sies at han er rik.",
+     "right": "Han sies å være rik.",
+     "why": "Entweder «Det sies at …» oder «… sies å …»."
+    },
+    {
+     "wrong": "Det sier at prisene stiger.",
+     "right": "Det sies at prisene stiger.",
+     "why": "s-Passiv: sies."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hevde",
+   "translation": "behaupten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hevder",
+    "preteritum": "hevdet",
+    "perfektum": "har hevdet"
+   },
+   "example": "Han hevder at han er uskyldig.",
+   "exampleTranslation": "Er behauptet, unschuldig zu sein."
+  },
+  {
+   "word": "forvente",
+   "translation": "erwarten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forventer",
+    "preteritum": "forventet",
+    "perfektum": "har forventet"
+   },
+   "example": "Vi forventer mange gjester.",
+   "exampleTranslation": "Wir erwarten viele Gäste."
+  },
+  {
+   "word": "regne som",
+   "translation": "betrachten als",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "regner som",
+    "preteritum": "regnet som",
+    "perfektum": "har regnet som"
+   },
+   "example": "Hun regnes som en av de beste.",
+   "exampleTranslation": "Sie gilt als eine der Besten."
+  },
+  {
+   "word": "anslå",
+   "translation": "schätzen (Menge)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anslår",
+    "preteritum": "anslo",
+    "perfektum": "har anslått"
+   },
+   "example": "Skadene anslås til ti millioner.",
+   "exampleTranslation": "Die Schäden werden auf zehn Millionen geschätzt."
+  },
+  {
+   "word": "rente",
+   "gender": "m",
+   "translation": "Zins",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "renten",
+    "indefPl": "renter",
+    "defPl": "rentene"
+   },
+   "example": "Renten er høy nå.",
+   "exampleTranslation": "Der Zins ist jetzt hoch."
+  },
+  {
+   "word": "maleri",
+   "gender": "n",
+   "translation": "Gemälde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "maleriet",
+    "indefPl": "malerier",
+    "defPl": "maleriene"
+   },
+   "example": "Maleriet henger i Nasjonalmuseet.",
+   "exampleTranslation": "Das Gemälde hängt im Nationalmuseum."
+  },
+  {
+   "word": "kilde",
+   "gender": "m",
+   "translation": "Quelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kilden",
+    "indefPl": "kilder",
+    "defPl": "kildene"
+   },
+   "example": "Hvem er kilden?",
+   "exampleTranslation": "Wer ist die Quelle?"
+  },
+  {
+   "word": "uskyldig",
+   "translation": "unschuldig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "uskyldig",
+    "plural": "uskyldige"
+   },
+   "example": "Han ble funnet uskyldig.",
+   "exampleTranslation": "Er wurde für unschuldig befunden."
+  },
+  {
+   "word": "det sies at",
+   "translation": "man sagt, dass",
+   "partOfSpeech": "phrase",
+   "example": "Det sies at vinteren blir kald.",
+   "exampleTranslation": "Man sagt, dass der Winter kalt wird."
+  },
+  {
+   "word": "langt på natt",
+   "translation": "bis spät in die Nacht",
+   "partOfSpeech": "phrase",
+   "example": "Vi satt oppe til langt på natt.",
+   "exampleTranslation": "Wir saßen bis spät in die Nacht auf."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det hevdes at politikeren visste om saken.",
+   "de": "Es wird behauptet, dass der Politiker von der Sache wusste."
+  },
+  {
+   "no": "Skadene anslås til flere millioner kroner.",
+   "de": "Die Schäden werden auf mehrere Millionen Kronen geschätzt."
+  },
+  {
+   "no": "Han regnes som Norges beste skiløper.",
+   "de": "Er gilt als Norwegens bester Skiläufer."
+  },
+  {
+   "no": "Her snakkes det både norsk og engelsk.",
+   "de": "Hier wird sowohl Norwegisch als auch Englisch gesprochen."
+  },
+  {
+   "no": "Det ble jobbet hele helgen for å bli ferdig.",
+   "de": "Es wurde das ganze Wochenende gearbeitet, um fertig zu werden."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M08-L01-E01",
+   "type": "reading",
+   "title": "Funn på loftet",
+   "text": [
+    {
+     "no": "Et maleri som ble funnet på et loft i Drammen, antas å være laget av Hans Gude.",
+     "de": "Ein Gemälde, das auf einem Dachboden in Drammen gefunden wurde, stammt vermutlich von Hans Gude."
+    },
+    {
+     "no": "Bildet sies å ha hengt i en bondestue i over hundre år.",
+     "de": "Das Bild soll über hundert Jahre in einer Bauernstube gehangen haben."
+    },
+    {
+     "no": "Det anslås at maleriet kan selges for over to millioner kroner.",
+     "de": "Es wird geschätzt, dass das Gemälde für über zwei Millionen Kronen verkauft werden kann."
+    },
+    {
+     "no": "Eksperter ved Nasjonalmuseet forventes å gi svar i løpet av våren.",
+     "de": "Von Experten des Nationalmuseums wird im Laufe des Frühjahrs eine Antwort erwartet."
+    },
+    {
+     "no": "Familien som fant bildet, ønsker ikke å stå fram.",
+     "de": "Die Familie, die das Bild fand, möchte nicht an die Öffentlichkeit treten."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wo wurde das Bild gefunden?",
+     "options": [
+      "Auf einem Dachboden in Drammen",
+      "In einem Museum",
+      "In einer Kirche"
+     ],
+     "answer": "Auf einem Dachboden in Drammen"
+    },
+    {
+     "q": "Wie viel könnte das Bild wert sein?",
+     "options": [
+      "Über zwei Millionen Kronen",
+      "Zweihunderttausend Kronen",
+      "Zwanzig Millionen"
+     ],
+     "answer": "Über zwei Millionen Kronen"
+    },
+    {
+     "q": "Ist sicher, dass es von Gude stammt?",
+     "options": [
+      "Nein, es wird nur angenommen.",
+      "Ja, ganz sicher.",
+      "Nein, es ist eine Fälschung."
+     ],
+     "answer": "Nein, es wird nur angenommen."
+    }
+   ]
+  },
+  {
+   "id": "B2-M08-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det ___ at prisene stiger.",
+   "sentenceTranslation": "Man sagt, dass die Preise steigen.",
+   "options": [
+    "sies",
+    "sier",
+    "sagt"
+   ],
+   "answer": "sies",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E03",
+   "type": "choose_word",
+   "sentence": "Han sies ___ være rik.",
+   "sentenceTranslation": "Er soll reich sein.",
+   "options": [
+    "å",
+    "at",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ at renten går ned.",
+   "sentenceTranslation": "Es wird erwartet, dass der Zins sinkt.",
+   "options": [
+    "forventes",
+    "forventer",
+    "forventet seg"
+   ],
+   "answer": "forventes",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hun ___ som en av de beste.",
+   "sentenceTranslation": "Sie gilt als eine der Besten.",
+   "options": [
+    "regnes",
+    "regner",
+    "regnet seg"
+   ],
+   "answer": "regnes",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det ble ___ hele natta.",
+   "sentenceTranslation": "Es wurde die ganze Nacht getanzt.",
+   "options": [
+    "danset",
+    "danse",
+    "danser"
+   ],
+   "answer": "danset",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E07",
+   "type": "choose_word",
+   "sentence": "Her ___ det ikke.",
+   "sentenceTranslation": "Hier wird nicht geraucht.",
+   "options": [
+    "røykes",
+    "røyker",
+    "røykt"
+   ],
+   "answer": "røykes",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E08",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Folk sier at han er millionær.",
+   "questionNote": "Forme ins unpersönliche Passiv um.",
+   "accepted": [
+    "Det sies at han er millionær.",
+    "Han sies å være millionær."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E09",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Man antar at huset er fra 1700-tallet.",
+   "questionNote": "Forme ins unpersönliche Passiv um.",
+   "accepted": [
+    "Det antas at huset er fra 1700-tallet.",
+    "Huset antas å være fra 1700-tallet."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E10",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Eksperter forventer at prisene stiger.",
+   "questionNote": "Forme ins unpersönliche Passiv um.",
+   "accepted": [
+    "Det forventes at prisene stiger.",
+    "Prisene forventes å stige."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E11",
+   "type": "fix_error",
+   "question": "Han sies at han er syk.",
+   "accepted": [
+    "Han sies å være syk.",
+    "Det sies at han er syk."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Konstruktion mischen nicht.",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E12",
+   "type": "fix_error",
+   "question": "Det antar at 50 personer var der.",
+   "accepted": [
+    "Det antas at 50 personer var der."
+   ],
+   "errorKind": "form",
+   "explanation": "s-Passiv: antas.",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E13",
+   "type": "fix_error",
+   "question": "Huset antas å har brent.",
+   "accepted": [
+    "Huset antas å ha brent."
+   ],
+   "errorKind": "form",
+   "explanation": "å + Infinitiv: ha.",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E14",
+   "type": "translate_to_no",
+   "question": "Er gilt als Norwegens bester Skiläufer.",
+   "accepted": [
+    "Han regnes som Norges beste skiløper."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E15",
+   "type": "translate_to_no",
+   "question": "Hier wird Norwegisch gesprochen.",
+   "accepted": [
+    "Her snakkes det norsk.",
+    "Her snakker vi norsk."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E16",
+   "type": "translate_to_no",
+   "question": "Es wird behauptet, dass er unschuldig ist.",
+   "accepted": [
+    "Det hevdes at han er uskyldig."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E17",
+   "type": "translate_to_de",
+   "question": "Skadene anslås til flere millioner kroner.",
+   "accepted": [
+    "Die Schäden werden auf mehrere Millionen Kronen geschätzt."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E18",
+   "type": "word_input",
+   "question": "behaupten",
+   "accepted": [
+    "hevde"
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E19",
+   "type": "word_input",
+   "question": "Quelle",
+   "accepted": [
+    "kilde"
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E20",
+   "type": "word_input",
+   "question": "Gemälde",
+   "accepted": [
+    "maleri"
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M08-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Von wem stammt das Bild vermutlich?",
+   "audio": "Maleriet antas å være laget av Hans Gude.",
+   "options": [
+    "Von Hans Gude",
+    "Von Edvard Munch",
+    "Von einem Bauern"
+   ],
+   "answer": "Von Hans Gude"
+  },
+  {
+   "id": "B2-M08-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wann wird eine Antwort erwartet?",
+   "audio": "Eksperter forventes å gi svar i løpet av våren.",
+   "options": [
+    "Im Frühjahr",
+    "Im Herbst",
+    "Morgen"
+   ],
+   "answer": "Im Frühjahr"
+  },
+  {
+   "id": "B2-M08-L01-E23",
+   "type": "dictation",
+   "audio": "Det forventes at renten går ned i høst.",
+   "explanation": "Es wird erwartet, dass der Zins im Herbst sinkt."
+  },
+  {
+   "id": "B2-M08-L01-E24",
+   "type": "dictation",
+   "audio": "Han sies å være en av landets rikeste menn.",
+   "explanation": "Er soll einer der reichsten Männer des Landes sein."
+  },
+  {
+   "id": "B2-M08-L01-E25",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Nachrichtenmeldung (50–70 Wörter) über ein Gerücht oder einen unsicheren Fund. Benutze mindestens drei unpersönliche Passivkonstruktionen (det sies/antas/forventes at …, … sies/antas å …).",
+   "useWords": [
+    "det antas at",
+    "sies å",
+    "forventes å",
+    "anslås til"
+   ],
+   "sample": "En gammel skipsvrak er funnet utenfor Bergen. Skipet antas å være et handelsskip fra 1600-tallet. Det sies at det hadde sølv om bord da det sank i en storm. Verdien av lasten anslås til flere millioner kroner. Dykkere forventes å undersøke vraket nærmere i sommer. Det hevdes også at flere vrak kan ligge i samme område.",
+   "criteria": [
+    "Drei unpersönliche Passivformen.",
+    "Nachrichtenstil."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B2-M08-L01-E26",
+   "type": "speak_record",
+   "text": "Det sies at han er rik, men det antas at han har mye gjeld.",
+   "translation": "Man sagt, er sei reich, aber es wird angenommen, dass er viele Schulden hat."
+  }
+ ]
+}

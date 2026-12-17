@@ -1,0 +1,552 @@
+{
+ "id": "B2-M09-L02",
+ "level": "B2",
+ "module": 9,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Stor, svær, diger: Adjektive abstufen",
+ "objectives": [
+  "Synonyme Adjektive nach Stärke und Stil unterscheiden",
+  "Verstärkende Adverbien (kjempe-, drit-, svært, særdeles) passend einsetzen",
+  "Übertreibung und Untertreibung erkennen"
+ ],
+ "prerequisites": [
+  "B2-M09-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-synonym-adj",
+   "title": "Abstufung bei Adjektiven",
+   "explanation": [
+    "Groß: stor (neutral) – svær (sehr groß, umgangssprachlich) – diger (riesig, ugs.) – enorm (enorm) – omfattende (umfangreich, für Abstraktes).",
+    "Gut: bra / god (neutral) – fin – flott – utmerket (ausgezeichnet, formell) – fantastisk – helt rå (ugs., jung).",
+    "Schlecht: dårlig – elendig (elend) – forferdelig (furchtbar) – katastrofal – ræva (vulgär!).",
+    "Verstärker nach Register: veldig (neutral), svært (etwas formeller), særdeles (sehr formell), kjempe- (ugs.: kjempefin), skikkelig (ugs.: skikkelig bra), drit- (vulgär: dritkaldt).",
+    "Untertreibung ist typisch norwegisch: «ikke så verst» (gar nicht schlecht = ziemlich gut), «helt grei» (ganz okay), «ikke dumt» (keine schlechte Idee).",
+    "Achtung: «svær» als Adjektiv = riesig; «svært» als Adverb = sehr: et svært hus (ein riesiges Haus) – svært bra (sehr gut)."
+   ],
+   "table": {
+    "head": [
+     "schwach",
+     "neutral",
+     "stark",
+     "Register"
+    ],
+    "rows": [
+     [
+      "grei",
+      "bra",
+      "fantastisk",
+      "neutral"
+     ],
+     [
+      "ikke så verst",
+      "god",
+      "utmerket",
+      "formell"
+     ],
+     [
+      "–",
+      "stor",
+      "svær / diger",
+      "ugs."
+     ],
+     [
+      "litt dårlig",
+      "dårlig",
+      "elendig",
+      "neutral"
+     ],
+     [
+      "ganske",
+      "veldig",
+      "kjempe-",
+      "ugs."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "– Hvordan var filmen? – Ikke så verst!",
+     "de": "– Wie war der Film? – Gar nicht schlecht!"
+    },
+    {
+     "no": "Søknaden er særdeles godt skrevet.",
+     "de": "Die Bewerbung ist ausgesprochen gut geschrieben."
+    },
+    {
+     "no": "De bor i et svært hus på landet.",
+     "de": "Sie wohnen in einem riesigen Haus auf dem Land."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rapporten er kjempebra. (in einem formellen Gutachten)",
+     "right": "Rapporten er svært god.",
+     "why": "Formell: svært / særdeles."
+    },
+    {
+     "wrong": "Det var svær bra.",
+     "right": "Det var svært bra.",
+     "why": "Adverb: svært."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "svær",
+   "translation": "riesig, sehr groß",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "svært",
+    "plural": "svære"
+   },
+   "example": "For en svær hund!",
+   "exampleTranslation": "Was für ein riesiger Hund!"
+  },
+  {
+   "word": "diger",
+   "translation": "riesig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "digert",
+    "plural": "digre"
+   },
+   "example": "Han spiste en diger pizza.",
+   "exampleTranslation": "Er aß eine riesige Pizza."
+  },
+  {
+   "word": "enorm",
+   "translation": "enorm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "enormt",
+    "plural": "enorme"
+   },
+   "example": "Det var en enorm forskjell.",
+   "exampleTranslation": "Es war ein enormer Unterschied."
+  },
+  {
+   "word": "omfattende",
+   "translation": "umfangreich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "omfattende",
+    "plural": "omfattende"
+   },
+   "example": "Det er en omfattende rapport.",
+   "exampleTranslation": "Es ist ein umfangreicher Bericht."
+  },
+  {
+   "word": "utmerket",
+   "translation": "ausgezeichnet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utmerket",
+    "plural": "utmerkede"
+   },
+   "example": "Maten var utmerket.",
+   "exampleTranslation": "Das Essen war ausgezeichnet."
+  },
+  {
+   "word": "elendig",
+   "translation": "elend, miserabel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "elendig",
+    "plural": "elendige"
+   },
+   "example": "Været var elendig hele uka.",
+   "exampleTranslation": "Das Wetter war die ganze Woche miserabel."
+  },
+  {
+   "word": "grei",
+   "translation": "okay, in Ordnung",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "greit",
+    "plural": "greie"
+   },
+   "example": "Hun er en grei type.",
+   "exampleTranslation": "Sie ist ein netter Mensch."
+  },
+  {
+   "word": "særdeles",
+   "translation": "ausgesprochen, äußerst",
+   "partOfSpeech": "adv",
+   "example": "Det var særdeles interessant.",
+   "exampleTranslation": "Es war äußerst interessant."
+  },
+  {
+   "word": "skikkelig",
+   "translation": "richtig, echt (ugs.)",
+   "partOfSpeech": "adv",
+   "example": "Det var skikkelig gøy!",
+   "exampleTranslation": "Das hat richtig Spaß gemacht!"
+  },
+  {
+   "word": "ikke så verst",
+   "translation": "gar nicht schlecht",
+   "partOfSpeech": "phrase",
+   "example": "Maten var ikke så verst.",
+   "exampleTranslation": "Das Essen war gar nicht schlecht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Konserten var helt fantastisk!",
+   "de": "Das Konzert war absolut fantastisch!"
+  },
+  {
+   "no": "Vi fikk en særdeles god mottakelse.",
+   "de": "Wir wurden ausgesprochen gut empfangen."
+  },
+  {
+   "no": "Det var skikkelig kaldt i natt.",
+   "de": "Es war heute Nacht richtig kalt."
+  },
+  {
+   "no": "Hotellet var helt greit, men ikke noe spesielt.",
+   "de": "Das Hotel war ganz okay, aber nichts Besonderes."
+  },
+  {
+   "no": "Det ble en omfattende diskusjon.",
+   "de": "Es gab eine umfangreiche Diskussion."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter ferien",
+   "situation": "Zwei Kollegen sprechen über den Urlaub.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Tone",
+    "B": "Rune"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan var ferien i Hellas?",
+     "translation": "Wie war der Urlaub in Griechenland?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ikke så verst! Været var fantastisk, og maten var utmerket.",
+     "translation": "Gar nicht schlecht! Das Wetter war fantastisch, und das Essen ausgezeichnet."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hotellet?",
+     "translation": "Und das Hotel?"
+    },
+    {
+     "speaker": "B",
+     "text": "Helt greit. Rommet var ikke svært, men vi hadde en diger balkong.",
+     "translation": "Ganz okay. Das Zimmer war nicht riesig, aber wir hatten einen riesigen Balkon."
+    },
+    {
+     "speaker": "A",
+     "text": "Høres skikkelig bra ut. Vår tur til Bergen var elendig – det regnet hver dag.",
+     "translation": "Klingt richtig gut. Unser Ausflug nach Bergen war miserabel – es regnete jeden Tag."
+    },
+    {
+     "speaker": "B",
+     "text": "Typisk Bergen!",
+     "translation": "Typisch Bergen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M09-L02-E01",
+   "type": "choose_word",
+   "sentence": "– Hvordan var filmen? – Ikke så ___!",
+   "sentenceTranslation": "– Wie war der Film? – Gar nicht schlecht!",
+   "options": [
+    "verst",
+    "verre",
+    "dårlig"
+   ],
+   "answer": "verst",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det var ___ bra. (formell: sehr)",
+   "sentenceTranslation": "Es war sehr gut.",
+   "options": [
+    "svært",
+    "svær",
+    "svære"
+   ],
+   "answer": "svært",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E03",
+   "type": "choose_word",
+   "sentence": "For en ___ hund!",
+   "sentenceTranslation": "Was für ein riesiger Hund!",
+   "options": [
+    "svær",
+    "svært",
+    "særdeles"
+   ],
+   "answer": "svær",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E04",
+   "type": "choose_word",
+   "sentence": "Været var ___ hele uka.",
+   "sentenceTranslation": "Das Wetter war die ganze Woche miserabel.",
+   "options": [
+    "elendig",
+    "utmerket",
+    "grei"
+   ],
+   "answer": "elendig",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er en ___ rapport på 300 sider.",
+   "sentenceTranslation": "Es ist ein umfangreicher Bericht mit 300 Seiten.",
+   "options": [
+    "omfattende",
+    "diger",
+    "svær"
+   ],
+   "answer": "omfattende",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun spiste en ___ pizza.",
+   "sentenceTranslation": "Sie aß eine riesige Pizza.",
+   "options": [
+    "diger",
+    "digert",
+    "digre"
+   ],
+   "answer": "diger",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E07",
+   "type": "adjective_agreement",
+   "question": "et ___ hus (svær)",
+   "questionNote": "Neutrum",
+   "accepted": [
+    "svært"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E08",
+   "type": "adjective_agreement",
+   "question": "de ___ trærne (diger)",
+   "questionNote": "bestimmt Plural",
+   "accepted": [
+    "digre"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E09",
+   "type": "choose_word",
+   "prompt": "Untertreibung",
+   "question": "Was meint ein Norweger mit «Det var ikke så verst»?",
+   "questionLang": "de",
+   "options": [
+    "Es war ziemlich gut.",
+    "Es war sehr schlecht.",
+    "Es war das Schlimmste."
+   ],
+   "answer": "Es war ziemlich gut.",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E10",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welcher Satz passt in ein Arbeitszeugnis?",
+   "questionLang": "de",
+   "options": [
+    "Hun har gjort en særdeles god jobb.",
+    "Hun har gjort en kjempegod jobb.",
+    "Hun har gjort en skikkelig rå jobb."
+   ],
+   "answer": "Hun har gjort en særdeles god jobb.",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E11",
+   "type": "fix_error",
+   "question": "Søkeren har kjempegode kvalifikasjoner. (Gutachten)",
+   "accepted": [
+    "Søkeren har svært gode kvalifikasjoner.",
+    "Søkeren har særdeles gode kvalifikasjoner."
+   ],
+   "errorKind": "style",
+   "explanation": "Formell: svært/særdeles.",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E12",
+   "type": "fix_error",
+   "question": "Det var svær interessant.",
+   "accepted": [
+    "Det var svært interessant."
+   ],
+   "errorKind": "form",
+   "explanation": "Adverb: svært.",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E13",
+   "type": "fix_error",
+   "question": "Vi bodde i et diger hus.",
+   "accepted": [
+    "Vi bodde i et digert hus."
+   ],
+   "errorKind": "form",
+   "explanation": "Neutrum: digert.",
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E14",
+   "type": "translate_to_no",
+   "question": "Das Essen war ausgezeichnet.",
+   "accepted": [
+    "Maten var utmerket."
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E15",
+   "type": "translate_to_no",
+   "question": "Es hat richtig Spaß gemacht!",
+   "accepted": [
+    "Det var skikkelig gøy!",
+    "Det var skikkelig morsomt!"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E16",
+   "type": "translate_to_no",
+   "question": "Es war ein enormer Unterschied.",
+   "accepted": [
+    "Det var en enorm forskjell."
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E17",
+   "type": "translate_to_de",
+   "question": "Hotellet var helt greit, men ikke noe spesielt.",
+   "accepted": [
+    "Das Hotel war ganz okay, aber nichts Besonderes.",
+    "Das Hotel war ganz in Ordnung, aber nichts Besonderes."
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E18",
+   "type": "word_input",
+   "question": "ausgezeichnet",
+   "accepted": [
+    "utmerket"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E19",
+   "type": "word_input",
+   "question": "umfangreich",
+   "accepted": [
+    "omfattende"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E20",
+   "type": "word_input",
+   "question": "äußerst (formell)",
+   "accepted": [
+    "særdeles"
+   ],
+   "rule": "B2-synonym-adj"
+  },
+  {
+   "id": "B2-M09-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie war das Essen in Griechenland?",
+   "audio": "Været var fantastisk, og maten var utmerket.",
+   "options": [
+    "Ausgezeichnet",
+    "Miserabel",
+    "Ganz okay"
+   ],
+   "answer": "Ausgezeichnet"
+  },
+  {
+   "id": "B2-M09-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wie war der Ausflug nach Bergen?",
+   "audio": "Vår tur til Bergen var elendig – det regnet hver dag.",
+   "options": [
+    "Miserabel",
+    "Fantastisch",
+    "Ganz okay"
+   ],
+   "answer": "Miserabel"
+  },
+  {
+   "id": "B2-M09-L02-E23",
+   "type": "dictation",
+   "audio": "Søknaden er særdeles godt skrevet.",
+   "explanation": "Die Bewerbung ist ausgesprochen gut geschrieben."
+  },
+  {
+   "id": "B2-M09-L02-E24",
+   "type": "dictation",
+   "audio": "Rommet var ikke svært, men vi hadde en diger balkong.",
+   "explanation": "Das Zimmer war nicht riesig, aber wir hatten einen riesigen Balkon."
+  },
+  {
+   "id": "B2-M09-L02-E25",
+   "type": "open_question",
+   "task": "Schreibe eine Hotelbewertung zweimal (je 3–4 Sätze): einmal als SMS an einen Freund (umgangssprachlich: svær, skikkelig, kjempe-, elendig) und einmal als formelle Online-Bewertung (svært, særdeles, utmerket, omfattende).",
+   "useWords": [
+    "svær",
+    "skikkelig",
+    "kjempe-",
+    "svært",
+    "særdeles",
+    "utmerket"
+   ],
+   "sample": "SMS: Hotellet var kjempefint! Vi hadde et svært rom med utsikt, og frokosten var skikkelig god. Men wifi-en var elendig. – Bewertung: Hotellet har svært romslige rom med utmerket utsikt over fjorden. Frokosten var særdeles god og omfattende. Det eneste minuset var et ustabilt trådløst nett.",
+   "criteria": [
+    "Zwei klar verschiedene Register.",
+    "Richtige Formen."
+   ]
+  },
+  {
+   "id": "B2-M09-L02-E26",
+   "type": "speak_record",
+   "text": "Hotellet var ikke så verst, men været var helt elendig.",
+   "translation": "Das Hotel war gar nicht schlecht, aber das Wetter war total miserabel."
+  }
+ ]
+}

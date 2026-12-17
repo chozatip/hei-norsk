@@ -1,0 +1,544 @@
+{
+ "id": "B2-M10-L01",
+ "level": "B2",
+ "module": 10,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Lykkelig – ulykkelig: Gegensätze bilden",
+ "objectives": [
+  "Antonyme mit u-, mis-, -løs und ikke- bilden",
+  "Untertreibung (Litotes) mit «lite» und «ikke u-» verstehen",
+  "Gegensatzpaare im Wortschatz systematisch lernen"
+ ],
+ "prerequisites": [
+  "B2-M09-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-antonym-prefiks",
+   "title": "Gegensätze durch Präfixe und Suffixe",
+   "explanation": [
+    "u- (= un-): lykkelig → ulykkelig, mulig → umulig, vanlig → uvanlig, rettferdig → urettferdig, enig → uenig.",
+    "mis- (= miss-, falsch): forstå → misforstå, fornøyd → misfornøyd, bruke → misbruke, tillit → mistillit.",
+    "-løs (= -los) vs. -full / -som: håpløs ↔ håpefull, hjelpeløs ↔ hjelpsom, arbeidsløs (arbeitslos), meningsløs ↔ meningsfull.",
+    "ikke- vor Substantiven: ikke-røyker (Nichtraucher), ikke-medlem.",
+    "Litotes (verneinte Untertreibung): «ikke uvanlig» = ziemlich häufig; «lite sannsynlig» = unwahrscheinlich; «ikke ubetydelig» = ziemlich bedeutend. Typisch in Nachrichten und Behördensprache.",
+    "Nicht jedes Wort nimmt u-: «ugod» gibt es nicht – man sagt dårlig. Lerne die Paare."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Gegenteil",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "lykkelig",
+      "ulykkelig",
+      "glücklich – unglücklich"
+     ],
+     [
+      "fornøyd",
+      "misfornøyd",
+      "zufrieden – unzufrieden"
+     ],
+     [
+      "håpefull",
+      "håpløs",
+      "hoffnungsvoll – hoffnungslos"
+     ],
+     [
+      "hjelpsom",
+      "hjelpeløs",
+      "hilfsbereit – hilflos"
+     ],
+     [
+      "sannsynlig",
+      "lite sannsynlig",
+      "wahrscheinlich – unwahrscheinlich"
+     ],
+     [
+      "røyker",
+      "ikke-røyker",
+      "Raucher – Nichtraucher"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Mange er misfornøyde med det nye systemet.",
+     "de": "Viele sind mit dem neuen System unzufrieden."
+    },
+    {
+     "no": "Det er ikke uvanlig at det snør i mai i Tromsø.",
+     "de": "Es ist nicht ungewöhnlich, dass es im Mai in Tromsø schneit."
+    },
+    {
+     "no": "Situasjonen virket håpløs.",
+     "de": "Die Situation wirkte hoffnungslos."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han er ufornøyd.",
+     "right": "Han er misfornøyd.",
+     "why": "Unzufrieden: misfornøyd."
+    },
+    {
+     "wrong": "Hun er veldig hjelpeløs og hjelper alle. (gemeint: hilfsbereit)",
+     "right": "Hun er veldig hjelpsom og hjelper alle.",
+     "why": "hjelpsom = hilfsbereit."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ulykkelig",
+   "translation": "unglücklich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ulykkelig",
+    "plural": "ulykkelige"
+   },
+   "example": "Han var ulykkelig forelsket.",
+   "exampleTranslation": "Er war unglücklich verliebt."
+  },
+  {
+   "word": "misfornøyd",
+   "translation": "unzufrieden",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "misfornøyd",
+    "plural": "misfornøyde"
+   },
+   "example": "Kundene er misfornøyde.",
+   "exampleTranslation": "Die Kunden sind unzufrieden."
+  },
+  {
+   "word": "håpløs",
+   "translation": "hoffnungslos",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "håpløst",
+    "plural": "håpløse"
+   },
+   "example": "Det er et håpløst tilfelle.",
+   "exampleTranslation": "Das ist ein hoffnungsloser Fall."
+  },
+  {
+   "word": "håpefull",
+   "translation": "hoffnungsvoll",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "håpefullt",
+    "plural": "håpefulle"
+   },
+   "example": "Vi er håpefulle.",
+   "exampleTranslation": "Wir sind hoffnungsvoll."
+  },
+  {
+   "word": "hjelpeløs",
+   "translation": "hilflos",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "hjelpeløst",
+    "plural": "hjelpeløse"
+   },
+   "example": "Jeg følte meg hjelpeløs.",
+   "exampleTranslation": "Ich fühlte mich hilflos."
+  },
+  {
+   "word": "urettferdig",
+   "translation": "ungerecht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "urettferdig",
+    "plural": "urettferdige"
+   },
+   "example": "Det er urettferdig!",
+   "exampleTranslation": "Das ist ungerecht!"
+  },
+  {
+   "word": "meningsløs",
+   "translation": "sinnlos",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "meningsløst",
+    "plural": "meningsløse"
+   },
+   "example": "Det føles meningsløst.",
+   "exampleTranslation": "Es fühlt sich sinnlos an."
+  },
+  {
+   "word": "misforstå",
+   "translation": "missverstehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "misforstår",
+    "preteritum": "misforsto",
+    "perfektum": "har misforstått"
+   },
+   "example": "Du har misforstått meg.",
+   "exampleTranslation": "Du hast mich missverstanden."
+  },
+  {
+   "word": "misbruke",
+   "translation": "missbrauchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "misbruker",
+    "preteritum": "misbrukte",
+    "perfektum": "har misbrukt"
+   },
+   "example": "Han misbrukte tilliten hennes.",
+   "exampleTranslation": "Er missbrauchte ihr Vertrauen."
+  },
+  {
+   "word": "mistillit",
+   "gender": "m",
+   "translation": "Misstrauen",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det er stor mistillit til politikerne.",
+   "exampleTranslation": "Es gibt großes Misstrauen gegenüber den Politikern."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er lite sannsynlig at vi vinner.",
+   "de": "Es ist unwahrscheinlich, dass wir gewinnen."
+  },
+  {
+   "no": "Kostnadene var ikke ubetydelige.",
+   "de": "Die Kosten waren nicht unerheblich."
+  },
+  {
+   "no": "Beklager, jeg misforsto spørsmålet.",
+   "de": "Entschuldigung, ich habe die Frage missverstanden."
+  },
+  {
+   "no": "Restauranten er bare for ikke-røykere.",
+   "de": "Das Restaurant ist nur für Nichtraucher."
+  },
+  {
+   "no": "Det var en urettferdig dom.",
+   "de": "Es war ein ungerechtes Urteil."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M10-L01-E01",
+   "type": "reading",
+   "title": "Leserbrev: Busstilbudet",
+   "text": [
+    {
+     "no": "Jeg er svært misfornøyd med det nye busstilbudet i bydelen vår.",
+     "de": "Ich bin sehr unzufrieden mit dem neuen Busangebot in unserem Stadtteil."
+    },
+    {
+     "no": "Det er ikke uvanlig at bussen er en halvtime forsinket.",
+     "de": "Es ist nicht ungewöhnlich, dass der Bus eine halbe Stunde Verspätung hat."
+    },
+    {
+     "no": "Eldre og funksjonshemmede står hjelpeløse i kulda.",
+     "de": "Ältere und Menschen mit Behinderung stehen hilflos in der Kälte."
+    },
+    {
+     "no": "Det føles urettferdig at vi betaler mer for et dårligere tilbud.",
+     "de": "Es fühlt sich ungerecht an, dass wir mehr für ein schlechteres Angebot zahlen."
+    },
+    {
+     "no": "Jeg er likevel håpefull: Kanskje lytter politikerne denne gangen.",
+     "de": "Ich bin trotzdem hoffnungsvoll: Vielleicht hören die Politiker diesmal zu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Womit ist die Person unzufrieden?",
+     "options": [
+      "Mit dem Busangebot",
+      "Mit den Straßen",
+      "Mit den Steuern"
+     ],
+     "answer": "Mit dem Busangebot"
+    },
+    {
+     "q": "Was bedeutet «ikke uvanlig» hier?",
+     "options": [
+      "Es kommt oft vor.",
+      "Es kommt nie vor.",
+      "Es ist neu."
+     ],
+     "answer": "Es kommt oft vor."
+    },
+    {
+     "q": "Wie endet der Brief?",
+     "options": [
+      "Hoffnungsvoll",
+      "Wütend",
+      "Hoffnungslos"
+     ],
+     "answer": "Hoffnungsvoll"
+    }
+   ]
+  },
+  {
+   "id": "B2-M10-L01-E02",
+   "type": "choose_word",
+   "sentence": "Kundene er ___ med servicen.",
+   "sentenceTranslation": "Die Kunden sind unzufrieden mit dem Service.",
+   "options": [
+    "misfornøyde",
+    "ufornøyde",
+    "ikke-fornøyde"
+   ],
+   "answer": "misfornøyde",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E03",
+   "type": "choose_word",
+   "sentence": "Du har ___ meg.",
+   "sentenceTranslation": "Du hast mich missverstanden.",
+   "options": [
+    "misforstått",
+    "uforstått",
+    "ikke-forstått"
+   ],
+   "answer": "misforstått",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ sannsynlig at det regner.",
+   "sentenceTranslation": "Es ist unwahrscheinlich, dass es regnet.",
+   "options": [
+    "lite",
+    "u",
+    "mis"
+   ],
+   "answer": "lite",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E05",
+   "type": "choose_word",
+   "sentence": "Situasjonen virket ___.",
+   "sentenceTranslation": "Die Situation wirkte hoffnungslos.",
+   "options": [
+    "håpløs",
+    "uhåpefull",
+    "mishåpefull"
+   ],
+   "answer": "håpløs",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hun er veldig ___ og hjelper alle.",
+   "sentenceTranslation": "Sie ist sehr hilfsbereit und hilft allen.",
+   "options": [
+    "hjelpsom",
+    "hjelpeløs",
+    "uhjelpsom"
+   ],
+   "answer": "hjelpsom",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E07",
+   "type": "choose_word",
+   "sentence": "Det er stor ___ til politikerne.",
+   "sentenceTranslation": "Es gibt großes Misstrauen gegenüber den Politikern.",
+   "options": [
+    "mistillit",
+    "utillit",
+    "tillitløs"
+   ],
+   "answer": "mistillit",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E08",
+   "type": "word_input",
+   "question": "Gegenteil von «rettferdig»",
+   "questionNote": "u-",
+   "accepted": [
+    "urettferdig"
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E09",
+   "type": "word_input",
+   "question": "Gegenteil von «meningsfull»",
+   "questionNote": "-løs",
+   "accepted": [
+    "meningsløs"
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E10",
+   "type": "word_input",
+   "question": "Gegenteil von «enig»",
+   "questionNote": "u-",
+   "accepted": [
+    "uenig"
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E11",
+   "type": "choose_word",
+   "prompt": "Litotes",
+   "question": "Was bedeutet «Kostnadene var ikke ubetydelige»?",
+   "questionLang": "de",
+   "options": [
+    "Die Kosten waren ziemlich hoch.",
+    "Die Kosten waren niedrig.",
+    "Es gab keine Kosten."
+   ],
+   "answer": "Die Kosten waren ziemlich hoch.",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E12",
+   "type": "fix_error",
+   "question": "Jeg er ufornøyd med resultatet.",
+   "accepted": [
+    "Jeg er misfornøyd med resultatet."
+   ],
+   "errorKind": "word",
+   "explanation": "misfornøyd.",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E13",
+   "type": "fix_error",
+   "question": "Han er arbeidsfull og leter etter jobb.",
+   "accepted": [
+    "Han er arbeidsløs og leter etter jobb.",
+    "Han er arbeidsledig og leter etter jobb."
+   ],
+   "errorKind": "word",
+   "explanation": "arbeitslos: arbeidsløs/arbeidsledig.",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E14",
+   "type": "fix_error",
+   "question": "Maten var ugod.",
+   "accepted": [
+    "Maten var dårlig."
+   ],
+   "errorKind": "word",
+   "explanation": "«ugod» gibt es nicht.",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich fühlte mich hilflos.",
+   "accepted": [
+    "Jeg følte meg hjelpeløs."
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E16",
+   "type": "translate_to_no",
+   "question": "Das ist ungerecht!",
+   "accepted": [
+    "Det er urettferdig!"
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E17",
+   "type": "translate_to_no",
+   "question": "Es ist nicht ungewöhnlich.",
+   "accepted": [
+    "Det er ikke uvanlig."
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E18",
+   "type": "translate_to_de",
+   "question": "Kostnadene var ikke ubetydelige.",
+   "accepted": [
+    "Die Kosten waren nicht unerheblich.",
+    "Die Kosten waren nicht unbedeutend."
+   ],
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M10-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Wie oft hat der Bus Verspätung?",
+   "audio": "Det er ikke uvanlig at bussen er en halvtime forsinket.",
+   "options": [
+    "Ziemlich oft",
+    "Nie",
+    "Einmal im Jahr"
+   ],
+   "answer": "Ziemlich oft"
+  },
+  {
+   "id": "B2-M10-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wie fühlt sich die Person am Ende?",
+   "audio": "Jeg er likevel håpefull.",
+   "options": [
+    "Hoffnungsvoll",
+    "Hilflos",
+    "Unglücklich"
+   ],
+   "answer": "Hoffnungsvoll"
+  },
+  {
+   "id": "B2-M10-L01-E21",
+   "type": "dictation",
+   "audio": "Mange er misfornøyde med det nye systemet.",
+   "explanation": "Viele sind mit dem neuen System unzufrieden."
+  },
+  {
+   "id": "B2-M10-L01-E22",
+   "type": "dictation",
+   "audio": "Det er lite sannsynlig at vi rekker det.",
+   "explanation": "Es ist unwahrscheinlich, dass wir es schaffen."
+  },
+  {
+   "id": "B2-M10-L01-E23",
+   "type": "write_letter",
+   "task": "Schreibe einen Leserbrief (80–100 Wörter) über etwas, womit du unzufrieden bist (Straßen, Öffnungszeiten, Lärm …). Benutze mindestens fünf Antonyme mit u-, mis-, -løs und eine Litotes (ikke uvanlig, lite sannsynlig, ikke ubetydelig).",
+   "useWords": [
+    "misfornøyd",
+    "urettferdig",
+    "håpløs",
+    "ikke uvanlig",
+    "lite sannsynlig"
+   ],
+   "sample": "Jeg er svært misfornøyd med veiene i kommunen vår. Hullene i asfalten blir større for hver vinter, og det er ikke uvanlig at bilister må bytte dekk etter å ha kjørt i et hull. Som syklist føler jeg meg ofte hjelpeløs i trafikken. Det er urettferdig at vi betaler høye skatter, men får så lite igjen. Kommunen sier at det er lite sannsynlig at veiene blir reparert i år. Det høres håpløst ut. Jeg håper politikerne ikke misforstår meg: Dette handler om sikkerhet, ikke om komfort.",
+   "criteria": [
+    "Fünf Antonyme.",
+    "Eine Litotes.",
+    "Leserbriefstil."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B2-M10-L01-E24",
+   "type": "speak_record",
+   "text": "Jeg er ikke misfornøyd, men det er lite sannsynlig at jeg kommer tilbake.",
+   "translation": "Ich bin nicht unzufrieden, aber es ist unwahrscheinlich, dass ich zurückkomme."
+  }
+ ]
+}

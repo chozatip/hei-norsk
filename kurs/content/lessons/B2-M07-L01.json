@@ -1,0 +1,583 @@
+{
+ "id": "B2-M07-L01",
+ "level": "B2",
+ "module": 7,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Fra å bestemme til en beslutning",
+ "objectives": [
+  "Substantive aus Verben mit -ing, -else, -sjon, -nad und Nullableitung bilden",
+  "Das Genus abgeleiteter Substantive vorhersagen",
+  "Wortfamilien systematisch erweitern"
+ ],
+ "prerequisites": [
+  "B2-M06-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-nominalisering-form",
+   "title": "Substantive aus Verben",
+   "explanation": [
+    "-ing (meist maskulin/feminin): betale → betaling, lese → lesing, utvikle → utvikling, endre → endring.",
+    "-else (maskulin): bekrefte → bekreftelse, oppleve → opplevelse, forklare → forklaring (!), tillate → tillatelse.",
+    "-sjon (maskulin), meist bei Lehnwörtern auf -ere: organisere → organisasjon, informere → informasjon, diskutere → diskusjon.",
+    "-nad (maskulin): søke → søknad, merke → merknad. Selten: -skap: kjenne → kunnskap, vite → vitenskap.",
+    "Nullableitung (Stamm = Substantiv, oft Neutrum): kjøpe → et kjøp, besøke → et besøk, bytte → et bytte, løfte → et løfte, svare → et svar.",
+    "Es gibt keine sichere Regel, welches Suffix ein Verb nimmt. Lerne Verb und Substantiv immer zusammen."
+   ],
+   "table": {
+    "head": [
+     "Suffix",
+     "Verb → Substantiv",
+     "Genus"
+    ],
+    "rows": [
+     [
+      "-ing",
+      "endre → endring",
+      "m/f"
+     ],
+     [
+      "-else",
+      "oppleve → opplevelse",
+      "m"
+     ],
+     [
+      "-sjon",
+      "diskutere → diskusjon",
+      "m"
+     ],
+     [
+      "-nad",
+      "søke → søknad",
+      "m"
+     ],
+     [
+      "Ø",
+      "kjøpe → kjøp",
+      "n"
+     ],
+     [
+      "-skap",
+      "kjenne → kunnskap",
+      "m"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Endringen trer i kraft 1. januar.",
+     "de": "Die Änderung tritt am 1. Januar in Kraft."
+    },
+    {
+     "no": "Det var en fantastisk opplevelse.",
+     "de": "Es war ein fantastisches Erlebnis."
+    },
+    {
+     "no": "Du får en bekreftelse på e-post.",
+     "de": "Du bekommst eine Bestätigung per E-Mail."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "en bekreftning",
+     "right": "en bekreftelse",
+     "why": "bekrefte → bekreftelse."
+    },
+    {
+     "wrong": "en kjøping",
+     "right": "et kjøp",
+     "why": "kjøpe → et kjøp."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "endring",
+   "gender": "m",
+   "translation": "Änderung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "endringen",
+    "indefPl": "endringer",
+    "defPl": "endringene"
+   },
+   "example": "Det har skjedd store endringer.",
+   "exampleTranslation": "Es hat große Änderungen gegeben."
+  },
+  {
+   "word": "opplevelse",
+   "gender": "m",
+   "translation": "Erlebnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "opplevelsen",
+    "indefPl": "opplevelser",
+    "defPl": "opplevelsene"
+   },
+   "example": "Turen var en opplevelse.",
+   "exampleTranslation": "Die Tour war ein Erlebnis."
+  },
+  {
+   "word": "bekreftelse",
+   "gender": "m",
+   "translation": "Bestätigung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bekreftelsen",
+    "indefPl": "bekreftelser",
+    "defPl": "bekreftelsene"
+   },
+   "example": "Vi venter på bekreftelse.",
+   "exampleTranslation": "Wir warten auf die Bestätigung."
+  },
+  {
+   "word": "utvikling",
+   "gender": "m",
+   "translation": "Entwicklung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utviklingen",
+    "indefPl": "utviklinger",
+    "defPl": "utviklingene"
+   },
+   "example": "Utviklingen går raskt.",
+   "exampleTranslation": "Die Entwicklung geht schnell."
+  },
+  {
+   "word": "merknad",
+   "gender": "m",
+   "translation": "Anmerkung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "merknaden",
+    "indefPl": "merknader",
+    "defPl": "merknadene"
+   },
+   "example": "Har du noen merknader?",
+   "exampleTranslation": "Hast du Anmerkungen?"
+  },
+  {
+   "word": "løfte",
+   "gender": "n",
+   "translation": "Versprechen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "løftet",
+    "indefPl": "løfter",
+    "defPl": "løftene"
+   },
+   "example": "Han holdt løftet sitt.",
+   "exampleTranslation": "Er hielt sein Versprechen."
+  },
+  {
+   "word": "kjøp",
+   "gender": "n",
+   "translation": "Kauf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kjøpet",
+    "indefPl": "kjøp",
+    "defPl": "kjøpene"
+   },
+   "example": "Det var et godt kjøp.",
+   "exampleTranslation": "Das war ein guter Kauf."
+  },
+  {
+   "word": "bekrefte",
+   "translation": "bestätigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekrefter",
+    "preteritum": "bekreftet",
+    "perfektum": "har bekreftet"
+   },
+   "example": "Kan du bekrefte bestillingen?",
+   "exampleTranslation": "Kannst du die Bestellung bestätigen?"
+  },
+  {
+   "word": "utvikle",
+   "translation": "entwickeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utvikler",
+    "preteritum": "utviklet",
+    "perfektum": "har utviklet"
+   },
+   "example": "De utvikler en ny app.",
+   "exampleTranslation": "Sie entwickeln eine neue App."
+  },
+  {
+   "word": "oppleve",
+   "translation": "erleben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplever",
+    "preteritum": "opplevde",
+    "perfektum": "har opplevd"
+   },
+   "example": "Vi opplevde mye på reisen.",
+   "exampleTranslation": "Wir haben auf der Reise viel erlebt."
+  },
+  {
+   "word": "tre i kraft",
+   "translation": "in Kraft treten",
+   "partOfSpeech": "phrase",
+   "example": "Loven trer i kraft neste år.",
+   "exampleTranslation": "Das Gesetz tritt nächstes Jahr in Kraft."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Betalingen må skje innen 14 dager.",
+   "de": "Die Zahlung muss innerhalb von 14 Tagen erfolgen."
+  },
+  {
+   "no": "Søknaden din er mottatt.",
+   "de": "Dein Antrag ist eingegangen."
+  },
+  {
+   "no": "Organisasjonen hjelper flyktninger.",
+   "de": "Die Organisation hilft Flüchtlingen."
+  },
+  {
+   "no": "Han ga et løfte om å komme tilbake.",
+   "de": "Er gab ein Versprechen zurückzukommen."
+  },
+  {
+   "no": "Kunnskap er makt.",
+   "de": "Wissen ist Macht."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M07-L01-E01",
+   "type": "reading",
+   "title": "Fra kommunens nettside",
+   "text": [
+    {
+     "no": "Endringer i renovasjonen fra 1. mars",
+     "de": "Änderungen bei der Müllabfuhr ab 1. März"
+    },
+    {
+     "no": "Fra 1. mars blir det endringer i hentingen av matavfall.",
+     "de": "Ab 1. März gibt es Änderungen bei der Abholung von Bioabfall."
+    },
+    {
+     "no": "Bakgrunnen er en ny organisering av renovasjonen i regionen.",
+     "de": "Hintergrund ist eine neue Organisation der Müllabfuhr in der Region."
+    },
+    {
+     "no": "Alle husstander får en bekreftelse med ny hentedag i posten.",
+     "de": "Alle Haushalte erhalten eine Bestätigung mit dem neuen Abholtag per Post."
+    },
+    {
+     "no": "Merknader kan sendes til kommunen innen 15. februar.",
+     "de": "Anmerkungen können bis zum 15. Februar an die Gemeinde gesendet werden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ändert sich?",
+     "options": [
+      "Die Abholung von Bioabfall",
+      "Die Wasserversorgung",
+      "Die Parkregeln"
+     ],
+     "answer": "Die Abholung von Bioabfall"
+    },
+    {
+     "q": "Wie erfahren die Haushalte den neuen Tag?",
+     "options": [
+      "Per Post",
+      "Per SMS",
+      "In der Zeitung"
+     ],
+     "answer": "Per Post"
+    },
+    {
+     "q": "Bis wann kann man Anmerkungen schicken?",
+     "options": [
+      "15. Februar",
+      "1. März",
+      "15. März"
+     ],
+     "answer": "15. Februar"
+    }
+   ]
+  },
+  {
+   "id": "B2-M07-L01-E02",
+   "type": "choose_word",
+   "sentence": "Du får en ___ på e-post.",
+   "sentenceTranslation": "Du bekommst eine Bestätigung per E-Mail.",
+   "options": [
+    "bekreftelse",
+    "bekreftning",
+    "bekreft"
+   ],
+   "answer": "bekreftelse",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det var et godt ___.",
+   "sentenceTranslation": "Das war ein guter Kauf.",
+   "options": [
+    "kjøp",
+    "kjøping",
+    "kjøpelse"
+   ],
+   "answer": "kjøp",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ din er mottatt.",
+   "sentenceTranslation": "Dein Antrag ist eingegangen.",
+   "options": [
+    "Søknaden",
+    "Søkingen",
+    "Søkelsen"
+   ],
+   "answer": "Søknaden",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det var en fantastisk ___.",
+   "sentenceTranslation": "Es war ein fantastisches Erlebnis.",
+   "options": [
+    "opplevelse",
+    "oppleving",
+    "opplevsjon"
+   ],
+   "answer": "opplevelse",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E06",
+   "type": "choose_word",
+   "sentence": "Loven trer i ___ neste år.",
+   "sentenceTranslation": "Das Gesetz tritt nächstes Jahr in Kraft.",
+   "options": [
+    "kraft",
+    "makt",
+    "styrke"
+   ],
+   "answer": "kraft",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E07",
+   "type": "choose_word",
+   "sentence": "Han holdt ___ sitt.",
+   "sentenceTranslation": "Er hielt sein Versprechen.",
+   "options": [
+    "løftet",
+    "løfte",
+    "løftene"
+   ],
+   "answer": "løftet",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E08",
+   "type": "word_input",
+   "question": "Substantiv zu «endre»",
+   "questionNote": "Verb → Substantiv",
+   "accepted": [
+    "endring"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E09",
+   "type": "word_input",
+   "question": "Substantiv zu «diskutere»",
+   "questionNote": "Verb → Substantiv",
+   "accepted": [
+    "diskusjon"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E10",
+   "type": "word_input",
+   "question": "Substantiv zu «besøke»",
+   "questionNote": "Verb → Substantiv",
+   "accepted": [
+    "besøk"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E11",
+   "type": "word_input",
+   "question": "Substantiv zu «tillate»",
+   "questionNote": "Verb → Substantiv",
+   "accepted": [
+    "tillatelse"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E12",
+   "type": "noun_form",
+   "question": "opplevelse",
+   "questionNote": "bestimmt Plural",
+   "accepted": [
+    "opplevelsene"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E13",
+   "type": "noun_form",
+   "question": "kjøp",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "kjøp"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E14",
+   "type": "fix_error",
+   "question": "Vi venter på bekreftningen.",
+   "accepted": [
+    "Vi venter på bekreftelsen."
+   ],
+   "errorKind": "word",
+   "explanation": "bekrefte → bekreftelse.",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E15",
+   "type": "fix_error",
+   "question": "Det var en god kjøp.",
+   "accepted": [
+    "Det var et godt kjøp."
+   ],
+   "errorKind": "gender",
+   "explanation": "kjøp ist Neutrum.",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E16",
+   "type": "fix_error",
+   "question": "Takk for informeringen.",
+   "accepted": [
+    "Takk for informasjonen."
+   ],
+   "errorKind": "word",
+   "explanation": "informere → informasjon.",
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E17",
+   "type": "translate_to_no",
+   "question": "Die Änderung tritt im Januar in Kraft.",
+   "accepted": [
+    "Endringen trer i kraft i januar."
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E18",
+   "type": "translate_to_no",
+   "question": "Hast du Anmerkungen?",
+   "accepted": [
+    "Har du noen merknader?",
+    "Har du merknader?"
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E19",
+   "type": "translate_to_no",
+   "question": "Wissen ist Macht.",
+   "accepted": [
+    "Kunnskap er makt."
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E20",
+   "type": "translate_to_de",
+   "question": "Betalingen må skje innen 14 dager.",
+   "accepted": [
+    "Die Zahlung muss innerhalb von 14 Tagen erfolgen.",
+    "Die Bezahlung muss innerhalb von 14 Tagen erfolgen."
+   ],
+   "rule": "B2-nominalisering-form"
+  },
+  {
+   "id": "B2-M07-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was ändert sich ab 1. März?",
+   "audio": "Fra 1. mars blir det endringer i hentingen av matavfall.",
+   "options": [
+    "Die Abholung von Bioabfall",
+    "Die Öffnungszeiten",
+    "Die Steuern"
+   ],
+   "answer": "Die Abholung von Bioabfall"
+  },
+  {
+   "id": "B2-M07-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was bekommen alle Haushalte?",
+   "audio": "Alle husstander får en bekreftelse med ny hentedag i posten.",
+   "options": [
+    "Eine Bestätigung per Post",
+    "Eine neue Tonne",
+    "Eine Rechnung"
+   ],
+   "answer": "Eine Bestätigung per Post"
+  },
+  {
+   "id": "B2-M07-L01-E23",
+   "type": "dictation",
+   "audio": "Du får en bekreftelse på e-post.",
+   "explanation": "Du bekommst eine Bestätigung per E-Mail."
+  },
+  {
+   "id": "B2-M07-L01-E24",
+   "type": "dictation",
+   "audio": "Endringen trer i kraft neste år.",
+   "explanation": "Die Änderung tritt nächstes Jahr in Kraft."
+  },
+  {
+   "id": "B2-M07-L01-E25",
+   "type": "open_question",
+   "task": "Bilde zu jedem Verb das Substantiv (mit Artikel) und schreibe einen Satz damit: betale, oppleve, søke, organisere, løfte, utvikle.",
+   "useWords": [
+    "betaling",
+    "opplevelse",
+    "søknad",
+    "organisasjon",
+    "løfte",
+    "utvikling"
+   ],
+   "sample": "en betaling: Betalingen kom i går. – en opplevelse: Nordlyset var en stor opplevelse. – en søknad: Jeg sendte søknaden på fredag. – en organisasjon: Hun jobber i en stor organisasjon. – et løfte: Han brøt løftet sitt. – en utvikling: Utviklingen i byen er positiv.",
+   "criteria": [
+    "Richtige Substantive.",
+    "Richtiges Genus.",
+    "Sinnvolle Sätze."
+   ]
+  },
+  {
+   "id": "B2-M07-L01-E26",
+   "type": "speak_record",
+   "text": "Endringen trer i kraft neste år, og du får en bekreftelse i posten.",
+   "translation": "Die Änderung tritt nächstes Jahr in Kraft, und du bekommst eine Bestätigung per Post."
+  }
+ ]
+}
