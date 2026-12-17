@@ -1,0 +1,587 @@
+{
+ "id": "B2-M06-L01",
+ "level": "B2",
+ "module": 6,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Den nylig oppussede leiligheten",
+ "objectives": [
+  "Erweiterte Partizipialattribute vor dem Substantiv verstehen",
+  "Die Formen des Perfektpartizips als Adjektiv sicher bilden",
+  "Lange Attribute in Relativsätze umformen und umgekehrt"
+ ],
+ "prerequisites": [
+  "B2-M05-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-utvidet-partisipp",
+   "title": "Erweiterte Partizipialattribute",
+   "explanation": [
+    "Wie im Deutschen kann vor dem Substantiv ein Partizip mit Ergänzungen stehen: den nylig oppussede leiligheten (die kürzlich renovierte Wohnung).",
+    "Das Partizip wird wie ein Adjektiv gebeugt: en oppusset leilighet – et oppusset hus – den oppussede leiligheten – oppussede leiligheter.",
+    "Schwache Verben: -et → -ede (oppusset → oppussede, åpnet → åpnede), -t → -te (publisert → publiserte, solgt → solgte).",
+    "Starke Verben: skrevet → den skrevne teksten, stjålet → den stjålne bilen, brukket → det brukne beinet, forsvunnet → den forsvunne katten.",
+    "Stil: Lange Partizipialattribute sind typisch für Zeitungen und Sachtexte. Im Gespräch benutzt man lieber einen Relativsatz: leiligheten som nylig ble pusset opp."
+   ],
+   "table": {
+    "head": [
+     "Infinitiv",
+     "unbestimmt",
+     "bestimmt / Plural"
+    ],
+    "rows": [
+     [
+      "pusse opp",
+      "oppusset",
+      "oppussede"
+     ],
+     [
+      "publisere",
+      "publisert",
+      "publiserte"
+     ],
+     [
+      "selge",
+      "solgt",
+      "solgte"
+     ],
+     [
+      "skrive",
+      "skrevet",
+      "skrevne"
+     ],
+     [
+      "stjele",
+      "stjålet",
+      "stjålne"
+     ],
+     [
+      "forsvinne",
+      "forsvunnet",
+      "forsvunne"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Den nylig publiserte rapporten viser store forskjeller.",
+     "de": "Der kürzlich veröffentlichte Bericht zeigt große Unterschiede."
+    },
+    {
+     "no": "Politiet fant den stjålne bilen i går.",
+     "de": "Die Polizei fand gestern das gestohlene Auto."
+    },
+    {
+     "no": "De i fjor ansatte lærerne får lønnsøkning.",
+     "de": "Die im letzten Jahr eingestellten Lehrer bekommen eine Gehaltserhöhung."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "den stjålet bilen",
+     "right": "den stjålne bilen",
+     "why": "Bestimmt: -ne bei starken Verben."
+    },
+    {
+     "wrong": "et oppussede hus",
+     "right": "et oppusset hus",
+     "why": "Unbestimmt Singular: Grundform."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "pusse opp",
+   "translation": "renovieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pusser opp",
+    "preteritum": "pusset opp",
+    "perfektum": "har pusset opp"
+   },
+   "example": "Vi pusset opp kjøkkenet i fjor.",
+   "exampleTranslation": "Wir haben letztes Jahr die Küche renoviert."
+  },
+  {
+   "word": "publisere",
+   "translation": "veröffentlichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "publiserer",
+    "preteritum": "publiserte",
+    "perfektum": "har publisert"
+   },
+   "example": "Studien ble publisert i mai.",
+   "exampleTranslation": "Die Studie wurde im Mai veröffentlicht."
+  },
+  {
+   "word": "stjele",
+   "translation": "stehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stjeler",
+    "preteritum": "stjal",
+    "perfektum": "har stjålet"
+   },
+   "example": "Noen stjal sykkelen min.",
+   "exampleTranslation": "Jemand hat mein Fahrrad gestohlen."
+  },
+  {
+   "word": "forsvinne",
+   "translation": "verschwinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsvinner",
+    "preteritum": "forsvant",
+    "perfektum": "har forsvunnet"
+   },
+   "example": "Katten forsvant for en uke siden.",
+   "exampleTranslation": "Die Katze ist vor einer Woche verschwunden."
+  },
+  {
+   "word": "ansette",
+   "translation": "einstellen (Personal)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ansetter",
+    "preteritum": "ansatte",
+    "perfektum": "har ansatt"
+   },
+   "example": "Firmaet ansatte ti nye.",
+   "exampleTranslation": "Die Firma stellte zehn Neue ein."
+  },
+  {
+   "word": "rapport",
+   "gender": "m",
+   "translation": "Bericht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rapporten",
+    "indefPl": "rapporter",
+    "defPl": "rapportene"
+   },
+   "example": "Rapporten kommer i juni.",
+   "exampleTranslation": "Der Bericht kommt im Juni."
+  },
+  {
+   "word": "lønnsøkning",
+   "gender": "m",
+   "translation": "Gehaltserhöhung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lønnsøkningen",
+    "indefPl": "lønnsøkninger",
+    "defPl": "lønnsøkningene"
+   },
+   "example": "Alle fikk lønnsøkning.",
+   "exampleTranslation": "Alle bekamen eine Gehaltserhöhung."
+  },
+  {
+   "word": "funn",
+   "gender": "n",
+   "translation": "Fund, Befund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "funnet",
+    "indefPl": "funn",
+    "defPl": "funnene"
+   },
+   "example": "Funnene er overraskende.",
+   "exampleTranslation": "Die Befunde sind überraschend."
+  },
+  {
+   "word": "nylig",
+   "translation": "kürzlich, neulich",
+   "partOfSpeech": "adv",
+   "example": "Hun har nylig flyttet.",
+   "exampleTranslation": "Sie ist kürzlich umgezogen."
+  },
+  {
+   "word": "omtalt",
+   "translation": "erwähnt, besprochen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "omtalt",
+    "plural": "omtalte"
+   },
+   "example": "Den omtalte boka er utsolgt.",
+   "exampleTranslation": "Das besprochene Buch ist ausverkauft."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det nylig åpnede museet har allerede hatt 10 000 besøkende.",
+   "de": "Das kürzlich eröffnete Museum hatte bereits 10 000 Besucher."
+  },
+  {
+   "no": "Den forsvunne katten kom hjem etter tre uker.",
+   "de": "Die verschwundene Katze kam nach drei Wochen nach Hause."
+  },
+  {
+   "no": "De innsamlede pengene går til Røde Kors.",
+   "de": "Das gesammelte Geld geht an das Rote Kreuz."
+  },
+  {
+   "no": "Det skrevne ordet har stor makt.",
+   "de": "Das geschriebene Wort hat große Macht."
+  },
+  {
+   "no": "Hun gikk med et brukket bein i to måneder.",
+   "de": "Sie lief zwei Monate mit einem gebrochenen Bein herum."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M06-L01-E01",
+   "type": "reading",
+   "title": "Kort nytt",
+   "text": [
+    {
+     "no": "Den forrige uke stjålne Munch-grafikken er funnet.",
+     "de": "Die letzte Woche gestohlene Munch-Grafik ist gefunden worden."
+    },
+    {
+     "no": "Det var en nylig ansatt vekter som oppdaget bildet i en container bak museet.",
+     "de": "Ein kürzlich eingestellter Wachmann entdeckte das Bild in einem Container hinter dem Museum."
+    },
+    {
+     "no": "Det skadde bildet er nå sendt til konservering.",
+     "de": "Das beschädigte Bild ist jetzt zur Restaurierung geschickt worden."
+    },
+    {
+     "no": "Ifølge den i går publiserte pressemeldingen har politiet ingen mistenkte.",
+     "de": "Laut der gestern veröffentlichten Pressemitteilung hat die Polizei keine Verdächtigen."
+    },
+    {
+     "no": "Det oppussede museet åpner igjen på lørdag.",
+     "de": "Das renovierte Museum öffnet am Samstag wieder."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer fand das Bild?",
+     "options": [
+      "Ein neu eingestellter Wachmann",
+      "Die Polizei",
+      "Ein Tourist"
+     ],
+     "answer": "Ein neu eingestellter Wachmann"
+    },
+    {
+     "q": "Wo lag das Bild?",
+     "options": [
+      "In einem Container hinter dem Museum",
+      "Im Keller",
+      "Im Auto des Diebs"
+     ],
+     "answer": "In einem Container hinter dem Museum"
+    },
+    {
+     "q": "Wann öffnet das Museum wieder?",
+     "options": [
+      "Am Samstag",
+      "Morgen",
+      "Im nächsten Monat"
+     ],
+     "answer": "Am Samstag"
+    }
+   ]
+  },
+  {
+   "id": "B2-M06-L01-E02",
+   "type": "choose_word",
+   "sentence": "Politiet fant den ___ bilen.",
+   "sentenceTranslation": "Die Polizei fand das gestohlene Auto.",
+   "options": [
+    "stjålne",
+    "stjålet",
+    "stjal"
+   ],
+   "answer": "stjålne",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi kjøpte et nylig ___ hus.",
+   "sentenceTranslation": "Wir kauften ein kürzlich renoviertes Haus.",
+   "options": [
+    "oppusset",
+    "oppussede",
+    "oppusse"
+   ],
+   "answer": "oppusset",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E04",
+   "type": "choose_word",
+   "sentence": "Den nylig ___ rapporten er kritisk.",
+   "sentenceTranslation": "Der kürzlich veröffentlichte Bericht ist kritisch.",
+   "options": [
+    "publiserte",
+    "publisert",
+    "publiserer"
+   ],
+   "answer": "publiserte",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E05",
+   "type": "choose_word",
+   "sentence": "Den ___ katten kom hjem.",
+   "sentenceTranslation": "Die verschwundene Katze kam nach Hause.",
+   "options": [
+    "forsvunne",
+    "forsvunnet",
+    "forsvant"
+   ],
+   "answer": "forsvunne",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det ___ ordet har makt.",
+   "sentenceTranslation": "Das geschriebene Wort hat Macht.",
+   "options": [
+    "skrevne",
+    "skrevet",
+    "skrev"
+   ],
+   "answer": "skrevne",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hun har ___ flyttet.",
+   "sentenceTranslation": "Sie ist kürzlich umgezogen.",
+   "options": [
+    "nylig",
+    "ny",
+    "nye"
+   ],
+   "answer": "nylig",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E08",
+   "type": "adjective_agreement",
+   "question": "den ___ bilen (selge)",
+   "questionNote": "bestimmte Form des Partizips",
+   "accepted": [
+    "solgte"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E09",
+   "type": "adjective_agreement",
+   "question": "et ___ bein (brekke)",
+   "questionNote": "unbestimmt, Neutrum",
+   "accepted": [
+    "brukket"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E10",
+   "type": "adjective_agreement",
+   "question": "de ___ pengene (samle inn)",
+   "questionNote": "bestimmt Plural",
+   "accepted": [
+    "innsamlede",
+    "innsamlete"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E11",
+   "type": "make_question",
+   "prompt": "Partizipialattribut",
+   "question": "Rapporten som ble publisert i går, er kritisk.",
+   "questionNote": "Forme in ein Partizipialattribut um.",
+   "accepted": [
+    "Den i går publiserte rapporten er kritisk."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E12",
+   "type": "make_question",
+   "prompt": "Relativsatz",
+   "question": "Den nylig oppussede leiligheten er dyr.",
+   "questionNote": "Forme in einen Relativsatz um.",
+   "accepted": [
+    "Leiligheten som nylig ble pusset opp, er dyr.",
+    "Leiligheten som nylig er pusset opp, er dyr.",
+    "Leiligheten som er pusset opp nylig, er dyr."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E13",
+   "type": "fix_error",
+   "question": "Vi fant den forsvunnet hunden.",
+   "accepted": [
+    "Vi fant den forsvunne hunden."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmte Form: forsvunne.",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E14",
+   "type": "fix_error",
+   "question": "Han har et brukne bein.",
+   "accepted": [
+    "Han har et brukket bein."
+   ],
+   "errorKind": "form",
+   "explanation": "Unbestimmt Neutrum: brukket.",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E15",
+   "type": "fix_error",
+   "question": "De nylig ansatt lærerne er unge.",
+   "accepted": [
+    "De nylig ansatte lærerne er unge."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmt Plural: ansatte.",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E16",
+   "type": "translate_to_no",
+   "question": "Die Polizei fand das gestohlene Fahrrad.",
+   "accepted": [
+    "Politiet fant den stjålne sykkelen.",
+    "Politiet fant sykkelen som var stjålet."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E17",
+   "type": "translate_to_no",
+   "question": "Das kürzlich eröffnete Museum ist sehr beliebt.",
+   "accepted": [
+    "Det nylig åpnede museet er veldig populært.",
+    "Det nylig åpnede museet er svært populært."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E18",
+   "type": "translate_to_no",
+   "question": "Die Befunde sind überraschend.",
+   "accepted": [
+    "Funnene er overraskende."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E19",
+   "type": "translate_to_de",
+   "question": "De i fjor ansatte lærerne får lønnsøkning.",
+   "accepted": [
+    "Die im letzten Jahr eingestellten Lehrer bekommen eine Gehaltserhöhung.",
+    "Die letztes Jahr eingestellten Lehrer bekommen eine Gehaltserhöhung."
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E20",
+   "type": "word_input",
+   "question": "Bericht",
+   "accepted": [
+    "rapport"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E21",
+   "type": "word_input",
+   "question": "renovieren",
+   "accepted": [
+    "pusse opp"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E22",
+   "type": "word_input",
+   "question": "verschwinden",
+   "accepted": [
+    "forsvinne"
+   ],
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M06-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Was wurde gefunden?",
+   "audio": "Den forrige uke stjålne Munch-grafikken er funnet.",
+   "options": [
+    "Eine gestohlene Munch-Grafik",
+    "Ein verschwundener Hund",
+    "Ein gestohlenes Auto"
+   ],
+   "answer": "Eine gestohlene Munch-Grafik"
+  },
+  {
+   "id": "B2-M06-L01-E24",
+   "type": "listen_choice",
+   "prompt": "Hat die Polizei Verdächtige?",
+   "audio": "Politiet har ingen mistenkte.",
+   "options": [
+    "Nein",
+    "Ja, zwei",
+    "Ja, einen"
+   ],
+   "answer": "Nein"
+  },
+  {
+   "id": "B2-M06-L01-E25",
+   "type": "dictation",
+   "audio": "Den nylig publiserte rapporten viser store forskjeller.",
+   "explanation": "Der kürzlich veröffentlichte Bericht zeigt große Unterschiede."
+  },
+  {
+   "id": "B2-M06-L01-E26",
+   "type": "dictation",
+   "audio": "Politiet fant den stjålne bilen i går.",
+   "explanation": "Die Polizei fand gestern das gestohlene Auto."
+  },
+  {
+   "id": "B2-M06-L01-E27",
+   "type": "write_message",
+   "task": "Schreibe eine kurze Zeitungsmeldung (50–70 Wörter) über ein gefundenes oder verschwundenes Objekt. Benutze mindestens drei erweiterte Partizipialattribute (den nylig …, det forsvunne …, den i går …).",
+   "useWords": [
+    "den stjålne",
+    "det forsvunne",
+    "den nylig …",
+    "den i går …"
+   ],
+   "sample": "Den forsvunne hunden «Bamse» er funnet. Den ni år gamle labradoren ble borte under en tur i Nordmarka for to uker siden. En nylig pensjonert skogsarbeider fant den sultne hunden ved en hytte i går kveld. Ifølge den i dag publiserte meldingen fra eieren er Bamse i god form. – Vi er så takknemlige for all hjelp, sier den lettede eieren.",
+   "criteria": [
+    "Mindestens drei Partizipialattribute.",
+    "Richtige Formen.",
+    "Nachrichtenstil."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B2-M06-L01-E28",
+   "type": "speak_record",
+   "text": "Den nylig oppussede leiligheten ble solgt i går.",
+   "translation": "Die kürzlich renovierte Wohnung wurde gestern verkauft."
+  }
+ ]
+}

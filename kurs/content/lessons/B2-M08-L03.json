@@ -1,0 +1,551 @@
+{
+ "id": "B2-M08-L03",
+ "level": "B2",
+ "module": 8,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Er stengt eller blir stengt? Zustand und Vorgang",
+ "objectives": [
+  "Zustandspassiv (være + Partizip) und Vorgangspassiv (bli + Partizip) unterscheiden",
+  "Schilder und Mitteilungen richtig verstehen",
+  "Die passende Passivform für Zustand oder Handlung wählen"
+ ],
+ "prerequisites": [
+  "B2-M08-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tilstandspassiv",
+   "title": "Zustandspassiv: være vs. bli",
+   "explanation": [
+    "være + Partizip = Zustand, Ergebnis (deutsch «sein»): Butikken er stengt. (Der Laden ist geschlossen.) – Bordet er dekket.",
+    "bli + Partizip = Vorgang, Handlung (deutsch «werden»): Butikken blir stengt klokka åtte. (Der Laden wird um acht geschlossen.)",
+    "Perfekt des Vorgangs: har blitt / er blitt: Butikken har blitt stengt. Beide Hilfsverben sind korrekt, «er blitt» ist etwas formeller.",
+    "Zustand in der Vergangenheit: var + Partizip: Døra var låst. (Die Tür war abgeschlossen.)",
+    "Achtung bei Schildern: «Stengt» = geschlossen (Zustand). «Stenges» = wird geschlossen (Ankündigung): Veien stenges i natt.",
+    "Das Partizip wird beim Zustand oft wie ein Adjektiv gebeugt: Butikkene er stengt. (unverändert) – Dørene er låst. – Vinduene er åpne (Adjektiv!)."
+   ],
+   "table": {
+    "head": [
+     "Zustand (være)",
+     "Vorgang (bli / -s)"
+    ],
+    "rows": [
+     [
+      "Døra er låst.",
+      "Døra blir låst hver kveld."
+     ],
+     [
+      "Veien er stengt.",
+      "Veien stenges i natt."
+     ],
+     [
+      "Billettene er utsolgt.",
+      "Billettene ble utsolgt på en time."
+     ],
+     [
+      "Huset var solgt.",
+      "Huset ble solgt i går."
+     ],
+     [
+      "Bordet er reservert.",
+      "Bordet blir reservert for deg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kontoret er stengt i julen.",
+     "de": "Das Büro ist über Weihnachten geschlossen."
+    },
+    {
+     "no": "Kontoret blir stengt klokka fire på fredager.",
+     "de": "Das Büro wird freitags um vier geschlossen."
+    },
+    {
+     "no": "Da vi kom, var alle billettene allerede solgt.",
+     "de": "Als wir kamen, waren alle Karten schon verkauft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Butikken blir stengt nå. (Schild an der Tür, Zustand)",
+     "right": "Butikken er stengt nå.",
+     "why": "Zustand: være."
+    },
+    {
+     "wrong": "Veien er stengt i natt fra klokka 22. (Ankündigung)",
+     "right": "Veien stenges i natt fra klokka 22.",
+     "why": "Zukünftiger Vorgang: s-Passiv/bli."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "låse",
+   "translation": "abschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "låser",
+    "preteritum": "låste",
+    "perfektum": "har låst"
+   },
+   "example": "Husk å låse døra!",
+   "exampleTranslation": "Denk daran, die Tür abzuschließen!"
+  },
+  {
+   "word": "stenge",
+   "translation": "schließen, sperren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stenger",
+    "preteritum": "stengte",
+    "perfektum": "har stengt"
+   },
+   "example": "Butikken stenger klokka ni.",
+   "exampleTranslation": "Der Laden schließt um neun."
+  },
+  {
+   "word": "reservere",
+   "translation": "reservieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reserverer",
+    "preteritum": "reserverte",
+    "perfektum": "har reservert"
+   },
+   "example": "Bordet er reservert.",
+   "exampleTranslation": "Der Tisch ist reserviert."
+  },
+  {
+   "word": "dekke",
+   "translation": "decken, abdecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "dekker",
+    "preteritum": "dekket",
+    "perfektum": "har dekket"
+   },
+   "example": "Bordet er dekket.",
+   "exampleTranslation": "Der Tisch ist gedeckt."
+  },
+  {
+   "word": "utsolgt",
+   "translation": "ausverkauft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utsolgt",
+    "plural": "utsolgte"
+   },
+   "example": "Konserten er utsolgt.",
+   "exampleTranslation": "Das Konzert ist ausverkauft."
+  },
+  {
+   "word": "opptatt",
+   "translation": "besetzt, beschäftigt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "opptatt",
+    "plural": "opptatte"
+   },
+   "example": "Toalettet er opptatt.",
+   "exampleTranslation": "Die Toilette ist besetzt."
+  },
+  {
+   "word": "skilt",
+   "gender": "n",
+   "translation": "Schild",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skiltet",
+    "indefPl": "skilt",
+    "defPl": "skiltene"
+   },
+   "example": "Det står på skiltet.",
+   "exampleTranslation": "Es steht auf dem Schild."
+  },
+  {
+   "word": "omkjøring",
+   "gender": "m",
+   "translation": "Umleitung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "omkjøringen",
+    "indefPl": "omkjøringer",
+    "defPl": "omkjøringene"
+   },
+   "example": "Det er omkjøring via Drammen.",
+   "exampleTranslation": "Es gibt eine Umleitung über Drammen."
+  },
+  {
+   "word": "vedlikehold",
+   "gender": "n",
+   "translation": "Wartung, Instandhaltung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Heisen er stengt på grunn av vedlikehold.",
+   "exampleTranslation": "Der Aufzug ist wegen Wartung außer Betrieb."
+  },
+  {
+   "word": "ute av drift",
+   "translation": "außer Betrieb",
+   "partOfSpeech": "phrase",
+   "example": "Automaten er ute av drift.",
+   "exampleTranslation": "Der Automat ist außer Betrieb."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Heisen er ute av drift.",
+   "de": "Der Aufzug ist außer Betrieb."
+  },
+  {
+   "no": "Tunnelen stenges hver natt i mai på grunn av vedlikehold.",
+   "de": "Der Tunnel wird im Mai jede Nacht wegen Wartung gesperrt."
+  },
+  {
+   "no": "Alle plassene er opptatt.",
+   "de": "Alle Plätze sind besetzt."
+  },
+  {
+   "no": "Huset ble solgt etter to visninger.",
+   "de": "Das Haus wurde nach zwei Besichtigungen verkauft."
+  },
+  {
+   "no": "Døra var ikke låst, så vi gikk inn.",
+   "de": "Die Tür war nicht abgeschlossen, also gingen wir hinein."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M08-L03-E01",
+   "type": "reading",
+   "title": "Oppslag i oppgangen",
+   "text": [
+    {
+     "no": "Kjære beboere!",
+     "de": "Liebe Bewohner!"
+    },
+    {
+     "no": "Heisen er ute av drift og blir reparert i løpet av uke 14.",
+     "de": "Der Aufzug ist außer Betrieb und wird im Laufe von Woche 14 repariert."
+    },
+    {
+     "no": "Vannet stenges onsdag fra klokka 9 til 13 på grunn av vedlikehold.",
+     "de": "Das Wasser wird am Mittwoch von 9 bis 13 Uhr wegen Wartung abgestellt."
+    },
+    {
+     "no": "Vaskerommet er stengt til arbeidet er ferdig.",
+     "de": "Die Waschküche ist geschlossen, bis die Arbeiten fertig sind."
+    },
+    {
+     "no": "Sykler som står i gangen, blir fjernet etter 1. mai.",
+     "de": "Fahrräder, die im Flur stehen, werden nach dem 1. Mai entfernt."
+    },
+    {
+     "no": "Hilsen styret",
+     "de": "Gruß, der Vorstand"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann wird das Wasser abgestellt?",
+     "options": [
+      "Mittwoch von 9 bis 13 Uhr",
+      "Den ganzen Mittwoch",
+      "Montag früh"
+     ],
+     "answer": "Mittwoch von 9 bis 13 Uhr"
+    },
+    {
+     "q": "Was passiert mit Fahrrädern im Flur?",
+     "options": [
+      "Sie werden nach dem 1. Mai entfernt.",
+      "Sie werden repariert.",
+      "Sie werden verkauft."
+     ],
+     "answer": "Sie werden nach dem 1. Mai entfernt."
+    },
+    {
+     "q": "Was beschreibt «Vaskerommet er stengt»?",
+     "options": [
+      "Einen Zustand",
+      "Einen zukünftigen Vorgang",
+      "Eine Bitte"
+     ],
+     "answer": "Einen Zustand"
+    }
+   ]
+  },
+  {
+   "id": "B2-M08-L03-E02",
+   "type": "choose_word",
+   "sentence": "Butikken ___ stengt nå. (Schild an der Tür)",
+   "sentenceTranslation": "Der Laden ist jetzt geschlossen.",
+   "options": [
+    "er",
+    "blir",
+    "ble"
+   ],
+   "answer": "er",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E03",
+   "type": "choose_word",
+   "sentence": "Veien ___ i natt fra klokka 22.",
+   "sentenceTranslation": "Die Straße wird heute Nacht ab 22 Uhr gesperrt.",
+   "options": [
+    "stenges",
+    "er stengt",
+    "stengt"
+   ],
+   "answer": "stenges",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E04",
+   "type": "choose_word",
+   "sentence": "Da vi kom, ___ billettene allerede solgt.",
+   "sentenceTranslation": "Als wir kamen, waren die Karten schon verkauft.",
+   "options": [
+    "var",
+    "ble",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E05",
+   "type": "choose_word",
+   "sentence": "Huset ___ solgt i går.",
+   "sentenceTranslation": "Das Haus wurde gestern verkauft.",
+   "options": [
+    "ble",
+    "var",
+    "er"
+   ],
+   "answer": "ble",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E06",
+   "type": "choose_word",
+   "sentence": "Automaten er ute av ___.",
+   "sentenceTranslation": "Der Automat ist außer Betrieb.",
+   "options": [
+    "drift",
+    "drive",
+    "bruk av"
+   ],
+   "answer": "drift",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E07",
+   "type": "choose_word",
+   "sentence": "Konserten er ___.",
+   "sentenceTranslation": "Das Konzert ist ausverkauft.",
+   "options": [
+    "utsolgt",
+    "utsalg",
+    "solgt ut seg"
+   ],
+   "answer": "utsolgt",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E08",
+   "type": "choose_word",
+   "prompt": "Schild",
+   "question": "Was bedeutet das Schild «Veien stenges kl. 22»?",
+   "questionLang": "de",
+   "options": [
+    "Die Straße wird um 22 Uhr gesperrt.",
+    "Die Straße ist seit 22 Uhr gesperrt.",
+    "Die Straße war um 22 Uhr gesperrt."
+   ],
+   "answer": "Die Straße wird um 22 Uhr gesperrt.",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E09",
+   "type": "choose_word",
+   "prompt": "Zustand",
+   "question": "Welcher Satz beschreibt einen Zustand?",
+   "questionLang": "de",
+   "options": [
+    "Bordet er dekket.",
+    "Bordet blir dekket.",
+    "Bordet dekkes."
+   ],
+   "answer": "Bordet er dekket.",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E10",
+   "type": "fix_error",
+   "question": "Toalettet blir opptatt. (jemand ist drin)",
+   "accepted": [
+    "Toalettet er opptatt."
+   ],
+   "errorKind": "form",
+   "explanation": "Zustand: er.",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E11",
+   "type": "fix_error",
+   "question": "Huset var solgt i går av megleren.",
+   "accepted": [
+    "Huset ble solgt i går av megleren."
+   ],
+   "errorKind": "form",
+   "explanation": "Vorgang mit Zeitpunkt und Agens: ble.",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E12",
+   "type": "fix_error",
+   "question": "Vannet er stengt på onsdag fra klokka 9. (Ankündigung)",
+   "accepted": [
+    "Vannet stenges på onsdag fra klokka 9.",
+    "Vannet blir stengt på onsdag fra klokka 9."
+   ],
+   "errorKind": "form",
+   "explanation": "Zukünftiger Vorgang.",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E13",
+   "type": "translate_to_no",
+   "question": "Das Büro ist über Weihnachten geschlossen.",
+   "accepted": [
+    "Kontoret er stengt i julen.",
+    "Kontoret er stengt i jula."
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E14",
+   "type": "translate_to_no",
+   "question": "Die Tür war nicht abgeschlossen.",
+   "accepted": [
+    "Døra var ikke låst.",
+    "Døren var ikke låst."
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E15",
+   "type": "translate_to_no",
+   "question": "Der Tisch ist reserviert.",
+   "accepted": [
+    "Bordet er reservert."
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E16",
+   "type": "translate_to_de",
+   "question": "Tunnelen stenges hver natt i mai på grunn av vedlikehold.",
+   "accepted": [
+    "Der Tunnel wird im Mai jede Nacht wegen Wartung gesperrt.",
+    "Der Tunnel wird im Mai jede Nacht wegen Wartungsarbeiten gesperrt."
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E17",
+   "type": "word_input",
+   "question": "Umleitung",
+   "accepted": [
+    "omkjøring"
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E18",
+   "type": "word_input",
+   "question": "außer Betrieb",
+   "accepted": [
+    "ute av drift"
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E19",
+   "type": "word_input",
+   "question": "Schild",
+   "accepted": [
+    "skilt"
+   ],
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M08-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was ist mit dem Aufzug?",
+   "audio": "Heisen er ute av drift og blir reparert i løpet av uke 14.",
+   "options": [
+    "Er ist außer Betrieb.",
+    "Er ist neu.",
+    "Er wird verkauft."
+   ],
+   "answer": "Er ist außer Betrieb."
+  },
+  {
+   "id": "B2-M08-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was ist geschlossen?",
+   "audio": "Vaskerommet er stengt til arbeidet er ferdig.",
+   "options": [
+    "Die Waschküche",
+    "Der Keller",
+    "Das Treppenhaus"
+   ],
+   "answer": "Die Waschküche"
+  },
+  {
+   "id": "B2-M08-L03-E22",
+   "type": "dictation",
+   "audio": "Kontoret er stengt i julen.",
+   "explanation": "Das Büro ist über Weihnachten geschlossen."
+  },
+  {
+   "id": "B2-M08-L03-E23",
+   "type": "dictation",
+   "audio": "Veien stenges i natt på grunn av vedlikehold.",
+   "explanation": "Die Straße wird heute Nacht wegen Wartung gesperrt."
+  },
+  {
+   "id": "B2-M08-L03-E24",
+   "type": "write_message",
+   "task": "Du bist im Vorstand deines Wohnhauses. Schreibe einen Aushang (50–70 Wörter) über Arbeiten im Haus. Benutze sowohl Zustandspassiv (er stengt, er ute av drift) als auch Vorgangspassiv (stenges, blir reparert, blir fjernet).",
+   "useWords": [
+    "er stengt",
+    "ute av drift",
+    "stenges",
+    "blir reparert",
+    "blir fjernet"
+   ],
+   "sample": "Kjære naboer! Garasjeporten er ødelagt og blir reparert på mandag. Fram til da er garasjen stengt, og bilene må stå på gata. Strømmen stenges tirsdag mellom klokka 10 og 12 fordi lyset i oppgangen skal byttes. Søppelrommet er dessverre fullt; ekstra søppel blir hentet torsdag. Gamle møbler i kjelleren blir fjernet etter 15. mai. Takk for forståelsen! Hilsen styret",
+   "criteria": [
+    "Beide Passivformen korrekt.",
+    "Klare Mitteilung."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B2-M08-L03-E25",
+   "type": "speak_record",
+   "text": "Butikken er stengt nå, men den blir åpnet igjen klokka ti.",
+   "translation": "Der Laden ist jetzt geschlossen, aber er wird um zehn wieder geöffnet."
+  }
+ ]
+}

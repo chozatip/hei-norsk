@@ -1,0 +1,516 @@
+{
+ "id": "B2-M10-L02",
+ "level": "B2",
+ "module": 10,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ta, slå, holde: Verben mit vielen Bedeutungen",
+ "objectives": [
+  "Häufige mehrdeutige Verben in festen Verbindungen verstehen",
+  "Die richtige Bedeutung aus dem Kontext erschließen",
+  "Feste Verbindungen mit ta, slå, holde und gå aktiv verwenden"
+ ],
+ "prerequisites": [
+  "B2-M10-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-polysemi",
+   "title": "Ein Verb – viele Bedeutungen",
+   "explanation": [
+    "ta: ta bussen (den Bus nehmen) – ta feil (sich irren) – ta det rolig (es ruhig angehen) – ta seg av (sich kümmern um) – ta opp (ansprechen; aufnehmen) – ta igjen (einholen).",
+    "slå: slå (schlagen) – slå på/av (einschalten/ausschalten) – slå opp (nachschlagen; Schluss machen) – slå seg ned (sich niederlassen) – slå til (zuschlagen, ein Angebot annehmen).",
+    "holde: holde (halten) – holde på med (beschäftigt sein mit) – holde ut (aushalten) – holde med (zustimmen; unterstützen, Sport) – holde seg (sich halten, bleiben).",
+    "gå: gå (gehen) – gå ut på (hinauslaufen auf) – gå an (möglich sein: Det går ikke an!) – gå ut (ablaufen: Fristen går ut) – gå opp for (klar werden: Det gikk opp for meg).",
+    "Tipp: Die Partikel entscheidet oft über die Bedeutung. Lerne immer Verb + Partikel + Beispielsatz."
+   ],
+   "table": {
+    "head": [
+     "Verbindung",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "ta feil",
+      "sich irren"
+     ],
+     [
+      "ta opp",
+      "ansprechen"
+     ],
+     [
+      "slå opp (med noen)",
+      "Schluss machen"
+     ],
+     [
+      "slå seg ned",
+      "sich niederlassen"
+     ],
+     [
+      "holde ut",
+      "aushalten"
+     ],
+     [
+      "holde med",
+      "zustimmen; Fan sein von"
+     ],
+     [
+      "det går ikke an",
+      "das geht nicht"
+     ],
+     [
+      "det gikk opp for meg",
+      "mir wurde klar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du tar feil – møtet er i morgen.",
+     "de": "Du irrst dich – die Besprechung ist morgen."
+    },
+    {
+     "no": "Jeg holder ikke ut denne støyen lenger!",
+     "de": "Ich halte diesen Lärm nicht mehr aus!"
+    },
+    {
+     "no": "Plutselig gikk det opp for meg at jeg hadde glemt passet.",
+     "de": "Plötzlich wurde mir klar, dass ich den Pass vergessen hatte."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg tar en feil.",
+     "right": "Jeg tar feil.",
+     "why": "ta feil ohne Artikel."
+    },
+    {
+     "wrong": "Hun slo opp i ordboka med ham.",
+     "right": "Hun slo opp med ham.",
+     "why": "Zwei Bedeutungen nicht mischen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ta feil",
+   "translation": "sich irren",
+   "partOfSpeech": "phrase",
+   "example": "Beklager, jeg tok feil.",
+   "exampleTranslation": "Entschuldigung, ich habe mich geirrt."
+  },
+  {
+   "word": "ta opp",
+   "translation": "ansprechen; aufnehmen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg vil ta opp et problem.",
+   "exampleTranslation": "Ich möchte ein Problem ansprechen."
+  },
+  {
+   "word": "ta seg av",
+   "translation": "sich kümmern um",
+   "partOfSpeech": "phrase",
+   "example": "Hvem tar seg av hunden?",
+   "exampleTranslation": "Wer kümmert sich um den Hund?"
+  },
+  {
+   "word": "slå opp",
+   "translation": "nachschlagen; Schluss machen",
+   "partOfSpeech": "phrase",
+   "example": "Hun slo opp med kjæresten.",
+   "exampleTranslation": "Sie hat mit ihrem Freund Schluss gemacht."
+  },
+  {
+   "word": "slå seg ned",
+   "translation": "sich niederlassen",
+   "partOfSpeech": "phrase",
+   "example": "De slo seg ned i Ålesund.",
+   "exampleTranslation": "Sie ließen sich in Ålesund nieder."
+  },
+  {
+   "word": "holde ut",
+   "translation": "aushalten",
+   "partOfSpeech": "phrase",
+   "example": "Jeg holder ikke ut mer!",
+   "exampleTranslation": "Ich halte es nicht mehr aus!"
+  },
+  {
+   "word": "holde med",
+   "translation": "zustimmen; Fan sein von",
+   "partOfSpeech": "phrase",
+   "example": "Jeg holder med Rosenborg.",
+   "exampleTranslation": "Ich bin Rosenborg-Fan."
+  },
+  {
+   "word": "gå an",
+   "translation": "möglich sein, angehen",
+   "partOfSpeech": "phrase",
+   "example": "Det går ikke an å parkere her.",
+   "exampleTranslation": "Hier zu parken, geht nicht."
+  },
+  {
+   "word": "gå opp for",
+   "translation": "klar werden",
+   "partOfSpeech": "phrase",
+   "example": "Det gikk opp for meg at hun hadde rett.",
+   "exampleTranslation": "Mir wurde klar, dass sie recht hatte."
+  },
+  {
+   "word": "slå til",
+   "translation": "zuschlagen (Angebot)",
+   "partOfSpeech": "phrase",
+   "example": "Tilbudet var så godt at vi slo til.",
+   "exampleTranslation": "Das Angebot war so gut, dass wir zugeschlagen haben."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kan du ta deg av barna i kveld?",
+   "de": "Kannst du dich heute Abend um die Kinder kümmern?"
+  },
+  {
+   "no": "Slå opp ordet i ordboka.",
+   "de": "Schlag das Wort im Wörterbuch nach."
+  },
+  {
+   "no": "Hva holder du på med?",
+   "de": "Womit bist du gerade beschäftigt?"
+  },
+  {
+   "no": "Fristen går ut på fredag.",
+   "de": "Die Frist läuft am Freitag ab."
+  },
+  {
+   "no": "Det går ikke an å behandle folk sånn!",
+   "de": "So kann man Leute nicht behandeln!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På pauserommet",
+   "situation": "Zwei Kolleginnen in der Kaffeepause.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kari",
+    "B": "Nina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva holder du på med for tiden?",
+     "translation": "Womit bist du zurzeit beschäftigt?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg prøver å holde ut til ferien. Den nye sjefen er umulig.",
+     "translation": "Ich versuche, bis zum Urlaub durchzuhalten. Der neue Chef ist unmöglich."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du tatt det opp med ham?",
+     "translation": "Hast du das mit ihm angesprochen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, men det gikk opp for meg i går at jeg må gjøre det.",
+     "translation": "Nein, aber gestern wurde mir klar, dass ich es tun muss."
+    },
+    {
+     "speaker": "A",
+     "text": "Ta det rolig, men ikke vent for lenge. Det går ikke an å ha det sånn.",
+     "translation": "Bleib ruhig, aber warte nicht zu lange. So kann es nicht weitergehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Du har rett. Jeg holder med deg.",
+     "translation": "Du hast recht. Ich stimme dir zu."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M10-L02-E01",
+   "type": "choose_word",
+   "sentence": "Du ___ feil – møtet er i morgen.",
+   "sentenceTranslation": "Du irrst dich – die Besprechung ist morgen.",
+   "options": [
+    "tar",
+    "gjør",
+    "har"
+   ],
+   "answer": "tar",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg holder ikke ___ denne støyen!",
+   "sentenceTranslation": "Ich halte diesen Lärm nicht aus!",
+   "options": [
+    "ut",
+    "med",
+    "på"
+   ],
+   "answer": "ut",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun slo ___ med kjæresten.",
+   "sentenceTranslation": "Sie hat mit ihrem Freund Schluss gemacht.",
+   "options": [
+    "opp",
+    "av",
+    "til"
+   ],
+   "answer": "opp",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det gikk ___ for meg at jeg hadde glemt passet.",
+   "sentenceTranslation": "Mir wurde klar, dass ich den Pass vergessen hatte.",
+   "options": [
+    "opp",
+    "an",
+    "ut"
+   ],
+   "answer": "opp",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hvem tar seg ___ hunden?",
+   "sentenceTranslation": "Wer kümmert sich um den Hund?",
+   "options": [
+    "av",
+    "om",
+    "til"
+   ],
+   "answer": "av",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E06",
+   "type": "choose_word",
+   "sentence": "Det går ikke ___ å parkere her.",
+   "sentenceTranslation": "Hier zu parken, geht nicht.",
+   "options": [
+    "an",
+    "ut",
+    "opp"
+   ],
+   "answer": "an",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E07",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «De slo seg ned i Bodø»?",
+   "questionLang": "de",
+   "options": [
+    "Sie ließen sich in Bodø nieder.",
+    "Sie schlugen sich in Bodø.",
+    "Sie fielen in Bodø hin."
+   ],
+   "answer": "Sie ließen sich in Bodø nieder.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Jeg holder med Brann»?",
+   "questionLang": "de",
+   "options": [
+    "Ich bin Fan von Brann.",
+    "Ich halte einen Brand.",
+    "Ich arbeite bei Brann."
+   ],
+   "answer": "Ich bin Fan von Brann.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Fristen går ut i morgen»?",
+   "questionLang": "de",
+   "options": [
+    "Die Frist läuft morgen ab.",
+    "Die Frist geht morgen spazieren.",
+    "Die Frist beginnt morgen."
+   ],
+   "answer": "Die Frist läuft morgen ab.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E10",
+   "type": "fix_error",
+   "question": "Beklager, jeg tok en feil.",
+   "accepted": [
+    "Beklager, jeg tok feil."
+   ],
+   "errorKind": "extra",
+   "explanation": "ta feil ohne Artikel.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E11",
+   "type": "fix_error",
+   "question": "Kan du ta deg om barna?",
+   "accepted": [
+    "Kan du ta deg av barna?"
+   ],
+   "errorKind": "preposition",
+   "explanation": "ta seg av.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg holder ikke av mer!",
+   "accepted": [
+    "Jeg holder ikke ut mer!"
+   ],
+   "errorKind": "preposition",
+   "explanation": "aushalten: holde ut.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich möchte ein Problem ansprechen.",
+   "accepted": [
+    "Jeg vil ta opp et problem.",
+    "Jeg vil gjerne ta opp et problem."
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E14",
+   "type": "translate_to_no",
+   "question": "Womit bist du gerade beschäftigt?",
+   "accepted": [
+    "Hva holder du på med?"
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das Angebot war so gut, dass wir zugeschlagen haben.",
+   "accepted": [
+    "Tilbudet var så godt at vi slo til."
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E16",
+   "type": "translate_to_de",
+   "question": "Det går ikke an å behandle folk sånn!",
+   "accepted": [
+    "So kann man Leute nicht behandeln!",
+    "Man kann Leute nicht so behandeln!"
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E17",
+   "type": "word_input",
+   "question": "sich irren",
+   "accepted": [
+    "ta feil"
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E18",
+   "type": "word_input",
+   "question": "aushalten",
+   "accepted": [
+    "holde ut"
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E19",
+   "type": "word_input",
+   "question": "sich niederlassen",
+   "accepted": [
+    "slå seg ned"
+   ],
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M10-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was versucht Nina?",
+   "audio": "Jeg prøver å holde ut til ferien.",
+   "options": [
+    "Bis zum Urlaub durchzuhalten",
+    "Einen neuen Job zu finden",
+    "Den Chef zu überzeugen"
+   ],
+   "answer": "Bis zum Urlaub durchzuhalten"
+  },
+  {
+   "id": "B2-M10-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was wurde Nina gestern klar?",
+   "audio": "I går gikk det opp for meg at jeg må snakke med ham.",
+   "options": [
+    "Dass sie mit dem Chef reden muss",
+    "Dass sie kündigen muss",
+    "Dass sie Urlaub braucht"
+   ],
+   "answer": "Dass sie mit dem Chef reden muss"
+  },
+  {
+   "id": "B2-M10-L02-E22",
+   "type": "dictation",
+   "audio": "Plutselig gikk det opp for meg at jeg tok feil.",
+   "explanation": "Plötzlich wurde mir klar, dass ich mich geirrt hatte."
+  },
+  {
+   "id": "B2-M10-L02-E23",
+   "type": "dictation",
+   "audio": "Kan du ta deg av hunden i helgen?",
+   "explanation": "Kannst du dich am Wochenende um den Hund kümmern?"
+  },
+  {
+   "id": "B2-M10-L02-E24",
+   "type": "open_question",
+   "task": "Schreibe zu jeder Verbindung einen eigenen Satz, der die Bedeutung klar macht: ta feil, ta opp, slå opp (Wörterbuch), slå opp (Beziehung), holde ut, gå an, gå opp for.",
+   "useWords": [
+    "ta feil",
+    "ta opp",
+    "slå opp",
+    "holde ut",
+    "gå an",
+    "gå opp for"
+   ],
+   "sample": "Jeg trodde det var tirsdag, men jeg tok feil. – På møtet tok jeg opp problemet med parkeringen. – Jeg slo opp ordet i ordboka. – Etter tre år slo hun opp med ham. – Jeg holder ikke ut varmen i Spania. – Det går ikke an å komme så sent. – Det gikk opp for meg at jeg hadde glemt bursdagen hennes.",
+   "criteria": [
+    "Sieben korrekte Sätze.",
+    "Bedeutung klar erkennbar."
+   ]
+  },
+  {
+   "id": "B2-M10-L02-E25",
+   "type": "speak_record",
+   "text": "Det gikk opp for meg at jeg tok feil, så jeg tok det opp med sjefen.",
+   "translation": "Mir wurde klar, dass ich mich geirrt hatte, also sprach ich es beim Chef an."
+  }
+ ]
+}

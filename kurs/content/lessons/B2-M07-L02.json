@@ -1,0 +1,601 @@
+{
+ "id": "B2-M07-L02",
+ "level": "B2",
+ "module": 7,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Klarspråk: Verben statt Substantive",
+ "objectives": [
+  "Nominalstil erkennen und in verständlichen Verbalstil umformen",
+  "Die norwegische Klarspråk-Tradition kennen",
+  "Je nach Textsorte den passenden Stil wählen"
+ ],
+ "prerequisites": [
+  "B2-M07-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-nominal-verbal",
+   "title": "Nominalstil und Verbalstil",
+   "explanation": [
+    "Nominalstil: viele Substantive und schwache Verben (foreta, gjennomføre, skje): «Det vil bli foretatt en vurdering av søknaden.»",
+    "Verbalstil: Handlung im Verb, klares Subjekt: «Vi vurderer søknaden.»",
+    "In Norwegen gibt es eine starke Klarspråk-Bewegung: Behörden sollen klar, aktiv und persönlich schreiben (du/vi statt man/det).",
+    "Typische Umformungen: foreta en vurdering → vurdere; gjennomføre en undersøkelse → undersøke; gi tilbakemelding → svare; ta en beslutning → bestemme; være i besittelse av → ha.",
+    "Nominalstil ist nicht immer falsch: In Überschriften, Fachtexten und Listen ist er kompakt und nützlich. In Briefen und E-Mails an Bürger wirkt er schwer und unpersönlich."
+   ],
+   "table": {
+    "head": [
+     "Nominalstil",
+     "Verbalstil"
+    ],
+    "rows": [
+     [
+      "foreta en vurdering av",
+      "vurdere"
+     ],
+     [
+      "gjennomføre en undersøkelse",
+      "undersøke"
+     ],
+     [
+      "ta en beslutning",
+      "bestemme"
+     ],
+     [
+      "gi tilbakemelding",
+      "svare, melde fra"
+     ],
+     [
+      "være i besittelse av",
+      "ha"
+     ],
+     [
+      "Det vil bli foretatt …",
+      "Vi …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det vil bli foretatt en kontroll av alle kjøretøy. → Vi kontrollerer alle bilene.",
+     "de": "Es wird eine Kontrolle aller Fahrzeuge durchgeführt. → Wir kontrollieren alle Autos."
+    },
+    {
+     "no": "Etter gjennomføring av kurset vil deltakerne motta kursbevis. → Når du har fullført kurset, får du kursbevis.",
+     "de": "Nach Durchführung des Kurses erhalten die Teilnehmer ein Zertifikat. → Wenn du den Kurs abgeschlossen hast, bekommst du ein Zertifikat."
+    },
+    {
+     "no": "Vi ber om tilbakemelding innen fredag. → Svar oss innen fredag.",
+     "de": "Wir bitten um Rückmeldung bis Freitag. → Antworte uns bis Freitag."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det ble tatt en beslutning om å foreta en endring.",
+     "right": "Vi bestemte oss for å endre det.",
+     "why": "Zu viel Nominalstil."
+    },
+    {
+     "wrong": "Man bes om å gi tilbakemelding.",
+     "right": "Gi oss beskjed.",
+     "why": "Persönlich und aktiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "foreta",
+   "translation": "vornehmen, durchführen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "foretar",
+    "preteritum": "foretok",
+    "perfektum": "har foretatt"
+   },
+   "example": "Politiet foretok en ransaking.",
+   "exampleTranslation": "Die Polizei nahm eine Durchsuchung vor."
+  },
+  {
+   "word": "gjennomføre",
+   "translation": "durchführen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjennomfører",
+    "preteritum": "gjennomførte",
+    "perfektum": "har gjennomført"
+   },
+   "example": "Vi gjennomførte prosjektet på tid.",
+   "exampleTranslation": "Wir haben das Projekt rechtzeitig durchgeführt."
+  },
+  {
+   "word": "fullføre",
+   "translation": "abschließen, vollenden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fullfører",
+    "preteritum": "fullførte",
+    "perfektum": "har fullført"
+   },
+   "example": "Hun fullførte studiet i fjor.",
+   "exampleTranslation": "Sie hat ihr Studium letztes Jahr abgeschlossen."
+  },
+  {
+   "word": "motta",
+   "translation": "erhalten, empfangen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mottar",
+    "preteritum": "mottok",
+    "perfektum": "har mottatt"
+   },
+   "example": "Vi har mottatt søknaden din.",
+   "exampleTranslation": "Wir haben deinen Antrag erhalten."
+  },
+  {
+   "word": "tilbakemelding",
+   "gender": "m",
+   "translation": "Rückmeldung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilbakemeldingen",
+    "indefPl": "tilbakemeldinger",
+    "defPl": "tilbakemeldingene"
+   },
+   "example": "Takk for tilbakemeldingen!",
+   "exampleTranslation": "Danke für die Rückmeldung!"
+  },
+  {
+   "word": "vurdering",
+   "gender": "m",
+   "translation": "Bewertung, Einschätzung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vurderingen",
+    "indefPl": "vurderinger",
+    "defPl": "vurderingene"
+   },
+   "example": "Vurderingen tar to uker.",
+   "exampleTranslation": "Die Bewertung dauert zwei Wochen."
+  },
+  {
+   "word": "beslutning",
+   "gender": "m",
+   "translation": "Entscheidung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beslutningen",
+    "indefPl": "beslutninger",
+    "defPl": "beslutningene"
+   },
+   "example": "Det var en vanskelig beslutning.",
+   "exampleTranslation": "Es war eine schwierige Entscheidung."
+  },
+  {
+   "word": "kursbevis",
+   "gender": "n",
+   "translation": "Kurszertifikat",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kursbeviset",
+    "indefPl": "kursbevis",
+    "defPl": "kursbevisene"
+   },
+   "example": "Alle deltakere får kursbevis.",
+   "exampleTranslation": "Alle Teilnehmer bekommen ein Zertifikat."
+  },
+  {
+   "word": "klarspråk",
+   "gender": "n",
+   "translation": "klare, verständliche Sprache (Behörden)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Kommunen satser på klarspråk.",
+   "exampleTranslation": "Die Gemeinde setzt auf verständliche Sprache."
+  },
+  {
+   "word": "byråkratisk",
+   "translation": "bürokratisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "byråkratisk",
+    "plural": "byråkratiske"
+   },
+   "example": "Brevet var veldig byråkratisk.",
+   "exampleTranslation": "Der Brief war sehr bürokratisch."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi har mottatt søknaden din og vurderer den nå.",
+   "de": "Wir haben deinen Antrag erhalten und prüfen ihn jetzt."
+  },
+  {
+   "no": "Gi oss beskjed hvis du ikke kan komme.",
+   "de": "Gib uns Bescheid, wenn du nicht kommen kannst."
+  },
+  {
+   "no": "Brevet var så byråkratisk at ingen forsto det.",
+   "de": "Der Brief war so bürokratisch, dass ihn niemand verstand."
+  },
+  {
+   "no": "Vi har bestemt oss for å flytte møtet.",
+   "de": "Wir haben beschlossen, die Besprechung zu verlegen."
+  },
+  {
+   "no": "Takk for rask tilbakemelding!",
+   "de": "Danke für die schnelle Rückmeldung!"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M07-L02-E01",
+   "type": "reading",
+   "title": "To versjoner av samme brev",
+   "text": [
+    {
+     "no": "Versjon A: Det vil bli foretatt en vurdering av Deres søknad om barnehageplass.",
+     "de": "Version A: Es wird eine Prüfung Ihres Antrags auf einen Kindergartenplatz vorgenommen."
+    },
+    {
+     "no": "Etter at vurderingen er gjennomført, vil det bli gitt melding om tildeling.",
+     "de": "Nach Durchführung der Prüfung wird über die Zuteilung Mitteilung gemacht."
+    },
+    {
+     "no": "Versjon B: Vi har fått søknaden din om barnehageplass, og vi vurderer den nå.",
+     "de": "Version B: Wir haben deinen Antrag auf einen Kindergartenplatz bekommen und prüfen ihn jetzt."
+    },
+    {
+     "no": "Du får svar fra oss innen 1. mai.",
+     "de": "Du bekommst bis zum 1. Mai eine Antwort von uns."
+    },
+    {
+     "no": "Har du spørsmål, kan du ringe oss på 22 33 44 55.",
+     "de": "Wenn du Fragen hast, kannst du uns unter 22 33 44 55 anrufen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welche Version ist im Klarspråk-Stil?",
+     "options": [
+      "Version B",
+      "Version A",
+      "Beide"
+     ],
+     "answer": "Version B"
+    },
+    {
+     "q": "Worum geht es im Brief?",
+     "options": [
+      "Um einen Kindergartenplatz",
+      "Um eine Wohnung",
+      "Um eine Stelle"
+     ],
+     "answer": "Um einen Kindergartenplatz"
+    },
+    {
+     "q": "Was hat Version A, was B nicht hat?",
+     "options": [
+      "Viele Substantive und Passiv",
+      "Eine Telefonnummer",
+      "Ein Datum"
+     ],
+     "answer": "Viele Substantive und Passiv"
+    }
+   ]
+  },
+  {
+   "id": "B2-M07-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi har ___ søknaden din.",
+   "sentenceTranslation": "Wir haben deinen Antrag erhalten.",
+   "options": [
+    "mottatt",
+    "mottok",
+    "motta"
+   ],
+   "answer": "mottatt",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E03",
+   "type": "choose_word",
+   "sentence": "Takk for rask ___!",
+   "sentenceTranslation": "Danke für die schnelle Rückmeldung!",
+   "options": [
+    "tilbakemelding",
+    "tilbakemelde",
+    "meldingtilbake"
+   ],
+   "answer": "tilbakemelding",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hun ___ studiet i fjor.",
+   "sentenceTranslation": "Sie hat ihr Studium letztes Jahr abgeschlossen.",
+   "options": [
+    "fullførte",
+    "fullført",
+    "fullfører seg"
+   ],
+   "answer": "fullførte",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det var en vanskelig ___.",
+   "sentenceTranslation": "Es war eine schwierige Entscheidung.",
+   "options": [
+    "beslutning",
+    "besluttelse",
+    "beslutt"
+   ],
+   "answer": "beslutning",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E06",
+   "type": "choose_word",
+   "sentence": "Brevet var veldig ___.",
+   "sentenceTranslation": "Der Brief war sehr bürokratisch.",
+   "options": [
+    "byråkratisk",
+    "byråkrati",
+    "byråkrat"
+   ],
+   "answer": "byråkratisk",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E07",
+   "type": "choose_word",
+   "sentence": "Politiet ___ en ransaking.",
+   "sentenceTranslation": "Die Polizei nahm eine Durchsuchung vor.",
+   "options": [
+    "foretok",
+    "foretatt",
+    "foretar seg"
+   ],
+   "answer": "foretok",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E08",
+   "type": "make_question",
+   "prompt": "Verbalstil",
+   "question": "Det vil bli foretatt en kontroll av billettene.",
+   "questionNote": "Forme in Verbalstil (aktiv, mit «vi») um.",
+   "accepted": [
+    "Vi kontrollerer billettene.",
+    "Vi kommer til å kontrollere billettene.",
+    "Vi skal kontrollere billettene."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E09",
+   "type": "make_question",
+   "prompt": "Verbalstil",
+   "question": "Vi ber om tilbakemelding innen fredag.",
+   "questionNote": "Forme in Verbalstil (Imperativ) um.",
+   "accepted": [
+    "Svar oss innen fredag.",
+    "Gi oss beskjed innen fredag.",
+    "Gi oss svar innen fredag."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E10",
+   "type": "make_question",
+   "prompt": "Verbalstil",
+   "question": "Det ble tatt en beslutning om flytting av kontoret.",
+   "questionNote": "Forme in Verbalstil (aktiv, mit «vi») um.",
+   "accepted": [
+    "Vi bestemte at kontoret skal flytte.",
+    "Vi har bestemt at kontoret skal flytte.",
+    "Vi bestemte oss for å flytte kontoret.",
+    "Vi har bestemt oss for å flytte kontoret."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E11",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welcher Satz entspricht dem Klarspråk-Ideal?",
+   "questionLang": "de",
+   "options": [
+    "Du får svar innen to uker.",
+    "Svar vil bli gitt innen to uker.",
+    "Det vil foreligge et svar innen to uker."
+   ],
+   "answer": "Du får svar innen to uker.",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E12",
+   "type": "choose_word",
+   "prompt": "Textsorte",
+   "question": "Wo ist Nominalstil sinnvoll?",
+   "questionLang": "de",
+   "options": [
+    "In einer Überschrift",
+    "In einer SMS an Freunde",
+    "Im Gespräch mit Kindern"
+   ],
+   "answer": "In einer Überschrift",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E13",
+   "type": "fix_error",
+   "question": "Det vil bli foretatt en vurdering av saken din.",
+   "accepted": [
+    "Vi vurderer saken din.",
+    "Vi skal vurdere saken din."
+   ],
+   "errorKind": "style",
+   "explanation": "Verbalstil, aktiv.",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E14",
+   "type": "fix_error",
+   "question": "Etter gjennomføring av kurset får du bevis.",
+   "accepted": [
+    "Når du har fullført kurset, får du bevis.",
+    "Når du har gjennomført kurset, får du bevis."
+   ],
+   "errorKind": "style",
+   "explanation": "Nebensatz statt Substantiv.",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E15",
+   "type": "fix_error",
+   "question": "Vi er i besittelse av dokumentene.",
+   "accepted": [
+    "Vi har dokumentene."
+   ],
+   "errorKind": "style",
+   "explanation": "være i besittelse av → ha.",
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E16",
+   "type": "translate_to_no",
+   "question": "Wir haben deinen Antrag erhalten.",
+   "accepted": [
+    "Vi har mottatt søknaden din.",
+    "Vi har fått søknaden din."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E17",
+   "type": "translate_to_no",
+   "question": "Gib uns Bescheid, wenn du nicht kommen kannst.",
+   "accepted": [
+    "Gi oss beskjed hvis du ikke kan komme.",
+    "Si fra hvis du ikke kan komme."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E18",
+   "type": "translate_to_no",
+   "question": "Es war eine schwierige Entscheidung.",
+   "accepted": [
+    "Det var en vanskelig beslutning."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E19",
+   "type": "translate_to_de",
+   "question": "Det vil bli foretatt en vurdering av Deres søknad.",
+   "accepted": [
+    "Es wird eine Prüfung Ihres Antrags vorgenommen.",
+    "Ihr Antrag wird geprüft."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E20",
+   "type": "word_input",
+   "question": "Rückmeldung",
+   "accepted": [
+    "tilbakemelding"
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E21",
+   "type": "word_input",
+   "question": "Entscheidung",
+   "accepted": [
+    "beslutning",
+    "avgjørelse"
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E22",
+   "type": "word_input",
+   "question": "abschließen (Studium)",
+   "accepted": [
+    "fullføre"
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M07-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Bis wann kommt die Antwort?",
+   "audio": "Du får svar fra oss innen 1. mai.",
+   "options": [
+    "Bis 1. Mai",
+    "Bis 1. März",
+    "In einer Woche"
+   ],
+   "answer": "Bis 1. Mai"
+  },
+  {
+   "id": "B2-M07-L02-E24",
+   "type": "listen_choice",
+   "prompt": "Welcher Stil ist das?",
+   "audio": "Vi har fått søknaden din, og vi vurderer den nå.",
+   "options": [
+    "Verbalstil",
+    "Nominalstil",
+    "Telegrammstil"
+   ],
+   "answer": "Verbalstil"
+  },
+  {
+   "id": "B2-M07-L02-E25",
+   "type": "dictation",
+   "audio": "Vi har mottatt søknaden din og vurderer den nå.",
+   "explanation": "Wir haben deinen Antrag erhalten und prüfen ihn jetzt."
+  },
+  {
+   "id": "B2-M07-L02-E26",
+   "type": "dictation",
+   "audio": "Gi oss beskjed hvis du ikke kan komme.",
+   "explanation": "Gib uns Bescheid, wenn du nicht kommen kannst."
+  },
+  {
+   "id": "B2-M07-L02-E27",
+   "type": "write_letter",
+   "task": "Schreibe diesen Behördenbrief in Klarspråk um (60–90 Wörter): «Det vil bli gjennomført vedlikehold av vannledningsnettet i Deres område i uke 12. I denne perioden vil det forekomme avbrudd i vannforsyningen. Det anmodes om at det foretas lagring av vann i forkant. Ved spørsmål bes det om at det tas kontakt med kundesenteret.»",
+   "useWords": [
+    "vi",
+    "du",
+    "aktive Verben",
+    "kurze Sätze",
+    "Imperativ"
+   ],
+   "sample": "Hei! I uke 12 reparerer vi vannledningene der du bor. Denne uka kan du derfor være uten vann i noen timer. Vi anbefaler at du fyller noen flasker og bøtter med vann før vi starter. Vi gjør vårt beste for at det skal gå så raskt som mulig. Har du spørsmål, kan du ringe kundesenteret vårt på 22 33 44 55. Takk for forståelsen!",
+   "criteria": [
+    "Aktiv und persönlich.",
+    "Keine Nominalketten.",
+    "Alle Informationen enthalten."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M07-L02-E28",
+   "type": "speak_record",
+   "text": "Vi har fått søknaden din, og du får svar innen to uker.",
+   "translation": "Wir haben deinen Antrag bekommen, und du bekommst in zwei Wochen eine Antwort."
+  }
+ ]
+}

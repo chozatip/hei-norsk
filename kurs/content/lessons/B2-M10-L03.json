@@ -1,0 +1,572 @@
+{
+ "id": "B2-M10-L03",
+ "level": "B2",
+ "module": 10,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Rar, snill, gift: falsche Freunde",
+ "objectives": [
+  "Häufige falsche Freunde zwischen Deutsch und Norwegisch erkennen",
+  "Homonyme (gleiche Form, andere Bedeutung) aus dem Kontext verstehen",
+  "Peinliche Missverständnisse vermeiden"
+ ],
+ "prerequisites": [
+  "B2-M10-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-homonym",
+   "title": "Falsche Freunde und Homonyme",
+   "explanation": [
+    "Falsche Freunde (Deutsch ≠ Norwegisch): rar = seltsam (nicht: selten → sjelden); snill = nett, lieb (nicht: schnell → rask); slem = gemein, böse (nicht: schlimm → ille); fersk = frisch; gift = verheiratet (aber auch: Gift; giftig = giftig).",
+    "Weitere: frisk = gesund (nicht: frisch → fersk) – fast = fest, fixiert (Bordet står fast); das deutsche «fast» = nesten – ille = schlimm.",
+    "Homonyme (gleiche Schreibung, andere Bedeutung): tak (Dach / Griff), vår (Frühling / unser), fly (Flugzeug / fliehen), lyse (leuchten / hell, Plural), rett (Gericht, Speise / richtig / Recht), lag (Mannschaft / Schicht).",
+    "Der Kontext klärt die Bedeutung: «Taket lekker» (Dach) – «Jeg fikk ikke tak i ham» (erreichen). «Vår er min favorittårstid» – «vår hund».",
+    "Tipp: Wenn ein norwegisches Wort genau wie ein deutsches aussieht, prüfe die Bedeutung lieber zweimal."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "heißt",
+     "nicht"
+    ],
+    "rows": [
+     [
+      "rar",
+      "seltsam",
+      "selten (sjelden)"
+     ],
+     [
+      "snill",
+      "nett, lieb",
+      "schnell (rask)"
+     ],
+     [
+      "slem",
+      "gemein",
+      "schlimm (ille)"
+     ],
+     [
+      "frisk",
+      "gesund",
+      "frisch (fersk)"
+     ],
+     [
+      "fast",
+      "fest",
+      "fast (nesten)"
+     ],
+     [
+      "gift",
+      "verheiratet; Gift",
+      "–"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Han er litt rar, men veldig snill.",
+     "de": "Er ist etwas seltsam, aber sehr nett."
+    },
+    {
+     "no": "Er du frisk igjen?",
+     "de": "Bist du wieder gesund?"
+    },
+    {
+     "no": "Vi har vært gift i tjue år.",
+     "de": "Wir sind seit zwanzig Jahren verheiratet."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bussen var veldig snill i dag. (gemeint: schnell)",
+     "right": "Bussen var veldig rask i dag.",
+     "why": "schnell = rask."
+    },
+    {
+     "wrong": "Brødet er friskt. (gemeint: frisch)",
+     "right": "Brødet er ferskt.",
+     "why": "frisch = fersk."
+    },
+    {
+     "wrong": "Jeg er fast ferdig. (gemeint: fast)",
+     "right": "Jeg er nesten ferdig.",
+     "why": "fast = nesten."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "rar",
+   "translation": "seltsam, komisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rart",
+    "plural": "rare"
+   },
+   "example": "For en rar lyd!",
+   "exampleTranslation": "Was für ein seltsames Geräusch!"
+  },
+  {
+   "word": "slem",
+   "translation": "gemein, böse",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "slemt",
+    "plural": "slemme"
+   },
+   "example": "Ikke vær slem mot broren din!",
+   "exampleTranslation": "Sei nicht gemein zu deinem Bruder!"
+  },
+  {
+   "word": "frisk",
+   "translation": "gesund",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "friskt",
+    "plural": "friske"
+   },
+   "example": "Er du frisk nå?",
+   "exampleTranslation": "Bist du jetzt gesund?"
+  },
+  {
+   "word": "fersk",
+   "translation": "frisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ferskt",
+    "plural": "ferske"
+   },
+   "example": "Vi kjøpte fersk fisk.",
+   "exampleTranslation": "Wir kauften frischen Fisch."
+  },
+  {
+   "word": "giftig",
+   "translation": "giftig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "giftig",
+    "plural": "giftige"
+   },
+   "example": "Soppen er giftig.",
+   "exampleTranslation": "Der Pilz ist giftig."
+  },
+  {
+   "word": "ille",
+   "translation": "schlimm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ille",
+    "plural": "ille"
+   },
+   "example": "Det var ikke så ille.",
+   "exampleTranslation": "Es war nicht so schlimm."
+  },
+  {
+   "word": "sjelden",
+   "translation": "selten",
+   "partOfSpeech": "adv",
+   "example": "Vi ser hverandre sjelden.",
+   "exampleTranslation": "Wir sehen uns selten."
+  },
+  {
+   "word": "nesten",
+   "translation": "fast, beinahe",
+   "partOfSpeech": "adv",
+   "example": "Jeg er nesten ferdig.",
+   "exampleTranslation": "Ich bin fast fertig."
+  },
+  {
+   "word": "rett",
+   "gender": "m",
+   "translation": "Gericht, Speise",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "retten",
+    "indefPl": "retter",
+    "defPl": "rettene"
+   },
+   "example": "Fårikål er en norsk rett.",
+   "exampleTranslation": "Fårikål ist ein norwegisches Gericht."
+  },
+  {
+   "word": "lag",
+   "gender": "n",
+   "translation": "Mannschaft; Schicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "laget",
+    "indefPl": "lag",
+    "defPl": "lagene"
+   },
+   "example": "Laget vant kampen.",
+   "exampleTranslation": "Die Mannschaft gewann das Spiel."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er rart at hun ikke har ringt.",
+   "de": "Es ist seltsam, dass sie nicht angerufen hat."
+  },
+  {
+   "no": "Barna har vært veldig snille i dag.",
+   "de": "Die Kinder waren heute sehr lieb."
+  },
+  {
+   "no": "Det er sjelden vi får så fint vær.",
+   "de": "Wir haben selten so schönes Wetter."
+  },
+  {
+   "no": "Vi fikk fersk fisk rett fra båten.",
+   "de": "Wir bekamen frischen Fisch direkt vom Boot."
+  },
+  {
+   "no": "Flyet til Bergen bruker en time, men toget bruker sju.",
+   "de": "Das Flugzeug nach Bergen braucht eine Stunde, aber der Zug sieben."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M10-L03-E01",
+   "type": "reading",
+   "title": "Misforståelser",
+   "text": [
+    {
+     "no": "Da Thomas kom til Norge, sa han til vertinnen: – Maten er veldig rar!",
+     "de": "Als Thomas nach Norwegen kam, sagte er zur Gastgeberin: – Das Essen ist sehr seltsam!"
+    },
+    {
+     "no": "Han mente at den var sjelden og spesiell, men hun ble fornærmet.",
+     "de": "Er meinte, dass es selten und besonders sei, aber sie war beleidigt."
+    },
+    {
+     "no": "Neste dag fortalte han at sjefen hans var veldig snill – han mente at han jobbet raskt.",
+     "de": "Am nächsten Tag erzählte er, dass sein Chef sehr nett sei – er meinte, dass er schnell arbeite."
+    },
+    {
+     "no": "Og da kollegaen var syk, spurte Thomas om hun var fersk igjen.",
+     "de": "Und als die Kollegin krank war, fragte Thomas, ob sie wieder «frisch» (gemeint: gesund) sei."
+    },
+    {
+     "no": "Nå ler de alle av det. Thomas sier: – Falske venner er de verste vennene!",
+     "de": "Jetzt lachen alle darüber. Thomas sagt: – Falsche Freunde sind die schlimmsten Freunde!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was wollte Thomas über das Essen sagen?",
+     "options": [
+      "Dass es selten und besonders ist",
+      "Dass es schlecht ist",
+      "Dass es kalt ist"
+     ],
+     "answer": "Dass es selten und besonders ist"
+    },
+    {
+     "q": "Was meinte er mit «snill» über den Chef?",
+     "options": [
+      "Dass er schnell arbeitet",
+      "Dass er nett ist",
+      "Dass er streng ist"
+     ],
+     "answer": "Dass er schnell arbeitet"
+    },
+    {
+     "q": "Welches Wort hätte er für «gesund» benutzen müssen?",
+     "options": [
+      "frisk",
+      "fersk",
+      "snill"
+     ],
+     "answer": "frisk"
+    }
+   ]
+  },
+  {
+   "id": "B2-M10-L03-E02",
+   "type": "choose_word",
+   "sentence": "Han er litt ___, men veldig hyggelig.",
+   "sentenceTranslation": "Er ist etwas seltsam, aber sehr freundlich.",
+   "options": [
+    "rar",
+    "sjelden",
+    "snill"
+   ],
+   "answer": "rar",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E03",
+   "type": "choose_word",
+   "sentence": "Vi ser hverandre ___.",
+   "sentenceTranslation": "Wir sehen uns selten.",
+   "options": [
+    "sjelden",
+    "rart",
+    "rar"
+   ],
+   "answer": "sjelden",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E04",
+   "type": "choose_word",
+   "sentence": "Er du ___ igjen etter influensaen?",
+   "sentenceTranslation": "Bist du nach der Grippe wieder gesund?",
+   "options": [
+    "frisk",
+    "fersk",
+    "fast"
+   ],
+   "answer": "frisk",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi kjøpte ___ brød.",
+   "sentenceTranslation": "Wir kauften frisches Brot.",
+   "options": [
+    "ferskt",
+    "friskt",
+    "snilt"
+   ],
+   "answer": "ferskt",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E06",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ ferdig.",
+   "sentenceTranslation": "Ich bin fast fertig.",
+   "options": [
+    "nesten",
+    "fast",
+    "snart"
+   ],
+   "answer": "nesten",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det var ikke så ___.",
+   "sentenceTranslation": "Es war nicht so schlimm.",
+   "options": [
+    "ille",
+    "slemt",
+    "slem"
+   ],
+   "answer": "ille",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E08",
+   "type": "choose_word",
+   "prompt": "Homonym",
+   "question": "Was bedeutet «Taket lekker»?",
+   "questionLang": "de",
+   "options": [
+    "Das Dach ist undicht.",
+    "Der Griff ist kaputt.",
+    "Der Dank ist groß."
+   ],
+   "answer": "Das Dach ist undicht.",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E09",
+   "type": "choose_word",
+   "prompt": "Homonym",
+   "question": "Was bedeutet «vår» in «Vår er fin i Norge»?",
+   "questionLang": "de",
+   "options": [
+    "Frühling",
+    "unser",
+    "wahr"
+   ],
+   "answer": "Frühling",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E10",
+   "type": "choose_word",
+   "prompt": "Falscher Freund",
+   "question": "Was bedeutet «Hun er gift»?",
+   "questionLang": "de",
+   "options": [
+    "Sie ist verheiratet.",
+    "Sie ist giftig.",
+    "Sie ist begabt."
+   ],
+   "answer": "Sie ist verheiratet.",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E11",
+   "type": "fix_error",
+   "question": "Toget var veldig snilt i dag. (gemeint: schnell)",
+   "accepted": [
+    "Toget var veldig raskt i dag."
+   ],
+   "errorKind": "word",
+   "explanation": "schnell = rask.",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E12",
+   "type": "fix_error",
+   "question": "Fisken er frisk fra i dag.",
+   "accepted": [
+    "Fisken er fersk fra i dag."
+   ],
+   "errorKind": "word",
+   "explanation": "frisch = fersk.",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E13",
+   "type": "fix_error",
+   "question": "Det skjer rart at vi ser nordlys her.",
+   "accepted": [
+    "Det skjer sjelden at vi ser nordlys her."
+   ],
+   "errorKind": "word",
+   "explanation": "selten = sjelden.",
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E14",
+   "type": "translate_to_no",
+   "question": "Was für ein seltsames Geräusch!",
+   "accepted": [
+    "For en rar lyd!",
+    "Hvilken rar lyd!"
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E15",
+   "type": "translate_to_no",
+   "question": "Sei nicht gemein zu deiner Schwester!",
+   "accepted": [
+    "Ikke vær slem mot søsteren din!",
+    "Ikke vær slem mot søstera di!"
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E16",
+   "type": "translate_to_no",
+   "question": "Wir sind seit zehn Jahren verheiratet.",
+   "accepted": [
+    "Vi har vært gift i ti år."
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E17",
+   "type": "translate_to_de",
+   "question": "Barna har vært veldig snille i dag.",
+   "accepted": [
+    "Die Kinder waren heute sehr lieb.",
+    "Die Kinder waren heute sehr brav."
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E18",
+   "type": "word_input",
+   "question": "selten",
+   "accepted": [
+    "sjelden"
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E19",
+   "type": "word_input",
+   "question": "gesund",
+   "accepted": [
+    "frisk"
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E20",
+   "type": "word_input",
+   "question": "frisch (Lebensmittel)",
+   "accepted": [
+    "fersk"
+   ],
+   "rule": "B2-homonym"
+  },
+  {
+   "id": "B2-M10-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie fand Thomas das Essen (laut Gastgeberin)?",
+   "audio": "Maten er veldig rar!",
+   "options": [
+    "Seltsam",
+    "Selten",
+    "Lecker"
+   ],
+   "answer": "Seltsam"
+  },
+  {
+   "id": "B2-M10-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was sagt Thomas am Ende?",
+   "audio": "Falske venner er de verste vennene!",
+   "options": [
+    "Falsche Freunde sind die schlimmsten Freunde.",
+    "Freunde sind wichtig.",
+    "Er hat keine Freunde."
+   ],
+   "answer": "Falsche Freunde sind die schlimmsten Freunde."
+  },
+  {
+   "id": "B2-M10-L03-E23",
+   "type": "dictation",
+   "audio": "Han er litt rar, men veldig snill.",
+   "explanation": "Er ist etwas seltsam, aber sehr nett."
+  },
+  {
+   "id": "B2-M10-L03-E24",
+   "type": "dictation",
+   "audio": "Vi kjøpte fersk fisk rett fra båten.",
+   "explanation": "Wir kauften frischen Fisch direkt vom Boot."
+  },
+  {
+   "id": "B2-M10-L03-E25",
+   "type": "open_question",
+   "task": "Schreibe 6 Sätze, die jeweils ein Paar falscher Freunde richtig verwenden: rar/sjelden, snill/rask, frisk/fersk, slem/ille, fast/nesten, gift (verheiratet).",
+   "useWords": [
+    "rar",
+    "sjelden",
+    "snill",
+    "rask",
+    "frisk",
+    "fersk",
+    "slem",
+    "ille",
+    "nesten",
+    "gift"
+   ],
+   "sample": "1. Det er rart at vi så sjelden ser hverandre. 2. Naboen er snill, og han sykler veldig raskt. 3. Jeg er frisk igjen og har kjøpt ferske jordbær. 4. Katten var slem mot hunden, men det var ikke så ille. 5. Bordet står fast, og jeg er nesten ferdig. 6. Søsteren min er gift med en nordmann.",
+   "criteria": [
+    "Alle Paare korrekt.",
+    "Sinnvolle Sätze."
+   ]
+  },
+  {
+   "id": "B2-M10-L03-E26",
+   "type": "speak_record",
+   "text": "Han er litt rar, men snill, og vi ser ham sjelden.",
+   "translation": "Er ist etwas seltsam, aber nett, und wir sehen ihn selten."
+  }
+ ]
+}

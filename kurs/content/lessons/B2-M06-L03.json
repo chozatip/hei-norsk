@@ -1,0 +1,536 @@
+{
+ "id": "B2-M06-L03",
+ "level": "B2",
+ "module": 6,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Sett utenfra: Partizipialphrasen",
+ "objectives": [
+  "Feste Partizipialphrasen wie «sett utenfra», «alt tatt i betraktning» verstehen und benutzen",
+  "Nebensätze durch kurze Partizipialphrasen ersetzen",
+  "Stil von Sachtexten erkennen"
+ ],
+ "prerequisites": [
+  "B2-M06-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-partisipp-frase",
+   "title": "Partizipialphrasen",
+   "explanation": [
+    "Eine Partizipialphrase ersetzt einen Nebensatz und macht den Text kompakter – vor allem in Sachtexten.",
+    "Feste Ausdrücke: sett utenfra (von außen betrachtet), sett i et historisk perspektiv, alt tatt i betraktning (alles in allem), regnet i kroner (in Kronen gerechnet), forutsatt at (vorausgesetzt), bortsett fra (abgesehen von), sammenlignet med (verglichen mit).",
+    "Mit Komma abgetrennt am Satzanfang, danach Inversion: Sett utenfra ser alt perfekt ut. – Sammenlignet med i fjor er prisene høyere.",
+    "Freie Phrasen (eher schriftlich): Født i Bergen, flyttet hun til Oslo som tjueåring. – Ferdig med arbeidet, gikk han hjem.",
+    "Achtung: Das Subjekt der Phrase muss dasselbe sein wie das des Hauptsatzes. Falsch: *Født i Bergen, flyttet familien hennes … (wenn sie gemeint ist)."
+   ],
+   "table": {
+    "head": [
+     "Phrase",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "sett utenfra",
+      "von außen betrachtet"
+     ],
+     [
+      "alt tatt i betraktning",
+      "alles in allem"
+     ],
+     [
+      "sammenlignet med",
+      "verglichen mit"
+     ],
+     [
+      "bortsett fra",
+      "abgesehen von"
+     ],
+     [
+      "regnet i kroner",
+      "in Kronen gerechnet"
+     ],
+     [
+      "født i …",
+      "geboren in …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Sett utenfra virker de lykkelige.",
+     "de": "Von außen betrachtet wirken sie glücklich."
+    },
+    {
+     "no": "Alt tatt i betraktning var det en vellykket tur.",
+     "de": "Alles in allem war es eine gelungene Tour."
+    },
+    {
+     "no": "Født i Tromsø, flyttet hun til Oslo som tjueåring.",
+     "de": "Geboren in Tromsø, zog sie mit zwanzig nach Oslo."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Sammenlignet med i fjor, prisene er høyere.",
+     "right": "Sammenlignet med i fjor er prisene høyere.",
+     "why": "Nach der Phrase: Inversion."
+    },
+    {
+     "wrong": "Bortsett av vær, var turen fin.",
+     "right": "Bortsett fra været var turen fin.",
+     "why": "bortsett fra."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sett utenfra",
+   "translation": "von außen betrachtet",
+   "partOfSpeech": "phrase",
+   "example": "Sett utenfra ser huset lite ut.",
+   "exampleTranslation": "Von außen betrachtet sieht das Haus klein aus."
+  },
+  {
+   "word": "alt tatt i betraktning",
+   "translation": "alles in allem",
+   "partOfSpeech": "phrase",
+   "example": "Alt tatt i betraktning er jeg fornøyd.",
+   "exampleTranslation": "Alles in allem bin ich zufrieden."
+  },
+  {
+   "word": "sammenlignet med",
+   "translation": "verglichen mit",
+   "partOfSpeech": "phrase",
+   "example": "Sammenlignet med Tyskland er Norge dyrt.",
+   "exampleTranslation": "Verglichen mit Deutschland ist Norwegen teuer."
+  },
+  {
+   "word": "bortsett fra",
+   "translation": "abgesehen von",
+   "partOfSpeech": "phrase",
+   "example": "Bortsett fra regnet var det en fin dag.",
+   "exampleTranslation": "Abgesehen vom Regen war es ein schöner Tag."
+  },
+  {
+   "word": "ta i betraktning",
+   "translation": "berücksichtigen",
+   "partOfSpeech": "phrase",
+   "example": "Vi må ta prisen i betraktning.",
+   "exampleTranslation": "Wir müssen den Preis berücksichtigen."
+  },
+  {
+   "word": "sammenligne",
+   "translation": "vergleichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sammenligner",
+    "preteritum": "sammenlignet",
+    "perfektum": "har sammenlignet"
+   },
+   "example": "Ikke sammenlign deg med andre.",
+   "exampleTranslation": "Vergleich dich nicht mit anderen."
+  },
+  {
+   "word": "virke",
+   "translation": "wirken, funktionieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "virker",
+    "preteritum": "virket",
+    "perfektum": "har virket"
+   },
+   "example": "Han virker sliten.",
+   "exampleTranslation": "Er wirkt müde."
+  },
+  {
+   "word": "perspektiv",
+   "gender": "n",
+   "translation": "Perspektive",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "perspektivet",
+    "indefPl": "perspektiver",
+    "defPl": "perspektivene"
+   },
+   "example": "Sett i et historisk perspektiv er dette nytt.",
+   "exampleTranslation": "Historisch gesehen ist das neu."
+  },
+  {
+   "word": "betraktning",
+   "gender": "m",
+   "translation": "Betrachtung, Erwägung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "betraktningen",
+    "indefPl": "betraktninger",
+    "defPl": "betraktningene"
+   },
+   "example": "Det er flere betraktninger å gjøre.",
+   "exampleTranslation": "Es gibt mehrere Erwägungen."
+  },
+  {
+   "word": "vellykket",
+   "translation": "gelungen, erfolgreich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vellykket",
+    "plural": "vellykkede"
+   },
+   "example": "Det var en vellykket kveld.",
+   "exampleTranslation": "Es war ein gelungener Abend."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Sammenlignet med andre land har Norge lav arbeidsledighet.",
+   "de": "Verglichen mit anderen Ländern hat Norwegen eine niedrige Arbeitslosigkeit."
+  },
+  {
+   "no": "Regnet i kroner er det en stor økning.",
+   "de": "In Kronen gerechnet ist es ein großer Anstieg."
+  },
+  {
+   "no": "Sett i et historisk perspektiv er dette en ny utvikling.",
+   "de": "Historisch gesehen ist das eine neue Entwicklung."
+  },
+  {
+   "no": "Bortsett fra noen små feil er oppgaven veldig bra.",
+   "de": "Abgesehen von ein paar kleinen Fehlern ist die Aufgabe sehr gut."
+  },
+  {
+   "no": "Ferdig med eksamen, dro hun rett på hytta.",
+   "de": "Mit der Prüfung fertig, fuhr sie direkt in die Hütte."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M06-L03-E01",
+   "type": "reading",
+   "title": "Et liv i to land",
+   "text": [
+    {
+     "no": "Født i Hamburg i 1965, kom Klaus til Norge som ung ingeniør.",
+     "de": "Geboren 1965 in Hamburg, kam Klaus als junger Ingenieur nach Norwegen."
+    },
+    {
+     "no": "Sett utenfra var det et modig valg, men for ham var det naturlig.",
+     "de": "Von außen betrachtet war es eine mutige Entscheidung, aber für ihn war es natürlich."
+    },
+    {
+     "no": "Sammenlignet med Hamburg var Stavanger liten og stille.",
+     "de": "Verglichen mit Hamburg war Stavanger klein und ruhig."
+    },
+    {
+     "no": "Bortsett fra været likte han alt med Norge fra første dag.",
+     "de": "Abgesehen vom Wetter mochte er vom ersten Tag an alles an Norwegen."
+    },
+    {
+     "no": "Alt tatt i betraktning angrer han ikke et sekund.",
+     "de": "Alles in allem bereut er keine Sekunde."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann wurde Klaus geboren?",
+     "options": [
+      "1965",
+      "1956",
+      "1985"
+     ],
+     "answer": "1965"
+    },
+    {
+     "q": "Was mochte er an Norwegen nicht?",
+     "options": [
+      "Das Wetter",
+      "Das Essen",
+      "Die Arbeit"
+     ],
+     "answer": "Das Wetter"
+    },
+    {
+     "q": "Bereut er seine Entscheidung?",
+     "options": [
+      "Nein, keine Sekunde",
+      "Ja, manchmal",
+      "Ja, sehr"
+     ],
+     "answer": "Nein, keine Sekunde"
+    }
+   ]
+  },
+  {
+   "id": "B2-M06-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ utenfra virker alt perfekt.",
+   "sentenceTranslation": "Von außen betrachtet wirkt alles perfekt.",
+   "options": [
+    "Sett",
+    "Sitt",
+    "Sette"
+   ],
+   "answer": "Sett",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E03",
+   "type": "choose_word",
+   "sentence": "Alt tatt i ___ var turen fin.",
+   "sentenceTranslation": "Alles in allem war die Tour schön.",
+   "options": [
+    "betraktning",
+    "betrakting",
+    "betrakte"
+   ],
+   "answer": "betraktning",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E04",
+   "type": "choose_word",
+   "sentence": "Sammenlignet med i fjor ___ prisene høyere.",
+   "sentenceTranslation": "Verglichen mit letztem Jahr sind die Preise höher.",
+   "options": [
+    "er",
+    "prisene er",
+    "var i morgen"
+   ],
+   "answer": "er",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E05",
+   "type": "choose_word",
+   "sentence": "Bortsett ___ regnet var det en fin dag.",
+   "sentenceTranslation": "Abgesehen vom Regen war es ein schöner Tag.",
+   "options": [
+    "fra",
+    "av",
+    "med"
+   ],
+   "answer": "fra",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var en ___ kveld.",
+   "sentenceTranslation": "Es war ein gelungener Abend.",
+   "options": [
+    "vellykket",
+    "vellykkede",
+    "velkommen"
+   ],
+   "answer": "vellykket",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E07",
+   "type": "choose_word",
+   "sentence": "Han ___ sliten.",
+   "sentenceTranslation": "Er wirkt müde.",
+   "options": [
+    "virker",
+    "verker",
+    "virket seg"
+   ],
+   "answer": "virker",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E08",
+   "type": "make_question",
+   "prompt": "Partizipialphrase",
+   "question": "Hvis man ser det utenfra, ser det enkelt ut.",
+   "questionNote": "Ersetze den Nebensatz durch eine Partizipialphrase.",
+   "accepted": [
+    "Sett utenfra ser det enkelt ut."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E09",
+   "type": "make_question",
+   "prompt": "Partizipialphrase",
+   "question": "Hvis vi sammenligner med i fjor, har vi solgt mer.",
+   "questionNote": "Ersetze den Nebensatz durch eine Partizipialphrase.",
+   "accepted": [
+    "Sammenlignet med i fjor har vi solgt mer."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E10",
+   "type": "make_question",
+   "prompt": "Partizipialphrase",
+   "question": "Når man tar alt i betraktning, var det et godt år.",
+   "questionNote": "Ersetze den Nebensatz durch eine Partizipialphrase.",
+   "accepted": [
+    "Alt tatt i betraktning var det et godt år."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E11",
+   "type": "fix_error",
+   "question": "Sett utenfra, huset ser lite ut.",
+   "accepted": [
+    "Sett utenfra ser huset lite ut."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach der Phrase: Inversion.",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E12",
+   "type": "fix_error",
+   "question": "Sammenlignet av Sverige er Norge dyrere.",
+   "accepted": [
+    "Sammenlignet med Sverige er Norge dyrere."
+   ],
+   "errorKind": "preposition",
+   "explanation": "sammenlignet med.",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E13",
+   "type": "fix_error",
+   "question": "Bortsett fra noen feil, oppgaven er bra.",
+   "accepted": [
+    "Bortsett fra noen feil er oppgaven bra."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach der Phrase: Inversion.",
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E14",
+   "type": "translate_to_no",
+   "question": "Alles in allem bin ich zufrieden.",
+   "accepted": [
+    "Alt tatt i betraktning er jeg fornøyd."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E15",
+   "type": "translate_to_no",
+   "question": "Verglichen mit Deutschland ist Norwegen teuer.",
+   "accepted": [
+    "Sammenlignet med Tyskland er Norge dyrt."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E16",
+   "type": "translate_to_no",
+   "question": "Abgesehen vom Wetter war es ein guter Urlaub.",
+   "accepted": [
+    "Bortsett fra været var det en god ferie."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E17",
+   "type": "translate_to_de",
+   "question": "Født i Tromsø, flyttet hun til Oslo som tjueåring.",
+   "accepted": [
+    "Geboren in Tromsø, zog sie mit zwanzig nach Oslo.",
+    "In Tromsø geboren, zog sie mit zwanzig nach Oslo."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E18",
+   "type": "word_input",
+   "question": "vergleichen",
+   "accepted": [
+    "sammenligne"
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E19",
+   "type": "word_input",
+   "question": "berücksichtigen",
+   "accepted": [
+    "ta i betraktning"
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E20",
+   "type": "word_input",
+   "question": "gelungen",
+   "accepted": [
+    "vellykket"
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M06-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie war Stavanger im Vergleich zu Hamburg?",
+   "audio": "Sammenlignet med Hamburg var Stavanger liten og stille.",
+   "options": [
+    "Klein und ruhig",
+    "Groß und laut",
+    "Teuer und modern"
+   ],
+   "answer": "Klein und ruhig"
+  },
+  {
+   "id": "B2-M06-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was sagt der letzte Satz?",
+   "audio": "Alt tatt i betraktning angrer han ikke et sekund.",
+   "options": [
+    "Er bereut nichts.",
+    "Er will zurück.",
+    "Er ist unsicher."
+   ],
+   "answer": "Er bereut nichts."
+  },
+  {
+   "id": "B2-M06-L03-E23",
+   "type": "dictation",
+   "audio": "Sett utenfra virker de lykkelige.",
+   "explanation": "Von außen betrachtet wirken sie glücklich."
+  },
+  {
+   "id": "B2-M06-L03-E24",
+   "type": "dictation",
+   "audio": "Alt tatt i betraktning var det en vellykket tur.",
+   "explanation": "Alles in allem war es eine gelungene Tour."
+  },
+  {
+   "id": "B2-M06-L03-E25",
+   "type": "write_essay",
+   "task": "Vergleiche das Leben in deinem Heimatland mit dem Leben in Norwegen (100–120 Wörter). Benutze mindestens vier Partizipialphrasen (sammenlignet med, sett utenfra, bortsett fra, alt tatt i betraktning, regnet i …).",
+   "useWords": [
+    "sammenlignet med",
+    "sett utenfra",
+    "bortsett fra",
+    "alt tatt i betraktning",
+    "Inversion"
+   ],
+   "sample": "Sammenlignet med Tyskland er Norge et lite land med mye natur. Sett utenfra virker nordmenn kanskje litt reserverte, men når man blir kjent med dem, er de varme og hjelpsomme. Regnet i euro er nesten alt dyrere i Norge, spesielt mat og alkohol. Til gjengjeld er lønningene høyere. Bortsett fra prisene og de mørke vintrene er hverdagen ganske lik: Man jobber, handler og henter barna i barnehagen. Friluftslivet er derimot mye viktigere i Norge. Alt tatt i betraktning trives jeg godt her, selv om jeg savner tysk brød.",
+   "criteria": [
+    "Vier Partizipialphrasen.",
+    "Inversion nach der Phrase.",
+    "Klarer Vergleich."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M06-L03-E26",
+   "type": "speak_record",
+   "text": "Sammenlignet med i fjor er prisene høyere, men alt tatt i betraktning går det bra.",
+   "translation": "Verglichen mit letztem Jahr sind die Preise höher, aber alles in allem geht es gut."
+  }
+ ]
+}

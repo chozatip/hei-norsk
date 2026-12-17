@@ -1,0 +1,540 @@
+{
+ "id": "B2-M06-L02",
+ "level": "B2",
+ "module": 6,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Smilende og syngende: das Präsenspartizip",
+ "objectives": [
+  "Das Präsenspartizip auf -ende bilden und verwenden",
+  "Feste Konstruktionen wie «komme gående» und «bli sittende» verstehen",
+  "Substantivierte Partizipien (de reisende) kennen"
+ ],
+ "prerequisites": [
+  "B2-M06-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-presens-partisipp",
+   "title": "Das Präsenspartizip (-ende)",
+   "explanation": [
+    "Bildung: Infinitiv + -nde bzw. -ende: smile → smilende, gå → gående, synge → syngende, le → leende.",
+    "Als Adjektiv, unveränderlich: en smilende jente, et sovende barn, de løpende hundene.",
+    "Adverbial (wie?): Hun kom gående. (Sie kam zu Fuß.) – Han kom løpende. (Er kam angerannt.) – Typisch mit komme.",
+    "bli + Partizip = bleiben, weiterhin: Hun ble sittende i bilen. (Sie blieb im Auto sitzen.) – Vi ble stående og prate. – Boka ble liggende på bordet.",
+    "Substantiviert: en reisende (Reisender), de studerende, en gående (Fußgänger), de pårørende (Angehörige).",
+    "Nicht übertreiben: Im Deutschen häufige Konstruktionen wie «der schnell wachsende Markt» sind auch norwegisch möglich (det raskt voksende markedet), aber in der Umgangssprache seltener."
+   ],
+   "table": {
+    "head": [
+     "Verwendung",
+     "Beispiel",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Adjektiv",
+      "et sovende barn",
+      "ein schlafendes Kind"
+     ],
+     [
+      "komme + P.",
+      "Han kom syklende.",
+      "Er kam mit dem Rad."
+     ],
+     [
+      "bli + P.",
+      "Vi ble sittende lenge.",
+      "Wir blieben lange sitzen."
+     ],
+     [
+      "Substantiv",
+      "de reisende",
+      "die Reisenden"
+     ],
+     [
+      "Adverb",
+      "Det er overraskende bra.",
+      "Es ist überraschend gut."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Et gråtende barn satt alene på benken.",
+     "de": "Ein weinendes Kind saß allein auf der Bank."
+    },
+    {
+     "no": "Hunden kom løpende da jeg ropte.",
+     "de": "Der Hund kam angerannt, als ich rief."
+    },
+    {
+     "no": "Alle reisende må vise pass.",
+     "de": "Alle Reisenden müssen ihren Pass zeigen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun ble sitte i bilen.",
+     "right": "Hun ble sittende i bilen.",
+     "why": "bli + Präsenspartizip."
+    },
+    {
+     "wrong": "en smilet jente",
+     "right": "en smilende jente",
+     "why": "Präsenspartizip: -ende."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "gråte",
+   "translation": "weinen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gråter",
+    "preteritum": "gråt",
+    "perfektum": "har grått"
+   },
+   "example": "Babyen gråt hele natta.",
+   "exampleTranslation": "Das Baby weinte die ganze Nacht."
+  },
+  {
+   "word": "rope",
+   "translation": "rufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "roper",
+    "preteritum": "ropte",
+    "perfektum": "har ropt"
+   },
+   "example": "Hun ropte på hunden.",
+   "exampleTranslation": "Sie rief nach dem Hund."
+  },
+  {
+   "word": "vokse",
+   "translation": "wachsen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vokser",
+    "preteritum": "vokste",
+    "perfektum": "har vokst"
+   },
+   "example": "Byen vokser raskt.",
+   "exampleTranslation": "Die Stadt wächst schnell."
+  },
+  {
+   "word": "prate",
+   "translation": "plaudern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "prater",
+    "preteritum": "pratet",
+    "perfektum": "har pratet"
+   },
+   "example": "Vi ble stående og prate.",
+   "exampleTranslation": "Wir blieben stehen und plauderten."
+  },
+  {
+   "word": "fotgjenger",
+   "gender": "m",
+   "translation": "Fußgänger(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fotgjengeren",
+    "indefPl": "fotgjengere",
+    "defPl": "fotgjengerne"
+   },
+   "example": "Fotgjengere må bruke fortauet.",
+   "exampleTranslation": "Fußgänger müssen den Bürgersteig benutzen."
+  },
+  {
+   "word": "de pårørende",
+   "translation": "die Angehörigen",
+   "partOfSpeech": "phrase",
+   "example": "De pårørende er varslet.",
+   "exampleTranslation": "Die Angehörigen sind benachrichtigt."
+  },
+  {
+   "word": "en reisende",
+   "translation": "ein(e) Reisende(r)",
+   "partOfSpeech": "phrase",
+   "example": "Alle reisende må vise billett.",
+   "exampleTranslation": "Alle Reisenden müssen ihre Fahrkarte zeigen."
+  },
+  {
+   "word": "overraskende",
+   "translation": "überraschend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "overraskende",
+    "plural": "overraskende"
+   },
+   "example": "Resultatet var overraskende godt.",
+   "exampleTranslation": "Das Ergebnis war überraschend gut."
+  },
+  {
+   "word": "irriterende",
+   "translation": "ärgerlich, nervig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "irriterende",
+    "plural": "irriterende"
+   },
+   "example": "Det er irriterende når bussen er sen.",
+   "exampleTranslation": "Es ist nervig, wenn der Bus spät ist."
+  },
+  {
+   "word": "avgjørende",
+   "translation": "entscheidend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "avgjørende",
+    "plural": "avgjørende"
+   },
+   "example": "Det var et avgjørende øyeblikk.",
+   "exampleTranslation": "Das war ein entscheidender Moment."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun kom syklende til jobb i regnet.",
+   "de": "Sie kam im Regen mit dem Rad zur Arbeit."
+  },
+  {
+   "no": "Vi ble sittende på kafeen til midnatt.",
+   "de": "Wir blieben bis Mitternacht im Café sitzen."
+  },
+  {
+   "no": "Nøklene ble liggende igjen på kjøkkenbenken.",
+   "de": "Die Schlüssel blieben auf der Küchenarbeitsplatte liegen."
+  },
+  {
+   "no": "Det er et raskt voksende marked.",
+   "de": "Es ist ein schnell wachsender Markt."
+  },
+  {
+   "no": "De pårørende fikk beskjed med en gang.",
+   "de": "Die Angehörigen wurden sofort benachrichtigt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter festen",
+   "situation": "Zwei Freunde sprechen am nächsten Tag über eine Party.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ola",
+    "B": "Siri"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når kom du hjem i går?",
+     "translation": "Wann bist du gestern nach Hause gekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Sent! Vi ble sittende og prate til tre.",
+     "translation": "Spät! Wir blieben bis drei sitzen und plauderten."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvordan kom du deg hjem?",
+     "translation": "Und wie bist du nach Hause gekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg kom gående. Det var overraskende varmt ute.",
+     "translation": "Ich bin zu Fuß gekommen. Es war überraschend warm draußen."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg så Per komme løpende etter bussen.",
+     "translation": "Ich habe Per hinter dem Bus herrennen sehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, jakka hans ble liggende igjen hos Lise, så han må hente den i dag.",
+     "translation": "Ja, seine Jacke ist bei Lise liegen geblieben, also muss er sie heute holen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M06-L02-E01",
+   "type": "choose_word",
+   "sentence": "Et ___ barn satt på benken.",
+   "sentenceTranslation": "Ein weinendes Kind saß auf der Bank.",
+   "options": [
+    "gråtende",
+    "grått",
+    "gråte"
+   ],
+   "answer": "gråtende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hunden kom ___ da jeg ropte.",
+   "sentenceTranslation": "Der Hund kam angerannt, als ich rief.",
+   "options": [
+    "løpende",
+    "løpt",
+    "å løpe"
+   ],
+   "answer": "løpende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi ble ___ på kafeen til midnatt.",
+   "sentenceTranslation": "Wir blieben bis Mitternacht im Café sitzen.",
+   "options": [
+    "sittende",
+    "sitte",
+    "sittet"
+   ],
+   "answer": "sittende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E04",
+   "type": "choose_word",
+   "sentence": "Alle ___ må vise pass.",
+   "sentenceTranslation": "Alle Reisenden müssen den Pass zeigen.",
+   "options": [
+    "reisende",
+    "reiser",
+    "reiste"
+   ],
+   "answer": "reisende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E05",
+   "type": "choose_word",
+   "sentence": "Resultatet var ___ godt.",
+   "sentenceTranslation": "Das Ergebnis war überraschend gut.",
+   "options": [
+    "overraskende",
+    "overrasket",
+    "overraske"
+   ],
+   "answer": "overraskende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E06",
+   "type": "choose_word",
+   "sentence": "Det var et ___ øyeblikk.",
+   "sentenceTranslation": "Das war ein entscheidender Moment.",
+   "options": [
+    "avgjørende",
+    "avgjort",
+    "avgjøre"
+   ],
+   "answer": "avgjørende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E07",
+   "type": "verb_conjugation",
+   "question": "synge → Präsenspartizip",
+   "questionLang": "de",
+   "questionNote": "Infinitiv + -nde",
+   "accepted": [
+    "syngende"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E08",
+   "type": "verb_conjugation",
+   "question": "gå → Präsenspartizip",
+   "questionLang": "de",
+   "questionNote": "Infinitiv + -ende",
+   "accepted": [
+    "gående"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E09",
+   "type": "verb_conjugation",
+   "question": "le → Präsenspartizip",
+   "questionLang": "de",
+   "questionNote": "Infinitiv + -ende",
+   "accepted": [
+    "leende"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E10",
+   "type": "fix_error",
+   "question": "Boka ble ligge på bordet.",
+   "accepted": [
+    "Boka ble liggende på bordet."
+   ],
+   "errorKind": "form",
+   "explanation": "bli + Präsenspartizip.",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E11",
+   "type": "fix_error",
+   "question": "Han kom løpt mot meg.",
+   "accepted": [
+    "Han kom løpende mot meg."
+   ],
+   "errorKind": "form",
+   "explanation": "komme + Präsenspartizip.",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E12",
+   "type": "fix_error",
+   "question": "Det er veldig irritert når toget er sent.",
+   "accepted": [
+    "Det er veldig irriterende når toget er sent."
+   ],
+   "errorKind": "form",
+   "explanation": "Eigenschaft der Sache: -ende.",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wir blieben stehen und plauderten.",
+   "accepted": [
+    "Vi ble stående og prate.",
+    "Vi ble stående og prate sammen."
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E14",
+   "type": "translate_to_no",
+   "question": "Sie kam zu Fuß.",
+   "accepted": [
+    "Hun kom gående."
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E15",
+   "type": "translate_to_no",
+   "question": "Die Angehörigen sind benachrichtigt.",
+   "accepted": [
+    "De pårørende er varslet.",
+    "De pårørende har fått beskjed."
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E16",
+   "type": "translate_to_de",
+   "question": "Nøklene ble liggende igjen på kjøkkenbenken.",
+   "accepted": [
+    "Die Schlüssel blieben auf der Küchenarbeitsplatte liegen.",
+    "Die Schlüssel sind auf der Arbeitsplatte liegen geblieben."
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E17",
+   "type": "word_input",
+   "question": "Fußgänger",
+   "accepted": [
+    "fotgjenger",
+    "gående"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E18",
+   "type": "word_input",
+   "question": "entscheidend",
+   "accepted": [
+    "avgjørende"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E19",
+   "type": "word_input",
+   "question": "weinen",
+   "accepted": [
+    "gråte"
+   ],
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M06-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie kam Siri nach Hause?",
+   "audio": "Jeg kom gående. Det var overraskende varmt ute.",
+   "options": [
+    "Zu Fuß",
+    "Mit dem Bus",
+    "Mit dem Taxi"
+   ],
+   "answer": "Zu Fuß"
+  },
+  {
+   "id": "B2-M06-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was hat Per vergessen?",
+   "audio": "Jakka hans ble liggende igjen hos Lise.",
+   "options": [
+    "Seine Jacke",
+    "Seinen Schlüssel",
+    "Sein Handy"
+   ],
+   "answer": "Seine Jacke"
+  },
+  {
+   "id": "B2-M06-L02-E22",
+   "type": "dictation",
+   "audio": "Hunden kom løpende da jeg ropte.",
+   "explanation": "Der Hund kam angerannt, als ich rief."
+  },
+  {
+   "id": "B2-M06-L02-E23",
+   "type": "dictation",
+   "audio": "Vi ble sittende og prate til midnatt.",
+   "explanation": "Wir blieben bis Mitternacht sitzen und plauderten."
+  },
+  {
+   "id": "B2-M06-L02-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe eine Szene auf einem Bahnhof, Markt oder Spielplatz (6–8 Sätze). Benutze mindestens fünf Präsenspartizipien (als Adjektiv, mit komme oder bli, substantiviert).",
+   "useWords": [
+    "-ende als Adjektiv",
+    "komme + -ende",
+    "bli + -ende",
+    "de reisende"
+   ],
+   "sample": "På Oslo S er det fullt av reisende. En stressende mann kommer løpende med en stor koffert. Ved kiosken står et smilende par og deler en kanelbolle. Et gråtende barn har mistet mammaen sin, men en vennlig vekter tar seg av det. To studenter blir sittende på en benk og spille gitar. Musikken er overraskende god, og flere reisende blir stående og høre på.",
+   "criteria": [
+    "Fünf Präsenspartizipien.",
+    "Lebendige Beschreibung."
+   ]
+  },
+  {
+   "id": "B2-M06-L02-E25",
+   "type": "speak_record",
+   "text": "Vi ble sittende og prate, og så kom han løpende inn.",
+   "translation": "Wir blieben sitzen und plauderten, und dann kam er hereingerannt."
+  }
+ ]
+}

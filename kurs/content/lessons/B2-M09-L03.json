@@ -1,0 +1,561 @@
+{
+ "id": "B2-M09-L03",
+ "level": "B2",
+ "module": 9,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Jobb, arbeid, yrke, stilling",
+ "objectives": [
+  "Bedeutungsnähe von Substantiven wie jobb/arbeid/yrke/stilling unterscheiden",
+  "Typische Kollokationen der Synonyme kennen",
+  "Wortwahl dem Kontext anpassen"
+ ],
+ "prerequisites": [
+  "B2-M09-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-synonym-subst",
+   "title": "Synonyme Substantive und ihre Kollokationen",
+   "explanation": [
+    "Arbeit: jobb (konkrete Arbeitsstelle, ugs.) – arbeid (Tätigkeit, allgemein; formeller) – yrke (Beruf) – stilling (Stelle, Position; in Anzeigen) – verv (Ehrenamt, Amt).",
+    "Kollokationen: søke på en stilling, ha en fast jobb, gå på jobb, utføre et arbeid, velge et yrke, ha et verv i foreningen.",
+    "Problem: problem (allgemein) – vanske (Schwierigkeit, oft Plural: vansker) – utfordring (Herausforderung, positiver) – trøbbel (ugs.: Ärger).",
+    "Ziel: mål (Ziel) – hensikt (Absicht, Zweck) – formål (Zweck, formell).",
+    "Tipp: In formellen Texten wirkt «utfordring» oft als höfliches Wort für «Problem»: Vi har noen utfordringer med økonomien."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Bedeutung",
+     "Kollokation"
+    ],
+    "rows": [
+     [
+      "jobb",
+      "Arbeitsstelle",
+      "ha en fast jobb"
+     ],
+     [
+      "arbeid",
+      "Arbeit, Tätigkeit",
+      "utføre et arbeid"
+     ],
+     [
+      "yrke",
+      "Beruf",
+      "velge yrke"
+     ],
+     [
+      "stilling",
+      "Stelle (Anzeige)",
+      "søke på en stilling"
+     ],
+     [
+      "utfordring",
+      "Herausforderung",
+      "møte en utfordring"
+     ],
+     [
+      "formål",
+      "Zweck",
+      "i dette formålet"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hun søkte på en stilling som rådgiver.",
+     "de": "Sie bewarb sich auf eine Stelle als Beraterin."
+    },
+    {
+     "no": "Hva er yrket ditt? – Jeg er sykepleier.",
+     "de": "Was ist dein Beruf? – Ich bin Krankenpfleger."
+    },
+    {
+     "no": "Prosjektet møtte flere utfordringer.",
+     "de": "Das Projekt stieß auf mehrere Herausforderungen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg søker på en jobb som lege. (Formell)",
+     "right": "Jeg søker på stillingen som lege.",
+     "why": "In Bewerbungen: stilling."
+    },
+    {
+     "wrong": "Han har mange problemer i matte.",
+     "right": "Han har store vansker i matte.",
+     "why": "Lernschwierigkeiten: vansker."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stilling",
+   "gender": "m",
+   "translation": "Stelle, Position",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stillingen",
+    "indefPl": "stillinger",
+    "defPl": "stillingene"
+   },
+   "example": "Stillingen er ledig fra mars.",
+   "exampleTranslation": "Die Stelle ist ab März frei."
+  },
+  {
+   "word": "yrke",
+   "gender": "n",
+   "translation": "Beruf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "yrket",
+    "indefPl": "yrker",
+    "defPl": "yrkene"
+   },
+   "example": "Læreryrket er krevende.",
+   "exampleTranslation": "Der Lehrerberuf ist anspruchsvoll."
+  },
+  {
+   "word": "verv",
+   "gender": "n",
+   "translation": "Ehrenamt, Amt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vervet",
+    "indefPl": "verv",
+    "defPl": "vervene"
+   },
+   "example": "Hun har et verv i idrettslaget.",
+   "exampleTranslation": "Sie hat ein Ehrenamt im Sportverein."
+  },
+  {
+   "word": "utfordring",
+   "gender": "m",
+   "translation": "Herausforderung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utfordringen",
+    "indefPl": "utfordringer",
+    "defPl": "utfordringene"
+   },
+   "example": "Det er en stor utfordring.",
+   "exampleTranslation": "Das ist eine große Herausforderung."
+  },
+  {
+   "word": "vanske",
+   "gender": "m",
+   "translation": "Schwierigkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vansken",
+    "indefPl": "vansker",
+    "defPl": "vanskene"
+   },
+   "example": "Han har lese- og skrivevansker.",
+   "exampleTranslation": "Er hat Lese- und Schreibschwierigkeiten."
+  },
+  {
+   "word": "hensikt",
+   "gender": "m",
+   "translation": "Absicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hensikten",
+    "indefPl": "hensikter",
+    "defPl": "hensiktene"
+   },
+   "example": "Det var ikke min hensikt å såre deg.",
+   "exampleTranslation": "Es war nicht meine Absicht, dich zu verletzen."
+  },
+  {
+   "word": "formål",
+   "gender": "n",
+   "translation": "Zweck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "formålet",
+    "indefPl": "formål",
+    "defPl": "formålene"
+   },
+   "example": "Pengene går til et godt formål.",
+   "exampleTranslation": "Das Geld geht an einen guten Zweck."
+  },
+  {
+   "word": "trøbbel",
+   "gender": "n",
+   "translation": "Ärger, Probleme (ugs.)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi fikk trøbbel med bilen.",
+   "exampleTranslation": "Wir hatten Ärger mit dem Auto."
+  },
+  {
+   "word": "utføre",
+   "translation": "ausführen, durchführen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utfører",
+    "preteritum": "utførte",
+    "perfektum": "har utført"
+   },
+   "example": "Arbeidet ble utført raskt.",
+   "exampleTranslation": "Die Arbeit wurde schnell ausgeführt."
+  },
+  {
+   "word": "fast jobb",
+   "translation": "feste Stelle",
+   "partOfSpeech": "phrase",
+   "example": "Endelig har jeg fast jobb!",
+   "exampleTranslation": "Endlich habe ich eine feste Stelle!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun har hatt mange jobber, men yrket hennes er snekker.",
+   "de": "Sie hatte viele Jobs, aber ihr Beruf ist Tischlerin."
+  },
+  {
+   "no": "Vi har en ledig stilling som prosjektleder.",
+   "de": "Wir haben eine freie Stelle als Projektleiter."
+  },
+  {
+   "no": "Han har et verv som kasserer i borettslaget.",
+   "de": "Er hat das Amt des Kassierers in der Wohnungsgenossenschaft."
+  },
+  {
+   "no": "Hva er formålet med møtet?",
+   "de": "Was ist der Zweck der Besprechung?"
+  },
+  {
+   "no": "Det var aldri hensikten å skape trøbbel.",
+   "de": "Es war nie die Absicht, Ärger zu machen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M09-L03-E01",
+   "type": "reading",
+   "title": "Ledig stilling",
+   "text": [
+    {
+     "no": "Kommunen har ledig fast stilling som rådgiver i 100 % fra 1. mars.",
+     "de": "Die Gemeinde hat ab 1. März eine feste Vollzeitstelle als Berater/in zu besetzen."
+    },
+    {
+     "no": "Arbeidet består i å følge opp nyankomne flyktninger.",
+     "de": "Die Arbeit besteht darin, neu angekommene Geflüchtete zu begleiten."
+    },
+    {
+     "no": "Formålet er at de raskt skal komme i arbeid eller utdanning.",
+     "de": "Ziel ist, dass sie schnell in Arbeit oder Ausbildung kommen."
+    },
+    {
+     "no": "Vi søker deg som liker utfordringer og har erfaring fra lignende yrker.",
+     "de": "Wir suchen dich, wenn du Herausforderungen magst und Erfahrung aus ähnlichen Berufen hast."
+    },
+    {
+     "no": "Søknadsfrist: 15. januar.",
+     "de": "Bewerbungsfrist: 15. Januar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welche Art Stelle ist es?",
+     "options": [
+      "Eine feste Vollzeitstelle",
+      "Eine befristete Teilzeitstelle",
+      "Ein Ehrenamt"
+     ],
+     "answer": "Eine feste Vollzeitstelle"
+    },
+    {
+     "q": "Was ist der Zweck der Arbeit?",
+     "options": [
+      "Geflüchtete schnell in Arbeit oder Ausbildung bringen",
+      "Neue Wohnungen bauen",
+      "Steuern einziehen"
+     ],
+     "answer": "Geflüchtete schnell in Arbeit oder Ausbildung bringen"
+    },
+    {
+     "q": "Wann ist die Bewerbungsfrist?",
+     "options": [
+      "15. Januar",
+      "1. März",
+      "15. März"
+     ],
+     "answer": "15. Januar"
+    }
+   ]
+  },
+  {
+   "id": "B2-M09-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hun søkte på en ___ som rådgiver.",
+   "sentenceTranslation": "Sie bewarb sich auf eine Stelle als Beraterin.",
+   "options": [
+    "stilling",
+    "yrke",
+    "verv"
+   ],
+   "answer": "stilling",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hva er ___ ditt?",
+   "sentenceTranslation": "Was ist dein Beruf?",
+   "options": [
+    "yrket",
+    "stillingen",
+    "jobben din"
+   ],
+   "answer": "yrket",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E04",
+   "type": "choose_word",
+   "sentence": "Han har et ___ som kasserer i foreningen.",
+   "sentenceTranslation": "Er hat das Amt des Kassierers im Verein.",
+   "options": [
+    "verv",
+    "yrke",
+    "stilling"
+   ],
+   "answer": "verv",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E05",
+   "type": "choose_word",
+   "sentence": "Pengene går til et godt ___.",
+   "sentenceTranslation": "Das Geld geht an einen guten Zweck.",
+   "options": [
+    "formål",
+    "hensikt",
+    "mål"
+   ],
+   "answer": "formål",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var ikke min ___ å såre deg.",
+   "sentenceTranslation": "Es war nicht meine Absicht, dich zu verletzen.",
+   "options": [
+    "hensikt",
+    "formål",
+    "mening"
+   ],
+   "answer": "hensikt",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E07",
+   "type": "choose_word",
+   "sentence": "Endelig har jeg fast ___!",
+   "sentenceTranslation": "Endlich habe ich eine feste Stelle!",
+   "options": [
+    "jobb",
+    "yrke",
+    "verv"
+   ],
+   "answer": "jobb",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E08",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welches Wort ist in einer Stellenanzeige üblich?",
+   "questionLang": "de",
+   "options": [
+    "stilling",
+    "jobb",
+    "trøbbel"
+   ],
+   "answer": "stilling",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E09",
+   "type": "choose_word",
+   "prompt": "Konnotation",
+   "question": "Welches Wort klingt am positivsten?",
+   "questionLang": "de",
+   "options": [
+    "utfordring",
+    "problem",
+    "trøbbel"
+   ],
+   "answer": "utfordring",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E10",
+   "type": "fix_error",
+   "question": "Vi har en ledig yrke som lærer.",
+   "accepted": [
+    "Vi har en ledig stilling som lærer."
+   ],
+   "errorKind": "word",
+   "explanation": "Freie Stelle: stilling.",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E11",
+   "type": "fix_error",
+   "question": "Hun har et verv som lege på sykehuset.",
+   "accepted": [
+    "Hun har en stilling som lege på sykehuset."
+   ],
+   "errorKind": "word",
+   "explanation": "verv = Ehrenamt.",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E12",
+   "type": "fix_error",
+   "question": "Prosjektet har noen trøbler med budsjettet. (Bericht)",
+   "accepted": [
+    "Prosjektet har noen utfordringer med budsjettet."
+   ],
+   "errorKind": "style",
+   "explanation": "Formell: utfordringer.",
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E13",
+   "type": "translate_to_no",
+   "question": "Das ist eine große Herausforderung.",
+   "accepted": [
+    "Det er en stor utfordring."
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E14",
+   "type": "translate_to_no",
+   "question": "Was ist der Zweck der Besprechung?",
+   "accepted": [
+    "Hva er formålet med møtet?",
+    "Hva er hensikten med møtet?"
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E15",
+   "type": "translate_to_no",
+   "question": "Der Lehrerberuf ist anspruchsvoll.",
+   "accepted": [
+    "Læreryrket er krevende."
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E16",
+   "type": "translate_to_de",
+   "question": "Hun har hatt mange jobber, men yrket hennes er snekker.",
+   "accepted": [
+    "Sie hatte viele Jobs, aber ihr Beruf ist Tischlerin."
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E17",
+   "type": "word_input",
+   "question": "Ehrenamt",
+   "accepted": [
+    "verv"
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E18",
+   "type": "word_input",
+   "question": "Absicht",
+   "accepted": [
+    "hensikt"
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E19",
+   "type": "word_input",
+   "question": "Herausforderung",
+   "accepted": [
+    "utfordring"
+   ],
+   "rule": "B2-synonym-subst"
+  },
+  {
+   "id": "B2-M09-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Ab wann ist die Stelle frei?",
+   "audio": "Kommunen har ledig fast stilling som rådgiver fra 1. mars.",
+   "options": [
+    "Ab 1. März",
+    "Ab 1. Januar",
+    "Sofort"
+   ],
+   "answer": "Ab 1. März"
+  },
+  {
+   "id": "B2-M09-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wen sucht die Gemeinde?",
+   "audio": "Vi søker deg som liker utfordringer.",
+   "options": [
+    "Jemanden, der Herausforderungen mag",
+    "Jemanden ohne Erfahrung",
+    "Einen Studenten"
+   ],
+   "answer": "Jemanden, der Herausforderungen mag"
+  },
+  {
+   "id": "B2-M09-L03-E22",
+   "type": "dictation",
+   "audio": "Hun søkte på en stilling som rådgiver.",
+   "explanation": "Sie bewarb sich auf eine Stelle als Beraterin."
+  },
+  {
+   "id": "B2-M09-L03-E23",
+   "type": "dictation",
+   "audio": "Prosjektet møtte flere utfordringer.",
+   "explanation": "Das Projekt stieß auf mehrere Herausforderungen."
+  },
+  {
+   "id": "B2-M09-L03-E24",
+   "type": "write_message",
+   "task": "Stelle dich in einem Netzwerk-Forum vor (60–80 Wörter): Beruf, aktuelle Stelle, frühere Jobs, ein Ehrenamt und eine berufliche Herausforderung. Benutze yrke, stilling, jobb, verv und utfordring korrekt.",
+   "useWords": [
+    "yrke",
+    "stilling",
+    "jobb",
+    "verv",
+    "utfordring"
+   ],
+   "sample": "Hei! Jeg heter Katrin og er ingeniør av yrke. Nå har jeg en fast stilling som prosjektleder i et byggefirma i Trondheim. Tidligere har jeg hatt flere jobber i Tyskland, blant annet i en bilfabrikk. Ved siden av jobben har jeg et verv som leder i det lokale skiløperlaget. Min største utfordring nå er å lede møter på norsk, men det blir bedre for hver uke!",
+   "criteria": [
+    "Alle fünf Wörter korrekt.",
+    "Natürlicher Text."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "B2-M09-L03-E25",
+   "type": "speak_record",
+   "text": "Yrket mitt er lærer, men nå har jeg en stilling som rådgiver.",
+   "translation": "Mein Beruf ist Lehrer, aber jetzt habe ich eine Stelle als Berater."
+  }
+ ]
+}

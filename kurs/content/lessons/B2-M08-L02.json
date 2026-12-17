@@ -1,0 +1,570 @@
+{
+ "id": "B2-M08-L02",
+ "level": "B2",
+ "module": 8,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Få bilen reparert: etwas machen lassen",
+ "objectives": [
+  "Kausative Konstruktionen mit «få» + Partizip bilden",
+  "«la» + Infinitiv für «lassen» verwenden",
+  "Unterschied zwischen «få gjort» und «la gjøre» verstehen"
+ ],
+ "prerequisites": [
+  "B2-M08-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-kausativ",
+   "title": "Etwas machen lassen: få og la",
+   "explanation": [
+    "få + Objekt + Partizip: Jemand anderes erledigt etwas für mich (oder ich schaffe es endlich): Jeg må få reparert bilen. (Ich muss das Auto reparieren lassen.) – Vi fikk malt huset i fjor.",
+    "Wortstellung: Objekt kann vor oder nach dem Partizip stehen: få bilen reparert / få reparert bilen. Bei Pronomen: få den reparert.",
+    "«få gjort noe» heißt auch: es endlich schaffen: Jeg fikk ikke gjort noe i dag. (Ich habe heute nichts geschafft.) – Fikk du sagt fra? (Hast du Bescheid sagen können?)",
+    "la + Infinitiv = lassen (erlauben/veranlassen): La meg hjelpe deg. – Hun lot håret vokse. – Han lot seg overtale. (Er ließ sich überreden.)",
+    "Im Deutschen heißt beides «lassen». Norwegisch: Dienstleistung → få + Partizip; Erlaubnis/Geschehenlassen → la + Infinitiv."
+   ],
+   "table": {
+    "head": [
+     "Bedeutung",
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Dienstleistung",
+      "Jeg fikk klippet håret.",
+      "Ich habe mir die Haare schneiden lassen."
+     ],
+     [
+      "schaffen",
+      "Jeg fikk ikke ringt.",
+      "Ich bin nicht zum Anrufen gekommen."
+     ],
+     [
+      "erlauben",
+      "La meg prøve!",
+      "Lass mich versuchen!"
+     ],
+     [
+      "geschehen lassen",
+      "Han lot døra stå åpen.",
+      "Er ließ die Tür offen stehen."
+     ],
+     [
+      "sich … lassen",
+      "Hun lot seg ikke lure.",
+      "Sie ließ sich nicht täuschen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi må få sjekket bremsene før turen.",
+     "de": "Wir müssen vor der Fahrt die Bremsen prüfen lassen."
+    },
+    {
+     "no": "La barna leke ute litt til.",
+     "de": "Lass die Kinder noch ein bisschen draußen spielen."
+    },
+    {
+     "no": "Fikk du sendt e-posten?",
+     "de": "Hast du die E-Mail schicken können?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg lot reparere bilen.",
+     "right": "Jeg fikk reparert bilen.",
+     "why": "Dienstleistung: få + Partizip."
+    },
+    {
+     "wrong": "Jeg fikk klippe håret.",
+     "right": "Jeg fikk klippet håret.",
+     "why": "få + Partizip, nicht Infinitiv."
+    },
+    {
+     "wrong": "La meg å hjelpe.",
+     "right": "La meg hjelpe.",
+     "why": "Nach la: ohne å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "klippe",
+   "translation": "schneiden (Haare, Rasen)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klipper",
+    "preteritum": "klippet",
+    "perfektum": "har klippet"
+   },
+   "example": "Jeg må klippe plenen.",
+   "exampleTranslation": "Ich muss den Rasen mähen."
+  },
+  {
+   "word": "la",
+   "translation": "lassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lar",
+    "preteritum": "lot",
+    "perfektum": "har latt"
+   },
+   "example": "La meg tenke på det.",
+   "exampleTranslation": "Lass mich darüber nachdenken."
+  },
+  {
+   "word": "overtale",
+   "translation": "überreden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overtaler",
+    "preteritum": "overtalte",
+    "perfektum": "har overtalt"
+   },
+   "example": "Hun lot seg overtale.",
+   "exampleTranslation": "Sie ließ sich überreden."
+  },
+  {
+   "word": "lure",
+   "translation": "täuschen, hereinlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer",
+    "preteritum": "lurte",
+    "perfektum": "har lurt"
+   },
+   "example": "Ikke la deg lure!",
+   "exampleTranslation": "Lass dich nicht täuschen!"
+  },
+  {
+   "word": "sjekke",
+   "translation": "prüfen, checken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sjekker",
+    "preteritum": "sjekket",
+    "perfektum": "har sjekket"
+   },
+   "example": "Vi må få sjekket bilen.",
+   "exampleTranslation": "Wir müssen das Auto prüfen lassen."
+  },
+  {
+   "word": "verksted",
+   "gender": "n",
+   "translation": "Werkstatt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "verkstedet",
+    "indefPl": "verksteder",
+    "defPl": "verkstedene"
+   },
+   "example": "Bilen står på verkstedet.",
+   "exampleTranslation": "Das Auto steht in der Werkstatt."
+  },
+  {
+   "word": "frisør",
+   "gender": "m",
+   "translation": "Friseur(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "frisøren",
+    "indefPl": "frisører",
+    "defPl": "frisørene"
+   },
+   "example": "Jeg har time hos frisøren.",
+   "exampleTranslation": "Ich habe einen Termin beim Friseur."
+  },
+  {
+   "word": "brems",
+   "gender": "m",
+   "translation": "Bremse",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bremsen",
+    "indefPl": "bremser",
+    "defPl": "bremsene"
+   },
+   "example": "Bremsene må byttes.",
+   "exampleTranslation": "Die Bremsen müssen gewechselt werden."
+  },
+  {
+   "word": "håndverker",
+   "gender": "m",
+   "translation": "Handwerker(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "håndverkeren",
+    "indefPl": "håndverkere",
+    "defPl": "håndverkerne"
+   },
+   "example": "Det er vanskelig å få tak i håndverkere.",
+   "exampleTranslation": "Es ist schwer, Handwerker zu bekommen."
+  },
+  {
+   "word": "få tak i",
+   "translation": "bekommen, erreichen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg fikk ikke tak i ham.",
+   "exampleTranslation": "Ich habe ihn nicht erreicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi fikk byttet vinduene i fjor.",
+   "de": "Wir haben letztes Jahr die Fenster austauschen lassen."
+  },
+  {
+   "no": "Jeg fikk ikke gjort noe i dag.",
+   "de": "Ich habe heute nichts geschafft."
+  },
+  {
+   "no": "Han lot bilen stå og gikk hjem.",
+   "de": "Er ließ das Auto stehen und ging nach Hause."
+  },
+  {
+   "no": "La meg få se!",
+   "de": "Lass mich mal sehen!"
+  },
+  {
+   "no": "Hun lot seg ikke stresse.",
+   "de": "Sie ließ sich nicht stressen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Huset trenger oppussing",
+   "situation": "Ein Paar plant Arbeiten am Haus.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Anne",
+    "B": "Lars"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vi må få malt huset i sommer. Det ser forferdelig ut.",
+     "translation": "Wir müssen diesen Sommer das Haus streichen lassen. Es sieht furchtbar aus."
+    },
+    {
+     "speaker": "B",
+     "text": "Kan vi ikke male det selv? Håndverkere er så dyre.",
+     "translation": "Können wir es nicht selbst streichen? Handwerker sind so teuer."
+    },
+    {
+     "speaker": "A",
+     "text": "Du fikk ikke engang malt gjerdet i fjor!",
+     "translation": "Du hast es letztes Jahr nicht einmal geschafft, den Zaun zu streichen!"
+    },
+    {
+     "speaker": "B",
+     "text": "Ok, ok. La meg ringe noen firmaer i morgen.",
+     "translation": "Okay, okay. Lass mich morgen ein paar Firmen anrufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Og så må vi få sjekket taket. Det lekker i gangen.",
+     "translation": "Und dann müssen wir das Dach prüfen lassen. Im Flur tropft es."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg skal prøve å få tak i en taktekker også.",
+     "translation": "Ich versuche, auch einen Dachdecker zu bekommen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M08-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg må få ___ bilen.",
+   "sentenceTranslation": "Ich muss das Auto reparieren lassen.",
+   "options": [
+    "reparert",
+    "reparere",
+    "repareres"
+   ],
+   "answer": "reparert",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ meg hjelpe deg.",
+   "sentenceTranslation": "Lass mich dir helfen.",
+   "options": [
+    "La",
+    "Få",
+    "Lat"
+   ],
+   "answer": "La",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E03",
+   "type": "choose_word",
+   "sentence": "Hun ___ seg overtale.",
+   "sentenceTranslation": "Sie ließ sich überreden.",
+   "options": [
+    "lot",
+    "la",
+    "fikk"
+   ],
+   "answer": "lot",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg fikk ikke ___ noe i dag.",
+   "sentenceTranslation": "Ich habe heute nichts geschafft.",
+   "options": [
+    "gjort",
+    "gjøre",
+    "gjør"
+   ],
+   "answer": "gjort",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg fikk ikke ___ i ham.",
+   "sentenceTranslation": "Ich habe ihn nicht erreicht.",
+   "options": [
+    "tak",
+    "tatt",
+    "take"
+   ],
+   "answer": "tak",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E06",
+   "type": "choose_word",
+   "sentence": "Bilen står på ___.",
+   "sentenceTranslation": "Das Auto steht in der Werkstatt.",
+   "options": [
+    "verkstedet",
+    "verkstaden",
+    "verksted"
+   ],
+   "answer": "verkstedet",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E07",
+   "type": "build_sentence",
+   "question": "Ich habe mir die Haare schneiden lassen.",
+   "tokens": [
+    "Jeg",
+    "fikk",
+    "klippet",
+    "håret",
+    "."
+   ],
+   "distractors": [
+    "klippe",
+    "lot"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E08",
+   "type": "build_sentence",
+   "question": "Lass dich nicht täuschen!",
+   "tokens": [
+    "Ikke",
+    "la",
+    "deg",
+    "lure",
+    "!"
+   ],
+   "distractors": [
+    "lurt",
+    "få"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E09",
+   "type": "build_sentence",
+   "question": "Wir müssen die Bremsen prüfen lassen.",
+   "tokens": [
+    "Vi",
+    "må",
+    "få",
+    "sjekket",
+    "bremsene",
+    "."
+   ],
+   "distractors": [
+    "sjekke",
+    "la"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg lot vaske bilen på bensinstasjonen.",
+   "accepted": [
+    "Jeg fikk vasket bilen på bensinstasjonen."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Dienstleistung: få + Partizip.",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E11",
+   "type": "fix_error",
+   "question": "Vi fikk male huset i fjor.",
+   "accepted": [
+    "Vi fikk malt huset i fjor."
+   ],
+   "errorKind": "form",
+   "explanation": "få + Partizip.",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E12",
+   "type": "fix_error",
+   "question": "La meg å se!",
+   "accepted": [
+    "La meg se!"
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach la: kein å.",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich muss das Auto reparieren lassen.",
+   "accepted": [
+    "Jeg må få reparert bilen.",
+    "Jeg må få bilen reparert."
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E14",
+   "type": "translate_to_no",
+   "question": "Lass mich darüber nachdenken.",
+   "accepted": [
+    "La meg tenke på det."
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E15",
+   "type": "translate_to_no",
+   "question": "Hast du die E-Mail schicken können?",
+   "accepted": [
+    "Fikk du sendt e-posten?"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E16",
+   "type": "translate_to_de",
+   "question": "Han lot bilen stå og gikk hjem.",
+   "accepted": [
+    "Er ließ das Auto stehen und ging nach Hause."
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E17",
+   "type": "word_input",
+   "question": "Werkstatt",
+   "accepted": [
+    "verksted"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E18",
+   "type": "word_input",
+   "question": "Handwerker",
+   "accepted": [
+    "håndverker"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E19",
+   "type": "word_input",
+   "question": "überreden",
+   "accepted": [
+    "overtale"
+   ],
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M08-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was wollen sie streichen lassen?",
+   "audio": "Vi må få malt huset i sommer.",
+   "options": [
+    "Das Haus",
+    "Den Zaun",
+    "Das Dach"
+   ],
+   "answer": "Das Haus"
+  },
+  {
+   "id": "B2-M08-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wo tropft es?",
+   "audio": "Det lekker i gangen.",
+   "options": [
+    "Im Flur",
+    "In der Küche",
+    "Im Bad"
+   ],
+   "answer": "Im Flur"
+  },
+  {
+   "id": "B2-M08-L02-E22",
+   "type": "dictation",
+   "audio": "Vi må få sjekket bremsene før turen.",
+   "explanation": "Wir müssen vor der Fahrt die Bremsen prüfen lassen."
+  },
+  {
+   "id": "B2-M08-L02-E23",
+   "type": "dictation",
+   "audio": "La meg tenke på det til i morgen.",
+   "explanation": "Lass mich bis morgen darüber nachdenken."
+  },
+  {
+   "id": "B2-M08-L02-E24",
+   "type": "open_question",
+   "task": "Schreibe eine To-do-Liste (6 Punkte) für einen Umzug. Benutze dreimal «få + Partizip» (Dienstleistung) und dreimal «la + Infinitiv» oder «få gjort» (schaffen).",
+   "useWords": [
+    "få + Partizip",
+    "la + Infinitiv",
+    "få gjort"
+   ],
+   "sample": "1. Få vasket leiligheten før vi leverer nøklene. 2. Få flyttet pianoet av et firma. 3. Få koblet til internett i den nye leiligheten. 4. La barna pakke sine egne esker. 5. La naboen låne stigen vår til fredag. 6. Prøve å få sagt opp avisabonnementet.",
+   "criteria": [
+    "Kausative Formen korrekt.",
+    "Sinnvolle Punkte."
+   ]
+  },
+  {
+   "id": "B2-M08-L02-E25",
+   "type": "speak_record",
+   "text": "Vi må få reparert taket, men la meg først ringe forsikringen.",
+   "translation": "Wir müssen das Dach reparieren lassen, aber lass mich zuerst die Versicherung anrufen."
+  }
+ ]
+}

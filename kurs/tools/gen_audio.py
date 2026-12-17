@@ -73,13 +73,22 @@ for t in texts:
         print('KOLLISION', k, want[k], '|', t); sys.exit(1)
     want[k] = t
 
-made = 0; bad = []
+# bekannte Längen aus dem letzten Lauf wiederverwenden (ffprobe auf >10 000 Dateien ist langsam)
+old = {}
+try:
+    with open(os.path.join(OUT, 'index.json')) as f:
+        old = {k: v[1] for k, v in json.load(f).items() if norm(v[0]) == norm(want.get(k, ''))}
+except (OSError, ValueError):
+    pass
+
+made = 0; bad = []; fresh = set()
 for k, t in want.items():
     path = os.path.join(OUT, k + '.mp3')
     if os.path.exists(path) and not FORCE:
         continue
     raw = synth(t)
     to_mp3(raw, path)
+    fresh.add(k)
     made += 1
     if made % 50 == 0: print(made, 'neu', flush=True)
 
@@ -87,7 +96,7 @@ for k, t in want.items():
 manifest = {}
 for k, t in want.items():
     path = os.path.join(OUT, k + '.mp3')
-    d = duration(path)
+    d = old[k] if (k in old and k not in fresh and not FORCE) else duration(path)
     words = len(re.findall(r"[\wæøåÆØÅ]+", t))
     syll = len(re.findall(r'[aeiouyæøå]+', t.lower()))
     manifest[k] = round(d, 2)

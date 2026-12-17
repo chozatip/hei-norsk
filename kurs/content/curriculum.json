@@ -1547,31 +1547,96 @@
      "id": "B2-M06",
      "number": 6,
      "title": "Partizipialkonstruktionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M06-L01",
+       "title": "Den nylig oppussede leiligheten"
+      },
+      {
+       "id": "B2-M06-L02",
+       "title": "Smilende og syngende: das Präsenspartizip"
+      },
+      {
+       "id": "B2-M06-L03",
+       "title": "Sett utenfra: Partizipialphrasen"
+      }
+     ]
     },
     {
      "id": "B2-M07",
      "number": 7,
      "title": "Nominalisierung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M07-L01",
+       "title": "Fra å bestemme til en beslutning"
+      },
+      {
+       "id": "B2-M07-L02",
+       "title": "Klarspråk: Verben statt Substantive"
+      },
+      {
+       "id": "B2-M07-L03",
+       "title": "Det å reise: Substantivierung"
+      }
+     ]
     },
     {
      "id": "B2-M08",
      "number": 8,
      "title": "Fortgeschrittene Passivkonstruktionen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M08-L01",
+       "title": "Det sies at …: unpersönliches Passiv"
+      },
+      {
+       "id": "B2-M08-L02",
+       "title": "Få bilen reparert: etwas machen lassen"
+      },
+      {
+       "id": "B2-M08-L03",
+       "title": "Er stengt eller blir stengt? Zustand und Vorgang"
+      }
+     ]
     },
     {
      "id": "B2-M09",
      "number": 9,
      "title": "Synonyme und Bedeutungsnuancen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M09-L01",
+       "title": "Se, kikke, stirre, glo"
+      },
+      {
+       "id": "B2-M09-L02",
+       "title": "Stor, svær, diger: Adjektive abstufen"
+      },
+      {
+       "id": "B2-M09-L03",
+       "title": "Jobb, arbeid, yrke, stilling"
+      }
+     ]
     },
     {
      "id": "B2-M10",
      "number": 10,
      "title": "Antonyme und Mehrdeutigkeit",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B2-M10-L01",
+       "title": "Lykkelig – ulykkelig: Gegensätze bilden"
+      },
+      {
+       "id": "B2-M10-L02",
+       "title": "Ta, slå, holde: Verben mit vielen Bedeutungen"
+      },
+      {
+       "id": "B2-M10-L03",
+       "title": "Rar, snill, gift: falsche Freunde"
+      }
+     ]
     },
     {
      "id": "B2-M11",
