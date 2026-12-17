@@ -1,0 +1,561 @@
+{
+ "id": "B1-M15-L01",
+ "level": "B1",
+ "module": 15,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jeg synes, jeg tror, jeg mener",
+ "objectives": [
+  "Die Meinungsverben synes, tro, mene und tenke genau unterscheiden",
+  "Die eigene Meinung höflich und klar ausdrücken",
+  "Nach der Meinung anderer fragen"
+ ],
+ "prerequisites": [
+  "B1-M14-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-mene-synes-tro",
+   "title": "synes – tro – mene – tenke",
+   "explanation": [
+    "synes = persönlicher Eindruck, Geschmack, Erfahrung: Jeg synes filmen var kjedelig. (Ich habe ihn gesehen.)",
+    "tro = vermuten, etwas nicht sicher wissen: Jeg tror det blir regn i morgen. Auch: glauben (religiös): Hun tror på Gud.",
+    "mene = eine begründete Meinung, oft zu gesellschaftlichen Fragen: Jeg mener at skolemat bør være gratis.",
+    "tenke = denken (Denkprozess), «tenke på» = an etwas denken. NICHT für Meinungen: *Jeg tenker at … klingt englisch; besser: Jeg synes/mener at …",
+    "Fragen: Hva synes du om …? – Hva mener du om …? – Hva tror du? (Vermutung)",
+    "Verneinung: Jeg synes ikke at … / Jeg tror ikke at … (ikke steht nach dem Meinungsverb)."
+   ],
+   "table": {
+    "head": [
+     "Verb",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "synes",
+      "finden (Eindruck)",
+      "Jeg synes maten er god."
+     ],
+     [
+      "tro",
+      "glauben, vermuten",
+      "Jeg tror han kommer."
+     ],
+     [
+      "mene",
+      "der Meinung sein",
+      "Jeg mener at bompenger er rettferdig."
+     ],
+     [
+      "tenke",
+      "denken, nachdenken",
+      "Jeg tenker på deg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hva synes du om den nye kafeen?",
+     "de": "Wie findest du das neue Café?"
+    },
+    {
+     "no": "Jeg tror ikke at bussen kommer i tide.",
+     "de": "Ich glaube nicht, dass der Bus pünktlich kommt."
+    },
+    {
+     "no": "Jeg mener at alle bør ha rett til barnehageplass.",
+     "de": "Ich bin der Meinung, dass alle ein Recht auf einen Kindergartenplatz haben sollten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg tror filmen var kjedelig. (gesehen)",
+     "right": "Jeg synes filmen var kjedelig.",
+     "why": "Eigener Eindruck → synes."
+    },
+    {
+     "wrong": "Jeg synes det blir regn.",
+     "right": "Jeg tror det blir regn.",
+     "why": "Vermutung → tro."
+    },
+    {
+     "wrong": "Jeg tenker at det er bra.",
+     "right": "Jeg synes/mener at det er bra.",
+     "why": "tenke nicht für Meinungen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "synes",
+   "translation": "finden, meinen (Eindruck)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "synes",
+    "preteritum": "syntes",
+    "perfektum": "har syntes"
+   },
+   "example": "Jeg synes boka er spennende.",
+   "exampleTranslation": "Ich finde das Buch spannend."
+  },
+  {
+   "word": "tro",
+   "translation": "glauben, vermuten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tror",
+    "preteritum": "trodde",
+    "perfektum": "har trodd"
+   },
+   "example": "Jeg tror hun er syk.",
+   "exampleTranslation": "Ich glaube, sie ist krank."
+  },
+  {
+   "word": "mene",
+   "translation": "meinen, der Meinung sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mener",
+    "preteritum": "mente",
+    "perfektum": "har ment"
+   },
+   "example": "Hva mener du om saken?",
+   "exampleTranslation": "Was meinst du zu der Sache?"
+  },
+  {
+   "word": "tenke",
+   "translation": "denken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tenker",
+    "preteritum": "tenkte",
+    "perfektum": "har tenkt"
+   },
+   "example": "Jeg tenker ofte på familien min.",
+   "exampleTranslation": "Ich denke oft an meine Familie."
+  },
+  {
+   "word": "mening",
+   "gender": "m",
+   "translation": "Meinung; Sinn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "meningen",
+    "indefPl": "meninger",
+    "defPl": "meningene"
+   },
+   "example": "Alle har rett til å si sin mening.",
+   "exampleTranslation": "Alle haben das Recht, ihre Meinung zu sagen."
+  },
+  {
+   "word": "synspunkt",
+   "gender": "n",
+   "translation": "Standpunkt, Sichtweise",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "synspunktet",
+    "indefPl": "synspunkter",
+    "defPl": "synspunktene"
+   },
+   "example": "Det er et interessant synspunkt.",
+   "exampleTranslation": "Das ist ein interessanter Standpunkt."
+  },
+  {
+   "word": "inntrykk",
+   "gender": "n",
+   "translation": "Eindruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "inntrykket",
+    "indefPl": "inntrykk",
+    "defPl": "inntrykkene"
+   },
+   "example": "Jeg fikk et godt inntrykk av henne.",
+   "exampleTranslation": "Ich habe einen guten Eindruck von ihr bekommen."
+  },
+  {
+   "word": "etter min mening",
+   "translation": "meiner Meinung nach",
+   "partOfSpeech": "phrase",
+   "example": "Etter min mening er prisen for høy.",
+   "exampleTranslation": "Meiner Meinung nach ist der Preis zu hoch."
+  },
+  {
+   "word": "slik jeg ser det",
+   "translation": "so wie ich das sehe",
+   "partOfSpeech": "phrase",
+   "example": "Slik jeg ser det, har begge rett.",
+   "exampleTranslation": "So wie ich das sehe, haben beide recht."
+  },
+  {
+   "word": "jeg har inntrykk av at",
+   "translation": "ich habe den Eindruck, dass",
+   "partOfSpeech": "phrase",
+   "example": "Jeg har inntrykk av at han er stresset.",
+   "exampleTranslation": "Ich habe den Eindruck, dass er gestresst ist."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg syntes konserten var litt for lang.",
+   "de": "Ich fand das Konzert etwas zu lang."
+  },
+  {
+   "no": "Tror du det blir snø til jul?",
+   "de": "Glaubst du, dass es zu Weihnachten Schnee gibt?"
+  },
+  {
+   "no": "Mange mener at det er for dyrt å bo i Oslo.",
+   "de": "Viele sind der Meinung, dass es zu teuer ist, in Oslo zu wohnen."
+  },
+  {
+   "no": "Jeg har tenkt mye på det du sa.",
+   "de": "Ich habe viel über das nachgedacht, was du gesagt hast."
+  },
+  {
+   "no": "Etter min mening burde butikkene være åpne på søndager.",
+   "de": "Meiner Meinung nach sollten die Geschäfte sonntags geöffnet sein."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter kinoen",
+   "situation": "Zwei Freunde haben gerade einen Film gesehen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Sigrid",
+    "B": "Ahmed"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva syntes du om filmen?",
+     "translation": "Wie fandest du den Film?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg syntes den var spennende, men slutten var litt rar.",
+     "translation": "Ich fand ihn spannend, aber das Ende war etwas seltsam."
+    },
+    {
+     "speaker": "A",
+     "text": "Enig. Jeg tror de skal lage en oppfølger.",
+     "translation": "Einverstanden. Ich glaube, sie werden eine Fortsetzung drehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Det tror jeg også. Men jeg mener at filmer generelt er blitt for lange.",
+     "translation": "Das glaube ich auch. Aber ich bin der Meinung, dass Filme allgemein zu lang geworden sind."
+    },
+    {
+     "speaker": "A",
+     "text": "Slik jeg ser det, er to timer helt greit.",
+     "translation": "So wie ich das sehe, sind zwei Stunden völlig in Ordnung."
+    },
+    {
+     "speaker": "B",
+     "text": "Kanskje. Jeg må tenke litt på det.",
+     "translation": "Vielleicht. Ich muss ein bisschen darüber nachdenken."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M15-L01-E01",
+   "type": "choose_word",
+   "sentence": "Hva ___ du om maten? Smakte den godt?",
+   "sentenceTranslation": "Wie findest du das Essen? Hat es gut geschmeckt?",
+   "options": [
+    "synes",
+    "tror",
+    "tenker"
+   ],
+   "answer": "synes",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ___ det blir regn i morgen.",
+   "sentenceTranslation": "Ich glaube, es regnet morgen.",
+   "options": [
+    "tror",
+    "synes",
+    "tenker"
+   ],
+   "answer": "tror",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E03",
+   "type": "choose_word",
+   "sentence": "Partiet ___ at skatten bør senkes.",
+   "sentenceTranslation": "Die Partei ist der Meinung, dass die Steuer gesenkt werden sollte.",
+   "options": [
+    "mener",
+    "synes",
+    "tenker"
+   ],
+   "answer": "mener",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ ofte på barndommen min.",
+   "sentenceTranslation": "Ich denke oft an meine Kindheit.",
+   "options": [
+    "tenker",
+    "synes",
+    "mener"
+   ],
+   "answer": "tenker",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E05",
+   "type": "choose_word",
+   "sentence": "Jeg ___ konserten var fantastisk!",
+   "sentenceTranslation": "Ich fand das Konzert fantastisch!",
+   "options": [
+    "syntes",
+    "trodde",
+    "tenkte"
+   ],
+   "answer": "syntes",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E06",
+   "type": "choose_word",
+   "sentence": "Hun ___ ikke at han kommer.",
+   "sentenceTranslation": "Sie glaubt nicht, dass er kommt.",
+   "options": [
+    "tror",
+    "synes",
+    "tenker"
+   ],
+   "answer": "tror",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E07",
+   "type": "choose_word",
+   "prompt": "Situation",
+   "question": "Du hast das Buch gelesen und es hat dir gefallen. Was sagst du?",
+   "questionLang": "de",
+   "options": [
+    "Jeg synes boka er god.",
+    "Jeg tror boka er god.",
+    "Jeg tenker boka er god."
+   ],
+   "answer": "Jeg synes boka er god.",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E08",
+   "type": "choose_word",
+   "prompt": "Situation",
+   "question": "Du weißt es nicht sicher, aber vermutlich ist der Laden zu.",
+   "questionLang": "de",
+   "options": [
+    "Jeg tror butikken er stengt.",
+    "Jeg synes butikken er stengt.",
+    "Jeg mener butikken er stengt."
+   ],
+   "answer": "Jeg tror butikken er stengt.",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg tenker at det er en god idé.",
+   "accepted": [
+    "Jeg synes at det er en god idé.",
+    "Jeg synes det er en god idé.",
+    "Jeg mener at det er en god idé."
+   ],
+   "errorKind": "word",
+   "explanation": "tenke nicht für Meinungen.",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg synes ikke at hun kommer i dag, hun er syk.",
+   "accepted": [
+    "Jeg tror ikke at hun kommer i dag, hun er syk.",
+    "Jeg tror ikke hun kommer i dag, hun er syk."
+   ],
+   "errorKind": "word",
+   "explanation": "Vermutung → tro.",
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E11",
+   "type": "verb_conjugation",
+   "question": "synes – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "syntes"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E12",
+   "type": "verb_conjugation",
+   "question": "tro – Präteritum",
+   "questionLang": "de",
+   "questionNote": "regelmäßig",
+   "accepted": [
+    "trodde"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E13",
+   "type": "verb_conjugation",
+   "question": "mene – Präteritum",
+   "questionLang": "de",
+   "questionNote": "regelmäßig",
+   "accepted": [
+    "mente"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E14",
+   "type": "make_negation",
+   "question": "Jeg synes at filmen er god.",
+   "accepted": [
+    "Jeg synes ikke at filmen er god.",
+    "Jeg synes ikke filmen er god."
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E15",
+   "type": "translate_to_no",
+   "question": "Wie findest du die neue Wohnung?",
+   "accepted": [
+    "Hva synes du om den nye leiligheten?"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E16",
+   "type": "translate_to_no",
+   "question": "Ich glaube, er hat recht.",
+   "accepted": [
+    "Jeg tror han har rett.",
+    "Jeg tror at han har rett."
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E17",
+   "type": "translate_to_no",
+   "question": "Meiner Meinung nach ist das zu teuer.",
+   "accepted": [
+    "Etter min mening er det for dyrt.",
+    "Etter min mening er dette for dyrt."
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E18",
+   "type": "translate_to_de",
+   "question": "Jeg har inntrykk av at han er stresset.",
+   "accepted": [
+    "Ich habe den Eindruck, dass er gestresst ist.",
+    "Ich habe den Eindruck, er ist gestresst."
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E19",
+   "type": "word_input",
+   "question": "Standpunkt",
+   "accepted": [
+    "synspunkt"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E20",
+   "type": "word_input",
+   "question": "Eindruck",
+   "accepted": [
+    "inntrykk"
+   ],
+   "rule": "B1-mene-synes-tro"
+  },
+  {
+   "id": "B1-M15-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was hält Ahmed vom Ende des Films?",
+   "audio": "Jeg syntes den var spennende, men slutten var litt rar.",
+   "options": [
+    "Etwas seltsam",
+    "Sehr gut",
+    "Zu kurz"
+   ],
+   "answer": "Etwas seltsam"
+  },
+  {
+   "id": "B1-M15-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was glaubt Sigrid?",
+   "audio": "Jeg tror de skal lage en oppfølger.",
+   "options": [
+    "Es gibt eine Fortsetzung.",
+    "Der Film war zu lang.",
+    "Der Film war schlecht."
+   ],
+   "answer": "Es gibt eine Fortsetzung."
+  },
+  {
+   "id": "B1-M15-L01-E23",
+   "type": "dictation",
+   "audio": "Hva syntes du om filmen?",
+   "explanation": "Wie fandest du den Film?"
+  },
+  {
+   "id": "B1-M15-L01-E24",
+   "type": "dictation",
+   "audio": "Etter min mening burde butikkene være åpne på søndager.",
+   "explanation": "Meiner Meinung nach sollten die Geschäfte sonntags geöffnet sein."
+  },
+  {
+   "id": "B1-M15-L01-E25",
+   "type": "open_question",
+   "task": "Beantworte die Fragen mit je einem Satz und benutze das passende Verb (synes, tro, mene): 1. Wie findest du dein Wohnviertel? 2. Wird es morgen regnen? 3. Sollte der öffentliche Verkehr kostenlos sein? 4. Woran denkst du oft? 5. Welchen Eindruck hast du von Norwegern?",
+   "useWords": [
+    "synes",
+    "tror",
+    "mener",
+    "tenker",
+    "inntrykk"
+   ],
+   "sample": "1. Jeg synes nabolaget mitt er rolig og fint. 2. Jeg tror ikke det blir regn, værmeldingen sier sol. 3. Jeg mener at kollektivtrafikken bør være gratis, fordi det er bra for miljøet. 4. Jeg tenker ofte på familien min i Tyskland. 5. Jeg har inntrykk av at nordmenn er reserverte i begynnelsen, men veldig hjelpsomme.",
+   "criteria": [
+    "Richtiges Meinungsverb.",
+    "Wortstellung nach dem Meinungsverb."
+   ]
+  },
+  {
+   "id": "B1-M15-L01-E26",
+   "type": "speak_record",
+   "text": "Jeg synes filmen var bra, men jeg tror ikke at den vinner en pris.",
+   "translation": "Ich fand den Film gut, aber ich glaube nicht, dass er einen Preis gewinnt."
+  }
+ ]
+}

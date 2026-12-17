@@ -1,0 +1,516 @@
+{
+ "id": "B1-M11-L03",
+ "level": "B1",
+ "module": 11,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Dessuten, både … og, ikke bare … men også",
+ "objectives": [
+  "Argumente und Informationen verknüpfen (dessuten, i tillegg, for det første)",
+  "Doppelkonjunktionen benutzen (både … og, verken … eller, enten … eller)",
+  "Einen Text logisch gliedern"
+ ],
+ "prerequisites": [
+  "B1-M11-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-tekstbinding",
+   "title": "Textverbinder und Doppelkonjunktionen",
+   "explanation": [
+    "Hinzufügen (Adverb, V2!): dessuten (außerdem), i tillegg (zusätzlich), også, attpå til (obendrein): Dessuten er det billig.",
+    "Aufzählen: for det første … for det andre … til slutt / for det tredje.",
+    "Doppelkonjunktionen: både … og (sowohl … als auch), verken … eller (weder … noch), enten … eller (entweder … oder), ikke bare … men også (nicht nur … sondern auch).",
+    "Verneinung mit «verken» ersetzt «ikke»: Jeg drikker verken kaffe eller te. (NICHT: ikke verken)",
+    "Zusammenfassen: altså (also), med andre ord (mit anderen Worten), kort sagt (kurz gesagt), alt i alt (alles in allem)."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "sowohl … als auch",
+      "både … og"
+     ],
+     [
+      "weder … noch",
+      "verken … eller"
+     ],
+     [
+      "entweder … oder",
+      "enten … eller"
+     ],
+     [
+      "nicht nur … sondern auch",
+      "ikke bare … men også"
+     ],
+     [
+      "außerdem",
+      "dessuten"
+     ],
+     [
+      "alles in allem",
+      "alt i alt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Leiligheten er både lys og romslig.",
+     "de": "Die Wohnung ist sowohl hell als auch geräumig."
+    },
+    {
+     "no": "Han snakker verken norsk eller engelsk.",
+     "de": "Er spricht weder Norwegisch noch Englisch."
+    },
+    {
+     "no": "For det første er det for dyrt. For det andre har vi ikke tid.",
+     "de": "Erstens ist es zu teuer. Zweitens haben wir keine Zeit."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg liker ikke verken kaffe eller te.",
+     "right": "Jeg liker verken kaffe eller te.",
+     "why": "verken ersetzt ikke."
+    },
+    {
+     "wrong": "Dessuten det er billig.",
+     "right": "Dessuten er det billig.",
+     "why": "V2 nach dessuten."
+    },
+    {
+     "wrong": "både norsk og også engelsk",
+     "right": "både norsk og engelsk",
+     "why": "Kein «også» bei både … og."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dessuten",
+   "translation": "außerdem",
+   "partOfSpeech": "adverb",
+   "example": "Dessuten er det gratis.",
+   "exampleTranslation": "Außerdem ist es kostenlos."
+  },
+  {
+   "word": "i tillegg",
+   "translation": "zusätzlich, außerdem",
+   "partOfSpeech": "phrase",
+   "example": "I tillegg får du rabatt.",
+   "exampleTranslation": "Zusätzlich bekommst du Rabatt."
+  },
+  {
+   "word": "både … og",
+   "translation": "sowohl … als auch",
+   "partOfSpeech": "phrase",
+   "example": "Hun snakker både tysk og norsk.",
+   "exampleTranslation": "Sie spricht sowohl Deutsch als auch Norwegisch."
+  },
+  {
+   "word": "verken … eller",
+   "translation": "weder … noch",
+   "partOfSpeech": "phrase",
+   "example": "Vi har verken bil eller sykkel.",
+   "exampleTranslation": "Wir haben weder Auto noch Fahrrad."
+  },
+  {
+   "word": "enten … eller",
+   "translation": "entweder … oder",
+   "partOfSpeech": "phrase",
+   "example": "Vi kan enten ta buss eller gå.",
+   "exampleTranslation": "Wir können entweder den Bus nehmen oder laufen."
+  },
+  {
+   "word": "ikke bare … men også",
+   "translation": "nicht nur … sondern auch",
+   "partOfSpeech": "phrase",
+   "example": "Hun er ikke bare flink, men også snill.",
+   "exampleTranslation": "Sie ist nicht nur tüchtig, sondern auch nett."
+  },
+  {
+   "word": "alt i alt",
+   "translation": "alles in allem",
+   "partOfSpeech": "phrase",
+   "example": "Alt i alt var det en fin tur.",
+   "exampleTranslation": "Alles in allem war es eine schöne Reise."
+  },
+  {
+   "word": "med andre ord",
+   "translation": "mit anderen Worten",
+   "partOfSpeech": "phrase",
+   "example": "Med andre ord: Vi må spare.",
+   "exampleTranslation": "Mit anderen Worten: Wir müssen sparen."
+  },
+  {
+   "word": "romslig",
+   "translation": "geräumig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "romslig",
+    "plural": "romslige"
+   },
+   "example": "en romslig leilighet",
+   "exampleTranslation": "eine geräumige Wohnung"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jobben er ikke bare godt betalt, men også spennende.",
+   "de": "Die Stelle ist nicht nur gut bezahlt, sondern auch spannend."
+  },
+  {
+   "no": "Enten kommer du nå, eller så går vi uten deg.",
+   "de": "Entweder kommst du jetzt, oder wir gehen ohne dich."
+  },
+  {
+   "no": "Hotellet lå sentralt. I tillegg var frokosten fantastisk.",
+   "de": "Das Hotel lag zentral. Außerdem war das Frühstück fantastisch."
+  },
+  {
+   "no": "Det regnet, og attpå til mistet vi bagasjen.",
+   "de": "Es regnete, und obendrein verloren wir das Gepäck."
+  },
+  {
+   "no": "Kort sagt: Det var en suksess.",
+   "de": "Kurz gesagt: Es war ein Erfolg."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M11-L03-E01",
+   "type": "reading",
+   "title": "Anmeldelse: Hotell Fjordutsikt",
+   "text": [
+    {
+     "no": "Vi bodde tre netter på Hotell Fjordutsikt i Balestrand.",
+     "de": "Wir haben drei Nächte im Hotel Fjordutsikt in Balestrand gewohnt."
+    },
+    {
+     "no": "For det første er beliggenheten fantastisk: Rommet hadde både balkong og utsikt over fjorden.",
+     "de": "Erstens ist die Lage fantastisch: Das Zimmer hatte sowohl einen Balkon als auch Blick auf den Fjord."
+    },
+    {
+     "no": "For det andre var personalet ikke bare hyggelig, men også veldig hjelpsomt.",
+     "de": "Zweitens war das Personal nicht nur nett, sondern auch sehr hilfsbereit."
+    },
+    {
+     "no": "Dessverre fantes det verken heis eller parkeringsplass. Dessuten var Wi-Fi-en treg.",
+     "de": "Leider gab es weder einen Aufzug noch einen Parkplatz. Außerdem war das WLAN langsam."
+    },
+    {
+     "no": "Alt i alt var oppholdet likevel verdt pengene. Vi kommer gjerne tilbake.",
+     "de": "Alles in allem war der Aufenthalt trotzdem das Geld wert. Wir kommen gern wieder."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was hatte das Zimmer?",
+     "options": [
+      "Balkon und Fjordblick",
+      "Nur Fjordblick",
+      "Eine Küche"
+     ],
+     "answer": "Balkon und Fjordblick"
+    },
+    {
+     "q": "Was fehlte im Hotel?",
+     "options": [
+      "Aufzug und Parkplatz",
+      "Frühstück",
+      "WLAN"
+     ],
+     "answer": "Aufzug und Parkplatz"
+    },
+    {
+     "q": "Wie ist das Gesamturteil?",
+     "options": [
+      "Positiv – das Geld wert",
+      "Negativ",
+      "Neutral, aber nie wieder"
+     ],
+     "answer": "Positiv – das Geld wert"
+    }
+   ]
+  },
+  {
+   "id": "B1-M11-L03-E02",
+   "type": "choose_word",
+   "sentence": "Leiligheten er ___ lys og romslig.",
+   "sentenceTranslation": "Die Wohnung ist sowohl hell als auch geräumig.",
+   "options": [
+    "både",
+    "verken",
+    "enten"
+   ],
+   "answer": "både",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E03",
+   "type": "choose_word",
+   "sentence": "Han snakker ___ norsk eller engelsk.",
+   "sentenceTranslation": "Er spricht weder Norwegisch noch Englisch.",
+   "options": [
+    "verken",
+    "ikke verken",
+    "både"
+   ],
+   "answer": "verken",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vi kan ___ ta buss eller gå.",
+   "sentenceTranslation": "Wir können entweder den Bus nehmen oder laufen.",
+   "options": [
+    "enten",
+    "både",
+    "verken"
+   ],
+   "answer": "enten",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E05",
+   "type": "choose_word",
+   "sentence": "Hun er ikke bare flink, ___ også snill.",
+   "sentenceTranslation": "Sie ist nicht nur tüchtig, sondern auch nett.",
+   "options": [
+    "men",
+    "og",
+    "eller"
+   ],
+   "answer": "men",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E06",
+   "type": "choose_word",
+   "sentence": "Dessuten ___ det gratis.",
+   "sentenceTranslation": "Außerdem ist es kostenlos.",
+   "options": [
+    "er",
+    "det er",
+    "var det"
+   ],
+   "answer": "er",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E07",
+   "type": "choose_word",
+   "sentence": "Alt i ___ var det en fin tur.",
+   "sentenceTranslation": "Alles in allem war es eine schöne Reise.",
+   "options": [
+    "alt",
+    "alle",
+    "allt"
+   ],
+   "answer": "alt",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E08",
+   "type": "choose_word",
+   "sentence": "For det ___ er det for dyrt.",
+   "sentenceTranslation": "Erstens ist es zu teuer.",
+   "options": [
+    "første",
+    "først",
+    "en"
+   ],
+   "answer": "første",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg spiser ikke verken kjøtt eller fisk.",
+   "accepted": [
+    "Jeg spiser verken kjøtt eller fisk."
+   ],
+   "errorKind": "extra",
+   "explanation": "«verken» ersetzt «ikke».",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E10",
+   "type": "fix_error",
+   "question": "I tillegg det var billig.",
+   "accepted": [
+    "I tillegg var det billig."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «i tillegg».",
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E11",
+   "type": "make_question",
+   "prompt": "både … og",
+   "question": "Hun spiller piano. Hun spiller også gitar. (både … og)",
+   "questionNote": "Verbinde mit «både … og».",
+   "accepted": [
+    "Hun spiller både piano og gitar."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E12",
+   "type": "make_question",
+   "prompt": "verken … eller",
+   "question": "Vi har ikke bil. Vi har ikke sykkel. (verken … eller)",
+   "questionNote": "Verbinde mit «verken … eller».",
+   "accepted": [
+    "Vi har verken bil eller sykkel."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E13",
+   "type": "make_question",
+   "prompt": "ikke bare … men også",
+   "question": "Boka er spennende. Den er også lærerik. (ikke bare … men også)",
+   "questionNote": "Verbinde mit «ikke bare … men også».",
+   "accepted": [
+    "Boka er ikke bare spennende, men også lærerik."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E14",
+   "type": "translate_to_no",
+   "question": "Er spricht sowohl Deutsch als auch Norwegisch.",
+   "accepted": [
+    "Han snakker både tysk og norsk."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wir haben weder Zeit noch Geld.",
+   "accepted": [
+    "Vi har verken tid eller penger."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E16",
+   "type": "translate_to_no",
+   "question": "Mit anderen Worten: Wir müssen sparen.",
+   "accepted": [
+    "Med andre ord: Vi må spare.",
+    "Med andre ord må vi spare."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E17",
+   "type": "translate_to_de",
+   "question": "Det regnet, og attpå til mistet vi bagasjen.",
+   "accepted": [
+    "Es regnete, und obendrein verloren wir das Gepäck.",
+    "Es regnete, und dazu verloren wir noch das Gepäck."
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E18",
+   "type": "word_input",
+   "question": "außerdem",
+   "accepted": [
+    "dessuten"
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E19",
+   "type": "word_input",
+   "question": "geräumig",
+   "accepted": [
+    "romslig"
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E20",
+   "type": "word_input",
+   "question": "alles in allem",
+   "accepted": [
+    "alt i alt"
+   ],
+   "rule": "B1-tekstbinding"
+  },
+  {
+   "id": "B1-M11-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie war das Personal?",
+   "audio": "For det andre var personalet ikke bare hyggelig, men også veldig hjelpsomt.",
+   "options": [
+    "Nett und hilfsbereit",
+    "Unfreundlich",
+    "Kaum da"
+   ],
+   "answer": "Nett und hilfsbereit"
+  },
+  {
+   "id": "B1-M11-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Kommen die Gäste wieder?",
+   "audio": "Alt i alt var oppholdet likevel verdt pengene. Vi kommer gjerne tilbake.",
+   "options": [
+    "Ja, gern",
+    "Nein",
+    "Vielleicht"
+   ],
+   "answer": "Ja, gern"
+  },
+  {
+   "id": "B1-M11-L03-E23",
+   "type": "dictation",
+   "audio": "Leiligheten er både lys og romslig.",
+   "explanation": "Die Wohnung ist sowohl hell als auch geräumig."
+  },
+  {
+   "id": "B1-M11-L03-E24",
+   "type": "dictation",
+   "audio": "Jobben er ikke bare godt betalt, men også spennende.",
+   "explanation": "Die Stelle ist nicht nur gut bezahlt, sondern auch spannend."
+  },
+  {
+   "id": "B1-M11-L03-E25",
+   "type": "write_essay",
+   "task": "Schreibe eine Bewertung (Restaurant, Hotel, Kurs, Film) mit klarer Gliederung: For det første … For det andre … Dessuten … Alt i alt … (80–100 Wörter, mindestens zwei Doppelkonjunktionen).",
+   "useWords": [
+    "for det første",
+    "for det andre",
+    "dessuten",
+    "både … og",
+    "verken … eller",
+    "alt i alt"
+   ],
+   "sample": "Forrige helg spiste vi på restauranten «Havet» i Bergen. For det første var maten fantastisk: Fisken var både fersk og perfekt tilberedt. For det andre var servitøren ikke bare rask, men også veldig morsom. Dessuten hadde vi utsikt over Bryggen. Det eneste negative var at det verken fantes vegetarretter eller barnemeny. Prisene var dessuten ganske høye. Alt i alt anbefaler vi restauranten, men den passer best for en spesiell anledning.",
+   "criteria": [
+    "Klare Gliederung.",
+    "Doppelkonjunktionen korrekt.",
+    "V2 nach Adverbien."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M11-L03-E26",
+   "type": "speak_record",
+   "text": "Hotellet var både billig og sentralt, og dessuten var frokosten god.",
+   "translation": "Das Hotel war sowohl billig als auch zentral, und außerdem war das Frühstück gut."
+  }
+ ]
+}

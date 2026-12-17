@@ -1,0 +1,561 @@
+{
+ "id": "B1-M12-L02",
+ "level": "B1",
+ "module": 12,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ta den på! Wortstellung bei Partikelverben",
+ "objectives": [
+  "Die Stellung von Objekt und Partikel richtig wählen",
+  "Pronomen VOR die Partikel setzen",
+  "«ikke» und Adverbien bei Partikelverben richtig platzieren"
+ ],
+ "prerequisites": [
+  "B1-M12-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-partikkel-ordstilling",
+   "title": "Wortstellung: Substantiv – Pronomen – Partikel",
+   "explanation": [
+    "Substantiv als Objekt steht meist NACH der Partikel: Ta på jakka! Slå av lyset! Skru ned musikken!",
+    "Unbetontes Pronomen steht VOR der Partikel: Ta den på! Slå det av! Skru den ned!",
+    "Nicht: *Ta på den! (außer betont / kontrastiv: «Ta på DEN, ikke den andre!»)",
+    "«ikke» und Satzadverbien stehen nach dem finiten Verb, vor der Partikel: Han ga ikke opp. Jeg slo aldri av lyset.",
+    "Im Perfekt: Partikel nach dem Partizip: Jeg har ikke slått av lyset. / Jeg har ikke slått det av.",
+    "Reflexiv: Pronomen vor Partikel: Kle på deg! Hun la seg ned."
+   ],
+   "table": {
+    "head": [
+     "Substantiv",
+     "Pronomen"
+    ],
+    "rows": [
+     [
+      "Ta på jakka!",
+      "Ta den på!"
+     ],
+     [
+      "Slå av TV-en!",
+      "Slå den av!"
+     ],
+     [
+      "Jeg fant ut svaret.",
+      "Jeg fant det ut."
+     ],
+     [
+      "Hun tok opp problemet.",
+      "Hun tok det opp."
+     ],
+     [
+      "Kast ut søpla!",
+      "Kast den ut!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kan du skru ned volumet? – Ja, jeg skal skru det ned.",
+     "de": "Kannst du die Lautstärke leiser machen? – Ja, ich mache sie leiser."
+    },
+    {
+     "no": "Han ga ikke opp.",
+     "de": "Er gab nicht auf."
+    },
+    {
+     "no": "Kle på deg, det er kaldt!",
+     "de": "Zieh dich an, es ist kalt!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Slå av det!",
+     "right": "Slå det av!",
+     "why": "Pronomen vor der Partikel."
+    },
+    {
+     "wrong": "Han ga opp ikke.",
+     "right": "Han ga ikke opp.",
+     "why": "«ikke» vor der Partikel."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "slå av",
+   "translation": "ausschalten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slår av",
+    "preteritum": "slo av",
+    "perfektum": "har slått av"
+   },
+   "example": "Husk å slå av lyset.",
+   "exampleTranslation": "Denk daran, das Licht auszuschalten."
+  },
+  {
+   "word": "slå på",
+   "translation": "einschalten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slår på",
+    "preteritum": "slo på",
+    "perfektum": "har slått på"
+   },
+   "example": "Slå på radioen!",
+   "exampleTranslation": "Schalt das Radio ein!"
+  },
+  {
+   "word": "skru ned",
+   "translation": "leiser drehen, herunterdrehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skrur ned",
+    "preteritum": "skrudde ned",
+    "perfektum": "har skrudd ned"
+   },
+   "example": "Skru ned varmen.",
+   "exampleTranslation": "Dreh die Heizung herunter."
+  },
+  {
+   "word": "kaste ut",
+   "translation": "wegwerfen; hinauswerfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kaster ut",
+    "preteritum": "kastet ut",
+    "perfektum": "har kastet ut"
+   },
+   "example": "Kast ut den gamle maten.",
+   "exampleTranslation": "Wirf das alte Essen weg."
+  },
+  {
+   "word": "kle på seg",
+   "translation": "sich anziehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kler på seg",
+    "preteritum": "kledde på seg",
+    "perfektum": "har kledd på seg"
+   },
+   "example": "Kle på deg, vi skal gå!",
+   "exampleTranslation": "Zieh dich an, wir gehen!"
+  },
+  {
+   "word": "ta av",
+   "translation": "ausziehen (Kleidung); abheben (Flugzeug)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tar av",
+    "preteritum": "tok av",
+    "perfektum": "har tatt av"
+   },
+   "example": "Ta av deg skoene.",
+   "exampleTranslation": "Zieh die Schuhe aus."
+  },
+  {
+   "word": "henge opp",
+   "translation": "aufhängen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henger opp",
+    "preteritum": "hengte opp",
+    "perfektum": "har hengt opp"
+   },
+   "example": "Heng opp jakka di.",
+   "exampleTranslation": "Häng deine Jacke auf."
+  },
+  {
+   "word": "rydde bort",
+   "translation": "wegräumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rydder bort",
+    "preteritum": "ryddet bort",
+    "perfektum": "har ryddet bort"
+   },
+   "example": "Rydd bort lekene!",
+   "exampleTranslation": "Räum das Spielzeug weg!"
+  },
+  {
+   "word": "volum",
+   "gender": "n",
+   "translation": "Lautstärke, Volumen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "volumet",
+    "indefPl": "volum",
+    "defPl": "volumene"
+   },
+   "example": "Kan du skru opp volumet?",
+   "exampleTranslation": "Kannst du die Lautstärke erhöhen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ta av deg skoene i gangen, takk.",
+   "de": "Zieh bitte die Schuhe im Flur aus."
+  },
+  {
+   "no": "Har du slått av komfyren? – Ja, jeg slo den av.",
+   "de": "Hast du den Herd ausgeschaltet? – Ja, ich habe ihn ausgeschaltet."
+  },
+  {
+   "no": "Barna ryddet ikke bort lekene.",
+   "de": "Die Kinder haben das Spielzeug nicht weggeräumt."
+  },
+  {
+   "no": "Heng den opp, ikke legg den på gulvet!",
+   "de": "Häng sie auf, leg sie nicht auf den Boden!"
+  },
+  {
+   "no": "Flyet tok av klokka seks.",
+   "de": "Das Flugzeug hob um sechs ab."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Morgenstress",
+   "situation": "Ein Vater und sein Kind am Morgen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pappa",
+    "B": "Emil"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Emil, kle på deg! Bussen går om ti minutter.",
+     "translation": "Emil, zieh dich an! Der Bus fährt in zehn Minuten."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg finner ikke genseren min.",
+     "translation": "Ich finde meinen Pullover nicht."
+    },
+    {
+     "speaker": "A",
+     "text": "Den henger i gangen. Ta den på, og slå av TV-en!",
+     "translation": "Er hängt im Flur. Zieh ihn an und schalt den Fernseher aus!"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har slått den av allerede.",
+     "translation": "Ich habe ihn schon ausgeschaltet."
+    },
+    {
+     "speaker": "A",
+     "text": "Bra. Og ta med matpakka – ikke glem den igjen!",
+     "translation": "Gut. Und nimm die Brotdose mit – vergiss sie nicht wieder!"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har puttet den i sekken. Ha det!",
+     "translation": "Ich habe sie in den Rucksack gesteckt. Tschüss!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M12-L02-E01",
+   "type": "choose_word",
+   "sentence": "Slå ___ av!",
+   "sentenceTranslation": "Schalt es aus!",
+   "options": [
+    "det",
+    "den på",
+    "av det"
+   ],
+   "answer": "det",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E02",
+   "type": "choose_word",
+   "sentence": "Ta ___ jakka!",
+   "sentenceTranslation": "Zieh die Jacke an!",
+   "options": [
+    "på",
+    "den på",
+    "jakka på"
+   ],
+   "answer": "på",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E03",
+   "type": "choose_word",
+   "sentence": "Han ga ___ opp.",
+   "sentenceTranslation": "Er gab nicht auf.",
+   "options": [
+    "ikke",
+    "opp ikke",
+    "aldri ikke"
+   ],
+   "answer": "ikke",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E04",
+   "type": "choose_word",
+   "sentence": "Kle på ___, det er kaldt!",
+   "sentenceTranslation": "Zieh dich an, es ist kalt!",
+   "options": [
+    "deg",
+    "seg",
+    "du"
+   ],
+   "answer": "deg",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg har ikke ___ av lyset.",
+   "sentenceTranslation": "Ich habe das Licht nicht ausgeschaltet.",
+   "options": [
+    "slått",
+    "slo",
+    "slå"
+   ],
+   "answer": "slått",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E06",
+   "type": "choose_word",
+   "sentence": "Skru ___ ned, er du snill!",
+   "sentenceTranslation": "Dreh sie bitte leiser!",
+   "options": [
+    "den",
+    "ned den",
+    "det ned"
+   ],
+   "answer": "den",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E07",
+   "type": "fix_error",
+   "question": "Ta på den!",
+   "accepted": [
+    "Ta den på!"
+   ],
+   "errorKind": "order",
+   "explanation": "Unbetontes Pronomen vor der Partikel.",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E08",
+   "type": "fix_error",
+   "question": "Hun slo av ikke lyset.",
+   "accepted": [
+    "Hun slo ikke av lyset."
+   ],
+   "errorKind": "order",
+   "explanation": "«ikke» vor der Partikel.",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg fant ut det.",
+   "accepted": [
+    "Jeg fant det ut."
+   ],
+   "errorKind": "order",
+   "explanation": "Pronomen vor der Partikel.",
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E10",
+   "type": "make_question",
+   "prompt": "Pronomen",
+   "question": "Slå av TV-en! (Pronomen)",
+   "questionNote": "Ersetze das Objekt durch ein Pronomen.",
+   "accepted": [
+    "Slå den av!"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E11",
+   "type": "make_question",
+   "prompt": "Pronomen",
+   "question": "Hun tok opp problemet. (Pronomen)",
+   "questionNote": "Ersetze das Objekt durch ein Pronomen.",
+   "accepted": [
+    "Hun tok det opp."
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E12",
+   "type": "make_question",
+   "prompt": "Pronomen",
+   "question": "Kast ut avisene! (Pronomen)",
+   "questionNote": "Ersetze das Objekt durch ein Pronomen.",
+   "accepted": [
+    "Kast dem ut!"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E13",
+   "type": "build_sentence",
+   "question": "Hast du ihn ausgeschaltet?",
+   "tokens": [
+    "Har",
+    "du",
+    "slått",
+    "den",
+    "av",
+    "?"
+   ],
+   "distractors": [
+    "av den"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E14",
+   "type": "translate_to_no",
+   "question": "Zieh die Schuhe aus.",
+   "accepted": [
+    "Ta av deg skoene.",
+    "Ta av skoene."
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E15",
+   "type": "translate_to_no",
+   "question": "Häng sie auf! (die Jacke)",
+   "accepted": [
+    "Heng den opp!"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E16",
+   "type": "translate_to_no",
+   "question": "Die Kinder haben das Spielzeug nicht weggeräumt.",
+   "accepted": [
+    "Barna ryddet ikke bort lekene.",
+    "Barna har ikke ryddet bort lekene."
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E17",
+   "type": "translate_to_de",
+   "question": "Flyet tok av klokka seks.",
+   "accepted": [
+    "Das Flugzeug hob um sechs ab.",
+    "Das Flugzeug ist um sechs gestartet."
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E18",
+   "type": "word_input",
+   "question": "ausschalten",
+   "accepted": [
+    "slå av"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E19",
+   "type": "word_input",
+   "question": "sich anziehen",
+   "accepted": [
+    "kle på seg"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E20",
+   "type": "word_input",
+   "question": "wegwerfen",
+   "accepted": [
+    "kaste ut"
+   ],
+   "rule": "B1-partikkel-ordstilling"
+  },
+  {
+   "id": "B1-M12-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wo ist der Pullover?",
+   "audio": "Den henger i gangen.",
+   "options": [
+    "Im Flur",
+    "Im Rucksack",
+    "Im Bad"
+   ],
+   "answer": "Im Flur"
+  },
+  {
+   "id": "B1-M12-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was hat Emil schon gemacht?",
+   "audio": "Jeg har slått den av allerede.",
+   "options": [
+    "Den Fernseher ausgeschaltet",
+    "Sich angezogen",
+    "Gefrühstückt"
+   ],
+   "answer": "Den Fernseher ausgeschaltet"
+  },
+  {
+   "id": "B1-M12-L02-E23",
+   "type": "dictation",
+   "audio": "Ta av deg skoene i gangen, takk.",
+   "explanation": "Zieh bitte die Schuhe im Flur aus."
+  },
+  {
+   "id": "B1-M12-L02-E24",
+   "type": "dictation",
+   "audio": "Har du slått av komfyren? Ja, jeg slo den av.",
+   "explanation": "Hast du den Herd ausgeschaltet? Ja, ich habe ihn ausgeschaltet."
+  },
+  {
+   "id": "B1-M12-L02-E25",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8 Zeilen): Zwei Mitbewohner bereiten die Wohnung für Gäste vor. Benutze mindestens sechs Partikelverben, auch mit Pronomen (Ta den …, Slå det …).",
+   "useWords": [
+    "rydd bort",
+    "heng den opp",
+    "slå av / på",
+    "kast ut",
+    "skru ned / opp"
+   ],
+   "sample": [
+    "A: Gjestene kommer om en time! Kan du rydde bort klærne dine?",
+    "B: Jeg har ryddet dem bort allerede.",
+    "A: Bra. Og jakka di ligger på sofaen. Heng den opp!",
+    "B: Ok. Skal jeg kaste ut de gamle avisene?",
+    "A: Ja, kast dem ut. Og slå på oppvaskmaskinen.",
+    "B: Den er full, jeg slår den på nå.",
+    "A: Det er litt kaldt her. Kan du skru opp varmen?",
+    "B: Jeg skrur den opp. Slapp av, vi rekker det!"
+   ],
+   "criteria": [
+    "Pronomen vor der Partikel.",
+    "Imperative korrekt."
+   ]
+  },
+  {
+   "id": "B1-M12-L02-E26",
+   "type": "speak_record",
+   "text": "Slå av TV-en! – Jeg har slått den av allerede.",
+   "translation": "Schalt den Fernseher aus! – Ich habe ihn schon ausgeschaltet."
+  }
+ ]
+}

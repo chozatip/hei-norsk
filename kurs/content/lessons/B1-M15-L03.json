@@ -1,0 +1,542 @@
+{
+ "id": "B1-M15-L03",
+ "level": "B1",
+ "module": 15,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Et leserinnlegg: Meinung schriftlich",
+ "objectives": [
+  "Einen Leserbrief (leserinnlegg) aufbauen",
+  "Satzadverbien (kanskje, egentlig, faktisk, absolutt) richtig stellen",
+  "Meinungen verstärken und abschwächen"
+ ],
+ "prerequisites": [
+  "B1-M15-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-meningsadverb",
+   "title": "Meinung verstärken und abschwächen",
+   "explanation": [
+    "Verstärken: absolutt, helt, virkelig, faktisk (tatsächlich), utvilsomt (zweifellos): Det er absolutt nødvendig.",
+    "Abschwächen: kanskje, egentlig (eigentlich), nok (wohl), muligens, på en måte (irgendwie): Det er nok for sent.",
+    "Stellung im Hauptsatz: nach dem finiten Verb, vor ikke: Jeg er faktisk ikke enig. – Jeg har egentlig aldri likt det.",
+    "Stellung im Nebensatz: VOR dem finiten Verb: … at jeg egentlig ikke liker det. … fordi det nok blir dyrt.",
+    "Leserinnlegg: Überschrift, These (Jeg mener at …), 2–3 Argumente, Gegenargument (Noen vil kanskje si at …, men …), Schluss/Aufforderung (Derfor bør kommunen …), Name."
+   ],
+   "table": {
+    "head": [
+     "Satzart",
+     "Wortstellung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Hauptsatz",
+      "Verb – Adverb – ikke",
+      "Det er egentlig ikke dyrt."
+     ],
+     [
+      "Inversion",
+      "Verb – Subjekt – Adverb",
+      "I dag er det faktisk sol."
+     ],
+     [
+      "Nebensatz",
+      "Subjekt – Adverb – ikke – Verb",
+      "… at det egentlig ikke er dyrt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er faktisk helt enig.",
+     "de": "Ich bin tatsächlich völlig einverstanden."
+    },
+    {
+     "no": "Det er nok for sent å endre planen.",
+     "de": "Es ist wohl zu spät, den Plan zu ändern."
+    },
+    {
+     "no": "Jeg tror at mange egentlig ikke vet hva saken handler om.",
+     "de": "Ich glaube, dass viele eigentlich nicht wissen, worum es geht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg faktisk er enig.",
+     "right": "Jeg er faktisk enig.",
+     "why": "Adverb nach dem Verb im Hauptsatz."
+    },
+    {
+     "wrong": "… at det er egentlig ikke dyrt.",
+     "right": "… at det egentlig ikke er dyrt.",
+     "why": "Nebensatz: Adverb vor dem Verb."
+    },
+    {
+     "wrong": "Det er ikke nok dyrt.",
+     "right": "Det er nok ikke dyrt.",
+     "why": "nok vor ikke."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "faktisk",
+   "translation": "tatsächlich, eigentlich",
+   "partOfSpeech": "adv",
+   "example": "Det var faktisk ganske morsomt.",
+   "exampleTranslation": "Es war tatsächlich ziemlich lustig."
+  },
+  {
+   "word": "egentlig",
+   "translation": "eigentlich",
+   "partOfSpeech": "adv",
+   "example": "Jeg skulle egentlig jobbe i dag.",
+   "exampleTranslation": "Ich sollte eigentlich heute arbeiten."
+  },
+  {
+   "word": "absolutt",
+   "translation": "absolut, unbedingt",
+   "partOfSpeech": "adv",
+   "example": "Du må absolutt se den filmen.",
+   "exampleTranslation": "Du musst den Film unbedingt sehen."
+  },
+  {
+   "word": "utvilsomt",
+   "translation": "zweifellos",
+   "partOfSpeech": "adv",
+   "example": "Det er utvilsomt den beste løsningen.",
+   "exampleTranslation": "Das ist zweifellos die beste Lösung."
+  },
+  {
+   "word": "muligens",
+   "translation": "möglicherweise",
+   "partOfSpeech": "adv",
+   "example": "Det kan muligens bli forsinket.",
+   "exampleTranslation": "Es kann möglicherweise verspätet sein."
+  },
+  {
+   "word": "leserinnlegg",
+   "gender": "n",
+   "translation": "Leserbrief",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leserinnlegget",
+    "indefPl": "leserinnlegg",
+    "defPl": "leserinnleggene"
+   },
+   "example": "Hun skrev et leserinnlegg i lokalavisa.",
+   "exampleTranslation": "Sie schrieb einen Leserbrief in der Lokalzeitung."
+  },
+  {
+   "word": "kommune",
+   "gender": "m",
+   "translation": "Gemeinde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kommunen",
+    "indefPl": "kommuner",
+    "defPl": "kommunene"
+   },
+   "example": "Kommunen har vedtatt å legge ned skolen.",
+   "exampleTranslation": "Die Gemeinde hat beschlossen, die Schule zu schließen."
+  },
+  {
+   "word": "legge ned",
+   "translation": "schließen, stilllegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger ned",
+    "preteritum": "la ned",
+    "perfektum": "har lagt ned"
+   },
+   "example": "Banken la ned filialen.",
+   "exampleTranslation": "Die Bank schloss die Filiale."
+  },
+  {
+   "word": "vedta",
+   "translation": "beschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vedtar",
+    "preteritum": "vedtok",
+    "perfektum": "har vedtatt"
+   },
+   "example": "Stortinget vedtok loven.",
+   "exampleTranslation": "Das Parlament beschloss das Gesetz."
+  },
+  {
+   "word": "innbygger",
+   "gender": "m",
+   "translation": "Einwohner(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innbyggeren",
+    "indefPl": "innbyggere",
+    "defPl": "innbyggerne"
+   },
+   "example": "Kommunen har 5000 innbyggere.",
+   "exampleTranslation": "Die Gemeinde hat 5000 Einwohner."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har egentlig aldri tenkt over det.",
+   "de": "Ich habe eigentlich nie darüber nachgedacht."
+  },
+  {
+   "no": "Det blir nok vanskelig å finne en løsning.",
+   "de": "Es wird wohl schwierig, eine Lösung zu finden."
+  },
+  {
+   "no": "Mange innbyggere er faktisk imot planen.",
+   "de": "Viele Einwohner sind tatsächlich gegen den Plan."
+  },
+  {
+   "no": "Jeg håper at kommunen virkelig lytter til oss.",
+   "de": "Ich hoffe, dass die Gemeinde wirklich auf uns hört."
+  },
+  {
+   "no": "Noen vil kanskje si at det er for dyrt, men jeg er uenig.",
+   "de": "Manche werden vielleicht sagen, dass es zu teuer ist, aber ich bin anderer Meinung."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M15-L03-E01",
+   "type": "reading",
+   "title": "Leserinnlegg: Ikke legg ned skolen vår!",
+   "text": [
+    {
+     "no": "Kommunen vil legge ned Bakken skole for å spare penger.",
+     "de": "Die Gemeinde will die Bakken-Schule schließen, um Geld zu sparen."
+    },
+    {
+     "no": "Jeg mener at dette er en stor feil.",
+     "de": "Ich bin der Meinung, dass das ein großer Fehler ist."
+    },
+    {
+     "no": "For det første må barna da ta buss i nesten en time hver vei.",
+     "de": "Erstens müssen die Kinder dann fast eine Stunde pro Strecke Bus fahren."
+    },
+    {
+     "no": "Dessuten er skolen et viktig møtested for hele bygda.",
+     "de": "Außerdem ist die Schule ein wichtiger Treffpunkt für das ganze Dorf."
+    },
+    {
+     "no": "Noen vil kanskje si at kommunen ikke har råd, men en levende bygd er faktisk verdt mer enn noen millioner.",
+     "de": "Manche werden vielleicht sagen, dass die Gemeinde es sich nicht leisten kann, aber ein lebendiges Dorf ist tatsächlich mehr wert als ein paar Millionen."
+    },
+    {
+     "no": "Derfor ber jeg politikerne om å tenke seg om en gang til. – Kari Nilsen, mor til to",
+     "de": "Deshalb bitte ich die Politiker, es sich noch einmal zu überlegen. – Kari Nilsen, Mutter von zwei Kindern"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum will die Gemeinde die Schule schließen?",
+     "options": [
+      "Um Geld zu sparen",
+      "Weil zu wenige Kinder da sind",
+      "Wegen eines Neubaus"
+     ],
+     "answer": "Um Geld zu sparen"
+    },
+    {
+     "q": "Wie lange müssten die Kinder Bus fahren?",
+     "options": [
+      "Fast eine Stunde pro Strecke",
+      "Zehn Minuten",
+      "Zwei Stunden"
+     ],
+     "answer": "Fast eine Stunde pro Strecke"
+    },
+    {
+     "q": "Welches Gegenargument nennt Kari?",
+     "options": [
+      "Die Gemeinde kann es sich nicht leisten.",
+      "Die Schule ist zu alt.",
+      "Die Lehrer wollen umziehen."
+     ],
+     "answer": "Die Gemeinde kann es sich nicht leisten."
+    }
+   ]
+  },
+  {
+   "id": "B1-M15-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ helt enig med deg.",
+   "sentenceTranslation": "Ich bin tatsächlich völlig einverstanden mit dir.",
+   "options": [
+    "faktisk",
+    "fakta",
+    "faktum"
+   ],
+   "answer": "faktisk",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E03",
+   "type": "choose_word",
+   "sentence": "Du må ___ se den utstillingen!",
+   "sentenceTranslation": "Du musst diese Ausstellung unbedingt sehen!",
+   "options": [
+    "absolutt",
+    "muligens",
+    "egentlig"
+   ],
+   "answer": "absolutt",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det blir ___ for sent nå.",
+   "sentenceTranslation": "Es wird jetzt wohl zu spät.",
+   "options": [
+    "nok",
+    "absolutt",
+    "utvilsomt"
+   ],
+   "answer": "nok",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E05",
+   "type": "choose_word",
+   "sentence": "Kommunen vil legge ___ skolen.",
+   "sentenceTranslation": "Die Gemeinde will die Schule schließen.",
+   "options": [
+    "ned",
+    "av",
+    "opp"
+   ],
+   "answer": "ned",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E06",
+   "type": "build_sentence",
+   "question": "Ich bin eigentlich nicht müde.",
+   "tokens": [
+    "Jeg",
+    "er",
+    "egentlig",
+    "ikke",
+    "trøtt",
+    "."
+   ],
+   "distractors": [
+    "ikke egentlig"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E07",
+   "type": "build_sentence",
+   "question": "…, dass er eigentlich nicht kommt.",
+   "tokens": [
+    "at",
+    "han",
+    "egentlig",
+    "ikke",
+    "kommer"
+   ],
+   "distractors": [
+    "kommer egentlig"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E08",
+   "type": "build_sentence",
+   "question": "…, weil es wohl teuer wird.",
+   "tokens": [
+    "fordi",
+    "det",
+    "nok",
+    "blir",
+    "dyrt"
+   ],
+   "distractors": [
+    "blir nok"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg faktisk liker vinteren.",
+   "accepted": [
+    "Jeg liker faktisk vinteren."
+   ],
+   "errorKind": "order",
+   "explanation": "Hauptsatz: Adverb nach dem Verb.",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg tror at hun er egentlig ikke sint.",
+   "accepted": [
+    "Jeg tror at hun egentlig ikke er sint."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Adverb vor dem Verb.",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E11",
+   "type": "fix_error",
+   "question": "Det er ikke nok mulig.",
+   "accepted": [
+    "Det er nok ikke mulig."
+   ],
+   "errorKind": "order",
+   "explanation": "nok vor ikke.",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E12",
+   "type": "fix_error",
+   "question": "Han sa at han kommer kanskje.",
+   "accepted": [
+    "Han sa at han kanskje kommer."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Adverb vor dem Verb.",
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe eigentlich keine Zeit.",
+   "accepted": [
+    "Jeg har egentlig ikke tid."
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E14",
+   "type": "translate_to_no",
+   "question": "Das ist zweifellos die beste Lösung.",
+   "accepted": [
+    "Det er utvilsomt den beste løsningen."
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E15",
+   "type": "translate_to_no",
+   "question": "Ich glaube, dass sie eigentlich nicht kommen will.",
+   "accepted": [
+    "Jeg tror at hun egentlig ikke vil komme.",
+    "Jeg tror hun egentlig ikke vil komme."
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E16",
+   "type": "translate_to_de",
+   "question": "Noen vil kanskje si at det er for dyrt, men jeg er uenig.",
+   "accepted": [
+    "Manche werden vielleicht sagen, dass es zu teuer ist, aber ich bin anderer Meinung.",
+    "Manche werden vielleicht sagen, es sei zu teuer, aber ich bin anderer Meinung."
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E17",
+   "type": "word_input",
+   "question": "Leserbrief",
+   "accepted": [
+    "leserinnlegg"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E18",
+   "type": "word_input",
+   "question": "Einwohner",
+   "accepted": [
+    "innbygger"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E19",
+   "type": "word_input",
+   "question": "beschließen",
+   "accepted": [
+    "vedta"
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M15-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was ist die Schule für das Dorf?",
+   "audio": "Dessuten er skolen et viktig møtested for hele bygda.",
+   "options": [
+    "Ein wichtiger Treffpunkt",
+    "Ein altes Gebäude",
+    "Ein großer Arbeitgeber"
+   ],
+   "answer": "Ein wichtiger Treffpunkt"
+  },
+  {
+   "id": "B1-M15-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Worum bittet Kari die Politiker?",
+   "audio": "Derfor ber jeg politikerne om å tenke seg om en gang til.",
+   "options": [
+    "Es sich noch einmal zu überlegen",
+    "Mehr Geld zu geben",
+    "Zurückzutreten"
+   ],
+   "answer": "Es sich noch einmal zu überlegen"
+  },
+  {
+   "id": "B1-M15-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg mener at dette er en stor feil.",
+   "explanation": "Ich bin der Meinung, dass das ein großer Fehler ist."
+  },
+  {
+   "id": "B1-M15-L03-E23",
+   "type": "dictation",
+   "audio": "Mange innbyggere er faktisk imot planen.",
+   "explanation": "Viele Einwohner sind tatsächlich gegen den Plan."
+  },
+  {
+   "id": "B1-M15-L03-E24",
+   "type": "write_letter",
+   "task": "Die Gemeinde will die Öffnungszeiten der Bibliothek kürzen (nur noch drei Tage pro Woche). Schreibe einen Leserbrief (100–130 Wörter): Überschrift, deine Meinung, zwei bis drei Argumente, ein Gegenargument mit Antwort, eine Aufforderung. Benutze mindestens drei Satzadverbien (faktisk, egentlig, absolutt, nok …).",
+   "useWords": [
+    "jeg mener at",
+    "for det første",
+    "dessuten",
+    "noen vil kanskje si",
+    "faktisk",
+    "derfor"
+   ],
+   "sample": "Biblioteket må være åpent!\n\nKommunen har vedtatt at biblioteket bare skal være åpent tre dager i uka. Jeg mener at dette er en dårlig beslutning. For det første er biblioteket faktisk det eneste stedet i byen der man kan være uten å betale. Mange studenter og eldre bruker det hver dag. Dessuten tilbyr biblioteket norskkurs og leksehjelp, som er absolutt nødvendig for mange innvandrere. Noen vil kanskje si at kommunen må spare penger, og det er nok riktig. Men det finnes andre steder å spare. Et bibliotek er egentlig en investering i fremtiden. Derfor ber jeg politikerne om å finne en annen løsning.\n\nMaria Schulz, innbygger og bibliotekbruker",
+   "criteria": [
+    "Aufbau eines Leserbriefs.",
+    "Adverbstellung korrekt.",
+    "Gegenargument behandelt."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M15-L03-E25",
+   "type": "speak_record",
+   "text": "Jeg er faktisk ikke enig, fordi det nok blir for dyrt.",
+   "translation": "Ich bin tatsächlich nicht einverstanden, weil es wohl zu teuer wird."
+  }
+ ]
+}

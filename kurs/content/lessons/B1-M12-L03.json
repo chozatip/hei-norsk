@@ -1,0 +1,520 @@
+{
+ "id": "B1-M12-L03",
+ "level": "B1",
+ "module": 12,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Oppdage eller finne ut? Präfixverben und Partikelverben",
+ "objectives": [
+  "Präfixverben (oppdage, avlyse) und Partikelverben (finne ut, lyse av) unterscheiden",
+  "Formelle und informelle Varianten wählen",
+  "Partizipien von Partikelverben als Adjektive benutzen (en avlyst konsert)"
+ ],
+ "prerequisites": [
+  "B1-M12-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-prefiks-partikkel",
+   "title": "Präfix- und Partikelverben, Partizip als Adjektiv",
+   "explanation": [
+    "Präfixverben: Das Präfix ist fest mit dem Verb verbunden: oppdage (entdecken), avlyse (absagen), utvikle (entwickeln), innføre (einführen), overføre (überweisen), fortsette (fortsetzen).",
+    "Manche Paare: Partikelverb (Alltag) – Präfixverb (formell, oft übertragen): skrive under – underskrive (unterschreiben), legge fram – framlegge (vorlegen), sette opp – oppsette (selten). Bei Partizipien wird die Partikel oft vorangestellt: en underskrevet kontrakt, en påslått PC.",
+    "Partizip als Adjektiv: avlyst (abgesagt), utsolgt (ausverkauft), påskrudd (eingeschaltet), avslått (ausgeschaltet/abgelehnt), ødelagt (kaputt).",
+    "Bedeutung kann sich unterscheiden: slå av (ausschalten) – avslå (ablehnen); holde ut (aushalten) – utholde (formell, ertragen)."
+   ],
+   "table": {
+    "head": [
+     "Partikelverb",
+     "Präfixverb / Partizip",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "skrive under",
+      "underskrive, underskrevet",
+      "unterschreiben"
+     ],
+     [
+      "slå av",
+      "avslått",
+      "ausschalten / ausgeschaltet"
+     ],
+     [
+      "slå av (et tilbud)",
+      "avslå",
+      "ablehnen"
+     ],
+     [
+      "legge fram",
+      "framlegge",
+      "vorlegen"
+     ],
+     [
+      "sette i gang",
+      "igangsette",
+      "in Gang setzen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Søknaden ble avslått.",
+     "de": "Der Antrag wurde abgelehnt."
+    },
+    {
+     "no": "Kontrakten er underskrevet.",
+     "de": "Der Vertrag ist unterschrieben."
+    },
+    {
+     "no": "Vi oppdaget en feil i regningen.",
+     "de": "Wir entdeckten einen Fehler in der Rechnung."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Søknaden ble slått av.",
+     "right": "Søknaden ble avslått.",
+     "why": "Ablehnen = avslå."
+    },
+    {
+     "wrong": "en skrevet under kontrakt",
+     "right": "en underskrevet kontrakt",
+     "why": "Partizip als Adjektiv: Partikel vorne."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "oppdage",
+   "translation": "entdecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppdager",
+    "preteritum": "oppdaget",
+    "perfektum": "har oppdaget"
+   },
+   "example": "Vi oppdaget en feil.",
+   "exampleTranslation": "Wir entdeckten einen Fehler."
+  },
+  {
+   "word": "avslå",
+   "translation": "ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avslår",
+    "preteritum": "avslo",
+    "perfektum": "har avslått"
+   },
+   "example": "De avslo tilbudet.",
+   "exampleTranslation": "Sie lehnten das Angebot ab."
+  },
+  {
+   "word": "utvikle",
+   "translation": "entwickeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utvikler",
+    "preteritum": "utviklet",
+    "perfektum": "har utviklet"
+   },
+   "example": "Firmaet utvikler apper.",
+   "exampleTranslation": "Die Firma entwickelt Apps."
+  },
+  {
+   "word": "innføre",
+   "translation": "einführen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innfører",
+    "preteritum": "innførte",
+    "perfektum": "har innført"
+   },
+   "example": "Regjeringen innførte nye regler.",
+   "exampleTranslation": "Die Regierung führte neue Regeln ein."
+  },
+  {
+   "word": "underskrive",
+   "translation": "unterschreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "underskriver",
+    "preteritum": "underskrev",
+    "perfektum": "har underskrevet"
+   },
+   "example": "Begge parter har underskrevet.",
+   "exampleTranslation": "Beide Parteien haben unterschrieben."
+  },
+  {
+   "word": "igangsette",
+   "translation": "in Gang setzen, starten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "igangsetter",
+    "preteritum": "igangsatte",
+    "perfektum": "har igangsatt"
+   },
+   "example": "Prosjektet ble igangsatt i mai.",
+   "exampleTranslation": "Das Projekt wurde im Mai gestartet."
+  },
+  {
+   "word": "ødelagt",
+   "translation": "kaputt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ødelagt",
+    "plural": "ødelagte"
+   },
+   "example": "Telefonen er ødelagt.",
+   "exampleTranslation": "Das Telefon ist kaputt."
+  },
+  {
+   "word": "påslått",
+   "translation": "eingeschaltet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "påslått",
+    "plural": "påslåtte"
+   },
+   "example": "Ikke la komfyren stå påslått.",
+   "exampleTranslation": "Lass den Herd nicht eingeschaltet."
+  },
+  {
+   "word": "avlyst",
+   "translation": "abgesagt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "avlyst",
+    "plural": "avlyste"
+   },
+   "example": "Alle avlyste fly står på skjermen.",
+   "exampleTranslation": "Alle gestrichenen Flüge stehen auf dem Bildschirm."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Søknaden din om permisjon er dessverre avslått.",
+   "de": "Dein Antrag auf Freistellung ist leider abgelehnt."
+  },
+  {
+   "no": "Forskerne oppdaget en ny art.",
+   "de": "Die Forscher entdeckten eine neue Art."
+  },
+  {
+   "no": "Vi har innført nye rutiner på jobben.",
+   "de": "Wir haben bei der Arbeit neue Abläufe eingeführt."
+  },
+  {
+   "no": "Den ødelagte telefonen ligger i skuffen.",
+   "de": "Das kaputte Telefon liegt in der Schublade."
+  },
+  {
+   "no": "Etter at kontrakten var underskrevet, ble arbeidet igangsatt.",
+   "de": "Nachdem der Vertrag unterschrieben war, wurde mit der Arbeit begonnen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M12-L03-E01",
+   "type": "reading",
+   "title": "Brev fra kommunen",
+   "text": [
+    {
+     "no": "Vi viser til din søknad om plass i barnehage datert 3. februar.",
+     "de": "Wir beziehen uns auf Ihren Antrag auf einen Kindergartenplatz vom 3. Februar."
+    },
+    {
+     "no": "Søknaden om plass i Solsikken barnehage er dessverre avslått, da alle plasser er fylt opp.",
+     "de": "Der Antrag auf einen Platz im Kindergarten Solsikken ist leider abgelehnt, da alle Plätze belegt sind."
+    },
+    {
+     "no": "Barnet ditt har i stedet fått tilbud om plass i Blåbærskogen barnehage fra 1. august.",
+     "de": "Ihr Kind hat stattdessen das Angebot eines Platzes im Kindergarten Blåbærskogen ab 1. August erhalten."
+    },
+    {
+     "no": "Tilbudet må bekreftes innen tre uker. Underskrevet kontrakt sendes til kommunen.",
+     "de": "Das Angebot muss innerhalb von drei Wochen bestätigt werden. Der unterschriebene Vertrag wird an die Gemeinde geschickt."
+    },
+    {
+     "no": "Dersom du ønsker å klage på vedtaket, må klagen leveres innen samme frist.",
+     "de": "Falls Sie gegen den Bescheid Widerspruch einlegen möchten, muss dieser innerhalb derselben Frist eingereicht werden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum wurde der Antrag abgelehnt?",
+     "options": [
+      "Alle Plätze sind belegt.",
+      "Der Antrag kam zu spät.",
+      "Das Kind ist zu jung."
+     ],
+     "answer": "Alle Plätze sind belegt."
+    },
+    {
+     "q": "Was bekommt das Kind stattdessen?",
+     "options": [
+      "Einen Platz in einem anderen Kindergarten",
+      "Nichts",
+      "Einen Platz im nächsten Jahr"
+     ],
+     "answer": "Einen Platz in einem anderen Kindergarten"
+    },
+    {
+     "q": "Was muss man an die Gemeinde schicken?",
+     "options": [
+      "Den unterschriebenen Vertrag",
+      "Eine Geburtsurkunde",
+      "Eine Gebühr"
+     ],
+     "answer": "Den unterschriebenen Vertrag"
+    }
+   ]
+  },
+  {
+   "id": "B1-M12-L03-E02",
+   "type": "choose_word",
+   "sentence": "Søknaden ble dessverre ___.",
+   "sentenceTranslation": "Der Antrag wurde leider abgelehnt.",
+   "options": [
+    "avslått",
+    "slått av",
+    "avslo"
+   ],
+   "answer": "avslått",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E03",
+   "type": "choose_word",
+   "sentence": "Vi ___ en feil i regningen.",
+   "sentenceTranslation": "Wir entdeckten einen Fehler in der Rechnung.",
+   "options": [
+    "oppdaget",
+    "dagte opp",
+    "oppdage"
+   ],
+   "answer": "oppdaget",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E04",
+   "type": "choose_word",
+   "sentence": "Kontrakten er ___.",
+   "sentenceTranslation": "Der Vertrag ist unterschrieben.",
+   "options": [
+    "underskrevet",
+    "skrevet under",
+    "underskrev"
+   ],
+   "answer": "underskrevet",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E05",
+   "type": "choose_word",
+   "sentence": "Telefonen er ___.",
+   "sentenceTranslation": "Das Telefon ist kaputt.",
+   "options": [
+    "ødelagt",
+    "lagt øde",
+    "ødelegge"
+   ],
+   "answer": "ødelagt",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E06",
+   "type": "choose_word",
+   "sentence": "Regjeringen ___ nye regler i fjor.",
+   "sentenceTranslation": "Die Regierung führte letztes Jahr neue Regeln ein.",
+   "options": [
+    "innførte",
+    "førte inn",
+    "innfører"
+   ],
+   "answer": "innførte",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E07",
+   "type": "choose_word",
+   "sentence": "Husk å ___ av lyset.",
+   "sentenceTranslation": "Denk daran, das Licht auszuschalten.",
+   "options": [
+    "slå",
+    "avslå",
+    "slått"
+   ],
+   "answer": "slå",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E08",
+   "type": "fix_error",
+   "question": "De slo av tilbudet mitt. (ablehnen)",
+   "accepted": [
+    "De avslo tilbudet mitt."
+   ],
+   "errorKind": "word",
+   "explanation": "Ablehnen = avslå.",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E09",
+   "type": "fix_error",
+   "question": "Vi fant opp en feil.",
+   "accepted": [
+    "Vi oppdaget en feil.",
+    "Vi fant en feil."
+   ],
+   "errorKind": "word",
+   "explanation": "entdecken = oppdage / finne.",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E10",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Welcher Satz bedeutet «Er schaltete den Computer aus»?",
+   "questionLang": "de",
+   "options": [
+    "Han slo av PC-en.",
+    "Han avslo PC-en.",
+    "Han slo PC-en."
+   ],
+   "answer": "Han slo av PC-en.",
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E11",
+   "type": "translate_to_no",
+   "question": "Der Antrag wurde abgelehnt.",
+   "accepted": [
+    "Søknaden ble avslått.",
+    "Søknaden er avslått."
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die Firma entwickelt neue Produkte.",
+   "accepted": [
+    "Firmaet utvikler nye produkter.",
+    "Bedriften utvikler nye produkter."
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E13",
+   "type": "translate_to_no",
+   "question": "Lass den Herd nicht eingeschaltet.",
+   "accepted": [
+    "Ikke la komfyren stå påslått.",
+    "Ikke la komfyren være påslått."
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E14",
+   "type": "translate_to_de",
+   "question": "Etter at kontrakten var underskrevet, ble arbeidet igangsatt.",
+   "accepted": [
+    "Nachdem der Vertrag unterschrieben war, wurde mit der Arbeit begonnen.",
+    "Nachdem der Vertrag unterschrieben war, wurde die Arbeit gestartet."
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E15",
+   "type": "word_input",
+   "question": "entdecken",
+   "accepted": [
+    "oppdage"
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E16",
+   "type": "word_input",
+   "question": "ablehnen",
+   "accepted": [
+    "avslå"
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E17",
+   "type": "word_input",
+   "question": "kaputt",
+   "accepted": [
+    "ødelagt"
+   ],
+   "rule": "B1-prefiks-partikkel"
+  },
+  {
+   "id": "B1-M12-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Ab wann gilt der neue Platz?",
+   "audio": "Barnet ditt har i stedet fått tilbud om plass i Blåbærskogen barnehage fra 1. august.",
+   "options": [
+    "Ab 1. August",
+    "Ab 3. Februar",
+    "Sofort"
+   ],
+   "answer": "Ab 1. August"
+  },
+  {
+   "id": "B1-M12-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Wie lange hat man Zeit zu bestätigen?",
+   "audio": "Tilbudet må bekreftes innen tre uker.",
+   "options": [
+    "Drei Wochen",
+    "Drei Tage",
+    "Einen Monat"
+   ],
+   "answer": "Drei Wochen"
+  },
+  {
+   "id": "B1-M12-L03-E20",
+   "type": "dictation",
+   "audio": "Søknaden din om permisjon er dessverre avslått.",
+   "explanation": "Dein Antrag auf Freistellung ist leider abgelehnt."
+  },
+  {
+   "id": "B1-M12-L03-E21",
+   "type": "dictation",
+   "audio": "Vi har innført nye rutiner på jobben.",
+   "explanation": "Wir haben bei der Arbeit neue Abläufe eingeführt."
+  },
+  {
+   "id": "B1-M12-L03-E22",
+   "type": "write_letter",
+   "task": "Du hast den Brief der Gemeinde (Kindergartenplatz) bekommen. Schreibe eine formelle Antwort: Du nimmst das Angebot an ODER legst Widerspruch ein und begründest. Benutze Wörter der Lektion (avslått, underskrevet, oppdaget …).",
+   "useWords": [
+    "jeg viser til",
+    "vedtaket",
+    "underskrevet kontrakt",
+    "jeg ønsker å klage",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Klage på vedtak om barnehageplass\n\nHei,\n\njeg viser til brevet deres datert 20. mars. Jeg ønsker å klage på vedtaket om å avslå søknaden om plass i Solsikken barnehage. Blåbærskogen ligger åtte kilometer fra hjemmet vårt, og vi har ikke bil. Jeg har dessuten oppdaget at to familier i nabolaget har fått plass i Solsikken etter oss. Jeg ber derfor om at saken blir vurdert på nytt.\n\nMed vennlig hilsen\nAnna Weber",
+   "criteria": [
+    "Formeller Aufbau.",
+    "Präfixverben korrekt.",
+    "Begründung klar."
+   ],
+   "minWords": 70
+  },
+  {
+   "id": "B1-M12-L03-E23",
+   "type": "speak_record",
+   "text": "Søknaden ble avslått, men vi oppdaget en feil i vedtaket.",
+   "translation": "Der Antrag wurde abgelehnt, aber wir entdeckten einen Fehler im Bescheid."
+  }
+ ]
+}

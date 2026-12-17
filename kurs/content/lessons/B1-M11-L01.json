@@ -1,0 +1,535 @@
+{
+ "id": "B1-M11-L01",
+ "level": "B1",
+ "module": 11,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Selv om, likevel, til tross for",
+ "objectives": [
+  "Gegensätze und Einräumungen ausdrücken",
+  "Konjunktion (selv om) und Adverb (likevel) mit richtiger Wortstellung verwenden",
+  "«til tross for» mit Substantiv und mit «at» benutzen"
+ ],
+ "prerequisites": [
+  "B1-M10-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-motsetning",
+   "title": "Gegensatz: selv om / likevel / til tross for / derimot / mens",
+   "explanation": [
+    "selv om (obwohl) – Konjunktion, Nebensatz: Selv om det regnet, gikk vi på tur. («ikke» vor dem Verb: selv om jeg ikke hadde tid)",
+    "likevel (trotzdem) – Adverb, Hauptsatz mit V2: Det regnet. Likevel gikk vi på tur. / Det regnet, men vi gikk likevel.",
+    "til tross for (trotz) + Substantiv: Til tross for regnet gikk vi. – til tross for at + Nebensatz: Til tross for at det regnet, gikk vi.",
+    "derimot (dagegen) – Adverb: Jeg liker kaffe. Søsteren min, derimot, drikker bare te.",
+    "mens (während – Gegensatz): Jeg er morgenmenneske, mens han er B-menneske.",
+    "Achtung: «obwohl» ist NIE «selv om» + Inversion: Selv om det er kaldt, bader vi. (Hauptsatz nach Nebensatz: Verb zuerst.)"
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Art",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "selv om",
+      "Konjunktion",
+      "Selv om jeg var trøtt, jobbet jeg."
+     ],
+     [
+      "likevel",
+      "Adverb",
+      "Jeg var trøtt. Likevel jobbet jeg."
+     ],
+     [
+      "til tross for",
+      "Präposition",
+      "Til tross for trøttheten jobbet jeg."
+     ],
+     [
+      "derimot",
+      "Adverb",
+      "Han derimot sov."
+     ],
+     [
+      "mens",
+      "Konjunktion",
+      "Jeg jobbet, mens han sov."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Selv om han er åtti år, går han på ski hver vinter.",
+     "de": "Obwohl er achtzig ist, fährt er jeden Winter Ski."
+    },
+    {
+     "no": "Billetten var dyr. Likevel angret vi ikke.",
+     "de": "Die Karte war teuer. Trotzdem bereuten wir es nicht."
+    },
+    {
+     "no": "Til tross for dårlig vær kom det mange.",
+     "de": "Trotz schlechten Wetters kamen viele."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Selv om det regnet, vi gikk ut.",
+     "right": "Selv om det regnet, gikk vi ut.",
+     "why": "Nach Nebensatz: Verb zuerst."
+    },
+    {
+     "wrong": "Likevel vi gikk ut.",
+     "right": "Likevel gikk vi ut.",
+     "why": "V2 nach «likevel»."
+    },
+    {
+     "wrong": "Til tross at det regnet …",
+     "right": "Til tross for at det regnet …",
+     "why": "til tross for at."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "selv om",
+   "translation": "obwohl, auch wenn",
+   "partOfSpeech": "phrase",
+   "example": "Selv om det er dyrt, kjøper vi det.",
+   "exampleTranslation": "Obwohl es teuer ist, kaufen wir es."
+  },
+  {
+   "word": "likevel",
+   "translation": "trotzdem",
+   "partOfSpeech": "adverb",
+   "example": "Det var kaldt, men vi badet likevel.",
+   "exampleTranslation": "Es war kalt, aber wir badeten trotzdem."
+  },
+  {
+   "word": "til tross for",
+   "translation": "trotz",
+   "partOfSpeech": "phrase",
+   "example": "Til tross for smertene fullførte han løpet.",
+   "exampleTranslation": "Trotz der Schmerzen beendete er das Rennen."
+  },
+  {
+   "word": "derimot",
+   "translation": "dagegen, hingegen",
+   "partOfSpeech": "adverb",
+   "example": "Hun er stille. Broren derimot snakker hele tiden.",
+   "exampleTranslation": "Sie ist still. Ihr Bruder dagegen redet die ganze Zeit."
+  },
+  {
+   "word": "på den andre siden",
+   "translation": "andererseits",
+   "partOfSpeech": "phrase",
+   "example": "På den andre siden er det billigere.",
+   "exampleTranslation": "Andererseits ist es billiger."
+  },
+  {
+   "word": "smerte",
+   "gender": "m",
+   "translation": "Schmerz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "smerten",
+    "indefPl": "smerter",
+    "defPl": "smertene"
+   },
+   "example": "Smertene ble verre om natta.",
+   "exampleTranslation": "Die Schmerzen wurden nachts schlimmer."
+  },
+  {
+   "word": "morgenmenneske",
+   "gender": "n",
+   "translation": "Frühaufsteher(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "morgenmennesket",
+    "indefPl": "morgenmennesker",
+    "defPl": "morgenmenneskene"
+   },
+   "example": "Jeg er ikke noe morgenmenneske.",
+   "exampleTranslation": "Ich bin kein Morgenmensch."
+  },
+  {
+   "word": "fullføre",
+   "translation": "beenden, abschließen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fullfører",
+    "preteritum": "fullførte",
+    "perfektum": "har fullført"
+   },
+   "example": "Hun fullførte maraton.",
+   "exampleTranslation": "Sie lief den Marathon zu Ende."
+  },
+  {
+   "word": "motsatt",
+   "translation": "entgegengesetzt, umgekehrt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "motsatt",
+    "plural": "motsatte"
+   },
+   "example": "Det er helt motsatt hos oss.",
+   "exampleTranslation": "Bei uns ist es genau umgekehrt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Selv om jeg har bodd her i ti år, savner jeg fortsatt Italia.",
+   "de": "Obwohl ich seit zehn Jahren hier wohne, vermisse ich Italien immer noch."
+  },
+  {
+   "no": "Det var dyrt, men vi kjøpte det likevel.",
+   "de": "Es war teuer, aber wir kauften es trotzdem."
+  },
+  {
+   "no": "Til tross for at hun var syk, kom hun på jobb.",
+   "de": "Obwohl sie krank war, kam sie zur Arbeit."
+  },
+  {
+   "no": "Oslo er dyr. Trondheim derimot er litt billigere.",
+   "de": "Oslo ist teuer. Trondheim dagegen ist etwas billiger."
+  },
+  {
+   "no": "Jeg liker sommeren, mens mannen min foretrekker vinteren.",
+   "de": "Ich mag den Sommer, während mein Mann den Winter bevorzugt."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M11-L01-E01",
+   "type": "reading",
+   "title": "Søsken som er helt forskjellige",
+   "text": [
+    {
+     "no": "Erik og Kristine er tvillinger, men de er helt forskjellige.",
+     "de": "Erik und Kristine sind Zwillinge, aber sie sind völlig verschieden."
+    },
+    {
+     "no": "Erik er et morgenmenneske og løper ti kilometer før frokost. Kristine derimot sover til klokka ti hvis hun kan.",
+     "de": "Erik ist ein Frühaufsteher und läuft zehn Kilometer vor dem Frühstück. Kristine dagegen schläft bis zehn, wenn sie kann."
+    },
+    {
+     "no": "Selv om hun aldri trener, er hun i god form.",
+     "de": "Obwohl sie nie trainiert, ist sie gut in Form."
+    },
+    {
+     "no": "Erik har fast jobb i en bank, mens Kristine er frilans fotograf.",
+     "de": "Erik hat eine feste Stelle in einer Bank, während Kristine freie Fotografin ist."
+    },
+    {
+     "no": "Til tross for alle forskjellene er de bestevenner. De snakker likevel sammen hver eneste dag.",
+     "de": "Trotz aller Unterschiede sind sie beste Freunde. Sie sprechen trotzdem jeden einzelnen Tag miteinander."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was macht Erik vor dem Frühstück?",
+     "options": [
+      "Er läuft zehn Kilometer.",
+      "Er schläft.",
+      "Er fotografiert."
+     ],
+     "answer": "Er läuft zehn Kilometer."
+    },
+    {
+     "q": "Was ist überraschend an Kristine?",
+     "options": [
+      "Sie ist fit, obwohl sie nie trainiert.",
+      "Sie steht früh auf.",
+      "Sie arbeitet in einer Bank."
+     ],
+     "answer": "Sie ist fit, obwohl sie nie trainiert."
+    },
+    {
+     "q": "Wie ist ihr Verhältnis?",
+     "options": [
+      "Sie sind beste Freunde.",
+      "Sie streiten oft.",
+      "Sie sehen sich selten."
+     ],
+     "answer": "Sie sind beste Freunde."
+    }
+   ]
+  },
+  {
+   "id": "B1-M11-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ det regnet, gikk vi på tur.",
+   "sentenceTranslation": "Obwohl es regnete, wanderten wir.",
+   "options": [
+    "Selv om",
+    "Likevel",
+    "Til tross for"
+   ],
+   "answer": "Selv om",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det var kaldt. ___ badet vi.",
+   "sentenceTranslation": "Es war kalt. Trotzdem badeten wir.",
+   "options": [
+    "Likevel",
+    "Selv om",
+    "Derimot"
+   ],
+   "answer": "Likevel",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E04",
+   "type": "choose_word",
+   "sentence": "Til tross ___ regnet kom mange.",
+   "sentenceTranslation": "Trotz des Regens kamen viele.",
+   "options": [
+    "for",
+    "av",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E05",
+   "type": "choose_word",
+   "sentence": "Selv om han var syk, ___ han på jobb.",
+   "sentenceTranslation": "Obwohl er krank war, ging er zur Arbeit.",
+   "options": [
+    "gikk",
+    "han gikk",
+    "går"
+   ],
+   "answer": "gikk",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg drikker kaffe. Hun ___ drikker bare te.",
+   "sentenceTranslation": "Ich trinke Kaffee. Sie dagegen trinkt nur Tee.",
+   "options": [
+    "derimot",
+    "likevel",
+    "selv om"
+   ],
+   "answer": "derimot",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E07",
+   "type": "choose_word",
+   "sentence": "Selv om jeg ___ hadde tid, hjalp jeg ham.",
+   "sentenceTranslation": "Obwohl ich keine Zeit hatte, half ich ihm.",
+   "options": [
+    "ikke",
+    "hadde ikke",
+    "ingen"
+   ],
+   "answer": "ikke",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E08",
+   "type": "fix_error",
+   "question": "Selv om det var dyrt, vi kjøpte det.",
+   "accepted": [
+    "Selv om det var dyrt, kjøpte vi det."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt das Verb.",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E09",
+   "type": "fix_error",
+   "question": "Likevel hun kom.",
+   "accepted": [
+    "Likevel kom hun."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach «likevel».",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E10",
+   "type": "fix_error",
+   "question": "Til tross at han var trøtt, kjørte han.",
+   "accepted": [
+    "Til tross for at han var trøtt, kjørte han."
+   ],
+   "errorKind": "missing",
+   "explanation": "til tross for at.",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E11",
+   "type": "make_question",
+   "prompt": "selv om",
+   "question": "Det regnet. Vi grillet. (selv om)",
+   "questionNote": "Verbinde mit «selv om».",
+   "accepted": [
+    "Selv om det regnet, grillet vi.",
+    "Vi grillet selv om det regnet."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E12",
+   "type": "make_question",
+   "prompt": "likevel",
+   "question": "Det regnet. Vi grillet. (likevel)",
+   "questionNote": "Verbinde mit «likevel».",
+   "accepted": [
+    "Det regnet. Likevel grillet vi.",
+    "Det regnet, men vi grillet likevel.",
+    "Det regnet, men likevel grillet vi."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E13",
+   "type": "make_question",
+   "prompt": "til tross for",
+   "question": "Det var dårlig vær. Flyet gikk. (til tross for)",
+   "questionNote": "Verbinde mit «til tross for» + Substantiv.",
+   "accepted": [
+    "Til tross for dårlig vær gikk flyet.",
+    "Til tross for det dårlige været gikk flyet.",
+    "Flyet gikk til tross for dårlig vær.",
+    "Flyet gikk til tross for det dårlige været."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E14",
+   "type": "translate_to_no",
+   "question": "Obwohl ich hier seit zehn Jahren wohne, vermisse ich Italien.",
+   "accepted": [
+    "Selv om jeg har bodd her i ti år, savner jeg Italia."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E15",
+   "type": "translate_to_no",
+   "question": "Trotz der Schmerzen beendete er das Rennen.",
+   "accepted": [
+    "Til tross for smertene fullførte han løpet."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E16",
+   "type": "translate_to_no",
+   "question": "Ich mag den Sommer, während mein Mann den Winter bevorzugt.",
+   "accepted": [
+    "Jeg liker sommeren, mens mannen min foretrekker vinteren."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E17",
+   "type": "translate_to_de",
+   "question": "På den andre siden er det billigere å bo på landet.",
+   "accepted": [
+    "Andererseits ist es billiger, auf dem Land zu wohnen."
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E18",
+   "type": "word_input",
+   "question": "trotzdem",
+   "accepted": [
+    "likevel"
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E19",
+   "type": "word_input",
+   "question": "dagegen, hingegen",
+   "accepted": [
+    "derimot"
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E20",
+   "type": "word_input",
+   "question": "Schmerz",
+   "accepted": [
+    "smerte"
+   ],
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M11-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was ist Kristine von Beruf?",
+   "audio": "Erik har fast jobb i en bank, mens Kristine er frilans fotograf.",
+   "options": [
+    "Freie Fotografin",
+    "Bankangestellte",
+    "Lehrerin"
+   ],
+   "answer": "Freie Fotografin"
+  },
+  {
+   "id": "B1-M11-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wie oft sprechen sie miteinander?",
+   "audio": "De snakker likevel sammen hver eneste dag.",
+   "options": [
+    "Jeden Tag",
+    "Einmal pro Woche",
+    "Selten"
+   ],
+   "answer": "Jeden Tag"
+  },
+  {
+   "id": "B1-M11-L01-E23",
+   "type": "dictation",
+   "audio": "Selv om han er åtti år, går han på ski hver vinter.",
+   "explanation": "Obwohl er achtzig ist, fährt er jeden Winter Ski."
+  },
+  {
+   "id": "B1-M11-L01-E24",
+   "type": "dictation",
+   "audio": "Til tross for dårlig vær kom det mange.",
+   "explanation": "Trotz schlechten Wetters kamen viele."
+  },
+  {
+   "id": "B1-M11-L01-E25",
+   "type": "describe_situation",
+   "task": "Vergleiche zwei Menschen, die du gut kennst (oder dich mit jemandem). 6–7 Sätze mit «selv om», «likevel», «derimot», «mens» und «til tross for».",
+   "useWords": [
+    "selv om",
+    "likevel",
+    "derimot",
+    "mens",
+    "til tross for"
+   ],
+   "sample": "Min beste venninne og jeg er veldig forskjellige. Jeg elsker å lese, mens hun aldri åpner en bok. Hun er derimot veldig sporty. Selv om hun er tjue år eldre enn meg, løper hun raskere. Jeg er pessimist, hun er optimist. Likevel forstår vi hverandre godt. Til tross for forskjellene har vi vært venner i femten år.",
+   "criteria": [
+    "Wortstellung nach selv om / likevel.",
+    "Variierte Gegensatzwörter."
+   ]
+  },
+  {
+   "id": "B1-M11-L01-E26",
+   "type": "speak_record",
+   "text": "Selv om det regnet, gikk vi likevel på tur.",
+   "translation": "Obwohl es regnete, sind wir trotzdem wandern gegangen."
+  }
+ ]
+}

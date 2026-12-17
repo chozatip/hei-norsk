@@ -1060,31 +1060,96 @@
      "id": "B1-M11",
      "number": 11,
      "title": "Komplexe Konjunktionen und Verbindungswörter",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M11-L01",
+       "title": "Selv om, likevel, til tross for"
+      },
+      {
+       "id": "B1-M11-L02",
+       "title": "Ettersom, derfor, slik at"
+      },
+      {
+       "id": "B1-M11-L03",
+       "title": "Dessuten, både … og, ikke bare … men også"
+      }
+     ]
     },
     {
      "id": "B1-M12",
      "number": 12,
      "title": "Partikelverben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M12-L01",
+       "title": "Finne ut, gi opp, legge merke til"
+      },
+      {
+       "id": "B1-M12-L02",
+       "title": "Ta den på! Wortstellung bei Partikelverben"
+      },
+      {
+       "id": "B1-M12-L03",
+       "title": "Oppdage eller finne ut? Präfixverben und Partikelverben"
+      }
+     ]
     },
     {
      "id": "B1-M13",
      "number": 13,
      "title": "Feste Wendungen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M13-L01",
+       "title": "Ta det med ro! Alltagswendungen"
+      },
+      {
+       "id": "B1-M13-L02",
+       "title": "Ta en beslutning: feste Verbindungen"
+      },
+      {
+       "id": "B1-M13-L03",
+       "title": "Ingen ko på isen: Redewendungen und Sprichwörter"
+      }
+     ]
     },
     {
      "id": "B1-M14",
      "number": 14,
      "title": "Wortbildung und Komposita",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M14-L01",
+       "title": "Barnehage og arbeidsplass: Komposita"
+      },
+      {
+       "id": "B1-M14-L02",
+       "title": "Frihet, opplevelse, åpning: Suffixe"
+      },
+      {
+       "id": "B1-M14-L03",
+       "title": "Uhøflig og misforstått: Präfixe"
+      }
+     ]
     },
     {
      "id": "B1-M15",
      "number": 15,
      "title": "Die eigene Meinung ausdrücken",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M15-L01",
+       "title": "Jeg synes, jeg tror, jeg mener"
+      },
+      {
+       "id": "B1-M15-L02",
+       "title": "For og imot: argumentere"
+      },
+      {
+       "id": "B1-M15-L03",
+       "title": "Et leserinnlegg: Meinung schriftlich"
+      }
+     ]
     },
     {
      "id": "B1-M16",

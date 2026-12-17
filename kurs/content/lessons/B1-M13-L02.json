@@ -1,0 +1,527 @@
+{
+ "id": "B1-M13-L02",
+ "level": "B1",
+ "module": 13,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ta en beslutning: feste Verbindungen",
+ "objectives": [
+  "Feste Verb-Substantiv-Verbindungen (Kollokationen) kennen",
+  "Typische Fehler durch wörtliche Übersetzung vermeiden",
+  "Kollokationen in formellen Texten einsetzen"
+ ],
+ "prerequisites": [
+  "B1-M13-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-kollokasjoner",
+   "title": "Kollokationen: welches Verb zu welchem Substantiv?",
+   "explanation": [
+    "Im Deutschen «trifft» man eine Entscheidung – im Norwegischen «tar» man sie: ta en beslutning / ta en avgjørelse.",
+    "Weitere: stille et spørsmål (eine Frage stellen), gjøre en feil (einen Fehler machen), holde et foredrag (einen Vortrag halten), føre en samtale (ein Gespräch führen), ta hensyn til (Rücksicht nehmen auf), legge vekt på (Wert legen auf), gjøre inntrykk på (Eindruck machen auf), ta ansvar for (Verantwortung übernehmen für), få lov til (dürfen), ha rett (recht haben), ta feil (sich irren), gjøre sitt beste (sein Bestes tun).",
+    "Mit Präposition lernen: ta hensyn TIL, legge vekt PÅ, gjøre inntrykk PÅ, ta ansvar FOR."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "eine Entscheidung treffen",
+      "ta en beslutning"
+     ],
+     [
+      "eine Frage stellen",
+      "stille et spørsmål"
+     ],
+     [
+      "Rücksicht nehmen auf",
+      "ta hensyn til"
+     ],
+     [
+      "Wert legen auf",
+      "legge vekt på"
+     ],
+     [
+      "Eindruck machen auf",
+      "gjøre inntrykk på"
+     ],
+     [
+      "Verantwortung übernehmen",
+      "ta ansvar for"
+     ],
+     [
+      "recht haben / sich irren",
+      "ha rett / ta feil"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi må ta en beslutning i dag.",
+     "de": "Wir müssen heute eine Entscheidung treffen."
+    },
+    {
+     "no": "Arbeidsgiveren la vekt på erfaring.",
+     "de": "Der Arbeitgeber legte Wert auf Erfahrung."
+    },
+    {
+     "no": "Du må ta hensyn til naboene.",
+     "de": "Du musst Rücksicht auf die Nachbarn nehmen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "treffe en beslutning",
+     "right": "ta en beslutning",
+     "why": "Kollokation: ta."
+    },
+    {
+     "wrong": "gjøre et spørsmål",
+     "right": "stille et spørsmål",
+     "why": "Kollokation: stille."
+    },
+    {
+     "wrong": "Du har rett med det.",
+     "right": "Du har rett i det.",
+     "why": "ha rett i noe."
+    },
+    {
+     "wrong": "legge verdi på",
+     "right": "legge vekt på",
+     "why": "Kollokation: vekt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "beslutning",
+   "gender": "m",
+   "translation": "Entscheidung, Beschluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beslutningen",
+    "indefPl": "beslutninger",
+    "defPl": "beslutningene"
+   },
+   "example": "Det var en vanskelig beslutning.",
+   "exampleTranslation": "Es war eine schwierige Entscheidung."
+  },
+  {
+   "word": "hensyn",
+   "gender": "n",
+   "translation": "Rücksicht",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Ta hensyn til andre.",
+   "exampleTranslation": "Nimm Rücksicht auf andere."
+  },
+  {
+   "word": "vekt",
+   "gender": "m",
+   "translation": "Gewicht; Wert",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi legger vekt på samarbeid.",
+   "exampleTranslation": "Wir legen Wert auf Zusammenarbeit."
+  },
+  {
+   "word": "inntrykk",
+   "gender": "n",
+   "translation": "Eindruck",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "inntrykket",
+    "indefPl": "inntrykk",
+    "defPl": "inntrykkene"
+   },
+   "example": "Hun gjorde et godt inntrykk.",
+   "exampleTranslation": "Sie machte einen guten Eindruck."
+  },
+  {
+   "word": "ansvar",
+   "gender": "n",
+   "translation": "Verantwortung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hvem har ansvar for dette?",
+   "exampleTranslation": "Wer ist dafür verantwortlich?"
+  },
+  {
+   "word": "stille",
+   "translation": "stellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stiller",
+    "preteritum": "stilte",
+    "perfektum": "har stilt"
+   },
+   "example": "Kan jeg stille et spørsmål?",
+   "exampleTranslation": "Darf ich eine Frage stellen?"
+  },
+  {
+   "word": "føre",
+   "translation": "führen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fører",
+    "preteritum": "førte",
+    "perfektum": "har ført"
+   },
+   "example": "Vi førte en lang samtale.",
+   "exampleTranslation": "Wir führten ein langes Gespräch."
+  },
+  {
+   "word": "ha rett",
+   "translation": "recht haben",
+   "partOfSpeech": "phrase",
+   "example": "Du har helt rett.",
+   "exampleTranslation": "Du hast völlig recht."
+  },
+  {
+   "word": "gjøre sitt beste",
+   "translation": "sein Bestes tun",
+   "partOfSpeech": "phrase",
+   "example": "Jeg gjorde mitt beste.",
+   "exampleTranslation": "Ich habe mein Bestes getan."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvem tar ansvar for prosjektet?",
+   "de": "Wer übernimmt die Verantwortung für das Projekt?"
+  },
+  {
+   "no": "Søkeren gjorde et svært godt inntrykk på oss.",
+   "de": "Der Bewerber machte einen sehr guten Eindruck auf uns."
+  },
+  {
+   "no": "Jeg innrømmer at jeg tok feil.",
+   "de": "Ich gebe zu, dass ich mich geirrt habe."
+  },
+  {
+   "no": "Professoren holdt et foredrag om klima.",
+   "de": "Der Professor hielt einen Vortrag über das Klima."
+  },
+  {
+   "no": "Vi legger stor vekt på punktlighet.",
+   "de": "Wir legen großen Wert auf Pünktlichkeit."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M13-L02-E01",
+   "type": "reading",
+   "title": "Fra en stillingsannonse",
+   "text": [
+    {
+     "no": "Vi søker en rådgiver som kan ta ansvar for egne prosjekter.",
+     "de": "Wir suchen einen Berater, der Verantwortung für eigene Projekte übernehmen kann."
+    },
+    {
+     "no": "Vi legger vekt på gode samarbeidsevner og evne til å ta raske beslutninger.",
+     "de": "Wir legen Wert auf gute Teamfähigkeit und die Fähigkeit, schnelle Entscheidungen zu treffen."
+    },
+    {
+     "no": "Du må kunne holde presentasjoner for kunder og føre samtaler på norsk og engelsk.",
+     "de": "Du musst Präsentationen für Kunden halten und Gespräche auf Norwegisch und Englisch führen können."
+    },
+    {
+     "no": "Vi tar hensyn til familiesituasjon og tilbyr fleksibel arbeidstid.",
+     "de": "Wir nehmen Rücksicht auf die Familiensituation und bieten flexible Arbeitszeiten."
+    },
+    {
+     "no": "Har du spørsmål, er det bare å ringe. Still gjerne mange spørsmål!",
+     "de": "Wenn du Fragen hast, ruf einfach an. Stell gern viele Fragen!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worauf legt die Firma Wert?",
+     "options": [
+      "Teamfähigkeit und schnelle Entscheidungen",
+      "Viele Sprachen",
+      "Lange Berufserfahrung"
+     ],
+     "answer": "Teamfähigkeit und schnelle Entscheidungen"
+    },
+    {
+     "q": "Welche Sprachen braucht man?",
+     "options": [
+      "Norwegisch und Englisch",
+      "Nur Norwegisch",
+      "Deutsch und Englisch"
+     ],
+     "answer": "Norwegisch und Englisch"
+    },
+    {
+     "q": "Was bietet die Firma?",
+     "options": [
+      "Flexible Arbeitszeiten",
+      "Ein Firmenauto",
+      "Kostenloses Essen"
+     ],
+     "answer": "Flexible Arbeitszeiten"
+    }
+   ]
+  },
+  {
+   "id": "B1-M13-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi må ___ en beslutning.",
+   "sentenceTranslation": "Wir müssen eine Entscheidung treffen.",
+   "options": [
+    "ta",
+    "treffe",
+    "gjøre"
+   ],
+   "answer": "ta",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E03",
+   "type": "choose_word",
+   "sentence": "Kan jeg ___ et spørsmål?",
+   "sentenceTranslation": "Darf ich eine Frage stellen?",
+   "options": [
+    "stille",
+    "gjøre",
+    "sette"
+   ],
+   "answer": "stille",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E04",
+   "type": "choose_word",
+   "sentence": "Du må ta hensyn ___ naboene.",
+   "sentenceTranslation": "Du musst auf die Nachbarn Rücksicht nehmen.",
+   "options": [
+    "til",
+    "på",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E05",
+   "type": "choose_word",
+   "sentence": "Vi legger vekt ___ erfaring.",
+   "sentenceTranslation": "Wir legen Wert auf Erfahrung.",
+   "options": [
+    "på",
+    "til",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun gjorde et godt ___ på oss.",
+   "sentenceTranslation": "Sie machte einen guten Eindruck auf uns.",
+   "options": [
+    "inntrykk",
+    "uttrykk",
+    "trykk"
+   ],
+   "answer": "inntrykk",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hvem tar ansvar ___ dette?",
+   "sentenceTranslation": "Wer übernimmt die Verantwortung dafür?",
+   "options": [
+    "for",
+    "til",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E08",
+   "type": "choose_word",
+   "sentence": "Professoren ___ et foredrag.",
+   "sentenceTranslation": "Der Professor hielt einen Vortrag.",
+   "options": [
+    "holdt",
+    "ga",
+    "gjorde"
+   ],
+   "answer": "holdt",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E09",
+   "type": "fix_error",
+   "question": "Vi traff en beslutning i går.",
+   "accepted": [
+    "Vi tok en beslutning i går."
+   ],
+   "errorKind": "word",
+   "explanation": "Eine Entscheidung treffen = ta en beslutning.",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E10",
+   "type": "fix_error",
+   "question": "Kan jeg gjøre et spørsmål?",
+   "accepted": [
+    "Kan jeg stille et spørsmål?"
+   ],
+   "errorKind": "word",
+   "explanation": "Eine Frage stellen = stille et spørsmål.",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E11",
+   "type": "fix_error",
+   "question": "Vi legger stor verdi på punktlighet.",
+   "accepted": [
+    "Vi legger stor vekt på punktlighet."
+   ],
+   "errorKind": "word",
+   "explanation": "Wert legen auf = legge vekt på.",
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E12",
+   "type": "translate_to_no",
+   "question": "Du hast völlig recht.",
+   "accepted": [
+    "Du har helt rett."
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe mein Bestes getan.",
+   "accepted": [
+    "Jeg gjorde mitt beste.",
+    "Jeg har gjort mitt beste."
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E14",
+   "type": "translate_to_no",
+   "question": "Wir führten ein langes Gespräch.",
+   "accepted": [
+    "Vi førte en lang samtale.",
+    "Vi hadde en lang samtale."
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E15",
+   "type": "translate_to_de",
+   "question": "Søkeren gjorde et svært godt inntrykk på oss.",
+   "accepted": [
+    "Der Bewerber machte einen sehr guten Eindruck auf uns."
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E16",
+   "type": "word_input",
+   "question": "Verantwortung",
+   "accepted": [
+    "ansvar"
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E17",
+   "type": "word_input",
+   "question": "Eindruck",
+   "accepted": [
+    "inntrykk"
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E18",
+   "type": "word_input",
+   "question": "Entscheidung",
+   "accepted": [
+    "beslutning"
+   ],
+   "rule": "B1-kollokasjoner"
+  },
+  {
+   "id": "B1-M13-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was sucht die Firma?",
+   "audio": "Vi søker en rådgiver som kan ta ansvar for egne prosjekter.",
+   "options": [
+    "Einen Berater mit Verantwortung für Projekte",
+    "Einen Verkäufer",
+    "Einen Praktikanten"
+   ],
+   "answer": "Einen Berater mit Verantwortung für Projekte"
+  },
+  {
+   "id": "B1-M13-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Worauf nimmt die Firma Rücksicht?",
+   "audio": "Vi tar hensyn til familiesituasjon.",
+   "options": [
+    "Auf die Familiensituation",
+    "Auf das Alter",
+    "Auf die Sprache"
+   ],
+   "answer": "Auf die Familiensituation"
+  },
+  {
+   "id": "B1-M13-L02-E21",
+   "type": "dictation",
+   "audio": "Vi må ta en beslutning i dag.",
+   "explanation": "Wir müssen heute eine Entscheidung treffen."
+  },
+  {
+   "id": "B1-M13-L02-E22",
+   "type": "dictation",
+   "audio": "Arbeidsgiveren la vekt på erfaring.",
+   "explanation": "Der Arbeitgeber legte Wert auf Erfahrung."
+  },
+  {
+   "id": "B1-M13-L02-E23",
+   "type": "write_letter",
+   "task": "Antworte auf die Stellenanzeige (Bewerbungsanschreiben, 80–100 Wörter). Benutze mindestens fünf Kollokationen der Lektion.",
+   "useWords": [
+    "jeg viser til",
+    "ta ansvar for",
+    "legge vekt på",
+    "ta beslutninger",
+    "holde presentasjoner",
+    "med vennlig hilsen"
+   ],
+   "sample": "Hei,\n\njeg viser til stillingsannonsen deres og søker herved på stillingen som rådgiver. I min nåværende jobb tar jeg ansvar for tre store kundeprosjekter, og jeg er vant til å ta raske beslutninger. Jeg holder jevnlig presentasjoner for kunder, både på norsk og engelsk. Jeg legger stor vekt på godt samarbeid og tar alltid hensyn til kollegene mine. Jeg tror jeg kan gjøre et godt inntrykk på kundene deres.\n\nJeg ser fram til å høre fra dere.\n\nMed vennlig hilsen\nMaria Schulz",
+   "criteria": [
+    "Kollokationen korrekt.",
+    "Formeller Stil."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M13-L02-E24",
+   "type": "speak_record",
+   "text": "Vi legger stor vekt på samarbeid og tar hensyn til hverandre.",
+   "translation": "Wir legen großen Wert auf Zusammenarbeit und nehmen Rücksicht aufeinander."
+  }
+ ]
+}
