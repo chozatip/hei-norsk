@@ -1,0 +1,503 @@
+{
+ "id": "A2-M20-L02",
+ "level": "A2",
+ "module": 20,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "E-post og brev",
+ "objectives": [
+  "Formelle und informelle E-Mails unterscheiden",
+  "Anrede und Grußformeln richtig verwenden",
+  "Eine kurze Anfrage oder Beschwerde schreiben"
+ ],
+ "prerequisites": [
+  "A2-M20-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-epost",
+   "title": "E-Mails schreiben",
+   "explanation": [
+    "Anrede: informell Hei Kari! / Hallo! – formell Hei, / God dag, / Til … (Norwegisch ist auch formell oft «Hei» + Name). «Kjære» nur für sehr persönliche Briefe.",
+    "Einleitung: Jeg skriver til deg/dere fordi … / Jeg viser til … (Ich beziehe mich auf …) / Takk for e-posten din.",
+    "Bitte: Jeg lurer på om … (Ich frage mich, ob …) / Kunne du sende meg …? / Jeg ber om … (Ich bitte um …)",
+    "Schluss: Jeg ser fram til å høre fra deg. (Ich freue mich auf deine Antwort.) Med vennlig hilsen (formell), Hilsen / Klem (informell).",
+    "Norweger duzen fast immer: du, deg, din. «De» als Höflichkeitsform ist sehr selten."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Formell",
+     "Informell"
+    ],
+    "rows": [
+     [
+      "Anrede",
+      "Hei, / God dag,",
+      "Hei Kari!"
+     ],
+     [
+      "Bitte",
+      "Jeg ber om …",
+      "Kan du …?"
+     ],
+     [
+      "Gruß",
+      "Med vennlig hilsen",
+      "Hilsen / Klem"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg viser til samtalen vår i går.",
+     "de": "Ich beziehe mich auf unser gestriges Gespräch."
+    },
+    {
+     "no": "Jeg lurer på om kurset fortsatt har ledige plasser.",
+     "de": "Ich frage mich, ob der Kurs noch freie Plätze hat."
+    },
+    {
+     "no": "Jeg ser fram til å høre fra deg.",
+     "de": "Ich freue mich auf deine Antwort."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg ser fram til å høre fra deg. → Jeg ser fram til høre fra deg.",
+     "right": "Jeg ser fram til å høre fra deg.",
+     "why": "til + å + Infinitiv."
+    },
+    {
+     "wrong": "Med vennlige hilsener",
+     "right": "Med vennlig hilsen",
+     "why": "Feste Formel im Singular."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "e-post",
+   "gender": "m",
+   "translation": "E-Mail",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "e-posten",
+    "indefPl": "e-poster",
+    "defPl": "e-postene"
+   },
+   "example": "Takk for e-posten din.",
+   "exampleTranslation": "Danke für deine E-Mail."
+  },
+  {
+   "word": "emne",
+   "gender": "n",
+   "translation": "Betreff, Thema",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "emnet",
+    "indefPl": "emner",
+    "defPl": "emnene"
+   },
+   "example": "Skriv et kort emne.",
+   "exampleTranslation": "Schreib einen kurzen Betreff."
+  },
+  {
+   "word": "vedlegg",
+   "gender": "n",
+   "translation": "Anhang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vedlegget",
+    "indefPl": "vedlegg",
+    "defPl": "vedleggene"
+   },
+   "example": "Se vedlegget.",
+   "exampleTranslation": "Siehe Anhang."
+  },
+  {
+   "word": "svar",
+   "gender": "n",
+   "translation": "Antwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "svaret",
+    "indefPl": "svar",
+    "defPl": "svarene"
+   },
+   "example": "Jeg venter på svar.",
+   "exampleTranslation": "Ich warte auf Antwort."
+  },
+  {
+   "word": "klage",
+   "gender": "m",
+   "translation": "Beschwerde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klagen",
+    "indefPl": "klager",
+    "defPl": "klagene"
+   },
+   "example": "Jeg vil sende en klage.",
+   "exampleTranslation": "Ich möchte eine Beschwerde schicken."
+  },
+  {
+   "word": "lure på",
+   "translation": "sich fragen, überlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer på",
+    "preteritum": "lurte på",
+    "perfektum": "har lurt på"
+   },
+   "example": "Jeg lurer på om du kan hjelpe meg.",
+   "exampleTranslation": "Ich frage mich, ob du mir helfen kannst."
+  },
+  {
+   "word": "vise til",
+   "translation": "sich beziehen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "viser til",
+    "preteritum": "viste til",
+    "perfektum": "har vist til"
+   },
+   "example": "Jeg viser til e-posten din.",
+   "exampleTranslation": "Ich beziehe mich auf deine E-Mail."
+  },
+  {
+   "word": "be om",
+   "translation": "bitten um",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ber om",
+    "preteritum": "ba om",
+    "perfektum": "har bedt om"
+   },
+   "example": "Jeg ber om svar innen fredag.",
+   "exampleTranslation": "Ich bitte um Antwort bis Freitag."
+  },
+  {
+   "word": "svare",
+   "translation": "antworten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "svarer",
+    "preteritum": "svarte",
+    "perfektum": "har svart"
+   },
+   "example": "Hun har ikke svart ennå.",
+   "exampleTranslation": "Sie hat noch nicht geantwortet."
+  },
+  {
+   "word": "med vennlig hilsen",
+   "translation": "mit freundlichen Grüßen",
+   "partOfSpeech": "phrase",
+   "example": "Med vennlig hilsen, Thomas Berg",
+   "exampleTranslation": "Mit freundlichen Grüßen, Thomas Berg"
+  },
+  {
+   "word": "se fram til",
+   "translation": "sich freuen auf",
+   "partOfSpeech": "phrase",
+   "example": "Vi ser fram til ferien.",
+   "exampleTranslation": "Wir freuen uns auf die Ferien."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Emne: Spørsmål om norskkurs",
+   "de": "Betreff: Frage zum Norwegischkurs"
+  },
+  {
+   "no": "Jeg skriver fordi jeg har et spørsmål om fakturaen.",
+   "de": "Ich schreibe, weil ich eine Frage zur Rechnung habe."
+  },
+  {
+   "no": "Vedlagt finner du CV-en min.",
+   "de": "Im Anhang findest du meinen Lebenslauf."
+  },
+  {
+   "no": "Beklager sent svar.",
+   "de": "Entschuldige die späte Antwort."
+  },
+  {
+   "no": "Gi meg gjerne beskjed hvis du har spørsmål.",
+   "de": "Sag mir gern Bescheid, wenn du Fragen hast."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M20-L02-E01",
+   "type": "reading",
+   "title": "En e-post til språkskolen",
+   "text": [
+    {
+     "no": "Emne: Spørsmål om kveldskurs",
+     "de": "Betreff: Frage zum Abendkurs"
+    },
+    {
+     "no": "Hei! Jeg viser til annonsen deres på nettsiden.",
+     "de": "Hallo! Ich beziehe mich auf eure Anzeige auf der Webseite."
+    },
+    {
+     "no": "Jeg lurer på om kveldskurset på nivå A2 fortsatt har ledige plasser.",
+     "de": "Ich frage mich, ob der Abendkurs auf Niveau A2 noch freie Plätze hat."
+    },
+    {
+     "no": "Jeg jobber til klokka fire, så jeg kan bare komme etter klokka fem.",
+     "de": "Ich arbeite bis vier Uhr, deshalb kann ich nur nach fünf Uhr kommen."
+    },
+    {
+     "no": "Kunne dere også sende meg informasjon om prisen?",
+     "de": "Könntet ihr mir auch Informationen zum Preis schicken?"
+    },
+    {
+     "no": "Jeg ser fram til å høre fra dere. Med vennlig hilsen, Marta Nowak",
+     "de": "Ich freue mich auf eure Antwort. Mit freundlichen Grüßen, Marta Nowak"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum schreibt Marta?",
+     "options": [
+      "Sie möchte wissen, ob es freie Plätze gibt.",
+      "Sie möchte sich beschweren.",
+      "Sie möchte den Kurs absagen."
+     ],
+     "answer": "Sie möchte wissen, ob es freie Plätze gibt."
+    },
+    {
+     "q": "Wann kann Marta zum Kurs kommen?",
+     "options": [
+      "Nach 17 Uhr",
+      "Vor 16 Uhr",
+      "Am Wochenende"
+     ],
+     "answer": "Nach 17 Uhr"
+    },
+    {
+     "q": "Worum bittet sie außerdem?",
+     "options": [
+      "Informationen zum Preis",
+      "Einen Rückruf",
+      "Ein Lehrbuch"
+     ],
+     "answer": "Informationen zum Preis"
+    }
+   ]
+  },
+  {
+   "id": "A2-M20-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ser fram til ___ høre fra deg.",
+   "sentenceTranslation": "Ich freue mich auf deine Antwort.",
+   "options": [
+    "å",
+    "–",
+    "at"
+   ],
+   "answer": "å",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ til e-posten din fra i går.",
+   "sentenceTranslation": "Ich beziehe mich auf deine gestrige E-Mail.",
+   "options": [
+    "viser",
+    "ser",
+    "sier"
+   ],
+   "answer": "viser",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ på om du har tid i morgen.",
+   "sentenceTranslation": "Ich frage mich, ob du morgen Zeit hast.",
+   "options": [
+    "lurer",
+    "spør",
+    "tenker"
+   ],
+   "answer": "lurer",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E05",
+   "type": "choose_word",
+   "sentence": "Med ___ hilsen",
+   "sentenceTranslation": "Mit freundlichen Grüßen",
+   "options": [
+    "vennlig",
+    "vennlige",
+    "venn"
+   ],
+   "answer": "vennlig",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vedlagt ___ du søknaden min.",
+   "sentenceTranslation": "Im Anhang findest du meine Bewerbung.",
+   "options": [
+    "finner",
+    "finne",
+    "fant"
+   ],
+   "answer": "finner",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E07",
+   "type": "choose_word",
+   "prompt": "Formell oder informell?",
+   "question": "Welcher Schluss passt zu einer E-Mail an die Gemeinde?",
+   "questionLang": "de",
+   "options": [
+    "Med vennlig hilsen",
+    "Klem",
+    "Ha det!"
+   ],
+   "answer": "Med vennlig hilsen",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E08",
+   "type": "choose_word",
+   "prompt": "Formell oder informell?",
+   "question": "Welcher Schluss passt zu einer Nachricht an eine gute Freundin?",
+   "questionLang": "de",
+   "options": [
+    "Klem",
+    "Med vennlig hilsen",
+    "Jeg ber om svar"
+   ],
+   "answer": "Klem",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg ser fram til høre fra deg.",
+   "accepted": [
+    "Jeg ser fram til å høre fra deg."
+   ],
+   "errorKind": "missing",
+   "explanation": "Nach «til» braucht der Infinitiv «å».",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E10",
+   "type": "fix_error",
+   "question": "Med vennlige hilsener",
+   "accepted": [
+    "Med vennlig hilsen"
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Grußformel im Singular.",
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E11",
+   "type": "translate_to_no",
+   "question": "Danke für deine E-Mail.",
+   "accepted": [
+    "Takk for e-posten din."
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich bitte um Antwort bis Freitag.",
+   "accepted": [
+    "Jeg ber om svar innen fredag.",
+    "Jeg ber om svar før fredag."
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E13",
+   "type": "translate_to_no",
+   "question": "Entschuldige die späte Antwort.",
+   "accepted": [
+    "Beklager sent svar.",
+    "Beklager at jeg svarer sent."
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E14",
+   "type": "translate_to_de",
+   "question": "Gi meg gjerne beskjed hvis du har spørsmål.",
+   "accepted": [
+    "Sag mir gern Bescheid, wenn du Fragen hast.",
+    "Gib mir gern Bescheid, wenn du Fragen hast."
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E15",
+   "type": "word_input",
+   "question": "Anhang",
+   "accepted": [
+    "vedlegg"
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E16",
+   "type": "word_input",
+   "question": "Betreff",
+   "accepted": [
+    "emne"
+   ],
+   "rule": "A2-epost"
+  },
+  {
+   "id": "A2-M20-L02-E17",
+   "type": "dictation",
+   "audio": "Jeg viser til samtalen vår i går.",
+   "explanation": "Ich beziehe mich auf unser gestriges Gespräch."
+  },
+  {
+   "id": "A2-M20-L02-E18",
+   "type": "dictation",
+   "audio": "Kunne dere sende meg informasjon om prisen?",
+   "explanation": "Könntet ihr mir Informationen zum Preis schicken?"
+  },
+  {
+   "id": "A2-M20-L02-E19",
+   "type": "write_letter",
+   "task": "Du hast im Internet einen Fernseher bestellt. Er ist kaputt angekommen. Schreibe eine formelle E-Mail an den Kundenservice: Bestellnummer, Problem, was du möchtest (neues Gerät oder Geld zurück).",
+   "useWords": [
+    "jeg viser til",
+    "dessverre",
+    "jeg ber om",
+    "jeg ser fram til å",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Ødelagt TV – ordre 48213\n\nHei,\n\njeg viser til bestillingen min fra 3. mars, ordrenummer 48213. TV-en kom i går, men dessverre er skjermen knust. Jeg har lagt ved to bilder. Jeg ber om å få en ny TV så snart som mulig. Hvis det ikke er mulig, vil jeg gjerne ha pengene tilbake.\n\nJeg ser fram til å høre fra dere.\n\nMed vennlig hilsen\nSofia Lindqvist",
+   "criteria": [
+    "Betreff, Anrede, Schluss.",
+    "Problem klar beschrieben.",
+    "Formeln der Lektion."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "A2-M20-L02-E20",
+   "type": "speak_record",
+   "text": "Jeg ser fram til å høre fra deg. Med vennlig hilsen, Anna.",
+   "translation": "Ich freue mich auf deine Antwort. Mit freundlichen Grüßen, Anna."
+  }
+ ]
+}

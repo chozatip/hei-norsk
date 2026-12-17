@@ -1,0 +1,486 @@
+{
+ "id": "A2-M20-L01",
+ "level": "A2",
+ "module": 20,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "I telefonen: Telefonieren",
+ "objectives": [
+  "Ein Telefongespräch beginnen und beenden",
+  "Nach einer Person fragen und eine Nachricht hinterlassen",
+  "Um Wiederholung bitten und buchstabieren"
+ ],
+ "prerequisites": [
+  "A2-M19-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-telefon",
+   "title": "Am Telefon",
+   "explanation": [
+    "Sich melden: Hei, det er Anna (Müller). / Hallo, du snakker med Anna. In Firmen: Firmanavn, Anna Müller.",
+    "Nach jemandem fragen: Kan jeg få snakke med …? Er … der? – Et øyeblikk, jeg skal sette deg over. (Einen Moment, ich verbinde.)",
+    "Nicht da: Hun er dessverre ikke til stede / i et møte. Vil du legge igjen en beskjed? (Möchtest du eine Nachricht hinterlassen?) Kan hun ringe deg tilbake?",
+    "Verständnis: Unnskyld, hva sa du? Kan du gjenta det? Kan du snakke litt saktere? Kan du stave det? (buchstabieren)",
+    "Beenden: Takk for samtalen! Ha det bra! Vi snakkes!"
+   ],
+   "examples": [
+    {
+     "no": "Kan jeg få snakke med Per Olsen?",
+     "de": "Kann ich bitte mit Per Olsen sprechen?"
+    },
+    {
+     "no": "Vil du legge igjen en beskjed?",
+     "de": "Möchtest du eine Nachricht hinterlassen?"
+    },
+    {
+     "no": "Kan du stave etternavnet ditt?",
+     "de": "Kannst du deinen Nachnamen buchstabieren?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er Anna. (am Telefon)",
+     "right": "Det er Anna. / Du snakker med Anna.",
+     "why": "Am Telefon meldet man sich mit «Det er …»."
+    },
+    {
+     "wrong": "Kan du ringe meg tilbake? → Kan du ringe tilbake meg?",
+     "right": "Kan du ringe meg tilbake?",
+     "why": "Pronomen steht vor der Partikel."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "samtale",
+   "gender": "m",
+   "translation": "Gespräch, Anruf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "samtalen",
+    "indefPl": "samtaler",
+    "defPl": "samtalene"
+   },
+   "example": "Takk for samtalen!",
+   "exampleTranslation": "Danke für das Gespräch!"
+  },
+  {
+   "word": "beskjed",
+   "gender": "m",
+   "translation": "Nachricht, Bescheid",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beskjeden",
+    "indefPl": "beskjeder",
+    "defPl": "beskjedene"
+   },
+   "example": "Kan jeg legge igjen en beskjed?",
+   "exampleTranslation": "Kann ich eine Nachricht hinterlassen?"
+  },
+  {
+   "word": "telefonsvarer",
+   "gender": "m",
+   "translation": "Anrufbeantworter, Mailbox",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "telefonsvareren",
+    "indefPl": "telefonsvarere",
+    "defPl": "telefonsvarerne"
+   },
+   "example": "Jeg la igjen en beskjed på telefonsvareren.",
+   "exampleTranslation": "Ich habe eine Nachricht auf der Mailbox hinterlassen."
+  },
+  {
+   "word": "møte",
+   "gender": "n",
+   "translation": "Besprechung, Treffen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "møtet",
+    "indefPl": "møter",
+    "defPl": "møtene"
+   },
+   "example": "Hun sitter i et møte.",
+   "exampleTranslation": "Sie ist in einer Besprechung."
+  },
+  {
+   "word": "ringe tilbake",
+   "translation": "zurückrufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ringer tilbake",
+    "preteritum": "ringte tilbake",
+    "perfektum": "har ringt tilbake"
+   },
+   "example": "Kan du ringe meg tilbake i morgen?",
+   "exampleTranslation": "Kannst du mich morgen zurückrufen?"
+  },
+  {
+   "word": "legge igjen",
+   "translation": "hinterlassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger igjen",
+    "preteritum": "la igjen",
+    "perfektum": "har lagt igjen"
+   },
+   "example": "Han la igjen en beskjed.",
+   "exampleTranslation": "Er hat eine Nachricht hinterlassen."
+  },
+  {
+   "word": "stave",
+   "translation": "buchstabieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "staver",
+    "preteritum": "stavet",
+    "perfektum": "har stavet"
+   },
+   "example": "Hvordan staver du det?",
+   "exampleTranslation": "Wie buchstabierst du das?"
+  },
+  {
+   "word": "gjenta",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjentar",
+    "preteritum": "gjentok",
+    "perfektum": "har gjentatt"
+   },
+   "example": "Kan du gjenta nummeret?",
+   "exampleTranslation": "Kannst du die Nummer wiederholen?"
+  },
+  {
+   "word": "sette over",
+   "translation": "verbinden, durchstellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "setter over",
+    "preteritum": "satte over",
+    "perfektum": "har satt over"
+   },
+   "example": "Jeg setter deg over til kundeservice.",
+   "exampleTranslation": "Ich verbinde dich mit dem Kundenservice."
+  },
+  {
+   "word": "et øyeblikk",
+   "translation": "einen Moment",
+   "partOfSpeech": "phrase",
+   "example": "Et øyeblikk, så skal jeg se.",
+   "exampleTranslation": "Einen Moment, ich schaue nach."
+  },
+  {
+   "word": "til stede",
+   "translation": "anwesend",
+   "partOfSpeech": "phrase",
+   "example": "Han er ikke til stede i dag.",
+   "exampleTranslation": "Er ist heute nicht da."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hei, det er Anna Müller. Kan jeg få snakke med Per?",
+   "de": "Hallo, hier ist Anna Müller. Kann ich mit Per sprechen?"
+  },
+  {
+   "no": "Han er dessverre opptatt akkurat nå.",
+   "de": "Er ist leider gerade beschäftigt."
+  },
+  {
+   "no": "Unnskyld, linja er dårlig. Kan du gjenta det?",
+   "de": "Entschuldigung, die Verbindung ist schlecht. Kannst du das wiederholen?"
+  },
+  {
+   "no": "Jeg ringer angående annonsen.",
+   "de": "Ich rufe wegen der Anzeige an."
+  },
+  {
+   "no": "Hvilket nummer kan han nå deg på?",
+   "de": "Unter welcher Nummer kann er dich erreichen?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Til et firma",
+   "situation": "Ein Anruf in einer Baufirma.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Innringer",
+    "B": "Resepsjonist"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Byggmester Hansen, du snakker med Kari.",
+     "translation": "Baumeister Hansen, Sie sprechen mit Kari."
+    },
+    {
+     "speaker": "A",
+     "text": "Hei, det er Jonas Weber. Kan jeg få snakke med Tor Hansen?",
+     "translation": "Hallo, hier ist Jonas Weber. Kann ich mit Tor Hansen sprechen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Han sitter dessverre i et møte. Vil du legge igjen en beskjed?",
+     "translation": "Er ist leider in einer Besprechung. Möchtest du eine Nachricht hinterlassen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja takk. Kan han ringe meg tilbake i dag? Det gjelder tilbudet på badet.",
+     "translation": "Ja, danke. Kann er mich heute zurückrufen? Es geht um das Angebot für das Bad."
+    },
+    {
+     "speaker": "B",
+     "text": "Selvfølgelig. Kan du stave etternavnet ditt?",
+     "translation": "Natürlich. Kannst du deinen Nachnamen buchstabieren?"
+    },
+    {
+     "speaker": "A",
+     "text": "W-E-B-E-R. Nummeret er 924 55 310.",
+     "translation": "W-E-B-E-R. Die Nummer ist 924 55 310."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk, jeg skal gi ham beskjed.",
+     "translation": "Danke, ich gebe ihm Bescheid."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M20-L01-E01",
+   "type": "choose_word",
+   "sentence": "Kan jeg få ___ med Per?",
+   "sentenceTranslation": "Kann ich mit Per sprechen?",
+   "options": [
+    "snakke",
+    "snakker",
+    "si"
+   ],
+   "answer": "snakke",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E02",
+   "type": "choose_word",
+   "sentence": "Vil du legge ___ en beskjed?",
+   "sentenceTranslation": "Möchtest du eine Nachricht hinterlassen?",
+   "options": [
+    "igjen",
+    "ut",
+    "ved"
+   ],
+   "answer": "igjen",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E03",
+   "type": "choose_word",
+   "sentence": "Kan du ringe meg ___?",
+   "sentenceTranslation": "Kannst du mich zurückrufen?",
+   "options": [
+    "tilbake",
+    "igjen",
+    "over"
+   ],
+   "answer": "tilbake",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han er ikke til ___ i dag.",
+   "sentenceTranslation": "Er ist heute nicht da.",
+   "options": [
+    "stede",
+    "sted",
+    "steds"
+   ],
+   "answer": "stede",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E05",
+   "type": "choose_word",
+   "sentence": "Unnskyld, kan du ___ det?",
+   "sentenceTranslation": "Entschuldigung, kannst du das wiederholen?",
+   "options": [
+    "gjenta",
+    "gjentar",
+    "gjentok"
+   ],
+   "answer": "gjenta",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Han sitter i et møte. Vil du legge igjen en beskjed?",
+     "translation": "Er ist in einer Besprechung. Möchtest du eine Nachricht hinterlassen?"
+    }
+   ],
+   "options": [
+    "Ja takk, kan han ringe meg tilbake?",
+    "Ja takk, jeg sitter også i et møte.",
+    "Nei, jeg er Jonas."
+   ],
+   "answer": "Ja takk, kan han ringe meg tilbake?",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E07",
+   "type": "fix_error",
+   "question": "Kan du ringe tilbake meg?",
+   "accepted": [
+    "Kan du ringe meg tilbake?"
+   ],
+   "errorKind": "order",
+   "explanation": "Das Pronomen steht vor «tilbake».",
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E08",
+   "type": "build_sentence",
+   "question": "Kann er mich zurückrufen?",
+   "tokens": [
+    "Kan",
+    "han",
+    "ringe",
+    "meg",
+    "tilbake",
+    "?"
+   ],
+   "distractors": [
+    "igjen"
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E09",
+   "type": "translate_to_no",
+   "question": "Kannst du deinen Nachnamen buchstabieren?",
+   "accepted": [
+    "Kan du stave etternavnet ditt?"
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E10",
+   "type": "translate_to_no",
+   "question": "Ich rufe wegen der Anzeige an.",
+   "accepted": [
+    "Jeg ringer angående annonsen.",
+    "Jeg ringer om annonsen.",
+    "Jeg ringer på grunn av annonsen."
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E11",
+   "type": "translate_to_no",
+   "question": "Einen Moment, ich verbinde dich.",
+   "accepted": [
+    "Et øyeblikk, jeg setter deg over.",
+    "Et øyeblikk, jeg skal sette deg over."
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E12",
+   "type": "translate_to_de",
+   "question": "Han er dessverre opptatt akkurat nå.",
+   "accepted": [
+    "Er ist leider gerade beschäftigt.",
+    "Er ist leider gerade nicht frei.",
+    "Er ist leider im Moment beschäftigt."
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E13",
+   "type": "word_input",
+   "question": "Nachricht, Bescheid",
+   "accepted": [
+    "beskjed"
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E14",
+   "type": "word_input",
+   "question": "buchstabieren",
+   "accepted": [
+    "stave"
+   ],
+   "rule": "A2-telefon"
+  },
+  {
+   "id": "A2-M20-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Worum geht es bei dem Anruf?",
+   "audio": "Det gjelder tilbudet på badet.",
+   "options": [
+    "Um das Angebot für das Bad",
+    "Um eine Rechnung",
+    "Um einen Termin beim Zahnarzt"
+   ],
+   "answer": "Um das Angebot für das Bad"
+  },
+  {
+   "id": "A2-M20-L01-E16",
+   "type": "listen_input",
+   "prompt": "Schreibe die Telefonnummer (nur Ziffern, mit Leerzeichen wie gehört).",
+   "audio": "Nummeret er 924 55 310.",
+   "accepted": [
+    "924 55 310",
+    "92455310"
+   ]
+  },
+  {
+   "id": "A2-M20-L01-E17",
+   "type": "dictation",
+   "audio": "Kan du snakke litt saktere?",
+   "explanation": "Kannst du etwas langsamer sprechen?"
+  },
+  {
+   "id": "A2-M20-L01-E18",
+   "type": "dictation",
+   "audio": "Jeg skal gi ham beskjed.",
+   "explanation": "Ich werde ihm Bescheid geben."
+  },
+  {
+   "id": "A2-M20-L01-E19",
+   "type": "dialogue_build",
+   "task": "Du rufst bei einer Arztpraxis an und möchtest Dr. Lie sprechen. Sie ist nicht da. Hinterlasse eine Nachricht mit Name und Nummer. Schreibe das ganze Gespräch (beide Rollen).",
+   "useWords": [
+    "det er",
+    "kan jeg få snakke med",
+    "legge igjen en beskjed",
+    "ringe meg tilbake",
+    "nummeret mitt er"
+   ],
+   "sample": "A: Legekontoret, god morgen.\nB: God morgen, det er Elena Rossi. Kan jeg få snakke med doktor Lie?\nA: Hun er dessverre ikke til stede i dag. Vil du legge igjen en beskjed?\nB: Ja takk. Kan hun ringe meg tilbake i morgen? Nummeret mitt er 913 20 456.\nA: Kan du gjenta nummeret?\nB: 913 20 456.\nA: Takk, jeg skal gi henne beskjed.",
+   "criteria": [
+    "Begrüßung und Abschluss.",
+    "Telefonformeln der Lektion."
+   ]
+  },
+  {
+   "id": "A2-M20-L01-E20",
+   "type": "speak_record",
+   "text": "Hei, det er Anna. Kan jeg få snakke med Per?",
+   "translation": "Hallo, hier ist Anna. Kann ich mit Per sprechen?"
+  }
+ ]
+}

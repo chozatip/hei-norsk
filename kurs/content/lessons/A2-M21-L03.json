@@ -1,0 +1,544 @@
+{
+ "id": "A2-M21-L03",
+ "level": "A2",
+ "module": 21,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ut i naturen: friluftsliv",
+ "objectives": [
+  "Landschaft und Natur beschreiben",
+  "Das Jedermannsrecht (allemannsretten) verstehen",
+  "Ratschläge mit «bør» und «burde» geben"
+ ],
+ "prerequisites": [
+  "A2-M21-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-bor",
+   "title": "Ratschläge: bør, burde, lønner seg",
+   "explanation": [
+    "bør (sollte) = Ratschlag, Empfehlung: Du bør ta med ekstra klær. Präteritum: burde.",
+    "burde auch als höflicher/vager Rat: Du burde sove mer. (Du solltest mehr schlafen.)",
+    "Det lønner seg å … (Es lohnt sich, …): Det lønner seg å starte tidlig.",
+    "Wie alle Modalverben: bør + Infinitiv ohne å. Verneinung: Du bør ikke gå alene."
+   ],
+   "formula": "Subjekt + bør (ikke) + Infinitiv",
+   "examples": [
+    {
+     "no": "Du bør sjekke værmeldingen før turen.",
+     "de": "Du solltest vor der Tour den Wetterbericht prüfen."
+    },
+    {
+     "no": "Man bør ikke gå alene på fjellet.",
+     "de": "Man sollte nicht allein in die Berge gehen."
+    },
+    {
+     "no": "Det lønner seg å ha god sko.",
+     "de": "Es lohnt sich, gute Schuhe zu haben."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du bør å ta med vann.",
+     "right": "Du bør ta med vann.",
+     "why": "Nach Modalverben kein «å»."
+    },
+    {
+     "wrong": "Du bør ta ikke med hunden.",
+     "right": "Du bør ikke ta med hunden.",
+     "why": "«ikke» direkt nach dem Modalverb."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Allemannsretten (Jedermannsrecht)",
+   "text": [
+    "In Norwegen darf jeder frei in der Natur wandern, auch auf privatem Land außerhalb von Gärten und Feldern (utmark).",
+    "Man darf bis zu zwei Nächte an einem Ort zelten, mindestens 150 Meter vom nächsten Haus entfernt.",
+    "Man darf Beeren, Pilze und Blumen pflücken. Vom 15. April bis 15. September ist offenes Feuer in der Nähe von Wäldern verboten.",
+    "Wichtig: «Ta med deg søppelet ditt» – den eigenen Müll wieder mitnehmen."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fjell",
+   "gender": "n",
+   "translation": "Berg, Gebirge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjellet",
+    "indefPl": "fjell",
+    "defPl": "fjellene"
+   },
+   "example": "Vi gikk på fjellet i helgen.",
+   "exampleTranslation": "Wir waren am Wochenende in den Bergen."
+  },
+  {
+   "word": "skog",
+   "gender": "m",
+   "translation": "Wald",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skogen",
+    "indefPl": "skoger",
+    "defPl": "skogene"
+   },
+   "example": "Vi bor like ved skogen.",
+   "exampleTranslation": "Wir wohnen direkt am Wald."
+  },
+  {
+   "word": "innsjø",
+   "gender": "m",
+   "translation": "See",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innsjøen",
+    "indefPl": "innsjøer",
+    "defPl": "innsjøene"
+   },
+   "example": "Vi badet i innsjøen.",
+   "exampleTranslation": "Wir haben im See gebadet."
+  },
+  {
+   "word": "elv",
+   "gender": "m",
+   "translation": "Fluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "elva",
+    "indefPl": "elver",
+    "defPl": "elvene",
+    "defSgAlt": "elven"
+   },
+   "example": "Elva er stor om våren.",
+   "exampleTranslation": "Der Fluss ist im Frühling groß."
+  },
+  {
+   "word": "fjord",
+   "gender": "m",
+   "translation": "Fjord",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fjorden",
+    "indefPl": "fjorder",
+    "defPl": "fjordene"
+   },
+   "example": "Hytta ligger ved fjorden.",
+   "exampleTranslation": "Die Hütte liegt am Fjord."
+  },
+  {
+   "word": "telt",
+   "gender": "n",
+   "translation": "Zelt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "teltet",
+    "indefPl": "telt",
+    "defPl": "teltene"
+   },
+   "example": "Vi sov i telt.",
+   "exampleTranslation": "Wir haben im Zelt geschlafen."
+  },
+  {
+   "word": "sti",
+   "gender": "m",
+   "translation": "Pfad, Wanderweg",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stien",
+    "indefPl": "stier",
+    "defPl": "stiene"
+   },
+   "example": "Følg den merkede stien.",
+   "exampleTranslation": "Folge dem markierten Weg."
+  },
+  {
+   "word": "topp",
+   "gender": "m",
+   "translation": "Gipfel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "toppen",
+    "indefPl": "topper",
+    "defPl": "toppene"
+   },
+   "example": "Utsikten fra toppen er fantastisk.",
+   "exampleTranslation": "Die Aussicht vom Gipfel ist fantastisch."
+  },
+  {
+   "word": "friluftsliv",
+   "gender": "n",
+   "translation": "Leben im Freien, Outdoor",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Friluftsliv er viktig for mange nordmenn.",
+   "exampleTranslation": "Das Leben im Freien ist für viele Norweger wichtig."
+  },
+  {
+   "word": "telte",
+   "translation": "zelten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "telter",
+    "preteritum": "teltet",
+    "perfektum": "har teltet"
+   },
+   "example": "Vi teltet ved innsjøen.",
+   "exampleTranslation": "Wir haben am See gezeltet."
+  },
+  {
+   "word": "plukke",
+   "translation": "pflücken, sammeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "plukker",
+    "preteritum": "plukket",
+    "perfektum": "har plukket"
+   },
+   "example": "Vi plukket blåbær.",
+   "exampleTranslation": "Wir haben Blaubeeren gepflückt."
+  },
+  {
+   "word": "bør",
+   "translation": "sollte (Rat)",
+   "partOfSpeech": "phrase",
+   "example": "Du bør hvile litt.",
+   "exampleTranslation": "Du solltest dich etwas ausruhen."
+  },
+  {
+   "word": "det lønner seg å",
+   "translation": "es lohnt sich zu",
+   "partOfSpeech": "phrase",
+   "example": "Det lønner seg å bestille tidlig.",
+   "exampleTranslation": "Es lohnt sich, früh zu buchen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Fra toppen kunne vi se fjorden og alle fjellene.",
+   "de": "Vom Gipfel konnten wir den Fjord und alle Berge sehen."
+  },
+  {
+   "no": "Du bør alltid ta med kart og kompass.",
+   "de": "Du solltest immer Karte und Kompass mitnehmen."
+  },
+  {
+   "no": "Det er ikke lov å tenne bål i skogen om sommeren.",
+   "de": "Im Sommer darf man im Wald kein Feuer machen."
+  },
+  {
+   "no": "Ut på tur, aldri sur!",
+   "de": "Raus auf Tour, nie schlecht gelaunt! (Sprichwort)"
+  },
+  {
+   "no": "Vi gikk fire timer og kom fram til hytta før det ble mørkt.",
+   "de": "Wir sind vier Stunden gegangen und kamen an der Hütte an, bevor es dunkel wurde."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Råd før fjellturen",
+   "situation": "Ein Neuling fragt eine erfahrene Wanderin.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ben",
+    "B": "Siri"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg skal gå til Preikestolen på lørdag. Har du noen råd?",
+     "translation": "Ich gehe am Samstag zum Preikestolen. Hast du Tipps?"
+    },
+    {
+     "speaker": "B",
+     "text": "Du bør starte tidlig, for det kommer mange turister.",
+     "translation": "Du solltest früh starten, denn es kommen viele Touristen."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva bør jeg ta med?",
+     "translation": "Was sollte ich mitnehmen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Gode sko, vann, mat og en varm genser. Det kan bli kaldt på toppen.",
+     "translation": "Gute Schuhe, Wasser, Essen und einen warmen Pullover. Oben kann es kalt werden."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan jeg telte der oppe?",
+     "translation": "Kann ich dort oben zelten?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det er lov, men du må ta med deg søppelet ditt.",
+     "translation": "Ja, das ist erlaubt, aber du musst deinen Müll mitnehmen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M21-L03-E01",
+   "type": "choose_word",
+   "sentence": "Du ___ ta med ekstra klær.",
+   "sentenceTranslation": "Du solltest zusätzliche Kleidung mitnehmen.",
+   "options": [
+    "bør",
+    "bør å",
+    "børe"
+   ],
+   "answer": "bør",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E02",
+   "type": "choose_word",
+   "sentence": "Man bør ___ gå alene på fjellet.",
+   "sentenceTranslation": "Man sollte nicht allein in die Berge gehen.",
+   "options": [
+    "ikke",
+    "ingen",
+    "ikke å"
+   ],
+   "answer": "ikke",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det lønner seg ___ starte tidlig.",
+   "sentenceTranslation": "Es lohnt sich, früh zu starten.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vi badet i ___.",
+   "sentenceTranslation": "Wir haben im See gebadet.",
+   "options": [
+    "innsjøen",
+    "innsjø",
+    "innsjøer"
+   ],
+   "answer": "innsjøen",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E05",
+   "type": "choose_word",
+   "sentence": "Følg den merkede ___.",
+   "sentenceTranslation": "Folge dem markierten Weg.",
+   "options": [
+    "stien",
+    "sti",
+    "stier"
+   ],
+   "answer": "stien",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E06",
+   "type": "fix_error",
+   "question": "Du bør å sjekke værmeldingen.",
+   "accepted": [
+    "Du bør sjekke værmeldingen."
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach «bør» steht der Infinitiv ohne «å».",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E07",
+   "type": "fix_error",
+   "question": "Du bør gå ikke alene.",
+   "accepted": [
+    "Du bør ikke gå alene."
+   ],
+   "errorKind": "order",
+   "explanation": "«ikke» steht direkt nach dem Modalverb.",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E08",
+   "type": "make_question",
+   "prompt": "Rat geben",
+   "question": "Du sover for lite.",
+   "questionNote": "Gib einen Rat mit «bør».",
+   "accepted": [
+    "Du bør sove mer.",
+    "Du burde sove mer."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E09",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wie lange darf man nach dem Jedermannsrecht an einem Ort zelten?",
+   "questionLang": "de",
+   "options": [
+    "Zwei Nächte",
+    "Eine Woche",
+    "Gar nicht"
+   ],
+   "answer": "Zwei Nächte",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E10",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist im Sommer im Wald verboten?",
+   "questionLang": "de",
+   "options": [
+    "Offenes Feuer",
+    "Beeren pflücken",
+    "Wandern"
+   ],
+   "answer": "Offenes Feuer",
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E11",
+   "type": "translate_to_no",
+   "question": "Du solltest immer eine Karte mitnehmen.",
+   "accepted": [
+    "Du bør alltid ta med kart.",
+    "Du bør alltid ta med et kart.",
+    "Du bør alltid ta med deg kart."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E12",
+   "type": "translate_to_no",
+   "question": "Die Aussicht vom Gipfel ist fantastisch.",
+   "accepted": [
+    "Utsikten fra toppen er fantastisk."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E13",
+   "type": "translate_to_no",
+   "question": "Wir haben am See gezeltet.",
+   "accepted": [
+    "Vi teltet ved innsjøen.",
+    "Vi teltet ved sjøen."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E14",
+   "type": "translate_to_de",
+   "question": "Det er ikke lov å tenne bål i skogen om sommeren.",
+   "accepted": [
+    "Im Sommer darf man im Wald kein Feuer machen.",
+    "Im Sommer ist es verboten, im Wald ein Feuer anzuzünden."
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E15",
+   "type": "word_input",
+   "question": "Wald",
+   "accepted": [
+    "skog"
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E16",
+   "type": "word_input",
+   "question": "Gipfel",
+   "accepted": [
+    "topp"
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E17",
+   "type": "word_input",
+   "question": "Zelt",
+   "accepted": [
+    "telt"
+   ],
+   "rule": "A2-bor"
+  },
+  {
+   "id": "A2-M21-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Warum soll Ben früh starten?",
+   "audio": "Du bør starte tidlig, for det kommer mange turister.",
+   "options": [
+    "Es kommen viele Touristen.",
+    "Es wird früh dunkel.",
+    "Am Nachmittag regnet es."
+   ],
+   "answer": "Es kommen viele Touristen."
+  },
+  {
+   "id": "A2-M21-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was ist beim Zelten wichtig?",
+   "audio": "Ja, det er lov, men du må ta med deg søppelet ditt.",
+   "options": [
+    "Den Müll mitnehmen",
+    "Eine Genehmigung haben",
+    "Weit weg vom Wasser zelten"
+   ],
+   "answer": "Den Müll mitnehmen"
+  },
+  {
+   "id": "A2-M21-L03-E20",
+   "type": "dictation",
+   "audio": "Du bør alltid ta med kart og kompass.",
+   "explanation": "Du solltest immer Karte und Kompass mitnehmen."
+  },
+  {
+   "id": "A2-M21-L03-E21",
+   "type": "dictation",
+   "audio": "Hytta ligger ved fjorden.",
+   "explanation": "Die Hütte liegt am Fjord."
+  },
+  {
+   "id": "A2-M21-L03-E22",
+   "type": "write_message",
+   "task": "Ein Freund aus Deutschland will im Juli in Norwegen wandern. Schreibe ihm eine Nachricht mit mindestens vier Ratschlägen (bør, det lønner seg å, ikke glem …).",
+   "useWords": [
+    "du bør",
+    "du bør ikke",
+    "det lønner seg å",
+    "allemannsretten"
+   ],
+   "sample": "Hei Tom! Så gøy at du kommer! Du bør ta med gode fjellsko og regntøy, for været skifter fort. Det lønner seg å starte turene tidlig. Du bør ikke gå alene på store fjell. Etter allemannsretten kan du telte nesten overalt, men du bør ta med deg søppelet ditt. Ikke glem myggmiddel! Hilsen Erik",
+   "criteria": [
+    "Mindestens vier Ratschläge.",
+    "bør ohne å."
+   ],
+   "minWords": 40
+  },
+  {
+   "id": "A2-M21-L03-E23",
+   "type": "speak_record",
+   "text": "Du bør starte tidlig og ta med en varm genser.",
+   "translation": "Du solltest früh starten und einen warmen Pullover mitnehmen."
+  }
+ ]
+}

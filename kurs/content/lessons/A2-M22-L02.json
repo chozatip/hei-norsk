@@ -1,0 +1,484 @@
+{
+ "id": "A2-M22-L02",
+ "level": "A2",
+ "module": 22,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ønsker og drømmer",
+ "objectives": [
+  "Wünsche höflich und stark ausdrücken",
+  "«skulle ønske» und «hadde lyst til» benutzen",
+  "Über Träume sprechen: Hvis jeg hadde …, ville jeg …"
+ ],
+ "prerequisites": [
+  "A2-M22-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-onske",
+   "title": "Wünsche ausdrücken",
+   "explanation": [
+    "Lust: Jeg har lyst til å … (Ich habe Lust zu …). Vergangen/höflich: Jeg hadde lyst til å …",
+    "Höflich wollen: Jeg vil gjerne … / Jeg skulle gjerne hatt … (Ich hätte gern …).",
+    "Unerfüllbarer Wunsch: Jeg skulle ønske (at) jeg hadde mer tid. (Ich wünschte, ich hätte mehr Zeit.) – Nach «skulle ønske» steht Präteritum.",
+    "Traum / Bedingung: Hvis jeg hadde mye penger, ville jeg reist rundt i verden. (Wenn ich viel Geld hätte, würde ich um die Welt reisen.) Muster: Hvis + Präteritum, ville + Infinitiv/Perfektpartizip.",
+    "drømme om (träumen von): Jeg drømmer om et hus ved sjøen."
+   ],
+   "formula": "Hvis + Präteritum …, ville + (ha) + Verb …",
+   "examples": [
+    {
+     "no": "Jeg skulle ønske det var sommer.",
+     "de": "Ich wünschte, es wäre Sommer."
+    },
+    {
+     "no": "Hvis jeg hadde tid, ville jeg lære å spille gitar.",
+     "de": "Wenn ich Zeit hätte, würde ich Gitarre spielen lernen."
+    },
+    {
+     "no": "Jeg skulle gjerne hatt en kopp kaffe.",
+     "de": "Ich hätte gern eine Tasse Kaffee."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg skulle ønske jeg har mer tid.",
+     "right": "Jeg skulle ønske jeg hadde mer tid.",
+     "why": "Nach «skulle ønske» steht Präteritum."
+    },
+    {
+     "wrong": "Hvis jeg har penger, ville jeg kjøpe en båt.",
+     "right": "Hvis jeg hadde penger, ville jeg kjøpt en båt.",
+     "why": "Irreal: hvis + Präteritum."
+    },
+    {
+     "wrong": "Jeg drømmer av et hus.",
+     "right": "Jeg drømmer om et hus.",
+     "why": "drømme om."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ønske",
+   "gender": "n",
+   "translation": "Wunsch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ønsket",
+    "indefPl": "ønsker",
+    "defPl": "ønskene"
+   },
+   "example": "Hva er ditt største ønske?",
+   "exampleTranslation": "Was ist dein größter Wunsch?"
+  },
+  {
+   "word": "drøm",
+   "gender": "m",
+   "translation": "Traum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "drømmen",
+    "indefPl": "drømmer",
+    "defPl": "drømmene"
+   },
+   "example": "Det er drømmen min å bo i Norge.",
+   "exampleTranslation": "Es ist mein Traum, in Norwegen zu leben."
+  },
+  {
+   "word": "lyst",
+   "gender": "m",
+   "translation": "Lust",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg har ikke lyst til å gå ut i kveld.",
+   "exampleTranslation": "Ich habe heute Abend keine Lust auszugehen."
+  },
+  {
+   "word": "ønske",
+   "translation": "wünschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ønsker",
+    "preteritum": "ønsket",
+    "perfektum": "har ønsket"
+   },
+   "example": "Jeg ønsker deg god bedring.",
+   "exampleTranslation": "Ich wünsche dir gute Besserung."
+  },
+  {
+   "word": "drømme",
+   "translation": "träumen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drømmer",
+    "preteritum": "drømte",
+    "perfektum": "har drømt"
+   },
+   "example": "Hun drømmer om å bli lege.",
+   "exampleTranslation": "Sie träumt davon, Ärztin zu werden."
+  },
+  {
+   "word": "håpe",
+   "translation": "hoffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "håper",
+    "preteritum": "håpet",
+    "perfektum": "har håpet"
+   },
+   "example": "Jeg håper det blir fint vær.",
+   "exampleTranslation": "Ich hoffe, es wird schönes Wetter."
+  },
+  {
+   "word": "skulle ønske",
+   "translation": "wünschte (irreal)",
+   "partOfSpeech": "phrase",
+   "example": "Jeg skulle ønske jeg kunne fly.",
+   "exampleTranslation": "Ich wünschte, ich könnte fliegen."
+  },
+  {
+   "word": "ha lyst til",
+   "translation": "Lust haben zu",
+   "partOfSpeech": "phrase",
+   "example": "Har du lyst til å bli med?",
+   "exampleTranslation": "Hast du Lust mitzukommen?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis jeg vant i Lotto, ville jeg kjøpt en hytte på fjellet.",
+   "de": "Wenn ich im Lotto gewinnen würde, würde ich eine Hütte in den Bergen kaufen."
+  },
+  {
+   "no": "Jeg skulle ønske at du kunne bli lenger.",
+   "de": "Ich wünschte, du könntest länger bleiben."
+  },
+  {
+   "no": "Har du lyst til å se en film i kveld?",
+   "de": "Hast du Lust, heute Abend einen Film zu schauen?"
+  },
+  {
+   "no": "Jeg håper at vi ses snart igjen.",
+   "de": "Ich hoffe, dass wir uns bald wiedersehen."
+  },
+  {
+   "no": "Barna ønsker seg en hund til jul.",
+   "de": "Die Kinder wünschen sich zu Weihnachten einen Hund."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvis du kunne velge …",
+   "situation": "Zwei Kollegen in der Mittagspause.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Aisha",
+    "B": "Kim"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvis du kunne bo hvor som helst, hvor ville du bodd?",
+     "translation": "Wenn du überall wohnen könntest, wo würdest du wohnen?"
+    },
+    {
+     "speaker": "B",
+     "text": "I en liten by ved havet. Jeg drømmer om å ha en båt.",
+     "translation": "In einer kleinen Stadt am Meer. Ich träume davon, ein Boot zu haben."
+    },
+    {
+     "speaker": "A",
+     "text": "Det høres fint ut. Jeg skulle ønske jeg hadde mer fritid.",
+     "translation": "Das klingt schön. Ich wünschte, ich hätte mehr Freizeit."
+    },
+    {
+     "speaker": "B",
+     "text": "Hva ville du gjort da?",
+     "translation": "Was würdest du dann machen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg ville lært meg å male. Det har jeg hatt lyst til lenge.",
+     "translation": "Ich würde malen lernen. Darauf habe ich schon lange Lust."
+    },
+    {
+     "speaker": "B",
+     "text": "Du kan jo begynne med et kveldskurs!",
+     "translation": "Du kannst ja mit einem Abendkurs anfangen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M22-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg skulle ønske jeg ___ mer tid.",
+   "sentenceTranslation": "Ich wünschte, ich hätte mehr Zeit.",
+   "options": [
+    "hadde",
+    "har",
+    "ha"
+   ],
+   "answer": "hadde",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ rik, ville jeg reist mye.",
+   "sentenceTranslation": "Wenn ich reich wäre, würde ich viel reisen.",
+   "options": [
+    "var",
+    "er",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E03",
+   "type": "choose_word",
+   "sentence": "Har du lyst ___ å bli med?",
+   "sentenceTranslation": "Hast du Lust mitzukommen?",
+   "options": [
+    "til",
+    "på",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hun drømmer ___ å bli lege.",
+   "sentenceTranslation": "Sie träumt davon, Ärztin zu werden.",
+   "options": [
+    "om",
+    "av",
+    "på"
+   ],
+   "answer": "om",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg skulle gjerne ___ en kaffe.",
+   "sentenceTranslation": "Ich hätte gern einen Kaffee.",
+   "options": [
+    "hatt",
+    "ha",
+    "hadde"
+   ],
+   "answer": "hatt",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ___ at det blir fint vær i morgen.",
+   "sentenceTranslation": "Ich hoffe, dass es morgen schönes Wetter gibt.",
+   "options": [
+    "håper",
+    "ønsker",
+    "drømmer"
+   ],
+   "answer": "håper",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E07",
+   "type": "fix_error",
+   "question": "Jeg skulle ønske jeg kan snakke flytende norsk.",
+   "accepted": [
+    "Jeg skulle ønske jeg kunne snakke flytende norsk."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach «skulle ønske» Präteritum: kunne.",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E08",
+   "type": "fix_error",
+   "question": "Hvis jeg har tid, ville jeg hjulpet deg.",
+   "accepted": [
+    "Hvis jeg hadde tid, ville jeg hjulpet deg."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreale Bedingung: hvis + Präteritum.",
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E09",
+   "type": "make_question",
+   "prompt": "skulle ønske …",
+   "question": "Jeg har ikke bil.",
+   "questionNote": "Mache einen Wunsch daraus.",
+   "accepted": [
+    "Jeg skulle ønske jeg hadde bil.",
+    "Jeg skulle ønske jeg hadde en bil.",
+    "Jeg skulle ønske at jeg hadde bil.",
+    "Jeg skulle ønske at jeg hadde en bil."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E10",
+   "type": "make_question",
+   "prompt": "skulle ønske …",
+   "question": "Jeg kan ikke svømme.",
+   "questionNote": "Mache einen Wunsch daraus.",
+   "accepted": [
+    "Jeg skulle ønske jeg kunne svømme.",
+    "Jeg skulle ønske at jeg kunne svømme."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E11",
+   "type": "build_sentence",
+   "question": "Wenn ich Zeit hätte, würde ich dir helfen.",
+   "tokens": [
+    "Hvis",
+    "jeg",
+    "hadde",
+    "tid",
+    ",",
+    "ville",
+    "jeg",
+    "hjulpet",
+    "deg",
+    "."
+   ],
+   "distractors": [
+    "har",
+    "vil"
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich wünschte, es wäre Wochenende.",
+   "accepted": [
+    "Jeg skulle ønske det var helg.",
+    "Jeg skulle ønske at det var helg."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E13",
+   "type": "translate_to_no",
+   "question": "Hast du Lust, ins Kino zu gehen?",
+   "accepted": [
+    "Har du lyst til å gå på kino?"
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ich hoffe, dass wir uns bald sehen.",
+   "accepted": [
+    "Jeg håper at vi ses snart.",
+    "Jeg håper vi ses snart.",
+    "Jeg håper at vi sees snart."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E15",
+   "type": "translate_to_de",
+   "question": "Barna ønsker seg en hund til jul.",
+   "accepted": [
+    "Die Kinder wünschen sich zu Weihnachten einen Hund.",
+    "Die Kinder wünschen sich einen Hund zu Weihnachten."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E16",
+   "type": "word_input",
+   "question": "Traum",
+   "accepted": [
+    "drøm"
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E17",
+   "type": "word_input",
+   "question": "hoffen",
+   "accepted": [
+    "håpe"
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M22-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wovon träumt Kim?",
+   "audio": "Jeg drømmer om å ha en båt.",
+   "options": [
+    "Von einem Boot",
+    "Von einem Haus in den Bergen",
+    "Von einer Weltreise"
+   ],
+   "answer": "Von einem Boot"
+  },
+  {
+   "id": "A2-M22-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was würde Aisha mit mehr Freizeit machen?",
+   "audio": "Jeg ville lært meg å male.",
+   "options": [
+    "Malen lernen",
+    "Segeln",
+    "Reisen"
+   ],
+   "answer": "Malen lernen"
+  },
+  {
+   "id": "A2-M22-L02-E20",
+   "type": "dictation",
+   "audio": "Jeg skulle ønske du kunne bli lenger.",
+   "explanation": "Ich wünschte, du könntest länger bleiben."
+  },
+  {
+   "id": "A2-M22-L02-E21",
+   "type": "dictation",
+   "audio": "Har du lyst til å bli med på kino?",
+   "explanation": "Hast du Lust, mit ins Kino zu kommen?"
+  },
+  {
+   "id": "A2-M22-L02-E22",
+   "type": "open_question",
+   "task": "Was würdest du tun, wenn du ein Jahr frei und genug Geld hättest? Schreibe 5–6 Sätze und einen Wunsch mit «skulle ønske».",
+   "useWords": [
+    "hvis jeg hadde",
+    "ville jeg",
+    "jeg drømmer om",
+    "jeg skulle ønske"
+   ],
+   "sample": "Hvis jeg hadde ett år fri, ville jeg reist til Nord-Norge. Jeg ville bodd på en gård og lært å fiske. Jeg drømmer om å se nordlyset. Jeg ville også lest mange norske bøker. Jeg skulle ønske jeg kunne gjøre det nå, men jeg må jobbe.",
+   "criteria": [
+    "Irreale Bedingung korrekt.",
+    "skulle ønske + Präteritum."
+   ]
+  },
+  {
+   "id": "A2-M22-L02-E23",
+   "type": "speak_record",
+   "text": "Hvis jeg hadde mer tid, ville jeg lært å spille gitar.",
+   "translation": "Wenn ich mehr Zeit hätte, würde ich Gitarre spielen lernen."
+  }
+ ]
+}

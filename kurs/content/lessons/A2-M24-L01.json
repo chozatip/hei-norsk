@@ -1,0 +1,374 @@
+{
+ "id": "A2-M24-L01",
+ "level": "A2",
+ "module": 24,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Wiederholung: Grammatik A2",
+ "objectives": [
+  "Die wichtigsten A2-Regeln wiederholen",
+  "Typische Fehler auf A2-Niveau erkennen und korrigieren"
+ ],
+ "prerequisites": [
+  "A2-M23-L03"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Die A2-Grammatik auf einen Blick",
+   "text": [
+    "Zeiten: Präteritum für abgeschlossene Zeitpunkte (I går reiste jeg), Perfekt für Erfahrungen und Dauer bis jetzt (Jeg har bodd her i tre år), Plusquamperfekt für die Vorvergangenheit (Jeg hadde spist).",
+    "Zukunft: skal (Plan), kommer til å (Vorhersage), har tenkt å (Absicht), Präsens + Zeitangabe.",
+    "Nebensätze: at, fordi, hvis, når, da, som, om, før, etter at, mens. Im Nebensatz steht «ikke» VOR dem Verb: … fordi jeg ikke har tid.",
+    "Nach einem vorangestellten Nebensatz folgt das Verb: Hvis det regner, blir vi hjemme.",
+    "Adjektive: bestimmte Form mit Doppelbestimmung: den store bilen, det nye huset, de gamle husene. Komparativ/Superlativ: stor – større – størst, god – bedre – best.",
+    "sin/si/sitt/sine bezieht sich auf das Subjekt: Han besøker moren sin. Genitiv: Pers bil, bilen til Per.",
+    "Reflexive Verben: Jeg gleder meg, du setter deg, han føler seg."
+   ],
+   "examples": [
+    {
+     "no": "Jeg har aldri vært i Tromsø.",
+     "de": "Ich war noch nie in Tromsø."
+    },
+    {
+     "no": "Hvis du ikke har tid, kan vi møtes i morgen.",
+     "de": "Wenn du keine Zeit hast, können wir uns morgen treffen."
+    },
+    {
+     "no": "Den gamle bilen min er større enn din.",
+     "de": "Mein altes Auto ist größer als deins."
+    },
+    {
+     "no": "Hun ringte til broren sin.",
+     "de": "Sie rief ihren Bruder an."
+    },
+    {
+     "no": "Etter at vi hadde spist, gikk vi en tur.",
+     "de": "Nachdem wir gegessen hatten, gingen wir spazieren."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "repetere",
+   "translation": "wiederholen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "repeterer",
+    "preteritum": "repeterte",
+    "perfektum": "har repetert"
+   },
+   "example": "Vi repeterer A2-grammatikken.",
+   "exampleTranslation": "Wir wiederholen die A2-Grammatik."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M24-L01-E01",
+   "type": "choose_word",
+   "sentence": "I fjor ___ vi til Italia.",
+   "sentenceTranslation": "Letztes Jahr sind wir nach Italien gereist.",
+   "options": [
+    "reiste",
+    "har reist",
+    "reiser"
+   ],
+   "answer": "reiste",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M24-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ___ aldri smakt brunost.",
+   "sentenceTranslation": "Ich habe noch nie Braunkäse probiert.",
+   "options": [
+    "har",
+    "hadde",
+    "er"
+   ],
+   "answer": "har",
+   "rule": "A2-perf-erfaring"
+  },
+  {
+   "id": "A2-M24-L01-E03",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ kunne komme.",
+   "sentenceTranslation": "Er sagte, dass er nicht kommen könne.",
+   "options": [
+    "ikke",
+    "kunne ikke",
+    "ikke kunne"
+   ],
+   "answer": "ikke",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M24-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hvis det regner i morgen, ___ vi hjemme.",
+   "sentenceTranslation": "Wenn es morgen regnet, bleiben wir zu Hause.",
+   "options": [
+    "blir",
+    "vi blir",
+    "ble"
+   ],
+   "answer": "blir",
+   "rule": "A2-hvis-naar"
+  },
+  {
+   "id": "A2-M24-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ jeg var liten, bodde vi i Tyskland.",
+   "sentenceTranslation": "Als ich klein war, wohnten wir in Deutschland.",
+   "options": [
+    "Da",
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Da",
+   "rule": "A2-da-naar"
+  },
+  {
+   "id": "A2-M24-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det er den ___ filmen jeg har sett.",
+   "sentenceTranslation": "Das ist der beste Film, den ich gesehen habe.",
+   "options": [
+    "beste",
+    "bedre",
+    "best"
+   ],
+   "answer": "beste",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M24-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg liker ___ store huset.",
+   "sentenceTranslation": "Ich mag das große Haus.",
+   "options": [
+    "det",
+    "den",
+    "et"
+   ],
+   "answer": "det",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M24-L01-E08",
+   "type": "choose_word",
+   "sentence": "Per besøker søsteren ___ hver søndag.",
+   "sentenceTranslation": "Per besucht jeden Sonntag seine Schwester.",
+   "options": [
+    "sin",
+    "hans",
+    "sitt"
+   ],
+   "answer": "sin",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M24-L01-E09",
+   "type": "choose_word",
+   "sentence": "Mannen ___ bor ved siden av, er lege.",
+   "sentenceTranslation": "Der Mann, der nebenan wohnt, ist Arzt.",
+   "options": [
+    "som",
+    "hvem",
+    "der"
+   ],
+   "answer": "som",
+   "rule": "A2-som"
+  },
+  {
+   "id": "A2-M24-L01-E10",
+   "type": "choose_word",
+   "sentence": "Jeg gleder ___ til ferien.",
+   "sentenceTranslation": "Ich freue mich auf die Ferien.",
+   "options": [
+    "meg",
+    "seg",
+    "deg"
+   ],
+   "answer": "meg",
+   "rule": "A2-refleksiv"
+  },
+  {
+   "id": "A2-M24-L01-E11",
+   "type": "choose_word",
+   "sentence": "Bergen er ___ enn Stavanger.",
+   "sentenceTranslation": "Bergen ist größer als Stavanger.",
+   "options": [
+    "større",
+    "stor",
+    "størst"
+   ],
+   "answer": "større",
+   "rule": "A2-komparativ"
+  },
+  {
+   "id": "A2-M24-L01-E12",
+   "type": "choose_word",
+   "sentence": "Jeg skal gå ___ i kveld.",
+   "sentenceTranslation": "Ich gehe heute Abend aus.",
+   "options": [
+    "ut",
+    "ute",
+    "uten"
+   ],
+   "answer": "ut",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M24-L01-E13",
+   "type": "fix_error",
+   "question": "Jeg har vært i Bergen i fjor.",
+   "accepted": [
+    "Jeg var i Bergen i fjor."
+   ],
+   "errorKind": "form",
+   "explanation": "Abgeschlossener Zeitpunkt (i fjor): Präteritum.",
+   "rule": "A2-pret-perf"
+  },
+  {
+   "id": "A2-M24-L01-E14",
+   "type": "fix_error",
+   "question": "Han kommer ikke fordi han er ikke frisk.",
+   "accepted": [
+    "Han kommer ikke fordi han ikke er frisk."
+   ],
+   "errorKind": "order",
+   "explanation": "Im Nebensatz: «ikke» vor dem Verb.",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M24-L01-E15",
+   "type": "fix_error",
+   "question": "Hvis du vil, vi kan gå på kino.",
+   "accepted": [
+    "Hvis du vil, kan vi gå på kino."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt das Verb.",
+   "rule": "A2-v2-utvidet"
+  },
+  {
+   "id": "A2-M24-L01-E16",
+   "type": "fix_error",
+   "question": "Den bilen er gammel. Jeg liker den gamle bil.",
+   "accepted": [
+    "Den bilen er gammel. Jeg liker den gamle bilen."
+   ],
+   "errorKind": "form",
+   "explanation": "Doppelte Bestimmung: den gamle bilen.",
+   "rule": "A2-dobbel"
+  },
+  {
+   "id": "A2-M24-L01-E17",
+   "type": "fix_error",
+   "question": "Anna og hennes mann bor i Oslo. Anna elsker hennes mann.",
+   "accepted": [
+    "Anna og mannen hennes bor i Oslo. Anna elsker mannen sin."
+   ],
+   "errorKind": "word",
+   "explanation": "Bezug auf das Subjekt: sin.",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M24-L01-E18",
+   "type": "fix_error",
+   "question": "Jeg er glad i gaven din!",
+   "accepted": [
+    "Jeg er glad for gaven din!"
+   ],
+   "errorKind": "preposition",
+   "explanation": "Sich freuen über = glad for.",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M24-L01-E19",
+   "type": "fix_error",
+   "question": "I to uker skal vi reise til Spania.",
+   "accepted": [
+    "Om to uker skal vi reise til Spania."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Zukunft: om + Zeitraum.",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M24-L01-E20",
+   "type": "adjective_agreement",
+   "question": "Det er den ___ (god) kaffen i byen.",
+   "questionNote": "Superlativ, bestimmt",
+   "accepted": [
+    "beste"
+   ],
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M24-L01-E21",
+   "type": "verb_conjugation",
+   "question": "ligge – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har ligget"
+   ],
+   "rule": "A2-perf-form"
+  },
+  {
+   "id": "A2-M24-L01-E22",
+   "type": "translate_to_no",
+   "question": "Ich wohne seit drei Jahren in Norwegen.",
+   "accepted": [
+    "Jeg har bodd i Norge i tre år."
+   ],
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M24-L01-E23",
+   "type": "translate_to_no",
+   "question": "Ich weiß nicht, ob er kommt.",
+   "accepted": [
+    "Jeg vet ikke om han kommer."
+   ],
+   "rule": "A2-indirekte"
+  },
+  {
+   "id": "A2-M24-L01-E24",
+   "type": "translate_to_no",
+   "question": "Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+   "accepted": [
+    "Hvis jeg hadde mer tid, ville jeg lest mer.",
+    "Hvis jeg hadde mer tid, ville jeg lese mer."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M24-L01-E25",
+   "type": "translate_to_no",
+   "question": "Wir werden wahrscheinlich zu spät kommen.",
+   "accepted": [
+    "Vi kommer sannsynligvis til å komme for sent.",
+    "Vi kommer nok til å komme for sent."
+   ],
+   "rule": "A2-futur"
+  },
+  {
+   "id": "A2-M24-L01-E26",
+   "type": "dictation",
+   "audio": "Etter at vi hadde spist, gikk vi en tur.",
+   "explanation": "Nachdem wir gegessen hatten, gingen wir spazieren."
+  },
+  {
+   "id": "A2-M24-L01-E27",
+   "type": "speak_record",
+   "text": "Hvis du ikke har tid i dag, kan vi møtes i morgen.",
+   "translation": "Wenn du heute keine Zeit hast, können wir uns morgen treffen."
+  }
+ ]
+}

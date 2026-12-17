@@ -766,31 +766,99 @@
      "id": "A2-M20",
      "number": 20,
      "title": "Telefonate und Schriftverkehr",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M20-L01",
+       "title": "I telefonen: Telefonieren"
+      },
+      {
+       "id": "A2-M20-L02",
+       "title": "E-post og brev"
+      },
+      {
+       "id": "A2-M20-L03",
+       "title": "Avtaler: flytte og avlyse"
+      }
+     ]
     },
     {
      "id": "A2-M21",
      "number": 21,
      "title": "Wetter und Natur",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M21-L01",
+       "title": "Hvordan er været?"
+      },
+      {
+       "id": "A2-M21-L02",
+       "title": "Årstidene i Norge"
+      },
+      {
+       "id": "A2-M21-L03",
+       "title": "Ut i naturen: friluftsliv"
+      }
+     ]
     },
     {
      "id": "A2-M22",
      "number": 22,
      "title": "Gefühle, Wünsche und Vorlieben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M22-L01",
+       "title": "Hvordan har du det? Følelser"
+      },
+      {
+       "id": "A2-M22-L02",
+       "title": "Ønsker og drømmer"
+      },
+      {
+       "id": "A2-M22-L03",
+       "title": "Hva foretrekker du?"
+      }
+     ]
     },
     {
      "id": "A2-M23",
      "number": 23,
      "title": "Über Vergangenes erzählen und Zukunft planen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M23-L01",
+       "title": "Livet mitt så langt"
+      },
+      {
+       "id": "A2-M23-L02",
+       "title": "Da jeg var liten"
+      },
+      {
+       "id": "A2-M23-L03",
+       "title": "Planer for framtida"
+      }
+     ]
     },
     {
      "id": "A2-M24",
      "number": 24,
      "title": "Wiederholung und Prüfung A2",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M24-L01",
+       "title": "Wiederholung: Grammatik A2",
+       "kind": "review"
+      },
+      {
+       "id": "A2-M24-L02",
+       "title": "Wiederholung: Alltag und Kommunikation A2",
+       "kind": "review"
+      },
+      {
+       "id": "A2-M24-L03",
+       "title": "Probeprüfung A2",
+       "kind": "review"
+      }
+     ]
     }
    ]
   },

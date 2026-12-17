@@ -1,0 +1,407 @@
+{
+ "id": "A2-M24-L03",
+ "level": "A2",
+ "module": 24,
+ "lesson": 3,
+ "kind": "review",
+ "title": "Probeprüfung A2",
+ "objectives": [
+  "Alle vier Fertigkeiten auf A2-Niveau prüfen: Lesen, Hören, Schreiben, Sprechen",
+  "Den eigenen Stand vor B1 einschätzen"
+ ],
+ "prerequisites": [
+  "A2-M24-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "So funktioniert die Probeprüfung",
+   "text": [
+    "Die Lektion ist wie eine Prüfung aufgebaut: Lesen, Hören, Grammatik und Wortschatz, Schreiben und Sprechen – ähnlich wie der Norwegischtest «Norskprøven» auf A2-Niveau.",
+    "Ziel: mindestens 80 % in der Lernkontrolle. Schreiben und Sprechen bewertest du selbst mit Musterantwort und Kriterien.",
+    "Danach kannst du im Bereich «Kurs» den großen Niveautest A2 machen. Das ist eine Übung – kein offizielles GER-Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "A2-M24-L03-E01",
+   "type": "reading",
+   "title": "Lesen 1: En e-post fra utleieren",
+   "text": [
+    {
+     "no": "Hei, alle beboere i Fjellveien 4!",
+     "de": "Hallo an alle Bewohner der Fjellveien 4!"
+    },
+    {
+     "no": "Neste lørdag, 12. april, har vi dugnad fra klokka ti til to.",
+     "de": "Nächsten Samstag, den 12. April, haben wir von zehn bis zwei Gemeinschaftsarbeit."
+    },
+    {
+     "no": "Vi skal rydde i gården, male benkene og vaske kjelleren.",
+     "de": "Wir räumen den Hof auf, streichen die Bänke und putzen den Keller."
+    },
+    {
+     "no": "Etter at vi er ferdige, griller vi pølser sammen. Styret betaler.",
+     "de": "Nachdem wir fertig sind, grillen wir zusammen Würstchen. Der Vorstand bezahlt."
+    },
+    {
+     "no": "Hvis du ikke kan komme, må du gi beskjed innen onsdag.",
+     "de": "Wenn du nicht kommen kannst, musst du bis Mittwoch Bescheid geben."
+    },
+    {
+     "no": "Husk også: Fra 1. mai skal matavfall i grønne poser. Med vennlig hilsen, Styret",
+     "de": "Denk auch daran: Ab 1. Mai kommt Bioabfall in grüne Tüten. Mit freundlichen Grüßen, der Vorstand"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was passiert am 12. April?",
+     "options": [
+      "Gemeinschaftsarbeit im Haus",
+      "Eine Hausversammlung",
+      "Die Müllabfuhr kommt"
+     ],
+     "answer": "Gemeinschaftsarbeit im Haus"
+    },
+    {
+     "q": "Was gibt es nach der Arbeit?",
+     "options": [
+      "Gegrillte Würstchen",
+      "Kaffee und Kuchen",
+      "Nichts"
+     ],
+     "answer": "Gegrillte Würstchen"
+    },
+    {
+     "q": "Was muss man tun, wenn man nicht kommen kann?",
+     "options": [
+      "Bis Mittwoch Bescheid geben",
+      "Geld bezahlen",
+      "Am Sonntag arbeiten"
+     ],
+     "answer": "Bis Mittwoch Bescheid geben"
+    },
+    {
+     "q": "Was ändert sich ab Mai?",
+     "options": [
+      "Bioabfall kommt in grüne Tüten",
+      "Der Keller wird geschlossen",
+      "Grillen ist verboten"
+     ],
+     "answer": "Bioabfall kommt in grüne Tüten"
+    }
+   ]
+  },
+  {
+   "id": "A2-M24-L03-E02",
+   "type": "reading",
+   "title": "Lesen 2: Stillingsannonse",
+   "text": [
+    {
+     "no": "Kafé Solsiden søker blid og serviceinnstilt medarbeider i 60 % stilling.",
+     "de": "Café Solsiden sucht freundliche und serviceorientierte Mitarbeiterin/Mitarbeiter in 60-%-Stelle."
+    },
+    {
+     "no": "Arbeidstiden er hovedsakelig i helgene og noen kvelder.",
+     "de": "Die Arbeitszeit ist hauptsächlich am Wochenende und an einigen Abenden."
+    },
+    {
+     "no": "Du bør ha erfaring fra restaurant eller butikk og snakke norsk på A2-nivå eller bedre.",
+     "de": "Du solltest Erfahrung aus Restaurant oder Geschäft haben und Norwegisch auf A2-Niveau oder besser sprechen."
+    },
+    {
+     "no": "Søknad med CV sendes til jobb@solsiden.no innen 30. mars.",
+     "de": "Bewerbung mit Lebenslauf bis 30. März an jobb@solsiden.no senden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viel Prozent ist die Stelle?",
+     "options": [
+      "60 %",
+      "100 %",
+      "30 %"
+     ],
+     "answer": "60 %"
+    },
+    {
+     "q": "Wann arbeitet man hauptsächlich?",
+     "options": [
+      "Am Wochenende und an einigen Abenden",
+      "Montag bis Freitag tagsüber",
+      "Nur nachts"
+     ],
+     "answer": "Am Wochenende und an einigen Abenden"
+    },
+    {
+     "q": "Welches Norwegischniveau wird erwartet?",
+     "options": [
+      "Mindestens A2",
+      "Mindestens B2",
+      "Muttersprache"
+     ],
+     "answer": "Mindestens A2"
+    }
+   ]
+  },
+  {
+   "id": "A2-M24-L03-E03",
+   "type": "listen_choice",
+   "prompt": "Hören 1: Warum ruft die Person an?",
+   "audio": "Hei, det er Sara. Jeg må dessverre flytte timen min på fredag, for jeg har fått forfall.",
+   "options": [
+    "Sie muss ihren Termin verschieben.",
+    "Sie möchte einen neuen Termin.",
+    "Sie ist krank und braucht einen Arzt."
+   ],
+   "answer": "Sie muss ihren Termin verschieben."
+  },
+  {
+   "id": "A2-M24-L03-E04",
+   "type": "listen_choice",
+   "prompt": "Hören 2: Wie wird das Wetter morgen in Bergen?",
+   "audio": "I morgen blir det regn og sterk vind på Vestlandet, men sol på Østlandet.",
+   "options": [
+    "Regen und starker Wind",
+    "Sonnig",
+    "Schnee"
+   ],
+   "answer": "Regen und starker Wind"
+  },
+  {
+   "id": "A2-M24-L03-E05",
+   "type": "listen_choice",
+   "prompt": "Hören 3: Was ist das Problem?",
+   "audio": "Unnskyld, jeg har mistet bagasjen min. Kofferten kom ikke med flyet fra Frankfurt.",
+   "options": [
+    "Der Koffer ist nicht angekommen.",
+    "Der Flug ist ausgefallen.",
+    "Der Pass ist weg."
+   ],
+   "answer": "Der Koffer ist nicht angekommen."
+  },
+  {
+   "id": "A2-M24-L03-E06",
+   "type": "listen_choice",
+   "prompt": "Hören 4: Seit wann hat die Person Schmerzen?",
+   "audio": "Jeg har hatt vondt i ryggen siden forrige onsdag.",
+   "options": [
+    "Seit letztem Mittwoch",
+    "Seit gestern",
+    "Seit einem Monat"
+   ],
+   "answer": "Seit letztem Mittwoch"
+  },
+  {
+   "id": "A2-M24-L03-E07",
+   "type": "listen_choice",
+   "prompt": "Hören 5: Was hat die Person früher gemacht?",
+   "audio": "Da jeg bodde i Spania, pleide jeg å bade i havet hver morgen.",
+   "options": [
+    "Jeden Morgen im Meer gebadet",
+    "Jeden Abend gejoggt",
+    "Spanisch unterrichtet"
+   ],
+   "answer": "Jeden Morgen im Meer gebadet"
+  },
+  {
+   "id": "A2-M24-L03-E08",
+   "type": "listen_input",
+   "prompt": "Hören 6: Schreibe das Datum der Besichtigung (z. B. 5. mai).",
+   "audio": "Visningen er søndag fjortende juni klokka ett.",
+   "accepted": [
+    "14. juni",
+    "14 juni",
+    "fjortende juni",
+    "14.06",
+    "14.6"
+   ]
+  },
+  {
+   "id": "A2-M24-L03-E09",
+   "type": "choose_word",
+   "sentence": "Jeg ___ bodd i Norge i fire år.",
+   "sentenceTranslation": "Ich wohne seit vier Jahren in Norwegen.",
+   "options": [
+    "har",
+    "er",
+    "hadde"
+   ],
+   "answer": "har",
+   "rule": "A2-perf-varighet"
+  },
+  {
+   "id": "A2-M24-L03-E10",
+   "type": "choose_word",
+   "sentence": "Han sa at han ___ hadde tid.",
+   "sentenceTranslation": "Er sagte, dass er keine Zeit hatte.",
+   "options": [
+    "ikke",
+    "ikke hadde",
+    "hadde ikke"
+   ],
+   "answer": "ikke",
+   "rule": "A2-ikke-leddsetning"
+  },
+  {
+   "id": "A2-M24-L03-E11",
+   "type": "choose_word",
+   "sentence": "Det var den ___ dagen i mitt liv.",
+   "sentenceTranslation": "Das war der schönste Tag meines Lebens.",
+   "options": [
+    "fineste",
+    "finere",
+    "fin"
+   ],
+   "answer": "fineste",
+   "rule": "A2-superlativ"
+  },
+  {
+   "id": "A2-M24-L03-E12",
+   "type": "choose_word",
+   "sentence": "Kari ringer til moren ___.",
+   "sentenceTranslation": "Kari ruft ihre (eigene) Mutter an.",
+   "options": [
+    "sin",
+    "hennes",
+    "si"
+   ],
+   "answer": "sin",
+   "rule": "A2-sin"
+  },
+  {
+   "id": "A2-M24-L03-E13",
+   "type": "choose_word",
+   "sentence": "___ vinteren går vi på ski.",
+   "sentenceTranslation": "Im Winter fahren wir Ski.",
+   "options": [
+    "Om",
+    "I",
+    "På"
+   ],
+   "answer": "Om",
+   "rule": "A2-aarstid"
+  },
+  {
+   "id": "A2-M24-L03-E14",
+   "type": "choose_word",
+   "sentence": "Jeg er redd ___ edderkopper.",
+   "sentenceTranslation": "Ich habe Angst vor Spinnen.",
+   "options": [
+    "for",
+    "av",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "A2-folelser"
+  },
+  {
+   "id": "A2-M24-L03-E15",
+   "type": "choose_word",
+   "sentence": "Vi pleide ___ spille kort om kvelden.",
+   "sentenceTranslation": "Wir haben abends immer Karten gespielt.",
+   "options": [
+    "å",
+    "–",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M24-L03-E16",
+   "type": "choose_word",
+   "sentence": "Etter at vi ___ spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "A2-pluskv"
+  },
+  {
+   "id": "A2-M24-L03-E17",
+   "type": "translate_to_no",
+   "question": "Bevor ich nach Norwegen kam, wohnte ich in Wien.",
+   "accepted": [
+    "Før jeg kom til Norge, bodde jeg i Wien."
+   ],
+   "rule": "A2-tidskonj"
+  },
+  {
+   "id": "A2-M24-L03-E18",
+   "type": "translate_to_no",
+   "question": "Ich wünschte, ich könnte besser Norwegisch.",
+   "accepted": [
+    "Jeg skulle ønske jeg kunne bedre norsk.",
+    "Jeg skulle ønske jeg kunne snakke bedre norsk.",
+    "Jeg skulle ønske at jeg kunne bedre norsk."
+   ],
+   "rule": "A2-onske"
+  },
+  {
+   "id": "A2-M24-L03-E19",
+   "type": "dictation",
+   "audio": "Hvis du ikke kan komme, må du gi beskjed innen onsdag.",
+   "explanation": "Wenn du nicht kommen kannst, musst du bis Mittwoch Bescheid geben."
+  },
+  {
+   "id": "A2-M24-L03-E20",
+   "type": "write_letter",
+   "task": "Schreiben: Bewirb dich auf die Stelle im Café Solsiden (80–100 Wörter): Wer bist du, welche Erfahrung hast du, warum passt du, wann kannst du arbeiten?",
+   "useWords": [
+    "jeg viser til",
+    "jeg har erfaring med",
+    "jeg er",
+    "jeg kan jobbe",
+    "jeg ser fram til å",
+    "med vennlig hilsen"
+   ],
+   "sample": "Hei,\n\njeg viser til stillingsannonsen deres på nettet og søker på stillingen som medarbeider. Jeg heter Anna Kowalski, er 29 år og kommer fra Polen. Jeg har bodd i Norge i tre år. Før jeg kom hit, jobbet jeg to år på en kafé i Kraków, og nå jobber jeg deltid i en bakeributikk. Jeg er blid, liker å jobbe med mennesker og snakker norsk på A2-nivå. Jeg kan jobbe i helgene og om kveldene.\n\nJeg ser fram til å høre fra dere.\n\nMed vennlig hilsen\nAnna Kowalski",
+   "criteria": [
+    "Formeller Aufbau mit Anrede und Gruß.",
+    "Alle vier Punkte beantwortet.",
+    "Präteritum/Perfekt richtig, Nebensätze korrekt."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "A2-M24-L03-E21",
+   "type": "describe_situation",
+   "task": "Sprechen (nimm dich auf, ca. 2 Minuten): Erzähle von dir – wie lange du in Norwegen bist (oder warum du Norwegisch lernst), was du früher gemacht hast, was dir gefällt und nicht gefällt, und deine Pläne für die Zukunft.",
+   "useWords": [
+    "jeg har bodd / lært … i",
+    "før jeg",
+    "jeg pleide å",
+    "jeg liker … bedre enn",
+    "om … år skal jeg",
+    "det kommer an på"
+   ],
+   "sample": [
+    "Jeg har lært norsk i omtrent ett år.",
+    "Før jeg begynte på kurset, kunne jeg bare si «hei» og «takk».",
+    "Da jeg bodde i Tyskland, pleide jeg å reise til Norge på ferie.",
+    "Jeg liker naturen her bedre enn i Tyskland, men jeg savner brødet.",
+    "Om ett år skal jeg ta B1-prøven.",
+    "Kanskje flytter vi til Bergen – det kommer an på jobben."
+   ],
+   "criteria": [
+    "Mindestens drei Zeitformen.",
+    "Begründungen und Vergleiche.",
+    "Flüssig, in ganzen Sätzen."
+   ]
+  },
+  {
+   "id": "A2-M24-L03-E22",
+   "type": "speak_record",
+   "text": "Om ett år skal jeg ta B1-prøven, og etter hvert vil jeg jobbe på norsk.",
+   "translation": "In einem Jahr mache ich die B1-Prüfung, und mit der Zeit möchte ich auf Norwegisch arbeiten."
+  }
+ ]
+}

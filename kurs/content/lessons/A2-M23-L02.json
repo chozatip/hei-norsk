@@ -1,0 +1,452 @@
+{
+ "id": "A2-M23-L02",
+ "level": "A2",
+ "module": 23,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Da jeg var liten",
+ "objectives": [
+  "Über Gewohnheiten in der Vergangenheit sprechen («pleide å»)",
+  "Erinnerungen erzählen",
+  "«da» und «når» in der Vergangenheit richtig verwenden"
+ ],
+ "prerequisites": [
+  "A2-M23-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-pleide",
+   "title": "Gewohnheiten früher: pleide å, brukte å",
+   "explanation": [
+    "pleie å + Infinitiv = gewöhnlich etwas tun. Präsens: Jeg pleier å sykle. (Normalerweise fahre ich Rad.)",
+    "Präteritum: Jeg pleide å … (Früher habe ich immer …): Da jeg var liten, pleide vi å feriere hos besteforeldrene.",
+    "Alternative (eher gesprochen): brukte å: Vi brukte å bade i elva.",
+    "Einmaliges Ereignis in der Vergangenheit: da (als). Wiederholtes: når (immer wenn) oder hver gang: Når det snødde, gikk vi på ski.",
+    "Erinnern: huske (sich erinnern): Jeg husker at … / Husker du da …?"
+   ],
+   "formula": "pleide å + Infinitiv",
+   "examples": [
+    {
+     "no": "Vi pleide å reise til Sverige hver sommer.",
+     "de": "Wir sind früher jeden Sommer nach Schweden gefahren."
+    },
+    {
+     "no": "Da jeg var ti år, fikk jeg en hund.",
+     "de": "Als ich zehn war, bekam ich einen Hund."
+    },
+    {
+     "no": "Når det regnet, spilte vi kort.",
+     "de": "Immer wenn es regnete, spielten wir Karten."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi pleide reise til Sverige.",
+     "right": "Vi pleide å reise til Sverige.",
+     "why": "pleie + å + Infinitiv."
+    },
+    {
+     "wrong": "Når jeg var liten, bodde vi i Bonn.",
+     "right": "Da jeg var liten, bodde vi i Bonn.",
+     "why": "Einmaliger Zeitraum in der Vergangenheit: da."
+    },
+    {
+     "wrong": "Jeg husker meg det.",
+     "right": "Jeg husker det.",
+     "why": "huske ist nicht reflexiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "pleie",
+   "translation": "pflegen, gewöhnlich tun",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pleier",
+    "preteritum": "pleide",
+    "perfektum": "har pleid"
+   },
+   "example": "Hva pleier du å gjøre i helgene?",
+   "exampleTranslation": "Was machst du normalerweise am Wochenende?"
+  },
+  {
+   "word": "huske",
+   "translation": "sich erinnern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "husker",
+    "preteritum": "husket",
+    "perfektum": "har husket"
+   },
+   "example": "Husker du den første skoledagen din?",
+   "exampleTranslation": "Erinnerst du dich an deinen ersten Schultag?"
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Jeg glemmer aldri den sommeren.",
+   "exampleTranslation": "Ich vergesse diesen Sommer nie."
+  },
+  {
+   "word": "minne",
+   "gender": "n",
+   "translation": "Erinnerung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "minnet",
+    "indefPl": "minner",
+    "defPl": "minnene"
+   },
+   "example": "Jeg har mange gode minner fra barndommen.",
+   "exampleTranslation": "Ich habe viele gute Erinnerungen an die Kindheit."
+  },
+  {
+   "word": "besteforeldre",
+   "translation": "Großeltern (Pl., bestemt: besteforeldrene)",
+   "partOfSpeech": "phrase",
+   "example": "Vi var ofte hos besteforeldrene våre.",
+   "exampleTranslation": "Wir waren oft bei unseren Großeltern."
+  },
+  {
+   "word": "søsken",
+   "translation": "Geschwister (Pl., bestemt: søsknene)",
+   "partOfSpeech": "phrase",
+   "example": "Har du søsken?",
+   "exampleTranslation": "Hast du Geschwister?"
+  },
+  {
+   "word": "morsom",
+   "translation": "lustig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "morsomt",
+    "plural": "morsomme"
+   },
+   "example": "Det var en morsom tid.",
+   "exampleTranslation": "Das war eine lustige Zeit."
+  },
+  {
+   "word": "streng",
+   "translation": "streng",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "strengt",
+    "plural": "strenge"
+   },
+   "example": "Læreren vår var veldig streng.",
+   "exampleTranslation": "Unser Lehrer war sehr streng."
+  },
+  {
+   "word": "hver gang",
+   "translation": "jedes Mal (wenn)",
+   "partOfSpeech": "phrase",
+   "example": "Hver gang vi kom, bakte bestemor kake.",
+   "exampleTranslation": "Jedes Mal, wenn wir kamen, backte Oma Kuchen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Da jeg var liten, pleide jeg å klatre i trærne.",
+   "de": "Als ich klein war, bin ich immer auf Bäume geklettert."
+  },
+  {
+   "no": "Husker du da vi mistet nøklene på stranda?",
+   "de": "Erinnerst du dich, als wir die Schlüssel am Strand verloren?"
+  },
+  {
+   "no": "Hver jul pleide hele familien å samles hos mormor.",
+   "de": "Jedes Weihnachten kam die ganze Familie bei Oma zusammen."
+  },
+  {
+   "no": "Jeg pleier å drikke kaffe om morgenen.",
+   "de": "Morgens trinke ich normalerweise Kaffee."
+  },
+  {
+   "no": "Det var bedre før – eller var det?",
+   "de": "Früher war alles besser – oder doch nicht?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Gamle bilder",
+   "situation": "Geschwister schauen alte Fotos an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ida",
+    "B": "Jon"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Se! Her er hytta til bestefar. Husker du den?",
+     "translation": "Schau! Hier ist Opas Hütte. Erinnerst du dich daran?"
+    },
+    {
+     "speaker": "B",
+     "text": "Selvfølgelig! Vi pleide å være der hver påske.",
+     "translation": "Natürlich! Wir waren jedes Ostern dort."
+    },
+    {
+     "speaker": "A",
+     "text": "Og når det var fint vær, gikk vi på ski hele dagen.",
+     "translation": "Und wenn schönes Wetter war, fuhren wir den ganzen Tag Ski."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg husker da du brakk armen i bakken.",
+     "translation": "Ich erinnere mich, als du dir am Hang den Arm gebrochen hast."
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, det glemmer jeg aldri. Jeg var åtte år.",
+     "translation": "Ja, das vergesse ich nie. Ich war acht."
+    },
+    {
+     "speaker": "B",
+     "text": "Det var en fin tid. Skal vi dra dit igjen i påsken?",
+     "translation": "Das war eine schöne Zeit. Sollen wir an Ostern wieder hinfahren?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M23-L02-E01",
+   "type": "choose_word",
+   "sentence": "Vi pleide ___ bade i elva.",
+   "sentenceTranslation": "Wir haben früher immer im Fluss gebadet.",
+   "options": [
+    "å",
+    "–",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ jeg var liten, bodde vi på landet.",
+   "sentenceTranslation": "Als ich klein war, wohnten wir auf dem Land.",
+   "options": [
+    "Da",
+    "Når",
+    "Hvis"
+   ],
+   "answer": "Da",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E03",
+   "type": "choose_word",
+   "sentence": "___ det snødde, gikk vi på ski.",
+   "sentenceTranslation": "Immer wenn es schneite, fuhren wir Ski.",
+   "options": [
+    "Når",
+    "Da",
+    "Hvis"
+   ],
+   "answer": "Når",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ å drikke te om kvelden.",
+   "sentenceTranslation": "Abends trinke ich normalerweise Tee.",
+   "options": [
+    "pleier",
+    "pleide",
+    "pleie"
+   ],
+   "answer": "pleier",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ du den første skoledagen?",
+   "sentenceTranslation": "Erinnerst du dich an den ersten Schultag?",
+   "options": [
+    "Husker",
+    "Glemmer",
+    "Minner"
+   ],
+   "answer": "Husker",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E06",
+   "type": "fix_error",
+   "question": "Vi pleide gå i kirken på julaften.",
+   "accepted": [
+    "Vi pleide å gå i kirken på julaften."
+   ],
+   "errorKind": "missing",
+   "explanation": "pleie + å + Infinitiv.",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E07",
+   "type": "fix_error",
+   "question": "Når jeg var tolv, fikk jeg en sykkel.",
+   "accepted": [
+    "Da jeg var tolv, fikk jeg en sykkel."
+   ],
+   "errorKind": "word",
+   "explanation": "Einmalig in der Vergangenheit: da.",
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E08",
+   "type": "make_question",
+   "prompt": "pleide å",
+   "question": "Før spilte jeg fotball hver lørdag.",
+   "questionNote": "Sage es mit «pleide å».",
+   "accepted": [
+    "Jeg pleide å spille fotball hver lørdag.",
+    "Før pleide jeg å spille fotball hver lørdag."
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E09",
+   "type": "translate_to_no",
+   "question": "Als ich klein war, hatte ich Angst vor Hunden.",
+   "accepted": [
+    "Da jeg var liten, var jeg redd for hunder."
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E10",
+   "type": "translate_to_no",
+   "question": "Wir sind früher jeden Sommer nach Schweden gefahren.",
+   "accepted": [
+    "Vi pleide å reise til Sverige hver sommer.",
+    "Vi pleide å dra til Sverige hver sommer.",
+    "Hver sommer pleide vi å reise til Sverige."
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich habe viele gute Erinnerungen.",
+   "accepted": [
+    "Jeg har mange gode minner."
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E12",
+   "type": "translate_to_de",
+   "question": "Hver gang vi kom, bakte bestemor kake.",
+   "accepted": [
+    "Jedes Mal, wenn wir kamen, backte Oma Kuchen.",
+    "Jedes Mal, wenn wir kamen, backte Großmutter Kuchen."
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E13",
+   "type": "verb_conjugation",
+   "question": "pleie – Präteritum",
+   "questionLang": "de",
+   "questionNote": "Gruppe 3",
+   "accepted": [
+    "pleide"
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E14",
+   "type": "word_input",
+   "question": "Erinnerung",
+   "accepted": [
+    "minne"
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E15",
+   "type": "word_input",
+   "question": "vergessen",
+   "accepted": [
+    "glemme"
+   ],
+   "rule": "A2-pleide"
+  },
+  {
+   "id": "A2-M23-L02-E16",
+   "type": "listen_choice",
+   "prompt": "Wann waren sie in der Hütte?",
+   "audio": "Vi pleide å være der hver påske.",
+   "options": [
+    "Jedes Ostern",
+    "Jeden Sommer",
+    "Jedes Weihnachten"
+   ],
+   "answer": "Jedes Ostern"
+  },
+  {
+   "id": "A2-M23-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Was ist Ida passiert?",
+   "audio": "Jeg husker da du brakk armen i bakken.",
+   "options": [
+    "Sie hat sich den Arm gebrochen.",
+    "Sie hat sich verlaufen.",
+    "Sie hat die Schlüssel verloren."
+   ],
+   "answer": "Sie hat sich den Arm gebrochen."
+  },
+  {
+   "id": "A2-M23-L02-E18",
+   "type": "dictation",
+   "audio": "Da jeg var liten, pleide jeg å klatre i trærne.",
+   "explanation": "Als ich klein war, bin ich immer auf Bäume geklettert."
+  },
+  {
+   "id": "A2-M23-L02-E19",
+   "type": "dictation",
+   "audio": "Husker du da vi bodde i Bergen?",
+   "explanation": "Erinnerst du dich, als wir in Bergen wohnten?"
+  },
+  {
+   "id": "A2-M23-L02-E20",
+   "type": "retell",
+   "task": "Erzähle von einer Erinnerung aus deiner Kindheit: Wo hast du gewohnt, was habt ihr gewöhnlich gemacht (pleide å), und ein besonderes Ereignis (da …).",
+   "useWords": [
+    "da jeg var liten",
+    "vi pleide å",
+    "når",
+    "jeg husker at",
+    "det glemmer jeg aldri"
+   ],
+   "sample": "Da jeg var liten, bodde vi i en landsby nær Salzburg. Om sommeren pleide vi å bade i en innsjø, og når det regnet, spilte vi kort hos naboen. Jeg husker at bestefar lærte meg å fiske. En dag fikk jeg en stor fisk, og hele familien spiste den til middag. Det glemmer jeg aldri.",
+   "criteria": [
+    "pleide å für Gewohnheiten.",
+    "da / når richtig."
+   ]
+  },
+  {
+   "id": "A2-M23-L02-E21",
+   "type": "speak_record",
+   "text": "Da jeg var liten, pleide vi å bade i elva.",
+   "translation": "Als ich klein war, haben wir immer im Fluss gebadet."
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "id": "A2-M23-L03",
+ "level": "A2",
+ "module": 23,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Planer for framtida",
+ "objectives": [
+  "Pläne und Absichten genau ausdrücken",
+  "Zeitangaben für die Zukunft (om, innen, etter hvert)",
+  "Über Hoffnungen und Unsicherheit sprechen (kanskje, sannsynligvis)"
+ ],
+ "prerequisites": [
+  "A2-M23-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-planer",
+   "title": "Zukunft planen: Zeitangaben und Sicherheit",
+   "explanation": [
+    "Pläne: skal (fester Plan), har tenkt å (Absicht), planlegger å, kommer til å (Vorhersage).",
+    "Zeit: om to år (in zwei Jahren), innen 2030 (bis spätestens 2030), etter hvert (nach und nach), på sikt (langfristig), neste år.",
+    "Achtung: «om» + Zeitraum = in (Zukunft): om en uke. «for … siden» = vor (Vergangenheit): for en uke siden.",
+    "Sicherheit: sikkert (sicher), sannsynligvis (wahrscheinlich), kanskje (vielleicht), neppe (kaum).",
+    "Bedingung: Hvis alt går bra, skal jeg … / Det kommer an på … (Es hängt davon ab …)"
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "om to år",
+      "in zwei Jahren"
+     ],
+     [
+      "for to år siden",
+      "vor zwei Jahren"
+     ],
+     [
+      "innen 2030",
+      "bis (spätestens) 2030"
+     ],
+     [
+      "etter hvert",
+      "nach und nach"
+     ],
+     [
+      "det kommer an på",
+      "es kommt darauf an"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Om to år skal jeg ta B2-prøven.",
+     "de": "In zwei Jahren mache ich die B2-Prüfung."
+    },
+    {
+     "no": "Jeg kommer sannsynligvis til å bli i Norge.",
+     "de": "Ich werde wahrscheinlich in Norwegen bleiben."
+    },
+    {
+     "no": "Det kommer an på økonomien.",
+     "de": "Das hängt von den Finanzen ab."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I to år skal jeg flytte.",
+     "right": "Om to år skal jeg flytte.",
+     "why": "Zukunft: om + Zeitraum."
+    },
+    {
+     "wrong": "Det kommer an av været.",
+     "right": "Det kommer an på været.",
+     "why": "komme an på."
+    },
+    {
+     "wrong": "Jeg har tenkt flytte.",
+     "right": "Jeg har tenkt å flytte.",
+     "why": "har tenkt å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "framtid",
+   "gender": "m",
+   "translation": "Zukunft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "framtida",
+    "indefPl": "framtider",
+    "defPl": "framtidene",
+    "defSgAlt": "framtiden"
+   },
+   "example": "Hva tenker du om framtida?",
+   "exampleTranslation": "Was denkst du über die Zukunft?"
+  },
+  {
+   "word": "plan",
+   "gender": "m",
+   "translation": "Plan",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "planen",
+    "indefPl": "planer",
+    "defPl": "planene"
+   },
+   "example": "Har du noen planer for sommeren?",
+   "exampleTranslation": "Hast du Pläne für den Sommer?"
+  },
+  {
+   "word": "mål",
+   "gender": "n",
+   "translation": "Ziel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "målet",
+    "indefPl": "mål",
+    "defPl": "målene"
+   },
+   "example": "Målet mitt er å snakke flytende.",
+   "exampleTranslation": "Mein Ziel ist es, fließend zu sprechen."
+  },
+  {
+   "word": "planlegge",
+   "translation": "planen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "planlegger",
+    "preteritum": "planla",
+    "perfektum": "har planlagt"
+   },
+   "example": "Vi planlegger å kjøpe hus.",
+   "exampleTranslation": "Wir planen, ein Haus zu kaufen."
+  },
+  {
+   "word": "bestemme seg",
+   "translation": "sich entscheiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestemmer seg",
+    "preteritum": "bestemte seg",
+    "perfektum": "har bestemt seg"
+   },
+   "example": "Jeg har ikke bestemt meg ennå.",
+   "exampleTranslation": "Ich habe mich noch nicht entschieden."
+  },
+  {
+   "word": "sannsynligvis",
+   "translation": "wahrscheinlich",
+   "partOfSpeech": "adverb",
+   "example": "Det blir sannsynligvis regn.",
+   "exampleTranslation": "Es gibt wahrscheinlich Regen."
+  },
+  {
+   "word": "neppe",
+   "translation": "kaum",
+   "partOfSpeech": "adverb",
+   "example": "Han kommer neppe i dag.",
+   "exampleTranslation": "Er kommt heute kaum."
+  },
+  {
+   "word": "etter hvert",
+   "translation": "nach und nach, mit der Zeit",
+   "partOfSpeech": "phrase",
+   "example": "Etter hvert ble det lettere.",
+   "exampleTranslation": "Mit der Zeit wurde es leichter."
+  },
+  {
+   "word": "det kommer an på",
+   "translation": "es kommt darauf an",
+   "partOfSpeech": "phrase",
+   "example": "Det kommer an på været.",
+   "exampleTranslation": "Es kommt auf das Wetter an."
+  },
+  {
+   "word": "innen",
+   "translation": "bis (spätestens), innerhalb",
+   "partOfSpeech": "preposition",
+   "example": "Søknaden må sendes innen fredag.",
+   "exampleTranslation": "Die Bewerbung muss bis Freitag geschickt werden."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva har du tenkt å gjøre etter kurset?",
+   "de": "Was hast du nach dem Kurs vor?"
+  },
+  {
+   "no": "Om fem år håper jeg å ha fast jobb.",
+   "de": "In fünf Jahren hoffe ich, eine feste Stelle zu haben."
+  },
+  {
+   "no": "Vi har ikke bestemt oss ennå – det kommer an på prisen.",
+   "de": "Wir haben uns noch nicht entschieden – es kommt auf den Preis an."
+  },
+  {
+   "no": "Etter hvert vil jeg starte mitt eget firma.",
+   "de": "Mit der Zeit möchte ich meine eigene Firma gründen."
+  },
+  {
+   "no": "Innen 2030 vil jeg ha norsk statsborgerskap.",
+   "de": "Bis 2030 möchte ich die norwegische Staatsbürgerschaft haben."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter kurset",
+   "situation": "Eine Lehrerin fragt eine Kursteilnehmerin.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lærer",
+    "B": "Daria"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kurset er snart ferdig. Hva har du tenkt å gjøre etterpå?",
+     "translation": "Der Kurs ist bald zu Ende. Was hast du danach vor?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg skal begynne på et B1-kurs i januar.",
+     "translation": "Ich fange im Januar mit einem B1-Kurs an."
+    },
+    {
+     "speaker": "A",
+     "text": "Flott! Og jobbmessig?",
+     "translation": "Toll! Und beruflich?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg håper å få jobb som regnskapsfører. Det kommer an på om utdanningen min blir godkjent.",
+     "translation": "Ich hoffe, eine Stelle als Buchhalterin zu bekommen. Es kommt darauf an, ob meine Ausbildung anerkannt wird."
+    },
+    {
+     "speaker": "A",
+     "text": "Når får du svar?",
+     "translation": "Wann bekommst du eine Antwort?"
+    },
+    {
+     "speaker": "B",
+     "text": "Sannsynligvis om en måned. Jeg sendte søknaden for tre uker siden.",
+     "translation": "Wahrscheinlich in einem Monat. Ich habe den Antrag vor drei Wochen geschickt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M23-L03-E01",
+   "type": "choose_word",
+   "sentence": "___ to år skal jeg ta førerkort.",
+   "sentenceTranslation": "In zwei Jahren mache ich den Führerschein.",
+   "options": [
+    "Om",
+    "I",
+    "For"
+   ],
+   "answer": "Om",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E02",
+   "type": "choose_word",
+   "sentence": "Jeg flyttet hit for tre år ___.",
+   "sentenceTranslation": "Ich bin vor drei Jahren hierher gezogen.",
+   "options": [
+    "siden",
+    "om",
+    "før"
+   ],
+   "answer": "siden",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det kommer an ___ været.",
+   "sentenceTranslation": "Es kommt auf das Wetter an.",
+   "options": [
+    "på",
+    "av",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg har tenkt ___ studere videre.",
+   "sentenceTranslation": "Ich habe vor weiterzustudieren.",
+   "options": [
+    "å",
+    "–",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E05",
+   "type": "choose_word",
+   "sentence": "Søknaden må sendes ___ 1. mars.",
+   "sentenceTranslation": "Die Bewerbung muss bis zum 1. März geschickt werden.",
+   "options": [
+    "innen",
+    "om",
+    "siden"
+   ],
+   "answer": "innen",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E06",
+   "type": "choose_word",
+   "sentence": "Han kommer ___ i dag – han er syk.",
+   "sentenceTranslation": "Er kommt heute kaum – er ist krank.",
+   "options": [
+    "neppe",
+    "sikkert",
+    "sannsynligvis"
+   ],
+   "answer": "neppe",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E07",
+   "type": "fix_error",
+   "question": "I en uke reiser vi til Spania.",
+   "accepted": [
+    "Om en uke reiser vi til Spania."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Zukunft: om + Zeitraum.",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E08",
+   "type": "fix_error",
+   "question": "Det kommer an av hvor mye det koster.",
+   "accepted": [
+    "Det kommer an på hvor mye det koster."
+   ],
+   "errorKind": "preposition",
+   "explanation": "komme an på.",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "«for en uke siden» bedeutet …",
+   "questionLang": "de",
+   "options": [
+    "vor einer Woche",
+    "in einer Woche",
+    "seit einer Woche"
+   ],
+   "answer": "vor einer Woche",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E10",
+   "type": "choose_word",
+   "prompt": "Sicherheit",
+   "question": "Welches Wort drückt die größte Unsicherheit aus?",
+   "questionLang": "de",
+   "options": [
+    "neppe",
+    "sannsynligvis",
+    "sikkert"
+   ],
+   "answer": "neppe",
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E11",
+   "type": "translate_to_no",
+   "question": "Ich habe mich noch nicht entschieden.",
+   "accepted": [
+    "Jeg har ikke bestemt meg ennå.",
+    "Jeg har ikke bestemt meg enda."
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E12",
+   "type": "translate_to_no",
+   "question": "In fünf Jahren möchte ich ein Haus kaufen.",
+   "accepted": [
+    "Om fem år vil jeg kjøpe et hus.",
+    "Om fem år vil jeg kjøpe hus.",
+    "Om fem år har jeg lyst til å kjøpe et hus."
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E13",
+   "type": "translate_to_no",
+   "question": "Was hast du nach dem Kurs vor?",
+   "accepted": [
+    "Hva har du tenkt å gjøre etter kurset?"
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E14",
+   "type": "translate_to_de",
+   "question": "Etter hvert vil jeg starte mitt eget firma.",
+   "accepted": [
+    "Mit der Zeit möchte ich meine eigene Firma gründen.",
+    "Nach und nach will ich meine eigene Firma gründen."
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E15",
+   "type": "word_input",
+   "question": "Ziel",
+   "accepted": [
+    "mål"
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E16",
+   "type": "word_input",
+   "question": "wahrscheinlich",
+   "accepted": [
+    "sannsynligvis"
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E17",
+   "type": "word_input",
+   "question": "Zukunft",
+   "accepted": [
+    "framtid"
+   ],
+   "rule": "A2-planer"
+  },
+  {
+   "id": "A2-M23-L03-E18",
+   "type": "listen_choice",
+   "prompt": "Wann beginnt Daria den B1-Kurs?",
+   "audio": "Jeg skal begynne på et B1-kurs i januar.",
+   "options": [
+    "Im Januar",
+    "In einem Monat",
+    "Nächsten Sommer"
+   ],
+   "answer": "Im Januar"
+  },
+  {
+   "id": "A2-M23-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Wann hat sie den Antrag geschickt?",
+   "audio": "Jeg sendte søknaden for tre uker siden.",
+   "options": [
+    "Vor drei Wochen",
+    "In drei Wochen",
+    "Vor einem Monat"
+   ],
+   "answer": "Vor drei Wochen"
+  },
+  {
+   "id": "A2-M23-L03-E20",
+   "type": "dictation",
+   "audio": "Om to år skal jeg ta B2-prøven.",
+   "explanation": "In zwei Jahren mache ich die B2-Prüfung."
+  },
+  {
+   "id": "A2-M23-L03-E21",
+   "type": "dictation",
+   "audio": "Det kommer an på om jeg får jobb.",
+   "explanation": "Es kommt darauf an, ob ich Arbeit bekomme."
+  },
+  {
+   "id": "A2-M23-L03-E22",
+   "type": "write_essay",
+   "task": "Schreibe über deine Pläne für die nächsten fünf Jahre: Sprache, Arbeit, Wohnen, Freizeit. Zeige, was sicher ist und was unsicher (skal, har tenkt å, kanskje, sannsynligvis, det kommer an på).",
+   "useWords": [
+    "om … år",
+    "jeg skal",
+    "jeg har tenkt å",
+    "sannsynligvis",
+    "det kommer an på"
+   ],
+   "sample": "Neste år skal jeg ta norskprøven på B1-nivå. Etter det har jeg tenkt å søke jobb som sykepleier. Jeg må få autorisasjon først, og det tar sannsynligvis et halvt år. Om tre år håper jeg at vi kan kjøpe en leilighet, men det kommer an på økonomien. Kanskje flytter vi til en mindre by, for der er det billigere. Etter hvert vil jeg også lære å seile.",
+   "criteria": [
+    "Zukunftsformen variiert.",
+    "om / for … siden richtig.",
+    "Sicherheitsgrade."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M23-L03-E23",
+   "type": "speak_record",
+   "text": "Om to år skal jeg ta B2-prøven, men det kommer an på tiden.",
+   "translation": "In zwei Jahren mache ich die B2-Prüfung, aber es kommt auf die Zeit an."
+  }
+ ]
+}
