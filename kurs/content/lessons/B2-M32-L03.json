@@ -1,0 +1,569 @@
+{
+ "id": "B2-M32-L03",
+ "level": "B2",
+ "module": 32,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Lammelår eller lamme lår?: Rechtschreibung",
+ "objectives": [
+  "Zusammensetzungen zusammenschreiben (særskriving vermeiden)",
+  "Typische Rechtschreibfehler bei Groß-/Kleinschreibung und Doppelkonsonanten vermeiden",
+  "Einen Text systematisch Korrektur lesen"
+ ],
+ "prerequisites": [
+  "B2-M32-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-rettskriving",
+   "title": "Rechtschreibung: Zusammensetzungen, Kleinschreibung, Doppelkonsonanten",
+   "explanation": [
+    "Særskriving (getrennt schreiben) verändert die Bedeutung! lammelår = Lammkeule ↔ lamme lår = gelähmte Oberschenkel. – røykfritt = rauchfrei ↔ røyk fritt = rauch ungehindert. Norwegisch schreibt Zusammensetzungen zusammen, wie Deutsch.",
+    "Kleinschreibung: Wochentage, Monate, Sprachen, Nationalitäten und Adjektive von Ländernamen klein: mandag, mars, norsk, en tysker, tysk øl. – Aber Ländernamen groß: Tyskland.",
+    "Anrede: «du/deg» klein. Großes «De/Dem» ist sehr förmlich und veraltet.",
+    "Doppelkonsonanten zeigen einen kurzen Vokal: tak (Dach, langes a) ↔ takk (danke, kurzes a), hat (Hass) ↔ hatt (Hut / gehabt), vil ↔ vill (wild).",
+    "Am Wortende schreibt man meist nur ein m: rom, dum, kom (Präteritum von komme) – aber: komme, dumme (Doppel-m zwischen Vokalen).",
+    "Typische Verwechslungen: og (und) ↔ å (zu) – beide klingen gleich [å]! ✓ Jeg liker å lese og å skrive."
+   ],
+   "table": {
+    "head": [
+     "Richtig",
+     "Falsch",
+     "Warum"
+    ],
+    "rows": [
+     [
+      "lammelår",
+      "lamme lår",
+      "Zusammensetzung"
+     ],
+     [
+      "på mandag",
+      "på Mandag",
+      "Wochentage klein"
+     ],
+     [
+      "Jeg snakker tysk.",
+      "Jeg snakker Tysk.",
+      "Sprachen klein"
+     ],
+     [
+      "takk",
+      "tak",
+      "kurzer Vokal"
+     ],
+     [
+      "Jeg liker å lese.",
+      "Jeg liker og lese.",
+      "Infinitiv = å"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har lammelår til middag.",
+     "de": "Wir haben Lammkeule zum Abendessen."
+    },
+    {
+     "no": "Jeg begynner på norskkurset på tirsdag.",
+     "de": "Ich beginne am Dienstag mit dem Norwegischkurs."
+    },
+    {
+     "no": "Det er lett å glemme og vanskelig å huske.",
+     "de": "Es ist leicht zu vergessen und schwer, sich zu erinnern."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kommer fra Tyskland og snakker Tysk.",
+     "right": "Jeg kommer fra Tyskland og snakker tysk.",
+     "why": "Sprache klein."
+    },
+    {
+     "wrong": "Jeg prøver og lære norsk.",
+     "right": "Jeg prøver å lære norsk.",
+     "why": "Infinitiv: å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "særskriving",
+   "gender": "m",
+   "translation": "Getrenntschreibung (Fehler)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Særskriving er en vanlig feil.",
+   "exampleTranslation": "Getrenntschreibung ist ein häufiger Fehler."
+  },
+  {
+   "word": "sammensetning",
+   "gender": "m",
+   "translation": "Zusammensetzung, Kompositum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sammensetningen",
+    "indefPl": "sammensetninger",
+    "defPl": "sammensetningene",
+    "defSgAlt": "sammensetninga"
+   },
+   "example": "Sammensetninger skrives i ett ord.",
+   "exampleTranslation": "Zusammensetzungen schreibt man in einem Wort."
+  },
+  {
+   "word": "stor bokstav",
+   "translation": "Großbuchstabe",
+   "partOfSpeech": "phrase",
+   "example": "Land skrives med stor bokstav.",
+   "exampleTranslation": "Länder schreibt man groß."
+  },
+  {
+   "word": "stavefeil",
+   "gender": "m",
+   "translation": "Rechtschreibfehler",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stavefeilen",
+    "indefPl": "stavefeil",
+    "defPl": "stavefeilene"
+   },
+   "example": "Teksten har mange stavefeil.",
+   "exampleTranslation": "Der Text hat viele Rechtschreibfehler."
+  },
+  {
+   "word": "ordbok",
+   "gender": "m",
+   "translation": "Wörterbuch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordboken",
+    "indefPl": "ordbøker",
+    "defPl": "ordbøkene",
+    "defSgAlt": "ordboka"
+   },
+   "example": "Slå opp i ordboka.",
+   "exampleTranslation": "Schlag im Wörterbuch nach."
+  },
+  {
+   "word": "stave",
+   "translation": "buchstabieren, schreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "staver",
+    "preteritum": "stavet",
+    "perfektum": "har stavet"
+   },
+   "example": "Hvordan staver man det?",
+   "exampleTranslation": "Wie schreibt man das?"
+  },
+  {
+   "word": "slå opp",
+   "translation": "nachschlagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slår opp",
+    "preteritum": "slo opp",
+    "perfektum": "har slått opp"
+   },
+   "example": "Jeg slår opp ordet i ordboka.",
+   "exampleTranslation": "Ich schlage das Wort im Wörterbuch nach."
+  },
+  {
+   "word": "sjekke",
+   "translation": "prüfen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sjekker",
+    "preteritum": "sjekket",
+    "perfektum": "har sjekket"
+   },
+   "example": "Sjekk teksten før du sender den.",
+   "exampleTranslation": "Prüfe den Text, bevor du ihn abschickst."
+  },
+  {
+   "word": "lammelår",
+   "gender": "n",
+   "translation": "Lammkeule",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Lammelår er godt med poteter.",
+   "exampleTranslation": "Lammkeule ist gut mit Kartoffeln."
+  },
+  {
+   "word": "røykfri",
+   "translation": "rauchfrei",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "røykfritt",
+    "plural": "røykfrie"
+   },
+   "example": "Restauranten er røykfri.",
+   "exampleTranslation": "Das Restaurant ist rauchfrei."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvordan staver man «kjøkken»?",
+   "de": "Wie schreibt man «kjøkken»?"
+  },
+  {
+   "no": "Bruk Bokmålsordboka på nett hvis du er usikker.",
+   "de": "Benutze das Online-Bokmål-Wörterbuch, wenn du unsicher bist."
+  },
+  {
+   "no": "Vi drar til Spania i juli.",
+   "de": "Wir fahren im Juli nach Spanien."
+  },
+  {
+   "no": "Han er dansk, men bor i Norge.",
+   "de": "Er ist Däne, wohnt aber in Norwegen."
+  },
+  {
+   "no": "Takk for maten! Taket lekker.",
+   "de": "Danke für das Essen! Das Dach ist undicht."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M32-L03-E01",
+   "type": "reading",
+   "title": "Skiltet",
+   "text": [
+    {
+     "no": "På en kafé i Oslo hang det et skilt: «Røyk fritt område».",
+     "de": "In einem Café in Oslo hing ein Schild: «Røyk fritt område»."
+    },
+    {
+     "no": "Gjestene lo, for skiltet sa egentlig at man kunne røyke fritt.",
+     "de": "Die Gäste lachten, denn das Schild sagte eigentlich, dass man frei rauchen konnte."
+    },
+    {
+     "no": "Eieren hadde ment «røykfritt område», altså at røyking var forbudt.",
+     "de": "Der Besitzer hatte «røykfritt område» gemeint, also dass Rauchen verboten war."
+    },
+    {
+     "no": "Språkrådet har til og med en kampanje mot særskriving med slike eksempler.",
+     "de": "Der Sprachrat hat sogar eine Kampagne gegen Getrenntschreibung mit solchen Beispielen."
+    },
+    {
+     "no": "Et annet kjent eksempel er «lamme lår» i stedet for «lammelår» på en restaurantmeny.",
+     "de": "Ein anderes bekanntes Beispiel ist «lamme lår» statt «lammelår» auf einer Speisekarte."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was sagte das falsch geschriebene Schild?",
+     "options": [
+      "Man darf frei rauchen.",
+      "Rauchen verboten.",
+      "Nur draußen rauchen."
+     ],
+     "answer": "Man darf frei rauchen."
+    },
+    {
+     "q": "Was war gemeint?",
+     "options": [
+      "Rauchen verboten",
+      "Rauchen erlaubt",
+      "Eine Raucherecke"
+     ],
+     "answer": "Rauchen verboten"
+    },
+    {
+     "q": "Wer macht eine Kampagne gegen Getrenntschreibung?",
+     "options": [
+      "Der Sprachrat",
+      "Die Polizei",
+      "Die Café-Besitzer"
+     ],
+     "answer": "Der Sprachrat"
+    }
+   ]
+  },
+  {
+   "id": "B2-M32-L03-E02",
+   "type": "choose_word",
+   "sentence": "Vi har ___ til middag.",
+   "sentenceTranslation": "Wir haben Lammkeule zum Abendessen.",
+   "options": [
+    "lammelår",
+    "lamme lår",
+    "lamme-lår"
+   ],
+   "answer": "lammelår",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg begynner på kurset på ___.",
+   "sentenceTranslation": "Ich beginne den Kurs am Dienstag.",
+   "options": [
+    "tirsdag",
+    "Tirsdag",
+    "tirsdagen"
+   ],
+   "answer": "tirsdag",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg snakker ___ og norsk.",
+   "sentenceTranslation": "Ich spreche Deutsch und Norwegisch.",
+   "options": [
+    "tysk",
+    "Tysk",
+    "Tysland"
+   ],
+   "answer": "tysk",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E05",
+   "type": "choose_word",
+   "sentence": "Jeg prøver ___ lære norsk.",
+   "sentenceTranslation": "Ich versuche, Norwegisch zu lernen.",
+   "options": [
+    "å",
+    "og",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ for maten!",
+   "sentenceTranslation": "Danke für das Essen!",
+   "options": [
+    "Takk",
+    "Tak",
+    "Tack"
+   ],
+   "answer": "Takk",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E07",
+   "type": "choose_word",
+   "sentence": "Restauranten er ___.",
+   "sentenceTranslation": "Das Restaurant ist rauchfrei.",
+   "options": [
+    "røykfri",
+    "røyk fri",
+    "røyk-fri"
+   ],
+   "answer": "røykfri",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E08",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welcher Satz ist richtig geschrieben?",
+   "questionLang": "de",
+   "options": [
+    "Vi drar til Spania i juli.",
+    "Vi drar til spania i Juli.",
+    "Vi drar til Spania i Juli."
+   ],
+   "answer": "Vi drar til Spania i juli.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E09",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welcher Satz ist richtig geschrieben?",
+   "questionLang": "de",
+   "options": [
+    "Jeg liker å lese og å skrive.",
+    "Jeg liker og lese å skrive.",
+    "Jeg liker å lese å skrive."
+   ],
+   "answer": "Jeg liker å lese og å skrive.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg kommer fra Østerrike og snakker Tysk.",
+   "accepted": [
+    "Jeg kommer fra Østerrike og snakker tysk."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Sprachen klein.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E11",
+   "type": "fix_error",
+   "question": "Vi sees på Fredag.",
+   "accepted": [
+    "Vi sees på fredag."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Wochentage klein.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E12",
+   "type": "fix_error",
+   "question": "Vi spiste lamme lår.",
+   "accepted": [
+    "Vi spiste lammelår."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Zusammensetzung zusammen.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E13",
+   "type": "fix_error",
+   "question": "Det er vanskelig og huske alt.",
+   "accepted": [
+    "Det er vanskelig å huske alt."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Infinitiv: å.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E14",
+   "type": "fix_error",
+   "question": "Tak for hjelpen!",
+   "accepted": [
+    "Takk for hjelpen!"
+   ],
+   "errorKind": "spelling",
+   "explanation": "takk = danke, tak = Dach.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wie schreibt man das?",
+   "accepted": [
+    "Hvordan staver man det?",
+    "Hvordan skriver man det?"
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E16",
+   "type": "translate_to_no",
+   "question": "Prüfe den Text, bevor du ihn abschickst.",
+   "accepted": [
+    "Sjekk teksten før du sender den.",
+    "Sjekk teksten før du sender den!"
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E17",
+   "type": "translate_to_no",
+   "question": "Er ist Däne, wohnt aber in Norwegen.",
+   "accepted": [
+    "Han er dansk, men bor i Norge.",
+    "Han er danske, men bor i Norge.",
+    "Han er dansk, men han bor i Norge."
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E18",
+   "type": "translate_to_de",
+   "question": "Sammensetninger skrives i ett ord.",
+   "accepted": [
+    "Zusammensetzungen schreibt man in einem Wort.",
+    "Zusammensetzungen werden in einem Wort geschrieben."
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E19",
+   "type": "word_input",
+   "question": "Rechtschreibfehler",
+   "accepted": [
+    "stavefeil"
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E20",
+   "type": "word_input",
+   "question": "nachschlagen",
+   "accepted": [
+    "slå opp"
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E21",
+   "type": "word_input",
+   "question": "Wörterbuch",
+   "accepted": [
+    "ordbok"
+   ],
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M32-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg begynner på norskkurset på tirsdag i mars.",
+   "explanation": "Ich beginne am Dienstag im März mit dem Norwegischkurs."
+  },
+  {
+   "id": "B2-M32-L03-E23",
+   "type": "dictation",
+   "audio": "Det er lett å glemme og vanskelig å huske.",
+   "explanation": "Es ist leicht zu vergessen und schwer, sich zu erinnern."
+  },
+  {
+   "id": "B2-M32-L03-E24",
+   "type": "dictation",
+   "audio": "Takk for maten! Lammelåret var nydelig.",
+   "explanation": "Danke für das Essen! Die Lammkeule war köstlich."
+  },
+  {
+   "id": "B2-M32-L03-E25",
+   "type": "listen_choice",
+   "prompt": "Was hing in dem Café?",
+   "audio": "På en kafé i Oslo hang det et skilt.",
+   "options": [
+    "Ein Schild",
+    "Ein Bild",
+    "Eine Speisekarte"
+   ],
+   "answer": "Ein Schild"
+  },
+  {
+   "id": "B2-M32-L03-E26",
+   "type": "open_question",
+   "task": "Korrigiere diese Nachricht (sieben Fehler) und schreib sie richtig ab: «Hei! På Lørdag skal vi ha Tysk mat: lamme lår og poteter. Kan du komme klokka sju? Jeg håper og se deg. Min nabo er Svensk og kommer og. Tak for sist!»",
+   "useWords": [
+    "Kleinschreibung",
+    "Zusammensetzung",
+    "å / og",
+    "takk"
+   ],
+   "sample": "Hei! På lørdag skal vi ha tysk mat: lammelår og poteter. Kan du komme klokka sju? Jeg håper å se deg. Min nabo er svensk og kommer også. Takk for sist!",
+   "criteria": [
+    "Alle sieben Fehler: lørdag, tysk, lammelår, å, svensk, også, takk."
+   ]
+  },
+  {
+   "id": "B2-M32-L03-E27",
+   "type": "speak_record",
+   "text": "Takk for maten! Lammelåret var nydelig.",
+   "translation": "Danke für das Essen! Die Lammkeule war köstlich."
+  }
+ ]
+}

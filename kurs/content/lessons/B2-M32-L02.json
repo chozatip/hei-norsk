@@ -1,0 +1,615 @@
+{
+ "id": "B2-M32-L02",
+ "level": "B2",
+ "module": 32,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ikke etter verbet?: Typische Grammatikfehler",
+ "objectives": [
+  "Die häufigsten Grammatikfehler deutschsprachiger Lernender erkennen",
+  "V2, Stellung von «ikke», «sin/hans» und Zeitangaben sicher anwenden",
+  "Eigene Texte gezielt auf diese Fehler prüfen"
+ ],
+ "prerequisites": [
+  "B2-M32-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tyskfeil",
+   "title": "Top-Fehler deutschsprachiger Lernender",
+   "explanation": [
+    "1. Verb am Satzende (deutsche Nebensatzstellung): Norwegisch hat KEIN Verb am Ende. ✗ … fordi jeg i går syk var → ✓ … fordi jeg var syk i går.",
+    "2. «ikke» im Nebensatz VOR dem Verb: ✓ … at jeg ikke kommer. (im Hauptsatz: Jeg kommer ikke.)",
+    "3. V2 nach Adverbial: ✓ I morgen reiser vi. (nicht: I morgen vi reiser.)",
+    "4. sin/hans: ✓ Per tar bilen sin (seinen eigenen). Per tar bilen hans (eines anderen).",
+    "5. Zeitangaben: for to år siden (vor zwei Jahren) – i to år (seit/für zwei Jahre) – om to år (in zwei Jahren). ✗ før to år → ✓ for to år siden.",
+    "6. Doppelte Bestimmtheit: ✓ det store huset (nicht: det store hus / store huset im Schriftlichen).",
+    "7. «zu» + Infinitiv: å, nicht «til»: ✓ Det er lett å lære. – aber: Jeg bruker den til å skrive."
+   ],
+   "table": {
+    "head": [
+     "Fehler",
+     "Richtig"
+    ],
+    "rows": [
+     [
+      "… fordi jeg syk var.",
+      "… fordi jeg var syk."
+     ],
+     [
+      "… at jeg kommer ikke.",
+      "… at jeg ikke kommer."
+     ],
+     [
+      "I dag jeg jobber.",
+      "I dag jobber jeg."
+     ],
+     [
+      "før to år",
+      "for to år siden"
+     ],
+     [
+      "det store hus",
+      "det store huset"
+     ],
+     [
+      "Per elsker kona hans. (eigene)",
+      "Per elsker kona si."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg kom for sent fordi bussen ikke kom.",
+     "de": "Ich kam zu spät, weil der Bus nicht kam."
+    },
+    {
+     "no": "For tre år siden flyttet jeg til Norge.",
+     "de": "Vor drei Jahren bin ich nach Norwegen gezogen."
+    },
+    {
+     "no": "Hun besøkte moren sin i helgen.",
+     "de": "Sie besuchte am Wochenende ihre (eigene) Mutter."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han sa at han kommer ikke.",
+     "right": "Han sa at han ikke kommer.",
+     "why": "ikke vor dem Verb im Nebensatz."
+    },
+    {
+     "wrong": "Før to år bodde jeg i Wien.",
+     "right": "For to år siden bodde jeg i Wien.",
+     "why": "vor = for … siden."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "for … siden",
+   "translation": "vor (zeitlich)",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kom hit for fem år siden.",
+   "exampleTranslation": "Ich kam vor fünf Jahren hierher."
+  },
+  {
+   "word": "ordstilling",
+   "gender": "m",
+   "translation": "Wortstellung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ordstillingen",
+    "indefPl": "ordstillinger",
+    "defPl": "ordstillingene",
+    "defSgAlt": "ordstillinga"
+   },
+   "example": "Ordstillingen er viktig i norsk.",
+   "exampleTranslation": "Die Wortstellung ist im Norwegischen wichtig."
+  },
+  {
+   "word": "leddsetning",
+   "gender": "m",
+   "translation": "Nebensatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leddsetningen",
+    "indefPl": "leddsetninger",
+    "defPl": "leddsetningene",
+    "defSgAlt": "leddsetninga"
+   },
+   "example": "I leddsetningen står «ikke» foran verbet.",
+   "exampleTranslation": "Im Nebensatz steht «ikke» vor dem Verb."
+  },
+  {
+   "word": "helsetning",
+   "gender": "m",
+   "translation": "Hauptsatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "helsetningen",
+    "indefPl": "helsetninger",
+    "defPl": "helsetningene",
+    "defSgAlt": "helsetninga"
+   },
+   "example": "I helsetningen står verbet på plass to.",
+   "exampleTranslation": "Im Hauptsatz steht das Verb an zweiter Stelle."
+  },
+  {
+   "word": "feil",
+   "gender": "m",
+   "translation": "Fehler",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "feilen",
+    "indefPl": "feil",
+    "defPl": "feilene"
+   },
+   "example": "Alle gjør feil.",
+   "exampleTranslation": "Alle machen Fehler."
+  },
+  {
+   "word": "interferens",
+   "gender": "m",
+   "translation": "Interferenz (Einfluss der Muttersprache)",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Mange feil skyldes interferens fra tysk.",
+   "exampleTranslation": "Viele Fehler beruhen auf Interferenz aus dem Deutschen."
+  },
+  {
+   "word": "rette",
+   "translation": "korrigieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "retter",
+    "preteritum": "rettet",
+    "perfektum": "har rettet"
+   },
+   "example": "Læreren rettet stilen min.",
+   "exampleTranslation": "Die Lehrerin korrigierte meinen Aufsatz."
+  },
+  {
+   "word": "overføre",
+   "translation": "übertragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overfører",
+    "preteritum": "overførte",
+    "perfektum": "har overført"
+   },
+   "example": "Ikke overfør tysk ordstilling til norsk.",
+   "exampleTranslation": "Übertrage die deutsche Wortstellung nicht aufs Norwegische."
+  },
+  {
+   "word": "unngå",
+   "translation": "vermeiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "unngår",
+    "preteritum": "unngikk",
+    "perfektum": "har unngått"
+   },
+   "example": "Hvordan kan jeg unngå disse feilene?",
+   "exampleTranslation": "Wie kann ich diese Fehler vermeiden?"
+  },
+  {
+   "word": "typisk",
+   "translation": "typisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "typisk",
+    "plural": "typiske"
+   },
+   "example": "Det er en typisk feil.",
+   "exampleTranslation": "Das ist ein typischer Fehler."
+  },
+  {
+   "word": "vanlig",
+   "translation": "häufig, üblich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vanlig",
+    "plural": "vanlige"
+   },
+   "example": "Dette er en vanlig feil blant tyskere.",
+   "exampleTranslation": "Das ist ein häufiger Fehler bei Deutschen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vet at han ikke liker fisk.",
+   "de": "Ich weiß, dass er keinen Fisch mag."
+  },
+  {
+   "no": "I morgen skal vi på tur.",
+   "de": "Morgen gehen wir wandern."
+  },
+  {
+   "no": "Jeg har bodd i Norge i fem år.",
+   "de": "Ich wohne seit fünf Jahren in Norwegen."
+  },
+  {
+   "no": "Om to uker begynner ferien.",
+   "de": "In zwei Wochen beginnt der Urlaub."
+  },
+  {
+   "no": "Det er vanskelig å lære uttalen.",
+   "de": "Es ist schwer, die Aussprache zu lernen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M32-L02-E01",
+   "type": "reading",
+   "title": "Tobias sin tekst",
+   "text": [
+    {
+     "no": "Tobias skrev: «I fjor jeg flyttet til Stavanger, fordi jeg en ny jobb fikk.»",
+     "de": "Tobias schrieb: «I fjor jeg flyttet til Stavanger, fordi jeg en ny jobb fikk.»"
+    },
+    {
+     "no": "Læreren rettet: «I fjor flyttet jeg til Stavanger, fordi jeg fikk en ny jobb.»",
+     "de": "Die Lehrerin korrigierte: «I fjor flyttet jeg til Stavanger, fordi jeg fikk en ny jobb.»"
+    },
+    {
+     "no": "Hun forklarte at verbet alltid står på plass to i helsetningen, og at det aldri står sist i leddsetningen.",
+     "de": "Sie erklärte, dass das Verb im Hauptsatz immer an zweiter Stelle steht und im Nebensatz nie am Ende."
+    },
+    {
+     "no": "Tobias hadde også skrevet «før to år», men det heter «for to år siden».",
+     "de": "Tobias hatte auch «før to år» geschrieben, aber es heißt «for to år siden»."
+    },
+    {
+     "no": "Læreren sa at dette er typiske feil for tyskere, og at de forsvinner med øvelse.",
+     "de": "Die Lehrerin sagte, dass das typische Fehler für Deutsche seien und mit Übung verschwänden."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was war Tobias’ Hauptfehler?",
+     "options": [
+      "Deutsche Wortstellung",
+      "Falsche Vokabeln",
+      "Rechtschreibung"
+     ],
+     "answer": "Deutsche Wortstellung"
+    },
+    {
+     "q": "Wo steht das Verb im norwegischen Nebensatz?",
+     "options": [
+      "Nie am Ende",
+      "Immer am Ende",
+      "Immer am Anfang"
+     ],
+     "answer": "Nie am Ende"
+    },
+    {
+     "q": "Wie heißt «vor zwei Jahren» richtig?",
+     "options": [
+      "for to år siden",
+      "før to år",
+      "i to år"
+     ],
+     "answer": "for to år siden"
+    }
+   ]
+  },
+  {
+   "id": "B2-M32-L02-E02",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welcher Satz ist richtig?",
+   "questionLang": "de",
+   "options": [
+    "Han sa at han ikke kommer.",
+    "Han sa at han kommer ikke.",
+    "Han sa at ikke han kommer."
+   ],
+   "answer": "Han sa at han ikke kommer.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E03",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welcher Satz ist richtig?",
+   "questionLang": "de",
+   "options": [
+    "I morgen reiser vi til Oslo.",
+    "I morgen vi reiser til Oslo.",
+    "I morgen til Oslo vi reiser."
+   ],
+   "answer": "I morgen reiser vi til Oslo.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E04",
+   "type": "choose_word",
+   "prompt": "sin/hans",
+   "question": "Per liebt seine (eigene) Frau.",
+   "questionLang": "de",
+   "options": [
+    "Per elsker kona si.",
+    "Per elsker kona hans.",
+    "Per elsker sin kone hans."
+   ],
+   "answer": "Per elsker kona si.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E05",
+   "type": "choose_preposition",
+   "sentence": "Jeg flyttet hit ___ tre år siden.",
+   "sentenceTranslation": "Ich bin vor drei Jahren hierher gezogen.",
+   "options": [
+    "for",
+    "før",
+    "i"
+   ],
+   "answer": "for",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E06",
+   "type": "choose_preposition",
+   "sentence": "Jeg har bodd her ___ tre år.",
+   "sentenceTranslation": "Ich wohne seit drei Jahren hier.",
+   "options": [
+    "i",
+    "for",
+    "siden"
+   ],
+   "answer": "i",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E07",
+   "type": "choose_preposition",
+   "sentence": "Ferien begynner ___ to uker.",
+   "sentenceTranslation": "Der Urlaub beginnt in zwei Wochen.",
+   "options": [
+    "om",
+    "i",
+    "på"
+   ],
+   "answer": "om",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E08",
+   "type": "choose_word",
+   "sentence": "Det er vanskelig ___ lære uttalen.",
+   "sentenceTranslation": "Es ist schwer, die Aussprache zu lernen.",
+   "options": [
+    "å",
+    "til",
+    "for"
+   ],
+   "answer": "å",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg kom for sent, fordi bussen for sent kom.",
+   "accepted": [
+    "Jeg kom for sent, fordi bussen kom for sent."
+   ],
+   "errorKind": "order",
+   "explanation": "Kein Verb am Satzende.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E10",
+   "type": "fix_error",
+   "question": "Hun sa at hun har ikke tid.",
+   "accepted": [
+    "Hun sa at hun ikke har tid."
+   ],
+   "errorKind": "order",
+   "explanation": "ikke vor dem Verb im Nebensatz.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E11",
+   "type": "fix_error",
+   "question": "Før to år begynte jeg å lære norsk.",
+   "accepted": [
+    "For to år siden begynte jeg å lære norsk."
+   ],
+   "errorKind": "word",
+   "explanation": "vor = for … siden.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E12",
+   "type": "fix_error",
+   "question": "I går jeg var syk.",
+   "accepted": [
+    "I går var jeg syk."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E13",
+   "type": "fix_error",
+   "question": "Vi bor i det gamle hus.",
+   "accepted": [
+    "Vi bor i det gamle huset."
+   ],
+   "errorKind": "form",
+   "explanation": "Doppelte Bestimmtheit.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E14",
+   "type": "fix_error",
+   "question": "Kari ringte moren hennes. (ihre eigene)",
+   "accepted": [
+    "Kari ringte moren sin."
+   ],
+   "errorKind": "word",
+   "explanation": "eigene = sin.",
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E15",
+   "type": "build_sentence",
+   "question": "Ich weiß, dass er keinen Fisch mag.",
+   "tokens": [
+    "Jeg",
+    "vet",
+    "at",
+    "han",
+    "ikke",
+    "liker",
+    "fisk",
+    "."
+   ],
+   "distractors": [
+    "ikke liker han"
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E16",
+   "type": "build_sentence",
+   "question": "Morgen gehen wir wandern.",
+   "tokens": [
+    "I",
+    "morgen",
+    "skal",
+    "vi",
+    "på",
+    "tur",
+    "."
+   ],
+   "distractors": [
+    "vi skal"
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E17",
+   "type": "translate_to_no",
+   "question": "Ich kam vor fünf Jahren hierher.",
+   "accepted": [
+    "Jeg kom hit for fem år siden."
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E18",
+   "type": "translate_to_no",
+   "question": "Ich wohne seit fünf Jahren in Norwegen.",
+   "accepted": [
+    "Jeg har bodd i Norge i fem år.",
+    "Jeg har bodd i Norge i fem år nå."
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E19",
+   "type": "translate_to_no",
+   "question": "Er sagte, dass er nicht kommt.",
+   "accepted": [
+    "Han sa at han ikke kommer.",
+    "Han sa at han ikke kom."
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E20",
+   "type": "word_input",
+   "question": "Nebensatz",
+   "accepted": [
+    "leddsetning"
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E21",
+   "type": "word_input",
+   "question": "vermeiden",
+   "accepted": [
+    "unngå"
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E22",
+   "type": "word_input",
+   "question": "Wortstellung",
+   "accepted": [
+    "ordstilling"
+   ],
+   "rule": "B2-tyskfeil"
+  },
+  {
+   "id": "B2-M32-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Wo steht das Verb im Hauptsatz?",
+   "audio": "Verbet står alltid på plass to i helsetningen.",
+   "options": [
+    "An zweiter Stelle",
+    "Am Ende",
+    "Am Anfang"
+   ],
+   "answer": "An zweiter Stelle"
+  },
+  {
+   "id": "B2-M32-L02-E24",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Lehrerin über die Fehler?",
+   "audio": "De forsvinner med øvelse.",
+   "options": [
+    "Sie verschwinden mit Übung.",
+    "Sie bleiben für immer.",
+    "Sie sind nicht wichtig."
+   ],
+   "answer": "Sie verschwinden mit Übung."
+  },
+  {
+   "id": "B2-M32-L02-E25",
+   "type": "dictation",
+   "audio": "For tre år siden flyttet jeg til Norge.",
+   "explanation": "Vor drei Jahren bin ich nach Norwegen gezogen."
+  },
+  {
+   "id": "B2-M32-L02-E26",
+   "type": "dictation",
+   "audio": "Jeg vet at han ikke liker fisk.",
+   "explanation": "Ich weiß, dass er keinen Fisch mag."
+  },
+  {
+   "id": "B2-M32-L02-E27",
+   "type": "open_question",
+   "task": "Korrigiere diesen Text (sechs Fehler) und schreibe ihn richtig ab: «Før fire år jeg kom til Norge. Jeg visste ikke at det så kaldt var. Min første vinter jeg var ofte syk. Nina hjalp meg mye, og jeg besøkte ofte foreldrene hennes (ihre eigenen Eltern = Ninas). Nå jeg bor i et lite hus og jeg liker det veldig.»",
+   "useWords": [
+    "for … siden",
+    "V2",
+    "ikke vor dem Verb",
+    "sin / hennes"
+   ],
+   "sample": "For fire år siden kom jeg til Norge. Jeg visste ikke at det var så kaldt. Den første vinteren var jeg ofte syk. Nina hjalp meg mye, og jeg besøkte ofte foreldrene hennes. Nå bor jeg i et lite hus, og jeg liker det veldig godt.",
+   "criteria": [
+    "Alle Wortstellungsfehler korrigiert.",
+    "for … siden.",
+    "hennes bleibt (es sind nicht die eigenen Eltern des Subjekts «jeg»)."
+   ]
+  },
+  {
+   "id": "B2-M32-L02-E28",
+   "type": "speak_record",
+   "text": "For tre år siden flyttet jeg til Norge, fordi jeg fikk en ny jobb.",
+   "translation": "Vor drei Jahren bin ich nach Norwegen gezogen, weil ich einen neuen Job bekommen habe."
+  }
+ ]
+}

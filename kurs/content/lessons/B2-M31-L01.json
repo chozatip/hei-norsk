@@ -1,0 +1,528 @@
+{
+ "id": "B2-M31-L01",
+ "level": "B2",
+ "module": 31,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hva heter det igjen?: Umschreiben und sich korrigieren",
+ "objectives": [
+  "Fehlende Wörter flüssig umschreiben",
+  "Sich selbst im Gespräch korrigieren und präzisieren",
+  "Zeit gewinnen, ohne ins Deutsche zu wechseln"
+ ],
+ "prerequisites": [
+  "B2-M30-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-omskrivning",
+   "title": "Umschreiben, korrigieren, präzisieren",
+   "explanation": [
+    "Wortsuche: Hva heter det igjen? – Jeg kommer ikke på ordet. (Mir fällt das Wort nicht ein.) – Det ligger på tunga. (Es liegt mir auf der Zunge.)",
+    "Umschreiben: en sånn ting man bruker til å … (so ein Ding, mit dem man …) – et sted der man … – en person som … – Det er litt som …, bare … – Det motsatte av …",
+    "Selbstkorrektur: eller, jeg mener … – nei vent, … – unnskyld, jeg mente … – altså … (also, genauer gesagt)",
+    "Präzisieren: det vil si (das heißt) – med andre ord (mit anderen Worten) – eller rettere sagt (oder besser gesagt) – for å si det enkelt …",
+    "Nachfragen beim Gegenüber: Skjønner du hva jeg mener? – Du vet, den der … (Du weißt schon, der/die/das …)"
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Wort fehlt",
+      "Hva heter det igjen?"
+     ],
+     [
+      "umschreiben",
+      "en sånn ting man bruker til å …"
+     ],
+     [
+      "korrigieren",
+      "eller, jeg mener …"
+     ],
+     [
+      "präzisieren",
+      "eller rettere sagt …"
+     ],
+     [
+      "erklären",
+      "det vil si …"
+     ],
+     [
+      "absichern",
+      "Skjønner du hva jeg mener?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg trenger en sånn ting man bruker til å åpne flasker med – en flaskeåpner!",
+     "de": "Ich brauche so ein Ding, mit dem man Flaschen öffnet – einen Flaschenöffner!"
+    },
+    {
+     "no": "Vi møtes på tirsdag, eller, jeg mener onsdag.",
+     "de": "Wir treffen uns am Dienstag, oder, ich meine Mittwoch."
+    },
+    {
+     "no": "Hun er sjef, eller rettere sagt avdelingsleder.",
+     "de": "Sie ist Chefin, oder besser gesagt Abteilungsleiterin."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg kommer ikke på ordet ... Wie heißt das?",
+     "right": "Jeg kommer ikke på ordet. Det er en sånn ting som …",
+     "why": "Nicht ins Deutsche wechseln."
+    },
+    {
+     "wrong": "en sånn ting man bruker for å åpne med",
+     "right": "en sånn ting man bruker til å åpne med",
+     "why": "bruke til å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "komme på",
+   "translation": "einfallen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kommer ikke på navnet hennes.",
+   "exampleTranslation": "Mir fällt ihr Name nicht ein."
+  },
+  {
+   "word": "det vil si",
+   "translation": "das heißt",
+   "partOfSpeech": "phrase",
+   "example": "Vi drar i morgen, det vil si fredag.",
+   "exampleTranslation": "Wir fahren morgen, das heißt Freitag."
+  },
+  {
+   "word": "eller rettere sagt",
+   "translation": "oder besser gesagt",
+   "partOfSpeech": "phrase",
+   "example": "Han er lærer, eller rettere sagt rektor.",
+   "exampleTranslation": "Er ist Lehrer, oder besser gesagt Schulleiter."
+  },
+  {
+   "word": "med andre ord",
+   "translation": "mit anderen Worten",
+   "partOfSpeech": "phrase",
+   "example": "Med andre ord: Vi må spare.",
+   "exampleTranslation": "Mit anderen Worten: Wir müssen sparen."
+  },
+  {
+   "word": "ligge på tunga",
+   "translation": "auf der Zunge liegen",
+   "partOfSpeech": "phrase",
+   "example": "Ordet ligger på tunga!",
+   "exampleTranslation": "Das Wort liegt mir auf der Zunge!"
+  },
+  {
+   "word": "stikkord",
+   "gender": "n",
+   "translation": "Stichwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stikkordet",
+    "indefPl": "stikkord",
+    "defPl": "stikkordene"
+   },
+   "example": "Skriv ned noen stikkord før du snakker.",
+   "exampleTranslation": "Schreib dir ein paar Stichwörter auf, bevor du sprichst."
+  },
+  {
+   "word": "omskrivning",
+   "gender": "m",
+   "translation": "Umschreibung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "omskrivningen",
+    "indefPl": "omskrivninger",
+    "defPl": "omskrivningene"
+   },
+   "example": "Bruk en omskrivning når du mangler et ord.",
+   "exampleTranslation": "Benutze eine Umschreibung, wenn dir ein Wort fehlt."
+  },
+  {
+   "word": "omformulere",
+   "translation": "umformulieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "omformulerer",
+    "preteritum": "omformulerte",
+    "perfektum": "har omformulert"
+   },
+   "example": "Kan du omformulere spørsmålet?",
+   "exampleTranslation": "Kannst du die Frage umformulieren?"
+  },
+  {
+   "word": "presisere",
+   "translation": "präzisieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "presiserer",
+    "preteritum": "presiserte",
+    "perfektum": "har presisert"
+   },
+   "example": "La meg presisere: Jeg mente ikke deg.",
+   "exampleTranslation": "Lass mich präzisieren: Ich meinte nicht dich."
+  },
+  {
+   "word": "altså",
+   "translation": "also, genauer gesagt",
+   "partOfSpeech": "adv",
+   "example": "Det var i 2019, altså før pandemien.",
+   "exampleTranslation": "Das war 2019, also vor der Pandemie."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er et sted der man kan låne bøker – et bibliotek.",
+   "de": "Das ist ein Ort, an dem man Bücher leihen kann – eine Bibliothek."
+  },
+  {
+   "no": "Det er litt som en sykkel, bare med motor.",
+   "de": "Das ist ein bisschen wie ein Fahrrad, nur mit Motor."
+  },
+  {
+   "no": "Hva heter det igjen, den tingen på taket som tar imot TV-signaler?",
+   "de": "Wie heißt das noch mal, das Ding auf dem Dach, das Fernsehsignale empfängt?"
+  },
+  {
+   "no": "Nei vent, det var ikke i går, det var i forgårs.",
+   "de": "Nein, warte, das war nicht gestern, das war vorgestern."
+  },
+  {
+   "no": "Skjønner du hva jeg mener?",
+   "de": "Verstehst du, was ich meine?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På jernvarehandelen",
+   "situation": "Ein Kunde sucht im Baumarkt etwas, kennt aber das Wort nicht.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg trenger en … hva heter det igjen … en sånn ting man bruker til å henge bilder på veggen med.",
+     "translation": "Hallo, ich brauche ein … wie heißt das noch mal … so ein Ding, mit dem man Bilder an der Wand aufhängt."
+    },
+    {
+     "speaker": "B",
+     "text": "En spiker? Eller en krok?",
+     "translation": "Einen Nagel? Oder einen Haken?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, en krok, men ikke en vanlig en. Den skal klebes, altså uten å bore.",
+     "translation": "Ja, einen Haken, aber keinen normalen. Er soll geklebt werden, also ohne zu bohren."
+    },
+    {
+     "speaker": "B",
+     "text": "Å, du mener selvklebende kroker. De står i hylle fire.",
+     "translation": "Ach, Sie meinen selbstklebende Haken. Die stehen in Regal vier."
+    },
+    {
+     "speaker": "A",
+     "text": "Akkurat! Og så trenger jeg … nei vent, det har jeg hjemme. Takk!",
+     "translation": "Genau! Und dann brauche ich … nein, warte, das habe ich zu Hause. Danke!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M31-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg kommer ikke ___ ordet.",
+   "sentenceTranslation": "Mir fällt das Wort nicht ein.",
+   "options": [
+    "på",
+    "til",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E02",
+   "type": "choose_word",
+   "sentence": "Det er en sånn ting man bruker ___ å åpne flasker.",
+   "sentenceTranslation": "Das ist so ein Ding, mit dem man Flaschen öffnet.",
+   "options": [
+    "til",
+    "for",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun er sjef, eller ___ sagt avdelingsleder.",
+   "sentenceTranslation": "Sie ist Chefin, oder besser gesagt Abteilungsleiterin.",
+   "options": [
+    "rettere",
+    "riktig",
+    "bedre"
+   ],
+   "answer": "rettere",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vi drar i morgen, det vil ___ fredag.",
+   "sentenceTranslation": "Wir fahren morgen, das heißt Freitag.",
+   "options": [
+    "si",
+    "sie",
+    "sier"
+   ],
+   "answer": "si",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E05",
+   "type": "choose_word",
+   "sentence": "Ordet ligger på ___!",
+   "sentenceTranslation": "Das Wort liegt mir auf der Zunge!",
+   "options": [
+    "tunga",
+    "munnen",
+    "leppene"
+   ],
+   "answer": "tunga",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det er litt ___ en sykkel, bare med motor.",
+   "sentenceTranslation": "Das ist ein bisschen wie ein Fahrrad, nur mit Motor.",
+   "options": [
+    "som",
+    "enn",
+    "lik"
+   ],
+   "answer": "som",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E07",
+   "type": "choose_word",
+   "prompt": "Umschreiben",
+   "question": "Dir fehlt das Wort «Kühlschrank». Was sagst du?",
+   "questionLang": "de",
+   "options": [
+    "Det er en sånn ting på kjøkkenet der man holder maten kald.",
+    "Jeg vet ikke.",
+    "Kühlschrank!"
+   ],
+   "answer": "Det er en sånn ting på kjøkkenet der man holder maten kald.",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E08",
+   "type": "choose_word",
+   "prompt": "Selbstkorrektur",
+   "question": "Wie korrigierst du dich selbst?",
+   "questionLang": "de",
+   "options": [
+    "Vi møtes klokka fem, eller, jeg mener seks.",
+    "Vi møtes klokka fem. Feil.",
+    "Glem det."
+   ],
+   "answer": "Vi møtes klokka fem, eller, jeg mener seks.",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E09",
+   "type": "fix_error",
+   "question": "Det er en ting man bruker for å skru med.",
+   "accepted": [
+    "Det er en ting man bruker til å skru med."
+   ],
+   "errorKind": "preposition",
+   "explanation": "bruke til å.",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg kommer ikke til ordet.",
+   "accepted": [
+    "Jeg kommer ikke på ordet."
+   ],
+   "errorKind": "preposition",
+   "explanation": "komme på.",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E11",
+   "type": "fix_error",
+   "question": "Han er lærer, eller riktigere sagt rektor.",
+   "accepted": [
+    "Han er lærer, eller rettere sagt rektor."
+   ],
+   "errorKind": "word",
+   "explanation": "eller rettere sagt.",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E12",
+   "type": "translate_to_no",
+   "question": "Mir fällt ihr Name nicht ein.",
+   "accepted": [
+    "Jeg kommer ikke på navnet hennes."
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E13",
+   "type": "translate_to_no",
+   "question": "Verstehst du, was ich meine?",
+   "accepted": [
+    "Skjønner du hva jeg mener?",
+    "Forstår du hva jeg mener?"
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E14",
+   "type": "translate_to_no",
+   "question": "Mit anderen Worten: Wir müssen sparen.",
+   "accepted": [
+    "Med andre ord: Vi må spare.",
+    "Med andre ord må vi spare."
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E15",
+   "type": "translate_to_de",
+   "question": "Det er et sted der man kan låne bøker.",
+   "accepted": [
+    "Das ist ein Ort, an dem man Bücher leihen kann.",
+    "Es ist ein Ort, wo man Bücher leihen kann."
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E16",
+   "type": "word_input",
+   "question": "Umschreibung",
+   "accepted": [
+    "omskrivning"
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E17",
+   "type": "word_input",
+   "question": "umformulieren",
+   "accepted": [
+    "omformulere"
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E18",
+   "type": "word_input",
+   "question": "also, genauer gesagt",
+   "accepted": [
+    "altså"
+   ],
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva er det du leter etter?",
+     "translation": "Was suchst du?"
+    }
+   ],
+   "options": [
+    "En sånn ting man bruker til å lage hull i papir med … en hullmaskin!",
+    "Ich weiß nicht.",
+    "Ingenting, ha det."
+   ],
+   "answer": "En sånn ting man bruker til å lage hull i papir med … en hullmaskin!",
+   "rule": "B2-omskrivning"
+  },
+  {
+   "id": "B2-M31-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was sucht der Kunde?",
+   "audio": "En sånn ting man bruker til å henge bilder på veggen med.",
+   "options": [
+    "Etwas zum Aufhängen von Bildern",
+    "Farbe",
+    "Einen Bilderrahmen"
+   ],
+   "answer": "Etwas zum Aufhängen von Bildern"
+  },
+  {
+   "id": "B2-M31-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wo stehen die Haken?",
+   "audio": "De står i hylle fire.",
+   "options": [
+    "In Regal vier",
+    "An der Kasse",
+    "Im Lager"
+   ],
+   "answer": "In Regal vier"
+  },
+  {
+   "id": "B2-M31-L01-E22",
+   "type": "dictation",
+   "audio": "Jeg kommer ikke på ordet, men det er en sånn ting man bruker til å åpne flasker.",
+   "explanation": "Mir fällt das Wort nicht ein, aber es ist so ein Ding, mit dem man Flaschen öffnet."
+  },
+  {
+   "id": "B2-M31-L01-E23",
+   "type": "dictation",
+   "audio": "Vi møtes på tirsdag, eller, jeg mener onsdag.",
+   "explanation": "Wir treffen uns am Dienstag, oder, ich meine Mittwoch."
+  },
+  {
+   "id": "B2-M31-L01-E24",
+   "type": "open_question",
+   "task": "Umschreibe fünf Dinge, ohne ihr Wort zu nennen (je ein Satz), z. B. einen Regenschirm, eine Apotheke, einen Zahnarzt, einen Toaster, eine Fähre.",
+   "useWords": [
+    "en sånn ting man bruker til å",
+    "et sted der man",
+    "en person som",
+    "det er litt som … bare"
+   ],
+   "sample": "1. Det er en sånn ting man bruker til å holde seg tørr når det regner. 2. Det er et sted der man kjøper medisiner. 3. Det er en person som tar seg av tennene dine. 4. Det er en sånn ting på kjøkkenet man bruker til å gjøre brødet sprøtt. 5. Det er litt som en buss, bare at den går på vannet og kan ta med biler.",
+   "criteria": [
+    "Verständliche Umschreibungen.",
+    "Verschiedene Muster."
+   ]
+  },
+  {
+   "id": "B2-M31-L01-E25",
+   "type": "speak_record",
+   "text": "Hva heter det igjen? Det er en sånn ting man bruker til å åpne flasker.",
+   "translation": "Wie heißt das noch mal? Das ist so ein Ding, mit dem man Flaschen öffnet."
+  }
+ ]
+}

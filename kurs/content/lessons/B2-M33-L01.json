@@ -1,0 +1,437 @@
+{
+ "id": "B2-M33-L01",
+ "level": "B2",
+ "module": 33,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Wiederholung: Grammatik auf B2-Niveau",
+ "objectives": [
+  "Satzbau, Bedingungssätze, Modalität, Partizipien und Passiv auf B2-Niveau wiederholen",
+  "Typische Fehler in diesen Bereichen erkennen und korrigieren"
+ ],
+ "prerequisites": [
+  "B2-M32-L03"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Grammatik B2 – Überblick",
+   "text": [
+    "Satzbau: Satzadverbien stehen im Nebensatz vor dem Verb, in fester Reihenfolge (jo – nok – egentlig – ikke): Det er jo egentlig ikke så viktig. Unbetonte Pronomen rücken vor ikke: Jeg kjenner henne ikke.",
+    "Hervorhebung mit «det er/var … som»: Det var faren min som lærte meg å gå på ski. Neue Information mit «det»: Det sitter en fugl på taket.",
+    "Bedingung ohne «hvis»: Skulle du ha spørsmål, er det bare å ta kontakt. – Gemischter Irrealis: Hvis vi hadde kjøpt leiligheten i 2015, ville vi vært millionærer nå. – med mindre = es sei denn.",
+    "Modalität: Det kunne vært lurt å … (höflicher Rat); Du må gjerne … (du darfst gern); Adverbien wie utvilsomt, neppe, trolig stufen die Sicherheit ab.",
+    "Partizipien: Den nylig publiserte rapporten (erweitertes Attribut); et gråtende barn (Partizip Präsens); Sett utenfra virker de lykkelige (Partizipialgruppe).",
+    "Passiv und Verwandtes: Det forventes at … (unpersönliches Passiv); Vi må få sjekket bremsene (kausativ «få» + Partizip); Kontoret er stengt (Zustandspassiv).",
+    "Nominalstil sparsam einsetzen: «Det vil bli foretatt en kontroll» → klarer: «Vi kontrollerer». «Det å flytte …» macht ein Verb zum Subjekt."
+   ],
+   "examples": [
+    {
+     "no": "Jeg vet at hun ikke kom fordi bussen som hun skulle ta, var innstilt.",
+     "de": "Ich weiß, dass sie nicht kam, weil der Bus, den sie nehmen wollte, ausgefallen war."
+    },
+    {
+     "no": "Jeg angrer på å ikke ha sagt noe.",
+     "de": "Ich bereue, nichts gesagt zu haben."
+    },
+    {
+     "no": "Skulle du ha spørsmål, er det bare å ta kontakt.",
+     "de": "Solltest du Fragen haben, melde dich einfach."
+    },
+    {
+     "no": "Den nylig publiserte rapporten viser store forskjeller.",
+     "de": "Der kürzlich veröffentlichte Bericht zeigt große Unterschiede."
+    },
+    {
+     "no": "Vi må få sjekket bremsene før turen.",
+     "de": "Wir müssen vor der Fahrt die Bremsen prüfen lassen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "oppsummere",
+   "translation": "zusammenfassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppsummerer",
+    "preteritum": "oppsummerte",
+    "perfektum": "har oppsummert"
+   },
+   "example": "La oss oppsummere det viktigste.",
+   "exampleTranslation": "Fassen wir das Wichtigste zusammen."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M33-L01-E01",
+   "type": "choose_word",
+   "sentence": "Det er ___ egentlig ikke så viktig.",
+   "sentenceTranslation": "Das ist ja eigentlich nicht so wichtig.",
+   "options": [
+    "jo",
+    "ikke",
+    "aldri"
+   ],
+   "answer": "jo",
+   "rule": "B2-adverbrekkefolge"
+  },
+  {
+   "id": "B2-M33-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg kjenner ___ ikke så godt.",
+   "sentenceTranslation": "Ich kenne sie nicht so gut.",
+   "options": [
+    "henne",
+    "hun",
+    "seg"
+   ],
+   "answer": "henne",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M33-L01-E03",
+   "type": "choose_word",
+   "sentence": "Det var bestemoren min ___ lærte meg å strikke.",
+   "sentenceTranslation": "Es war meine Großmutter, die mir das Stricken beigebracht hat.",
+   "options": [
+    "som",
+    "der",
+    "hvem"
+   ],
+   "answer": "som",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M33-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ står en mann utenfor døra.",
+   "sentenceTranslation": "Vor der Tür steht ein Mann.",
+   "options": [
+    "Det",
+    "Der",
+    "Han"
+   ],
+   "answer": "Det",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M33-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ du få problemer, kan du ringe meg.",
+   "sentenceTranslation": "Solltest du Probleme bekommen, kannst du mich anrufen.",
+   "options": [
+    "Skulle",
+    "Hvis",
+    "Ville"
+   ],
+   "answer": "Skulle",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M33-L01-E06",
+   "type": "choose_word",
+   "sentence": "Konserten går som planlagt, ___ det blir storm.",
+   "sentenceTranslation": "Das Konzert findet wie geplant statt, es sei denn, es gibt Sturm.",
+   "options": [
+    "med mindre",
+    "hvis ikke at",
+    "selv om"
+   ],
+   "answer": "med mindre",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M33-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hvis jeg hadde tatt utdanning den gang, ___ jeg hatt en bedre jobb nå.",
+   "sentenceTranslation": "Hätte ich damals eine Ausbildung gemacht, hätte ich jetzt einen besseren Job.",
+   "options": [
+    "ville",
+    "hadde",
+    "skulle ha"
+   ],
+   "answer": "ville",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M33-L01-E08",
+   "type": "choose_word",
+   "sentence": "Det ___ vært lurt å sjekke værmeldingen først.",
+   "sentenceTranslation": "Es wäre vielleicht klug, zuerst den Wetterbericht zu prüfen.",
+   "options": [
+    "kunne",
+    "kan",
+    "måtte"
+   ],
+   "answer": "kunne",
+   "rule": "B2-modal-forsiktighet"
+  },
+  {
+   "id": "B2-M33-L01-E09",
+   "type": "choose_word",
+   "sentence": "Hun er ___ den beste kandidaten.",
+   "sentenceTranslation": "Sie ist zweifellos die beste Kandidatin.",
+   "options": [
+    "utvilsomt",
+    "neppe",
+    "utvilsom"
+   ],
+   "answer": "utvilsomt",
+   "rule": "B2-modaladverb"
+  },
+  {
+   "id": "B2-M33-L01-E10",
+   "type": "choose_word",
+   "sentence": "Den nylig ___ boka har fått gode anmeldelser.",
+   "sentenceTranslation": "Das kürzlich erschienene Buch hat gute Kritiken bekommen.",
+   "options": [
+    "utgitte",
+    "utgitt",
+    "utgir"
+   ],
+   "answer": "utgitte",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M33-L01-E11",
+   "type": "choose_word",
+   "sentence": "Et ___ barn satt alene på benken.",
+   "sentenceTranslation": "Ein weinendes Kind saß allein auf der Bank.",
+   "options": [
+    "gråtende",
+    "grått",
+    "gråter"
+   ],
+   "answer": "gråtende",
+   "rule": "B2-presens-partisipp"
+  },
+  {
+   "id": "B2-M33-L01-E12",
+   "type": "choose_word",
+   "sentence": "Det ___ at prisene stiger i år.",
+   "sentenceTranslation": "Es wird erwartet, dass die Preise dieses Jahr steigen.",
+   "options": [
+    "forventes",
+    "forventer",
+    "ble forventet av"
+   ],
+   "answer": "forventes",
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M33-L01-E13",
+   "type": "choose_word",
+   "sentence": "Jeg må få ___ håret før bryllupet.",
+   "sentenceTranslation": "Ich muss mir vor der Hochzeit die Haare schneiden lassen.",
+   "options": [
+    "klipt",
+    "klippe",
+    "klippes"
+   ],
+   "answer": "klipt",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M33-L01-E14",
+   "type": "choose_word",
+   "sentence": "Butikken er ___ på søndager.",
+   "sentenceTranslation": "Das Geschäft ist sonntags geschlossen.",
+   "options": [
+    "stengt",
+    "stenger",
+    "stenges av"
+   ],
+   "answer": "stengt",
+   "rule": "B2-tilstandspassiv"
+  },
+  {
+   "id": "B2-M33-L01-E15",
+   "type": "fix_error",
+   "question": "Jeg vet at hun kommer ikke i dag.",
+   "accepted": [
+    "Jeg vet at hun ikke kommer i dag."
+   ],
+   "errorKind": "order",
+   "explanation": "Im Nebensatz steht ikke vor dem Verb.",
+   "rule": "B2-satsgefuge"
+  },
+  {
+   "id": "B2-M33-L01-E16",
+   "type": "fix_error",
+   "question": "Jeg kjenner ikke henne.",
+   "accepted": [
+    "Jeg kjenner henne ikke."
+   ],
+   "errorKind": "order",
+   "explanation": "Unbetontes Pronomen vor ikke.",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M33-L01-E17",
+   "type": "fix_error",
+   "question": "Skulle du har spørsmål, ring oss.",
+   "accepted": [
+    "Skulle du ha spørsmål, ring oss."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach skulle folgt der Infinitiv.",
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M33-L01-E18",
+   "type": "fix_error",
+   "question": "Hvis jeg hadde spart mer, jeg ville hatt råd nå.",
+   "accepted": [
+    "Hvis jeg hadde spart mer, ville jeg hatt råd nå."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt zuerst das Verb.",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M33-L01-E19",
+   "type": "fix_error",
+   "question": "Den nylig åpnet butikken er populær.",
+   "accepted": [
+    "Den nylig åpnede butikken er populær.",
+    "Den nylig åpnete butikken er populær."
+   ],
+   "errorKind": "form",
+   "explanation": "Bestimmte Form: Partizip mit -e.",
+   "rule": "B2-utvidet-partisipp"
+  },
+  {
+   "id": "B2-M33-L01-E20",
+   "type": "fix_error",
+   "question": "Vi må få reparere taket.",
+   "accepted": [
+    "Vi må få reparert taket."
+   ],
+   "errorKind": "form",
+   "explanation": "Kausativ: få + Partizip.",
+   "rule": "B2-kausativ"
+  },
+  {
+   "id": "B2-M33-L01-E21",
+   "type": "fix_error",
+   "question": "Han angrer på å ikke har ringt.",
+   "accepted": [
+    "Han angrer på å ikke ha ringt."
+   ],
+   "errorKind": "form",
+   "explanation": "Infinitiv Perfekt: å ha + Partizip.",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M33-L01-E22",
+   "type": "change_tense",
+   "question": "Hvis du har spørsmål, kan du ringe.",
+   "questionNote": "ohne «hvis», mit «skulle»",
+   "accepted": [
+    "Skulle du ha spørsmål, kan du ringe."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M33-L01-E23",
+   "type": "change_tense",
+   "question": "Faren min lærte meg å fiske.",
+   "questionNote": "Hervorhebung von «faren min»",
+   "accepted": [
+    "Det var faren min som lærte meg å fiske."
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M33-L01-E24",
+   "type": "change_tense",
+   "question": "En katt ligger i sofaen.",
+   "questionNote": "mit «det» als formalem Subjekt",
+   "accepted": [
+    "Det ligger en katt i sofaen."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M33-L01-E25",
+   "type": "change_tense",
+   "question": "Det vil bli foretatt en undersøkelse av saken.",
+   "questionNote": "verbaler Stil, Subjekt «vi»",
+   "accepted": [
+    "Vi undersøker saken.",
+    "Vi skal undersøke saken.",
+    "Vi vil undersøke saken."
+   ],
+   "rule": "B2-nominal-verbal"
+  },
+  {
+   "id": "B2-M33-L01-E26",
+   "type": "translate_to_no",
+   "question": "Ich bereue, nicht früher angefangen zu haben.",
+   "accepted": [
+    "Jeg angrer på å ikke ha begynt tidligere.",
+    "Jeg angrer på at jeg ikke begynte tidligere.",
+    "Jeg angrer på at jeg ikke begynte før."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M33-L01-E27",
+   "type": "translate_to_no",
+   "question": "Von außen gesehen wirkt alles ruhig.",
+   "accepted": [
+    "Sett utenfra virker alt rolig."
+   ],
+   "rule": "B2-partisipp-frase"
+  },
+  {
+   "id": "B2-M33-L01-E28",
+   "type": "translate_to_no",
+   "question": "In ein neues Land zu ziehen ist eine große Umstellung.",
+   "accepted": [
+    "Det å flytte til et nytt land er en stor overgang.",
+    "Å flytte til et nytt land er en stor overgang.",
+    "Det å flytte til et nytt land er en stor omstilling."
+   ],
+   "rule": "B2-substantivering"
+  },
+  {
+   "id": "B2-M33-L01-E29",
+   "type": "translate_to_de",
+   "question": "Skulle du ha spørsmål, er det bare å ta kontakt.",
+   "accepted": [
+    "Solltest du Fragen haben, melde dich einfach.",
+    "Falls du Fragen hast, melde dich einfach.",
+    "Wenn du Fragen hast, melde dich einfach."
+   ],
+   "rule": "B2-betingelse-inversjon"
+  },
+  {
+   "id": "B2-M33-L01-E30",
+   "type": "translate_to_de",
+   "question": "Det forventes at renten går ned i høst.",
+   "accepted": [
+    "Es wird erwartet, dass der Zins im Herbst sinkt.",
+    "Man erwartet, dass die Zinsen im Herbst sinken.",
+    "Es wird erwartet, dass die Zinsen im Herbst sinken."
+   ],
+   "rule": "B2-upersonlig-passiv"
+  },
+  {
+   "id": "B2-M33-L01-E31",
+   "type": "dictation",
+   "audio": "Den nylig publiserte rapporten viser store forskjeller.",
+   "explanation": "Der kürzlich veröffentlichte Bericht zeigt große Unterschiede."
+  },
+  {
+   "id": "B2-M33-L01-E32",
+   "type": "speak_record",
+   "text": "Hvis jeg hadde begynt tidligere, ville jeg snakket flytende nå.",
+   "translation": "Hätte ich früher angefangen, würde ich jetzt fließend sprechen."
+  }
+ ]
+}

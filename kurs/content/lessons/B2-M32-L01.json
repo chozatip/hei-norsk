@@ -1,0 +1,572 @@
+{
+ "id": "B2-M32-L01",
+ "level": "B2",
+ "module": 32,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Falske venner: Falsche Freunde Deutsch–Norwegisch",
+ "objectives": [
+  "Typische falsche Freunde zwischen Deutsch und Norwegisch kennen",
+  "Bedeutungsfehler in eigenen Texten erkennen",
+  "Die richtigen norwegischen Entsprechungen verwenden"
+ ],
+ "prerequisites": [
+  "B2-M31-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-falske-venner",
+   "title": "Falsche Freunde",
+   "explanation": [
+    "eventuelt = gegebenenfalls, möglicherweise (wie «eventuell»): Vi kan eventuelt ta toget. Aber «schließlich, letztendlich» heißt til slutt.",
+    "fast = fest, dauerhaft (fast jobb = Festanstellung). «fast» (beinahe) = nesten.",
+    "frisk = gesund (Er du frisk igjen?) – «frisch» = fersk (ferskt brød).",
+    "gift = verheiratet (Er du gift?) – «Gift» = gift (n) ist auch Gift, aber «verheiratet» ist viel häufiger. Kontext!",
+    "rar = seltsam, komisch – «rar» (selten) = sjelden.",
+    "slem = frech, gemein (en slem gutt) – «schlimm» = ille / alvorlig.",
+    "glatt = glatt, rutschig (Det er glatt ute!) – aber auch «problemlos»: Det gikk glatt.",
+    "bekomme: Det bekommer meg ikke = Das bekommt mir nicht. «bekommen» = få!"
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "heißt",
+     "Deutsch «…» heißt"
+    ],
+    "rows": [
+     [
+      "fast",
+      "fest, dauerhaft",
+      "fast = nesten"
+     ],
+     [
+      "frisk",
+      "gesund",
+      "frisch = fersk"
+     ],
+     [
+      "rar",
+      "seltsam",
+      "rar = sjelden"
+     ],
+     [
+      "slem",
+      "gemein, frech",
+      "schlimm = ille"
+     ],
+     [
+      "gift",
+      "verheiratet",
+      "(auch: Gift)"
+     ],
+     [
+      "bekomme",
+      "bekommen (gut/schlecht)",
+      "bekommen = få"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har fått fast jobb!",
+     "de": "Ich habe eine Festanstellung bekommen!"
+    },
+    {
+     "no": "Er du frisk igjen etter influensaen?",
+     "de": "Bist du nach der Grippe wieder gesund?"
+    },
+    {
+     "no": "Det var en rar opplevelse.",
+     "de": "Das war ein seltsames Erlebnis."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg bekom et brev i går.",
+     "right": "Jeg fikk et brev i går.",
+     "why": "bekommen = få."
+    },
+    {
+     "wrong": "Jeg er fast ferdig.",
+     "right": "Jeg er nesten ferdig.",
+     "why": "fast (beinahe) = nesten."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fast",
+   "translation": "fest, dauerhaft",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fast",
+    "plural": "faste"
+   },
+   "example": "Hun har fast jobb.",
+   "exampleTranslation": "Sie hat eine Festanstellung."
+  },
+  {
+   "word": "frisk",
+   "translation": "gesund",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "friskt",
+    "plural": "friske"
+   },
+   "example": "Barna er friske igjen.",
+   "exampleTranslation": "Die Kinder sind wieder gesund."
+  },
+  {
+   "word": "fersk",
+   "translation": "frisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ferskt",
+    "plural": "ferske"
+   },
+   "example": "Vi kjøpte fersk fisk.",
+   "exampleTranslation": "Wir kauften frischen Fisch."
+  },
+  {
+   "word": "rar",
+   "translation": "seltsam, komisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "rart",
+    "plural": "rare"
+   },
+   "example": "For et rart vær!",
+   "exampleTranslation": "Was für ein seltsames Wetter!"
+  },
+  {
+   "word": "sjelden",
+   "translation": "selten",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sjeldent",
+    "plural": "sjeldne"
+   },
+   "example": "Det er en sjelden fugl.",
+   "exampleTranslation": "Das ist ein seltener Vogel."
+  },
+  {
+   "word": "slem",
+   "translation": "gemein, frech",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "slemt",
+    "plural": "slemme"
+   },
+   "example": "Ikke vær slem mot søsteren din!",
+   "exampleTranslation": "Sei nicht gemein zu deiner Schwester!"
+  },
+  {
+   "word": "ille",
+   "translation": "schlimm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ille",
+    "plural": "ille"
+   },
+   "example": "Det var ikke så ille.",
+   "exampleTranslation": "Das war nicht so schlimm."
+  },
+  {
+   "word": "gift",
+   "translation": "verheiratet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "gift",
+    "plural": "gifte"
+   },
+   "example": "De har vært gift i 20 år.",
+   "exampleTranslation": "Sie sind seit 20 Jahren verheiratet."
+  },
+  {
+   "word": "nesten",
+   "translation": "fast, beinahe",
+   "partOfSpeech": "adv",
+   "example": "Jeg er nesten ferdig.",
+   "exampleTranslation": "Ich bin fast fertig."
+  },
+  {
+   "word": "eventuelt",
+   "translation": "gegebenenfalls, eventuell",
+   "partOfSpeech": "adv",
+   "example": "Vi kan eventuelt ta toget.",
+   "exampleTranslation": "Wir können gegebenenfalls den Zug nehmen."
+  },
+  {
+   "word": "bekomme",
+   "translation": "bekommen (gut/schlecht)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekommer",
+    "preteritum": "bekom",
+    "perfektum": "har bekommet"
+   },
+   "example": "Sterk mat bekommer meg ikke.",
+   "exampleTranslation": "Scharfes Essen bekommt mir nicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg fikk en pakke i går.",
+   "de": "Ich habe gestern ein Paket bekommen."
+  },
+  {
+   "no": "Brødet er ferskt, det er bakt i dag.",
+   "de": "Das Brot ist frisch, es wurde heute gebacken."
+  },
+  {
+   "no": "Det er sjelden at det snør i Bergen i april.",
+   "de": "Es ist selten, dass es in Bergen im April schneit."
+  },
+  {
+   "no": "Det er ille at så mange er syke.",
+   "de": "Es ist schlimm, dass so viele krank sind."
+  },
+  {
+   "no": "Til slutt fant vi en løsning.",
+   "de": "Schließlich fanden wir eine Lösung."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M32-L01-E01",
+   "type": "reading",
+   "title": "Annas e-post",
+   "text": [
+    {
+     "no": "Anna fra München skrev en e-post til sin norske kollega etter et kurs.",
+     "de": "Anna aus München schrieb nach einem Kurs eine E-Mail an ihren norwegischen Kollegen."
+    },
+    {
+     "no": "Hun skrev: «Jeg er fast ferdig med rapporten, og jeg bekom mange gode tips på kurset.»",
+     "de": "Sie schrieb: «Jeg er fast ferdig med rapporten, og jeg bekom mange gode tips på kurset.»"
+    },
+    {
+     "no": "Kollegaen svarte vennlig: «Du mener nok nesten ferdig og fikk mange tips.»",
+     "de": "Der Kollege antwortete freundlich: «Du meinst wohl nesten ferdig und fikk mange tips.»"
+    },
+    {
+     "no": "Senere skrev Anna at hun var rar på å se Bergen, men hun mente nysgjerrig.",
+     "de": "Später schrieb Anna, dass sie «rar» darauf sei, Bergen zu sehen, aber sie meinte neugierig."
+    },
+    {
+     "no": "I dag ler de begge av de falske vennene.",
+     "de": "Heute lachen beide über die falschen Freunde."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was meinte Anna mit «fast ferdig»?",
+     "options": [
+      "fast fertig – auf Norwegisch: nesten ferdig",
+      "endgültig fertig",
+      "schnell fertig"
+     ],
+     "answer": "fast fertig – auf Norwegisch: nesten ferdig"
+    },
+    {
+     "q": "Was ist das richtige Wort für «bekommen»?",
+     "options": [
+      "få",
+      "bekomme",
+      "komme"
+     ],
+     "answer": "få"
+    },
+    {
+     "q": "Was bedeutet «rar» auf Norwegisch?",
+     "options": [
+      "seltsam",
+      "neugierig",
+      "selten"
+     ],
+     "answer": "seltsam"
+    }
+   ]
+  },
+  {
+   "id": "B2-M32-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er ___ ferdig.",
+   "sentenceTranslation": "Ich bin fast fertig.",
+   "options": [
+    "nesten",
+    "fast",
+    "snart"
+   ],
+   "answer": "nesten",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ et brev i går.",
+   "sentenceTranslation": "Ich habe gestern einen Brief bekommen.",
+   "options": [
+    "fikk",
+    "bekom",
+    "kom"
+   ],
+   "answer": "fikk",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vi kjøpte ___ fisk.",
+   "sentenceTranslation": "Wir kauften frischen Fisch.",
+   "options": [
+    "fersk",
+    "frisk",
+    "frisch"
+   ],
+   "answer": "fersk",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E05",
+   "type": "choose_word",
+   "sentence": "Det er en ___ fugl.",
+   "sentenceTranslation": "Das ist ein seltener Vogel.",
+   "options": [
+    "sjelden",
+    "rar",
+    "sjeldent"
+   ],
+   "answer": "sjelden",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E06",
+   "type": "choose_word",
+   "sentence": "Det var ikke så ___.",
+   "sentenceTranslation": "Das war nicht so schlimm.",
+   "options": [
+    "ille",
+    "slemt",
+    "slem"
+   ],
+   "answer": "ille",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E07",
+   "type": "choose_word",
+   "sentence": "Er du ___ igjen?",
+   "sentenceTranslation": "Bist du wieder gesund?",
+   "options": [
+    "frisk",
+    "fersk",
+    "fast"
+   ],
+   "answer": "frisk",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Er du gift?»",
+   "questionLang": "de",
+   "options": [
+    "Bist du verheiratet?",
+    "Bist du giftig?",
+    "Hast du Gift?"
+   ],
+   "answer": "Bist du verheiratet?",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «fast jobb»?",
+   "questionLang": "de",
+   "options": [
+    "Festanstellung",
+    "Fast ein Job",
+    "Schneller Job"
+   ],
+   "answer": "Festanstellung",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E10",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "Wie sagt man «Schließlich haben wir es geschafft»?",
+   "questionLang": "de",
+   "options": [
+    "Til slutt klarte vi det.",
+    "Eventuelt klarte vi det.",
+    "Fast klarte vi det."
+   ],
+   "answer": "Til slutt klarte vi det.",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg bekom en gave av mormor.",
+   "accepted": [
+    "Jeg fikk en gave av mormor."
+   ],
+   "errorKind": "word",
+   "explanation": "bekommen = få.",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E12",
+   "type": "fix_error",
+   "question": "Det er rart at det snør i juli. (gemeint: selten)",
+   "accepted": [
+    "Det er sjelden at det snør i juli."
+   ],
+   "errorKind": "word",
+   "explanation": "selten = sjelden.",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E13",
+   "type": "fix_error",
+   "question": "Det var slemt med ulykken.",
+   "accepted": [
+    "Det var ille med ulykken."
+   ],
+   "errorKind": "word",
+   "explanation": "schlimm = ille.",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E14",
+   "type": "translate_to_no",
+   "question": "Ich habe eine Festanstellung bekommen!",
+   "accepted": [
+    "Jeg har fått fast jobb!",
+    "Jeg fikk fast jobb!"
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E15",
+   "type": "translate_to_no",
+   "question": "Das Brot ist frisch.",
+   "accepted": [
+    "Brødet er ferskt."
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E16",
+   "type": "translate_to_no",
+   "question": "Scharfes Essen bekommt mir nicht.",
+   "accepted": [
+    "Sterk mat bekommer meg ikke."
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E17",
+   "type": "translate_to_de",
+   "question": "Det var en rar opplevelse.",
+   "accepted": [
+    "Das war ein seltsames Erlebnis.",
+    "Das war ein komisches Erlebnis."
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E18",
+   "type": "word_input",
+   "question": "fast, beinahe",
+   "accepted": [
+    "nesten"
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E19",
+   "type": "word_input",
+   "question": "selten",
+   "accepted": [
+    "sjelden"
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E20",
+   "type": "word_input",
+   "question": "frisch (Lebensmittel)",
+   "accepted": [
+    "fersk"
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M32-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was hat Anna eigentlich gemeint?",
+   "audio": "Du mener nok nesten ferdig og fikk mange tips.",
+   "options": [
+    "nesten ferdig og fikk",
+    "fast ferdig og bekom",
+    "snart ferdig og kom"
+   ],
+   "answer": "nesten ferdig og fikk"
+  },
+  {
+   "id": "B2-M32-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Worüber lachen sie heute?",
+   "audio": "I dag ler de begge av de falske vennene.",
+   "options": [
+    "Über die falschen Freunde",
+    "Über den Kurs",
+    "Über Bergen"
+   ],
+   "answer": "Über die falschen Freunde"
+  },
+  {
+   "id": "B2-M32-L01-E23",
+   "type": "dictation",
+   "audio": "Jeg er nesten ferdig med rapporten.",
+   "explanation": "Ich bin fast fertig mit dem Bericht."
+  },
+  {
+   "id": "B2-M32-L01-E24",
+   "type": "dictation",
+   "audio": "Er du frisk igjen etter influensaen?",
+   "explanation": "Bist du nach der Grippe wieder gesund?"
+  },
+  {
+   "id": "B2-M32-L01-E25",
+   "type": "open_question",
+   "task": "Korrigiere Annas zweite E-Mail und erkläre jeden Fehler kurz auf Deutsch: «Hei Ola! Jeg er fast ferdig med prosjektet. Jeg bekom gode tilbakemeldinger, men sjefen var litt slem med budsjettet – det var slemt! Eventuelt fikk vi mer penger. Det er rart at alt går så bra.»",
+   "useWords": [
+    "nesten",
+    "fikk",
+    "ille",
+    "til slutt",
+    "sjelden"
+   ],
+   "sample": "Hei Ola! Jeg er nesten ferdig med prosjektet (fast = nesten). Jeg fikk gode tilbakemeldinger (bekommen = få), men sjefen var litt streng med budsjettet – det var ille (schlimm = ille)! Til slutt fikk vi mer penger (schließlich = til slutt). Det er sjelden at alt går så bra (selten = sjelden).",
+   "criteria": [
+    "Alle falschen Freunde gefunden.",
+    "Kurze Erklärungen."
+   ]
+  },
+  {
+   "id": "B2-M32-L01-E26",
+   "type": "speak_record",
+   "text": "Jeg er nesten ferdig, og jeg fikk mange gode tips.",
+   "translation": "Ich bin fast fertig, und ich habe viele gute Tipps bekommen."
+  }
+ ]
+}

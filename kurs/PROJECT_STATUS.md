@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 17762 Texte der 321 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 18225 Texte der 333 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -36,7 +36,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | A1 | 15 | 15 | 69 |
 | A2 | 24 | 24 | 72 |
 | B1 | 30 | 30 | 90 |
-| B2 | 34 | 30 | 90 |
+| B2 | 34 | 34 | 102 |
 
 - A1 M01 Alphabet und Aussprache: 7 (Das norwegische Alphabet, Die Buchstaben Æ, Ø und Å, Vokale: lang und kurz, Diphthonge: ei, øy, au, kj, skj, sj, ng und andere Verbindungen, Stumme Buchstaben, Betonung und Sprachmelodie)
 - A1 M02 Erste Wörter und Ausdrücke: 5 (Begrüßen, Sich verabschieden, Danken und sich entschuldigen, Höflich bitten und nachfragen, Kennenlernen)
@@ -137,12 +137,17 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - B2 M28 Argumentative Essays schreiben: 3 (Innledning og problemstilling: den Essay eröffnen, Påstand, begrunnelse, belegg: Argumente aufbauen, Alt i alt: Schluss und sprachlicher Feinschliff)
 - B2 M29 Zusammenfassen und Nacherzählen: 3 (Sammendrag: Sachtexte zusammenfassen, Hun sa at hun skulle komme dagen etter: Gespräche wiedergeben, Kort fortalt: Mündlich nacherzählen)
 - B2 M30 Verschiedene Dialekte verstehen: 3 (Øst, vest, nord og Trøndelag: Dialektgruppen, Ka, kæm og kordan: Dialektwörter erkennen, Kjekk i Bergen, kjekk i Oslo: Dialekte im Alltag)
-- Einzigartige Wörter: 2418 · von Hand geschriebene Übungen: 7238 (28 Typen) · Audioaufnahmen: 17762
-- Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
+- B2 M31 Spontane gesprochene Sprache: 3 (Hva heter det igjen?: Umschreiben und sich korrigieren, Å ja? Sier du det?: Aktiv zuhören, Kaffe? – Gjerne.: Verkürzte Sätze im Gespräch)
+- B2 M32 Typische Fehler korrigieren: 3 (Falske venner: Falsche Freunde Deutsch–Norwegisch, Ikke etter verbet?: Typische Grammatikfehler, Lammelår eller lamme lår?: Rechtschreibung)
+- B2 M33 Umfassende Wiederholung: 3 (Wiederholung: Grammatik auf B2-Niveau, Wiederholung: Wortschatz, Register und Redewendungen, Wiederholung: Argumentieren, Texte und Gespräche)
+- B2 M34 Abschlussprüfung B2: 3 (Abschlussprüfung B2: Lesing og lytting, Abschlussprüfung B2: Grammatikk og ordforråd, Abschlussprüfung B2: Skriving og muntlig)
+- Einzigartige Wörter: 2453 · von Hand geschriebene Übungen: 7524 (28 Typen) · Audioaufnahmen: 18225
+- Alle Module haben Lektionen; nichts ist gesperrt oder „In Vorbereitung“.
 
 ## Nächste Etappe
 
-1. A2 Modul für Modul (24 Module), danach B1 und B2.
+1. Alle Inhalte A1–B2 sind erstellt (103 Module, 333 Lektionen).
+2. Offen, auf Wunsch: Audio komprimieren, um die App zu verkleinern; weitere Korrekturen nach Rückmeldung aus der Nutzung.
 
 ## Neu bauen
 

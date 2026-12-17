@@ -1,0 +1,349 @@
+{
+ "id": "B2-M33-L02",
+ "level": "B2",
+ "module": 33,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Wiederholung: Wortschatz, Register und Redewendungen",
+ "objectives": [
+  "Synonyme, Mehrdeutigkeit, Redewendungen und Stilebenen wiederholen",
+  "Falsche Freunde und Stilbrüche sicher vermeiden"
+ ],
+ "prerequisites": [
+  "B2-M33-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Wortschatz und Stil B2 – Überblick",
+   "text": [
+    "Synonyme sind selten ganz gleich: å si – å påstå – å hevde (behaupten) – å understreke (betonen). Wähle das Wort, das die Haltung des Sprechers trifft.",
+    "Gegenteile mit Präfix: u- (umulig), mis- (misforstå), van- (vanskjøtsel), ikke- (ikke-røyker). Mehrdeutige Wörter wie «å slå» oder «en kant» erkennst du am Kontext.",
+    "Redewendungen: ha is i magen (Ruhe bewahren), være på bærtur (auf dem Holzweg sein), Øvelse gjør mester. In formellen Texten sparsam verwenden.",
+    "Register: Umgangssprache (sykt digg, har'kke tid) passt zu Freunden, nicht in eine Bewerbung. Formell: angående, henvendelse, vedrørende. Stilbruch = Mischung beider Ebenen.",
+    "Falsche Freunde: «eventuelt» heißt gegebenenfalls, nicht vielleicht; «å bli» heißt nicht bleiben, sondern werden; «snart» heißt bald.",
+    "Dialekte verstehen: Viele sagen «æ/eg» statt «jeg», «ikkje» statt «ikke». Frag höflich nach: Unnskyld, hva betyr det?"
+   ],
+   "examples": [
+    {
+     "no": "Keeperen hadde is i magen på straffesparket.",
+     "de": "Der Torwart blieb beim Elfmeter ganz ruhig."
+    },
+    {
+     "no": "Hvis du tror at det blir billig, er du på bærtur.",
+     "de": "Wenn du glaubst, dass es billig wird, bist du auf dem Holzweg."
+    },
+    {
+     "no": "Vi har mottatt Deres henvendelse angående husleie.",
+     "de": "Wir haben Ihre Anfrage bezüglich der Miete erhalten."
+    },
+    {
+     "no": "Den burgeren var sykt digg!",
+     "de": "Der Burger war mega lecker!"
+    },
+    {
+     "no": "Vi kan eventuelt flytte møtet til fredag.",
+     "de": "Wir können das Treffen gegebenenfalls auf Freitag verschieben."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "uttrykk",
+   "gender": "n",
+   "translation": "Ausdruck, Redewendung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uttrykket",
+    "indefPl": "uttrykk",
+    "defPl": "uttrykkene"
+   },
+   "example": "Det er et vanlig uttrykk på norsk.",
+   "exampleTranslation": "Das ist eine übliche Redewendung im Norwegischen."
+  }
+ ],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M33-L02-E01",
+   "type": "choose_word",
+   "sentence": "Statsministeren ___ at regjeringen ikke har gjort noe galt.",
+   "sentenceTranslation": "Die Ministerpräsidentin behauptet, die Regierung habe nichts falsch gemacht.",
+   "options": [
+    "hevder",
+    "forteller",
+    "snakker"
+   ],
+   "answer": "hevder",
+   "rule": "B2-synonym-verb"
+  },
+  {
+   "id": "B2-M33-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det er ___ å komme fram i tide i denne trafikken.",
+   "sentenceTranslation": "Es ist unmöglich, bei diesem Verkehr rechtzeitig anzukommen.",
+   "options": [
+    "umulig",
+    "mismulig",
+    "ikke-mulig"
+   ],
+   "answer": "umulig",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M33-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg tror du har ___ meg.",
+   "sentenceTranslation": "Ich glaube, du hast mich missverstanden.",
+   "options": [
+    "misforstått",
+    "uforstått",
+    "vanforstått"
+   ],
+   "answer": "misforstått",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M33-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hun holdt hodet kaldt og hadde is i ___.",
+   "sentenceTranslation": "Sie behielt einen kühlen Kopf und blieb ganz ruhig.",
+   "options": [
+    "magen",
+    "hjertet",
+    "hodet"
+   ],
+   "answer": "magen",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M33-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hvis du tror det blir lett, er du på ___.",
+   "sentenceTranslation": "Wenn du glaubst, dass es leicht wird, bist du auf dem Holzweg.",
+   "options": [
+    "bærtur",
+    "skogtur",
+    "fjelltur"
+   ],
+   "answer": "bærtur",
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M33-L02-E06",
+   "type": "choose_word",
+   "sentence": "Øvelse gjør ___.",
+   "sentenceTranslation": "Übung macht den Meister.",
+   "options": [
+    "mester",
+    "kunst",
+    "perfekt"
+   ],
+   "answer": "mester",
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M33-L02-E07",
+   "type": "choose_word",
+   "sentence": "Vi har mottatt Deres henvendelse ___ leieavtalen.",
+   "sentenceTranslation": "Wir haben Ihre Anfrage bezüglich des Mietvertrags erhalten.",
+   "options": [
+    "angående",
+    "om det med",
+    "sånn rundt"
+   ],
+   "answer": "angående",
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M33-L02-E08",
+   "type": "choose_word",
+   "sentence": "Vi kan ___ ta en ny runde neste uke.",
+   "sentenceTranslation": "Wir können gegebenenfalls nächste Woche eine neue Runde machen.",
+   "options": [
+    "eventuelt",
+    "kanskje ikke",
+    "faktisk"
+   ],
+   "answer": "eventuelt",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M33-L02-E09",
+   "type": "choose_word",
+   "sentence": "Han vil ___ lege når han er ferdig med studiene.",
+   "sentenceTranslation": "Er will Arzt werden, wenn er mit dem Studium fertig ist.",
+   "options": [
+    "bli",
+    "være igjen",
+    "bli igjen som"
+   ],
+   "answer": "bli",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M33-L02-E10",
+   "type": "choose_word",
+   "sentence": "Det var, ___, en ganske rar situasjon.",
+   "sentenceTranslation": "Es war, na ja, eine ziemlich komische Situation.",
+   "options": [
+    "liksom",
+    "derfor",
+    "dermed"
+   ],
+   "answer": "liksom",
+   "rule": "B2-fyllord"
+  },
+  {
+   "id": "B2-M33-L02-E11",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Welcher Satz passt in eine formelle E-Mail an die Gemeinde?",
+   "questionLang": "de",
+   "options": [
+    "Jeg viser til vedtaket av 3. mai.",
+    "Hei, dere, det vedtaket var sykt dumt.",
+    "Har'kke skjønt noe av vedtaket."
+   ],
+   "answer": "Jeg viser til vedtaket av 3. mai.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M33-L02-E12",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Was bedeutet «Han slo av lyset» hier?",
+   "questionLang": "de",
+   "options": [
+    "Er machte das Licht aus.",
+    "Er schlug gegen die Lampe.",
+    "Er schaltete das Licht ein."
+   ],
+   "answer": "Er machte das Licht aus.",
+   "rule": "B2-polysemi"
+  },
+  {
+   "id": "B2-M33-L02-E13",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Ein Kollege aus Bergen sagt: «Eg veit ikkje.» Was heißt das?",
+   "questionLang": "de",
+   "options": [
+    "Ich weiß es nicht.",
+    "Ich will nicht.",
+    "Ich komme nicht."
+   ],
+   "answer": "Ich weiß es nicht.",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M33-L02-E14",
+   "type": "fix_error",
+   "question": "Med vennlig hilsen, og takk for sist, kompis!",
+   "accepted": [
+    "Med vennlig hilsen"
+   ],
+   "errorKind": "style",
+   "explanation": "Formeller Gruß ohne lockere Zusätze.",
+   "rule": "B2-stilbrudd"
+  },
+  {
+   "id": "B2-M33-L02-E15",
+   "type": "fix_error",
+   "question": "Vi kan kanskje eventuelt komme.",
+   "accepted": [
+    "Vi kan eventuelt komme."
+   ],
+   "errorKind": "extra",
+   "explanation": "«eventuelt» enthält schon die Bedingung.",
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M33-L02-E16",
+   "type": "fix_error",
+   "question": "Han hadde is i hodet under eksamen.",
+   "accepted": [
+    "Han hadde is i magen under eksamen."
+   ],
+   "errorKind": "word",
+   "explanation": "Die Wendung heißt «is i magen».",
+   "rule": "B2-idiom-kropp"
+  },
+  {
+   "id": "B2-M33-L02-E17",
+   "type": "fix_error",
+   "question": "Jeg er ueenig med deg.",
+   "accepted": [
+    "Jeg er uenig med deg."
+   ],
+   "errorKind": "spelling",
+   "explanation": "uenig mit einem e nach u.",
+   "rule": "B2-rettskriving"
+  },
+  {
+   "id": "B2-M33-L02-E18",
+   "type": "fix_error",
+   "question": "Han er en ikke røyker.",
+   "accepted": [
+    "Han er ikke-røyker."
+   ],
+   "errorKind": "spelling",
+   "explanation": "ikke- als Präfix mit Bindestrich, ohne Artikel bei Berufen und Rollen.",
+   "rule": "B2-antonym-prefiks"
+  },
+  {
+   "id": "B2-M33-L02-E19",
+   "type": "translate_to_no",
+   "question": "Ich habe Ihre Anfrage bezüglich der Rechnung erhalten.",
+   "accepted": [
+    "Jeg har mottatt Deres henvendelse angående fakturaen.",
+    "Jeg har mottatt henvendelsen din angående fakturaen.",
+    "Jeg har mottatt Deres henvendelse vedrørende fakturaen."
+   ],
+   "rule": "B2-register-ord"
+  },
+  {
+   "id": "B2-M33-L02-E20",
+   "type": "translate_to_no",
+   "question": "Übung macht den Meister.",
+   "accepted": [
+    "Øvelse gjør mester."
+   ],
+   "rule": "B2-ordtak"
+  },
+  {
+   "id": "B2-M33-L02-E21",
+   "type": "translate_to_de",
+   "question": "Hvis du tror at det blir billig, er du på bærtur.",
+   "accepted": [
+    "Wenn du glaubst, dass es billig wird, bist du auf dem Holzweg.",
+    "Wenn du denkst, dass es billig wird, liegst du falsch."
+   ],
+   "rule": "B2-idiom-natur"
+  },
+  {
+   "id": "B2-M33-L02-E22",
+   "type": "translate_to_de",
+   "question": "Vi kan eventuelt flytte møtet til fredag.",
+   "accepted": [
+    "Wir können das Treffen gegebenenfalls auf Freitag verschieben.",
+    "Wir können das Treffen eventuell auf Freitag verschieben."
+   ],
+   "rule": "B2-falske-venner"
+  },
+  {
+   "id": "B2-M33-L02-E23",
+   "type": "dictation",
+   "audio": "Vi har mottatt Deres henvendelse angående husleie.",
+   "explanation": "Wir haben Ihre Anfrage bezüglich der Miete erhalten."
+  },
+  {
+   "id": "B2-M33-L02-E24",
+   "type": "speak_record",
+   "text": "Keeperen hadde is i magen på straffesparket.",
+   "translation": "Der Torwart blieb beim Elfmeter ganz ruhig."
+  }
+ ]
+}
