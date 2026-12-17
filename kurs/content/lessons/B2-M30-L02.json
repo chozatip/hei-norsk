@@ -1,0 +1,550 @@
+{
+ "id": "B2-M30-L02",
+ "level": "B2",
+ "module": 30,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ka, kæm og kordan: Dialektwörter erkennen",
+ "objectives": [
+  "Fragewörter und Pronomen in verschiedenen Dialekten erkennen",
+  "Typische Unterschiede bei Präsens- und Pluralformen verstehen",
+  "Dialektale Sätze in Bokmål umschreiben"
+ ],
+ "prerequisites": [
+  "B2-M30-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-dialektord",
+   "title": "Wiedererkennbare Muster in Dialekten",
+   "explanation": [
+    "Fragewörter: Im Westen, in Trøndelag und im Norden beginnen sie oft mit k- statt hv-: hva → kva / ka – hvem → kven / kem / kæm – hvor → kor – hvordan → korleis / kordan / koss – hvorfor → kvifor / korfor / kofor.",
+    "Pronomen: vi → me (Stavanger, Teile des Westens) – dere → dokker (Norden, Trøndelag) / dokke – meg/deg → mæ/dæ (Trøndelag, Norden) – hun → ho (weit verbreitet).",
+    "Präsens: Viele Dialekte haben andere Endungen: kaste → kaste/kasta/kast – «Eg kjem» (ich komme), «Æ e» (ich bin), «Me e» (wir sind).",
+    "Bergen: Bergenserinnen und Bergenser benutzen nur zwei Geschlechter (kein Femininum): «boken», «jenten» statt «boka», «jenta».",
+    "Strategie: Lies dialektale Sätze laut; oft erkennst du das Bokmål-Wort am Klang (kor = hvor, kordan = hvordan)."
+   ],
+   "table": {
+    "head": [
+     "Bokmål",
+     "Vest",
+     "Trøndelag",
+     "Nord"
+    ],
+    "rows": [
+     [
+      "hvor",
+      "kor",
+      "kor",
+      "kor"
+     ],
+     [
+      "hvordan",
+      "korleis / koss",
+      "kordan / koss",
+      "kordan"
+     ],
+     [
+      "hvorfor",
+      "kvifor / korfor",
+      "kofor",
+      "korfor"
+     ],
+     [
+      "dere",
+      "de / dokke",
+      "dokker",
+      "dokker"
+     ],
+     [
+      "hun",
+      "ho",
+      "ho",
+      "ho"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kor bor du? (vest/nord)",
+     "de": "Wo wohnst du? (West/Nord)"
+    },
+    {
+     "no": "Kordan går det med dokker? (nordnorsk)",
+     "de": "Wie geht es euch? (nordnorwegisch)"
+    },
+    {
+     "no": "Kæm e det som ringe? (trøndersk)",
+     "de": "Wer ist das, der anruft? (trøndisch)"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "kor = Chor",
+     "right": "kor = hvor (wo)",
+     "why": "Im Dialekt meist ein Fragewort."
+    },
+    {
+     "wrong": "dokker = Docker",
+     "right": "dokker = dere (ihr)",
+     "why": "Pronomen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kor",
+   "translation": "wo (Dialekt)",
+   "partOfSpeech": "adv",
+   "example": "Kor e du?",
+   "exampleTranslation": "Wo bist du?"
+  },
+  {
+   "word": "ka",
+   "translation": "was (Dialekt)",
+   "partOfSpeech": "pron",
+   "example": "Ka skjer?",
+   "exampleTranslation": "Was geht?"
+  },
+  {
+   "word": "kordan",
+   "translation": "wie (Dialekt)",
+   "partOfSpeech": "adv",
+   "example": "Kordan har du det?",
+   "exampleTranslation": "Wie geht es dir?"
+  },
+  {
+   "word": "dokker",
+   "translation": "ihr, euch (Dialekt)",
+   "partOfSpeech": "pron",
+   "example": "Ska dokker være med?",
+   "exampleTranslation": "Wollt ihr mitkommen?"
+  },
+  {
+   "word": "ho",
+   "translation": "sie (Singular, Dialekt/Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Ho e fra Bodø.",
+   "exampleTranslation": "Sie ist aus Bodø."
+  },
+  {
+   "word": "me",
+   "translation": "wir (Westnorwegen)",
+   "partOfSpeech": "pron",
+   "example": "Me ska på tur.",
+   "exampleTranslation": "Wir gehen wandern."
+  },
+  {
+   "word": "korleis",
+   "translation": "wie (Westen, Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Korleis går det?",
+   "exampleTranslation": "Wie geht es?"
+  },
+  {
+   "word": "gjenkjenne",
+   "translation": "wiedererkennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjenkjenner",
+    "preteritum": "gjenkjente",
+    "perfektum": "har gjenkjent"
+   },
+   "example": "Jeg gjenkjente dialekten med en gang.",
+   "exampleTranslation": "Ich erkannte den Dialekt sofort."
+  },
+  {
+   "word": "omskrive",
+   "translation": "umschreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "omskriver",
+    "preteritum": "omskrev",
+    "perfektum": "har omskrevet"
+   },
+   "example": "Omskriv setningen til bokmål.",
+   "exampleTranslation": "Schreibe den Satz in Bokmål um."
+  },
+  {
+   "word": "dialektal",
+   "translation": "dialektal, mundartlich",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dialektalt",
+    "plural": "dialektale"
+   },
+   "example": "Ordet er dialektalt.",
+   "exampleTranslation": "Das Wort ist mundartlich."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ka du driv med? = Hva driver du med?",
+   "de": "Was machst du?"
+  },
+  {
+   "no": "Kor mykje kostar det? = Hvor mye koster det?",
+   "de": "Wie viel kostet das?"
+  },
+  {
+   "no": "Ho kjem i morgon. = Hun kommer i morgen.",
+   "de": "Sie kommt morgen."
+  },
+  {
+   "no": "Dokker må komme på besøk! = Dere må komme på besøk!",
+   "de": "Ihr müsst zu Besuch kommen!"
+  },
+  {
+   "no": "Æ vet itj. = Jeg vet ikke.",
+   "de": "Ich weiß nicht."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På hytta",
+   "situation": "Zwei Freunde aus verschiedenen Landesteilen treffen sich auf einer Hütte.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Siv (Tromsø)",
+    "B": "Ola (Oslo)"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Kordan går det med dokker?",
+     "translation": "Hallo! Wie geht es euch?"
+    },
+    {
+     "speaker": "B",
+     "text": "Bare bra, takk! Hva sa du nå? Dokker?",
+     "translation": "Gut, danke! Was hast du gesagt? Dokker?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, dokker – dere. Æ glømme meg alltid.",
+     "translation": "Ja, dokker – ihr. Ich vergesse das immer."
+    },
+    {
+     "speaker": "B",
+     "text": "Ha ha, det er greit. Hvor ligger egentlig hytta di?",
+     "translation": "Haha, schon gut. Wo liegt eigentlich deine Hütte?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ho ligg på Senja. Ka skal dokker gjør i helga?",
+     "translation": "Sie liegt auf Senja. Was macht ihr am Wochenende?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi skal på ski. Bli med, da!",
+     "translation": "Wir gehen Ski fahren. Komm doch mit!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M30-L02-E01",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Kor bor du?»",
+   "questionLang": "de",
+   "options": [
+    "Wo wohnst du?",
+    "Wie heißt du?",
+    "Wer bist du?"
+   ],
+   "answer": "Wo wohnst du?",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E02",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «dokker»?",
+   "questionLang": "de",
+   "options": [
+    "ihr / euch",
+    "wir",
+    "sie (Plural)"
+   ],
+   "answer": "ihr / euch",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E03",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Kæm e det?»",
+   "questionLang": "de",
+   "options": [
+    "Wer ist das?",
+    "Was ist das?",
+    "Wo ist das?"
+   ],
+   "answer": "Wer ist das?",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E04",
+   "type": "choose_word",
+   "prompt": "Dialekt",
+   "question": "Was ist an der Bergener Mundart bei den Substantiven besonders?",
+   "questionLang": "de",
+   "options": [
+    "Es gibt kein Femininum: boken, jenten",
+    "Alle Substantive sind feminin",
+    "Es gibt keine bestimmte Form"
+   ],
+   "answer": "Es gibt kein Femininum: boken, jenten",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E05",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "«Me ska på tur.» Was bedeutet «me» hier?",
+   "questionLang": "de",
+   "options": [
+    "wir",
+    "mich",
+    "mir"
+   ],
+   "answer": "wir",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E06",
+   "type": "translate_to_de",
+   "question": "Kordan går det med dokker?",
+   "accepted": [
+    "Wie geht es euch?"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E07",
+   "type": "translate_to_de",
+   "question": "Ho kjem i morgon.",
+   "accepted": [
+    "Sie kommt morgen."
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E08",
+   "type": "translate_to_de",
+   "question": "Kor mykje kostar det?",
+   "accepted": [
+    "Wie viel kostet das?",
+    "Was kostet das?"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E09",
+   "type": "make_question",
+   "prompt": "Schreibe in Bokmål",
+   "question": "Kordan har du det? (in Bokmål)",
+   "questionNote": "kordan = hvordan.",
+   "accepted": [
+    "Hvordan har du det?"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E10",
+   "type": "make_question",
+   "prompt": "Schreibe in Bokmål",
+   "question": "Ka skal dokker gjøre? (in Bokmål)",
+   "questionNote": "ka = hva, dokker = dere.",
+   "accepted": [
+    "Hva skal dere gjøre?"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E11",
+   "type": "make_question",
+   "prompt": "Schreibe in Bokmål",
+   "question": "Æ vet itj kor ho bor. (in Bokmål)",
+   "questionNote": "æ = jeg, itj = ikke, kor = hvor, ho = hun.",
+   "accepted": [
+    "Jeg vet ikke hvor hun bor."
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E12",
+   "type": "choose_word",
+   "sentence": "«Kor» betyr ___.",
+   "sentenceTranslation": "«Kor» bedeutet «wo».",
+   "options": [
+    "hvor",
+    "hva",
+    "hvem"
+   ],
+   "answer": "hvor",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E13",
+   "type": "choose_word",
+   "sentence": "«Kordan» betyr ___.",
+   "sentenceTranslation": "«Kordan» bedeutet «wie».",
+   "options": [
+    "hvordan",
+    "hvorfor",
+    "hvor"
+   ],
+   "answer": "hvordan",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E14",
+   "type": "choose_word",
+   "sentence": "Jeg ___ dialekten med en gang.",
+   "sentenceTranslation": "Ich erkannte den Dialekt sofort.",
+   "options": [
+    "gjenkjente",
+    "gjenkjenner",
+    "kjente"
+   ],
+   "answer": "gjenkjente",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E15",
+   "type": "fix_error",
+   "question": "Kor gammel er dokker? → Hvem gammel er dere?",
+   "accepted": [
+    "Hvor gammel er dere?"
+   ],
+   "errorKind": "word",
+   "explanation": "kor = hvor.",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E16",
+   "type": "fix_error",
+   "question": "Ho e fra Bodø. → Han er fra Bodø.",
+   "accepted": [
+    "Hun er fra Bodø."
+   ],
+   "errorKind": "word",
+   "explanation": "ho = hun.",
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E17",
+   "type": "translate_to_no",
+   "question": "Schreibe den Satz in Bokmål um.",
+   "accepted": [
+    "Omskriv setningen til bokmål.",
+    "Skriv om setningen til bokmål."
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E18",
+   "type": "translate_to_no",
+   "question": "Das Wort ist mundartlich.",
+   "accepted": [
+    "Ordet er dialektalt."
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E19",
+   "type": "word_input",
+   "question": "wiedererkennen",
+   "accepted": [
+    "gjenkjenne"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E20",
+   "type": "word_input",
+   "question": "umschreiben",
+   "accepted": [
+    "omskrive"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E21",
+   "type": "word_input",
+   "question": "wo (Dialekt)",
+   "accepted": [
+    "kor"
+   ],
+   "rule": "B2-dialektord"
+  },
+  {
+   "id": "B2-M30-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wo liegt die Hütte?",
+   "audio": "Hytta ligger på Senja.",
+   "options": [
+    "Auf Senja",
+    "In Oslo",
+    "In Bergen"
+   ],
+   "answer": "Auf Senja"
+  },
+  {
+   "id": "B2-M30-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Was macht Ola am Wochenende?",
+   "audio": "Vi skal på ski i helgen.",
+   "options": [
+    "Ski fahren",
+    "Arbeiten",
+    "Fischen"
+   ],
+   "answer": "Ski fahren"
+  },
+  {
+   "id": "B2-M30-L02-E24",
+   "type": "dictation",
+   "audio": "Hvordan går det med dere?",
+   "explanation": "Wie geht es euch?"
+  },
+  {
+   "id": "B2-M30-L02-E25",
+   "type": "dictation",
+   "audio": "Jeg gjenkjente dialekten med en gang.",
+   "explanation": "Ich erkannte den Dialekt sofort."
+  },
+  {
+   "id": "B2-M30-L02-E26",
+   "type": "write_message",
+   "task": "Eine Freundin aus Tromsø schreibt dir: «Hei! Kordan går det? Ka ska dokker gjør i påska? Æ e hjemme i Tromsø, dokker må komme på besøk!» Schreibe ihr auf Bokmål zurück (40–60 Wörter) und zeige, dass du alles verstanden hast.",
+   "useWords": [
+    "hvordan",
+    "hva skal vi gjøre",
+    "påske",
+    "besøk",
+    "dere"
+   ],
+   "sample": "Hei Siv! Takk for meldingen, det går fint med oss. I påska har vi ikke planlagt noe spesielt ennå, så det passer kjempegodt å komme til Tromsø! Vi har aldri sett nordlyset, så det hadde vært fantastisk. Hvor lenge er du hjemme? Vi kan kanskje komme fra skjærtorsdag til påskedag. Gi beskjed om det passer for deg! Klem fra oss",
+   "criteria": [
+    "Inhalt verstanden.",
+    "Antwort auf Bokmål."
+   ],
+   "minWords": 35
+  },
+  {
+   "id": "B2-M30-L02-E27",
+   "type": "speak_record",
+   "text": "Hvordan går det med dere? Hva skal dere gjøre i påska?",
+   "translation": "Wie geht es euch? Was macht ihr an Ostern?"
+  }
+ ]
+}

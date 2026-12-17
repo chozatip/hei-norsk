@@ -1,0 +1,566 @@
+{
+ "id": "B2-M27-L03",
+ "level": "B2",
+ "module": 27,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Jeg søker herved om …: Anträge stellen",
+ "objectives": [
+  "Formelle Anträge an Behörden, Arbeitgeber oder Schulen schreiben",
+  "Einen Antrag überzeugend begründen",
+  "Die Begriffe innvilge, avslå, permisjon, tillatelse, støtte verwenden"
+ ],
+ "prerequisites": [
+  "B2-M27-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-soknad-tillatelse",
+   "title": "Anträge: Aufbau und Begründung",
+   "explanation": [
+    "Einleitung: Jeg søker herved om … (Hiermit beantrage ich …) – søke om permisjon (Freistellung), studiestøtte, byggetillatelse, oppholdstillatelse, fritak (Befreiung), utsettelse (Aufschub).",
+    "Begründung: Søknaden begrunnes med at … – Bakgrunnen for søknaden er … – Dette er nødvendig fordi … – Jeg oppfyller vilkårene, fordi … (erfülle die Voraussetzungen)",
+    "Konkrete Angaben: tidsrom (fra … til …), beløp, adresse, gårds- og bruksnummer (Grundstücksnummer) usw.",
+    "Antwort der Behörde: Søknaden er innvilget (bewilligt) / avslått (abgelehnt) / delvis innvilget. – Søknaden er under behandling.",
+    "Schluss: Jeg håper på en positiv behandling av søknaden. – Dokumentasjon følger vedlagt."
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "søke om",
+      "beantragen"
+     ],
+     [
+      "innvilge",
+      "bewilligen"
+     ],
+     [
+      "avslå",
+      "ablehnen"
+     ],
+     [
+      "vilkår",
+      "Voraussetzung, Bedingung"
+     ],
+     [
+      "permisjon",
+      "Freistellung, Urlaub"
+     ],
+     [
+      "fritak",
+      "Befreiung"
+     ],
+     [
+      "utsettelse",
+      "Aufschub"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg søker herved om ulønnet permisjon fra 1. september til 31. desember.",
+     "de": "Hiermit beantrage ich unbezahlten Urlaub vom 1. September bis 31. Dezember."
+    },
+    {
+     "no": "Søknaden begrunnes med at jeg skal ta videreutdanning.",
+     "de": "Der Antrag wird damit begründet, dass ich eine Weiterbildung machen werde."
+    },
+    {
+     "no": "Søknaden ble delvis innvilget.",
+     "de": "Der Antrag wurde teilweise bewilligt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg søker herved for permisjon.",
+     "right": "Jeg søker herved om permisjon.",
+     "why": "søke om."
+    },
+    {
+     "wrong": "Søknaden ble innvilgt.",
+     "right": "Søknaden ble innvilget.",
+     "why": "innvilget."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "permisjon",
+   "gender": "m",
+   "translation": "Freistellung, (Sonder-)Urlaub",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "permisjonen",
+    "indefPl": "permisjoner",
+    "defPl": "permisjonene"
+   },
+   "example": "Hun har permisjon i et år.",
+   "exampleTranslation": "Sie ist ein Jahr lang freigestellt."
+  },
+  {
+   "word": "tillatelse",
+   "gender": "m",
+   "translation": "Genehmigung, Erlaubnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tillatelsen",
+    "indefPl": "tillatelser",
+    "defPl": "tillatelsene"
+   },
+   "example": "Du trenger tillatelse fra kommunen.",
+   "exampleTranslation": "Du brauchst eine Genehmigung der Gemeinde."
+  },
+  {
+   "word": "vilkår",
+   "gender": "n",
+   "translation": "Voraussetzung, Bedingung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vilkåret",
+    "indefPl": "vilkår",
+    "defPl": "vilkårene"
+   },
+   "example": "Du oppfyller ikke vilkårene.",
+   "exampleTranslation": "Du erfüllst die Voraussetzungen nicht."
+  },
+  {
+   "word": "fritak",
+   "gender": "n",
+   "translation": "Befreiung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fritaket",
+    "indefPl": "fritak",
+    "defPl": "fritakene"
+   },
+   "example": "Han søkte om fritak fra eksamen.",
+   "exampleTranslation": "Er beantragte eine Befreiung von der Prüfung."
+  },
+  {
+   "word": "utsettelse",
+   "gender": "m",
+   "translation": "Aufschub",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utsettelsen",
+    "indefPl": "utsettelser",
+    "defPl": "utsettelsene"
+   },
+   "example": "Kan jeg få utsettelse på innleveringen?",
+   "exampleTranslation": "Kann ich einen Aufschub für die Abgabe bekommen?"
+  },
+  {
+   "word": "studiestøtte",
+   "gender": "m",
+   "translation": "Studienförderung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Lånekassen gir studiestøtte.",
+   "exampleTranslation": "Die staatliche Ausbildungskasse gewährt Studienförderung."
+  },
+  {
+   "word": "innvilge",
+   "translation": "bewilligen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innvilger",
+    "preteritum": "innvilget",
+    "perfektum": "har innvilget"
+   },
+   "example": "Søknaden er innvilget.",
+   "exampleTranslation": "Der Antrag ist bewilligt."
+  },
+  {
+   "word": "oppfylle",
+   "translation": "erfüllen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppfyller",
+    "preteritum": "oppfylte",
+    "perfektum": "har oppfylt"
+   },
+   "example": "Jeg oppfyller alle vilkårene.",
+   "exampleTranslation": "Ich erfülle alle Voraussetzungen."
+  },
+  {
+   "word": "søke om",
+   "translation": "beantragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "søker om",
+    "preteritum": "søkte om",
+    "perfektum": "har søkt om"
+   },
+   "example": "Vi har søkt om byggetillatelse.",
+   "exampleTranslation": "Wir haben eine Baugenehmigung beantragt."
+  },
+  {
+   "word": "under behandling",
+   "translation": "in Bearbeitung",
+   "partOfSpeech": "phrase",
+   "example": "Søknaden din er under behandling.",
+   "exampleTranslation": "Dein Antrag ist in Bearbeitung."
+  },
+  {
+   "word": "begrunnes med at",
+   "translation": "wird damit begründet, dass",
+   "partOfSpeech": "phrase",
+   "example": "Søknaden begrunnes med at moren min er syk.",
+   "exampleTranslation": "Der Antrag wird damit begründet, dass meine Mutter krank ist."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Bakgrunnen for søknaden er at jeg skal flytte til Tromsø.",
+   "de": "Der Hintergrund des Antrags ist, dass ich nach Tromsø ziehen werde."
+  },
+  {
+   "no": "Jeg oppfyller vilkårene, fordi jeg har bodd i Norge i tre år.",
+   "de": "Ich erfülle die Voraussetzungen, weil ich seit drei Jahren in Norwegen wohne."
+  },
+  {
+   "no": "Søknaden ble avslått fordi den kom for sent.",
+   "de": "Der Antrag wurde abgelehnt, weil er zu spät kam."
+  },
+  {
+   "no": "Jeg håper på en positiv behandling av søknaden.",
+   "de": "Ich hoffe auf eine positive Bearbeitung des Antrags."
+  },
+  {
+   "no": "Dokumentasjon følger vedlagt.",
+   "de": "Unterlagen liegen bei."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M27-L03-E01",
+   "type": "reading",
+   "title": "Søknad om utsettelse",
+   "text": [
+    {
+     "no": "Til Universitetet i Oslo, eksamenskontoret.",
+     "de": "An die Universität Oslo, Prüfungsamt."
+    },
+    {
+     "no": "Jeg søker herved om utsettelse av innleveringsfristen for masteroppgaven min fra 15. mai til 15. august.",
+     "de": "Hiermit beantrage ich einen Aufschub der Abgabefrist meiner Masterarbeit vom 15. Mai auf den 15. August."
+    },
+    {
+     "no": "Søknaden begrunnes med at jeg har vært sykmeldt i seks uker i vår etter en operasjon.",
+     "de": "Der Antrag wird damit begründet, dass ich im Frühjahr nach einer Operation sechs Wochen krankgeschrieben war."
+    },
+    {
+     "no": "Ifølge reglementet kan studenter få utsettelse ved dokumentert sykdom, så jeg mener at jeg oppfyller vilkårene.",
+     "de": "Laut Prüfungsordnung können Studierende bei nachgewiesener Krankheit einen Aufschub bekommen, also meine ich, dass ich die Voraussetzungen erfülle."
+    },
+    {
+     "no": "Sykmeldingen følger vedlagt. Jeg håper på en positiv behandling av søknaden.",
+     "de": "Die Krankschreibung liegt bei. Ich hoffe auf eine positive Bearbeitung des Antrags."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was wird beantragt?",
+     "options": [
+      "Ein Aufschub der Abgabefrist",
+      "Studienförderung",
+      "Eine Befreiung von der Prüfung"
+     ],
+     "answer": "Ein Aufschub der Abgabefrist"
+    },
+    {
+     "q": "Wie wird der Antrag begründet?",
+     "options": [
+      "Mit einer Krankheit",
+      "Mit einem Umzug",
+      "Mit einem Job"
+     ],
+     "answer": "Mit einer Krankheit"
+    },
+    {
+     "q": "Was liegt bei?",
+     "options": [
+      "Die Krankschreibung",
+      "Die Masterarbeit",
+      "Ein Mietvertrag"
+     ],
+     "answer": "Die Krankschreibung"
+    }
+   ]
+  },
+  {
+   "id": "B2-M27-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg søker herved ___ permisjon.",
+   "sentenceTranslation": "Hiermit beantrage ich eine Freistellung.",
+   "options": [
+    "om",
+    "for",
+    "på"
+   ],
+   "answer": "om",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E03",
+   "type": "choose_word",
+   "sentence": "Søknaden er ___.",
+   "sentenceTranslation": "Der Antrag ist bewilligt.",
+   "options": [
+    "innvilget",
+    "innvilgt",
+    "innvilge"
+   ],
+   "answer": "innvilget",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E04",
+   "type": "choose_word",
+   "sentence": "Du oppfyller ikke ___.",
+   "sentenceTranslation": "Du erfüllst die Voraussetzungen nicht.",
+   "options": [
+    "vilkårene",
+    "vilkår",
+    "vilkåret"
+   ],
+   "answer": "vilkårene",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E05",
+   "type": "choose_word",
+   "sentence": "Søknaden ___ med at moren min er syk.",
+   "sentenceTranslation": "Der Antrag wird damit begründet, dass meine Mutter krank ist.",
+   "options": [
+    "begrunnes",
+    "begrunner",
+    "begrunnet"
+   ],
+   "answer": "begrunnes",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E06",
+   "type": "choose_word",
+   "sentence": "Søknaden din er under ___.",
+   "sentenceTranslation": "Dein Antrag ist in Bearbeitung.",
+   "options": [
+    "behandling",
+    "behandlet",
+    "handling"
+   ],
+   "answer": "behandling",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E07",
+   "type": "choose_word",
+   "sentence": "Kan jeg få ___ på innleveringen?",
+   "sentenceTranslation": "Kann ich einen Aufschub für die Abgabe bekommen?",
+   "options": [
+    "utsettelse",
+    "utsetting",
+    "utsatt"
+   ],
+   "answer": "utsettelse",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Søknaden ble delvis innvilget»?",
+   "questionLang": "de",
+   "options": [
+    "Der Antrag wurde teilweise bewilligt.",
+    "Der Antrag wurde abgelehnt.",
+    "Der Antrag ist in Bearbeitung."
+   ],
+   "answer": "Der Antrag wurde teilweise bewilligt.",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E09",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was braucht man, um in Norwegen ein Gartenhaus über einer bestimmten Größe zu bauen?",
+   "questionLang": "de",
+   "options": [
+    "byggetillatelse",
+    "permisjon",
+    "fritak"
+   ],
+   "answer": "byggetillatelse",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg søker herved for studiestøtte.",
+   "accepted": [
+    "Jeg søker herved om studiestøtte."
+   ],
+   "errorKind": "preposition",
+   "explanation": "søke om.",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E11",
+   "type": "fix_error",
+   "question": "Søknaden ble innvilgt i går.",
+   "accepted": [
+    "Søknaden ble innvilget i går."
+   ],
+   "errorKind": "spelling",
+   "explanation": "innvilget.",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E12",
+   "type": "fix_error",
+   "question": "Jeg oppfyller vilkårene fordi har jeg bodd her lenge.",
+   "accepted": [
+    "Jeg oppfyller vilkårene fordi jeg har bodd her lenge."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Subjekt vor Verb.",
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E13",
+   "type": "translate_to_no",
+   "question": "Wir haben eine Baugenehmigung beantragt.",
+   "accepted": [
+    "Vi har søkt om byggetillatelse.",
+    "Vi har søkt om en byggetillatelse."
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E14",
+   "type": "translate_to_no",
+   "question": "Ich erfülle alle Voraussetzungen.",
+   "accepted": [
+    "Jeg oppfyller alle vilkårene.",
+    "Jeg oppfyller alle vilkår."
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E15",
+   "type": "translate_to_no",
+   "question": "Der Antrag wurde abgelehnt, weil er zu spät kam.",
+   "accepted": [
+    "Søknaden ble avslått fordi den kom for sent.",
+    "Søknaden ble avslått fordi den kom inn for sent."
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E16",
+   "type": "translate_to_de",
+   "question": "Bakgrunnen for søknaden er at jeg skal flytte til Tromsø.",
+   "accepted": [
+    "Der Hintergrund des Antrags ist, dass ich nach Tromsø ziehen werde."
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E17",
+   "type": "word_input",
+   "question": "bewilligen",
+   "accepted": [
+    "innvilge"
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E18",
+   "type": "word_input",
+   "question": "Voraussetzung",
+   "accepted": [
+    "vilkår"
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E19",
+   "type": "word_input",
+   "question": "Genehmigung",
+   "accepted": [
+    "tillatelse"
+   ],
+   "rule": "B2-soknad-tillatelse"
+  },
+  {
+   "id": "B2-M27-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Bis wann soll die Frist verschoben werden?",
+   "audio": "Jeg søker om utsettelse fra 15. mai til 15. august.",
+   "options": [
+    "Bis 15. August",
+    "Bis 15. Mai",
+    "Bis Weihnachten"
+   ],
+   "answer": "Bis 15. August"
+  },
+  {
+   "id": "B2-M27-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange war die Person krankgeschrieben?",
+   "audio": "Jeg har vært sykmeldt i seks uker i vår.",
+   "options": [
+    "Sechs Wochen",
+    "Sechs Tage",
+    "Sechs Monate"
+   ],
+   "answer": "Sechs Wochen"
+  },
+  {
+   "id": "B2-M27-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg søker herved om ulønnet permisjon.",
+   "explanation": "Hiermit beantrage ich unbezahlten Urlaub."
+  },
+  {
+   "id": "B2-M27-L03-E23",
+   "type": "dictation",
+   "audio": "Søknaden begrunnes med at jeg skal ta videreutdanning.",
+   "explanation": "Der Antrag wird damit begründet, dass ich eine Weiterbildung machen werde."
+  },
+  {
+   "id": "B2-M27-L03-E24",
+   "type": "write_letter",
+   "task": "Schreibe an deine Arbeitgeberin einen Antrag auf drei Monate unbezahlte Freistellung (90–110 Wörter), weil du deinen kranken Vater in Deutschland pflegen willst. Nenne Zeitraum, Begründung und biete eine Übergabe an.",
+   "useWords": [
+    "jeg søker herved om",
+    "fra … til",
+    "søknaden begrunnes med at",
+    "vedlagt",
+    "jeg håper på en positiv behandling"
+   ],
+   "sample": "Søknad om ulønnet permisjon. Jeg søker herved om ulønnet permisjon fra 1. februar til 30. april 2026. Søknaden begrunnes med at faren min, som bor i Hamburg, har fått en alvorlig diagnose og trenger hjelp i hverdagen den nærmeste tiden. Jeg er hans eneste barn. Jeg har jobbet i bedriften i seks år og har ikke hatt permisjon tidligere. Før permisjonen vil jeg sørge for en grundig overlevering til kollegene mine, og jeg er tilgjengelig på e-post ved behov. Legeerklæring følger vedlagt. Jeg håper på en positiv behandling av søknaden. Med vennlig hilsen Katrin Weber",
+   "criteria": [
+    "Klarer Antrag.",
+    "Begründung.",
+    "Konkrete Angaben."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B2-M27-L03-E25",
+   "type": "speak_record",
+   "text": "Jeg søker herved om permisjon fra første februar til trettiende april.",
+   "translation": "Hiermit beantrage ich eine Freistellung vom ersten Februar bis zum dreißigsten April."
+  }
+ ]
+}

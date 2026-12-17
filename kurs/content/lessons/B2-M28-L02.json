@@ -1,0 +1,586 @@
+{
+ "id": "B2-M28-L02",
+ "level": "B2",
+ "module": 28,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Påstand, begrunnelse, belegg: Argumente aufbauen",
+ "objectives": [
+  "Argumente vollständig aufbauen (Behauptung, Begründung, Beleg)",
+  "Gegenargumente aufgreifen und entkräften",
+  "Absätze im Hauptteil logisch ordnen"
+ ],
+ "prerequisites": [
+  "B2-M28-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-drofting",
+   "title": "Argumentieren und Gegenargumente entkräften",
+   "explanation": [
+    "Ein vollständiges Argument: påstand (Behauptung) + begrunnelse (Begründung) + belegg (Beleg: Zahl, Studie, Beispiel). Ein Absatz = ein Argument.",
+    "Beispiel: Mobilforbud kan gi bedre konsentrasjon (påstand), fordi elevene ikke blir forstyrret av varsler (begrunnelse). En studie fra … viste at … (belegg).",
+    "Gegenargument aufgreifen: Motstandere vil kanskje hevde at … – Et vanlig motargument er at … – Noen vil innvende at … (einwenden)",
+    "Entkräften: Dette argumentet holder likevel ikke, fordi … (hält nicht) – Det er riktig at …, men det betyr ikke at … – Dette veies opp av … (wird aufgewogen durch)",
+    "Ordnung: das stärkste Argument zuletzt oder zuerst; erst die Gegenseite, dann die eigene (dann bleibt die eigene Seite im Gedächtnis)."
+   ],
+   "table": {
+    "head": [
+     "Baustein",
+     "Formulierung"
+    ],
+    "rows": [
+     [
+      "påstand",
+      "Et viktig argument er at …"
+     ],
+     [
+      "begrunnelse",
+      "Grunnen er at … / fordi …"
+     ],
+     [
+      "belegg",
+      "Dette bekreftes av … / For eksempel …"
+     ],
+     [
+      "motargument",
+      "Noen vil innvende at …"
+     ],
+     [
+      "tilbakevisning",
+      "Dette argumentet holder ikke, fordi …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Et viktig argument for flyavgift er at den kan redusere utslippene.",
+     "de": "Ein wichtiges Argument für eine Flugabgabe ist, dass sie die Emissionen senken kann."
+    },
+    {
+     "no": "Noen vil innvende at avgiften rammer folk i distriktene hardest.",
+     "de": "Manche werden einwenden, dass die Abgabe Menschen auf dem Land am härtesten trifft."
+    },
+    {
+     "no": "Dette argumentet holder likevel ikke helt, fordi inntektene kan brukes til billigere tog.",
+     "de": "Dieses Argument greift trotzdem nicht ganz, weil die Einnahmen für günstigere Züge genutzt werden können."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mobil er dårlig. Punktum.",
+     "right": "Mobilbruk i timene kan svekke konsentrasjonen, fordi varsler forstyrrer. En studie fra 2023 viste …",
+     "why": "Begründung und Beleg fehlen."
+    },
+    {
+     "wrong": "Noen vil innvende om at …",
+     "right": "Noen vil innvende at …",
+     "why": "innvende at."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "påstand",
+   "gender": "m",
+   "translation": "Behauptung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "påstanden",
+    "indefPl": "påstander",
+    "defPl": "påstandene"
+   },
+   "example": "Påstanden må begrunnes.",
+   "exampleTranslation": "Die Behauptung muss begründet werden."
+  },
+  {
+   "word": "belegg",
+   "gender": "n",
+   "translation": "Beleg",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "belegget",
+    "indefPl": "belegg",
+    "defPl": "beleggene"
+   },
+   "example": "Har du belegg for det?",
+   "exampleTranslation": "Hast du einen Beleg dafür?"
+  },
+  {
+   "word": "motargument",
+   "gender": "n",
+   "translation": "Gegenargument",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "motargumentet",
+    "indefPl": "motargumenter",
+    "defPl": "motargumentene"
+   },
+   "example": "Ta med minst ett motargument.",
+   "exampleTranslation": "Nimm mindestens ein Gegenargument auf."
+  },
+  {
+   "word": "avsnitt",
+   "gender": "n",
+   "translation": "Absatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avsnittet",
+    "indefPl": "avsnitt",
+    "defPl": "avsnittene"
+   },
+   "example": "Hvert avsnitt har ett hovedpoeng.",
+   "exampleTranslation": "Jeder Absatz hat einen Hauptpunkt."
+  },
+  {
+   "word": "motstander",
+   "gender": "m",
+   "translation": "Gegner(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "motstanderen",
+    "indefPl": "motstandere",
+    "defPl": "motstanderne"
+   },
+   "example": "Motstanderne er skeptiske.",
+   "exampleTranslation": "Die Gegner sind skeptisch."
+  },
+  {
+   "word": "tilhenger",
+   "gender": "m",
+   "translation": "Befürworter(in), Anhänger(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilhengeren",
+    "indefPl": "tilhengere",
+    "defPl": "tilhengerne"
+   },
+   "example": "Tilhengerne peker på miljøet.",
+   "exampleTranslation": "Die Befürworter verweisen auf die Umwelt."
+  },
+  {
+   "word": "innvende",
+   "translation": "einwenden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innvender",
+    "preteritum": "innvendte",
+    "perfektum": "har innvendt"
+   },
+   "example": "Noen vil innvende at det er for dyrt.",
+   "exampleTranslation": "Manche werden einwenden, dass es zu teuer ist."
+  },
+  {
+   "word": "holde",
+   "translation": "halten; stichhaltig sein",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "holder",
+    "preteritum": "holdt",
+    "perfektum": "har holdt"
+   },
+   "example": "Argumentet holder ikke.",
+   "exampleTranslation": "Das Argument ist nicht stichhaltig."
+  },
+  {
+   "word": "underbygge",
+   "translation": "untermauern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "underbygger",
+    "preteritum": "underbygde",
+    "perfektum": "har underbygd"
+   },
+   "example": "Underbygg påstanden med et eksempel.",
+   "exampleTranslation": "Untermauere die Behauptung mit einem Beispiel."
+  },
+  {
+   "word": "tilbakevise",
+   "translation": "widerlegen, zurückweisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tilbakeviser",
+    "preteritum": "tilbakeviste",
+    "perfektum": "har tilbakevist"
+   },
+   "example": "Hun tilbakeviste motargumentet.",
+   "exampleTranslation": "Sie widerlegte das Gegenargument."
+  },
+  {
+   "word": "veies opp av",
+   "translation": "aufgewogen werden durch",
+   "partOfSpeech": "phrase",
+   "example": "Ulempene veies opp av fordelene.",
+   "exampleTranslation": "Die Nachteile werden durch die Vorteile aufgewogen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Grunnen er at elevene blir forstyrret av varsler.",
+   "de": "Der Grund ist, dass die Schüler durch Benachrichtigungen gestört werden."
+  },
+  {
+   "no": "Dette bekreftes av en studie fra Universitetet i Stavanger.",
+   "de": "Das wird durch eine Studie der Universität Stavanger bestätigt."
+  },
+  {
+   "no": "Det er riktig at tog er tregt, men det betyr ikke at vi ikke kan gjøre det raskere.",
+   "de": "Es stimmt, dass der Zug langsam ist, aber das bedeutet nicht, dass wir ihn nicht schneller machen können."
+  },
+  {
+   "no": "Et vanlig motargument er at forbud sjelden virker.",
+   "de": "Ein häufiges Gegenargument ist, dass Verbote selten wirken."
+  },
+  {
+   "no": "Det sterkeste argumentet er likevel helse.",
+   "de": "Das stärkste Argument ist dennoch die Gesundheit."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M28-L02-E01",
+   "type": "reading",
+   "title": "Et hoveddelsavsnitt",
+   "text": [
+    {
+     "no": "Et viktig argument for mobilforbud er at elevene konsentrerer seg bedre.",
+     "de": "Ein wichtiges Argument für ein Handyverbot ist, dass sich die Schüler besser konzentrieren."
+    },
+    {
+     "no": "Grunnen er at hvert varsel avbryter tankene, og det tar tid å komme tilbake til oppgaven.",
+     "de": "Der Grund ist, dass jede Benachrichtigung die Gedanken unterbricht, und es dauert, zur Aufgabe zurückzufinden."
+    },
+    {
+     "no": "Dette bekreftes av en studie fra 2023, der elever uten mobil fikk bedre resultater i matematikk.",
+     "de": "Das wird durch eine Studie von 2023 bestätigt, in der Schüler ohne Handy bessere Ergebnisse in Mathematik erzielten."
+    },
+    {
+     "no": "Noen vil innvende at elevene må lære å bruke teknologi ansvarlig.",
+     "de": "Manche werden einwenden, dass die Schüler lernen müssen, Technologie verantwortungsvoll zu nutzen."
+    },
+    {
+     "no": "Det er riktig, men det kan de lære med skolens PC-er, ikke med en mobil full av sosiale medier.",
+     "de": "Das stimmt, aber das können sie mit den Schul-PCs lernen, nicht mit einem Handy voller sozialer Medien."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist die Behauptung?",
+     "options": [
+      "Schüler konzentrieren sich ohne Handy besser.",
+      "Handys sind teuer.",
+      "Schüler brauchen Handys."
+     ],
+     "answer": "Schüler konzentrieren sich ohne Handy besser."
+    },
+    {
+     "q": "Was ist der Beleg?",
+     "options": [
+      "Eine Studie von 2023",
+      "Eine Meinung des Lehrers",
+      "Ein Zitat"
+     ],
+     "answer": "Eine Studie von 2023"
+    },
+    {
+     "q": "Wie wird das Gegenargument entkräftet?",
+     "options": [
+      "Verantwortung kann man mit Schul-PCs lernen.",
+      "Es wird ignoriert.",
+      "Es wird akzeptiert."
+     ],
+     "answer": "Verantwortung kann man mit Schul-PCs lernen."
+    }
+   ]
+  },
+  {
+   "id": "B2-M28-L02-E02",
+   "type": "choose_word",
+   "sentence": "Noen vil ___ at det er for dyrt.",
+   "sentenceTranslation": "Manche werden einwenden, dass es zu teuer ist.",
+   "options": [
+    "innvende",
+    "innvender",
+    "vende inn"
+   ],
+   "answer": "innvende",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E03",
+   "type": "choose_word",
+   "sentence": "Argumentet ___ ikke.",
+   "sentenceTranslation": "Das Argument ist nicht stichhaltig.",
+   "options": [
+    "holder",
+    "holdt",
+    "hold"
+   ],
+   "answer": "holder",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E04",
+   "type": "choose_word",
+   "sentence": "Har du ___ for det?",
+   "sentenceTranslation": "Hast du einen Beleg dafür?",
+   "options": [
+    "belegg",
+    "belegget",
+    "bevis for"
+   ],
+   "answer": "belegg",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E05",
+   "type": "choose_word",
+   "sentence": "Ulempene veies ___ av fordelene.",
+   "sentenceTranslation": "Die Nachteile werden durch die Vorteile aufgewogen.",
+   "options": [
+    "opp",
+    "ut",
+    "ned"
+   ],
+   "answer": "opp",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E06",
+   "type": "choose_word",
+   "sentence": "___ påstanden med et eksempel.",
+   "sentenceTranslation": "Untermauere die Behauptung mit einem Beispiel.",
+   "options": [
+    "Underbygg",
+    "Underbygge",
+    "Bygg under"
+   ],
+   "answer": "Underbygg",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hvert ___ har ett hovedpoeng.",
+   "sentenceTranslation": "Jeder Absatz hat einen Hauptpunkt.",
+   "options": [
+    "avsnitt",
+    "avsnittet",
+    "avsnitter"
+   ],
+   "answer": "avsnitt",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E08",
+   "type": "build_sentence",
+   "question": "Manche werden einwenden, dass es zu teuer ist.",
+   "tokens": [
+    "Noen",
+    "vil",
+    "innvende",
+    "at",
+    "det",
+    "er",
+    "for",
+    "dyrt",
+    "."
+   ],
+   "distractors": [
+    "om",
+    "det vil"
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E09",
+   "type": "choose_word",
+   "prompt": "Baustein",
+   "question": "Welcher Satz ist ein Beleg?",
+   "questionLang": "de",
+   "options": [
+    "En undersøkelse fra SSB viser at 70 prosent er enige.",
+    "Jeg synes det er bra.",
+    "Alle vet at det stemmer."
+   ],
+   "answer": "En undersøkelse fra SSB viser at 70 prosent er enige.",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E10",
+   "type": "choose_word",
+   "prompt": "Aufbau",
+   "question": "Welche Reihenfolge ist im Hauptteil oft am wirkungsvollsten?",
+   "questionLang": "de",
+   "options": [
+    "Erst das Gegenargument, dann das eigene stärkste Argument",
+    "Nur eigene Argumente",
+    "Erst die Meinung, dann nichts"
+   ],
+   "answer": "Erst das Gegenargument, dann das eigene stärkste Argument",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E11",
+   "type": "fix_error",
+   "question": "Noen vil innvende om at det er urettferdig.",
+   "accepted": [
+    "Noen vil innvende at det er urettferdig."
+   ],
+   "errorKind": "extra",
+   "explanation": "innvende at.",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E12",
+   "type": "fix_error",
+   "question": "Dette argumentet holder ikke, fordi det holder ikke.",
+   "accepted": [
+    "Dette argumentet holder ikke, fordi det bygger på gamle tall."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Echte Begründung nötig.",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E13",
+   "type": "fix_error",
+   "question": "Det er riktig at tog er tregt, men det betyr ikke at vi ikke kan ikke bygge raskere tog.",
+   "accepted": [
+    "Det er riktig at tog er tregt, men det betyr ikke at vi ikke kan bygge raskere tog."
+   ],
+   "errorKind": "extra",
+   "explanation": "Doppelte Verneinung.",
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E14",
+   "type": "translate_to_no",
+   "question": "Die Behauptung muss begründet werden.",
+   "accepted": [
+    "Påstanden må begrunnes.",
+    "Påstanden må bli begrunnet."
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E15",
+   "type": "translate_to_no",
+   "question": "Nimm mindestens ein Gegenargument auf.",
+   "accepted": [
+    "Ta med minst ett motargument."
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E16",
+   "type": "translate_to_no",
+   "question": "Das wird durch eine Studie bestätigt.",
+   "accepted": [
+    "Dette bekreftes av en studie.",
+    "Det blir bekreftet av en studie."
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E17",
+   "type": "translate_to_de",
+   "question": "Det er riktig at tog er tregt, men det betyr ikke at vi ikke kan gjøre det raskere.",
+   "accepted": [
+    "Es stimmt, dass der Zug langsam ist, aber das bedeutet nicht, dass wir ihn nicht schneller machen können."
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E18",
+   "type": "word_input",
+   "question": "Behauptung",
+   "accepted": [
+    "påstand"
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E19",
+   "type": "word_input",
+   "question": "Gegenargument",
+   "accepted": [
+    "motargument"
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E20",
+   "type": "word_input",
+   "question": "einwenden",
+   "accepted": [
+    "innvende"
+   ],
+   "rule": "B2-drofting"
+  },
+  {
+   "id": "B2-M28-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was unterbricht laut Text die Gedanken?",
+   "audio": "Hvert varsel avbryter tankene.",
+   "options": [
+    "Jede Benachrichtigung",
+    "Jeder Lehrer",
+    "Jede Pause"
+   ],
+   "answer": "Jede Benachrichtigung"
+  },
+  {
+   "id": "B2-M28-L02-E22",
+   "type": "listen_choice",
+   "prompt": "In welchem Fach waren die Ergebnisse besser?",
+   "audio": "Elever uten mobil fikk bedre resultater i matematikk.",
+   "options": [
+    "Mathematik",
+    "Norwegisch",
+    "Sport"
+   ],
+   "answer": "Mathematik"
+  },
+  {
+   "id": "B2-M28-L02-E23",
+   "type": "dictation",
+   "audio": "Noen vil innvende at avgiften rammer folk i distriktene.",
+   "explanation": "Manche werden einwenden, dass die Abgabe Menschen auf dem Land trifft."
+  },
+  {
+   "id": "B2-M28-L02-E24",
+   "type": "dictation",
+   "audio": "Dette argumentet holder likevel ikke helt.",
+   "explanation": "Dieses Argument greift trotzdem nicht ganz."
+  },
+  {
+   "id": "B2-M28-L02-E25",
+   "type": "write_essay",
+   "task": "Schreibe zwei Absätze des Hauptteils (130–160 Wörter) zum Thema «Sollte Fliegen innerhalb Norwegens teurer werden?»: Absatz 1 mit einem vollständigen Argument (Behauptung, Begründung, Beleg), Absatz 2 mit einem Gegenargument und seiner Entkräftung.",
+   "useWords": [
+    "et viktig argument er at",
+    "grunnen er at",
+    "dette bekreftes av",
+    "noen vil innvende at",
+    "dette argumentet holder ikke"
+   ],
+   "sample": "Et viktig argument for høyere flyavgift er at den kan redusere utslippene. Grunnen er at pris påvirker hvor ofte vi reiser: Når flybilletten blir dyrere, velger flere å ta toget eller å la være å reise. Dette bekreftes av erfaringer fra Sverige, der antall innenlandsreiser med fly gikk ned etter at flyskatten ble innført. – Noen vil innvende at en slik avgift rammer folk i distriktene hardest. I Nord-Norge finnes det ofte ingen jernbane, og flyet er eneste realistiske alternativ. Dette argumentet er viktig, men det holder ikke som grunn til å droppe avgiften. Staten kan nemlig gjøre unntak for ruter uten alternativ, eller bruke inntektene til å gjøre togbilletter billigere der det finnes tog. Slik kan avgiften bli både effektiv og rettferdig.",
+   "criteria": [
+    "Vollständiges Argument.",
+    "Gegenargument fair dargestellt.",
+    "Überzeugende Entkräftung."
+   ],
+   "minWords": 110
+  },
+  {
+   "id": "B2-M28-L02-E26",
+   "type": "speak_record",
+   "text": "Noen vil innvende at det er urettferdig, men dette argumentet holder ikke.",
+   "translation": "Manche werden einwenden, dass es ungerecht ist, aber dieses Argument greift nicht."
+  }
+ ]
+}

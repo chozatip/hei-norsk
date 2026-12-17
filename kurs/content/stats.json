@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T06:48:39.774Z",
- "lessons": 306,
- "uniqueWords": 2319,
- "handExercises": 6858,
+ "generatedAt": "2026-12-17T07:05:53.664Z",
+ "lessons": 321,
+ "uniqueWords": 2418,
+ "handExercises": 7238,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 563,
-  "choose_word": 1711,
+  "listen_choice": 593,
+  "choose_word": 1826,
   "listen_input": 44,
-  "speak_record": 315,
-  "open_question": 107,
-  "word_input": 545,
-  "fix_error": 710,
+  "speak_record": 330,
+  "open_question": 109,
+  "word_input": 590,
+  "fix_error": 753,
   "choose_translation": 8,
-  "dictation": 582,
-  "translate_to_de": 257,
-  "translate_to_no": 929,
-  "build_sentence": 122,
-  "dialogue_continue": 94,
-  "dialogue_build": 27,
-  "write_message": 45,
+  "dictation": 612,
+  "translate_to_de": 275,
+  "translate_to_no": 973,
+  "build_sentence": 123,
+  "dialogue_continue": 98,
+  "dialogue_build": 28,
+  "write_message": 46,
   "describe_situation": 44,
-  "choose_preposition": 72,
+  "choose_preposition": 77,
   "gap_fill": 27,
-  "reading": 124,
+  "reading": 134,
   "verb_conjugation": 134,
   "noun_form": 41,
-  "retell": 20,
-  "make_question": 177,
+  "retell": 25,
+  "make_question": 182,
   "make_negation": 10,
   "adjective_agreement": 57,
   "change_tense": 37,
-  "write_essay": 36,
-  "write_letter": 20
+  "write_essay": 38,
+  "write_letter": 24
  },
  "byLevel": {
   "A1": {
@@ -126,7 +126,7 @@
    "exercises": 2247
   },
   "B2": {
-   "lessons": 75,
+   "lessons": 90,
    "modules": [
     1,
     2,
@@ -152,10 +152,15 @@
     22,
     23,
     24,
-    25
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
    ],
-   "words": 741,
-   "exercises": 1921
+   "words": 881,
+   "exercises": 2301
   }
  },
  "lessonList": [
@@ -2300,6 +2305,111 @@
    "words": 11,
    "exercises": 25,
    "dialogues": 1
+  },
+  {
+   "id": "B2-M26-L01",
+   "title": "Møtes på halvveien: Verhandeln",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M26-L02",
+   "title": "Jeg har krav på …: Reklamieren mit Rechten",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M26-L03",
+   "title": "Hva skal til?: Zwischen Streitenden vermitteln",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M27-L01",
+   "title": "Jeg viser til …: Briefe an Behörden",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M27-L02",
+   "title": "Jeg klager herved på vedtaket: Widerspruch einlegen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M27-L03",
+   "title": "Jeg søker herved om …: Anträge stellen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M28-L01",
+   "title": "Innledning og problemstilling: den Essay eröffnen",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M28-L02",
+   "title": "Påstand, begrunnelse, belegg: Argumente aufbauen",
+   "words": 11,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M28-L03",
+   "title": "Alt i alt: Schluss und sprachlicher Feinschliff",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M29-L01",
+   "title": "Sammendrag: Sachtexte zusammenfassen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M29-L02",
+   "title": "Hun sa at hun skulle komme dagen etter: Gespräche wiedergeben",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M29-L03",
+   "title": "Kort fortalt: Mündlich nacherzählen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M30-L01",
+   "title": "Øst, vest, nord og Trøndelag: Dialektgruppen",
+   "words": 11,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M30-L02",
+   "title": "Ka, kæm og kordan: Dialektwörter erkennen",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M30-L03",
+   "title": "Kjekk i Bergen, kjekk i Oslo: Dialekte im Alltag",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
   }
  ]
 }

@@ -1,0 +1,548 @@
+{
+ "id": "B2-M29-L02",
+ "level": "B2",
+ "module": 29,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hun sa at hun skulle komme dagen etter: Gespräche wiedergeben",
+ "objectives": [
+  "Gespräche mit der richtigen Zeitverschiebung wiedergeben",
+  "Zeit- und Ortsangaben in der indirekten Rede anpassen (i går → dagen før)",
+  "Entscheiden, wann man die Zeit verschiebt und wann nicht"
+ ],
+ "prerequisites": [
+  "B2-M29-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-tidsforskyvning",
+   "title": "Zeitverschiebung bei der Wiedergabe",
+   "explanation": [
+    "Steht das Einleitungsverb in der Vergangenheit (sa, fortalte, spurte), wird die Zeit meist «nach hinten» verschoben: er → var, har vært → hadde vært, kommer → kom, skal → skulle, vil → ville, kan → kunne.",
+    "«Jeg er syk.» → Hun sa at hun var syk. – «Jeg har ringt.» → Han sa at han hadde ringt. – «Vi skal reise.» → De sa at de skulle reise.",
+    "Ausnahme: Ist etwas immer noch wahr, darf das Präsens bleiben: Han sa at han bor i Bergen. (wohnt dort immer noch) – Læreren sa at jorda er rund.",
+    "Zeit- und Ortsangaben anpassen, wenn man später/woanders erzählt: i dag → den dagen – i går → dagen før – i morgen → dagen etter – nå → da – her → der – denne uka → den uka – neste år → året etter.",
+    "Pronomen anpassen: «Jeg ringer deg.» → Hun sa at hun skulle ringe meg."
+   ],
+   "table": {
+    "head": [
+     "Direkt",
+     "Indirekt (später erzählt)"
+    ],
+    "rows": [
+     [
+      "i dag",
+      "den dagen"
+     ],
+     [
+      "i går",
+      "dagen før"
+     ],
+     [
+      "i morgen",
+      "dagen etter"
+     ],
+     [
+      "nå",
+      "da"
+     ],
+     [
+      "her",
+      "der"
+     ],
+     [
+      "er",
+      "var"
+     ],
+     [
+      "har gjort",
+      "hadde gjort"
+     ],
+     [
+      "skal",
+      "skulle"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "«Jeg kommer i morgen.» → Hun sa at hun skulle komme dagen etter.",
+     "de": "«Ich komme morgen.» → Sie sagte, dass sie am nächsten Tag kommen würde."
+    },
+    {
+     "no": "«Jeg har vært her før.» → Han sa at han hadde vært der før.",
+     "de": "«Ich war schon einmal hier.» → Er sagte, dass er schon einmal dort gewesen sei."
+    },
+    {
+     "no": "«Vi bor i Tromsø.» → De fortalte at de bor i Tromsø. (immer noch)",
+     "de": "«Wir wohnen in Tromsø.» → Sie erzählten, dass sie in Tromsø wohnen. (immer noch)"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hun sa at hun kommer i morgen (Erzählung eine Woche später).",
+     "right": "Hun sa at hun skulle komme dagen etter.",
+     "why": "Zeit und Angabe anpassen."
+    },
+    {
+     "wrong": "Han sa at han har vært syk i går.",
+     "right": "Han sa at han hadde vært syk dagen før.",
+     "why": "Plusquamperfekt + dagen før."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fortelle",
+   "translation": "erzählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forteller",
+    "preteritum": "fortalte",
+    "perfektum": "har fortalt"
+   },
+   "example": "Hun fortalte at hun hadde flyttet.",
+   "exampleTranslation": "Sie erzählte, dass sie umgezogen war."
+  },
+  {
+   "word": "nevne",
+   "translation": "erwähnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "nevner",
+    "preteritum": "nevnte",
+    "perfektum": "har nevnt"
+   },
+   "example": "Han nevnte at han skulle slutte.",
+   "exampleTranslation": "Er erwähnte, dass er aufhören würde."
+  },
+  {
+   "word": "forsikre",
+   "translation": "versichern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsikrer",
+    "preteritum": "forsikret",
+    "perfektum": "har forsikret"
+   },
+   "example": "Hun forsikret meg om at alt var i orden.",
+   "exampleTranslation": "Sie versicherte mir, dass alles in Ordnung war."
+  },
+  {
+   "word": "love",
+   "translation": "versprechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lover",
+    "preteritum": "lovet",
+    "perfektum": "har lovet"
+   },
+   "example": "Han lovet at han skulle ringe.",
+   "exampleTranslation": "Er versprach, dass er anrufen würde."
+  },
+  {
+   "word": "spørre",
+   "translation": "fragen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "spør",
+    "preteritum": "spurte",
+    "perfektum": "har spurt"
+   },
+   "example": "Hun spurte om jeg hadde tid.",
+   "exampleTranslation": "Sie fragte, ob ich Zeit hätte."
+  },
+  {
+   "word": "påpeke",
+   "translation": "darauf hinweisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påpeker",
+    "preteritum": "påpekte",
+    "perfektum": "har påpekt"
+   },
+   "example": "Legen påpekte at det var viktig å hvile.",
+   "exampleTranslation": "Die Ärztin wies darauf hin, dass es wichtig sei, sich auszuruhen."
+  },
+  {
+   "word": "dagen før",
+   "translation": "am Tag zuvor",
+   "partOfSpeech": "phrase",
+   "example": "Han sa at han hadde vært syk dagen før.",
+   "exampleTranslation": "Er sagte, dass er am Tag zuvor krank gewesen war."
+  },
+  {
+   "word": "dagen etter",
+   "translation": "am nächsten Tag",
+   "partOfSpeech": "phrase",
+   "example": "Hun lovet å komme dagen etter.",
+   "exampleTranslation": "Sie versprach, am nächsten Tag zu kommen."
+  },
+  {
+   "word": "den dagen",
+   "translation": "an jenem Tag",
+   "partOfSpeech": "phrase",
+   "example": "Han sa at han var trøtt den dagen.",
+   "exampleTranslation": "Er sagte, dass er an jenem Tag müde war."
+  },
+  {
+   "word": "året etter",
+   "translation": "im folgenden Jahr",
+   "partOfSpeech": "phrase",
+   "example": "De sa at de skulle gifte seg året etter.",
+   "exampleTranslation": "Sie sagten, dass sie im folgenden Jahr heiraten würden."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hun spurte om jeg kunne hjelpe henne dagen etter.",
+   "de": "Sie fragte, ob ich ihr am nächsten Tag helfen könnte."
+  },
+  {
+   "no": "Sjefen sa at møtet var flyttet til uka etter.",
+   "de": "Der Chef sagte, dass die Besprechung auf die folgende Woche verschoben worden war."
+  },
+  {
+   "no": "De fortalte at de hadde bodd der i ti år.",
+   "de": "Sie erzählten, dass sie dort zehn Jahre gewohnt hatten."
+  },
+  {
+   "no": "Han lovet at han skulle betale tilbake pengene.",
+   "de": "Er versprach, dass er das Geld zurückzahlen würde."
+  },
+  {
+   "no": "Læreren minnet oss på at prøven er på fredag.",
+   "de": "Die Lehrerin erinnerte uns daran, dass der Test am Freitag ist."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva sa hun?",
+   "situation": "Mari erzählt ihrem Mann eine Woche später von einem Telefonat mit der Vermieterin.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mari",
+    "B": "Erik"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Hva sa utleieren egentlig da hun ringte forrige uke?",
+     "translation": "Was hat die Vermieterin eigentlich gesagt, als sie letzte Woche angerufen hat?"
+    },
+    {
+     "speaker": "A",
+     "text": "Hun sa at hun skulle komme for å se på vannlekkasjen dagen etter.",
+     "translation": "Sie sagte, dass sie am nächsten Tag kommen würde, um sich das Wasserleck anzusehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Men hun kom jo aldri.",
+     "translation": "Aber sie ist ja nie gekommen."
+    },
+    {
+     "speaker": "A",
+     "text": "Nei. Hun hadde også sagt at rørleggeren hadde vært der uka før, men det stemmer ikke.",
+     "translation": "Nein. Sie hatte auch gesagt, dass der Klempner in der Woche davor da gewesen war, aber das stimmt nicht."
+    },
+    {
+     "speaker": "B",
+     "text": "Og leia? Sa hun noe om den?",
+     "translation": "Und die Miete? Hat sie etwas dazu gesagt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, hun nevnte at leia skulle øke året etter, men at hun ville gi oss beskjed i god tid.",
+     "translation": "Ja, sie erwähnte, dass die Miete im folgenden Jahr steigen würde, aber dass sie uns rechtzeitig Bescheid geben würde."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M29-L02-E01",
+   "type": "choose_word",
+   "sentence": "«Jeg er syk.» → Hun sa at hun ___ syk.",
+   "sentenceTranslation": "«Ich bin krank.» → Sie sagte, dass sie krank sei.",
+   "options": [
+    "var",
+    "er",
+    "har vært"
+   ],
+   "answer": "var",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E02",
+   "type": "choose_word",
+   "sentence": "«Jeg har ringt.» → Han sa at han ___ ringt.",
+   "sentenceTranslation": "«Ich habe angerufen.» → Er sagte, dass er angerufen habe.",
+   "options": [
+    "hadde",
+    "har",
+    "skulle"
+   ],
+   "answer": "hadde",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E03",
+   "type": "choose_word",
+   "sentence": "«Vi skal reise.» → De sa at de ___ reise.",
+   "sentenceTranslation": "«Wir werden reisen.» → Sie sagten, dass sie reisen würden.",
+   "options": [
+    "skulle",
+    "skal",
+    "ville ha"
+   ],
+   "answer": "skulle",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E04",
+   "type": "choose_word",
+   "sentence": "«Jeg kommer i morgen.» → Hun sa at hun skulle komme ___.",
+   "sentenceTranslation": "«Ich komme morgen.» → Sie sagte, sie würde am nächsten Tag kommen.",
+   "options": [
+    "dagen etter",
+    "i morgen",
+    "dagen før"
+   ],
+   "answer": "dagen etter",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E05",
+   "type": "choose_word",
+   "sentence": "«Jeg var der i går.» → Han sa at han hadde vært der ___.",
+   "sentenceTranslation": "«Ich war gestern dort.» → Er sagte, er sei am Tag zuvor dort gewesen.",
+   "options": [
+    "dagen før",
+    "i går",
+    "dagen etter"
+   ],
+   "answer": "dagen før",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E06",
+   "type": "choose_word",
+   "sentence": "«Jeg kan hjelpe.» → Hun sa at hun ___ hjelpe.",
+   "sentenceTranslation": "«Ich kann helfen.» → Sie sagte, dass sie helfen könne.",
+   "options": [
+    "kunne",
+    "kan",
+    "kunnet"
+   ],
+   "answer": "kunne",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E07",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "«Jeg flytter til Oslo neste år.» – Gib es wieder (Erzählung viel später): Hun sa at …",
+   "questionNote": "skulle + året etter.",
+   "accepted": [
+    "Hun sa at hun skulle flytte til Oslo året etter.",
+    "Hun sa at hun flyttet til Oslo året etter."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E08",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "«Vi har bodd her i ti år.» – Gib es wieder: De fortalte at …",
+   "questionNote": "hadde bodd + der.",
+   "accepted": [
+    "De fortalte at de hadde bodd der i ti år."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E09",
+   "type": "choose_word",
+   "prompt": "Regel",
+   "question": "Wann darf in der indirekten Rede das Präsens bleiben?",
+   "questionLang": "de",
+   "options": [
+    "Wenn die Aussage immer noch gilt",
+    "Nie",
+    "Immer"
+   ],
+   "answer": "Wenn die Aussage immer noch gilt",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E10",
+   "type": "fix_error",
+   "question": "Han sa at han har vært syk i går.",
+   "accepted": [
+    "Han sa at han hadde vært syk dagen før."
+   ],
+   "errorKind": "form",
+   "explanation": "Zeitverschiebung + dagen før.",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E11",
+   "type": "fix_error",
+   "question": "Hun sa at hun skulle komme i morgen. (eine Woche später erzählt)",
+   "accepted": [
+    "Hun sa at hun skulle komme dagen etter."
+   ],
+   "errorKind": "word",
+   "explanation": "i morgen → dagen etter.",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E12",
+   "type": "fix_error",
+   "question": "Hun spurte om jeg har tid.",
+   "accepted": [
+    "Hun spurte om jeg hadde tid."
+   ],
+   "errorKind": "form",
+   "explanation": "Zeitverschiebung.",
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E13",
+   "type": "translate_to_no",
+   "question": "Er versprach, dass er anrufen würde.",
+   "accepted": [
+    "Han lovet at han skulle ringe.",
+    "Han lovte at han skulle ringe."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E14",
+   "type": "translate_to_no",
+   "question": "Sie fragte, ob ich Zeit hätte.",
+   "accepted": [
+    "Hun spurte om jeg hadde tid."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E15",
+   "type": "translate_to_no",
+   "question": "Sie erzählten, dass sie dort zehn Jahre gewohnt hatten.",
+   "accepted": [
+    "De fortalte at de hadde bodd der i ti år."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E16",
+   "type": "translate_to_de",
+   "question": "Sjefen sa at møtet var flyttet til uka etter.",
+   "accepted": [
+    "Der Chef sagte, dass die Besprechung auf die folgende Woche verschoben worden war.",
+    "Die Chefin sagte, die Besprechung sei auf die Woche danach verschoben worden."
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E17",
+   "type": "word_input",
+   "question": "erwähnen",
+   "accepted": [
+    "nevne"
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E18",
+   "type": "word_input",
+   "question": "versichern",
+   "accepted": [
+    "forsikre"
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E19",
+   "type": "word_input",
+   "question": "am nächsten Tag",
+   "accepted": [
+    "dagen etter"
+   ],
+   "rule": "B2-tidsforskyvning"
+  },
+  {
+   "id": "B2-M29-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wann wollte die Vermieterin kommen?",
+   "audio": "Hun sa at hun skulle komme for å se på vannlekkasjen dagen etter.",
+   "options": [
+    "Am nächsten Tag",
+    "Am Tag zuvor",
+    "Im nächsten Jahr"
+   ],
+   "answer": "Am nächsten Tag"
+  },
+  {
+   "id": "B2-M29-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was soll im folgenden Jahr passieren?",
+   "audio": "Hun nevnte at leia skulle øke året etter.",
+   "options": [
+    "Die Miete steigt.",
+    "Sie verkauft die Wohnung.",
+    "Der Klempner kommt."
+   ],
+   "answer": "Die Miete steigt."
+  },
+  {
+   "id": "B2-M29-L02-E22",
+   "type": "dictation",
+   "audio": "Hun sa at hun skulle komme dagen etter.",
+   "explanation": "Sie sagte, dass sie am nächsten Tag kommen würde."
+  },
+  {
+   "id": "B2-M29-L02-E23",
+   "type": "dictation",
+   "audio": "Han fortalte at han hadde bodd der i ti år.",
+   "explanation": "Er erzählte, dass er dort zehn Jahre gewohnt hatte."
+  },
+  {
+   "id": "B2-M29-L02-E24",
+   "type": "retell",
+   "task": "Gib dieses Gespräch von letzter Woche in indirekter Rede wieder (60–80 Wörter). Sjef: «Jeg er fornøyd med deg. Du har gjort en god jobb i år. Neste år skal du få mer ansvar, og i morgen sender jeg deg en ny kontrakt. Kan du begynne i det nye teamet her i januar?»",
+   "useWords": [
+    "sa at",
+    "hadde gjort",
+    "året etter",
+    "dagen etter",
+    "spurte om",
+    "der"
+   ],
+   "sample": "Sjefen min sa at hun var fornøyd med meg, og at jeg hadde gjort en god jobb det året. Hun fortalte at jeg skulle få mer ansvar året etter, og at hun skulle sende meg en ny kontrakt dagen etter. Til slutt spurte hun om jeg kunne begynne i det nye teamet der i januar. Jeg ble selvfølgelig veldig glad.",
+   "criteria": [
+    "Zeitverschiebung.",
+    "Zeit- und Ortsangaben angepasst.",
+    "Pronomen angepasst."
+   ],
+   "text": [
+    "Jeg er fornøyd med deg.",
+    "Du har gjort en god jobb i år.",
+    "Neste år skal du få mer ansvar, og i morgen sender jeg deg en ny kontrakt.",
+    "Kan du begynne i det nye teamet her i januar?"
+   ]
+  },
+  {
+   "id": "B2-M29-L02-E25",
+   "type": "speak_record",
+   "text": "Hun sa at hun skulle komme dagen etter, men hun kom aldri.",
+   "translation": "Sie sagte, dass sie am nächsten Tag kommen würde, aber sie kam nie."
+  }
+ ]
+}

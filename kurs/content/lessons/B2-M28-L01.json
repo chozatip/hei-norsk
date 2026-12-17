@@ -1,0 +1,554 @@
+{
+ "id": "B2-M28-L01",
+ "level": "B2",
+ "module": 28,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Innledning og problemstilling: den Essay eröffnen",
+ "objectives": [
+  "Eine Einleitung mit Einstieg, Hintergrund und Fragestellung schreiben",
+  "Eine klare «problemstilling» formulieren",
+  "Zentrale Begriffe kurz definieren"
+ ],
+ "prerequisites": [
+  "B2-M27-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-innledning",
+   "title": "Die Einleitung eines argumentierenden Textes",
+   "explanation": [
+    "Eine gute innledning hat drei Teile: 1. Anslag (Einstieg, weckt Interesse) – 2. Bakgrunn (warum ist das Thema aktuell?) – 3. Problemstilling (die Frage, die der Text untersucht).",
+    "Anslag-Möglichkeiten: en overraskende fakta («Hver nordmann kaster 40 kilo mat i året.») – et spørsmål – et sitat – en kort situasjon.",
+    "Problemstilling: I denne teksten vil jeg drøfte om … (erörtern, ob) – Spørsmålet er om … – Jeg vil se nærmere på hvilke fordeler og ulemper … – Er det riktig at …?",
+    "Begriffe klären: Med «hjemmekontor» mener jeg her … – Begrepet … brukes om …",
+    "Unterschied: drøfte = erörtern (beide Seiten, offener Schluss) ↔ argumentere for = eine Seite vertreten. Im norwegischen Schulsystem ist «drøftende tekst» sehr verbreitet.",
+    "Vermeiden: «I denne teksten skal jeg skrive om …» (zu banal) und gleich in der Einleitung die eigene Meinung ausbreiten."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Funktion",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "anslag",
+      "Interesse wecken",
+      "Hver nordmann kaster 40 kilo mat i året."
+     ],
+     [
+      "bakgrunn",
+      "Aktualität",
+      "Debatten om matsvinn har blusset opp."
+     ],
+     [
+      "problemstilling",
+      "Fragestellung",
+      "I denne teksten vil jeg drøfte om …"
+     ],
+     [
+      "begrep",
+      "Definition",
+      "Med matsvinn mener jeg …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hver nordmann kaster i snitt 40 kilo mat i året.",
+     "de": "Jeder Norweger wirft im Schnitt 40 Kilo Lebensmittel im Jahr weg."
+    },
+    {
+     "no": "I denne teksten vil jeg drøfte om butikkene bør tvinges til å gi bort mat som ikke blir solgt.",
+     "de": "In diesem Text möchte ich erörtern, ob die Läden gezwungen werden sollten, nicht verkaufte Lebensmittel abzugeben."
+    },
+    {
+     "no": "Med «matsvinn» mener jeg mat som kunne vært spist, men som blir kastet.",
+     "de": "Mit «Lebensmittelverschwendung» meine ich Essen, das hätte gegessen werden können, aber weggeworfen wird."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I denne teksten skal jeg skrive om mobil.",
+     "right": "I denne teksten vil jeg drøfte om mobiltelefoner bør forbys i skolen.",
+     "why": "Konkrete Fragestellung."
+    },
+    {
+     "wrong": "Jeg vil drøfte at skolen bør …",
+     "right": "Jeg vil drøfte om skolen bør …",
+     "why": "drøfte om (ob)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "innledning",
+   "gender": "m",
+   "translation": "Einleitung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innledningen",
+    "indefPl": "innledninger",
+    "defPl": "innledningene",
+    "defSgAlt": "innledninga"
+   },
+   "example": "Innledningen skal vekke interesse.",
+   "exampleTranslation": "Die Einleitung soll Interesse wecken."
+  },
+  {
+   "word": "problemstilling",
+   "gender": "m",
+   "translation": "Fragestellung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "problemstillingen",
+    "indefPl": "problemstillinger",
+    "defPl": "problemstillingene",
+    "defSgAlt": "problemstillinga"
+   },
+   "example": "Problemstillingen må være tydelig.",
+   "exampleTranslation": "Die Fragestellung muss klar sein."
+  },
+  {
+   "word": "anslag",
+   "gender": "n",
+   "translation": "Einstieg (in einen Text)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "anslaget",
+    "indefPl": "anslag",
+    "defPl": "anslagene"
+   },
+   "example": "Et godt anslag fanger leseren.",
+   "exampleTranslation": "Ein guter Einstieg fesselt den Leser."
+  },
+  {
+   "word": "begrep",
+   "gender": "n",
+   "translation": "Begriff",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "begrepet",
+    "indefPl": "begreper",
+    "defPl": "begrepene"
+   },
+   "example": "Forklar begrepet kort.",
+   "exampleTranslation": "Erkläre den Begriff kurz."
+  },
+  {
+   "word": "bakgrunn",
+   "gender": "m",
+   "translation": "Hintergrund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "bakgrunnen",
+    "indefPl": "bakgrunner",
+    "defPl": "bakgrunnene"
+   },
+   "example": "Gi litt bakgrunn for temaet.",
+   "exampleTranslation": "Gib etwas Hintergrund zum Thema."
+  },
+  {
+   "word": "drøfte",
+   "translation": "erörtern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drøfter",
+    "preteritum": "drøftet",
+    "perfektum": "har drøftet"
+   },
+   "example": "I teksten drøfter jeg fordeler og ulemper.",
+   "exampleTranslation": "Im Text erörtere ich Vor- und Nachteile."
+  },
+  {
+   "word": "vekke",
+   "translation": "wecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vekker",
+    "preteritum": "vekket",
+    "perfektum": "har vekket"
+   },
+   "example": "Spørsmålet vekker nysgjerrighet.",
+   "exampleTranslation": "Die Frage weckt Neugier."
+  },
+  {
+   "word": "definere",
+   "translation": "definieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "definerer",
+    "preteritum": "definerte",
+    "perfektum": "har definert"
+   },
+   "example": "Det er vanskelig å definere lykke.",
+   "exampleTranslation": "Es ist schwer, Glück zu definieren."
+  },
+  {
+   "word": "aktuell",
+   "translation": "aktuell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "aktuelt",
+    "plural": "aktuelle"
+   },
+   "example": "Temaet er svært aktuelt.",
+   "exampleTranslation": "Das Thema ist sehr aktuell."
+  },
+  {
+   "word": "se nærmere på",
+   "translation": "genauer betrachten",
+   "partOfSpeech": "phrase",
+   "example": "Jeg vil se nærmere på argumentene.",
+   "exampleTranslation": "Ich möchte die Argumente genauer betrachten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Debatten om skjermbruk har blusset opp igjen etter en ny rapport.",
+   "de": "Die Debatte über Bildschirmnutzung ist nach einem neuen Bericht wieder aufgeflammt."
+  },
+  {
+   "no": "Spørsmålet er om forbudet faktisk vil gi bedre læring.",
+   "de": "Die Frage ist, ob das Verbot tatsächlich zu besserem Lernen führt."
+  },
+  {
+   "no": "Begrepet «bærekraft» brukes om mye forskjellig.",
+   "de": "Der Begriff «Nachhaltigkeit» wird für vieles Verschiedene verwendet."
+  },
+  {
+   "no": "Tenk deg at du våkner en morgen og internett er borte.",
+   "de": "Stell dir vor, du wachst eines Morgens auf und das Internet ist weg."
+  },
+  {
+   "no": "Jeg vil se nærmere på hvilke fordeler og ulemper et slikt forbud har.",
+   "de": "Ich möchte genauer betrachten, welche Vor- und Nachteile ein solches Verbot hat."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M28-L01-E01",
+   "type": "reading",
+   "title": "En innledning",
+   "text": [
+    {
+     "no": "«Legg vekk mobilen!» Dette er kanskje den setningen norske lærere sier oftest.",
+     "de": "«Leg das Handy weg!» Das ist vielleicht der Satz, den norwegische Lehrer am häufigsten sagen."
+    },
+    {
+     "no": "Fra høsten 2024 anbefaler regjeringen at skolene innfører mobilforbud, og mange kommuner har allerede fulgt rådet.",
+     "de": "Seit Herbst 2024 empfiehlt die Regierung den Schulen ein Handyverbot, und viele Gemeinden sind dem Rat bereits gefolgt."
+    },
+    {
+     "no": "Tilhengerne mener at elevene blir mer konsentrerte, mens motstanderne frykter at skolen ikke forbereder elevene på en digital hverdag.",
+     "de": "Die Befürworter meinen, dass die Schüler konzentrierter werden, während die Gegner befürchten, dass die Schule die Schüler nicht auf einen digitalen Alltag vorbereitet."
+    },
+    {
+     "no": "Med «mobilforbud» mener jeg her at mobilen skal ligge innelåst hele skoledagen.",
+     "de": "Mit «Handyverbot» meine ich hier, dass das Handy den ganzen Schultag eingeschlossen sein soll."
+    },
+    {
+     "no": "I denne teksten vil jeg drøfte om et slikt forbud gjør mer nytte enn skade.",
+     "de": "In diesem Text möchte ich erörtern, ob ein solches Verbot mehr nützt als schadet."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie beginnt die Einleitung?",
+     "options": [
+      "Mit einem Zitat",
+      "Mit einer Statistik",
+      "Mit einer Definition"
+     ],
+     "answer": "Mit einem Zitat"
+    },
+    {
+     "q": "Was wird definiert?",
+     "options": [
+      "Handyverbot",
+      "Digitaler Alltag",
+      "Konzentration"
+     ],
+     "answer": "Handyverbot"
+    },
+    {
+     "q": "Was ist die Fragestellung?",
+     "options": [
+      "Ob das Verbot mehr nützt als schadet",
+      "Wie viele Handys es gibt",
+      "Wer das Verbot erfunden hat"
+     ],
+     "answer": "Ob das Verbot mehr nützt als schadet"
+    }
+   ]
+  },
+  {
+   "id": "B2-M28-L01-E02",
+   "type": "choose_word",
+   "sentence": "I denne teksten vil jeg ___ om skolen bør forby mobil.",
+   "sentenceTranslation": "In diesem Text möchte ich erörtern, ob die Schule Handys verbieten soll.",
+   "options": [
+    "drøfte",
+    "drøfter",
+    "drøftet"
+   ],
+   "answer": "drøfte",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E03",
+   "type": "choose_preposition",
+   "sentence": "Jeg vil drøfte ___ forbudet er en god idé.",
+   "sentenceTranslation": "Ich möchte erörtern, ob das Verbot eine gute Idee ist.",
+   "options": [
+    "om",
+    "at",
+    "hvis"
+   ],
+   "answer": "om",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E04",
+   "type": "choose_word",
+   "sentence": "Et godt ___ fanger leseren.",
+   "sentenceTranslation": "Ein guter Einstieg fesselt den Leser.",
+   "options": [
+    "anslag",
+    "anslaget",
+    "avslag"
+   ],
+   "answer": "anslag",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ må være tydelig.",
+   "sentenceTranslation": "Die Fragestellung muss klar sein.",
+   "options": [
+    "Problemstillingen",
+    "Problemet",
+    "Problemstilling"
+   ],
+   "answer": "Problemstillingen",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E06",
+   "type": "choose_word",
+   "sentence": "Temaet er svært ___.",
+   "sentenceTranslation": "Das Thema ist sehr aktuell.",
+   "options": [
+    "aktuelt",
+    "aktuell",
+    "aktuelle"
+   ],
+   "answer": "aktuelt",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E07",
+   "type": "choose_word",
+   "sentence": "Jeg vil se ___ på argumentene.",
+   "sentenceTranslation": "Ich möchte die Argumente genauer betrachten.",
+   "options": [
+    "nærmere",
+    "nærme",
+    "nær"
+   ],
+   "answer": "nærmere",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E08",
+   "type": "choose_word",
+   "prompt": "Problemstilling",
+   "question": "Welche Fragestellung ist am besten?",
+   "questionLang": "de",
+   "options": [
+    "I denne teksten vil jeg drøfte om fire dagers arbeidsuke bør innføres i Norge.",
+    "I denne teksten skal jeg skrive om jobb.",
+    "Jobb er viktig."
+   ],
+   "answer": "I denne teksten vil jeg drøfte om fire dagers arbeidsuke bør innføres i Norge.",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E09",
+   "type": "choose_word",
+   "prompt": "Begriff",
+   "question": "Was bedeutet «drøfte»?",
+   "questionLang": "de",
+   "options": [
+    "erörtern (beide Seiten betrachten)",
+    "nur die eigene Meinung vertreten",
+    "zusammenfassen"
+   ],
+   "answer": "erörtern (beide Seiten betrachten)",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E10",
+   "type": "fix_error",
+   "question": "I denne teksten skal jeg skrive om miljø.",
+   "accepted": [
+    "I denne teksten vil jeg drøfte om flyskatt er et godt klimatiltak."
+   ],
+   "errorKind": "style",
+   "explanation": "Konkrete Fragestellung.",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg vil drøfte at mobilforbud er bra.",
+   "accepted": [
+    "Jeg vil drøfte om mobilforbud er bra."
+   ],
+   "errorKind": "word",
+   "explanation": "drøfte om (ob).",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E12",
+   "type": "fix_error",
+   "question": "Med «hjemmekontor» jeg mener å jobbe hjemme.",
+   "accepted": [
+    "Med «hjemmekontor» mener jeg å jobbe hjemme."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Verb an zweiter Stelle.",
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E13",
+   "type": "translate_to_no",
+   "question": "Die Einleitung soll Interesse wecken.",
+   "accepted": [
+    "Innledningen skal vekke interesse.",
+    "Innledningen bør vekke interesse."
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E14",
+   "type": "translate_to_no",
+   "question": "Erkläre den Begriff kurz.",
+   "accepted": [
+    "Forklar begrepet kort.",
+    "Forklar begrepet kort!"
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E15",
+   "type": "translate_to_no",
+   "question": "Die Frage ist, ob das Verbot funktioniert.",
+   "accepted": [
+    "Spørsmålet er om forbudet fungerer.",
+    "Spørsmålet er om forbudet virker."
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E16",
+   "type": "translate_to_de",
+   "question": "Begrepet «bærekraft» brukes om mye forskjellig.",
+   "accepted": [
+    "Der Begriff «Nachhaltigkeit» wird für vieles Verschiedene verwendet."
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E17",
+   "type": "word_input",
+   "question": "Einleitung",
+   "accepted": [
+    "innledning"
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E18",
+   "type": "word_input",
+   "question": "erörtern",
+   "accepted": [
+    "drøfte"
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E19",
+   "type": "word_input",
+   "question": "Fragestellung",
+   "accepted": [
+    "problemstilling"
+   ],
+   "rule": "B2-innledning"
+  },
+  {
+   "id": "B2-M28-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was empfiehlt die Regierung?",
+   "audio": "Regjeringen anbefaler at skolene innfører mobilforbud.",
+   "options": [
+    "Ein Handyverbot an Schulen",
+    "Mehr Tablets",
+    "Längere Schultage"
+   ],
+   "answer": "Ein Handyverbot an Schulen"
+  },
+  {
+   "id": "B2-M28-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was befürchten die Gegner?",
+   "audio": "Motstanderne frykter at skolen ikke forbereder elevene på en digital hverdag.",
+   "options": [
+    "Keine Vorbereitung auf den digitalen Alltag",
+    "Mehr Mobbing",
+    "Höhere Kosten"
+   ],
+   "answer": "Keine Vorbereitung auf den digitalen Alltag"
+  },
+  {
+   "id": "B2-M28-L01-E22",
+   "type": "dictation",
+   "audio": "I denne teksten vil jeg drøfte om et slikt forbud gjør mer nytte enn skade.",
+   "explanation": "In diesem Text möchte ich erörtern, ob ein solches Verbot mehr nützt als schadet."
+  },
+  {
+   "id": "B2-M28-L01-E23",
+   "type": "dictation",
+   "audio": "Med matsvinn mener jeg mat som kunne vært spist.",
+   "explanation": "Mit Lebensmittelverschwendung meine ich Essen, das hätte gegessen werden können."
+  },
+  {
+   "id": "B2-M28-L01-E24",
+   "type": "open_question",
+   "task": "Schreibe eine Einleitung (70–90 Wörter) zum Thema «Sollte Fliegen innerhalb Norwegens teurer werden?» mit Einstieg, Hintergrund, Begriffsklärung und Fragestellung.",
+   "useWords": [
+    "anslag",
+    "debatten",
+    "med … mener jeg",
+    "i denne teksten vil jeg drøfte om"
+   ],
+   "sample": "Oslo–Bergen tar 50 minutter med fly og nesten sju timer med tog. Det er ikke rart at nordmenn er blant dem i Europa som flyr mest. Samtidig står flytrafikken for en betydelig del av utslippene i transportsektoren, og debatten om en høyere flyavgift har blusset opp. Med «flyavgift» mener jeg her en ekstra skatt på hver flybillett innenlands. I denne teksten vil jeg drøfte om en slik avgift er et rettferdig og effektivt klimatiltak.",
+   "criteria": [
+    "Drei Teile.",
+    "Klare Fragestellung.",
+    "Keine Meinung vorweggenommen."
+   ]
+  },
+  {
+   "id": "B2-M28-L01-E25",
+   "type": "speak_record",
+   "text": "I denne teksten vil jeg drøfte om forbudet gjør mer nytte enn skade.",
+   "translation": "In diesem Text möchte ich erörtern, ob das Verbot mehr nützt als schadet."
+  }
+ ]
+}

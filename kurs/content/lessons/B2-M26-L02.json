@@ -1,0 +1,578 @@
+{
+ "id": "B2-M26-L02",
+ "level": "B2",
+ "module": 26,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Jeg har krav på …: Reklamieren mit Rechten",
+ "objectives": [
+  "Mündlich und schriftlich reklamieren und sich auf seine Rechte berufen",
+  "Die Begriffe des Verbraucherrechts kennen (reklamasjon, retting, omlevering, prisavslag, heving)",
+  "Bei Ablehnung bestimmt, aber höflich bleiben"
+ ],
+ "prerequisites": [
+  "B2-M26-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-reklamasjon",
+   "title": "Reklamation und Verbraucherrechte",
+   "explanation": [
+    "Reklamationsfrist in Norwegen (forbrukerkjøpsloven): 2 Jahre, bei Waren, die länger halten sollen (Handy, PC, Waschmaschine), 5 Jahre.",
+    "Ansprüche in Reihenfolge: retting (Reparatur) oder omlevering (Ersatzlieferung) – prisavslag (Preisminderung) – heving (Rücktritt vom Kauf, Geld zurück) – erstatning (Schadensersatz).",
+    "Wichtig: Angrerett (Widerrufsrecht, 14 Tage) gilt nur beim Online- oder Haustürkauf, nicht im Laden. Im Laden hat man bytterett (Umtausch) nur, wenn der Laden es anbietet.",
+    "Sich auf Rechte berufen: Ifølge forbrukerkjøpsloven har jeg krav på … – Varen har en mangel. (einen Mangel) – Jeg ber om at dere retter feilen innen rimelig tid.",
+    "Bei Ablehnung: Jeg forstår, men jeg er ikke enig. – Jeg vil gjerne snakke med en leder. – Ellers kommer jeg til å kontakte Forbrukerrådet. (sachlich, nicht drohend)"
+   ],
+   "table": {
+    "head": [
+     "Begriff",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "reklamasjon",
+      "Reklamation"
+     ],
+     [
+      "mangel",
+      "Mangel"
+     ],
+     [
+      "retting",
+      "Nachbesserung"
+     ],
+     [
+      "omlevering",
+      "Ersatzlieferung"
+     ],
+     [
+      "prisavslag",
+      "Preisminderung"
+     ],
+     [
+      "heving",
+      "Rücktritt vom Kauf"
+     ],
+     [
+      "angrerett",
+      "Widerrufsrecht"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Telefonen sluttet å virke etter 18 måneder, så jeg vil reklamere.",
+     "de": "Das Handy funktionierte nach 18 Monaten nicht mehr, also möchte ich reklamieren."
+    },
+    {
+     "no": "Ifølge forbrukerkjøpsloven har jeg fem års reklamasjonsrett på en PC.",
+     "de": "Laut Verbraucherkaufgesetz habe ich fünf Jahre Reklamationsrecht bei einem PC."
+    },
+    {
+     "no": "Hvis dere ikke kan reparere den, krever jeg heving av kjøpet.",
+     "de": "Wenn Sie es nicht reparieren können, verlange ich den Rücktritt vom Kauf."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har krav for å få pengene tilbake.",
+     "right": "Jeg har krav på å få pengene tilbake.",
+     "why": "krav på."
+    },
+    {
+     "wrong": "Garantien er bare ett år, så jeg har ingen rettigheter.",
+     "right": "Garantien er ett år, men reklamasjonsretten er to eller fem år.",
+     "why": "Garantie ≠ Reklamationsrecht."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "reklamasjon",
+   "gender": "m",
+   "translation": "Reklamation",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "reklamasjonen",
+    "indefPl": "reklamasjoner",
+    "defPl": "reklamasjonene"
+   },
+   "example": "Jeg har sendt en reklamasjon.",
+   "exampleTranslation": "Ich habe eine Reklamation geschickt."
+  },
+  {
+   "word": "mangel",
+   "gender": "m",
+   "translation": "Mangel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mangelen",
+    "indefPl": "mangler",
+    "defPl": "manglene"
+   },
+   "example": "Varen har en mangel.",
+   "exampleTranslation": "Die Ware hat einen Mangel."
+  },
+  {
+   "word": "kvittering",
+   "gender": "m",
+   "translation": "Quittung, Kassenbon",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvitteringen",
+    "indefPl": "kvitteringer",
+    "defPl": "kvitteringene"
+   },
+   "example": "Har du kvitteringen?",
+   "exampleTranslation": "Hast du den Kassenbon?"
+  },
+  {
+   "word": "garanti",
+   "gender": "m",
+   "translation": "Garantie",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "garantien",
+    "indefPl": "garantier",
+    "defPl": "garantiene"
+   },
+   "example": "Garantien gjelder i ett år.",
+   "exampleTranslation": "Die Garantie gilt ein Jahr."
+  },
+  {
+   "word": "angrerett",
+   "gender": "m",
+   "translation": "Widerrufsrecht",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Du har 14 dagers angrerett når du handler på nett.",
+   "exampleTranslation": "Du hast 14 Tage Widerrufsrecht, wenn du online einkaufst."
+  },
+  {
+   "word": "prisavslag",
+   "gender": "n",
+   "translation": "Preisminderung",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Vi kan tilby et prisavslag på 20 prosent.",
+   "exampleTranslation": "Wir können eine Preisminderung von 20 Prozent anbieten."
+  },
+  {
+   "word": "reklamere",
+   "translation": "reklamieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reklamerer",
+    "preteritum": "reklamerte",
+    "perfektum": "har reklamert"
+   },
+   "example": "Du må reklamere innen rimelig tid.",
+   "exampleTranslation": "Du musst innerhalb angemessener Zeit reklamieren."
+  },
+  {
+   "word": "reparere",
+   "translation": "reparieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "reparerer",
+    "preteritum": "reparerte",
+    "perfektum": "har reparert"
+   },
+   "example": "Kan dere reparere den?",
+   "exampleTranslation": "Können Sie es reparieren?"
+  },
+  {
+   "word": "heve",
+   "translation": "zurücktreten (vom Kauf); heben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hever",
+    "preteritum": "hevet",
+    "perfektum": "har hevet"
+   },
+   "example": "Jeg vil heve kjøpet.",
+   "exampleTranslation": "Ich möchte vom Kauf zurücktreten."
+  },
+  {
+   "word": "kreve",
+   "translation": "verlangen, fordern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "krever",
+    "preteritum": "krevde",
+    "perfektum": "har krevd"
+   },
+   "example": "Jeg krever pengene tilbake.",
+   "exampleTranslation": "Ich verlange das Geld zurück."
+  },
+  {
+   "word": "ha krav på",
+   "translation": "Anspruch haben auf",
+   "partOfSpeech": "phrase",
+   "example": "Du har krav på en ny vare.",
+   "exampleTranslation": "Du hast Anspruch auf eine neue Ware."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg kjøpte vaskemaskinen for tre år siden, og nå lekker den.",
+   "de": "Ich habe die Waschmaschine vor drei Jahren gekauft, und jetzt leckt sie."
+  },
+  {
+   "no": "Det er ikke en brukerfeil; det er en produksjonsfeil.",
+   "de": "Das ist kein Bedienungsfehler; es ist ein Herstellungsfehler."
+  },
+  {
+   "no": "Jeg ber om at dere retter feilen innen to uker.",
+   "de": "Ich bitte darum, dass Sie den Fehler innerhalb von zwei Wochen beheben."
+  },
+  {
+   "no": "Jeg forstår, men jeg er ikke enig. Kan jeg snakke med en leder?",
+   "de": "Ich verstehe, aber ich bin nicht einverstanden. Kann ich mit einer Führungskraft sprechen?"
+  },
+  {
+   "no": "Ellers kommer jeg til å kontakte Forbrukerrådet.",
+   "de": "Andernfalls werde ich mich an den Verbraucherrat wenden."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I butikken",
+   "situation": "Ein Kunde reklamiert einen defekten Laptop.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Butikk"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei. Jeg kjøpte denne PC-en her for to og et halvt år siden, og nå starter den ikke.",
+     "translation": "Hallo. Ich habe diesen PC vor zweieinhalb Jahren hier gekauft, und jetzt startet er nicht mehr."
+    },
+    {
+     "speaker": "B",
+     "text": "Beklager, men garantien er bare to år.",
+     "translation": "Tut mir leid, aber die Garantie beträgt nur zwei Jahre."
+    },
+    {
+     "speaker": "A",
+     "text": "Det forstår jeg, men ifølge forbrukerkjøpsloven har jeg fem års reklamasjonsrett på en PC.",
+     "translation": "Das verstehe ich, aber laut Verbraucherkaufgesetz habe ich fünf Jahre Reklamationsrecht bei einem PC."
+    },
+    {
+     "speaker": "B",
+     "text": "Det stemmer. Men da må vi sjekke at det ikke er en brukerfeil.",
+     "translation": "Das stimmt. Aber dann müssen wir prüfen, dass es kein Bedienungsfehler ist."
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Hvis det er en produksjonsfeil, ønsker jeg at dere reparerer den eller gir meg en ny.",
+     "translation": "Selbstverständlich. Wenn es ein Herstellungsfehler ist, möchte ich, dass Sie ihn reparieren oder mir einen neuen geben."
+    },
+    {
+     "speaker": "B",
+     "text": "Det ordner vi. Har du kvitteringen?",
+     "translation": "Das regeln wir. Haben Sie den Kassenbon?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M26-L02-E01",
+   "type": "choose_word",
+   "sentence": "Varen har en ___.",
+   "sentenceTranslation": "Die Ware hat einen Mangel.",
+   "options": [
+    "mangel",
+    "mangler",
+    "manglende"
+   ],
+   "answer": "mangel",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Du har krav ___ en ny vare.",
+   "sentenceTranslation": "Du hast Anspruch auf eine neue Ware.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg vil ___ kjøpet.",
+   "sentenceTranslation": "Ich möchte vom Kauf zurücktreten.",
+   "options": [
+    "heve",
+    "løfte",
+    "hente"
+   ],
+   "answer": "heve",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E04",
+   "type": "choose_word",
+   "sentence": "Du har 14 dagers ___ når du handler på nett.",
+   "sentenceTranslation": "Du hast 14 Tage Widerrufsrecht, wenn du online einkaufst.",
+   "options": [
+    "angrerett",
+    "byttetid",
+    "garanti"
+   ],
+   "answer": "angrerett",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E05",
+   "type": "choose_word",
+   "sentence": "Har du ___?",
+   "sentenceTranslation": "Hast du den Kassenbon?",
+   "options": [
+    "kvitteringen",
+    "kvittering",
+    "kvitteret"
+   ],
+   "answer": "kvitteringen",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg ___ pengene tilbake.",
+   "sentenceTranslation": "Ich verlange das Geld zurück.",
+   "options": [
+    "krever",
+    "kreve",
+    "krav"
+   ],
+   "answer": "krever",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E07",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wie lange ist die Reklamationsfrist für eine Waschmaschine in Norwegen?",
+   "questionLang": "de",
+   "options": [
+    "5 Jahre",
+    "1 Jahr",
+    "14 Tage"
+   ],
+   "answer": "5 Jahre",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E08",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wann gilt das «angrerett»?",
+   "questionLang": "de",
+   "options": [
+    "Beim Online-Kauf",
+    "Bei jedem Kauf im Laden",
+    "Nur bei Lebensmitteln"
+   ],
+   "answer": "Beim Online-Kauf",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg har krav for en ny telefon.",
+   "accepted": [
+    "Jeg har krav på en ny telefon."
+   ],
+   "errorKind": "preposition",
+   "explanation": "krav på.",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E10",
+   "type": "fix_error",
+   "question": "Garantien er ute, så jeg kan ikke reklamere.",
+   "accepted": [
+    "Garantien er ute, men jeg kan fortsatt reklamere."
+   ],
+   "errorKind": "meaning",
+   "explanation": "Reklamationsrecht gilt länger als Garantie.",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg vil reklamasjon på denne jakken.",
+   "accepted": [
+    "Jeg vil reklamere på denne jakken."
+   ],
+   "errorKind": "form",
+   "explanation": "Verb: reklamere.",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E12",
+   "type": "translate_to_no",
+   "question": "Können Sie es reparieren?",
+   "accepted": [
+    "Kan dere reparere den?",
+    "Kan dere reparere det?",
+    "Kan du reparere den?"
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E13",
+   "type": "translate_to_no",
+   "question": "Die Garantie gilt ein Jahr.",
+   "accepted": [
+    "Garantien gjelder i ett år.",
+    "Garantien gjelder ett år."
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ich habe eine Reklamation geschickt.",
+   "accepted": [
+    "Jeg har sendt en reklamasjon.",
+    "Jeg sendte en reklamasjon."
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E15",
+   "type": "translate_to_de",
+   "question": "Det er ikke en brukerfeil; det er en produksjonsfeil.",
+   "accepted": [
+    "Das ist kein Bedienungsfehler; es ist ein Herstellungsfehler."
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E16",
+   "type": "word_input",
+   "question": "Mangel",
+   "accepted": [
+    "mangel"
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E17",
+   "type": "word_input",
+   "question": "Preisminderung",
+   "accepted": [
+    "prisavslag"
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E18",
+   "type": "word_input",
+   "question": "Quittung",
+   "accepted": [
+    "kvittering"
+   ],
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Beklager, garantien er bare ett år.",
+     "translation": "Tut mir leid, die Garantie beträgt nur ein Jahr."
+    }
+   ],
+   "options": [
+    "Det forstår jeg, men reklamasjonsretten er to år.",
+    "Ok, ha det.",
+    "Da kjøper jeg en ny."
+   ],
+   "answer": "Det forstår jeg, men reklamasjonsretten er to år.",
+   "rule": "B2-reklamasjon"
+  },
+  {
+   "id": "B2-M26-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie alt ist der PC?",
+   "audio": "Jeg kjøpte denne PC-en for to og et halvt år siden.",
+   "options": [
+    "Zweieinhalb Jahre",
+    "Ein halbes Jahr",
+    "Fünf Jahre"
+   ],
+   "answer": "Zweieinhalb Jahre"
+  },
+  {
+   "id": "B2-M26-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was muss der Laden prüfen?",
+   "audio": "Vi må sjekke at det ikke er en brukerfeil.",
+   "options": [
+    "Dass es kein Bedienungsfehler ist",
+    "Ob der Kunde bezahlt hat",
+    "Ob der PC gestohlen ist"
+   ],
+   "answer": "Dass es kein Bedienungsfehler ist"
+  },
+  {
+   "id": "B2-M26-L02-E22",
+   "type": "dictation",
+   "audio": "Ifølge forbrukerkjøpsloven har jeg krav på retting eller omlevering.",
+   "explanation": "Laut Verbraucherkaufgesetz habe ich Anspruch auf Nachbesserung oder Ersatzlieferung."
+  },
+  {
+   "id": "B2-M26-L02-E23",
+   "type": "dictation",
+   "audio": "Jeg ber om at dere retter feilen innen to uker.",
+   "explanation": "Ich bitte darum, dass Sie den Fehler innerhalb von zwei Wochen beheben."
+  },
+  {
+   "id": "B2-M26-L02-E24",
+   "type": "write_letter",
+   "task": "Schreibe eine Reklamations-E-Mail (90–110 Wörter): Deine Waschmaschine (gekauft vor 3 Jahren für 7 990 kr) leckt. Der Laden hat am Telefon gesagt, die Garantie sei abgelaufen. Berufe dich auf dein Recht und stelle eine Forderung mit Frist.",
+   "useWords": [
+    "reklamasjon",
+    "forbrukerkjøpsloven",
+    "mangel",
+    "ha krav på",
+    "innen",
+    "Forbrukerrådet"
+   ],
+   "sample": "Emne: Reklamasjon – vaskemaskin kjøpt 12. mai 2022. Hei. Jeg kjøpte en vaskemaskin hos dere i mai 2022 for 7 990 kroner. Kvittering er vedlagt. Maskinen har nå begynt å lekke, selv om den er brukt normalt. Da jeg ringte, fikk jeg beskjed om at garantien er utløpt. Ifølge forbrukerkjøpsloven er reklamasjonsfristen imidlertid fem år for varer som skal vare lenge. Jeg har derfor krav på retting eller omlevering. Jeg ber om at dere reparerer maskinen innen tre uker. Hvis det ikke er mulig, krever jeg heving av kjøpet. Hvis jeg ikke hører fra dere, vil jeg kontakte Forbrukerrådet. Med vennlig hilsen Jonas Berg",
+   "criteria": [
+    "Sachverhalt.",
+    "Rechtsgrundlage.",
+    "Forderung mit Frist.",
+    "Höflich und bestimmt."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B2-M26-L02-E25",
+   "type": "speak_record",
+   "text": "Ifølge forbrukerkjøpsloven har jeg krav på at dere reparerer den.",
+   "translation": "Laut Verbraucherkaufgesetz habe ich Anspruch darauf, dass Sie es reparieren."
+  }
+ ]
+}
