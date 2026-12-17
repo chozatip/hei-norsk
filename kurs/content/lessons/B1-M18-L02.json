@@ -1,0 +1,546 @@
+{
+ "id": "B1-M18-L02",
+ "level": "B1",
+ "module": 18,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Imponert og skuffet: Eindrücke",
+ "objectives": [
+  "Gefühle und Eindrücke mit Partizipien beschreiben (imponert, skuffet, overrasket)",
+  "Das Partizip Präsens (-ende) als Adjektiv benutzen",
+  "Partizipien richtig beugen"
+ ],
+ "prerequisites": [
+  "B1-M18-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-partisipp-adj",
+   "title": "Partizipien als Adjektive",
+   "explanation": [
+    "Partizip Präsens -ende = wirkt so (aktiv): spennende (spannend), imponerende (beeindruckend), skuffende (enttäuschend), overraskende, irriterende. Unveränderlich: en spennende film, et spennende spill, spennende bøker.",
+    "Partizip Perfekt = man fühlt sich so (passiv): imponert, skuffet, overrasket, irritert, interessert.",
+    "Partizip Perfekt auf -et: unverändert im Neutrum, Plural/bestimmt -ede ODER -a: skuffet – skuffede. En skuffet kunde, skuffede kunder.",
+    "Partizip Perfekt auf -t/-d: Plural -e: imponert → imponerte, forelsket → forelskede, kjent → kjente.",
+    "Unterschied: Filmen var skuffende. (Der Film enttäuschte.) – Jeg var skuffet. (Ich war enttäuscht.)"
+   ],
+   "table": {
+    "head": [
+     "-ende (wirkt so)",
+     "Partizip (fühlt sich so)",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "spennende",
+      "spent",
+      "spente"
+     ],
+     [
+      "imponerende",
+      "imponert",
+      "imponerte"
+     ],
+     [
+      "skuffende",
+      "skuffet",
+      "skuffede"
+     ],
+     [
+      "overraskende",
+      "overrasket",
+      "overraskede"
+     ],
+     [
+      "irriterende",
+      "irritert",
+      "irriterte"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Utsikten var imponerende.",
+     "de": "Die Aussicht war beeindruckend."
+    },
+    {
+     "no": "Vi var imponerte over utsikten.",
+     "de": "Wir waren von der Aussicht beeindruckt."
+    },
+    {
+     "no": "Resultatet var skuffende, og spillerne var skuffede.",
+     "de": "Das Ergebnis war enttäuschend, und die Spieler waren enttäuscht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg var skuffende.",
+     "right": "Jeg var skuffet.",
+     "why": "Gefühl der Person → Partizip Perfekt."
+    },
+    {
+     "wrong": "spennendt",
+     "right": "spennende",
+     "why": "-ende ist unveränderlich."
+    },
+    {
+     "wrong": "Vi var imponert.",
+     "right": "Vi var imponerte.",
+     "why": "Plural -e."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "spennende",
+   "translation": "spannend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "spennende",
+    "plural": "spennende"
+   },
+   "example": "Det var en spennende kamp.",
+   "exampleTranslation": "Es war ein spannendes Spiel."
+  },
+  {
+   "word": "imponerende",
+   "translation": "beeindruckend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "imponerende",
+    "plural": "imponerende"
+   },
+   "example": "Fjorden er imponerende.",
+   "exampleTranslation": "Der Fjord ist beeindruckend."
+  },
+  {
+   "word": "imponert",
+   "translation": "beeindruckt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "imponert",
+    "plural": "imponerte"
+   },
+   "example": "Jeg er imponert over norsken din.",
+   "exampleTranslation": "Ich bin von deinem Norwegisch beeindruckt."
+  },
+  {
+   "word": "skuffet",
+   "translation": "enttäuscht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skuffet",
+    "plural": "skuffede"
+   },
+   "example": "Hun var skuffet over resultatet.",
+   "exampleTranslation": "Sie war vom Ergebnis enttäuscht."
+  },
+  {
+   "word": "overrasket",
+   "translation": "überrascht",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "overrasket",
+    "plural": "overraskede"
+   },
+   "example": "Vi ble overrasket over hvor varmt det var.",
+   "exampleTranslation": "Wir waren überrascht, wie warm es war."
+  },
+  {
+   "word": "irritert",
+   "translation": "genervt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "irritert",
+    "plural": "irriterte"
+   },
+   "example": "Han ble irritert på naboen.",
+   "exampleTranslation": "Er ärgerte sich über den Nachbarn."
+  },
+  {
+   "word": "overveldet",
+   "translation": "überwältigt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "overveldet",
+    "plural": "overveldede"
+   },
+   "example": "Jeg var helt overveldet.",
+   "exampleTranslation": "Ich war völlig überwältigt."
+  },
+  {
+   "word": "forventning",
+   "gender": "m",
+   "translation": "Erwartung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forventningen",
+    "indefPl": "forventninger",
+    "defPl": "forventningene"
+   },
+   "example": "Forventningene var høye.",
+   "exampleTranslation": "Die Erwartungen waren hoch."
+  },
+  {
+   "word": "utsikt",
+   "gender": "m",
+   "translation": "Aussicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utsikten",
+    "indefPl": "utsikter",
+    "defPl": "utsiktene"
+   },
+   "example": "Utsikten fra toppen er fantastisk.",
+   "exampleTranslation": "Die Aussicht vom Gipfel ist fantastisch."
+  },
+  {
+   "word": "gjøre inntrykk på",
+   "translation": "Eindruck machen auf",
+   "partOfSpeech": "phrase",
+   "example": "Byen gjorde stort inntrykk på oss.",
+   "exampleTranslation": "Die Stadt hat großen Eindruck auf uns gemacht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Konserten var overraskende god.",
+   "de": "Das Konzert war überraschend gut."
+  },
+  {
+   "no": "De overraskede gjestene begynte å le.",
+   "de": "Die überraschten Gäste fingen an zu lachen."
+  },
+  {
+   "no": "Det er irriterende når toget er forsinket.",
+   "de": "Es ist ärgerlich, wenn der Zug verspätet ist."
+  },
+  {
+   "no": "Vi var overveldet av all maten.",
+   "de": "Wir waren von dem vielen Essen überwältigt."
+  },
+  {
+   "no": "Nordlyset gjorde et sterkt inntrykk på barna.",
+   "de": "Das Nordlicht hat die Kinder stark beeindruckt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter turen til Preikestolen",
+   "situation": "Zwei Freunde erzählen von einem Ausflug.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Karin",
+    "B": "Jonas"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan var turen til Preikestolen?",
+     "translation": "Wie war der Ausflug zum Preikestolen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Utsikten var helt imponerende! Jeg var overveldet.",
+     "translation": "Die Aussicht war absolut beeindruckend! Ich war überwältigt."
+    },
+    {
+     "speaker": "A",
+     "text": "Var det mange folk der?",
+     "translation": "Waren viele Leute dort?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det var litt irriterende. Hundrevis av turister på toppen.",
+     "translation": "Ja, das war etwas nervig. Hunderte Touristen auf dem Gipfel."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvordan gikk det med barna?",
+     "translation": "Und wie lief es mit den Kindern?"
+    },
+    {
+     "speaker": "B",
+     "text": "De var overraskende sprekere enn oss! Vi var ganske imponerte.",
+     "translation": "Sie waren überraschend fitter als wir! Wir waren ziemlich beeindruckt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M18-L02-E01",
+   "type": "choose_word",
+   "sentence": "Filmen var veldig ___.",
+   "sentenceTranslation": "Der Film war sehr spannend.",
+   "options": [
+    "spennende",
+    "spent",
+    "spennendt"
+   ],
+   "answer": "spennende",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg var ___ over resultatet.",
+   "sentenceTranslation": "Ich war vom Ergebnis enttäuscht.",
+   "options": [
+    "skuffet",
+    "skuffende",
+    "skuffede"
+   ],
+   "answer": "skuffet",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E03",
+   "type": "choose_word",
+   "sentence": "Vi var ___ over utsikten.",
+   "sentenceTranslation": "Wir waren von der Aussicht beeindruckt.",
+   "options": [
+    "imponerte",
+    "imponerende",
+    "imponert"
+   ],
+   "answer": "imponerte",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ når bussen er sen.",
+   "sentenceTranslation": "Es ist ärgerlich, wenn der Bus spät ist.",
+   "options": [
+    "irriterende",
+    "irritert",
+    "irriterte"
+   ],
+   "answer": "irriterende",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E05",
+   "type": "choose_word",
+   "sentence": "De ___ kundene klaget.",
+   "sentenceTranslation": "Die enttäuschten Kunden beschwerten sich.",
+   "options": [
+    "skuffede",
+    "skuffet",
+    "skuffende"
+   ],
+   "answer": "skuffede",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E06",
+   "type": "choose_word",
+   "sentence": "Resultatet var ___ godt.",
+   "sentenceTranslation": "Das Ergebnis war überraschend gut.",
+   "options": [
+    "overraskende",
+    "overrasket",
+    "overraskede"
+   ],
+   "answer": "overraskende",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E07",
+   "type": "adjective_agreement",
+   "question": "skuffet – Plural",
+   "questionNote": "Partizip auf -et",
+   "accepted": [
+    "skuffede",
+    "skuffa"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E08",
+   "type": "adjective_agreement",
+   "question": "imponert – Plural",
+   "questionNote": "Partizip auf -t",
+   "accepted": [
+    "imponerte"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E09",
+   "type": "adjective_agreement",
+   "question": "spennende – Plural",
+   "questionNote": "Partizip Präsens",
+   "accepted": [
+    "spennende"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg var veldig skuffende.",
+   "accepted": [
+    "Jeg var veldig skuffet."
+   ],
+   "errorKind": "form",
+   "explanation": "Gefühl der Person → skuffet.",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E11",
+   "type": "fix_error",
+   "question": "Boka var interessert.",
+   "accepted": [
+    "Boka var interessant."
+   ],
+   "errorKind": "word",
+   "explanation": "Die Sache wirkt → interessant.",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E12",
+   "type": "fix_error",
+   "question": "Vi var veldig imponerende over norsken hans.",
+   "accepted": [
+    "Vi var veldig imponerte over norsken hans."
+   ],
+   "errorKind": "form",
+   "explanation": "Gefühl der Personen → imponert, Plural imponerte.",
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E13",
+   "type": "translate_to_no",
+   "question": "Die Aussicht war beeindruckend.",
+   "accepted": [
+    "Utsikten var imponerende."
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E14",
+   "type": "translate_to_no",
+   "question": "Wir waren überrascht.",
+   "accepted": [
+    "Vi var overrasket.",
+    "Vi var overraskede.",
+    "Vi ble overrasket."
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das hat mich stark beeindruckt.",
+   "accepted": [
+    "Det gjorde et sterkt inntrykk på meg.",
+    "Det imponerte meg veldig."
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E16",
+   "type": "translate_to_de",
+   "question": "De overraskede gjestene begynte å le.",
+   "accepted": [
+    "Die überraschten Gäste fingen an zu lachen.",
+    "Die überraschten Gäste begannen zu lachen."
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E17",
+   "type": "word_input",
+   "question": "Aussicht",
+   "accepted": [
+    "utsikt"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E18",
+   "type": "word_input",
+   "question": "überwältigt",
+   "accepted": [
+    "overveldet"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E19",
+   "type": "word_input",
+   "question": "genervt",
+   "accepted": [
+    "irritert"
+   ],
+   "rule": "B1-partisipp-adj"
+  },
+  {
+   "id": "B1-M18-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie war die Aussicht?",
+   "audio": "Utsikten var helt imponerende!",
+   "options": [
+    "Beeindruckend",
+    "Enttäuschend",
+    "Neblig"
+   ],
+   "answer": "Beeindruckend"
+  },
+  {
+   "id": "B1-M18-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was war nervig?",
+   "audio": "Hundrevis av turister på toppen.",
+   "options": [
+    "Viele Touristen",
+    "Das Wetter",
+    "Der lange Weg"
+   ],
+   "answer": "Viele Touristen"
+  },
+  {
+   "id": "B1-M18-L02-E22",
+   "type": "dictation",
+   "audio": "Utsikten var imponerende.",
+   "explanation": "Die Aussicht war beeindruckend."
+  },
+  {
+   "id": "B1-M18-L02-E23",
+   "type": "dictation",
+   "audio": "Resultatet var skuffende, og spillerne var skuffede.",
+   "explanation": "Das Ergebnis war enttäuschend, und die Spieler waren enttäuscht."
+  },
+  {
+   "id": "B1-M18-L02-E24",
+   "type": "describe_situation",
+   "task": "Beschreibe ein Erlebnis (Konzert, Reise, Fest, Spiel), das dich beeindruckt oder enttäuscht hat (6–8 Sätze). Benutze mindestens drei Wörter auf -ende und drei Partizipien (imponert, skuffet …).",
+   "useWords": [
+    "spennende",
+    "imponerende",
+    "overraskende",
+    "imponert",
+    "skuffet",
+    "overrasket"
+   ],
+   "sample": "I fjor sommer var jeg på en konsert med Aurora i Bergen. Jeg hadde gledet meg lenge, og forventningene var høye. Konserten begynte litt skuffende, for lyden var dårlig de første ti minuttene. Mange var irriterte og ropte. Men så ble alt bedre. Stemmen hennes var imponerende, og lysshowet var helt overveldende. Jeg ble overrasket over hvor nær scenen vi fikk stå. Etterpå var vi alle imponerte og glade – en spennende kveld jeg aldri glemmer.",
+   "criteria": [
+    "-ende vs. Partizip korrekt.",
+    "Formen korrekt."
+   ]
+  },
+  {
+   "id": "B1-M18-L02-E25",
+   "type": "speak_record",
+   "text": "Utsikten var imponerende, og vi var helt overveldet.",
+   "translation": "Die Aussicht war beeindruckend, und wir waren völlig überwältigt."
+  }
+ ]
+}

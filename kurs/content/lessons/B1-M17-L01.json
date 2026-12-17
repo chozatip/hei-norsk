@@ -1,0 +1,573 @@
+{
+ "id": "B1-M17-L01",
+ "level": "B1",
+ "module": 17,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jeg har bestemt meg: sich entscheiden",
+ "objectives": [
+  "Über Entscheidungen sprechen (bestemme seg, velge, ombestemme seg)",
+  "Reflexive Verben in allen Zeiten richtig benutzen",
+  "Unsicherheit und Zögern ausdrücken"
+ ],
+ "prerequisites": [
+  "B1-M16-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-bestemme-seg",
+   "title": "Entscheiden: reflexive Verben",
+   "explanation": [
+    "bestemme seg for å + Infinitiv / for + Substantiv: Jeg har bestemt meg for å flytte. Hun bestemte seg for den røde jakken.",
+    "ombestemme seg = es sich anders überlegen: Han har ombestemt seg.",
+    "velge (wählen): velger – valgte – har valgt. Valget falt på … (Die Wahl fiel auf …)",
+    "Reflexivpronomen: meg, deg, seg, oss, dere, seg. In Nebensatz/Inversion steht seg direkt nach dem Verb oder Subjekt: I går bestemte hun seg … / … at hun ikke har bestemt seg.",
+    "Zögern: Jeg er i tvil. (Ich bin unsicher.) – Jeg vet ikke helt. – Jeg vurderer å … (Ich erwäge zu …) – Jeg har ikke bestemt meg ennå."
+   ],
+   "table": {
+    "head": [
+     "Person",
+     "Präsens",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "bestemmer meg",
+      "har bestemt meg"
+     ],
+     [
+      "du",
+      "bestemmer deg",
+      "har bestemt deg"
+     ],
+     [
+      "hun/han",
+      "bestemmer seg",
+      "har bestemt seg"
+     ],
+     [
+      "vi",
+      "bestemmer oss",
+      "har bestemt oss"
+     ],
+     [
+      "de",
+      "bestemmer seg",
+      "har bestemt seg"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi har bestemt oss for å kjøpe hus.",
+     "de": "Wir haben uns entschieden, ein Haus zu kaufen."
+    },
+    {
+     "no": "Hun ombestemte seg i siste liten.",
+     "de": "Sie hat es sich in letzter Minute anders überlegt."
+    },
+    {
+     "no": "Jeg er i tvil om jeg skal ta jobben.",
+     "de": "Ich bin unsicher, ob ich die Stelle annehmen soll."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har bestemt for å flytte.",
+     "right": "Jeg har bestemt meg for å flytte.",
+     "why": "Reflexivpronomen nicht vergessen."
+    },
+    {
+     "wrong": "Vi bestemte seg.",
+     "right": "Vi bestemte oss.",
+     "why": "Pronomen passend zum Subjekt."
+    },
+    {
+     "wrong": "Jeg har valgte.",
+     "right": "Jeg har valgt.",
+     "why": "Perfekt: valgt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "bestemme seg",
+   "translation": "sich entscheiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestemmer seg",
+    "preteritum": "bestemte seg",
+    "perfektum": "har bestemt seg"
+   },
+   "example": "Har du bestemt deg?",
+   "exampleTranslation": "Hast du dich entschieden?"
+  },
+  {
+   "word": "ombestemme seg",
+   "translation": "es sich anders überlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ombestemmer seg",
+    "preteritum": "ombestemte seg",
+    "perfektum": "har ombestemt seg"
+   },
+   "example": "Jeg har ombestemt meg.",
+   "exampleTranslation": "Ich habe es mir anders überlegt."
+  },
+  {
+   "word": "velge",
+   "translation": "wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "velger",
+    "preteritum": "valgte",
+    "perfektum": "har valgt"
+   },
+   "example": "Hvilken farge valgte du?",
+   "exampleTranslation": "Welche Farbe hast du gewählt?"
+  },
+  {
+   "word": "vurdere",
+   "translation": "erwägen, beurteilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vurderer",
+    "preteritum": "vurderte",
+    "perfektum": "har vurdert"
+   },
+   "example": "Jeg vurderer å studere videre.",
+   "exampleTranslation": "Ich erwäge weiterzustudieren."
+  },
+  {
+   "word": "valg",
+   "gender": "n",
+   "translation": "Wahl, Entscheidung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "valget",
+    "indefPl": "valg",
+    "defPl": "valgene"
+   },
+   "example": "Det var et vanskelig valg.",
+   "exampleTranslation": "Das war eine schwierige Entscheidung."
+  },
+  {
+   "word": "beslutning",
+   "gender": "m",
+   "translation": "Entscheidung, Beschluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beslutningen",
+    "indefPl": "beslutninger",
+    "defPl": "beslutningene"
+   },
+   "example": "Det var en klok beslutning.",
+   "exampleTranslation": "Das war eine kluge Entscheidung."
+  },
+  {
+   "word": "tvil",
+   "gender": "m",
+   "translation": "Zweifel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tvilen",
+    "indefPl": "tviler",
+    "defPl": "tvilene"
+   },
+   "example": "Jeg er i tvil.",
+   "exampleTranslation": "Ich bin unsicher."
+  },
+  {
+   "word": "alternativ",
+   "gender": "n",
+   "translation": "Alternative",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "alternativet",
+    "indefPl": "alternativer",
+    "defPl": "alternativene"
+   },
+   "example": "Vi har to alternativer.",
+   "exampleTranslation": "Wir haben zwei Alternativen."
+  },
+  {
+   "word": "i siste liten",
+   "translation": "in letzter Minute",
+   "partOfSpeech": "phrase",
+   "example": "Han kom i siste liten.",
+   "exampleTranslation": "Er kam in letzter Minute."
+  },
+  {
+   "word": "valget falt på",
+   "translation": "die Wahl fiel auf",
+   "partOfSpeech": "phrase",
+   "example": "Valget falt på den billigste bilen.",
+   "exampleTranslation": "Die Wahl fiel auf das billigste Auto."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Etter lang tid bestemte de seg for å flytte til Bergen.",
+   "de": "Nach langer Zeit beschlossen sie, nach Bergen zu ziehen."
+  },
+  {
+   "no": "Har dere bestemt dere ennå?",
+   "de": "Habt ihr euch schon entschieden?"
+  },
+  {
+   "no": "Det var ikke en lett beslutning.",
+   "de": "Es war keine leichte Entscheidung."
+  },
+  {
+   "no": "Vi vurderte flere alternativer, men valget falt på toget.",
+   "de": "Wir erwogen mehrere Alternativen, aber die Wahl fiel auf den Zug."
+  },
+  {
+   "no": "Jeg tror ikke at hun har bestemt seg.",
+   "de": "Ich glaube nicht, dass sie sich entschieden hat."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Ny jobb?",
+   "situation": "Zwei Freundinnen sprechen über ein Jobangebot.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ingrid",
+    "B": "Fatima"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Har du bestemt deg? Tar du jobben i Tromsø?",
+     "translation": "Hast du dich entschieden? Nimmst du die Stelle in Tromsø?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg er fortsatt i tvil. Lønna er bedre, men jeg kjenner ingen der.",
+     "translation": "Ich bin immer noch unsicher. Das Gehalt ist besser, aber ich kenne dort niemanden."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvilke andre alternativer har du?",
+     "translation": "Welche anderen Alternativen hast du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg kan bli her og vurdere å ta en master i stedet.",
+     "translation": "Ich kann hierbleiben und erwägen, stattdessen einen Master zu machen."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er et stort valg. Når må du svare?",
+     "translation": "Das ist eine große Entscheidung. Wann musst du antworten?"
+    },
+    {
+     "speaker": "B",
+     "text": "På fredag. Jeg håper jeg ikke ombestemmer meg i siste liten!",
+     "translation": "Am Freitag. Ich hoffe, ich überlege es mir nicht in letzter Minute anders!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M17-L01-E01",
+   "type": "choose_word",
+   "sentence": "Vi har bestemt ___ for å flytte.",
+   "sentenceTranslation": "Wir haben uns entschieden umzuziehen.",
+   "options": [
+    "oss",
+    "seg",
+    "meg"
+   ],
+   "answer": "oss",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E02",
+   "type": "choose_word",
+   "sentence": "Har du bestemt ___?",
+   "sentenceTranslation": "Hast du dich entschieden?",
+   "options": [
+    "deg",
+    "seg",
+    "du"
+   ],
+   "answer": "deg",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E03",
+   "type": "choose_word",
+   "sentence": "De bestemte ___ for den dyreste.",
+   "sentenceTranslation": "Sie entschieden sich für den teuersten.",
+   "options": [
+    "seg",
+    "dem",
+    "oss"
+   ],
+   "answer": "seg",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E04",
+   "type": "choose_word",
+   "sentence": "Hun ___ seg i siste liten.",
+   "sentenceTranslation": "Sie hat es sich in letzter Minute anders überlegt.",
+   "options": [
+    "ombestemte",
+    "bestemte",
+    "valgte"
+   ],
+   "answer": "ombestemte",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E05",
+   "type": "choose_word",
+   "sentence": "Hvilken jakke har du ___?",
+   "sentenceTranslation": "Welche Jacke hast du gewählt?",
+   "options": [
+    "valgt",
+    "valgte",
+    "velget"
+   ],
+   "answer": "valgt",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E06",
+   "type": "choose_word",
+   "sentence": "Jeg er i ___ om jeg skal reise.",
+   "sentenceTranslation": "Ich bin unsicher, ob ich reisen soll.",
+   "options": [
+    "tvil",
+    "valg",
+    "beslutning"
+   ],
+   "answer": "tvil",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E07",
+   "type": "verb_conjugation",
+   "question": "velge – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "valgte"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E08",
+   "type": "verb_conjugation",
+   "question": "velge – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har valgt"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E09",
+   "type": "change_tense",
+   "question": "Jeg bestemmer meg i morgen.",
+   "questionNote": "Perfekt (har …), ohne «i morgen»",
+   "accepted": [
+    "Jeg har bestemt meg."
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg har bestemt for å slutte.",
+   "accepted": [
+    "Jeg har bestemt meg for å slutte."
+   ],
+   "errorKind": "missing",
+   "explanation": "Reflexivpronomen fehlt.",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E11",
+   "type": "fix_error",
+   "question": "Vi bestemte seg for toget.",
+   "accepted": [
+    "Vi bestemte oss for toget."
+   ],
+   "errorKind": "form",
+   "explanation": "vi → oss.",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E12",
+   "type": "fix_error",
+   "question": "I går hun bestemte seg.",
+   "accepted": [
+    "I går bestemte hun seg."
+   ],
+   "errorKind": "order",
+   "explanation": "V2: Verb an zweiter Stelle.",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E13",
+   "type": "build_sentence",
+   "question": "Gestern entschied sie sich.",
+   "tokens": [
+    "I",
+    "går",
+    "bestemte",
+    "hun",
+    "seg",
+    "."
+   ],
+   "distractors": [
+    "seg hun"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E14",
+   "type": "build_sentence",
+   "question": "… dass er sich nicht entschieden hat.",
+   "tokens": [
+    "at",
+    "han",
+    "ikke",
+    "har",
+    "bestemt",
+    "seg"
+   ],
+   "distractors": [
+    "har ikke"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich habe es mir anders überlegt.",
+   "accepted": [
+    "Jeg har ombestemt meg."
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E16",
+   "type": "translate_to_no",
+   "question": "Habt ihr euch entschieden?",
+   "accepted": [
+    "Har dere bestemt dere?"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E17",
+   "type": "translate_to_no",
+   "question": "Das war eine schwierige Entscheidung.",
+   "accepted": [
+    "Det var et vanskelig valg.",
+    "Det var en vanskelig beslutning."
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E18",
+   "type": "translate_to_de",
+   "question": "Valget falt på den billigste bilen.",
+   "accepted": [
+    "Die Wahl fiel auf das billigste Auto.",
+    "Die Wahl fiel auf den billigsten Wagen."
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E19",
+   "type": "word_input",
+   "question": "Alternative",
+   "accepted": [
+    "alternativ"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E20",
+   "type": "word_input",
+   "question": "erwägen",
+   "accepted": [
+    "vurdere"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M17-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Warum ist Fatima unsicher?",
+   "audio": "Lønna er bedre, men jeg kjenner ingen der.",
+   "options": [
+    "Sie kennt dort niemanden.",
+    "Das Gehalt ist schlecht.",
+    "Es ist zu kalt."
+   ],
+   "answer": "Sie kennt dort niemanden."
+  },
+  {
+   "id": "B1-M17-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Bis wann muss sie antworten?",
+   "audio": "På fredag.",
+   "options": [
+    "Bis Freitag",
+    "Bis Montag",
+    "Morgen"
+   ],
+   "answer": "Bis Freitag"
+  },
+  {
+   "id": "B1-M17-L01-E23",
+   "type": "dictation",
+   "audio": "Vi har bestemt oss for å kjøpe hus.",
+   "explanation": "Wir haben uns entschieden, ein Haus zu kaufen."
+  },
+  {
+   "id": "B1-M17-L01-E24",
+   "type": "dictation",
+   "audio": "Hun ombestemte seg i siste liten.",
+   "explanation": "Sie hat es sich in letzter Minute anders überlegt."
+  },
+  {
+   "id": "B1-M17-L01-E25",
+   "type": "open_question",
+   "task": "Erzähle von einer wichtigen Entscheidung in deinem Leben (6–8 Sätze): Welche Alternativen gab es? Warst du unsicher? Wofür hast du dich entschieden? Würdest du heute anders wählen?",
+   "useWords": [
+    "bestemme seg",
+    "i tvil",
+    "alternativ",
+    "valg",
+    "vurdere"
+   ],
+   "sample": "For tre år siden måtte jeg ta et stort valg. Jeg hadde to alternativer: å bli i München eller å flytte til Norge med kjæresten min. Jeg var lenge i tvil, fordi jeg hadde en god jobb og mange venner. Jeg vurderte også å pendle, men det var for dyrt. Til slutt bestemte jeg meg for å flytte. I begynnelsen var det vanskelig, men nå er jeg glad for at jeg valgte som jeg gjorde. Jeg tror ikke at jeg ville ombestemt meg i dag.",
+   "criteria": [
+    "Reflexivpronomen korrekt.",
+    "Zeiten passend."
+   ]
+  },
+  {
+   "id": "B1-M17-L01-E26",
+   "type": "speak_record",
+   "text": "Jeg var lenge i tvil, men nå har jeg bestemt meg.",
+   "translation": "Ich war lange unsicher, aber jetzt habe ich mich entschieden."
+  }
+ ]
+}

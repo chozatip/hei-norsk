@@ -1,0 +1,553 @@
+{
+ "id": "B1-M17-L03",
+ "level": "B1",
+ "module": 17,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hvis jeg var deg …: raten und empfehlen",
+ "objectives": [
+  "Ratschläge geben (Hvis jeg var deg, ville jeg …; Du burde …)",
+  "Empfehlungen aussprechen (anbefale, lønne seg)",
+  "Konsequenzen einer Entscheidung abschätzen"
+ ],
+ "prerequisites": [
+  "B1-M17-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-rad-anbefaling",
+   "title": "Raten und empfehlen",
+   "explanation": [
+    "Rat (irreal): Hvis jeg var deg, ville jeg ta jobben. – Jeg ville ha snakket med sjefen. (Ich hätte … / Ich würde …)",
+    "Rat (direkt): Du burde/bør … – Du kan jo prøve å … – Hva med å …? – Har du tenkt på å …?",
+    "Empfehlen: Jeg anbefaler deg å … / Jeg anbefaler at du … – Jeg kan anbefale (restauranten).",
+    "Es lohnt sich: Det lønner seg å bestille tidlig. – Det er verdt det. (Das ist es wert.) – Det er ikke verdt bryet. (Den Aufwand nicht wert.)",
+    "Warnen: Pass på at … – Jeg ville ikke ha gjort det. – Du risikerer å …",
+    "Achtung: «anbefale at» + Nebensatz: Jeg anbefaler at du ikke kjører i kveld (ikke vor dem Verb)."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Irrealer Rat",
+      "Hvis jeg var deg, ville jeg …"
+     ],
+     [
+      "Direkter Rat",
+      "Du burde …"
+     ],
+     [
+      "Vorschlag",
+      "Hva med å …?"
+     ],
+     [
+      "Empfehlung",
+      "Jeg anbefaler deg å …"
+     ],
+     [
+      "Es lohnt sich",
+      "Det lønner seg å …"
+     ],
+     [
+      "Warnung",
+      "Du risikerer å …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis jeg var deg, ville jeg takket ja.",
+     "de": "Wenn ich du wäre, würde ich zusagen."
+    },
+    {
+     "no": "Det lønner seg å kjøpe billetter på nett.",
+     "de": "Es lohnt sich, Tickets online zu kaufen."
+    },
+    {
+     "no": "Jeg anbefaler at du tar med regntøy.",
+     "de": "Ich empfehle, dass du Regenkleidung mitnimmst."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis jeg er deg, …",
+     "right": "Hvis jeg var deg, …",
+     "why": "Irreal: Präteritum var."
+    },
+    {
+     "wrong": "Jeg anbefaler deg at ta …",
+     "right": "Jeg anbefaler deg å ta …",
+     "why": "anbefale + å + Infinitiv."
+    },
+    {
+     "wrong": "Det lønner å bestille.",
+     "right": "Det lønner seg å bestille.",
+     "why": "lønne seg ist reflexiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "anbefale",
+   "translation": "empfehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "anbefaler",
+    "preteritum": "anbefalte",
+    "perfektum": "har anbefalt"
+   },
+   "example": "Kan du anbefale en god restaurant?",
+   "exampleTranslation": "Kannst du ein gutes Restaurant empfehlen?"
+  },
+  {
+   "word": "lønne seg",
+   "translation": "sich lohnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lønner seg",
+    "preteritum": "lønte seg",
+    "perfektum": "har lønt seg"
+   },
+   "example": "Det lønner seg å være tidlig ute.",
+   "exampleTranslation": "Es lohnt sich, früh dran zu sein."
+  },
+  {
+   "word": "risikere",
+   "translation": "riskieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "risikerer",
+    "preteritum": "risikerte",
+    "perfektum": "har risikert"
+   },
+   "example": "Du risikerer å miste flyet.",
+   "exampleTranslation": "Du riskierst, den Flug zu verpassen."
+  },
+  {
+   "word": "takke ja",
+   "translation": "zusagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "takker ja",
+    "preteritum": "takket ja",
+    "perfektum": "har takket ja"
+   },
+   "example": "Hun takket ja til jobben.",
+   "exampleTranslation": "Sie hat die Stelle angenommen."
+  },
+  {
+   "word": "takke nei",
+   "translation": "absagen, ablehnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "takker nei",
+    "preteritum": "takket nei",
+    "perfektum": "har takket nei"
+   },
+   "example": "Jeg måtte takke nei til invitasjonen.",
+   "exampleTranslation": "Ich musste die Einladung ablehnen."
+  },
+  {
+   "word": "råd",
+   "gender": "n",
+   "translation": "Rat(schlag)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "rådet",
+    "indefPl": "råd",
+    "defPl": "rådene"
+   },
+   "example": "Takk for et godt råd!",
+   "exampleTranslation": "Danke für einen guten Rat!"
+  },
+  {
+   "word": "konsekvens",
+   "gender": "m",
+   "translation": "Konsequenz, Folge",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "konsekvensen",
+    "indefPl": "konsekvenser",
+    "defPl": "konsekvensene"
+   },
+   "example": "Har du tenkt på konsekvensene?",
+   "exampleTranslation": "Hast du an die Folgen gedacht?"
+  },
+  {
+   "word": "det er verdt det",
+   "translation": "das ist es wert",
+   "partOfSpeech": "phrase",
+   "example": "Det er dyrt, men det er verdt det.",
+   "exampleTranslation": "Es ist teuer, aber es ist es wert."
+  },
+  {
+   "word": "ikke verdt bryet",
+   "translation": "den Aufwand nicht wert",
+   "partOfSpeech": "phrase",
+   "example": "Å klage er ikke verdt bryet.",
+   "exampleTranslation": "Sich zu beschweren ist den Aufwand nicht wert."
+  },
+  {
+   "word": "hvis jeg var deg",
+   "translation": "wenn ich du wäre",
+   "partOfSpeech": "phrase",
+   "example": "Hvis jeg var deg, ville jeg ringt legen.",
+   "exampleTranslation": "Wenn ich du wäre, würde ich den Arzt anrufen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis jeg var deg, ville jeg ikke kjøpt den bilen.",
+   "de": "Wenn ich du wäre, würde ich dieses Auto nicht kaufen."
+  },
+  {
+   "no": "Hva med å spørre naboen?",
+   "de": "Wie wäre es, den Nachbarn zu fragen?"
+  },
+  {
+   "no": "Det lønner seg ikke å reparere den gamle vaskemaskinen.",
+   "de": "Es lohnt sich nicht, die alte Waschmaschine zu reparieren."
+  },
+  {
+   "no": "Jeg kan virkelig anbefale den boka.",
+   "de": "Ich kann das Buch wirklich empfehlen."
+  },
+  {
+   "no": "Har du tenkt på konsekvensene?",
+   "de": "Hast du an die Folgen gedacht?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Reparere eller kjøpe nytt?",
+   "situation": "Ein Nachbar fragt um Rat.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kjell",
+    "B": "Nadia"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Vaskemaskinen min er ødelagt igjen. Hva ville du ha gjort?",
+     "translation": "Meine Waschmaschine ist wieder kaputt. Was hättest du gemacht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hvor gammel er den?",
+     "translation": "Wie alt ist sie?"
+    },
+    {
+     "speaker": "A",
+     "text": "Tolv år. Reparasjonen koster 3000 kroner.",
+     "translation": "Zwölf Jahre. Die Reparatur kostet 3000 Kronen."
+    },
+    {
+     "speaker": "B",
+     "text": "Da lønner det seg nok ikke. Hvis jeg var deg, ville jeg kjøpt en ny.",
+     "translation": "Dann lohnt es sich wohl nicht. Wenn ich du wäre, würde ich eine neue kaufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan du anbefale et merke?",
+     "translation": "Kannst du eine Marke empfehlen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ikke et bestemt merke, men jeg anbefaler deg å sjekke strømforbruket. Det er verdt det på lang sikt.",
+     "translation": "Keine bestimmte Marke, aber ich empfehle dir, den Stromverbrauch zu prüfen. Das lohnt sich auf lange Sicht."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M17-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ deg, ville jeg tatt jobben.",
+   "sentenceTranslation": "Wenn ich du wäre, würde ich die Stelle nehmen.",
+   "options": [
+    "var",
+    "er",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det lønner ___ å bestille tidlig.",
+   "sentenceTranslation": "Es lohnt sich, früh zu buchen.",
+   "options": [
+    "seg",
+    "det",
+    "deg"
+   ],
+   "answer": "seg",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg anbefaler deg ___ ta toget.",
+   "sentenceTranslation": "Ich empfehle dir, den Zug zu nehmen.",
+   "options": [
+    "å",
+    "at",
+    "og"
+   ],
+   "answer": "å",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hva med ___ spørre naboen?",
+   "sentenceTranslation": "Wie wäre es, den Nachbarn zu fragen?",
+   "options": [
+    "å",
+    "at",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E05",
+   "type": "choose_word",
+   "sentence": "Du ___ å miste toget.",
+   "sentenceTranslation": "Du riskierst, den Zug zu verpassen.",
+   "options": [
+    "risikerer",
+    "anbefaler",
+    "lønner"
+   ],
+   "answer": "risikerer",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det er dyrt, men det er ___ det.",
+   "sentenceTranslation": "Es ist teuer, aber es ist es wert.",
+   "options": [
+    "verdt",
+    "verd",
+    "verdi"
+   ],
+   "answer": "verdt",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E07",
+   "type": "fix_error",
+   "question": "Hvis jeg er deg, ville jeg ringt.",
+   "accepted": [
+    "Hvis jeg var deg, ville jeg ringt."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreal: var.",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E08",
+   "type": "fix_error",
+   "question": "Det lønner ikke å vente.",
+   "accepted": [
+    "Det lønner seg ikke å vente."
+   ],
+   "errorKind": "missing",
+   "explanation": "lønne seg ist reflexiv.",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E09",
+   "type": "fix_error",
+   "question": "Jeg anbefaler at du kjører ikke i kveld.",
+   "accepted": [
+    "Jeg anbefaler at du ikke kjører i kveld."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor dem Verb.",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E10",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Du burde ringe legen.",
+   "questionNote": "Formuliere als irrealen Rat: Hvis jeg var deg …",
+   "accepted": [
+    "Hvis jeg var deg, ville jeg ringt legen.",
+    "Hvis jeg var deg, ville jeg ringe legen.",
+    "Hvis jeg var deg, ville jeg ha ringt legen."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E11",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Du burde bestille tidlig.",
+   "questionNote": "Formuliere mit «lønne seg».",
+   "accepted": [
+    "Det lønner seg å bestille tidlig."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E12",
+   "type": "translate_to_no",
+   "question": "Kannst du ein gutes Hotel empfehlen?",
+   "accepted": [
+    "Kan du anbefale et godt hotell?"
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E13",
+   "type": "translate_to_no",
+   "question": "Es lohnt sich nicht.",
+   "accepted": [
+    "Det lønner seg ikke."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E14",
+   "type": "translate_to_no",
+   "question": "Hast du an die Folgen gedacht?",
+   "accepted": [
+    "Har du tenkt på konsekvensene?"
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E15",
+   "type": "translate_to_no",
+   "question": "Sie hat die Stelle angenommen.",
+   "accepted": [
+    "Hun takket ja til jobben.",
+    "Hun tok jobben."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E16",
+   "type": "translate_to_de",
+   "question": "Å klage er ikke verdt bryet.",
+   "accepted": [
+    "Sich zu beschweren ist den Aufwand nicht wert.",
+    "Sich zu beschweren lohnt sich nicht."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E17",
+   "type": "word_input",
+   "question": "Rat(schlag)",
+   "accepted": [
+    "råd"
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E18",
+   "type": "word_input",
+   "question": "empfehlen",
+   "accepted": [
+    "anbefale"
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg har fått jobbtilbud i Stavanger, men jeg vet ikke …",
+     "translation": "Ich habe ein Jobangebot in Stavanger bekommen, aber ich weiß nicht …"
+    }
+   ],
+   "options": [
+    "Hvis jeg var deg, ville jeg tatt det.",
+    "Det lønner seg å bestille.",
+    "Jeg er nemlig syk."
+   ],
+   "answer": "Hvis jeg var deg, ville jeg tatt det.",
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M17-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wie alt ist die Waschmaschine?",
+   "audio": "Tolv år. Reparasjonen koster 3000 kroner.",
+   "options": [
+    "Zwölf Jahre",
+    "Zwei Jahre",
+    "Zwanzig Jahre"
+   ],
+   "answer": "Zwölf Jahre"
+  },
+  {
+   "id": "B1-M17-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was empfiehlt Nadia?",
+   "audio": "Jeg anbefaler deg å sjekke strømforbruket.",
+   "options": [
+    "Den Stromverbrauch zu prüfen",
+    "Eine teure Marke",
+    "Die alte zu reparieren"
+   ],
+   "answer": "Den Stromverbrauch zu prüfen"
+  },
+  {
+   "id": "B1-M17-L03-E22",
+   "type": "dictation",
+   "audio": "Hvis jeg var deg, ville jeg takket ja.",
+   "explanation": "Wenn ich du wäre, würde ich zusagen."
+  },
+  {
+   "id": "B1-M17-L03-E23",
+   "type": "dictation",
+   "audio": "Det lønner seg å kjøpe billetter på nett.",
+   "explanation": "Es lohnt sich, Tickets online zu kaufen."
+  },
+  {
+   "id": "B1-M17-L03-E24",
+   "type": "write_letter",
+   "task": "Ein Freund schreibt dir: «Ich überlege, nach Norwegen zu ziehen, ohne Job und ohne Norwegischkenntnisse. Was meinst du?» Antworte ihm (90–110 Wörter): Gib mindestens drei Ratschläge, eine Empfehlung und eine Warnung. Begründe sie.",
+   "useWords": [
+    "hvis jeg var deg",
+    "jeg anbefaler deg å",
+    "det lønner seg",
+    "du risikerer",
+    "for",
+    "nemlig"
+   ],
+   "sample": "Hei Max!\n\nSå spennende at du vurderer å flytte til Norge! Men hvis jeg var deg, ville jeg begynt med norskkurs hjemme først. Det er nemlig mye lettere å få jobb når man snakker litt norsk. Jeg anbefaler deg også å søke på jobber før du flytter, for leilighetene her er dyre, og du risikerer å bruke opp sparepengene dine fort. Det lønner seg dessuten å ha alle papirene klare, for eksempel vitnemål og attester på norsk eller engelsk. Hva med å komme på besøk en uke først? Da kan du se om du liker deg her.\n\nHilsen Sara",
+   "criteria": [
+    "Ratschläge variiert.",
+    "Begründungen.",
+    "Formeller Briefaufbau nicht nötig."
+   ],
+   "minWords": 90
+  },
+  {
+   "id": "B1-M17-L03-E25",
+   "type": "speak_record",
+   "text": "Hvis jeg var deg, ville jeg takket ja. Det lønner seg på lang sikt.",
+   "translation": "Wenn ich du wäre, würde ich zusagen. Das lohnt sich auf lange Sicht."
+  }
+ ]
+}

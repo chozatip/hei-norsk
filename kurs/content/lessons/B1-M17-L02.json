@@ -1,0 +1,533 @@
+{
+ "id": "B1-M17-L02",
+ "level": "B1",
+ "module": 17,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Jeg valgte toget, for …: begründen",
+ "objectives": [
+  "Gründe mit for (denn), nemlig und ettersom angeben",
+  "Die Wortstellung nach for und fordi unterscheiden",
+  "Eine Entscheidung schriftlich begründen"
+ ],
+ "prerequisites": [
+  "B1-M17-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-for-nemlig",
+   "title": "for, nemlig, ettersom",
+   "explanation": [
+    "for = denn (Hauptsatz-Konjunktion, Wortstellung wie im Hauptsatz): Jeg tok toget, for bilen var på verksted. – Nach for steht ikke NACH dem Verb: … for jeg har ikke tid.",
+    "fordi / ettersom / siden = weil / da (Nebensatz): … fordi jeg ikke har tid. ikke steht VOR dem Verb.",
+    "nemlig = nämlich (Adverb im Hauptsatz, nach dem Verb): Jeg kan ikke komme. Jeg er nemlig syk.",
+    "ettersom = da, weil (eher schriftlich): Ettersom det var stengt, gikk vi hjem.",
+    "Begründung nachfragen: Hvorfor det? – Hva er grunnen til at …? – Grunnen er (den) at …"
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Satzart",
+     "Beispiel mit ikke"
+    ],
+    "rows": [
+     [
+      "for",
+      "Hauptsatz",
+      "…, for jeg har ikke tid."
+     ],
+     [
+      "fordi",
+      "Nebensatz",
+      "…, fordi jeg ikke har tid."
+     ],
+     [
+      "ettersom",
+      "Nebensatz",
+      "Ettersom jeg ikke har tid, …"
+     ],
+     [
+      "nemlig",
+      "Adverb",
+      "Jeg har nemlig ikke tid."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi blir hjemme, for det regner.",
+     "de": "Wir bleiben zu Hause, denn es regnet."
+    },
+    {
+     "no": "Hun er sliten. Hun har nemlig jobbet hele natta.",
+     "de": "Sie ist müde. Sie hat nämlich die ganze Nacht gearbeitet."
+    },
+    {
+     "no": "Ettersom bussen ikke kom, tok vi taxi.",
+     "de": "Da der Bus nicht kam, nahmen wir ein Taxi."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "…, for jeg ikke har tid.",
+     "right": "…, for jeg har ikke tid.",
+     "why": "for = Hauptsatzstellung."
+    },
+    {
+     "wrong": "…, fordi jeg har ikke tid.",
+     "right": "…, fordi jeg ikke har tid.",
+     "why": "fordi = Nebensatz."
+    },
+    {
+     "wrong": "Nemlig jeg er syk.",
+     "right": "Jeg er nemlig syk.",
+     "why": "nemlig steht nach dem Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "for",
+   "translation": "denn",
+   "partOfSpeech": "konj",
+   "example": "Jeg går hjem, for jeg er trøtt.",
+   "exampleTranslation": "Ich gehe nach Hause, denn ich bin müde."
+  },
+  {
+   "word": "nemlig",
+   "translation": "nämlich",
+   "partOfSpeech": "adv",
+   "example": "Jeg kan ikke komme. Jeg er nemlig bortreist.",
+   "exampleTranslation": "Ich kann nicht kommen. Ich bin nämlich verreist."
+  },
+  {
+   "word": "ettersom",
+   "translation": "da, weil",
+   "partOfSpeech": "konj",
+   "example": "Ettersom det var sent, tok vi taxi.",
+   "exampleTranslation": "Da es spät war, nahmen wir ein Taxi."
+  },
+  {
+   "word": "grunn",
+   "gender": "m",
+   "translation": "Grund",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "grunnen",
+    "indefPl": "grunner",
+    "defPl": "grunnene"
+   },
+   "example": "Hva er grunnen til at du slutter?",
+   "exampleTranslation": "Was ist der Grund, warum du aufhörst?"
+  },
+  {
+   "word": "verksted",
+   "gender": "n",
+   "translation": "Werkstatt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "verkstedet",
+    "indefPl": "verksteder",
+    "defPl": "verkstedene"
+   },
+   "example": "Bilen står på verkstedet.",
+   "exampleTranslation": "Das Auto steht in der Werkstatt."
+  },
+  {
+   "word": "miljø",
+   "gender": "n",
+   "translation": "Umwelt; Milieu",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "miljøet",
+    "indefPl": "miljøer",
+    "defPl": "miljøene"
+   },
+   "example": "Toget er bedre for miljøet.",
+   "exampleTranslation": "Der Zug ist besser für die Umwelt."
+  },
+  {
+   "word": "bortreist",
+   "translation": "verreist",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bortreist",
+    "plural": "bortreiste"
+   },
+   "example": "Vi er bortreist hele uka.",
+   "exampleTranslation": "Wir sind die ganze Woche verreist."
+  },
+  {
+   "word": "klok",
+   "translation": "klug, weise",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "klokt",
+    "plural": "kloke"
+   },
+   "example": "Det var et klokt valg.",
+   "exampleTranslation": "Das war eine kluge Wahl."
+  },
+  {
+   "word": "fornuftig",
+   "translation": "vernünftig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fornuftig",
+    "plural": "fornuftige"
+   },
+   "example": "Det høres fornuftig ut.",
+   "exampleTranslation": "Das klingt vernünftig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg tar toget, for det er bedre for miljøet.",
+   "de": "Ich nehme den Zug, denn er ist besser für die Umwelt."
+  },
+  {
+   "no": "Grunnen er at jeg ikke liker å fly.",
+   "de": "Der Grund ist, dass ich nicht gern fliege."
+  },
+  {
+   "no": "Vi kjøpte el-bil. Det er nemlig mye billigere i Norge.",
+   "de": "Wir haben ein E-Auto gekauft. Das ist in Norwegen nämlich viel billiger."
+  },
+  {
+   "no": "Ettersom han ikke svarte, ringte jeg igjen.",
+   "de": "Da er nicht antwortete, rief ich noch einmal an."
+  },
+  {
+   "no": "Det høres fornuftig ut.",
+   "de": "Das klingt vernünftig."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M17-L02-E01",
+   "type": "reading",
+   "title": "Hvorfor kjøper nordmenn el-bil?",
+   "text": [
+    {
+     "no": "Norge er landet med flest elbiler per innbygger i verden.",
+     "de": "Norwegen ist das Land mit den meisten E-Autos pro Einwohner der Welt."
+    },
+    {
+     "no": "Mange velger elbil, for det er billigere enn en bensinbil.",
+     "de": "Viele wählen ein E-Auto, denn es ist billiger als ein Benziner."
+    },
+    {
+     "no": "Elbiler har nemlig ikke den samme høye avgiften som andre biler.",
+     "de": "E-Autos haben nämlich nicht dieselbe hohe Abgabe wie andere Autos."
+    },
+    {
+     "no": "Ettersom strømmen i Norge stort sett kommer fra vannkraft, er elbiler også bra for miljøet.",
+     "de": "Da der Strom in Norwegen größtenteils aus Wasserkraft kommt, sind E-Autos auch gut für die Umwelt."
+    },
+    {
+     "no": "En annen grunn er at elbiler lenge kunne parkere gratis og kjøre i kollektivfeltet.",
+     "de": "Ein anderer Grund ist, dass E-Autos lange kostenlos parken und auf der Busspur fahren durften."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum ist ein E-Auto billiger?",
+     "options": [
+      "Es gibt keine so hohe Abgabe.",
+      "Strom ist kostenlos.",
+      "Benzin ist verboten."
+     ],
+     "answer": "Es gibt keine so hohe Abgabe."
+    },
+    {
+     "q": "Woher kommt der Strom?",
+     "options": [
+      "Aus Wasserkraft",
+      "Aus Kohle",
+      "Aus Atomkraft"
+     ],
+     "answer": "Aus Wasserkraft"
+    },
+    {
+     "q": "Welcher Vorteil wird zusätzlich genannt?",
+     "options": [
+      "Busspur und kostenloses Parken",
+      "Kostenlose Fähren",
+      "Steuergeschenke"
+     ],
+     "answer": "Busspur und kostenloses Parken"
+    }
+   ]
+  },
+  {
+   "id": "B1-M17-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg tar paraply, ___ det regner.",
+   "sentenceTranslation": "Ich nehme einen Schirm, denn es regnet.",
+   "options": [
+    "for",
+    "nemlig",
+    "ettersom"
+   ],
+   "answer": "for",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg kan ikke komme. Jeg er ___ syk.",
+   "sentenceTranslation": "Ich kann nicht kommen. Ich bin nämlich krank.",
+   "options": [
+    "nemlig",
+    "for",
+    "fordi"
+   ],
+   "answer": "nemlig",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ det var stengt, gikk vi hjem.",
+   "sentenceTranslation": "Da es geschlossen war, gingen wir nach Hause.",
+   "options": [
+    "Ettersom",
+    "For",
+    "Nemlig"
+   ],
+   "answer": "Ettersom",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hva er ___ til at du slutter?",
+   "sentenceTranslation": "Was ist der Grund, warum du aufhörst?",
+   "options": [
+    "grunnen",
+    "valget",
+    "tvilen"
+   ],
+   "answer": "grunnen",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E06",
+   "type": "build_sentence",
+   "question": "…, denn ich habe keine Zeit.",
+   "tokens": [
+    "for",
+    "jeg",
+    "har",
+    "ikke",
+    "tid"
+   ],
+   "distractors": [
+    "ikke har"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E07",
+   "type": "build_sentence",
+   "question": "…, weil ich keine Zeit habe.",
+   "tokens": [
+    "fordi",
+    "jeg",
+    "ikke",
+    "har",
+    "tid"
+   ],
+   "distractors": [
+    "har ikke"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E08",
+   "type": "build_sentence",
+   "question": "Ich bin nämlich verreist.",
+   "tokens": [
+    "Jeg",
+    "er",
+    "nemlig",
+    "bortreist",
+    "."
+   ],
+   "distractors": [
+    "Nemlig"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E09",
+   "type": "fix_error",
+   "question": "Vi blir hjemme, for vi ikke har bil.",
+   "accepted": [
+    "Vi blir hjemme, for vi har ikke bil."
+   ],
+   "errorKind": "order",
+   "explanation": "for = Hauptsatzstellung: Verb vor ikke.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E10",
+   "type": "fix_error",
+   "question": "Vi blir hjemme, fordi vi har ikke bil.",
+   "accepted": [
+    "Vi blir hjemme, fordi vi ikke har bil."
+   ],
+   "errorKind": "order",
+   "explanation": "fordi = Nebensatz: ikke vor dem Verb.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E11",
+   "type": "fix_error",
+   "question": "Nemlig jeg har jobbet hele natta.",
+   "accepted": [
+    "Jeg har nemlig jobbet hele natta."
+   ],
+   "errorKind": "order",
+   "explanation": "nemlig nach dem Verb.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E12",
+   "type": "fix_error",
+   "question": "Ettersom det var sent, vi tok taxi.",
+   "accepted": [
+    "Ettersom det var sent, tok vi taxi."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach vorangestelltem Nebensatz: Verb zuerst.",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich gehe nach Hause, denn ich bin müde.",
+   "accepted": [
+    "Jeg går hjem, for jeg er trøtt.",
+    "Jeg går hjem, for jeg er sliten."
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E14",
+   "type": "translate_to_no",
+   "question": "Ich bin nämlich krank.",
+   "accepted": [
+    "Jeg er nemlig syk."
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das klingt vernünftig.",
+   "accepted": [
+    "Det høres fornuftig ut."
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E16",
+   "type": "translate_to_de",
+   "question": "Grunnen er at jeg ikke liker å fly.",
+   "accepted": [
+    "Der Grund ist, dass ich nicht gern fliege."
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E17",
+   "type": "word_input",
+   "question": "Werkstatt",
+   "accepted": [
+    "verksted"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E18",
+   "type": "word_input",
+   "question": "vernünftig",
+   "accepted": [
+    "fornuftig"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E19",
+   "type": "word_input",
+   "question": "Grund",
+   "accepted": [
+    "grunn"
+   ],
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M17-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Warum wählen viele ein E-Auto?",
+   "audio": "Mange velger elbil, for det er billigere enn en bensinbil.",
+   "options": [
+    "Es ist billiger.",
+    "Es ist schneller.",
+    "Es ist größer."
+   ],
+   "answer": "Es ist billiger."
+  },
+  {
+   "id": "B1-M17-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Woher kommt der Strom?",
+   "audio": "Strømmen i Norge kommer stort sett fra vannkraft.",
+   "options": [
+    "Aus Wasserkraft",
+    "Aus Wind",
+    "Aus Gas"
+   ],
+   "answer": "Aus Wasserkraft"
+  },
+  {
+   "id": "B1-M17-L02-E22",
+   "type": "dictation",
+   "audio": "Jeg tar toget, for det er bedre for miljøet.",
+   "explanation": "Ich nehme den Zug, denn er ist besser für die Umwelt."
+  },
+  {
+   "id": "B1-M17-L02-E23",
+   "type": "dictation",
+   "audio": "Ettersom bussen ikke kom, tok vi taxi.",
+   "explanation": "Da der Bus nicht kam, nahmen wir ein Taxi."
+  },
+  {
+   "id": "B1-M17-L02-E24",
+   "type": "write_message",
+   "task": "Du hast eine Einladung zur Hochzeit einer Kollegin abgesagt. Schreibe ihr eine kurze Nachricht (50–70 Wörter): Bedanke dich, sage ab und begründe es mit «for», «nemlig» und «ettersom». Schlage etwas anderes vor.",
+   "useWords": [
+    "for",
+    "nemlig",
+    "ettersom",
+    "grunnen er at"
+   ],
+   "sample": "Hei Line! Tusen takk for invitasjonen til bryllupet ditt. Dessverre kan jeg ikke komme, for vi skal i en annen familiefest samme helg. Min søster fyller nemlig femti år. Ettersom festen er i Tyskland, må vi reise allerede på torsdag. Jeg er veldig lei for det! Kan vi ikke ta en middag sammen etter bryllupet? Jeg vil gjerne se bildene. Klem fra Anna",
+   "criteria": [
+    "Begründung mit for/nemlig/ettersom.",
+    "Wortstellung korrekt."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "B1-M17-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg kan ikke komme, for jeg har ikke tid. Jeg skal nemlig flytte.",
+   "translation": "Ich kann nicht kommen, denn ich habe keine Zeit. Ich ziehe nämlich um."
+  }
+ ]
+}

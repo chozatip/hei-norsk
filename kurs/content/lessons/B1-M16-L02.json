@@ -1,0 +1,547 @@
+{
+ "id": "B1-M16-L02",
+ "level": "B1",
+ "module": 16,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Ja, men …: höflich widersprechen",
+ "objectives": [
+  "Höflich und deutlich widersprechen",
+  "Mit «jo» widersprechen und Gegenargumente einleiten",
+  "Kompromisse vorschlagen"
+ ],
+ "prerequisites": [
+  "B1-M16-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-uenighet",
+   "title": "Widersprechen",
+   "explanation": [
+    "Höflich (typisch norwegisch, eher indirekt): Jeg er ikke helt enig. – Jeg ser det litt annerledes. – Ja, men … – Det kommer an på. – Jeg skjønner hva du mener, men …",
+    "Deutlich: Det er jeg ikke enig i. – Det stemmer ikke. – Tvert imot! (Im Gegenteil!) – Det er ikke riktig.",
+    "«jo» als Widerspruch auf verneinte Aussagen/Fragen: – Du liker ikke fisk. – Jo, det gjør jeg! (Doch!)",
+    "«jo» im Satz = «doch, ja bekanntlich»: Det er jo ikke så farlig. (Das ist doch nicht so schlimm.)",
+    "Kompromiss: Kan vi ikke møtes på halvveien? – Hva med en mellomting? – Vi kan jo prøve begge deler."
+   ],
+   "table": {
+    "head": [
+     "Stärke",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "sehr höflich",
+      "Jeg ser det litt annerledes."
+     ],
+     [
+      "höflich",
+      "Jeg er ikke helt enig."
+     ],
+     [
+      "neutral",
+      "Ja, men …"
+     ],
+     [
+      "deutlich",
+      "Det er jeg ikke enig i."
+     ],
+     [
+      "stark",
+      "Tvert imot!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg skjønner hva du mener, men jeg ser det litt annerledes.",
+     "de": "Ich verstehe, was du meinst, aber ich sehe das etwas anders."
+    },
+    {
+     "no": "– Du har ikke ringt henne? – Jo, i går!",
+     "de": "– Du hast sie nicht angerufen? – Doch, gestern!"
+    },
+    {
+     "no": "Tvert imot, jeg synes det er billig.",
+     "de": "Im Gegenteil, ich finde es billig."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "– Kommer du ikke? – Ja!",
+     "right": "– Kommer du ikke? – Jo!",
+     "why": "Auf verneinte Fragen: jo."
+    },
+    {
+     "wrong": "Jeg er ikke enig med det.",
+     "right": "Det er jeg ikke enig i.",
+     "why": "enig i (Sache)."
+    },
+    {
+     "wrong": "Tvert om!",
+     "right": "Tvert imot!",
+     "why": "Feste Form."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tvert imot",
+   "translation": "im Gegenteil",
+   "partOfSpeech": "phrase",
+   "example": "Tvert imot, jeg elsker regn.",
+   "exampleTranslation": "Im Gegenteil, ich liebe Regen."
+  },
+  {
+   "word": "det kommer an på",
+   "translation": "es kommt darauf an",
+   "partOfSpeech": "phrase",
+   "example": "Det kommer an på været.",
+   "exampleTranslation": "Es kommt auf das Wetter an."
+  },
+  {
+   "word": "jeg ser det annerledes",
+   "translation": "ich sehe das anders",
+   "partOfSpeech": "phrase",
+   "example": "Jeg ser det litt annerledes.",
+   "exampleTranslation": "Ich sehe das etwas anders."
+  },
+  {
+   "word": "det stemmer ikke",
+   "translation": "das stimmt nicht",
+   "partOfSpeech": "phrase",
+   "example": "Det stemmer ikke, vi betalte i går.",
+   "exampleTranslation": "Das stimmt nicht, wir haben gestern bezahlt."
+  },
+  {
+   "word": "møtes på halvveien",
+   "translation": "sich auf halbem Weg treffen (Kompromiss)",
+   "partOfSpeech": "phrase",
+   "example": "Kan vi ikke møtes på halvveien?",
+   "exampleTranslation": "Können wir uns nicht auf halbem Weg treffen?"
+  },
+  {
+   "word": "kompromiss",
+   "gender": "n",
+   "translation": "Kompromiss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kompromisset",
+    "indefPl": "kompromisser",
+    "defPl": "kompromissene"
+   },
+   "example": "Vi fant et kompromiss.",
+   "exampleTranslation": "Wir fanden einen Kompromiss."
+  },
+  {
+   "word": "mellomting",
+   "gender": "m",
+   "translation": "Mittelding",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "mellomtingen",
+    "indefPl": "mellomting",
+    "defPl": "mellomtingene"
+   },
+   "example": "Det er en mellomting mellom kafé og restaurant.",
+   "exampleTranslation": "Das ist ein Mittelding zwischen Café und Restaurant."
+  },
+  {
+   "word": "protestere",
+   "translation": "protestieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "protesterer",
+    "preteritum": "protesterte",
+    "perfektum": "har protestert"
+   },
+   "example": "Naboene protesterte mot planen.",
+   "exampleTranslation": "Die Nachbarn protestierten gegen den Plan."
+  },
+  {
+   "word": "innrømme",
+   "translation": "zugeben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "innrømmer",
+    "preteritum": "innrømmet",
+    "perfektum": "har innrømmet"
+   },
+   "example": "Jeg må innrømme at du har et poeng.",
+   "exampleTranslation": "Ich muss zugeben, dass du einen Punkt hast."
+  },
+  {
+   "word": "poeng",
+   "gender": "n",
+   "translation": "Punkt; Pointe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "poenget",
+    "indefPl": "poeng",
+    "defPl": "poengene"
+   },
+   "example": "Det er et godt poeng.",
+   "exampleTranslation": "Das ist ein guter Punkt."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg må innrømme at du har et poeng, men …",
+   "de": "Ich muss zugeben, dass du einen Punkt hast, aber …"
+  },
+  {
+   "no": "Det kommer an på hvor mye det koster.",
+   "de": "Es kommt darauf an, wie viel es kostet."
+  },
+  {
+   "no": "– Det er ikke kaldt ute. – Jo, det er minus ti!",
+   "de": "– Es ist nicht kalt draußen. – Doch, es sind minus zehn!"
+  },
+  {
+   "no": "Det er jo ingen som vet det.",
+   "de": "Das weiß doch niemand."
+  },
+  {
+   "no": "Vi kan jo prøve begge deler.",
+   "de": "Wir können ja beides ausprobieren."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hytte eller syden?",
+   "situation": "Ein Paar plant die Sommerferien.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mona",
+    "B": "Erik"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Jeg synes vi skal reise til Spania i sommer.",
+     "translation": "Ich finde, wir sollten diesen Sommer nach Spanien reisen."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg skjønner hva du mener, men jeg ser det litt annerledes. Vi har jo hytta.",
+     "translation": "Ich verstehe, was du meinst, aber ich sehe das etwas anders. Wir haben doch die Hütte."
+    },
+    {
+     "speaker": "A",
+     "text": "Men det regner jo alltid på hytta!",
+     "translation": "Aber auf der Hütte regnet es doch immer!"
+    },
+    {
+     "speaker": "B",
+     "text": "Det stemmer ikke. I fjor var det sol i to uker.",
+     "translation": "Das stimmt nicht. Letztes Jahr war zwei Wochen lang Sonne."
+    },
+    {
+     "speaker": "A",
+     "text": "Ok, jeg må innrømme at du har et poeng. Kan vi møtes på halvveien?",
+     "translation": "Okay, ich muss zugeben, dass du einen Punkt hast. Können wir einen Kompromiss finden?"
+    },
+    {
+     "speaker": "B",
+     "text": "En uke på hytta og en uke i Spania? Det er et kompromiss jeg kan leve med.",
+     "translation": "Eine Woche auf der Hütte und eine Woche in Spanien? Das ist ein Kompromiss, mit dem ich leben kann."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M16-L02-E01",
+   "type": "choose_word",
+   "sentence": "– Du har ikke spist? – ___, jeg spiste klokka tolv.",
+   "sentenceTranslation": "– Du hast nicht gegessen? – Doch, ich habe um zwölf gegessen.",
+   "options": [
+    "Jo",
+    "Ja",
+    "Nei"
+   ],
+   "answer": "Jo",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E02",
+   "type": "choose_word",
+   "sentence": "___, jeg synes det er billig.",
+   "sentenceTranslation": "Im Gegenteil, ich finde es billig.",
+   "options": [
+    "Tvert imot",
+    "Ikke sant",
+    "Nettopp"
+   ],
+   "answer": "Tvert imot",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det kommer an ___ været.",
+   "sentenceTranslation": "Es kommt auf das Wetter an.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg må ___ at du har rett.",
+   "sentenceTranslation": "Ich muss zugeben, dass du recht hast.",
+   "options": [
+    "innrømme",
+    "protestere",
+    "støtte"
+   ],
+   "answer": "innrømme",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E05",
+   "type": "choose_word",
+   "sentence": "Det er et godt ___.",
+   "sentenceTranslation": "Das ist ein guter Punkt.",
+   "options": [
+    "poeng",
+    "punkt",
+    "prikk"
+   ],
+   "answer": "poeng",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E06",
+   "type": "choose_word",
+   "prompt": "Höflichkeit",
+   "question": "Welche Reaktion ist am höflichsten?",
+   "questionLang": "de",
+   "options": [
+    "Jeg ser det litt annerledes.",
+    "Det stemmer ikke.",
+    "Tvert imot!"
+   ],
+   "answer": "Jeg ser det litt annerledes.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E07",
+   "type": "choose_word",
+   "prompt": "Antwort",
+   "question": "– Du kan ikke svømme? – … (Doch, kann ich.)",
+   "questionLang": "de",
+   "options": [
+    "Jo, det kan jeg.",
+    "Ja, det kan jeg.",
+    "Nei, det kan jeg."
+   ],
+   "answer": "Jo, det kan jeg.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E08",
+   "type": "fix_error",
+   "question": "– Er du ikke trøtt? – Ja, veldig.",
+   "accepted": [
+    "– Er du ikke trøtt? – Jo, veldig."
+   ],
+   "errorKind": "word",
+   "explanation": "Auf verneinte Fragen mit «jo» bejahen.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E09",
+   "type": "fix_error",
+   "question": "Tvert om, det er billig.",
+   "accepted": [
+    "Tvert imot, det er billig."
+   ],
+   "errorKind": "spelling",
+   "explanation": "Feste Form: tvert imot.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E10",
+   "type": "fix_error",
+   "question": "Det kommer an i prisen.",
+   "accepted": [
+    "Det kommer an på prisen."
+   ],
+   "errorKind": "preposition",
+   "explanation": "komme an på.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich verstehe, was du meinst, aber …",
+   "accepted": [
+    "Jeg skjønner hva du mener, men …",
+    "Jeg forstår hva du mener, men …"
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E12",
+   "type": "translate_to_no",
+   "question": "Das stimmt nicht.",
+   "accepted": [
+    "Det stemmer ikke.",
+    "Det er ikke riktig."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wir fanden einen Kompromiss.",
+   "accepted": [
+    "Vi fant et kompromiss."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E14",
+   "type": "translate_to_no",
+   "question": "Es kommt darauf an.",
+   "accepted": [
+    "Det kommer an på."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E15",
+   "type": "translate_to_de",
+   "question": "Det er jo ingen som vet det.",
+   "accepted": [
+    "Das weiß doch niemand.",
+    "Das weiß ja niemand."
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E16",
+   "type": "word_input",
+   "question": "zugeben",
+   "accepted": [
+    "innrømme"
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E17",
+   "type": "word_input",
+   "question": "Kompromiss",
+   "accepted": [
+    "kompromiss"
+   ],
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E18",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Norsk er det vanskeligste språket i verden.",
+     "translation": "Norwegisch ist die schwierigste Sprache der Welt."
+    }
+   ],
+   "options": [
+    "Jeg ser det litt annerledes – grammatikken er ganske enkel.",
+    "Nettopp, ikke sant?",
+    "Jo, det er det."
+   ],
+   "answer": "Jeg ser det litt annerledes – grammatikken er ganske enkel.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E19",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Du har ikke betalt regningen.",
+     "translation": "Du hast die Rechnung nicht bezahlt."
+    }
+   ],
+   "options": [
+    "Jo, jeg betalte den i går.",
+    "Ja, jeg betalte den i går.",
+    "Tvert imot, ikke sant."
+   ],
+   "answer": "Jo, jeg betalte den i går.",
+   "rule": "B1-uenighet"
+  },
+  {
+   "id": "B1-M16-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was hat das Paar?",
+   "audio": "Vi har jo hytta.",
+   "options": [
+    "Eine Hütte",
+    "Ein Boot",
+    "Ein Wohnmobil"
+   ],
+   "answer": "Eine Hütte"
+  },
+  {
+   "id": "B1-M16-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie war das Wetter letztes Jahr?",
+   "audio": "I fjor var det sol i to uker.",
+   "options": [
+    "Zwei Wochen Sonne",
+    "Immer Regen",
+    "Sehr kalt"
+   ],
+   "answer": "Zwei Wochen Sonne"
+  },
+  {
+   "id": "B1-M16-L02-E22",
+   "type": "dictation",
+   "audio": "Jeg skjønner hva du mener, men jeg ser det litt annerledes.",
+   "explanation": "Ich verstehe, was du meinst, aber ich sehe das etwas anders."
+  },
+  {
+   "id": "B1-M16-L02-E23",
+   "type": "dictation",
+   "audio": "Kan vi ikke møtes på halvveien?",
+   "explanation": "Können wir uns nicht auf halbem Weg treffen?"
+  },
+  {
+   "id": "B1-M16-L02-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8 Zeilen): Zwei Mitbewohner streiten höflich über eine Katze in der Wohnung. Benutze mindestens einmal «jo» als Widerspruch, eine höfliche und eine deutliche Widerspruchsformel und schlage am Ende einen Kompromiss vor.",
+   "useWords": [
+    "jo",
+    "jeg ser det litt annerledes",
+    "det stemmer ikke",
+    "kompromiss",
+    "møtes på halvveien"
+   ],
+   "sample": "A: Jeg har lyst til å ta en katt.\nB: Jeg skjønner det, men jeg ser det litt annerledes. Leiligheten er jo så liten.\nA: Katter trenger ikke mye plass.\nB: Det stemmer ikke helt. De trenger å klatre og leke.\nA: Du liker ikke dyr, gjør du?\nB: Jo, det gjør jeg! Men jeg er allergisk.\nA: Å, det visste jeg ikke. Kan vi møtes på halvveien – kanskje et akvarium?\nB: Det er et kompromiss jeg kan leve med!",
+   "criteria": [
+    "Höflicher und deutlicher Widerspruch.",
+    "«jo» korrekt.",
+    "Kompromiss."
+   ]
+  },
+  {
+   "id": "B1-M16-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg skjønner hva du mener, men det stemmer ikke helt.",
+   "translation": "Ich verstehe, was du meinst, aber das stimmt nicht ganz."
+  }
+ ]
+}

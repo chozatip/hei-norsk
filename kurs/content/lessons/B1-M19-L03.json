@@ -1,0 +1,574 @@
+{
+ "id": "B1-M19-L03",
+ "level": "B1",
+ "module": 19,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ansvar og rettigheter på jobben",
+ "objectives": [
+  "Über Pflichten und Rechte bei der Arbeit sprechen",
+  "være nødt til, ha lov til, slippe å, ha ansvar for richtig benutzen",
+  "Arbeitsbedingungen in Norwegen kennenlernen"
+ ],
+ "prerequisites": [
+  "B1-M19-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-plikt-rett",
+   "title": "Pflicht, Erlaubnis, Befreiung",
+   "explanation": [
+    "være nødt til å = gezwungen sein, müssen (stärker als må): Vi er nødt til å spare penger.",
+    "ha lov til å = dürfen: Har vi lov til å jobbe hjemmefra? – ikke ha lov til = nicht dürfen.",
+    "slippe å = nicht müssen (Erleichterung!): Jeg slipper å jobbe i helga. (Ich muss am Wochenende nicht arbeiten – zum Glück.)",
+    "ha ansvar for = verantwortlich sein für: Hun har ansvar for opplæringen.",
+    "ha rett til = Anspruch haben auf: Alle har rett til fem ukers ferie.",
+    "Achtung: «må ikke» = darf nicht! Für «muss nicht» sagt man «trenger ikke» oder «slipper å»: Du trenger ikke komme. / Du slipper å komme."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "müssen (gezwungen)",
+      "være nødt til å"
+     ],
+     [
+      "dürfen",
+      "ha lov til å"
+     ],
+     [
+      "nicht müssen (zum Glück)",
+      "slippe å"
+     ],
+     [
+      "nicht müssen (neutral)",
+      "trenger ikke (å)"
+     ],
+     [
+      "nicht dürfen",
+      "må ikke / har ikke lov til å"
+     ],
+     [
+      "Anspruch haben auf",
+      "ha rett til"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Du må ikke røyke her.",
+     "de": "Du darfst hier nicht rauchen."
+    },
+    {
+     "no": "Du trenger ikke komme før ni.",
+     "de": "Du musst nicht vor neun kommen."
+    },
+    {
+     "no": "Endelig slipper jeg å jobbe natt!",
+     "de": "Endlich muss ich keine Nachtschicht mehr machen!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du må ikke komme i morgen. (= musst nicht)",
+     "right": "Du trenger ikke komme i morgen.",
+     "why": "må ikke = darf nicht."
+    },
+    {
+     "wrong": "Jeg har lov å parkere her.",
+     "right": "Jeg har lov til å parkere her.",
+     "why": "ha lov til å."
+    },
+    {
+     "wrong": "Jeg slipper jobbe.",
+     "right": "Jeg slipper å jobbe.",
+     "why": "slippe å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "slippe",
+   "translation": "nicht müssen; loslassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slipper",
+    "preteritum": "slapp",
+    "perfektum": "har sluppet"
+   },
+   "example": "Vi slapp å vente.",
+   "exampleTranslation": "Wir mussten nicht warten."
+  },
+  {
+   "word": "være nødt til å",
+   "translation": "gezwungen sein zu",
+   "partOfSpeech": "phrase",
+   "example": "Vi var nødt til å avlyse festen.",
+   "exampleTranslation": "Wir mussten das Fest absagen."
+  },
+  {
+   "word": "ha lov til å",
+   "translation": "dürfen",
+   "partOfSpeech": "phrase",
+   "example": "Har jeg lov til å ta med hunden?",
+   "exampleTranslation": "Darf ich den Hund mitnehmen?"
+  },
+  {
+   "word": "ha ansvar for",
+   "translation": "verantwortlich sein für",
+   "partOfSpeech": "phrase",
+   "example": "Hvem har ansvar for nøklene?",
+   "exampleTranslation": "Wer ist für die Schlüssel verantwortlich?"
+  },
+  {
+   "word": "ha rett til",
+   "translation": "Anspruch haben auf",
+   "partOfSpeech": "phrase",
+   "example": "Du har rett til sykepenger.",
+   "exampleTranslation": "Du hast Anspruch auf Krankengeld."
+  },
+  {
+   "word": "arbeidstid",
+   "gender": "m",
+   "translation": "Arbeitszeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidstiden",
+    "indefPl": "arbeidstider",
+    "defPl": "arbeidstidene"
+   },
+   "example": "Vi har fleksibel arbeidstid.",
+   "exampleTranslation": "Wir haben flexible Arbeitszeiten."
+  },
+  {
+   "word": "overtid",
+   "gender": "m",
+   "translation": "Überstunden",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "overtiden",
+    "indefPl": "overtider",
+    "defPl": "overtidene"
+   },
+   "example": "Jeg jobbet overtid hele uka.",
+   "exampleTranslation": "Ich habe die ganze Woche Überstunden gemacht."
+  },
+  {
+   "word": "kontrakt",
+   "gender": "m",
+   "translation": "Vertrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontrakten",
+    "indefPl": "kontrakter",
+    "defPl": "kontraktene"
+   },
+   "example": "Les kontrakten nøye.",
+   "exampleTranslation": "Lies den Vertrag genau."
+  },
+  {
+   "word": "en tillitsvalgt",
+   "translation": "Gewerkschaftsvertreter(in), Vertrauensperson",
+   "partOfSpeech": "phrase",
+   "example": "Snakk med den tillitsvalgte.",
+   "exampleTranslation": "Sprich mit dem Gewerkschaftsvertreter."
+  },
+  {
+   "word": "fagforening",
+   "gender": "m",
+   "translation": "Gewerkschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fagforeningen",
+    "indefPl": "fagforeninger",
+    "defPl": "fagforeningene"
+   },
+   "example": "Er du med i en fagforening?",
+   "exampleTranslation": "Bist du in einer Gewerkschaft?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Alle arbeidstakere har rett til en skriftlig kontrakt.",
+   "de": "Alle Arbeitnehmer haben Anspruch auf einen schriftlichen Vertrag."
+  },
+  {
+   "no": "Hvis du jobber overtid, har du rett til ekstra betalt.",
+   "de": "Wenn du Überstunden machst, hast du Anspruch auf Zusatzvergütung."
+  },
+  {
+   "no": "Vi er nødt til å levere prosjektet før jul.",
+   "de": "Wir müssen das Projekt vor Weihnachten abliefern."
+  },
+  {
+   "no": "Med hjemmekontor slipper jeg å pendle.",
+   "de": "Mit Homeoffice muss ich nicht pendeln."
+  },
+  {
+   "no": "Den tillitsvalgte har ansvar for å hjelpe de ansatte.",
+   "de": "Der Gewerkschaftsvertreter ist dafür verantwortlich, den Angestellten zu helfen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M19-L03-E01",
+   "type": "reading",
+   "title": "Arbeidsliv i Norge",
+   "text": [
+    {
+     "no": "I Norge er det vanlig å jobbe 37,5 timer i uka.",
+     "de": "In Norwegen ist es üblich, 37,5 Stunden pro Woche zu arbeiten."
+    },
+    {
+     "no": "Alle har rett til fem ukers ferie, og mange slipper å jobbe på fredag ettermiddag om sommeren.",
+     "de": "Alle haben Anspruch auf fünf Wochen Urlaub, und viele müssen im Sommer am Freitagnachmittag nicht arbeiten."
+    },
+    {
+     "no": "Arbeidsgiveren er nødt til å gi deg en skriftlig kontrakt, og du har ikke lov til å jobbe mer enn et visst antall timer overtid.",
+     "de": "Der Arbeitgeber muss dir einen schriftlichen Vertrag geben, und du darfst nicht mehr als eine bestimmte Anzahl Überstunden machen."
+    },
+    {
+     "no": "Omtrent halvparten av arbeidstakerne er med i en fagforening.",
+     "de": "Etwa die Hälfte der Arbeitnehmer ist in einer Gewerkschaft."
+    },
+    {
+     "no": "På mange arbeidsplasser har en tillitsvalgt ansvar for å følge opp de ansattes rettigheter.",
+     "de": "An vielen Arbeitsplätzen ist ein Gewerkschaftsvertreter dafür verantwortlich, die Rechte der Angestellten zu überwachen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Stunden arbeitet man üblicherweise?",
+     "options": [
+      "37,5 pro Woche",
+      "40 pro Woche",
+      "35 pro Woche"
+     ],
+     "answer": "37,5 pro Woche"
+    },
+    {
+     "q": "Wie viel Urlaub hat man?",
+     "options": [
+      "Fünf Wochen",
+      "Vier Wochen",
+      "Sechs Wochen"
+     ],
+     "answer": "Fünf Wochen"
+    },
+    {
+     "q": "Wie viele sind in einer Gewerkschaft?",
+     "options": [
+      "Etwa die Hälfte",
+      "Fast alle",
+      "Sehr wenige"
+     ],
+     "answer": "Etwa die Hälfte"
+    }
+   ]
+  },
+  {
+   "id": "B1-M19-L03-E02",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke røyke her.",
+   "sentenceTranslation": "Du darfst hier nicht rauchen.",
+   "options": [
+    "må",
+    "trenger",
+    "slipper"
+   ],
+   "answer": "må",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E03",
+   "type": "choose_word",
+   "sentence": "Du ___ ikke komme før ni.",
+   "sentenceTranslation": "Du musst nicht vor neun kommen.",
+   "options": [
+    "trenger",
+    "må",
+    "har lov"
+   ],
+   "answer": "trenger",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ å jobbe i helga – heldigvis!",
+   "sentenceTranslation": "Ich muss am Wochenende nicht arbeiten – zum Glück!",
+   "options": [
+    "slipper",
+    "må ikke",
+    "har lov til"
+   ],
+   "answer": "slipper",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E05",
+   "type": "choose_word",
+   "sentence": "Har vi lov ___ å parkere her?",
+   "sentenceTranslation": "Dürfen wir hier parken?",
+   "options": [
+    "til",
+    "for",
+    "med"
+   ],
+   "answer": "til",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hun har ansvar ___ opplæringen.",
+   "sentenceTranslation": "Sie ist für die Einarbeitung verantwortlich.",
+   "options": [
+    "for",
+    "til",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E07",
+   "type": "choose_word",
+   "sentence": "Vi er ___ til å spare penger.",
+   "sentenceTranslation": "Wir sind gezwungen, Geld zu sparen.",
+   "options": [
+    "nødt",
+    "nød",
+    "nødvendig"
+   ],
+   "answer": "nødt",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E08",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "«Du musst morgen nicht kommen.»",
+   "questionLang": "de",
+   "options": [
+    "Du trenger ikke komme i morgen.",
+    "Du må ikke komme i morgen.",
+    "Du har ikke lov til å komme i morgen."
+   ],
+   "answer": "Du trenger ikke komme i morgen.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E09",
+   "type": "choose_word",
+   "prompt": "Übersetzung",
+   "question": "«Hier darf man nicht parken.»",
+   "questionLang": "de",
+   "options": [
+    "Man må ikke parkere her.",
+    "Man trenger ikke parkere her.",
+    "Man slipper å parkere her."
+   ],
+   "answer": "Man må ikke parkere her.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg har lov å ta pause nå.",
+   "accepted": [
+    "Jeg har lov til å ta pause nå."
+   ],
+   "errorKind": "missing",
+   "explanation": "ha lov til å.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E11",
+   "type": "fix_error",
+   "question": "Heldigvis slipper jeg jobbe natt.",
+   "accepted": [
+    "Heldigvis slipper jeg å jobbe natt."
+   ],
+   "errorKind": "missing",
+   "explanation": "slippe å + Infinitiv.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E12",
+   "type": "fix_error",
+   "question": "Alle har rett på fem ukers ferie.",
+   "accepted": [
+    "Alle har rett til fem ukers ferie."
+   ],
+   "errorKind": "preposition",
+   "explanation": "ha rett til.",
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E13",
+   "type": "verb_conjugation",
+   "question": "slippe – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "slapp"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E14",
+   "type": "verb_conjugation",
+   "question": "slippe – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har sluppet"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E15",
+   "type": "translate_to_no",
+   "question": "Darf ich den Hund mitnehmen?",
+   "accepted": [
+    "Har jeg lov til å ta med hunden?",
+    "Har jeg lov til å ta med meg hunden?"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E16",
+   "type": "translate_to_no",
+   "question": "Wir mussten nicht warten.",
+   "accepted": [
+    "Vi slapp å vente.",
+    "Vi trengte ikke å vente.",
+    "Vi trengte ikke vente."
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E17",
+   "type": "translate_to_no",
+   "question": "Wer ist für die Schlüssel verantwortlich?",
+   "accepted": [
+    "Hvem har ansvar for nøklene?",
+    "Hvem har ansvaret for nøklene?"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E18",
+   "type": "translate_to_no",
+   "question": "Lies den Vertrag genau.",
+   "accepted": [
+    "Les kontrakten nøye."
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E19",
+   "type": "translate_to_de",
+   "question": "Hvis du jobber overtid, har du rett til ekstra betalt.",
+   "accepted": [
+    "Wenn du Überstunden machst, hast du Anspruch auf Zusatzvergütung.",
+    "Wenn du Überstunden machst, hast du ein Recht auf zusätzliche Bezahlung."
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E20",
+   "type": "word_input",
+   "question": "Gewerkschaft",
+   "accepted": [
+    "fagforening"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E21",
+   "type": "word_input",
+   "question": "Überstunden",
+   "accepted": [
+    "overtid"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E22",
+   "type": "word_input",
+   "question": "Vertrag",
+   "accepted": [
+    "kontrakt"
+   ],
+   "rule": "B1-plikt-rett"
+  },
+  {
+   "id": "B1-M19-L03-E23",
+   "type": "listen_choice",
+   "prompt": "Wie viele Wochen Urlaub hat man?",
+   "audio": "Alle har rett til fem ukers ferie.",
+   "options": [
+    "Fünf",
+    "Vier",
+    "Drei"
+   ],
+   "answer": "Fünf"
+  },
+  {
+   "id": "B1-M19-L03-E24",
+   "type": "listen_choice",
+   "prompt": "Was muss der Arbeitgeber geben?",
+   "audio": "Arbeidsgiveren er nødt til å gi deg en skriftlig kontrakt.",
+   "options": [
+    "Einen schriftlichen Vertrag",
+    "Ein Firmenauto",
+    "Einen Bonus"
+   ],
+   "answer": "Einen schriftlichen Vertrag"
+  },
+  {
+   "id": "B1-M19-L03-E25",
+   "type": "dictation",
+   "audio": "Du trenger ikke komme før ni.",
+   "explanation": "Du musst nicht vor neun kommen."
+  },
+  {
+   "id": "B1-M19-L03-E26",
+   "type": "dictation",
+   "audio": "Alle har rett til fem ukers ferie.",
+   "explanation": "Alle haben Anspruch auf fünf Wochen Urlaub."
+  },
+  {
+   "id": "B1-M19-L03-E27",
+   "type": "write_essay",
+   "task": "Vergleiche die Arbeitsbedingungen in deinem Heimatland mit Norwegen (90–110 Wörter): Arbeitszeit, Urlaub, Überstunden, Rechte. Benutze være nødt til, ha lov til, slippe å, trenger ikke und ha rett til.",
+   "useWords": [
+    "være nødt til",
+    "ha lov til",
+    "slippe å",
+    "trenger ikke",
+    "ha rett til"
+   ],
+   "sample": "I Tyskland jobber mange 40 timer i uka, mens man i Norge vanligvis jobber 37,5 timer. I begge land har man rett til minst fire ukers ferie, men i Norge er det fem. Jeg synes det er fint at man ofte slipper å jobbe lenge på fredager om sommeren. I Tyskland er man noen ganger nødt til å jobbe overtid uten ekstra betalt. Her har man ikke lov til å jobbe ubegrenset overtid, og man har rett til betaling for den. En stor forskjell er også at man ikke trenger å si «De» til sjefen. Alt i alt liker jeg det norske arbeidslivet bedre.",
+   "criteria": [
+    "Modalausdrücke korrekt.",
+    "Vergleich klar."
+   ],
+   "minWords": 90
+  },
+  {
+   "id": "B1-M19-L03-E28",
+   "type": "speak_record",
+   "text": "Heldigvis slipper jeg å jobbe overtid, og jeg har rett til fem ukers ferie.",
+   "translation": "Zum Glück muss ich keine Überstunden machen, und ich habe Anspruch auf fünf Wochen Urlaub."
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "id": "B1-M19-L02",
+ "level": "B1",
+ "module": 19,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Viser til møtet: formelle E-Mails",
+ "objectives": [
+  "Eine formelle berufliche E-Mail aufbauen",
+  "Feste Formeln (Viser til …, Vedlagt følger …, Ta gjerne kontakt) benutzen",
+  "Den richtigen Ton zwischen formell und freundlich treffen"
+ ],
+ "prerequisites": [
+  "B1-M19-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-formell-epost",
+   "title": "Formelle E-Mails",
+   "explanation": [
+    "Anrede: Hei Kari! / Hei, Kari (normal im Berufsleben) – formeller: Til … / God dag. «Kjære» nur für private oder sehr festliche Briefe.",
+    "Bezug: Viser til telefonsamtalen i går / møtet 3. mai. (Bezugnehmend auf …) – Takk for e-posten din.",
+    "Anliegen: Jeg skriver for å … – Jeg vil gjerne vite om … – Kunne du sende meg …?",
+    "Anhang: Vedlagt følger CV og attester. / Se vedlagt fil. (Anbei …)",
+    "Schluss: Ta gjerne kontakt hvis du har spørsmål. – Jeg ser frem til å høre fra deg. – Med vennlig hilsen (MVH) + Name, Titel, Telefon.",
+    "Norwegischer Stil: kurz, direkt, freundlich; man duzt fast immer (auch Vorgesetzte und Behörden). «De» als Höflichkeitsform ist heute veraltet."
+   ],
+   "table": {
+    "head": [
+     "Teil",
+     "Formel"
+    ],
+    "rows": [
+     [
+      "Betreff",
+      "Emne: Spørsmål om faktura 2041"
+     ],
+     [
+      "Anrede",
+      "Hei Kari,"
+     ],
+     [
+      "Bezug",
+      "Viser til møtet i går."
+     ],
+     [
+      "Anhang",
+      "Vedlagt følger rapporten."
+     ],
+     [
+      "Schluss",
+      "Ta gjerne kontakt ved spørsmål."
+     ],
+     [
+      "Gruß",
+      "Med vennlig hilsen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Viser til samtalen vår på telefon i dag.",
+     "de": "Bezugnehmend auf unser heutiges Telefonat."
+    },
+    {
+     "no": "Vedlagt følger søknaden min og CV.",
+     "de": "Anbei sende ich meine Bewerbung und meinen Lebenslauf."
+    },
+    {
+     "no": "Jeg ser frem til å høre fra deg.",
+     "de": "Ich freue mich darauf, von dir zu hören."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Sehr geehrte Frau Hansen → Kjære fru Hansen",
+     "right": "Hei, Kari Hansen / Hei Kari",
+     "why": "Im Norwegischen normal: Hei + Name."
+    },
+    {
+     "wrong": "Jeg ser frem til å høre fra Dem.",
+     "right": "Jeg ser frem til å høre fra deg.",
+     "why": "Man duzt."
+    },
+    {
+     "wrong": "Vedlagt følger meg CV.",
+     "right": "Vedlagt følger CV-en min.",
+     "why": "Possessiv nachgestellt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "e-post",
+   "gender": "m",
+   "translation": "E-Mail",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "e-posten",
+    "indefPl": "e-poster",
+    "defPl": "e-postene"
+   },
+   "example": "Takk for e-posten din.",
+   "exampleTranslation": "Danke für deine E-Mail."
+  },
+  {
+   "word": "vedlegg",
+   "gender": "n",
+   "translation": "Anhang, Anlage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vedlegget",
+    "indefPl": "vedlegg",
+    "defPl": "vedleggene"
+   },
+   "example": "Se vedlegget.",
+   "exampleTranslation": "Siehe Anhang."
+  },
+  {
+   "word": "emne",
+   "gender": "n",
+   "translation": "Betreff; Thema",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "emnet",
+    "indefPl": "emner",
+    "defPl": "emnene"
+   },
+   "example": "Skriv et kort emne.",
+   "exampleTranslation": "Schreib einen kurzen Betreff."
+  },
+  {
+   "word": "faktura",
+   "gender": "m",
+   "translation": "Rechnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fakturaen",
+    "indefPl": "fakturaer",
+    "defPl": "fakturaene"
+   },
+   "example": "Fakturaen er betalt.",
+   "exampleTranslation": "Die Rechnung ist bezahlt."
+  },
+  {
+   "word": "frist",
+   "gender": "m",
+   "translation": "Frist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fristen",
+    "indefPl": "frister",
+    "defPl": "fristene"
+   },
+   "example": "Fristen er fredag.",
+   "exampleTranslation": "Die Frist ist Freitag."
+  },
+  {
+   "word": "henvendelse",
+   "gender": "m",
+   "translation": "Anfrage",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "henvendelsen",
+    "indefPl": "henvendelser",
+    "defPl": "henvendelsene"
+   },
+   "example": "Takk for henvendelsen.",
+   "exampleTranslation": "Danke für Ihre Anfrage."
+  },
+  {
+   "word": "vise til",
+   "translation": "sich beziehen auf",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "viser til",
+    "preteritum": "viste til",
+    "perfektum": "har vist til"
+   },
+   "example": "Jeg viser til brevet ditt.",
+   "exampleTranslation": "Ich beziehe mich auf deinen Brief."
+  },
+  {
+   "word": "bekrefte",
+   "translation": "bestätigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bekrefter",
+    "preteritum": "bekreftet",
+    "perfektum": "har bekreftet"
+   },
+   "example": "Kan du bekrefte at du har mottatt pakken?",
+   "exampleTranslation": "Kannst du bestätigen, dass du das Paket erhalten hast?"
+  },
+  {
+   "word": "motta",
+   "translation": "erhalten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mottar",
+    "preteritum": "mottok",
+    "perfektum": "har mottatt"
+   },
+   "example": "Vi har mottatt søknaden din.",
+   "exampleTranslation": "Wir haben deine Bewerbung erhalten."
+  },
+  {
+   "word": "med vennlig hilsen",
+   "translation": "mit freundlichen Grüßen",
+   "partOfSpeech": "phrase",
+   "example": "Med vennlig hilsen, Anna Berg",
+   "exampleTranslation": "Mit freundlichen Grüßen, Anna Berg"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Takk for henvendelsen. Vi svarer innen tre dager.",
+   "de": "Danke für Ihre Anfrage. Wir antworten innerhalb von drei Tagen."
+  },
+  {
+   "no": "Kan du bekrefte at møtet blir på tirsdag?",
+   "de": "Kannst du bestätigen, dass die Besprechung am Dienstag ist?"
+  },
+  {
+   "no": "Fristen for å levere rapporten er forlenget.",
+   "de": "Die Frist für die Abgabe des Berichts ist verlängert."
+  },
+  {
+   "no": "Vi har ikke mottatt betaling for faktura nr. 2041.",
+   "de": "Wir haben keine Zahlung für Rechnung Nr. 2041 erhalten."
+  },
+  {
+   "no": "Ta gjerne kontakt hvis noe er uklart.",
+   "de": "Melde dich gerne, wenn etwas unklar ist."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M19-L02-E01",
+   "type": "reading",
+   "title": "E-post: Purring",
+   "text": [
+    {
+     "no": "Emne: Faktura 2041 – ikke betalt",
+     "de": "Betreff: Rechnung 2041 – nicht bezahlt"
+    },
+    {
+     "no": "Hei Lars, viser til faktura nr. 2041 som vi sendte 1. mars.",
+     "de": "Hallo Lars, bezugnehmend auf Rechnung Nr. 2041, die wir am 1. März geschickt haben."
+    },
+    {
+     "no": "Fristen for betaling var 15. mars, men vi har dessverre ikke mottatt betaling ennå.",
+     "de": "Die Zahlungsfrist war der 15. März, aber wir haben leider noch keine Zahlung erhalten."
+    },
+    {
+     "no": "Vedlagt følger fakturaen på nytt.",
+     "de": "Anbei erneut die Rechnung."
+    },
+    {
+     "no": "Kan du bekrefte når beløpet vil bli betalt? Ta gjerne kontakt hvis det har skjedd en feil.",
+     "de": "Kannst du bestätigen, wann der Betrag bezahlt wird? Melde dich gern, falls ein Fehler passiert ist."
+    },
+    {
+     "no": "Med vennlig hilsen, Siri Dahl, økonomiavdelingen",
+     "de": "Mit freundlichen Grüßen, Siri Dahl, Buchhaltung"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worum geht es in der E-Mail?",
+     "options": [
+      "Eine unbezahlte Rechnung",
+      "Eine Einladung",
+      "Eine Bewerbung"
+     ],
+     "answer": "Eine unbezahlte Rechnung"
+    },
+    {
+     "q": "Wann war die Frist?",
+     "options": [
+      "15. März",
+      "1. März",
+      "15. April"
+     ],
+     "answer": "15. März"
+    },
+    {
+     "q": "Was liegt bei?",
+     "options": [
+      "Die Rechnung",
+      "Ein Vertrag",
+      "Ein Lebenslauf"
+     ],
+     "answer": "Die Rechnung"
+    }
+   ]
+  },
+  {
+   "id": "B1-M19-L02-E02",
+   "type": "choose_word",
+   "sentence": "___ til møtet i går.",
+   "sentenceTranslation": "Bezugnehmend auf die Besprechung gestern.",
+   "options": [
+    "Viser",
+    "Ser",
+    "Peker"
+   ],
+   "answer": "Viser",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E03",
+   "type": "choose_word",
+   "sentence": "___ følger CV og attester.",
+   "sentenceTranslation": "Anbei Lebenslauf und Zeugnisse.",
+   "options": [
+    "Vedlagt",
+    "Vedlegg",
+    "Lagt ved"
+   ],
+   "answer": "Vedlagt",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E04",
+   "type": "choose_word",
+   "sentence": "Takk for ___.",
+   "sentenceTranslation": "Danke für die Anfrage.",
+   "options": [
+    "henvendelsen",
+    "henvendelse",
+    "henvendingen"
+   ],
+   "answer": "henvendelsen",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E05",
+   "type": "choose_word",
+   "sentence": "Vi har ___ søknaden din.",
+   "sentenceTranslation": "Wir haben deine Bewerbung erhalten.",
+   "options": [
+    "mottatt",
+    "mottok",
+    "motta"
+   ],
+   "answer": "mottatt",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E06",
+   "type": "choose_word",
+   "sentence": "Kan du ___ datoen?",
+   "sentenceTranslation": "Kannst du das Datum bestätigen?",
+   "options": [
+    "bekrefte",
+    "motta",
+    "vise til"
+   ],
+   "answer": "bekrefte",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E07",
+   "type": "choose_word",
+   "sentence": "Med vennlig ___",
+   "sentenceTranslation": "Mit freundlichen Grüßen",
+   "options": [
+    "hilsen",
+    "hilsener",
+    "hils"
+   ],
+   "answer": "hilsen",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E08",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welche Anrede ist in einer beruflichen E-Mail in Norwegen am üblichsten?",
+   "questionLang": "de",
+   "options": [
+    "Hei Kari,",
+    "Kjære fru Hansen,",
+    "Høyt ærede Kari Hansen,"
+   ],
+   "answer": "Hei Kari,",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E09",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Wie spricht man eine Behörde an?",
+   "questionLang": "de",
+   "options": [
+    "Mit «du» (oder neutral ohne Pronomen)",
+    "Immer mit «De»",
+    "Mit «dere» im Singular"
+   ],
+   "answer": "Mit «du» (oder neutral ohne Pronomen)",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E10",
+   "type": "fix_error",
+   "question": "Vedlagt følger meg CV.",
+   "accepted": [
+    "Vedlagt følger CV-en min.",
+    "Vedlagt følger min CV."
+   ],
+   "errorKind": "form",
+   "explanation": "Possessiv: min.",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg ser frem til å høre fra Dem.",
+   "accepted": [
+    "Jeg ser frem til å høre fra deg."
+   ],
+   "errorKind": "style",
+   "explanation": "Heute duzt man.",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E12",
+   "type": "fix_error",
+   "question": "Vi har motta pakken.",
+   "accepted": [
+    "Vi har mottatt pakken."
+   ],
+   "errorKind": "form",
+   "explanation": "Partizip: mottatt.",
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E13",
+   "type": "verb_conjugation",
+   "question": "motta – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "mottok"
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E14",
+   "type": "verb_conjugation",
+   "question": "motta – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har mottatt"
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E15",
+   "type": "translate_to_no",
+   "question": "Danke für deine E-Mail.",
+   "accepted": [
+    "Takk for e-posten din.",
+    "Takk for e-posten."
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E16",
+   "type": "translate_to_no",
+   "question": "Melde dich gern, wenn du Fragen hast.",
+   "accepted": [
+    "Ta gjerne kontakt hvis du har spørsmål.",
+    "Ta gjerne kontakt om du har spørsmål."
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E17",
+   "type": "translate_to_no",
+   "question": "Die Frist ist Freitag.",
+   "accepted": [
+    "Fristen er fredag.",
+    "Fristen er på fredag."
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E18",
+   "type": "translate_to_de",
+   "question": "Vi har ikke mottatt betaling for fakturaen.",
+   "accepted": [
+    "Wir haben keine Zahlung für die Rechnung erhalten."
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E19",
+   "type": "word_input",
+   "question": "Anhang",
+   "accepted": [
+    "vedlegg"
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E20",
+   "type": "word_input",
+   "question": "Rechnung",
+   "accepted": [
+    "faktura"
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E21",
+   "type": "word_input",
+   "question": "Betreff",
+   "accepted": [
+    "emne"
+   ],
+   "rule": "B1-formell-epost"
+  },
+  {
+   "id": "B1-M19-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Was ist der Betreff?",
+   "audio": "Emne: Faktura 2041 – ikke betalt.",
+   "options": [
+    "Rechnung 2041 nicht bezahlt",
+    "Bestellung 2041",
+    "Besprechung am 20.4."
+   ],
+   "answer": "Rechnung 2041 nicht bezahlt"
+  },
+  {
+   "id": "B1-M19-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Was soll Lars bestätigen?",
+   "audio": "Kan du bekrefte når beløpet vil bli betalt?",
+   "options": [
+    "Wann bezahlt wird",
+    "Ob er die Rechnung bekommen hat",
+    "Seine Adresse"
+   ],
+   "answer": "Wann bezahlt wird"
+  },
+  {
+   "id": "B1-M19-L02-E24",
+   "type": "dictation",
+   "audio": "Vedlagt følger søknaden min og CV.",
+   "explanation": "Anbei meine Bewerbung und mein Lebenslauf."
+  },
+  {
+   "id": "B1-M19-L02-E25",
+   "type": "dictation",
+   "audio": "Ta gjerne kontakt hvis noe er uklart.",
+   "explanation": "Melde dich gern, wenn etwas unklar ist."
+  },
+  {
+   "id": "B1-M19-L02-E26",
+   "type": "write_letter",
+   "task": "Du hattest gestern ein Vorstellungsgespräch. Schreibe eine E-Mail an die Leiterin (70–90 Wörter): Bedanke dich für das Gespräch, beziehe dich darauf (Viser til …), schicke die gewünschten Zeugnisse (Vedlagt følger …), stelle eine Frage zum Startdatum und schließe formell.",
+   "useWords": [
+    "viser til",
+    "vedlagt følger",
+    "ta gjerne kontakt",
+    "jeg ser frem til",
+    "med vennlig hilsen"
+   ],
+   "sample": "Emne: Attester etter intervjuet\n\nHei Marit,\n\nViser til intervjuet i går, og tusen takk for en hyggelig samtale. Det var spennende å høre mer om stillingen og teamet.\n\nVedlagt følger attestene fra mine to siste arbeidsgivere, slik vi avtalte. Jeg lurer også på når en eventuell oppstart ville være. Jeg har en oppsigelsestid på én måned.\n\nTa gjerne kontakt hvis du trenger mer informasjon. Jeg ser frem til å høre fra deg.\n\nMed vennlig hilsen\nThomas Weber\nTlf. 912 34 567",
+   "criteria": [
+    "Aufbau vollständig.",
+    "Formeln korrekt.",
+    "Norwegischer Ton (du)."
+   ],
+   "minWords": 70
+  },
+  {
+   "id": "B1-M19-L02-E27",
+   "type": "speak_record",
+   "text": "Viser til møtet i går. Vedlagt følger rapporten.",
+   "translation": "Bezugnehmend auf die Besprechung gestern. Anbei der Bericht."
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "id": "B1-M20-L01",
+ "level": "B1",
+ "module": 20,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "NAV, Skatteetaten og skjemaer",
+ "objectives": [
+  "Die wichtigsten norwegischen Behörden kennen",
+  "Behördensprache verstehen (Nominalstil, innen, i henhold til)",
+  "Ein Formular ausfüllen"
+ ],
+ "prerequisites": [
+  "B1-M19-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-nominalstil",
+   "title": "Behördensprache: Nominalstil",
+   "explanation": [
+    "Behörden benutzen viele Substantive statt Verben: søke → søknad, betale → betaling, endre → endring, flytte → flytting, melde → melding.",
+    "Typische Ausdrücke: innen (bis spätestens): Søknaden må sendes innen 1. mai. – i henhold til (gemäß) – på grunn av (wegen) – ved (bei): ved flytting.",
+    "Oft Passiv: Skjemaet fylles ut og sendes til NAV. – Søknaden blir behandlet innen fire uker.",
+    "Umformen hilft beim Verstehen: «Ved endring av adresse må melding sendes» = «Når du flytter, må du si fra».",
+    "Wichtige Behörden: NAV (Arbeit und Soziales), Skatteetaten (Steuer, Folkeregister), UDI (Einwanderung), kommunen (Gemeinde), politiet (Pass)."
+   ],
+   "table": {
+    "head": [
+     "Verb",
+     "Substantiv",
+     "Behördensatz"
+    ],
+    "rows": [
+     [
+      "søke",
+      "en søknad",
+      "Søknaden behandles innen fire uker."
+     ],
+     [
+      "betale",
+      "en betaling",
+      "Betaling skjer innen forfall."
+     ],
+     [
+      "endre",
+      "en endring",
+      "Ved endring må du gi beskjed."
+     ],
+     [
+      "flytte",
+      "en flytting",
+      "Flytting meldes til Folkeregisteret."
+     ],
+     [
+      "melde",
+      "en melding",
+      "Send melding via Altinn."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Søknaden må sendes innen 15. april.",
+     "de": "Der Antrag muss bis spätestens 15. April geschickt werden."
+    },
+    {
+     "no": "Ved flytting må du melde ny adresse til Skatteetaten.",
+     "de": "Bei einem Umzug musst du die neue Adresse beim Finanzamt melden."
+    },
+    {
+     "no": "Skjemaet fylles ut elektronisk.",
+     "de": "Das Formular wird elektronisch ausgefüllt."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Søknaden må sendes til 15. april. (spätestens)",
+     "right": "Søknaden må sendes innen 15. april.",
+     "why": "spätestens bis = innen."
+    },
+    {
+     "wrong": "Ved flytte …",
+     "right": "Ved flytting …",
+     "why": "Nach ved ein Substantiv."
+    },
+    {
+     "wrong": "Skjemaet fyller ut.",
+     "right": "Skjemaet fylles ut.",
+     "why": "s-Passiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "skjema",
+   "gender": "n",
+   "translation": "Formular",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skjemaet",
+    "indefPl": "skjemaer",
+    "defPl": "skjemaene"
+   },
+   "example": "Fyll ut skjemaet med blokkbokstaver.",
+   "exampleTranslation": "Füll das Formular in Druckbuchstaben aus."
+  },
+  {
+   "word": "etat",
+   "gender": "m",
+   "translation": "Behörde, Amt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "etaten",
+    "indefPl": "etater",
+    "defPl": "etatene"
+   },
+   "example": "Skatteetaten sender skattemeldingen i mars.",
+   "exampleTranslation": "Das Finanzamt schickt die Steuererklärung im März."
+  },
+  {
+   "word": "endring",
+   "gender": "m",
+   "translation": "Änderung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "endringen",
+    "indefPl": "endringer",
+    "defPl": "endringene"
+   },
+   "example": "Har det vært noen endringer?",
+   "exampleTranslation": "Gab es Änderungen?"
+  },
+  {
+   "word": "melding",
+   "gender": "m",
+   "translation": "Meldung, Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "meldingen",
+    "indefPl": "meldinger",
+    "defPl": "meldingene"
+   },
+   "example": "Du får melding når søknaden er behandlet.",
+   "exampleTranslation": "Du bekommst Bescheid, wenn der Antrag bearbeitet ist."
+  },
+  {
+   "word": "vedtak",
+   "gender": "n",
+   "translation": "Bescheid, Beschluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vedtaket",
+    "indefPl": "vedtak",
+    "defPl": "vedtakene"
+   },
+   "example": "Du kan klage på vedtaket.",
+   "exampleTranslation": "Du kannst gegen den Bescheid Einspruch erheben."
+  },
+  {
+   "word": "klage",
+   "gender": "m",
+   "translation": "Beschwerde, Einspruch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "klagen",
+    "indefPl": "klager",
+    "defPl": "klagene"
+   },
+   "example": "Klagen må sendes innen tre uker.",
+   "exampleTranslation": "Der Einspruch muss innerhalb von drei Wochen geschickt werden."
+  },
+  {
+   "word": "fylle ut",
+   "translation": "ausfüllen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fyller ut",
+    "preteritum": "fylte ut",
+    "perfektum": "har fylt ut"
+   },
+   "example": "Har du fylt ut skjemaet?",
+   "exampleTranslation": "Hast du das Formular ausgefüllt?"
+  },
+  {
+   "word": "behandle",
+   "translation": "bearbeiten; behandeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "behandler",
+    "preteritum": "behandlet",
+    "perfektum": "har behandlet"
+   },
+   "example": "Søknaden din blir behandlet nå.",
+   "exampleTranslation": "Dein Antrag wird gerade bearbeitet."
+  },
+  {
+   "word": "innen",
+   "translation": "bis spätestens, innerhalb",
+   "partOfSpeech": "prep",
+   "example": "Svar innen fredag.",
+   "exampleTranslation": "Antworte bis spätestens Freitag."
+  },
+  {
+   "word": "i henhold til",
+   "translation": "gemäß",
+   "partOfSpeech": "phrase",
+   "example": "I henhold til loven har du rett til tolk.",
+   "exampleTranslation": "Gemäß dem Gesetz hast du Anspruch auf einen Dolmetscher."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vedtaket ble sendt til deg i posten.",
+   "de": "Der Bescheid wurde dir per Post geschickt."
+  },
+  {
+   "no": "Du kan klage på vedtaket innen tre uker.",
+   "de": "Du kannst innerhalb von drei Wochen gegen den Bescheid Einspruch erheben."
+  },
+  {
+   "no": "Alle endringer må meldes til NAV.",
+   "de": "Alle Änderungen müssen dem NAV gemeldet werden."
+  },
+  {
+   "no": "Skattemeldingen må leveres innen 30. april.",
+   "de": "Die Steuererklärung muss bis spätestens 30. April abgegeben werden."
+  },
+  {
+   "no": "Behandlingstiden er cirka seks uker.",
+   "de": "Die Bearbeitungszeit beträgt etwa sechs Wochen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M20-L01-E01",
+   "type": "reading",
+   "title": "Brev fra NAV",
+   "text": [
+    {
+     "no": "Vi har mottatt søknaden din om dagpenger.",
+     "de": "Wir haben deinen Antrag auf Arbeitslosengeld erhalten."
+    },
+    {
+     "no": "Søknaden vil bli behandlet innen fire uker.",
+     "de": "Der Antrag wird innerhalb von vier Wochen bearbeitet."
+    },
+    {
+     "no": "For at vi skal kunne behandle søknaden, må du sende oss arbeidsavtalen og siste lønnsslipp.",
+     "de": "Damit wir den Antrag bearbeiten können, musst du uns den Arbeitsvertrag und die letzte Gehaltsabrechnung schicken."
+    },
+    {
+     "no": "Dokumentasjonen må lastes opp på nav.no innen 14 dager.",
+     "de": "Die Unterlagen müssen innerhalb von 14 Tagen auf nav.no hochgeladen werden."
+    },
+    {
+     "no": "Ved endringer i situasjonen din, for eksempel ny jobb, må du gi beskjed med en gang.",
+     "de": "Bei Änderungen deiner Situation, zum Beispiel einer neuen Stelle, musst du sofort Bescheid geben."
+    },
+    {
+     "no": "Hvis du er uenig i vedtaket, har du rett til å klage.",
+     "de": "Wenn du mit dem Bescheid nicht einverstanden bist, hast du das Recht, Einspruch zu erheben."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wofür ist der Antrag?",
+     "options": [
+      "Arbeitslosengeld",
+      "Kindergeld",
+      "Wohngeld"
+     ],
+     "answer": "Arbeitslosengeld"
+    },
+    {
+     "q": "Was muss geschickt werden?",
+     "options": [
+      "Arbeitsvertrag und Gehaltsabrechnung",
+      "Pass und Foto",
+      "Mietvertrag"
+     ],
+     "answer": "Arbeitsvertrag und Gehaltsabrechnung"
+    },
+    {
+     "q": "Bis wann?",
+     "options": [
+      "Innerhalb von 14 Tagen",
+      "Innerhalb von vier Wochen",
+      "Sofort"
+     ],
+     "answer": "Innerhalb von 14 Tagen"
+    }
+   ]
+  },
+  {
+   "id": "B1-M20-L01-E02",
+   "type": "choose_word",
+   "sentence": "Søknaden må sendes ___ 1. mai.",
+   "sentenceTranslation": "Der Antrag muss bis spätestens 1. Mai geschickt werden.",
+   "options": [
+    "innen",
+    "til",
+    "før at"
+   ],
+   "answer": "innen",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E03",
+   "type": "choose_word",
+   "sentence": "Ved ___ må du melde ny adresse.",
+   "sentenceTranslation": "Bei einem Umzug musst du die neue Adresse melden.",
+   "options": [
+    "flytting",
+    "flytte",
+    "flyttet"
+   ],
+   "answer": "flytting",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E04",
+   "type": "choose_word",
+   "sentence": "Skjemaet ___ ut elektronisk.",
+   "sentenceTranslation": "Das Formular wird elektronisch ausgefüllt.",
+   "options": [
+    "fylles",
+    "fyller",
+    "fylt"
+   ],
+   "answer": "fylles",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E05",
+   "type": "choose_word",
+   "sentence": "Du kan klage på ___.",
+   "sentenceTranslation": "Du kannst gegen den Bescheid Einspruch erheben.",
+   "options": [
+    "vedtaket",
+    "skjemaet",
+    "etaten"
+   ],
+   "answer": "vedtaket",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E06",
+   "type": "choose_word",
+   "sentence": "Søknaden din blir ___ nå.",
+   "sentenceTranslation": "Dein Antrag wird gerade bearbeitet.",
+   "options": [
+    "behandlet",
+    "behandler",
+    "behandle"
+   ],
+   "answer": "behandlet",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E07",
+   "type": "choose_word",
+   "sentence": "___ loven har du rett til tolk.",
+   "sentenceTranslation": "Gemäß dem Gesetz hast du Anspruch auf einen Dolmetscher.",
+   "options": [
+    "I henhold til",
+    "Innen",
+    "Ved"
+   ],
+   "answer": "I henhold til",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E08",
+   "type": "make_question",
+   "prompt": "Nominalstil",
+   "question": "endre",
+   "questionNote": "Bilde das Substantiv.",
+   "accepted": [
+    "endring",
+    "en endring"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E09",
+   "type": "make_question",
+   "prompt": "Nominalstil",
+   "question": "betale",
+   "questionNote": "Bilde das Substantiv.",
+   "accepted": [
+    "betaling",
+    "en betaling"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E10",
+   "type": "make_question",
+   "prompt": "Nominalstil",
+   "question": "Når du flytter, må du si fra.",
+   "questionNote": "Formuliere im Behördenstil mit «Ved …».",
+   "accepted": [
+    "Ved flytting må du si fra.",
+    "Ved flytting må du gi beskjed.",
+    "Ved flytting må det gis beskjed."
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E11",
+   "type": "fix_error",
+   "question": "Klagen må sendes til tre uker.",
+   "accepted": [
+    "Klagen må sendes innen tre uker."
+   ],
+   "errorKind": "preposition",
+   "explanation": "innerhalb von = innen.",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E12",
+   "type": "fix_error",
+   "question": "Skjemaet fyller ut på nett.",
+   "accepted": [
+    "Skjemaet fylles ut på nett."
+   ],
+   "errorKind": "form",
+   "explanation": "s-Passiv.",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E13",
+   "type": "fix_error",
+   "question": "Ved endre av adresse …",
+   "accepted": [
+    "Ved endring av adresse …"
+   ],
+   "errorKind": "form",
+   "explanation": "Nach ved: Substantiv.",
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E14",
+   "type": "translate_to_no",
+   "question": "Hast du das Formular ausgefüllt?",
+   "accepted": [
+    "Har du fylt ut skjemaet?"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E15",
+   "type": "translate_to_no",
+   "question": "Antworte bis spätestens Freitag.",
+   "accepted": [
+    "Svar innen fredag."
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E16",
+   "type": "translate_to_no",
+   "question": "Gab es Änderungen?",
+   "accepted": [
+    "Har det vært noen endringer?",
+    "Har det vært endringer?"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E17",
+   "type": "translate_to_de",
+   "question": "Alle endringer må meldes til NAV.",
+   "accepted": [
+    "Alle Änderungen müssen dem NAV gemeldet werden.",
+    "Alle Änderungen müssen an NAV gemeldet werden."
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E18",
+   "type": "word_input",
+   "question": "Formular",
+   "accepted": [
+    "skjema"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E19",
+   "type": "word_input",
+   "question": "Bescheid",
+   "accepted": [
+    "vedtak"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E20",
+   "type": "word_input",
+   "question": "Einspruch, Beschwerde",
+   "accepted": [
+    "klage"
+   ],
+   "rule": "B1-nominalstil"
+  },
+  {
+   "id": "B1-M20-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauert die Bearbeitung?",
+   "audio": "Søknaden vil bli behandlet innen fire uker.",
+   "options": [
+    "Bis zu vier Wochen",
+    "Zwei Tage",
+    "Drei Monate"
+   ],
+   "answer": "Bis zu vier Wochen"
+  },
+  {
+   "id": "B1-M20-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was hat man, wenn man nicht einverstanden ist?",
+   "audio": "Hvis du er uenig i vedtaket, har du rett til å klage.",
+   "options": [
+    "Das Recht auf Einspruch",
+    "Keine Möglichkeit",
+    "Einen Termin"
+   ],
+   "answer": "Das Recht auf Einspruch"
+  },
+  {
+   "id": "B1-M20-L01-E23",
+   "type": "dictation",
+   "audio": "Søknaden må sendes innen 15. april.",
+   "explanation": "Der Antrag muss bis spätestens 15. April geschickt werden."
+  },
+  {
+   "id": "B1-M20-L01-E24",
+   "type": "dictation",
+   "audio": "Du kan klage på vedtaket innen tre uker.",
+   "explanation": "Du kannst innerhalb von drei Wochen Einspruch einlegen."
+  },
+  {
+   "id": "B1-M20-L01-E25",
+   "type": "open_question",
+   "task": "«Übersetze» diese Behördensätze in einfaches Norwegisch (Verben statt Substantive): 1. Ved endring av adresse må melding sendes til Folkeregisteret. 2. Betaling skjer innen forfall. 3. Søknaden behandles i henhold til gjeldende regler. 4. Ved sykdom må arbeidsgiver varsles.",
+   "useWords": [
+    "når du flytter",
+    "du må betale",
+    "vi behandler",
+    "når du er syk"
+   ],
+   "sample": "1. Når du flytter, må du si fra til Folkeregisteret. 2. Du må betale før fristen. 3. Vi behandler søknaden etter de reglene som gjelder nå. 4. Når du er syk, må du si fra til sjefen din.",
+   "criteria": [
+    "Inhalt korrekt.",
+    "Einfache Verbalsätze."
+   ]
+  },
+  {
+   "id": "B1-M20-L01-E26",
+   "type": "speak_record",
+   "text": "Søknaden må sendes innen fredag, og skjemaet fylles ut på nett.",
+   "translation": "Der Antrag muss bis Freitag geschickt werden, und das Formular wird online ausgefüllt."
+  }
+ ]
+}

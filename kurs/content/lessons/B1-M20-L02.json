@@ -1,0 +1,547 @@
+{
+ "id": "B1-M20-L02",
+ "level": "B1",
+ "module": 20,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Personnummer og timeavtale",
+ "objectives": [
+  "Datum, Ordinalzahlen und Uhrzeiten formell angeben",
+  "Persönliche Daten am Telefon buchstabieren und nennen",
+  "Einen Termin bei einer Behörde vereinbaren"
+ ],
+ "prerequisites": [
+  "B1-M20-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-dato-tall",
+   "title": "Datum, Ordinalzahlen, Uhrzeit",
+   "explanation": [
+    "Datum: den femte mai / 5. mai; mit Jahr: 5. mai 2026 (to tusen og tjueseks). Tag vor Monat, Monate klein geschrieben.",
+    "Ordinalzahlen: første, andre, tredje, fjerde, femte, sjette, sjuende/syvende, åttende, niende, tiende, ellevte, tolvte … tjuende, tjueførste, trettiende.",
+    "Geburtsdatum: Jeg er født 3. juli 1988 (den tredje juli nittenåttiåtte). – Jahreszahlen vor 2000: nitten hundre og åttiåtte oder nittenåttiåtte.",
+    "Uhrzeit formell: kl. 14.30 (klokka fjorten tretti). Alltag: halv tre.",
+    "Personnummer: elf Ziffern = fødselsdato (6) + personnummer (5). Telefonnummern liest man paarweise: 91 23 45 67 = nittien tjuetre førtifem sekstisju."
+   ],
+   "table": {
+    "head": [
+     "Zahl",
+     "Ordinal",
+     "Datum"
+    ],
+    "rows": [
+     [
+      "1",
+      "første",
+      "1. januar"
+     ],
+     [
+      "2",
+      "andre",
+      "2. februar"
+     ],
+     [
+      "3",
+      "tredje",
+      "3. mars"
+     ],
+     [
+      "7",
+      "sjuende / syvende",
+      "7. juli"
+     ],
+     [
+      "12",
+      "tolvte",
+      "12. desember"
+     ],
+     [
+      "21",
+      "tjueførste",
+      "21. juni"
+     ],
+     [
+      "30",
+      "trettiende",
+      "30. april"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er født den tjueandre august nittenåttifem.",
+     "de": "Ich bin am zweiundzwanzigsten August 1985 geboren."
+    },
+    {
+     "no": "Timen er tirsdag 4. mars klokka 10.15.",
+     "de": "Der Termin ist Dienstag, 4. März, um 10.15 Uhr."
+    },
+    {
+     "no": "Nummeret mitt er 98 76 54 32.",
+     "de": "Meine Nummer ist 98 76 54 32."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "den andrede mai",
+     "right": "den andre mai",
+     "why": "Ordinal 2: andre."
+    },
+    {
+     "wrong": "Mai 5.",
+     "right": "5. mai",
+     "why": "Tag vor Monat."
+    },
+    {
+     "wrong": "i 5. mai",
+     "right": "5. mai / den 5. mai",
+     "why": "Datum ohne Präposition."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "personnummer",
+   "gender": "n",
+   "translation": "Personennummer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "personnummeret",
+    "indefPl": "personnummer",
+    "defPl": "personnumrene"
+   },
+   "example": "Kan jeg få personnummeret ditt?",
+   "exampleTranslation": "Kann ich deine Personennummer haben?"
+  },
+  {
+   "word": "fødselsdato",
+   "gender": "m",
+   "translation": "Geburtsdatum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fødselsdatoen",
+    "indefPl": "fødselsdatoer",
+    "defPl": "fødselsdatoene"
+   },
+   "example": "Skriv fødselsdatoen din her.",
+   "exampleTranslation": "Schreib dein Geburtsdatum hier."
+  },
+  {
+   "word": "timeavtale",
+   "gender": "m",
+   "translation": "Termin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "timeavtalen",
+    "indefPl": "timeavtaler",
+    "defPl": "timeavtalene"
+   },
+   "example": "Jeg vil gjerne bestille en timeavtale.",
+   "exampleTranslation": "Ich möchte gern einen Termin vereinbaren."
+  },
+  {
+   "word": "saksnummer",
+   "gender": "n",
+   "translation": "Aktenzeichen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "saksnummeret",
+    "indefPl": "saksnummer",
+    "defPl": "saksnumrene"
+   },
+   "example": "Har du saksnummeret?",
+   "exampleTranslation": "Hast du das Aktenzeichen?"
+  },
+  {
+   "word": "legitimasjon",
+   "gender": "m",
+   "translation": "Ausweis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "legitimasjonen",
+    "indefPl": "legitimasjoner",
+    "defPl": "legitimasjonene"
+   },
+   "example": "Husk å ta med legitimasjon.",
+   "exampleTranslation": "Denk daran, einen Ausweis mitzubringen."
+  },
+  {
+   "word": "stave",
+   "translation": "buchstabieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "staver",
+    "preteritum": "stavet",
+    "perfektum": "har stavet"
+   },
+   "example": "Kan du stave etternavnet ditt?",
+   "exampleTranslation": "Kannst du deinen Nachnamen buchstabieren?"
+  },
+  {
+   "word": "tredje",
+   "translation": "dritte",
+   "partOfSpeech": "num",
+   "example": "Det er tredje gang jeg ringer.",
+   "exampleTranslation": "Es ist das dritte Mal, dass ich anrufe."
+  },
+  {
+   "word": "femte",
+   "translation": "fünfte",
+   "partOfSpeech": "num",
+   "example": "Vi bor i femte etasje.",
+   "exampleTranslation": "Wir wohnen im fünften Stock."
+  },
+  {
+   "word": "tolvte",
+   "translation": "zwölfte",
+   "partOfSpeech": "num",
+   "example": "Den tolvte desember har hun bursdag.",
+   "exampleTranslation": "Am zwölften Dezember hat sie Geburtstag."
+  },
+  {
+   "word": "tjueførste",
+   "translation": "einundzwanzigste",
+   "partOfSpeech": "num",
+   "example": "Den tjueførste juni er den lengste dagen.",
+   "exampleTranslation": "Der einundzwanzigste Juni ist der längste Tag."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg har fått en time den niende oktober klokka ni.",
+   "de": "Ich habe einen Termin am neunten Oktober um neun Uhr."
+  },
+  {
+   "no": "Kan du gjenta nummeret, vær så snill?",
+   "de": "Kannst du die Nummer bitte wiederholen?"
+  },
+  {
+   "no": "Etternavnet mitt staves M-Ü-L-L-E-R.",
+   "de": "Mein Nachname wird M-Ü-L-L-E-R buchstabiert."
+  },
+  {
+   "no": "Ta med pass eller annen gyldig legitimasjon.",
+   "de": "Bring einen Pass oder einen anderen gültigen Ausweis mit."
+  },
+  {
+   "no": "Saksnummeret står øverst i brevet.",
+   "de": "Das Aktenzeichen steht oben im Brief."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Telefon til politiet: passtime",
+   "situation": "Eine Frau ruft wegen eines Passtermins an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Politiet",
+    "B": "Julia"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Politiet, passkontoret. Hva kan jeg hjelpe deg med?",
+     "translation": "Polizei, Passbüro. Womit kann ich dir helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vil gjerne bestille time for å fornye passet mitt.",
+     "translation": "Ich möchte gern einen Termin vereinbaren, um meinen Pass zu erneuern."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan jeg få fødselsnummeret ditt?",
+     "translation": "Kann ich deine Personennummer haben?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det er 030788 12345. Etternavnet mitt er Schröder, det staves S-C-H-R-Ø-D-E-R.",
+     "translation": "Ja, das ist 030788 12345. Mein Nachname ist Schröder, das buchstabiert man S-C-H-R-Ø-D-E-R."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk. Første ledige time er onsdag den tolvte mars klokka 13.45.",
+     "translation": "Danke. Der erste freie Termin ist Mittwoch, der zwölfte März, um 13.45 Uhr."
+    },
+    {
+     "speaker": "B",
+     "text": "Det passer fint. Må jeg ta med noe?",
+     "translation": "Das passt gut. Muss ich etwas mitbringen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, det gamle passet og bankkort for betaling.",
+     "translation": "Ja, den alten Pass und eine Bankkarte zum Bezahlen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M20-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er født den ___ juli. (3.)",
+   "sentenceTranslation": "Ich bin am dritten Juli geboren.",
+   "options": [
+    "tredje",
+    "tredde",
+    "tre"
+   ],
+   "answer": "tredje",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi bor i ___ etasje. (5.)",
+   "sentenceTranslation": "Wir wohnen im fünften Stock.",
+   "options": [
+    "femte",
+    "femtende",
+    "fem"
+   ],
+   "answer": "femte",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E03",
+   "type": "choose_word",
+   "sentence": "Det er ___ gang jeg ringer. (2.)",
+   "sentenceTranslation": "Es ist das zweite Mal, dass ich anrufe.",
+   "options": [
+    "andre",
+    "annen",
+    "toende"
+   ],
+   "answer": "andre",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E04",
+   "type": "choose_word",
+   "sentence": "Kan du ___ navnet ditt?",
+   "sentenceTranslation": "Kannst du deinen Namen buchstabieren?",
+   "options": [
+    "stave",
+    "skrive",
+    "si"
+   ],
+   "answer": "stave",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E05",
+   "type": "choose_word",
+   "sentence": "Husk å ta med ___.",
+   "sentenceTranslation": "Denk daran, einen Ausweis mitzubringen.",
+   "options": [
+    "legitimasjon",
+    "personnummer",
+    "saksnummer"
+   ],
+   "answer": "legitimasjon",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E06",
+   "type": "word_input",
+   "question": "12. (Ordinalzahl)",
+   "accepted": [
+    "tolvte"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E07",
+   "type": "word_input",
+   "question": "21. (Ordinalzahl)",
+   "accepted": [
+    "tjueførste"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E08",
+   "type": "word_input",
+   "question": "7. (Ordinalzahl)",
+   "accepted": [
+    "sjuende",
+    "syvende"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E09",
+   "type": "word_input",
+   "question": "9. (Ordinalzahl)",
+   "accepted": [
+    "niende"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E10",
+   "type": "fix_error",
+   "question": "Timen er i 4. mars.",
+   "accepted": [
+    "Timen er 4. mars.",
+    "Timen er den 4. mars.",
+    "Timen er den fjerde mars."
+   ],
+   "errorKind": "extra",
+   "explanation": "Datum ohne Präposition.",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E11",
+   "type": "fix_error",
+   "question": "Jeg er født den toende mai.",
+   "accepted": [
+    "Jeg er født den andre mai."
+   ],
+   "errorKind": "form",
+   "explanation": "2. = andre.",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E12",
+   "type": "fix_error",
+   "question": "Hun har bursdag Mars 3.",
+   "accepted": [
+    "Hun har bursdag 3. mars.",
+    "Hun har bursdag den tredje mars."
+   ],
+   "errorKind": "order",
+   "explanation": "Tag vor Monat, Monat klein.",
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe einen Termin am neunten Oktober.",
+   "accepted": [
+    "Jeg har en time den niende oktober.",
+    "Jeg har time den niende oktober.",
+    "Jeg har en time 9. oktober.",
+    "Jeg har time 9. oktober."
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E14",
+   "type": "translate_to_no",
+   "question": "Hast du das Aktenzeichen?",
+   "accepted": [
+    "Har du saksnummeret?"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E15",
+   "type": "translate_to_no",
+   "question": "Kannst du die Nummer bitte wiederholen?",
+   "accepted": [
+    "Kan du gjenta nummeret, vær så snill?",
+    "Kan du være så snill å gjenta nummeret?",
+    "Kan du gjenta nummeret?"
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E16",
+   "type": "translate_to_de",
+   "question": "Første ledige time er onsdag klokka 13.45.",
+   "accepted": [
+    "Der erste freie Termin ist Mittwoch um 13.45 Uhr."
+   ],
+   "rule": "B1-dato-tall"
+  },
+  {
+   "id": "B1-M20-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Was möchte Julia?",
+   "audio": "Jeg vil gjerne bestille time for å fornye passet mitt.",
+   "options": [
+    "Den Pass erneuern",
+    "Einen Ausweis abholen",
+    "Eine Anzeige machen"
+   ],
+   "answer": "Den Pass erneuern"
+  },
+  {
+   "id": "B1-M20-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Wann ist der Termin?",
+   "audio": "Første ledige time er onsdag den tolvte mars klokka 13.45.",
+   "options": [
+    "Mittwoch, 12. März, 13.45",
+    "Dienstag, 2. März, 15.45",
+    "Mittwoch, 20. März, 13.15"
+   ],
+   "answer": "Mittwoch, 12. März, 13.45"
+  },
+  {
+   "id": "B1-M20-L02-E19",
+   "type": "listen_input",
+   "prompt": "Schreibe die Zahl als Ziffern: Datum (Tag.)",
+   "audio": "Den tjuefjerde desember.",
+   "accepted": [
+    "24.",
+    "24",
+    "24. desember"
+   ]
+  },
+  {
+   "id": "B1-M20-L02-E20",
+   "type": "listen_input",
+   "prompt": "Schreibe die Telefonnummer (8 Ziffern, ohne Leerzeichen).",
+   "audio": "Nittien tjuetre førtifem sekstisju.",
+   "accepted": [
+    "91234567",
+    "91 23 45 67"
+   ]
+  },
+  {
+   "id": "B1-M20-L02-E21",
+   "type": "dictation",
+   "audio": "Timen er tirsdag fjerde mars klokka ti.",
+   "explanation": "Der Termin ist Dienstag, vierter März, um zehn Uhr."
+  },
+  {
+   "id": "B1-M20-L02-E22",
+   "type": "dictation",
+   "audio": "Kan du stave etternavnet ditt?",
+   "explanation": "Kannst du deinen Nachnamen buchstabieren?"
+  },
+  {
+   "id": "B1-M20-L02-E23",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Telefongespräch (8–10 Zeilen): Du rufst beim Finanzamt (Skatteetaten) an, weil du umgezogen bist. Nenne Geburtsdatum, buchstabiere deinen Namen, nenne die neue Adresse und ein Datum (Umzugstag).",
+   "useWords": [
+    "fødselsdato",
+    "stave",
+    "den … (Datum)",
+    "flytting",
+    "saksnummer"
+   ],
+   "sample": "A: Skatteetaten, du snakker med Ole.\nB: Hei, jeg heter Anna Kowalski. Jeg har flyttet og vil melde ny adresse.\nA: Kan jeg få fødselsnummeret ditt?\nB: Ja, jeg er født fjortende februar nittennittito, og personnummeret er 23456.\nA: Kan du stave etternavnet?\nB: K-O-W-A-L-S-K-I.\nA: Takk. Hva er den nye adressen?\nB: Storgata 12 B, 7010 Trondheim. Jeg flyttet den første oktober.\nA: Da er det registrert. Du får et saksnummer på SMS.\nB: Tusen takk for hjelpen!",
+   "criteria": [
+    "Datum korrekt.",
+    "Buchstabieren.",
+    "Höflicher Ton."
+   ]
+  },
+  {
+   "id": "B1-M20-L02-E24",
+   "type": "speak_record",
+   "text": "Jeg er født den tredje juli nittenåttiåtte.",
+   "translation": "Ich bin am dritten Juli 1988 geboren."
+  }
+ ]
+}
