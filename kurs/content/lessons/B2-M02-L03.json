@@ -1,0 +1,556 @@
+{
+ "id": "B2-M02-L03",
+ "level": "B2",
+ "module": 2,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det står en mann ute: Informationsstruktur",
+ "objectives": [
+  "Präsentationssätze mit «det» (Det står en mann ute) bilden",
+  "Bekanntes vor Neuem anordnen",
+  "Satzglieder bewusst ins Vorfeld stellen"
+ ],
+ "prerequisites": [
+  "B2-M02-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-presentering",
+   "title": "Präsentationssätze und Thema–Rhema",
+   "explanation": [
+    "Neue, unbestimmte Subjekte stellt man ungern an den Satzanfang. Stattdessen: Det + Verb + neues Subjekt: Det står en mann ute. (Draußen steht ein Mann.) – Det kom et brev i dag.",
+    "Typische Verben: være, finnes, stå, sitte, ligge, komme, bo, skje, mangle: Det mangler to stoler. – Det bor mange studenter her.",
+    "Auch mit Passiv: Det ble solgt 300 billetter. – Det selges is her.",
+    "Bekanntes (Thema) zuerst, Neues (Rhema) später: Vi har en hund. Den heter Bamse. – Nicht: *En hund har vi …",
+    "Vorfeld für Kontrast oder Textanschluss: Den boka har jeg ikke lest. (die nicht, andere schon) – Derfor …, Etter dette …",
+    "Bestimmte Subjekte stehen normal vorne: Mannen står ute. (nicht *Det står mannen ute)"
+   ],
+   "table": {
+    "head": [
+     "Unbestimmt (neu)",
+     "Bestimmt (bekannt)"
+    ],
+    "rows": [
+     [
+      "Det står en bil foran huset.",
+      "Bilen står foran huset."
+     ],
+     [
+      "Det kom et brev.",
+      "Brevet kom i går."
+     ],
+     [
+      "Det bor en kunstner her.",
+      "Kunstneren bor her."
+     ],
+     [
+      "Det mangler to stoler.",
+      "Stolene mangler."
+     ],
+     [
+      "Det ble solgt 300 billetter.",
+      "Billettene ble solgt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det sitter en fugl på taket.",
+     "de": "Auf dem Dach sitzt ein Vogel."
+    },
+    {
+     "no": "Det har skjedd en ulykke på E6.",
+     "de": "Auf der E6 ist ein Unfall passiert."
+    },
+    {
+     "no": "Den filmen har jeg sett tre ganger.",
+     "de": "Diesen Film habe ich dreimal gesehen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "En mann står ute.",
+     "right": "Det står en mann ute.",
+     "why": "Neues Subjekt → Präsentationssatz."
+    },
+    {
+     "wrong": "Det står bilen foran huset.",
+     "right": "Bilen står foran huset.",
+     "why": "Bestimmtes Subjekt → normal."
+    },
+    {
+     "wrong": "Det mangler stolene.",
+     "right": "Stolene mangler. / Det mangler stoler.",
+     "why": "det + unbestimmt."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "mangle",
+   "translation": "fehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mangler",
+    "preteritum": "manglet",
+    "perfektum": "har manglet"
+   },
+   "example": "Det mangler to deltakere.",
+   "exampleTranslation": "Es fehlen zwei Teilnehmer."
+  },
+  {
+   "word": "finnes",
+   "translation": "geben, existieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "finnes",
+    "preteritum": "fantes",
+    "perfektum": "har funnes"
+   },
+   "example": "Det finnes mange løsninger.",
+   "exampleTranslation": "Es gibt viele Lösungen."
+  },
+  {
+   "word": "skje",
+   "translation": "geschehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skjer",
+    "preteritum": "skjedde",
+    "perfektum": "har skjedd"
+   },
+   "example": "Det skjedde noe rart i går.",
+   "exampleTranslation": "Gestern geschah etwas Seltsames."
+  },
+  {
+   "word": "henge",
+   "translation": "hängen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "henger",
+    "preteritum": "hang",
+    "perfektum": "har hengt"
+   },
+   "example": "Det henger et bilde over sofaen.",
+   "exampleTranslation": "Über dem Sofa hängt ein Bild."
+  },
+  {
+   "word": "deltaker",
+   "gender": "m",
+   "translation": "Teilnehmer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "deltakeren",
+    "indefPl": "deltakere",
+    "defPl": "deltakerne"
+   },
+   "example": "Kurset har tolv deltakere.",
+   "exampleTranslation": "Der Kurs hat zwölf Teilnehmer."
+  },
+  {
+   "word": "kontrast",
+   "gender": "m",
+   "translation": "Kontrast",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontrasten",
+    "indefPl": "kontraster",
+    "defPl": "kontrastene"
+   },
+   "example": "Kontrasten er stor.",
+   "exampleTranslation": "Der Kontrast ist groß."
+  },
+  {
+   "word": "avsender",
+   "gender": "m",
+   "translation": "Absender(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avsenderen",
+    "indefPl": "avsendere",
+    "defPl": "avsenderne"
+   },
+   "example": "Brevet har ingen avsender.",
+   "exampleTranslation": "Der Brief hat keinen Absender."
+  },
+  {
+   "word": "ubestemt",
+   "translation": "unbestimmt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ubestemt",
+    "plural": "ubestemte"
+   },
+   "example": "Subjektet er ubestemt.",
+   "exampleTranslation": "Das Subjekt ist unbestimmt."
+  },
+  {
+   "word": "bestemt",
+   "translation": "bestimmt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bestemt",
+    "plural": "bestemte"
+   },
+   "example": "Bruk bestemt form.",
+   "exampleTranslation": "Benutze die bestimmte Form."
+  },
+  {
+   "word": "det finnes",
+   "translation": "es gibt",
+   "partOfSpeech": "phrase",
+   "example": "Det finnes ingen enkel løsning.",
+   "exampleTranslation": "Es gibt keine einfache Lösung."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det henger et gammelt kart på veggen.",
+   "de": "An der Wand hängt eine alte Karte."
+  },
+  {
+   "no": "Det fantes ingen butikker i bygda den gangen.",
+   "de": "Damals gab es keine Geschäfte im Dorf."
+  },
+  {
+   "no": "Det ble funnet en lommebok på bussen.",
+   "de": "Im Bus wurde eine Geldbörse gefunden."
+  },
+  {
+   "no": "Lommeboka ble levert til politiet.",
+   "de": "Die Geldbörse wurde bei der Polizei abgegeben."
+  },
+  {
+   "no": "Det maleriet har jeg aldri likt.",
+   "de": "Dieses Gemälde habe ich nie gemocht."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M02-L03-E01",
+   "type": "reading",
+   "title": "Et lite sted",
+   "text": [
+    {
+     "no": "Det ligger en liten bygd innerst i fjorden.",
+     "de": "Ganz innen im Fjord liegt ein kleines Dorf."
+    },
+    {
+     "no": "Det bor rundt to hundre mennesker der, og det finnes én butikk, én skole og ett bedehus.",
+     "de": "Dort wohnen rund zweihundert Menschen, und es gibt ein Geschäft, eine Schule und ein Bethaus."
+    },
+    {
+     "no": "Butikken er åpen tre dager i uka. Skolen har bare tolv elever.",
+     "de": "Das Geschäft ist drei Tage in der Woche geöffnet. Die Schule hat nur zwölf Schüler."
+    },
+    {
+     "no": "I fjor skjedde det noe uventet: Det flyttet tre familier fra Oslo til bygda.",
+     "de": "Letztes Jahr geschah etwas Unerwartetes: Drei Familien zogen aus Oslo ins Dorf."
+    },
+    {
+     "no": "Familiene jobber hjemmefra og sier at de aldri vil tilbake til byen.",
+     "de": "Die Familien arbeiten von zu Hause und sagen, dass sie nie in die Stadt zurückwollen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Menschen wohnen im Dorf?",
+     "options": [
+      "Rund zweihundert",
+      "Rund zweitausend",
+      "Zwölf"
+     ],
+     "answer": "Rund zweihundert"
+    },
+    {
+     "q": "Was geschah letztes Jahr?",
+     "options": [
+      "Drei Familien zogen aus Oslo her.",
+      "Die Schule schloss.",
+      "Ein neues Geschäft öffnete."
+     ],
+     "answer": "Drei Familien zogen aus Oslo her."
+    },
+    {
+     "q": "Wie arbeiten die neuen Familien?",
+     "options": [
+      "Von zu Hause",
+      "In Oslo",
+      "Im Dorfgeschäft"
+     ],
+     "answer": "Von zu Hause"
+    }
+   ]
+  },
+  {
+   "id": "B2-M02-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ står en mann ute og venter.",
+   "sentenceTranslation": "Draußen steht ein Mann und wartet.",
+   "options": [
+    "Det",
+    "Der",
+    "Han"
+   ],
+   "answer": "Det",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det ___ to stoler.",
+   "sentenceTranslation": "Es fehlen zwei Stühle.",
+   "options": [
+    "mangler",
+    "finnes ikke",
+    "er borte"
+   ],
+   "answer": "mangler",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det ___ ingen enkel løsning.",
+   "sentenceTranslation": "Es gibt keine einfache Lösung.",
+   "options": [
+    "finnes",
+    "gir",
+    "har"
+   ],
+   "answer": "finnes",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det ble ___ 300 billetter.",
+   "sentenceTranslation": "Es wurden 300 Karten verkauft.",
+   "options": [
+    "solgt",
+    "selge",
+    "solgte"
+   ],
+   "answer": "solgt",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E06",
+   "type": "choose_word",
+   "sentence": "___ står foran huset. (das Auto)",
+   "sentenceTranslation": "Das Auto steht vor dem Haus.",
+   "options": [
+    "Bilen",
+    "Det bilen",
+    "En bil"
+   ],
+   "answer": "Bilen",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det ___ et bilde over sofaen.",
+   "sentenceTranslation": "Über dem Sofa hängt ein Bild.",
+   "options": [
+    "henger",
+    "hang seg",
+    "hengt"
+   ],
+   "answer": "henger",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E08",
+   "type": "make_question",
+   "prompt": "Präsentationssatz",
+   "question": "En katt sitter på taket.",
+   "questionNote": "Formuliere als Präsentationssatz.",
+   "accepted": [
+    "Det sitter en katt på taket."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E09",
+   "type": "make_question",
+   "prompt": "Präsentationssatz",
+   "question": "Mange studenter bor her.",
+   "questionNote": "Formuliere als Präsentationssatz.",
+   "accepted": [
+    "Det bor mange studenter her."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E10",
+   "type": "make_question",
+   "prompt": "Präsentationssatz",
+   "question": "Et brev kom i dag.",
+   "questionNote": "Formuliere als Präsentationssatz.",
+   "accepted": [
+    "Det kom et brev i dag."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E11",
+   "type": "fix_error",
+   "question": "En ulykke har skjedd på E18.",
+   "accepted": [
+    "Det har skjedd en ulykke på E18."
+   ],
+   "errorKind": "style",
+   "explanation": "Neues Subjekt → Präsentationssatz.",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E12",
+   "type": "fix_error",
+   "question": "Det står bilen i garasjen.",
+   "accepted": [
+    "Bilen står i garasjen."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Bestimmtes Subjekt → normale Wortstellung.",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E13",
+   "type": "fix_error",
+   "question": "Det mangler stolene.",
+   "accepted": [
+    "Stolene mangler.",
+    "Det mangler stoler."
+   ],
+   "errorKind": "form",
+   "explanation": "det + unbestimmt.",
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E14",
+   "type": "translate_to_no",
+   "question": "Auf dem Dach sitzt ein Vogel.",
+   "accepted": [
+    "Det sitter en fugl på taket."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E15",
+   "type": "translate_to_no",
+   "question": "Im Bus wurde eine Geldbörse gefunden.",
+   "accepted": [
+    "Det ble funnet en lommebok på bussen."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E16",
+   "type": "translate_to_no",
+   "question": "Diesen Film habe ich dreimal gesehen.",
+   "accepted": [
+    "Den filmen har jeg sett tre ganger."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E17",
+   "type": "translate_to_de",
+   "question": "Det fantes ingen butikker i bygda den gangen.",
+   "accepted": [
+    "Damals gab es keine Geschäfte im Dorf."
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E18",
+   "type": "word_input",
+   "question": "Teilnehmer",
+   "accepted": [
+    "deltaker"
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E19",
+   "type": "word_input",
+   "question": "fehlen",
+   "accepted": [
+    "mangle"
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E20",
+   "type": "word_input",
+   "question": "Absender",
+   "accepted": [
+    "avsender"
+   ],
+   "rule": "B2-presentering"
+  },
+  {
+   "id": "B2-M02-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Was gibt es im Dorf?",
+   "audio": "Det finnes én butikk, én skole og ett bedehus.",
+   "options": [
+    "Ein Geschäft, eine Schule, ein Bethaus",
+    "Zwei Geschäfte",
+    "Nur eine Kirche"
+   ],
+   "answer": "Ein Geschäft, eine Schule, ein Bethaus"
+  },
+  {
+   "id": "B2-M02-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Wie viele Familien zogen her?",
+   "audio": "Det flyttet tre familier fra Oslo til bygda.",
+   "options": [
+    "Drei",
+    "Zwei",
+    "Zwölf"
+   ],
+   "answer": "Drei"
+  },
+  {
+   "id": "B2-M02-L03-E23",
+   "type": "dictation",
+   "audio": "Det sitter en fugl på taket.",
+   "explanation": "Auf dem Dach sitzt ein Vogel."
+  },
+  {
+   "id": "B2-M02-L03-E24",
+   "type": "dictation",
+   "audio": "Det har skjedd en ulykke på E6.",
+   "explanation": "Auf der E6 ist ein Unfall passiert."
+  },
+  {
+   "id": "B2-M02-L03-E25",
+   "type": "describe_situation",
+   "task": "Beschreibe dein Zimmer, deine Straße oder dein Dorf (6–8 Sätze). Benutze mindestens vier Präsentationssätze (Det står/ligger/henger/bor/finnes …) und wechsle dann zu bestimmten Formen für Dinge, die schon genannt wurden.",
+   "useWords": [
+    "det står",
+    "det henger",
+    "det ligger",
+    "det finnes",
+    "det bor"
+   ],
+   "sample": "I gata mi ligger det en liten park. I parken står det en gammel eik og noen benker. Eika er over hundre år gammel. Ved siden av parken finnes det et bakeri som lager fantastiske kanelboller. Bakeriet åpner klokka sju. I huset mitt bor det seks familier. Det henger et stort bilde av byen i oppgangen. Bildet ble malt av en nabo.",
+   "criteria": [
+    "Präsentationssätze korrekt.",
+    "Bekanntes/Neues richtig verteilt."
+   ]
+  },
+  {
+   "id": "B2-M02-L03-E26",
+   "type": "speak_record",
+   "text": "Det står en mann ute. Mannen har en stor pakke.",
+   "translation": "Draußen steht ein Mann. Der Mann hat ein großes Paket."
+  }
+ ]
+}

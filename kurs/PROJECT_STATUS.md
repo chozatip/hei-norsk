@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 12690 Texte der 231 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 13560 Texte der 246 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -36,7 +36,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | A1 | 15 | 15 | 69 |
 | A2 | 24 | 24 | 72 |
 | B1 | 30 | 30 | 90 |
-| B2 | 34 | 0 | 0 |
+| B2 | 34 | 5 | 15 |
 
 - A1 M01 Alphabet und Aussprache: 7 (Das norwegische Alphabet, Die Buchstaben Æ, Ø und Å, Vokale: lang und kurz, Diphthonge: ei, øy, au, kj, skj, sj, ng und andere Verbindungen, Stumme Buchstaben, Betonung und Sprachmelodie)
 - A1 M02 Erste Wörter und Ausdrücke: 5 (Begrüßen, Sich verabschieden, Danken und sich entschuldigen, Höflich bitten und nachfragen, Kennenlernen)
@@ -107,7 +107,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - B1 M28 Zusammenhängende Texte schreiben: 3 (Innledning, hoveddel, avslutning, Variert språk: lebendig erzählen, Tall og statistikk: en rapport)
 - B1 M29 Umfassende Wiederholung: 3 (Wiederholung: Zeiten, Konjunktiv, Passiv, Wiederholung: Satzbau und Textbindung, Wiederholung: Wortschatz und Kommunikation B1)
 - B1 M30 Abschlussprüfung B1: 3 (Abschlussprüfung B1: Lesen og lytting, Abschlussprüfung B1: Grammatikk og ordforråd, Abschlussprüfung B1: Skriving og muntlig)
-- Einzigartige Wörter: 1751 · von Hand geschriebene Übungen: 4937 (28 Typen) · Audioaufnahmen: 12690
+- B2 M01 Komplexe grammatische Konstruktionen: 3 (Setninger i setninger: komplexe Satzgefüge, Uten å ha sett: erweiterte Infinitive, Det var hun som …: Spaltsätze)
+- B2 M02 Wortstellung vertieft: 3 (Jo, nok, vel, ikke: Adverbien in Reihe, Jeg så ham ikke: Pronomen vor ikke, Det står en mann ute: Informationsstruktur)
+- B2 M03 Stilistische Unterschiede der Zeitformen: 3 (Har skjedd eller skjedde? Zeiten in Nachrichten, Så kommer det en bjørn: lebendig erzählen, Det var hyggelig! Präteritum mit Gegenwartsbezug)
+- B2 M04 Erweiterte Bedingungssätze: 3 (Kommer du, så kommer jeg: Bedingung ohne hvis, Med mindre, i tilfelle, forutsatt at, Hadde jeg lært det før … gemischte Zeitebenen)
+- B2 M05 Modalität und Bedeutungsnuancen: 3 (Det kunne vært en idé: vorsichtig formulieren, Du må gjerne! Die vielen Gesichter von «må», Åpenbart, angivelig, muligens: Gewissheit abstufen)
+- Einzigartige Wörter: 1853 · von Hand geschriebene Übungen: 5324 (28 Typen) · Audioaufnahmen: 13560
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

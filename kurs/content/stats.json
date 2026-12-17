@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-17T03:41:44.815Z",
- "lessons": 231,
- "uniqueWords": 1751,
- "handExercises": 4937,
+ "generatedAt": "2026-12-17T04:04:48.045Z",
+ "lessons": 246,
+ "uniqueWords": 1853,
+ "handExercises": 5324,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 415,
-  "choose_word": 1171,
+  "listen_choice": 445,
+  "choose_word": 1271,
   "listen_input": 40,
-  "speak_record": 240,
-  "open_question": 88,
-  "word_input": 316,
-  "fix_error": 485,
+  "speak_record": 255,
+  "open_question": 95,
+  "word_input": 361,
+  "fix_error": 534,
   "choose_translation": 8,
-  "dictation": 432,
-  "translate_to_de": 182,
-  "translate_to_no": 704,
-  "build_sentence": 102,
-  "dialogue_continue": 65,
-  "dialogue_build": 19,
-  "write_message": 28,
-  "describe_situation": 38,
+  "dictation": 462,
+  "translate_to_de": 197,
+  "translate_to_no": 749,
+  "build_sentence": 113,
+  "dialogue_continue": 68,
+  "dialogue_build": 20,
+  "write_message": 31,
+  "describe_situation": 39,
   "choose_preposition": 50,
   "gap_fill": 27,
-  "reading": 73,
-  "verb_conjugation": 127,
+  "reading": 83,
+  "verb_conjugation": 129,
   "noun_form": 39,
-  "retell": 10,
-  "make_question": 144,
+  "retell": 12,
+  "make_question": 158,
   "make_negation": 10,
   "adjective_agreement": 49,
-  "change_tense": 34,
-  "write_essay": 26,
+  "change_tense": 37,
+  "write_essay": 27,
   "write_letter": 15
  },
  "byLevel": {
@@ -124,6 +124,18 @@
    ],
    "words": 746,
    "exercises": 2247
+  },
+  "B2": {
+   "lessons": 15,
+   "modules": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "words": 154,
+   "exercises": 387
   }
  },
  "lessonList": [
@@ -1742,6 +1754,111 @@
    "title": "Abschlussprüfung B1: Skriving og muntlig",
    "words": 0,
    "exercises": 5,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M01-L01",
+   "title": "Setninger i setninger: komplexe Satzgefüge",
+   "words": 10,
+   "exercises": 29,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M01-L02",
+   "title": "Uten å ha sett: erweiterte Infinitive",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M01-L03",
+   "title": "Det var hun som …: Spaltsätze",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M02-L01",
+   "title": "Jo, nok, vel, ikke: Adverbien in Reihe",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M02-L02",
+   "title": "Jeg så ham ikke: Pronomen vor ikke",
+   "words": 10,
+   "exercises": 28,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M02-L03",
+   "title": "Det står en mann ute: Informationsstruktur",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M03-L01",
+   "title": "Har skjedd eller skjedde? Zeiten in Nachrichten",
+   "words": 10,
+   "exercises": 27,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M03-L02",
+   "title": "Så kommer det en bjørn: lebendig erzählen",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M03-L03",
+   "title": "Det var hyggelig! Präteritum mit Gegenwartsbezug",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M04-L01",
+   "title": "Kommer du, så kommer jeg: Bedingung ohne hvis",
+   "words": 10,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M04-L02",
+   "title": "Med mindre, i tilfelle, forutsatt at",
+   "words": 11,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M04-L03",
+   "title": "Hadde jeg lært det før … gemischte Zeitebenen",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M05-L01",
+   "title": "Det kunne vært en idé: vorsichtig formulieren",
+   "words": 10,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B2-M05-L02",
+   "title": "Du må gjerne! Die vielen Gesichter von «må»",
+   "words": 10,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B2-M05-L03",
+   "title": "Åpenbart, angivelig, muligens: Gewissheit abstufen",
+   "words": 11,
+   "exercises": 25,
    "dialogues": 0
   }
  ]

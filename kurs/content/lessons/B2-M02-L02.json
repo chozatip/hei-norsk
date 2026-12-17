@@ -1,0 +1,602 @@
+{
+ "id": "B2-M02-L02",
+ "level": "B2",
+ "module": 2,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Jeg så ham ikke: Pronomen vor ikke",
+ "objectives": [
+  "Unbetonte Pronomen vor ikke stellen (Objektumstellung)",
+  "Den Unterschied zwischen Pronomen und Substantiv beim Satzbau kennen",
+  "Reflexivpronomen richtig positionieren"
+ ],
+ "prerequisites": [
+  "B2-M02-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-pronomenflytting",
+   "title": "Objektumstellung bei Pronomen",
+   "explanation": [
+    "Im Hauptsatz OHNE Hilfsverb rückt ein unbetontes Objektpronomen VOR ikke: Jeg så ham ikke. – Hun kjenner meg ikke. – Vi kjøpte det ikke.",
+    "Substantive bleiben NACH ikke: Jeg så ikke Per. – Vi kjøpte ikke huset.",
+    "Mit Hilfsverb bleibt das Pronomen nach dem Partizip: Jeg har ikke sett ham. (nicht: *Jeg har ham ikke sett)",
+    "Reflexivpronomen ebenso: Han gleder seg ikke. – Jeg føler meg ikke bra.",
+    "Betonte Pronomen bleiben nach ikke: Jeg så ikke HAM, jeg så HENNE.",
+    "Im Nebensatz keine Umstellung: … fordi jeg ikke så ham."
+   ],
+   "table": {
+    "head": [
+     "Satz",
+     "Wortstellung"
+    ],
+    "rows": [
+     [
+      "Jeg så ham ikke.",
+      "Pronomen vor ikke (kein Hilfsverb)"
+     ],
+     [
+      "Jeg så ikke Per.",
+      "Substantiv nach ikke"
+     ],
+     [
+      "Jeg har ikke sett ham.",
+      "Hilfsverb: Pronomen nach Partizip"
+     ],
+     [
+      "… fordi jeg ikke så ham.",
+      "Nebensatz: normal"
+     ],
+     [
+      "Jeg så ikke HAM.",
+      "betont: nach ikke"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg kjenner henne ikke så godt.",
+     "de": "Ich kenne sie nicht so gut."
+    },
+    {
+     "no": "Vi fant den ikke.",
+     "de": "Wir fanden ihn nicht."
+    },
+    {
+     "no": "Han har ikke ringt meg.",
+     "de": "Er hat mich nicht angerufen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg så ikke ham. (unbetont)",
+     "right": "Jeg så ham ikke.",
+     "why": "Unbetontes Pronomen vor ikke."
+    },
+    {
+     "wrong": "Jeg så Per ikke.",
+     "right": "Jeg så ikke Per.",
+     "why": "Substantiv nach ikke."
+    },
+    {
+     "wrong": "Jeg har ham ikke sett.",
+     "right": "Jeg har ikke sett ham.",
+     "why": "Mit Hilfsverb keine Umstellung."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "kjenne",
+   "translation": "kennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kjenner",
+    "preteritum": "kjente",
+    "perfektum": "har kjent"
+   },
+   "example": "Jeg kjenner ham fra jobben.",
+   "exampleTranslation": "Ich kenne ihn von der Arbeit."
+  },
+  {
+   "word": "stole på",
+   "translation": "vertrauen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stoler på",
+    "preteritum": "stolte på",
+    "perfektum": "har stolt på"
+   },
+   "example": "Jeg stoler ikke på ham.",
+   "exampleTranslation": "Ich vertraue ihm nicht."
+  },
+  {
+   "word": "gjenkjenne",
+   "translation": "wiedererkennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "gjenkjenner",
+    "preteritum": "gjenkjente",
+    "perfektum": "har gjenkjent"
+   },
+   "example": "Jeg gjenkjente henne ikke.",
+   "exampleTranslation": "Ich habe sie nicht wiedererkannt."
+  },
+  {
+   "word": "glemme",
+   "translation": "vergessen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "glemmer",
+    "preteritum": "glemte",
+    "perfektum": "har glemt"
+   },
+   "example": "Jeg glemmer det aldri.",
+   "exampleTranslation": "Ich vergesse das nie."
+  },
+  {
+   "word": "like",
+   "translation": "mögen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "liker",
+    "preteritum": "likte",
+    "perfektum": "har likt"
+   },
+   "example": "Hun liker det ikke.",
+   "exampleTranslation": "Sie mag es nicht."
+  },
+  {
+   "word": "føle seg",
+   "translation": "sich fühlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "føler seg",
+    "preteritum": "følte seg",
+    "perfektum": "har følt seg"
+   },
+   "example": "Jeg føler meg ikke bra i dag.",
+   "exampleTranslation": "Ich fühle mich heute nicht gut."
+  },
+  {
+   "word": "tillit",
+   "gender": "m",
+   "translation": "Vertrauen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilliten",
+    "indefPl": "tilliter",
+    "defPl": "tillitene"
+   },
+   "example": "Tillit tar tid å bygge.",
+   "exampleTranslation": "Vertrauen braucht Zeit, um aufgebaut zu werden."
+  },
+  {
+   "word": "ukjent",
+   "translation": "unbekannt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ukjent",
+    "plural": "ukjente"
+   },
+   "example": "Avsenderen er ukjent.",
+   "exampleTranslation": "Der Absender ist unbekannt."
+  },
+  {
+   "word": "ubetont",
+   "translation": "unbetont",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ubetont",
+    "plural": "ubetonte"
+   },
+   "example": "Ubetonte pronomen flyttes.",
+   "exampleTranslation": "Unbetonte Pronomen werden umgestellt."
+  },
+  {
+   "word": "ikke så godt",
+   "translation": "nicht so gut",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kjenner ham ikke så godt.",
+   "exampleTranslation": "Ich kenne ihn nicht so gut."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg gjenkjente deg ikke med det nye håret!",
+   "de": "Ich habe dich mit den neuen Haaren nicht wiedererkannt!"
+  },
+  {
+   "no": "Vi stoler ikke på ham lenger.",
+   "de": "Wir vertrauen ihm nicht mehr."
+  },
+  {
+   "no": "Hun likte den ikke, så hun leverte den tilbake.",
+   "de": "Sie mochte es nicht, also gab sie es zurück."
+  },
+  {
+   "no": "Jeg har ikke sett dem på lenge.",
+   "de": "Ich habe sie lange nicht gesehen."
+  },
+  {
+   "no": "Han ga meg ikke pengene.",
+   "de": "Er gab mir das Geld nicht."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M02-L02-E01",
+   "type": "reading",
+   "title": "Et møte på flyplassen",
+   "text": [
+    {
+     "no": "Etter tjue år i utlandet kom Sara tilbake til Norge.",
+     "de": "Nach zwanzig Jahren im Ausland kam Sara nach Norwegen zurück."
+    },
+    {
+     "no": "Broren hennes skulle hente henne på flyplassen, men hun så ham ikke.",
+     "de": "Ihr Bruder sollte sie am Flughafen abholen, aber sie sah ihn nicht."
+    },
+    {
+     "no": "Hun gikk rundt i ankomsthallen i ti minutter, men fant ham ikke.",
+     "de": "Sie ging zehn Minuten in der Ankunftshalle herum, fand ihn aber nicht."
+    },
+    {
+     "no": "Plutselig sto en skjeggete mann foran henne og smilte. Hun gjenkjente ham ikke!",
+     "de": "Plötzlich stand ein bärtiger Mann vor ihr und lächelte. Sie erkannte ihn nicht wieder!"
+    },
+    {
+     "no": "– Kjenner du meg ikke? spurte han. – Det er jo meg, Jonas!",
+     "de": "– Erkennst du mich nicht? fragte er. – Ich bin es doch, Jonas!"
+    },
+    {
+     "no": "Hun hadde ikke sett ham siden han var femten.",
+     "de": "Sie hatte ihn nicht mehr gesehen, seit er fünfzehn war."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange war Sara im Ausland?",
+     "options": [
+      "Zwanzig Jahre",
+      "Zwei Jahre",
+      "Zehn Jahre"
+     ],
+     "answer": "Zwanzig Jahre"
+    },
+    {
+     "q": "Warum erkannte sie Jonas nicht?",
+     "options": [
+      "Er hatte einen Bart und war älter.",
+      "Er trug eine Maske.",
+      "Es war dunkel."
+     ],
+     "answer": "Er hatte einen Bart und war älter."
+    },
+    {
+     "q": "Seit wann hatte sie ihn nicht gesehen?",
+     "options": [
+      "Seit er fünfzehn war",
+      "Seit letztem Jahr",
+      "Seit der Hochzeit"
+     ],
+     "answer": "Seit er fünfzehn war"
+    }
+   ]
+  },
+  {
+   "id": "B2-M02-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg så ___ ikke.",
+   "sentenceTranslation": "Ich sah ihn nicht.",
+   "options": [
+    "ham",
+    "Per",
+    "ikke ham"
+   ],
+   "answer": "ham",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg så ikke ___.",
+   "sentenceTranslation": "Ich sah Per nicht.",
+   "options": [
+    "Per",
+    "ham",
+    "det"
+   ],
+   "answer": "Per",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg har ikke sett ___.",
+   "sentenceTranslation": "Ich habe ihn nicht gesehen.",
+   "options": [
+    "ham",
+    "ham ikke",
+    "ikke ham"
+   ],
+   "answer": "ham",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg føler ___ ikke bra.",
+   "sentenceTranslation": "Ich fühle mich nicht gut.",
+   "options": [
+    "meg",
+    "seg",
+    "deg"
+   ],
+   "answer": "meg",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vi stoler ikke ___ ham.",
+   "sentenceTranslation": "Wir vertrauen ihm nicht.",
+   "options": [
+    "på",
+    "til",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E07",
+   "type": "choose_word",
+   "sentence": "Avsenderen er ___.",
+   "sentenceTranslation": "Der Absender ist unbekannt.",
+   "options": [
+    "ukjent",
+    "ukjente",
+    "uten kjent"
+   ],
+   "answer": "ukjent",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E08",
+   "type": "build_sentence",
+   "question": "Ich kenne sie nicht.",
+   "tokens": [
+    "Jeg",
+    "kjenner",
+    "henne",
+    "ikke",
+    "."
+   ],
+   "distractors": [
+    "ikke henne"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E09",
+   "type": "build_sentence",
+   "question": "Wir kauften das Haus nicht.",
+   "tokens": [
+    "Vi",
+    "kjøpte",
+    "ikke",
+    "huset",
+    "."
+   ],
+   "distractors": [
+    "huset ikke"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E10",
+   "type": "build_sentence",
+   "question": "Er hat mich nicht angerufen.",
+   "tokens": [
+    "Han",
+    "har",
+    "ikke",
+    "ringt",
+    "meg",
+    "."
+   ],
+   "distractors": [
+    "meg ikke"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E11",
+   "type": "build_sentence",
+   "question": "Sie mag es nicht.",
+   "tokens": [
+    "Hun",
+    "liker",
+    "det",
+    "ikke",
+    "."
+   ],
+   "distractors": [
+    "ikke det"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg kjenner ikke ham så godt.",
+   "accepted": [
+    "Jeg kjenner ham ikke så godt."
+   ],
+   "errorKind": "order",
+   "explanation": "Unbetontes Pronomen vor ikke.",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E13",
+   "type": "fix_error",
+   "question": "Vi fant nøklene ikke.",
+   "accepted": [
+    "Vi fant ikke nøklene."
+   ],
+   "errorKind": "order",
+   "explanation": "Substantiv nach ikke.",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E14",
+   "type": "fix_error",
+   "question": "Jeg har henne ikke sett.",
+   "accepted": [
+    "Jeg har ikke sett henne."
+   ],
+   "errorKind": "order",
+   "explanation": "Mit Hilfsverb keine Umstellung.",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E15",
+   "type": "fix_error",
+   "question": "Jeg vet at hun liker det ikke.",
+   "accepted": [
+    "Jeg vet at hun ikke liker det."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor dem Verb.",
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E16",
+   "type": "translate_to_no",
+   "question": "Ich habe dich nicht wiedererkannt.",
+   "accepted": [
+    "Jeg gjenkjente deg ikke.",
+    "Jeg kjente deg ikke igjen."
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E17",
+   "type": "translate_to_no",
+   "question": "Ich vertraue ihm nicht.",
+   "accepted": [
+    "Jeg stoler ikke på ham.",
+    "Jeg stoler ikke på han."
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E18",
+   "type": "translate_to_no",
+   "question": "Wir fanden ihn nicht. (den Schlüssel)",
+   "accepted": [
+    "Vi fant den ikke."
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E19",
+   "type": "translate_to_de",
+   "question": "Hun hadde ikke sett ham siden han var femten.",
+   "accepted": [
+    "Sie hatte ihn nicht mehr gesehen, seit er fünfzehn war.",
+    "Sie hatte ihn nicht gesehen, seit er fünfzehn war."
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E20",
+   "type": "word_input",
+   "question": "Vertrauen",
+   "accepted": [
+    "tillit"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E21",
+   "type": "word_input",
+   "question": "vertrauen",
+   "accepted": [
+    "stole på"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E22",
+   "type": "word_input",
+   "question": "wiedererkennen",
+   "accepted": [
+    "gjenkjenne",
+    "kjenne igjen"
+   ],
+   "rule": "B2-pronomenflytting"
+  },
+  {
+   "id": "B2-M02-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Was passierte am Flughafen?",
+   "audio": "Broren hennes skulle hente henne, men hun så ham ikke.",
+   "options": [
+    "Sie sah ihren Bruder nicht.",
+    "Der Flug war verspätet.",
+    "Sie verlor ihren Koffer."
+   ],
+   "answer": "Sie sah ihren Bruder nicht."
+  },
+  {
+   "id": "B2-M02-L02-E24",
+   "type": "listen_choice",
+   "prompt": "Was fragte der Mann?",
+   "audio": "Kjenner du meg ikke?",
+   "options": [
+    "Erkennst du mich nicht?",
+    "Wie heißt du?",
+    "Wo warst du?"
+   ],
+   "answer": "Erkennst du mich nicht?"
+  },
+  {
+   "id": "B2-M02-L02-E25",
+   "type": "dictation",
+   "audio": "Jeg kjenner henne ikke så godt.",
+   "explanation": "Ich kenne sie nicht so gut."
+  },
+  {
+   "id": "B2-M02-L02-E26",
+   "type": "dictation",
+   "audio": "Jeg har ikke sett dem på lenge.",
+   "explanation": "Ich habe sie lange nicht gesehen."
+  },
+  {
+   "id": "B2-M02-L02-E27",
+   "type": "open_question",
+   "task": "Verneine die Sätze und ersetze dann das Objekt durch ein Pronomen: 1. Jeg så filmen. 2. Vi kjenner naboen. 3. Hun har lest boka. 4. Han liker kaffen. 5. Jeg fant lommeboka.",
+   "useWords": [
+    "så ikke filmen / så den ikke",
+    "kjenner ikke naboen / kjenner ham ikke",
+    "har ikke lest den"
+   ],
+   "sample": "1. Jeg så ikke filmen. → Jeg så den ikke. 2. Vi kjenner ikke naboen. → Vi kjenner ham/henne ikke. 3. Hun har ikke lest boka. → Hun har ikke lest den. 4. Han liker ikke kaffen. → Han liker den ikke. 5. Jeg fant ikke lommeboka. → Jeg fant den ikke.",
+   "criteria": [
+    "Umstellung nur ohne Hilfsverb.",
+    "Substantiv nach ikke."
+   ]
+  },
+  {
+   "id": "B2-M02-L02-E28",
+   "type": "speak_record",
+   "text": "Jeg så ham ikke, og jeg har ikke hørt fra ham heller.",
+   "translation": "Ich habe ihn nicht gesehen, und ich habe auch nichts von ihm gehört."
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+ "id": "B2-M03-L02",
+ "level": "B2",
+ "module": 3,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Så kommer det en bjørn: lebendig erzählen",
+ "objectives": [
+  "Das historische Präsens beim Erzählen erkennen und einsetzen",
+  "Präsens für Zukunft, Pläne und Fahrpläne verwenden",
+  "Zeitwechsel in Erzählungen bewusst steuern"
+ ],
+ "prerequisites": [
+  "B2-M03-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-historisk-presens",
+   "title": "Historisches Präsens und Präsens für Zukunft",
+   "explanation": [
+    "Beim mündlichen Erzählen wechselt man oft vom Präteritum ins Präsens, um eine Szene lebendig zu machen: «Vi gikk i skogen, og plutselig – så står det en elg midt på stien!»",
+    "Signalwörter für den Wechsel: plutselig, så, og da, med ett. Nach dem Höhepunkt kehrt man oft ins Präteritum zurück.",
+    "Auch Zeitungsüberschriften, Bildunterschriften und Zusammenfassungen von Filmen und Büchern stehen im Präsens: «Filmen handler om en jente som flytter til Finnmark.»",
+    "Präsens für die Zukunft: bei Plänen mit Zeitangabe und bei Fahrplänen: Toget går klokka 8.15. – Jeg begynner i ny jobb på mandag.",
+    "Wichtig: Innerhalb einer Szene nicht wild hin und her springen. Ein Wechsel pro Abschnitt reicht."
+   ],
+   "table": {
+    "head": [
+     "Verwendung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Höhepunkt einer Erzählung",
+      "Og så ringer telefonen …"
+     ],
+     [
+      "Film-/Buchinhalt",
+      "Romanen handler om en familie i Bergen."
+     ],
+     [
+      "Schlagzeile",
+      "Statsministeren går av"
+     ],
+     [
+      "Fahrplan",
+      "Ferja går hver time."
+     ],
+     [
+      "Plan mit Zeit",
+      "Vi reiser til Spania i morgen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi satt og spiste, og så går plutselig lyset!",
+     "de": "Wir saßen beim Essen, und dann geht plötzlich das Licht aus!"
+    },
+    {
+     "no": "Boka handler om en mann som mister hukommelsen.",
+     "de": "Das Buch handelt von einem Mann, der sein Gedächtnis verliert."
+    },
+    {
+     "no": "Flyet lander klokka 14.30.",
+     "de": "Das Flugzeug landet um 14.30 Uhr."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Filmen handlet om en jente i Tromsø. (Inhaltsangabe)",
+     "right": "Filmen handler om en jente i Tromsø.",
+     "why": "Inhaltsangaben im Präsens."
+    },
+    {
+     "wrong": "Toget skal gå klokka åtte. (Fahrplan)",
+     "right": "Toget går klokka åtte.",
+     "why": "Fahrplan: einfaches Präsens."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "handle om",
+   "translation": "handeln von",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "handler om",
+    "preteritum": "handlet om",
+    "perfektum": "har handlet om"
+   },
+   "example": "Filmen handler om vennskap.",
+   "exampleTranslation": "Der Film handelt von Freundschaft."
+  },
+  {
+   "word": "lande",
+   "translation": "landen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lander",
+    "preteritum": "landet",
+    "perfektum": "har landet"
+   },
+   "example": "Flyet lander om en time.",
+   "exampleTranslation": "Das Flugzeug landet in einer Stunde."
+  },
+  {
+   "word": "snu seg",
+   "translation": "sich umdrehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "snur seg",
+    "preteritum": "snudde seg",
+    "perfektum": "har snudd seg"
+   },
+   "example": "Hun snudde seg og løp.",
+   "exampleTranslation": "Sie drehte sich um und rannte."
+  },
+  {
+   "word": "fryse",
+   "translation": "frieren, erstarren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fryser",
+    "preteritum": "frøs",
+    "perfektum": "har frosset"
+   },
+   "example": "Jeg frøs helt til.",
+   "exampleTranslation": "Ich erstarrte völlig."
+  },
+  {
+   "word": "brøle",
+   "translation": "brüllen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "brøler",
+    "preteritum": "brølte",
+    "perfektum": "har brølt"
+   },
+   "example": "Bjørnen brøler.",
+   "exampleTranslation": "Der Bär brüllt."
+  },
+  {
+   "word": "elg",
+   "gender": "m",
+   "translation": "Elch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "elgen",
+    "indefPl": "elger",
+    "defPl": "elgene"
+   },
+   "example": "Det står en elg på veien.",
+   "exampleTranslation": "Auf der Straße steht ein Elch."
+  },
+  {
+   "word": "sti",
+   "gender": "m",
+   "translation": "Pfad",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stien",
+    "indefPl": "stier",
+    "defPl": "stiene"
+   },
+   "example": "Stien går langs elva.",
+   "exampleTranslation": "Der Pfad führt am Fluss entlang."
+  },
+  {
+   "word": "høydepunkt",
+   "gender": "n",
+   "translation": "Höhepunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "høydepunktet",
+    "indefPl": "høydepunkter",
+    "defPl": "høydepunktene"
+   },
+   "example": "Det var turens høydepunkt.",
+   "exampleTranslation": "Das war der Höhepunkt der Tour."
+  },
+  {
+   "word": "handling",
+   "gender": "m",
+   "translation": "Handlung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "handlingen",
+    "indefPl": "handlinger",
+    "defPl": "handlingene"
+   },
+   "example": "Handlingen foregår på 1800-tallet.",
+   "exampleTranslation": "Die Handlung spielt im 19. Jahrhundert."
+  },
+  {
+   "word": "med ett",
+   "translation": "auf einmal",
+   "partOfSpeech": "adv",
+   "example": "Med ett ble det helt stille.",
+   "exampleTranslation": "Auf einmal wurde es ganz still."
+  },
+  {
+   "word": "foregå",
+   "translation": "stattfinden, spielen (Handlung)",
+   "partOfSpeech": "phrase",
+   "example": "Romanen foregår i Lofoten.",
+   "exampleTranslation": "Der Roman spielt in Lofoten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg kom hjem sent, og hva ser jeg? Døra står åpen!",
+   "de": "Ich kam spät nach Hause, und was sehe ich? Die Tür steht offen!"
+  },
+  {
+   "no": "Serien foregår i Oslo på 1990-tallet.",
+   "de": "Die Serie spielt im Oslo der 1990er Jahre."
+  },
+  {
+   "no": "Bussen går fra Nationaltheatret hvert tiende minutt.",
+   "de": "Der Bus fährt alle zehn Minuten vom Nationaltheatret ab."
+  },
+  {
+   "no": "Neste uke begynner jeg på norskkurs.",
+   "de": "Nächste Woche fange ich mit dem Norwegischkurs an."
+  },
+  {
+   "no": "Med ett snur han seg og løper.",
+   "de": "Auf einmal dreht er sich um und rennt."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M03-L02-E01",
+   "type": "reading",
+   "title": "Møtet i skogen",
+   "text": [
+    {
+     "no": "I fjor høst gikk jeg alene på tur i Femundsmarka.",
+     "de": "Letzten Herbst wanderte ich allein in Femundsmarka."
+    },
+    {
+     "no": "Det var stille, og jeg tenkte ikke på noe spesielt.",
+     "de": "Es war still, und ich dachte an nichts Besonderes."
+    },
+    {
+     "no": "Plutselig hører jeg en lyd bak meg. Jeg snur meg – og der står det en elg, fem meter unna!",
+     "de": "Plötzlich höre ich ein Geräusch hinter mir. Ich drehe mich um – und da steht ein Elch, fünf Meter entfernt!"
+    },
+    {
+     "no": "Jeg fryser helt til. Elgen ser på meg, og jeg ser på elgen.",
+     "de": "Ich erstarre völlig. Der Elch sieht mich an, und ich sehe den Elch an."
+    },
+    {
+     "no": "Etter et halvt minutt gikk den rolig videre inn i skogen.",
+     "de": "Nach einer halben Minute ging er ruhig weiter in den Wald."
+    },
+    {
+     "no": "Det var turens høydepunkt.",
+     "de": "Das war der Höhepunkt der Tour."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wo wanderte die Person?",
+     "options": [
+      "In Femundsmarka",
+      "In Lofoten",
+      "In Oslo"
+     ],
+     "answer": "In Femundsmarka"
+    },
+    {
+     "q": "Was stand hinter ihr?",
+     "options": [
+      "Ein Elch",
+      "Ein Bär",
+      "Ein Mann"
+     ],
+     "answer": "Ein Elch"
+    },
+    {
+     "q": "Warum wechselt der Text ins Präsens?",
+     "options": [
+      "Um den Höhepunkt lebendig zu machen",
+      "Weil es heute passiert",
+      "Weil es ein Plan ist"
+     ],
+     "answer": "Um den Höhepunkt lebendig zu machen"
+    }
+   ]
+  },
+  {
+   "id": "B2-M03-L02-E02",
+   "type": "choose_word",
+   "sentence": "Filmen ___ om en jente som flytter til Finnmark.",
+   "sentenceTranslation": "Der Film handelt von einem Mädchen, das nach Finnmark zieht.",
+   "options": [
+    "handler",
+    "handlet",
+    "har handlet"
+   ],
+   "answer": "handler",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E03",
+   "type": "choose_word",
+   "sentence": "Toget ___ klokka 8.15 i morgen.",
+   "sentenceTranslation": "Der Zug fährt morgen um 8.15 Uhr.",
+   "options": [
+    "går",
+    "gikk",
+    "har gått"
+   ],
+   "answer": "går",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vi satt og spiste, og så ___ plutselig telefonen!",
+   "sentenceTranslation": "Wir saßen beim Essen, und dann klingelt plötzlich das Telefon!",
+   "options": [
+    "ringer",
+    "ringte i morgen",
+    "har ringt"
+   ],
+   "answer": "ringer",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E05",
+   "type": "choose_word",
+   "sentence": "Romanen ___ i Lofoten.",
+   "sentenceTranslation": "Der Roman spielt in Lofoten.",
+   "options": [
+    "foregår",
+    "foregikk seg",
+    "går for"
+   ],
+   "answer": "foregår",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E06",
+   "type": "choose_word",
+   "sentence": "___ ble det helt stille.",
+   "sentenceTranslation": "Auf einmal wurde es ganz still.",
+   "options": [
+    "Med ett",
+    "Om ett",
+    "For ett"
+   ],
+   "answer": "Med ett",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E07",
+   "type": "choose_word",
+   "sentence": "Flyet ___ klokka 14.30.",
+   "sentenceTranslation": "Das Flugzeug landet um 14.30 Uhr.",
+   "options": [
+    "lander",
+    "landet",
+    "har landet"
+   ],
+   "answer": "lander",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E08",
+   "type": "choose_word",
+   "prompt": "Stil",
+   "question": "Welcher Satz ist eine typische Inhaltsangabe?",
+   "questionLang": "de",
+   "options": [
+    "Boka handler om en mann som mister hukommelsen.",
+    "Boka handlet om en mann som mistet hukommelsen i går.",
+    "Boka har handlet om en mann."
+   ],
+   "answer": "Boka handler om en mann som mister hukommelsen.",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E09",
+   "type": "choose_word",
+   "prompt": "Erzählung",
+   "question": "Wo ist der Wechsel ins Präsens am natürlichsten?",
+   "questionLang": "de",
+   "options": [
+    "Vi gikk på tur. Plutselig står det en bjørn foran oss!",
+    "Vi går på tur i fjor. Det sto en bjørn der.",
+    "Vi gikk på tur. Det står en bjørn i fjor."
+   ],
+   "answer": "Vi gikk på tur. Plutselig står det en bjørn foran oss!",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E10",
+   "type": "fix_error",
+   "question": "Toget skal gå klokka åtte i henhold til ruteplanen.",
+   "accepted": [
+    "Toget går klokka åtte i henhold til ruteplanen."
+   ],
+   "errorKind": "style",
+   "explanation": "Fahrplan: einfaches Präsens.",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E11",
+   "type": "fix_error",
+   "question": "Serien handlet om tre søsken som arver en gård. (Inhaltsangabe)",
+   "accepted": [
+    "Serien handler om tre søsken som arver en gård."
+   ],
+   "errorKind": "form",
+   "explanation": "Inhaltsangabe im Präsens.",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E12",
+   "type": "fix_error",
+   "question": "Plutselig hører jeg en lyd, og jeg snudde meg, og der står en elg.",
+   "accepted": [
+    "Plutselig hører jeg en lyd, og jeg snur meg, og der står en elg."
+   ],
+   "errorKind": "form",
+   "explanation": "Innerhalb der Szene nicht springen.",
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E13",
+   "type": "translate_to_no",
+   "question": "Der Film handelt von Freundschaft.",
+   "accepted": [
+    "Filmen handler om vennskap."
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E14",
+   "type": "translate_to_no",
+   "question": "Die Fähre fährt jede Stunde.",
+   "accepted": [
+    "Ferja går hver time.",
+    "Fergen går hver time."
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E15",
+   "type": "translate_to_no",
+   "question": "Nächste Woche fange ich in einem neuen Job an.",
+   "accepted": [
+    "Neste uke begynner jeg i ny jobb.",
+    "Jeg begynner i ny jobb neste uke."
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E16",
+   "type": "translate_to_de",
+   "question": "Jeg kom hjem sent, og hva ser jeg? Døra står åpen!",
+   "accepted": [
+    "Ich kam spät nach Hause, und was sehe ich? Die Tür steht offen!"
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E17",
+   "type": "word_input",
+   "question": "Elch",
+   "accepted": [
+    "elg"
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E18",
+   "type": "word_input",
+   "question": "Höhepunkt",
+   "accepted": [
+    "høydepunkt"
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E19",
+   "type": "word_input",
+   "question": "auf einmal",
+   "accepted": [
+    "med ett"
+   ],
+   "rule": "B2-historisk-presens"
+  },
+  {
+   "id": "B2-M03-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was sieht die Person, als sie sich umdreht?",
+   "audio": "Jeg snur meg – og der står det en elg, fem meter unna!",
+   "options": [
+    "Einen Elch",
+    "Einen Bären",
+    "Einen Wanderer"
+   ],
+   "answer": "Einen Elch"
+  },
+  {
+   "id": "B2-M03-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der Bus?",
+   "audio": "Bussen går fra Nationaltheatret hvert tiende minutt.",
+   "options": [
+    "Alle zehn Minuten",
+    "Jede Stunde",
+    "Um zehn Uhr"
+   ],
+   "answer": "Alle zehn Minuten"
+  },
+  {
+   "id": "B2-M03-L02-E22",
+   "type": "dictation",
+   "audio": "Plutselig hører jeg en lyd bak meg.",
+   "explanation": "Plötzlich höre ich ein Geräusch hinter mir."
+  },
+  {
+   "id": "B2-M03-L02-E23",
+   "type": "dictation",
+   "audio": "Romanen foregår i Lofoten på 1800-tallet.",
+   "explanation": "Der Roman spielt im 19. Jahrhundert in Lofoten."
+  },
+  {
+   "id": "B2-M03-L02-E24",
+   "type": "retell",
+   "task": "Erzähle ein überraschendes Erlebnis (80–100 Wörter). Beginne im Präteritum, wechsle beim Höhepunkt ins Präsens (plutselig, og så …) und beende die Geschichte wieder im Präteritum.",
+   "useWords": [
+    "plutselig",
+    "og så",
+    "med ett",
+    "Präteritum → Präsens → Präteritum"
+   ],
+   "sample": "Forrige lørdag var jeg alene hjemme. Jeg lå på sofaen og så en film, og det var helt mørkt ute. Plutselig hører jeg at noen prøver å åpne ytterdøra! Jeg reiser meg, tar mobilen og går stille ut i gangen. Døra går opp – og der står broren min med en stor pizza. Han hadde glemt å si at han skulle komme. Vi lo lenge, og så spiste vi pizzaen sammen. Jeg ble ganske redd, men det endte godt.",
+   "criteria": [
+    "Bewusster Zeitwechsel.",
+    "Spannender Aufbau.",
+    "Richtige Formen."
+   ]
+  },
+  {
+   "id": "B2-M03-L02-E25",
+   "type": "speak_record",
+   "text": "Vi satt og spiste, og så går plutselig lyset!",
+   "translation": "Wir saßen beim Essen, und dann geht plötzlich das Licht aus!"
+  }
+ ]
+}

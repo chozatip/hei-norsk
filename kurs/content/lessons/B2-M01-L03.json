@@ -1,0 +1,555 @@
+{
+ "id": "B2-M01-L03",
+ "level": "B2",
+ "module": 1,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det var hun som …: Spaltsätze",
+ "objectives": [
+  "Satzteile mit «Det er/var … som» hervorheben",
+  "Spaltsätze mit Zeit- und Ortsangaben bilden",
+  "Fragen mit «Hvem er det som …?» verstehen"
+ ],
+ "prerequisites": [
+  "B2-M01-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-utbrytning",
+   "title": "Spaltsätze (utbrytning)",
+   "explanation": [
+    "Mit «Det er/var X som …» hebt man X hervor: Kari vant. → Det var Kari som vant. (Es war Kari, die gewann.)",
+    "Ist X Objekt oder Adverbial, kann «som» bei Objekten wegfallen; bei Adverbialen benutzt man «at» oder «som»: Det var i Bergen (at/som) vi møttes.",
+    "Fragen: Hvem er det som har ringt? – Hva er det du sier? – Hvor var det dere bodde? Sehr häufig im gesprochenen Norwegisch!",
+    "Verneinung: Det var ikke jeg som gjorde det. (Ich war es nicht.)",
+    "Zeitform: «Det er» für Gegenwart, «Det var» für Vergangenheit; oft auch «det var» in Gegenwartsbedeutung: Hva var det du het igjen? (Wie hießt du noch mal?)",
+    "Im Deutschen oft mit Betonung statt Spaltsatz: Det var Per som ringte. = PER hat angerufen."
+   ],
+   "table": {
+    "head": [
+     "Normal",
+     "Spaltsatz",
+     "Betonung"
+    ],
+    "rows": [
+     [
+      "Per ringte.",
+      "Det var Per som ringte.",
+      "Subjekt"
+     ],
+     [
+      "Jeg kjøpte boka.",
+      "Det var boka (som) jeg kjøpte.",
+      "Objekt"
+     ],
+     [
+      "Vi møttes i Bergen.",
+      "Det var i Bergen (at) vi møttes.",
+      "Ort"
+     ],
+     [
+      "Hun kom i går.",
+      "Det var i går (at) hun kom.",
+      "Zeit"
+     ],
+     [
+      "Hvem ringte?",
+      "Hvem var det som ringte?",
+      "Frage"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var faren min som lærte meg å gå på ski.",
+     "de": "Mein Vater war es, der mir das Skifahren beibrachte."
+    },
+    {
+     "no": "Det var ikke jeg som spiste kaka!",
+     "de": "Ich war es nicht, der den Kuchen gegessen hat!"
+    },
+    {
+     "no": "Hva er det du vil egentlig?",
+     "de": "Was willst du eigentlich?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Det var Per hvem ringte.",
+     "right": "Det var Per som ringte.",
+     "why": "Spaltsatz mit som."
+    },
+    {
+     "wrong": "Det var jeg ikke som gjorde det.",
+     "right": "Det var ikke jeg som gjorde det.",
+     "why": "ikke vor dem hervorgehobenen Teil."
+    },
+    {
+     "wrong": "Hvem er det ringer?",
+     "right": "Hvem er det som ringer?",
+     "why": "Subjekt → som obligatorisch."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "lære bort",
+   "translation": "beibringen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lærer bort",
+    "preteritum": "lærte bort",
+    "perfektum": "har lært bort"
+   },
+   "example": "Hun lærte bort strikking til barnebarna.",
+   "exampleTranslation": "Sie brachte ihren Enkeln das Stricken bei."
+  },
+  {
+   "word": "avgjøre",
+   "translation": "entscheiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "avgjør",
+    "preteritum": "avgjorde",
+    "perfektum": "har avgjort"
+   },
+   "example": "Det var været som avgjorde saken.",
+   "exampleTranslation": "Das Wetter gab den Ausschlag."
+  },
+  {
+   "word": "oppdage",
+   "translation": "entdecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "oppdager",
+    "preteritum": "oppdaget",
+    "perfektum": "har oppdaget"
+   },
+   "example": "Hvem var det som oppdaget feilen?",
+   "exampleTranslation": "Wer hat den Fehler entdeckt?"
+  },
+  {
+   "word": "skyld",
+   "gender": "m",
+   "translation": "Schuld",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skylden",
+    "indefPl": "skyld",
+    "defPl": "skyldene"
+   },
+   "example": "Det var ikke din skyld.",
+   "exampleTranslation": "Es war nicht deine Schuld."
+  },
+  {
+   "word": "årsak",
+   "gender": "m",
+   "translation": "Ursache",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "årsaken",
+    "indefPl": "årsaker",
+    "defPl": "årsakene"
+   },
+   "example": "Det var ikke regnet som var årsaken.",
+   "exampleTranslation": "Es war nicht der Regen, der die Ursache war."
+  },
+  {
+   "word": "vendepunkt",
+   "gender": "n",
+   "translation": "Wendepunkt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vendepunktet",
+    "indefPl": "vendepunkter",
+    "defPl": "vendepunktene"
+   },
+   "example": "Det var der vendepunktet kom.",
+   "exampleTranslation": "Dort kam der Wendepunkt."
+  },
+  {
+   "word": "det var ikke meg",
+   "translation": "ich war es nicht",
+   "partOfSpeech": "phrase",
+   "example": "– Hvem knuste glasset? – Det var ikke meg!",
+   "exampleTranslation": "– Wer hat das Glas zerbrochen? – Ich war es nicht!"
+  },
+  {
+   "word": "hva var det du het igjen",
+   "translation": "wie hießt du noch mal",
+   "partOfSpeech": "phrase",
+   "example": "Unnskyld, hva var det du het igjen?",
+   "exampleTranslation": "Entschuldigung, wie hießt du noch mal?"
+  },
+  {
+   "word": "hvem er det som",
+   "translation": "wer ist es, der …",
+   "partOfSpeech": "phrase",
+   "example": "Hvem er det som bestemmer her?",
+   "exampleTranslation": "Wer bestimmt hier?"
+  },
+  {
+   "word": "avgjørende",
+   "translation": "entscheidend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "avgjørende",
+    "plural": "avgjørende"
+   },
+   "example": "Det var et avgjørende øyeblikk.",
+   "exampleTranslation": "Es war ein entscheidender Moment."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det var i Tromsø vi så nordlyset for første gang.",
+   "de": "In Tromsø haben wir das Nordlicht zum ersten Mal gesehen."
+  },
+  {
+   "no": "Hvem var det som oppdaget feilen?",
+   "de": "Wer hat den Fehler entdeckt?"
+  },
+  {
+   "no": "Det er ikke pengene som er problemet, det er tiden.",
+   "de": "Nicht das Geld ist das Problem, sondern die Zeit."
+  },
+  {
+   "no": "Det var først da jeg flyttet, at jeg forstod hvor mye jeg savnet familien.",
+   "de": "Erst als ich umzog, verstand ich, wie sehr ich meine Familie vermisste."
+  },
+  {
+   "no": "Hva var det du het igjen?",
+   "de": "Wie hießt du noch mal?"
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M01-L03-E01",
+   "type": "reading",
+   "title": "Hvem fant opp ostehøvelen?",
+   "text": [
+    {
+     "no": "Mange tror at ostehøvelen er en svensk oppfinnelse, men det var en nordmann som fant den opp.",
+     "de": "Viele glauben, dass der Käsehobel eine schwedische Erfindung ist, aber es war ein Norweger, der ihn erfand."
+    },
+    {
+     "no": "Det var snekkeren Thor Bjørklund fra Lillehammer som fikk patent på den i 1925.",
+     "de": "Es war der Tischler Thor Bjørklund aus Lillehammer, der 1925 das Patent darauf bekam."
+    },
+    {
+     "no": "Det var irritasjonen over ujevne osteskiver som gav ham ideen.",
+     "de": "Es war der Ärger über ungleichmäßige Käsescheiben, der ihn auf die Idee brachte."
+    },
+    {
+     "no": "Han brukte høvelen fra verkstedet som modell.",
+     "de": "Er nahm den Hobel aus seiner Werkstatt als Vorbild."
+    },
+    {
+     "no": "Det var først etter krigen at ostehøvelen ble vanlig i nesten alle norske hjem.",
+     "de": "Erst nach dem Krieg wurde der Käsehobel in fast allen norwegischen Haushalten üblich."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer erfand den Käsehobel?",
+     "options": [
+      "Ein Norweger",
+      "Ein Schwede",
+      "Ein Däne"
+     ],
+     "answer": "Ein Norweger"
+    },
+    {
+     "q": "Was brachte ihn auf die Idee?",
+     "options": [
+      "Ungleichmäßige Käsescheiben",
+      "Ein Wettbewerb",
+      "Sein Chef"
+     ],
+     "answer": "Ungleichmäßige Käsescheiben"
+    },
+    {
+     "q": "Wann wurde er überall üblich?",
+     "options": [
+      "Nach dem Krieg",
+      "1925",
+      "Im 19. Jahrhundert"
+     ],
+     "answer": "Nach dem Krieg"
+    }
+   ]
+  },
+  {
+   "id": "B2-M01-L03-E02",
+   "type": "choose_word",
+   "sentence": "Det var Kari ___ vant.",
+   "sentenceTranslation": "Kari war es, die gewann.",
+   "options": [
+    "som",
+    "hvem",
+    "at"
+   ],
+   "answer": "som",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E03",
+   "type": "choose_word",
+   "sentence": "Det var ___ jeg som gjorde det.",
+   "sentenceTranslation": "Ich war es nicht, der es getan hat.",
+   "options": [
+    "ikke",
+    "aldri ikke",
+    "ingen"
+   ],
+   "answer": "ikke",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hvem er det ___ ringer så sent?",
+   "sentenceTranslation": "Wer ruft so spät an?",
+   "options": [
+    "som",
+    "at",
+    "der"
+   ],
+   "answer": "som",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det var i Bergen ___ vi møttes.",
+   "sentenceTranslation": "In Bergen haben wir uns kennengelernt.",
+   "options": [
+    "at",
+    "hvor som",
+    "der at"
+   ],
+   "answer": "at",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hva var det du ___ igjen?",
+   "sentenceTranslation": "Wie hießt du noch mal?",
+   "options": [
+    "het",
+    "heter",
+    "hette"
+   ],
+   "answer": "het",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E07",
+   "type": "choose_word",
+   "sentence": "Det var ikke din ___.",
+   "sentenceTranslation": "Es war nicht deine Schuld.",
+   "options": [
+    "skyld",
+    "årsak",
+    "feil skyld"
+   ],
+   "answer": "skyld",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E08",
+   "type": "make_question",
+   "prompt": "Spaltsatz",
+   "question": "Per ringte i går.",
+   "questionNote": "Hebe «Per» hervor.",
+   "accepted": [
+    "Det var Per som ringte i går."
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E09",
+   "type": "make_question",
+   "prompt": "Spaltsatz",
+   "question": "Vi så nordlyset i Tromsø.",
+   "questionNote": "Hebe «i Tromsø» hervor.",
+   "accepted": [
+    "Det var i Tromsø vi så nordlyset.",
+    "Det var i Tromsø at vi så nordlyset.",
+    "Det var i Tromsø som vi så nordlyset."
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E10",
+   "type": "make_question",
+   "prompt": "Spaltsatz",
+   "question": "Hvem oppdaget feilen?",
+   "questionNote": "Formuliere als Spaltsatz-Frage.",
+   "accepted": [
+    "Hvem var det som oppdaget feilen?"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E11",
+   "type": "fix_error",
+   "question": "Det var Lise hvem vant.",
+   "accepted": [
+    "Det var Lise som vant."
+   ],
+   "errorKind": "word",
+   "explanation": "Spaltsatz: som.",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E12",
+   "type": "fix_error",
+   "question": "Det var jeg ikke som tok den.",
+   "accepted": [
+    "Det var ikke jeg som tok den."
+   ],
+   "errorKind": "order",
+   "explanation": "ikke vor dem hervorgehobenen Teil.",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E13",
+   "type": "fix_error",
+   "question": "Hvem er det har spist kaka?",
+   "accepted": [
+    "Hvem er det som har spist kaka?"
+   ],
+   "errorKind": "missing",
+   "explanation": "Subjekt → som.",
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E14",
+   "type": "translate_to_no",
+   "question": "Wer hat angerufen?",
+   "accepted": [
+    "Hvem var det som ringte?",
+    "Hvem ringte?"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E15",
+   "type": "translate_to_no",
+   "question": "Ich war es nicht!",
+   "accepted": [
+    "Det var ikke meg!",
+    "Det var ikke jeg!"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E16",
+   "type": "translate_to_no",
+   "question": "Nicht das Geld ist das Problem.",
+   "accepted": [
+    "Det er ikke pengene som er problemet."
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E17",
+   "type": "translate_to_de",
+   "question": "Det var først da jeg flyttet, at jeg forstod hvor mye jeg savnet familien.",
+   "accepted": [
+    "Erst als ich umzog, verstand ich, wie sehr ich meine Familie vermisste."
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E18",
+   "type": "word_input",
+   "question": "Ursache",
+   "accepted": [
+    "årsak"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E19",
+   "type": "word_input",
+   "question": "Wendepunkt",
+   "accepted": [
+    "vendepunkt"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E20",
+   "type": "word_input",
+   "question": "entscheidend",
+   "accepted": [
+    "avgjørende"
+   ],
+   "rule": "B2-utbrytning"
+  },
+  {
+   "id": "B2-M01-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wer bekam 1925 das Patent?",
+   "audio": "Det var snekkeren Thor Bjørklund fra Lillehammer som fikk patent på den i 1925.",
+   "options": [
+    "Thor Bjørklund",
+    "Ein schwedischer Ingenieur",
+    "Ein Käsehersteller"
+   ],
+   "answer": "Thor Bjørklund"
+  },
+  {
+   "id": "B2-M01-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was diente als Vorbild?",
+   "audio": "Han brukte høvelen fra verkstedet som modell.",
+   "options": [
+    "Ein Hobel",
+    "Ein Messer",
+    "Eine Säge"
+   ],
+   "answer": "Ein Hobel"
+  },
+  {
+   "id": "B2-M01-L03-E23",
+   "type": "dictation",
+   "audio": "Det var faren min som lærte meg å gå på ski.",
+   "explanation": "Mein Vater war es, der mir das Skifahren beibrachte."
+  },
+  {
+   "id": "B2-M01-L03-E24",
+   "type": "dictation",
+   "audio": "Hvem var det som oppdaget feilen?",
+   "explanation": "Wer hat den Fehler entdeckt?"
+  },
+  {
+   "id": "B2-M01-L03-E25",
+   "type": "open_question",
+   "task": "Antworte auf jede Frage mit einem Spaltsatz und hebe den wichtigen Teil hervor: 1. Hvem lærte deg å sykle? 2. Hvor møtte du partneren/en god venn? 3. Når bestemte du deg for å lære norsk? 4. Hva er det vanskeligste med norsk?",
+   "useWords": [
+    "det var … som",
+    "det var i … (at)",
+    "det var da … at",
+    "det er … som"
+   ],
+   "sample": "1. Det var bestefaren min som lærte meg å sykle. 2. Det var på et kurs i Berlin at jeg møtte min beste venn. 3. Det var etter en ferie i Lofoten at jeg bestemte meg for å lære norsk. 4. Det er uttalen som er det vanskeligste, ikke grammatikken.",
+   "criteria": [
+    "Spaltsätze korrekt.",
+    "som/at richtig."
+   ]
+  },
+  {
+   "id": "B2-M01-L03-E26",
+   "type": "speak_record",
+   "text": "Det var ikke jeg som spiste kaka – det var hunden!",
+   "translation": "Ich war es nicht, der den Kuchen gegessen hat – es war der Hund!"
+  }
+ ]
+}

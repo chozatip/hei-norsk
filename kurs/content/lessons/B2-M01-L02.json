@@ -1,0 +1,543 @@
+{
+ "id": "B2-M01-L02",
+ "level": "B2",
+ "module": 1,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Uten å ha sett: erweiterte Infinitive",
+ "objectives": [
+  "Den Infinitiv Perfekt (å ha + Partizip) benutzen",
+  "Präposition + Infinitiv (uten å, ved å, etter å, i stedet for å) sicher anwenden",
+  "Nebensätze durch Infinitivkonstruktionen ersetzen"
+ ],
+ "prerequisites": [
+  "B2-M01-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-infinitiv-perfekt",
+   "title": "Infinitiv Perfekt und Präposition + Infinitiv",
+   "explanation": [
+    "Infinitiv Perfekt: å ha + Partizip = vorzeitig: Jeg er glad for å ha møtt deg. (… dich getroffen zu haben.)",
+    "etter å ha + Partizip = nachdem man … hat/hatte: Etter å ha spist, gikk vi. (= Etter at vi hadde spist, …)",
+    "uten å (ha) = ohne zu: Han gikk uten å si noe. – Hun ble dømt uten å ha fått forklare seg.",
+    "ved å = indem: Du kan spare penger ved å sykle. – i stedet for å = anstatt zu – for å = um zu.",
+    "Voraussetzung: Das Subjekt muss in Haupt- und Infinitivteil dasselbe sein! Falsch: *Etter å ha spist, gikk bussen.",
+    "Passiv: å bli + Partizip: Han liker ikke å bli kritisert. – Perfekt Passiv: å ha blitt: Hun var stolt av å ha blitt valgt."
+   ],
+   "table": {
+    "head": [
+     "Konstruktion",
+     "Beispiel",
+     "Entspricht"
+    ],
+    "rows": [
+     [
+      "å ha + Partizip",
+      "Jeg angrer på å ha sagt det.",
+      "… dass ich es gesagt habe"
+     ],
+     [
+      "etter å ha",
+      "Etter å ha lest brevet, ringte hun.",
+      "Nachdem sie … gelesen hatte"
+     ],
+     [
+      "uten å",
+      "Han gikk uten å betale.",
+      "… ohne zu bezahlen"
+     ],
+     [
+      "ved å",
+      "Vi sparer ved å handle lokalt.",
+      "indem wir …"
+     ],
+     [
+      "å bli + Partizip",
+      "Ingen liker å bli lurt.",
+      "… betrogen zu werden"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg angrer på å ikke ha sagt noe.",
+     "de": "Ich bereue, nichts gesagt zu haben."
+    },
+    {
+     "no": "Etter å ha jobbet i tolv timer, sovnet hun på sofaen.",
+     "de": "Nachdem sie zwölf Stunden gearbeitet hatte, schlief sie auf dem Sofa ein."
+    },
+    {
+     "no": "Man lærer et språk best ved å snakke det.",
+     "de": "Man lernt eine Sprache am besten, indem man sie spricht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Etter å ha spist, bussen kom.",
+     "right": "Etter at vi hadde spist, kom bussen.",
+     "why": "Subjekt muss gleich sein; sonst Nebensatz."
+    },
+    {
+     "wrong": "uten å har sett",
+     "right": "uten å ha sett",
+     "why": "Nach å: Infinitiv ha."
+    },
+    {
+     "wrong": "Jeg angrer å ha sagt det.",
+     "right": "Jeg angrer på å ha sagt det.",
+     "why": "angre på."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "angre på",
+   "translation": "bereuen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "angrer på",
+    "preteritum": "angret på",
+    "perfektum": "har angret på"
+   },
+   "example": "Jeg angrer ikke på noe.",
+   "exampleTranslation": "Ich bereue nichts."
+  },
+  {
+   "word": "dømme",
+   "translation": "verurteilen, urteilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "dømmer",
+    "preteritum": "dømte",
+    "perfektum": "har dømt"
+   },
+   "example": "Han ble dømt til fengsel.",
+   "exampleTranslation": "Er wurde zu Gefängnis verurteilt."
+  },
+  {
+   "word": "lure",
+   "translation": "täuschen, hereinlegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lurer",
+    "preteritum": "lurte",
+    "perfektum": "har lurt"
+   },
+   "example": "Ingen liker å bli lurt.",
+   "exampleTranslation": "Niemand wird gern hereingelegt."
+  },
+  {
+   "word": "forklare seg",
+   "translation": "aussagen, sich erklären",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forklarer seg",
+    "preteritum": "forklarte seg",
+    "perfektum": "har forklart seg"
+   },
+   "example": "Vitnet forklarte seg for retten.",
+   "exampleTranslation": "Der Zeuge sagte vor Gericht aus."
+  },
+  {
+   "word": "sovne",
+   "translation": "einschlafen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sovner",
+    "preteritum": "sovnet",
+    "perfektum": "har sovnet"
+   },
+   "example": "Barna sovnet med en gang.",
+   "exampleTranslation": "Die Kinder schliefen sofort ein."
+  },
+  {
+   "word": "uten å",
+   "translation": "ohne zu",
+   "partOfSpeech": "phrase",
+   "example": "Hun gikk uten å si ha det.",
+   "exampleTranslation": "Sie ging, ohne tschüss zu sagen."
+  },
+  {
+   "word": "ved å",
+   "translation": "indem",
+   "partOfSpeech": "phrase",
+   "example": "Vi kan redusere utslippene ved å kjøre mindre.",
+   "exampleTranslation": "Wir können die Emissionen verringern, indem wir weniger fahren."
+  },
+  {
+   "word": "etter å ha",
+   "translation": "nachdem (man) … hat/hatte",
+   "partOfSpeech": "phrase",
+   "example": "Etter å ha tenkt meg om, sa jeg nei.",
+   "exampleTranslation": "Nachdem ich nachgedacht hatte, sagte ich nein."
+  },
+  {
+   "word": "stolt",
+   "translation": "stolz",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stolt",
+    "plural": "stolte"
+   },
+   "example": "Hun er stolt av å ha klart det.",
+   "exampleTranslation": "Sie ist stolz darauf, es geschafft zu haben."
+  },
+  {
+   "word": "rett",
+   "gender": "m",
+   "translation": "Gericht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "retten",
+    "indefPl": "retter",
+    "defPl": "rettene"
+   },
+   "example": "Saken kommer opp i retten i mai.",
+   "exampleTranslation": "Der Fall kommt im Mai vor Gericht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Han forlot møtet uten å ha sagt et eneste ord.",
+   "de": "Er verließ die Besprechung, ohne ein einziges Wort gesagt zu haben."
+  },
+  {
+   "no": "Jeg er glad for å ha fått denne muligheten.",
+   "de": "Ich bin froh, diese Möglichkeit bekommen zu haben."
+  },
+  {
+   "no": "I stedet for å klage kunne du hjelpe til.",
+   "de": "Anstatt dich zu beschweren, könntest du mithelfen."
+  },
+  {
+   "no": "Hun var stolt av å ha blitt valgt som leder.",
+   "de": "Sie war stolz, als Leiterin gewählt worden zu sein."
+  },
+  {
+   "no": "Etter å ha lest kontrakten nøye, skrev han under.",
+   "de": "Nachdem er den Vertrag genau gelesen hatte, unterschrieb er."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter jobbintervjuet",
+   "situation": "Zwei Freunde nach einem Vorstellungsgespräch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kim",
+    "B": "Tariq"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan gikk det?",
+     "translation": "Wie ist es gelaufen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vet ikke. Jeg angrer litt på å ha snakket så mye om lønn.",
+     "translation": "Ich weiß nicht. Ich bereue ein bisschen, so viel über das Gehalt gesprochen zu haben."
+    },
+    {
+     "speaker": "A",
+     "text": "Det er jo lov å spørre. Du kan ikke ta en jobb uten å vite hva du tjener.",
+     "translation": "Fragen ist doch erlaubt. Du kannst keine Stelle annehmen, ohne zu wissen, was du verdienst."
+    },
+    {
+     "speaker": "B",
+     "text": "Sant. Og etter å ha hørt om prosjektene deres, har jeg skikkelig lyst på jobben.",
+     "translation": "Stimmt. Und nachdem ich von ihren Projekten gehört habe, habe ich richtig Lust auf die Stelle."
+    },
+    {
+     "speaker": "A",
+     "text": "Da kan du vise det ved å sende en kort takk på e-post.",
+     "translation": "Dann kannst du das zeigen, indem du eine kurze Dankes-E-Mail schickst."
+    },
+    {
+     "speaker": "B",
+     "text": "God idé – i stedet for å sitte her og bekymre meg!",
+     "translation": "Gute Idee – anstatt hier zu sitzen und mir Sorgen zu machen!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M01-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg angrer på å ___ sagt det.",
+   "sentenceTranslation": "Ich bereue, es gesagt zu haben.",
+   "options": [
+    "ha",
+    "har",
+    "hadde"
+   ],
+   "answer": "ha",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E02",
+   "type": "choose_word",
+   "sentence": "Han gikk ___ å betale.",
+   "sentenceTranslation": "Er ging, ohne zu bezahlen.",
+   "options": [
+    "uten",
+    "ved",
+    "etter"
+   ],
+   "answer": "uten",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E03",
+   "type": "choose_word",
+   "sentence": "Du kan spare penger ___ å sykle.",
+   "sentenceTranslation": "Du kannst Geld sparen, indem du Rad fährst.",
+   "options": [
+    "ved",
+    "uten",
+    "i stedet for"
+   ],
+   "answer": "ved",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ å ha spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "Etter",
+    "Før",
+    "Ved"
+   ],
+   "answer": "Etter",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E05",
+   "type": "choose_word",
+   "sentence": "Ingen liker å ___ kritisert.",
+   "sentenceTranslation": "Niemand wird gern kritisiert.",
+   "options": [
+    "bli",
+    "være blitt",
+    "ble"
+   ],
+   "answer": "bli",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun var stolt av å ha ___ valgt.",
+   "sentenceTranslation": "Sie war stolz, gewählt worden zu sein.",
+   "options": [
+    "blitt",
+    "bli",
+    "ble"
+   ],
+   "answer": "blitt",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E07",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Etter at hun hadde lest brevet, ringte hun.",
+   "questionNote": "Ersetze den Nebensatz durch «etter å ha».",
+   "accepted": [
+    "Etter å ha lest brevet, ringte hun."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E08",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Han gikk. Han sa ikke ha det.",
+   "questionNote": "Verbinde mit «uten å».",
+   "accepted": [
+    "Han gikk uten å si ha det."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E09",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Vi sparer penger fordi vi handler lokalt.",
+   "questionNote": "Formuliere mit «ved å».",
+   "accepted": [
+    "Vi sparer penger ved å handle lokalt."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E10",
+   "type": "fix_error",
+   "question": "Etter å ha spist, bussen kom.",
+   "accepted": [
+    "Etter at vi hadde spist, kom bussen.",
+    "Etter at vi hadde spist, kom bussen endelig."
+   ],
+   "errorKind": "grammar",
+   "explanation": "Verschiedene Subjekte → Nebensatz.",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E11",
+   "type": "fix_error",
+   "question": "Hun gikk uten å har sagt noe.",
+   "accepted": [
+    "Hun gikk uten å ha sagt noe."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach å: ha.",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg angrer å ha flyttet.",
+   "accepted": [
+    "Jeg angrer på å ha flyttet."
+   ],
+   "errorKind": "missing",
+   "explanation": "angre på.",
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich bin froh, dich getroffen zu haben.",
+   "accepted": [
+    "Jeg er glad for å ha møtt deg.",
+    "Jeg er glad for å ha truffet deg."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E14",
+   "type": "translate_to_no",
+   "question": "Anstatt dich zu beschweren, könntest du helfen.",
+   "accepted": [
+    "I stedet for å klage kunne du hjelpe.",
+    "I stedet for å klage kunne du hjelpe til."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E15",
+   "type": "translate_to_no",
+   "question": "Ich bereue nichts.",
+   "accepted": [
+    "Jeg angrer ikke på noe.",
+    "Jeg angrer ingenting."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E16",
+   "type": "translate_to_de",
+   "question": "Han forlot møtet uten å ha sagt et eneste ord.",
+   "accepted": [
+    "Er verließ die Besprechung, ohne ein einziges Wort gesagt zu haben."
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E17",
+   "type": "word_input",
+   "question": "bereuen",
+   "accepted": [
+    "angre på"
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E18",
+   "type": "word_input",
+   "question": "Gericht",
+   "accepted": [
+    "rett"
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E19",
+   "type": "word_input",
+   "question": "einschlafen",
+   "accepted": [
+    "sovne"
+   ],
+   "rule": "B2-infinitiv-perfekt"
+  },
+  {
+   "id": "B2-M01-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was bereut Tariq?",
+   "audio": "Jeg angrer litt på å ha snakket så mye om lønn.",
+   "options": [
+    "So viel über das Gehalt gesprochen zu haben",
+    "Zu spät gekommen zu sein",
+    "Nichts gefragt zu haben"
+   ],
+   "answer": "So viel über das Gehalt gesprochen zu haben"
+  },
+  {
+   "id": "B2-M01-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie soll er Interesse zeigen?",
+   "audio": "Ved å sende en kort takk på e-post.",
+   "options": [
+    "Mit einer Dankes-E-Mail",
+    "Mit einem Anruf",
+    "Mit einem Geschenk"
+   ],
+   "answer": "Mit einer Dankes-E-Mail"
+  },
+  {
+   "id": "B2-M01-L02-E22",
+   "type": "dictation",
+   "audio": "Etter å ha jobbet i tolv timer, sovnet hun på sofaen.",
+   "explanation": "Nachdem sie zwölf Stunden gearbeitet hatte, schlief sie auf dem Sofa ein."
+  },
+  {
+   "id": "B2-M01-L02-E23",
+   "type": "dictation",
+   "audio": "Man lærer et språk best ved å snakke det.",
+   "explanation": "Man lernt eine Sprache am besten, indem man sie spricht."
+  },
+  {
+   "id": "B2-M01-L02-E24",
+   "type": "open_question",
+   "task": "Schreibe fünf Sätze über dich: etwas, das du bereust (angre på å ha), etwas, worauf du stolz bist (stolt av å ha), etwas, das du ohne nachzudenken getan hast (uten å), wie du Norwegisch lernst (ved å) und was du nach etwas Wichtigem getan hast (etter å ha).",
+   "useWords": [
+    "angre på å ha",
+    "stolt av å ha",
+    "uten å",
+    "ved å",
+    "etter å ha"
+   ],
+   "sample": "Jeg angrer på å ikke ha lært norsk tidligere. Jeg er stolt av å ha bestått B1-prøven. En gang kjøpte jeg en dyr sykkel uten å tenke meg om. Jeg lærer norsk ved å lese aviser og høre på podkaster. Etter å ha flyttet til Norge, begynte jeg å gå på ski.",
+   "criteria": [
+    "Konstruktionen korrekt.",
+    "Subjekt jeweils gleich."
+   ]
+  },
+  {
+   "id": "B2-M01-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg er glad for å ha lært norsk ved å snakke det hver dag.",
+   "translation": "Ich bin froh, Norwegisch gelernt zu haben, indem ich es jeden Tag gesprochen habe."
+  }
+ ]
+}

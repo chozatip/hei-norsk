@@ -1,0 +1,549 @@
+{
+ "id": "B2-M04-L02",
+ "level": "B2",
+ "module": 4,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Med mindre, i tilfelle, forutsatt at",
+ "objectives": [
+  "Bedingungen mit «med mindre», «i tilfelle», «forutsatt at», «så lenge» und «bare» ausdrücken",
+  "Bedeutungsunterschiede zwischen diesen Konjunktionen erkennen",
+  "Bedingungen in Verträgen und Vereinbarungen formulieren"
+ ],
+ "prerequisites": [
+  "B2-M04-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-betingelseskonj",
+   "title": "Weitere Bedingungskonjunktionen",
+   "explanation": [
+    "med mindre = es sei denn, außer wenn: Vi drar i morgen, med mindre det regner. (Achtung: Nach «med mindre» steht meist keine Verneinung.)",
+    "i tilfelle (at) = falls, für den Fall dass: Ta med paraply i tilfelle det regner.",
+    "forutsatt at = vorausgesetzt, dass: Du får lånet, forutsatt at du har fast jobb.",
+    "så lenge = solange: Så lenge du betaler husleia, kan du bo her.",
+    "bare = wenn nur, sofern: Det går bra, bare du er forsiktig.",
+    "dersom = falls (formell, wie hvis): Dersom avtalen brytes, påløper et gebyr.",
+    "Alle diese Konjunktionen leiten Nebensätze ein: Satzadverbien (ikke, alltid) stehen vor dem Verb: … med mindre han ikke kommer, … forutsatt at du alltid betaler."
+   ],
+   "table": {
+    "head": [
+     "Konjunktion",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "med mindre",
+      "es sei denn",
+      "Jeg kommer, med mindre jeg blir syk."
+     ],
+     [
+      "i tilfelle",
+      "falls, für den Fall",
+      "Ta med jakke i tilfelle det blir kaldt."
+     ],
+     [
+      "forutsatt at",
+      "vorausgesetzt",
+      "Vi bygger, forutsatt at vi får lov."
+     ],
+     [
+      "så lenge",
+      "solange",
+      "Så lenge du er her, er jeg glad."
+     ],
+     [
+      "dersom",
+      "falls (formell)",
+      "Dersom du ikke betaler, …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Kampen spilles, med mindre banen er frosset.",
+     "de": "Das Spiel findet statt, es sei denn, der Platz ist gefroren."
+    },
+    {
+     "no": "Jeg tar med ekstra mat i tilfelle vi blir sultne.",
+     "de": "Ich nehme extra Essen mit, falls wir hungrig werden."
+    },
+    {
+     "no": "Du kan låne bilen, forutsatt at du fyller tanken.",
+     "de": "Du kannst das Auto leihen, vorausgesetzt, du tankst voll."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi drar, med mindre det ikke regner.",
+     "right": "Vi drar, med mindre det regner.",
+     "why": "med mindre = es sei denn; keine doppelte Verneinung."
+    },
+    {
+     "wrong": "… forutsatt at du betaler alltid.",
+     "right": "… forutsatt at du alltid betaler.",
+     "why": "Nebensatz: Adverb vor Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dersom",
+   "translation": "falls (formell)",
+   "partOfSpeech": "konj",
+   "example": "Dersom du ikke kan komme, må du gi beskjed.",
+   "exampleTranslation": "Falls du nicht kommen kannst, musst du Bescheid geben."
+  },
+  {
+   "word": "med mindre",
+   "translation": "es sei denn",
+   "partOfSpeech": "phrase",
+   "example": "Jeg kommer, med mindre jeg blir syk.",
+   "exampleTranslation": "Ich komme, es sei denn, ich werde krank."
+  },
+  {
+   "word": "i tilfelle",
+   "translation": "falls, für den Fall",
+   "partOfSpeech": "phrase",
+   "example": "Ta med lommelykt i tilfelle strømmen går.",
+   "exampleTranslation": "Nimm eine Taschenlampe mit, falls der Strom ausfällt."
+  },
+  {
+   "word": "forutsatt at",
+   "translation": "vorausgesetzt, dass",
+   "partOfSpeech": "phrase",
+   "example": "Vi kommer, forutsatt at vi får fri.",
+   "exampleTranslation": "Wir kommen, vorausgesetzt, wir bekommen frei."
+  },
+  {
+   "word": "så lenge",
+   "translation": "solange",
+   "partOfSpeech": "phrase",
+   "example": "Så lenge vi holder sammen, går det bra.",
+   "exampleTranslation": "Solange wir zusammenhalten, geht es gut."
+  },
+  {
+   "word": "påløpe",
+   "translation": "anfallen (Kosten)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "påløper",
+    "preteritum": "påløp",
+    "perfektum": "har påløpt"
+   },
+   "example": "Det påløper et gebyr på 50 kroner.",
+   "exampleTranslation": "Es fällt eine Gebühr von 50 Kronen an."
+  },
+  {
+   "word": "bryte",
+   "translation": "brechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bryter",
+    "preteritum": "brøt",
+    "perfektum": "har brutt"
+   },
+   "example": "Han brøt avtalen.",
+   "exampleTranslation": "Er hat die Vereinbarung gebrochen."
+  },
+  {
+   "word": "forplikte seg",
+   "translation": "sich verpflichten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forplikter seg",
+    "preteritum": "forpliktet seg",
+    "perfektum": "har forpliktet seg"
+   },
+   "example": "Leietakeren forplikter seg til å holde orden.",
+   "exampleTranslation": "Der Mieter verpflichtet sich, Ordnung zu halten."
+  },
+  {
+   "word": "gebyr",
+   "gender": "n",
+   "translation": "Gebühr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gebyret",
+    "indefPl": "gebyrer",
+    "defPl": "gebyrene"
+   },
+   "example": "Gebyret er 200 kroner.",
+   "exampleTranslation": "Die Gebühr beträgt 200 Kronen."
+  },
+  {
+   "word": "leietaker",
+   "gender": "m",
+   "translation": "Mieter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leietakeren",
+    "indefPl": "leietakere",
+    "defPl": "leietakerne"
+   },
+   "example": "Leietakeren betaler strøm selv.",
+   "exampleTranslation": "Der Mieter zahlt den Strom selbst."
+  },
+  {
+   "word": "kontrakt",
+   "gender": "m",
+   "translation": "Vertrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontrakten",
+    "indefPl": "kontrakter",
+    "defPl": "kontraktene"
+   },
+   "example": "Vi skrev under kontrakten i går.",
+   "exampleTranslation": "Wir haben den Vertrag gestern unterschrieben."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Turen går som planlagt, med mindre det blir storm.",
+   "de": "Die Tour findet wie geplant statt, es sei denn, es gibt Sturm."
+  },
+  {
+   "no": "Jeg skriver ned nummeret ditt i tilfelle mobilen dør.",
+   "de": "Ich schreibe deine Nummer auf, falls das Handy ausgeht."
+  },
+  {
+   "no": "Dersom leien ikke betales innen fristen, påløper det renter.",
+   "de": "Falls die Miete nicht innerhalb der Frist gezahlt wird, fallen Zinsen an."
+  },
+  {
+   "no": "Du kan bli så lenge du vil.",
+   "de": "Du kannst bleiben, solange du willst."
+  },
+  {
+   "no": "Det går fint, bare du sier fra i god tid.",
+   "de": "Das geht in Ordnung, sofern du rechtzeitig Bescheid sagst."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B2-M04-L02-E01",
+   "type": "reading",
+   "title": "Fra en leiekontrakt",
+   "text": [
+    {
+     "no": "§ 4 Leie: Leien er 12 000 kroner per måned og betales innen den 1. hver måned.",
+     "de": "§ 4 Miete: Die Miete beträgt 12 000 Kronen pro Monat und ist bis zum 1. jedes Monats zu zahlen."
+    },
+    {
+     "no": "Dersom leien ikke er betalt innen fristen, påløper et gebyr på 250 kroner.",
+     "de": "Falls die Miete nicht innerhalb der Frist bezahlt ist, fällt eine Gebühr von 250 Kronen an."
+    },
+    {
+     "no": "§ 5 Dyrehold: Dyrehold er ikke tillatt, med mindre utleier har gitt skriftlig samtykke.",
+     "de": "§ 5 Tierhaltung: Tierhaltung ist nicht erlaubt, es sei denn, der Vermieter hat schriftlich zugestimmt."
+    },
+    {
+     "no": "§ 6 Fremleie: Leietaker kan fremleie leiligheten, forutsatt at utleier godkjenner det.",
+     "de": "§ 6 Untervermietung: Der Mieter darf die Wohnung untervermieten, vorausgesetzt, der Vermieter genehmigt es."
+    },
+    {
+     "no": "§ 7 Oppsigelse: Så lenge kontrakten løper, har begge parter tre måneders oppsigelsestid.",
+     "de": "§ 7 Kündigung: Solange der Vertrag läuft, haben beide Parteien eine Kündigungsfrist von drei Monaten."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann kostet es eine Gebühr?",
+     "options": [
+      "Wenn die Miete zu spät gezahlt wird",
+      "Wenn man ein Haustier hat",
+      "Wenn man kündigt"
+     ],
+     "answer": "Wenn die Miete zu spät gezahlt wird"
+    },
+    {
+     "q": "Darf man eine Katze halten?",
+     "options": [
+      "Nur mit schriftlicher Zustimmung des Vermieters",
+      "Ja, immer",
+      "Nein, nie"
+     ],
+     "answer": "Nur mit schriftlicher Zustimmung des Vermieters"
+    },
+    {
+     "q": "Wie lang ist die Kündigungsfrist?",
+     "options": [
+      "Drei Monate",
+      "Ein Monat",
+      "Sechs Monate"
+     ],
+     "answer": "Drei Monate"
+    }
+   ]
+  },
+  {
+   "id": "B2-M04-L02-E02",
+   "type": "choose_word",
+   "sentence": "Vi drar i morgen, ___ det regner.",
+   "sentenceTranslation": "Wir fahren morgen, es sei denn, es regnet.",
+   "options": [
+    "med mindre",
+    "i tilfelle",
+    "så lenge"
+   ],
+   "answer": "med mindre",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E03",
+   "type": "choose_word",
+   "sentence": "Ta med paraply ___ det regner.",
+   "sentenceTranslation": "Nimm einen Schirm mit, falls es regnet.",
+   "options": [
+    "i tilfelle",
+    "med mindre",
+    "så lenge"
+   ],
+   "answer": "i tilfelle",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E04",
+   "type": "choose_word",
+   "sentence": "Du får lånet, ___ du har fast jobb.",
+   "sentenceTranslation": "Du bekommst den Kredit, vorausgesetzt, du hast eine feste Stelle.",
+   "options": [
+    "forutsatt at",
+    "med mindre",
+    "i stedet for"
+   ],
+   "answer": "forutsatt at",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E05",
+   "type": "choose_word",
+   "sentence": "___ du bor her, må du følge reglene.",
+   "sentenceTranslation": "Solange du hier wohnst, musst du die Regeln befolgen.",
+   "options": [
+    "Så lenge",
+    "Med mindre",
+    "I tilfelle"
+   ],
+   "answer": "Så lenge",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E06",
+   "type": "choose_word",
+   "sentence": "___ leien ikke betales, påløper et gebyr.",
+   "sentenceTranslation": "Falls die Miete nicht gezahlt wird, fällt eine Gebühr an.",
+   "options": [
+    "Dersom",
+    "Derfor",
+    "Dessuten"
+   ],
+   "answer": "Dersom",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E07",
+   "type": "choose_word",
+   "sentence": "Han ___ avtalen.",
+   "sentenceTranslation": "Er hat die Vereinbarung gebrochen.",
+   "options": [
+    "brøt",
+    "brutte",
+    "brytet"
+   ],
+   "answer": "brøt",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E08",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet: «Jeg kommer, med mindre jeg må jobbe»?",
+   "questionLang": "de",
+   "options": [
+    "Ich komme, außer ich muss arbeiten.",
+    "Ich komme, weil ich arbeiten muss.",
+    "Ich komme nicht, wenn ich nicht arbeiten muss."
+   ],
+   "answer": "Ich komme, außer ich muss arbeiten.",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E09",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welche Konjunktion passt in einen Vertrag?",
+   "questionLang": "de",
+   "options": [
+    "dersom",
+    "bare",
+    "kommer du"
+   ],
+   "answer": "dersom",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E10",
+   "type": "fix_error",
+   "question": "Vi drar, med mindre det ikke regner.",
+   "accepted": [
+    "Vi drar, med mindre det regner."
+   ],
+   "errorKind": "extra",
+   "explanation": "Keine doppelte Verneinung nach med mindre.",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E11",
+   "type": "fix_error",
+   "question": "Du kan bli, forutsatt at du hjelper alltid til.",
+   "accepted": [
+    "Du kan bli, forutsatt at du alltid hjelper til."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Adverb vor Verb.",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E12",
+   "type": "fix_error",
+   "question": "Ta med jakke i tilfelle at det blir kaldt i morgen og.",
+   "accepted": [
+    "Ta med jakke i tilfelle det blir kaldt i morgen."
+   ],
+   "errorKind": "extra",
+   "explanation": "Überflüssiges «og» am Ende.",
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich komme, es sei denn, ich werde krank.",
+   "accepted": [
+    "Jeg kommer, med mindre jeg blir syk."
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E14",
+   "type": "translate_to_no",
+   "question": "Nimm eine Taschenlampe mit, falls der Strom ausfällt.",
+   "accepted": [
+    "Ta med lommelykt i tilfelle strømmen går.",
+    "Ta med en lommelykt i tilfelle strømmen går."
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E15",
+   "type": "translate_to_no",
+   "question": "Du kannst bleiben, solange du willst.",
+   "accepted": [
+    "Du kan bli så lenge du vil."
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E16",
+   "type": "translate_to_de",
+   "question": "Du kan låne bilen, forutsatt at du fyller tanken.",
+   "accepted": [
+    "Du kannst das Auto leihen, vorausgesetzt, du tankst voll.",
+    "Du kannst das Auto leihen, vorausgesetzt, dass du volltankst."
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E17",
+   "type": "word_input",
+   "question": "Gebühr",
+   "accepted": [
+    "gebyr"
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E18",
+   "type": "word_input",
+   "question": "Mieter",
+   "accepted": [
+    "leietaker"
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E19",
+   "type": "word_input",
+   "question": "Vertrag",
+   "accepted": [
+    "kontrakt",
+    "avtale"
+   ],
+   "rule": "B2-betingelseskonj"
+  },
+  {
+   "id": "B2-M04-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wann findet die Tour nicht statt?",
+   "audio": "Turen går som planlagt, med mindre det blir storm.",
+   "options": [
+    "Bei Sturm",
+    "Bei Regen",
+    "Bei Schnee"
+   ],
+   "answer": "Bei Sturm"
+  },
+  {
+   "id": "B2-M04-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie hoch ist die Gebühr?",
+   "audio": "Dersom leien ikke er betalt innen fristen, påløper et gebyr på 250 kroner.",
+   "options": [
+    "250 Kronen",
+    "25 Kronen",
+    "2500 Kronen"
+   ],
+   "answer": "250 Kronen"
+  },
+  {
+   "id": "B2-M04-L02-E22",
+   "type": "dictation",
+   "audio": "Vi kommer, forutsatt at vi får fri.",
+   "explanation": "Wir kommen, vorausgesetzt, wir bekommen frei."
+  },
+  {
+   "id": "B2-M04-L02-E23",
+   "type": "dictation",
+   "audio": "Ta med jakke i tilfelle det blir kaldt.",
+   "explanation": "Nimm eine Jacke mit, falls es kalt wird."
+  },
+  {
+   "id": "B2-M04-L02-E24",
+   "type": "open_question",
+   "task": "Du leihst einem Freund dein Auto, deine Wohnung oder dein Boot. Schreibe 5 Bedingungen (je ein Satz) mit med mindre, i tilfelle, forutsatt at, så lenge und dersom.",
+   "useWords": [
+    "med mindre",
+    "i tilfelle",
+    "forutsatt at",
+    "så lenge",
+    "dersom"
+   ],
+   "sample": "1. Du kan låne båten, forutsatt at du bruker redningsvest. 2. Så lenge du er på fjorden, må du holde deg nær land. 3. Ta med mobilen i tilfelle motoren stopper. 4. Dersom det blir sterk vind, må du komme tilbake med en gang. 5. Lever båten innen klokka seks, med mindre vi har avtalt noe annet.",
+   "criteria": [
+    "Alle fünf Konjunktionen.",
+    "Nebensatzstellung."
+   ]
+  },
+  {
+   "id": "B2-M04-L02-E25",
+   "type": "speak_record",
+   "text": "Du kan låne bilen, forutsatt at du fyller tanken.",
+   "translation": "Du kannst das Auto leihen, vorausgesetzt, du tankst voll."
+  }
+ ]
+}

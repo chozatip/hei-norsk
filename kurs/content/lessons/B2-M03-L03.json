@@ -1,0 +1,580 @@
+{
+ "id": "B2-M03-L03",
+ "level": "B2",
+ "module": 3,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Det var hyggelig! Präteritum mit Gegenwartsbezug",
+ "objectives": [
+  "Das «höfliche» Präteritum in Fragen und Bitten verstehen",
+  "Präteritum für spontane Bewertungen (Det var godt!) richtig verwenden",
+  "Distanz und Höflichkeit durch Zeitwahl ausdrücken"
+ ],
+ "prerequisites": [
+  "B2-M03-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-preteritum-naatid",
+   "title": "Präteritum mit Gegenwartsbezug",
+   "explanation": [
+    "Norwegisch benutzt oft Präteritum, wo es um die Gegenwart geht. Das wirkt für Deutschsprachige überraschend.",
+    "1. Spontane Bewertung von etwas, das man gerade erlebt: Det var godt! (beim Essen) – Det var et fint bilde! – Det var hyggelig å høre.",
+    "2. Höfliche Fragen im Service: Var det noe mer? – Hva var navnet? – Skulle det være noe annet?",
+    "3. Höfliche Wünsche mit Modalverb: Jeg skulle gjerne hatt … – Jeg ville gjerne snakke med sjefen. – Kunne du hjelpe meg?",
+    "4. Gerade erkannte Tatsache: Å, var det deg! (Ach, du bist es!) – Det var synd! (Das ist schade!)",
+    "Präsens klingt hier oft direkter oder sachlicher: «Det er godt» = es schmeckt (allgemein); «Det var godt!» = mmh, das hat gerade geschmeckt."
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Präteritum",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Bewertung",
+      "Det var deilig!",
+      "Das ist ja lecker!"
+     ],
+     [
+      "Service",
+      "Var det noe mer?",
+      "Darf es noch etwas sein?"
+     ],
+     [
+      "Name",
+      "Hva var navnet?",
+      "Wie ist Ihr Name?"
+     ],
+     [
+      "Wunsch",
+      "Jeg skulle gjerne hatt to billetter.",
+      "Ich hätte gern zwei Karten."
+     ],
+     [
+      "Erkenntnis",
+      "Å, var det deg?",
+      "Ach, du bist es?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Det var hyggelig å møte deg!",
+     "de": "Schön, dich kennenzulernen!"
+    },
+    {
+     "no": "Hva var navnet, sa du?",
+     "de": "Wie war doch gleich der Name?"
+    },
+    {
+     "no": "Jeg skulle gjerne hatt en kaffe og en skolebolle.",
+     "de": "Ich hätte gern einen Kaffee und eine Skolebolle."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg vil ha to billetter.",
+     "right": "Jeg skulle gjerne hatt to billetter.",
+     "why": "Höflicher mit skulle gjerne hatt."
+    },
+    {
+     "wrong": "Hva er ditt navn?",
+     "right": "Hva var navnet?",
+     "why": "Idiomatisch und höflich: Hva var navnet?"
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "smake",
+   "translation": "schmecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "smaker",
+    "preteritum": "smakte",
+    "perfektum": "har smakt"
+   },
+   "example": "Det smakte nydelig!",
+   "exampleTranslation": "Das hat herrlich geschmeckt!"
+  },
+  {
+   "word": "bestille",
+   "translation": "bestellen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bestiller",
+    "preteritum": "bestilte",
+    "perfektum": "har bestilt"
+   },
+   "example": "Jeg har bestilt bord til fire.",
+   "exampleTranslation": "Ich habe einen Tisch für vier bestellt."
+  },
+  {
+   "word": "betjene",
+   "translation": "bedienen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "betjener",
+    "preteritum": "betjente",
+    "perfektum": "har betjent"
+   },
+   "example": "Blir du betjent?",
+   "exampleTranslation": "Werden Sie schon bedient?"
+  },
+  {
+   "word": "nydelig",
+   "translation": "herrlich, wunderschön",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "nydelig",
+    "plural": "nydelige"
+   },
+   "example": "For en nydelig utsikt!",
+   "exampleTranslation": "Was für eine herrliche Aussicht!"
+  },
+  {
+   "word": "synd",
+   "translation": "schade",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "synd",
+    "plural": "synd"
+   },
+   "example": "Det var synd at du ikke kom.",
+   "exampleTranslation": "Schade, dass du nicht gekommen bist."
+  },
+  {
+   "word": "kvittering",
+   "gender": "m",
+   "translation": "Quittung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvitteringen",
+    "indefPl": "kvitteringer",
+    "defPl": "kvitteringene"
+   },
+   "example": "Vil du ha kvittering?",
+   "exampleTranslation": "Möchten Sie eine Quittung?"
+  },
+  {
+   "word": "skolebolle",
+   "gender": "m",
+   "translation": "Hefeschnecke mit Vanillecreme und Kokos",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skolebollen",
+    "indefPl": "skoleboller",
+    "defPl": "skolebollene"
+   },
+   "example": "En skolebolle, takk.",
+   "exampleTranslation": "Eine Skolebolle, bitte."
+  },
+  {
+   "word": "ekspeditør",
+   "gender": "m",
+   "translation": "Verkäufer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ekspeditøren",
+    "indefPl": "ekspeditører",
+    "defPl": "ekspeditørene"
+   },
+   "example": "Ekspeditøren var veldig hjelpsom.",
+   "exampleTranslation": "Der Verkäufer war sehr hilfsbereit."
+  },
+  {
+   "word": "Var det noe mer?",
+   "translation": "Darf es noch etwas sein?",
+   "partOfSpeech": "phrase",
+   "example": "– To rundstykker. – Var det noe mer?",
+   "exampleTranslation": "– Zwei Brötchen. – Darf es noch etwas sein?"
+  },
+  {
+   "word": "Det var alt.",
+   "translation": "Das ist alles.",
+   "partOfSpeech": "phrase",
+   "example": "– Var det noe mer? – Nei takk, det var alt.",
+   "exampleTranslation": "– Noch etwas? – Nein danke, das ist alles."
+  },
+  {
+   "word": "jeg skulle gjerne hatt",
+   "translation": "ich hätte gern",
+   "partOfSpeech": "phrase",
+   "example": "Jeg skulle gjerne hatt et halvt kilo reker.",
+   "exampleTranslation": "Ich hätte gern ein halbes Kilo Krabben."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Mmm, det var godt!",
+   "de": "Mmh, das ist (ja) lecker!"
+  },
+  {
+   "no": "Å, var det du som ringte?",
+   "de": "Ach, du warst es, der angerufen hat?"
+  },
+  {
+   "no": "Det var synd å høre.",
+   "de": "Das tut mir leid zu hören."
+  },
+  {
+   "no": "Kunne du sende meg saltet?",
+   "de": "Könntest du mir das Salz reichen?"
+  },
+  {
+   "no": "Jeg ville bare si takk for i går.",
+   "de": "Ich wollte nur Danke für gestern sagen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I bakeriet",
+   "situation": "Ein Kunde kauft am Samstagmorgen ein.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Ekspeditør",
+    "B": "Kunde"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Hva skulle det være?",
+     "translation": "Hallo! Was darf es sein?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg skulle gjerne hatt et grovbrød og to skoleboller.",
+     "translation": "Ich hätte gern ein Vollkornbrot und zwei Skoleboller."
+    },
+    {
+     "speaker": "A",
+     "text": "Skal brødet skjæres?",
+     "translation": "Soll das Brot geschnitten werden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja takk. Og kunne jeg fått en pose?",
+     "translation": "Ja, bitte. Und könnte ich eine Tüte bekommen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Var det noe mer?",
+     "translation": "Natürlich. Darf es noch etwas sein?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei takk, det var alt.",
+     "translation": "Nein danke, das ist alles."
+    },
+    {
+     "speaker": "A",
+     "text": "Det blir 89 kroner. Vil du ha kvittering?",
+     "translation": "Das macht 89 Kronen. Möchten Sie eine Quittung?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, det går fint. Takk skal du ha!",
+     "translation": "Nein, das ist in Ordnung. Vielen Dank!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M03-L03-E01",
+   "type": "choose_word",
+   "sentence": "Mmm, det ___ godt!",
+   "sentenceTranslation": "Mmh, das ist ja lecker!",
+   "options": [
+    "var",
+    "blir",
+    "har vært"
+   ],
+   "answer": "var",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ det noe mer?",
+   "sentenceTranslation": "Darf es noch etwas sein?",
+   "options": [
+    "Var",
+    "Er",
+    "Blir"
+   ],
+   "answer": "Var",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hva ___ navnet?",
+   "sentenceTranslation": "Wie ist Ihr Name?",
+   "options": [
+    "var",
+    "heter",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ gjerne hatt to billetter.",
+   "sentenceTranslation": "Ich hätte gern zwei Karten.",
+   "options": [
+    "skulle",
+    "skal",
+    "vil"
+   ],
+   "answer": "skulle",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E05",
+   "type": "choose_word",
+   "sentence": "Å, ___ det deg!",
+   "sentenceTranslation": "Ach, du bist es!",
+   "options": [
+    "var",
+    "er",
+    "blir"
+   ],
+   "answer": "var",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E06",
+   "type": "choose_word",
+   "sentence": "Det var ___ at du ikke kunne komme.",
+   "sentenceTranslation": "Schade, dass du nicht kommen konntest.",
+   "options": [
+    "synd",
+    "sint",
+    "sunt"
+   ],
+   "answer": "synd",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Var det noe mer?",
+     "translation": "Darf es noch etwas sein?"
+    }
+   ],
+   "options": [
+    "Nei takk, det var alt.",
+    "Nei, det er ingenting.",
+    "Ja, det var."
+   ],
+   "answer": "Nei takk, det var alt.",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E08",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Bestemoren min er dessverre syk.",
+     "translation": "Meine Großmutter ist leider krank."
+    }
+   ],
+   "options": [
+    "Å, det var leit å høre.",
+    "Det var godt!",
+    "Var det noe mer?"
+   ],
+   "answer": "Å, det var leit å høre.",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Her er middagen. Velbekomme!",
+     "translation": "Hier ist das Abendessen. Guten Appetit!"
+    }
+   ],
+   "options": [
+    "Mmm, dette var godt!",
+    "Hva var navnet?",
+    "Det var alt."
+   ],
+   "answer": "Mmm, dette var godt!",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg vil ha en kaffe. (höflich im Café)",
+   "accepted": [
+    "Jeg skulle gjerne hatt en kaffe."
+   ],
+   "errorKind": "style",
+   "explanation": "Höflich: skulle gjerne hatt.",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E11",
+   "type": "fix_error",
+   "question": "Hva er ditt navn? (am Empfang)",
+   "accepted": [
+    "Hva var navnet?"
+   ],
+   "errorKind": "style",
+   "explanation": "Idiomatisch: Hva var navnet?",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E12",
+   "type": "fix_error",
+   "question": "Er det noe mer? Nei, det er alt.",
+   "accepted": [
+    "Var det noe mer? Nei, det var alt."
+   ],
+   "errorKind": "form",
+   "explanation": "Feste Service-Formeln im Präteritum.",
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E13",
+   "type": "translate_to_no",
+   "question": "Ich hätte gern ein Vollkornbrot.",
+   "accepted": [
+    "Jeg skulle gjerne hatt et grovbrød."
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E14",
+   "type": "translate_to_no",
+   "question": "Schön, dich kennenzulernen!",
+   "accepted": [
+    "Det var hyggelig å møte deg!",
+    "Hyggelig å møte deg!"
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E15",
+   "type": "translate_to_no",
+   "question": "Nein danke, das ist alles.",
+   "accepted": [
+    "Nei takk, det var alt."
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E16",
+   "type": "translate_to_de",
+   "question": "Å, var det du som ringte?",
+   "accepted": [
+    "Ach, du warst es, der angerufen hat?",
+    "Ach, warst du es, der angerufen hat?"
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E17",
+   "type": "word_input",
+   "question": "Quittung",
+   "accepted": [
+    "kvittering"
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E18",
+   "type": "word_input",
+   "question": "bedienen",
+   "accepted": [
+    "betjene"
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E19",
+   "type": "word_input",
+   "question": "herrlich",
+   "accepted": [
+    "nydelig"
+   ],
+   "rule": "B2-preteritum-naatid"
+  },
+  {
+   "id": "B2-M03-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was möchte der Kunde?",
+   "audio": "Jeg skulle gjerne hatt et grovbrød og to skoleboller.",
+   "options": [
+    "Ein Brot und zwei Skoleboller",
+    "Zwei Brote",
+    "Kaffee und Kuchen"
+   ],
+   "answer": "Ein Brot und zwei Skoleboller"
+  },
+  {
+   "id": "B2-M03-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie viel kostet es?",
+   "audio": "Det blir 89 kroner. Vil du ha kvittering?",
+   "options": [
+    "89 Kronen",
+    "98 Kronen",
+    "19 Kronen"
+   ],
+   "answer": "89 Kronen"
+  },
+  {
+   "id": "B2-M03-L03-E22",
+   "type": "dictation",
+   "audio": "Var det noe mer? Nei takk, det var alt.",
+   "explanation": "Darf es noch etwas sein? Nein danke, das ist alles."
+  },
+  {
+   "id": "B2-M03-L03-E23",
+   "type": "dictation",
+   "audio": "Det var hyggelig å møte deg.",
+   "explanation": "Schön, dich kennenzulernen."
+  },
+  {
+   "id": "B2-M03-L03-E24",
+   "type": "dialogue_build",
+   "task": "Schreibe einen Dialog (8–10 Zeilen) in einem Café oder an einer Hotelrezeption. Benutze mindestens vier Wendungen mit Präteritum für die Gegenwart (Hva var navnet? Var det noe mer? Jeg skulle gjerne hatt … Det var hyggelig …).",
+   "useWords": [
+    "Hva var navnet?",
+    "Var det noe mer?",
+    "skulle gjerne hatt",
+    "Det var …",
+    "Kunne jeg …"
+   ],
+   "sample": "A: God kveld! Velkommen til Hotel Fjordgløtt. B: Takk. Jeg har bestilt et rom for to netter. A: Hva var navnet? B: Weber, Anna Weber. A: Ja, her er det. Et dobbeltrom med utsikt. Var det noe mer jeg kan hjelpe med? B: Jeg skulle gjerne hatt frokost på rommet i morgen. Kunne det ordnes? A: Selvfølgelig. Hvilket tidspunkt passer? B: Klokka åtte. A: Det noterer jeg. Her er nøkkelkortet. B: Tusen takk, det var hyggelig!",
+   "criteria": [
+    "Mindestens vier Präteritum-Wendungen.",
+    "Höflicher Ton."
+   ]
+  },
+  {
+   "id": "B2-M03-L03-E25",
+   "type": "speak_record",
+   "text": "Jeg skulle gjerne hatt et grovbrød. Nei takk, det var alt.",
+   "translation": "Ich hätte gern ein Vollkornbrot. Nein danke, das ist alles."
+  }
+ ]
+}

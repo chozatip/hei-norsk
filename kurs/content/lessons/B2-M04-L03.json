@@ -1,0 +1,537 @@
+{
+ "id": "B2-M04-L03",
+ "level": "B2",
+ "module": 4,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hadde jeg lært det før … gemischte Zeitebenen",
+ "objectives": [
+  "Irreale Bedingungen mit gemischten Zeitebenen bilden",
+  "Vergangene Ursache mit gegenwärtiger Folge (und umgekehrt) ausdrücken",
+  "Bedauern und Kritik nuanciert formulieren"
+ ],
+ "prerequisites": [
+  "B2-M04-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B2-blandet-irreal",
+   "title": "Gemischte irreale Bedingungen",
+   "explanation": [
+    "Bedingung in der Vergangenheit, Folge jetzt: Hvis jeg hadde tatt utdanning, ville jeg hatt en bedre jobb nå. (Hätte ich studiert, hätte ich jetzt einen besseren Job.)",
+    "Bedingung jetzt (allgemein), Folge in der Vergangenheit: Hvis jeg ikke var så redd for å fly, ville jeg ha reist til Australia i fjor.",
+    "Formen: Vergangenheit irreal = hadde + Partizip; Gegenwart irreal = Präteritum (var, hadde, kunne). Folge jetzt = ville + Infinitiv / ville + hatt; Folge Vergangenheit = ville ha + Partizip oder hadde + Partizip.",
+    "Bedauern: Hadde jeg bare … (Hätte ich nur …): Hadde jeg bare hørt på deg! – Om jeg bare kunne fly!",
+    "Kritik: Du skulle ha sagt fra! (Du hättest Bescheid sagen sollen!) – Du burde ha spurt først."
+   ],
+   "table": {
+    "head": [
+     "Bedingung",
+     "Folge",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "Vergangenheit",
+      "jetzt",
+      "Hadde jeg spart, ville jeg vært rik nå."
+     ],
+     [
+      "jetzt",
+      "Vergangenheit",
+      "Var jeg modigere, ville jeg ha sagt noe."
+     ],
+     [
+      "Vergangenheit",
+      "Vergangenheit",
+      "Hadde du ringt, hadde jeg kommet."
+     ],
+     [
+      "Bedauern",
+      "–",
+      "Hadde jeg bare visst det!"
+     ],
+     [
+      "Kritik",
+      "–",
+      "Du skulle ha spurt meg."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis vi hadde kjøpt leiligheten i 2015, ville vi vært millionærer nå.",
+     "de": "Hätten wir die Wohnung 2015 gekauft, wären wir jetzt Millionäre."
+    },
+    {
+     "no": "Hvis han ikke var så sta, ville han ha bedt om hjelp for lenge siden.",
+     "de": "Wäre er nicht so stur, hätte er schon längst um Hilfe gebeten."
+    },
+    {
+     "no": "Hadde jeg bare hørt på deg!",
+     "de": "Hätte ich nur auf dich gehört!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis jeg har tatt utdanning, ville jeg hatt bedre jobb.",
+     "right": "Hvis jeg hadde tatt utdanning, ville jeg hatt bedre jobb.",
+     "why": "Irreale Vergangenheit: hadde + Partizip."
+    },
+    {
+     "wrong": "Du skulle sagt fra! (Vergangenheit)",
+     "right": "Du skulle ha sagt fra!",
+     "why": "Kritik an Vergangenem: skulle ha + Partizip."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sta",
+   "translation": "stur",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sta",
+    "plural": "sta"
+   },
+   "example": "Han er sta som et esel.",
+   "exampleTranslation": "Er ist stur wie ein Esel."
+  },
+  {
+   "word": "modig",
+   "translation": "mutig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "modig",
+    "plural": "modige"
+   },
+   "example": "Det var modig av deg.",
+   "exampleTranslation": "Das war mutig von dir."
+  },
+  {
+   "word": "spare",
+   "translation": "sparen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sparer",
+    "preteritum": "sparte",
+    "perfektum": "har spart"
+   },
+   "example": "Vi sparer til ny bil.",
+   "exampleTranslation": "Wir sparen auf ein neues Auto."
+  },
+  {
+   "word": "gå glipp av",
+   "translation": "verpassen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går glipp av",
+    "preteritum": "gikk glipp av",
+    "perfektum": "har gått glipp av"
+   },
+   "example": "Jeg gikk glipp av konserten.",
+   "exampleTranslation": "Ich habe das Konzert verpasst."
+  },
+  {
+   "word": "be om",
+   "translation": "bitten um",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ber om",
+    "preteritum": "ba om",
+    "perfektum": "har bedt om"
+   },
+   "example": "Hun ba om unnskyldning.",
+   "exampleTranslation": "Sie bat um Entschuldigung."
+  },
+  {
+   "word": "anger",
+   "gender": "m",
+   "translation": "Reue",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Han følte stor anger.",
+   "exampleTranslation": "Er empfand große Reue."
+  },
+  {
+   "word": "sjanse",
+   "gender": "m",
+   "translation": "Chance",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sjansen",
+    "indefPl": "sjanser",
+    "defPl": "sjansene"
+   },
+   "example": "Det var en gylden sjanse.",
+   "exampleTranslation": "Das war eine goldene Chance."
+  },
+  {
+   "word": "utdanning",
+   "gender": "m",
+   "translation": "Ausbildung, Studium",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utdanningen",
+    "indefPl": "utdanninger",
+    "defPl": "utdanningene"
+   },
+   "example": "Utdanning er gratis i Norge.",
+   "exampleTranslation": "Ausbildung ist in Norwegen kostenlos."
+  },
+  {
+   "word": "for lenge siden",
+   "translation": "vor langer Zeit, längst",
+   "partOfSpeech": "phrase",
+   "example": "Det burde vært gjort for lenge siden.",
+   "exampleTranslation": "Das hätte längst gemacht werden sollen."
+  },
+  {
+   "word": "om jeg bare",
+   "translation": "wenn ich nur",
+   "partOfSpeech": "phrase",
+   "example": "Om jeg bare hadde mer tid!",
+   "exampleTranslation": "Wenn ich nur mehr Zeit hätte!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hadde jeg lært norsk som barn, ville jeg snakket uten aksent nå.",
+   "de": "Hätte ich als Kind Norwegisch gelernt, würde ich jetzt ohne Akzent sprechen."
+  },
+  {
+   "no": "Var jeg ikke så sjenert, ville jeg ha snakket med henne på festen.",
+   "de": "Wäre ich nicht so schüchtern, hätte ich auf dem Fest mit ihr gesprochen."
+  },
+  {
+   "no": "Du skulle ha sett ansiktet hans!",
+   "de": "Du hättest sein Gesicht sehen sollen!"
+  },
+  {
+   "no": "Vi burde ha bestilt bord.",
+   "de": "Wir hätten einen Tisch reservieren sollen."
+  },
+  {
+   "no": "Om jeg bare kunne spole tiden tilbake!",
+   "de": "Wenn ich nur die Zeit zurückdrehen könnte!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter jobbintervjuet",
+   "situation": "Zwei Freundinnen sprechen nach einem missglückten Vorstellungsgespräch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mia",
+    "B": "Hanne"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Det gikk dårlig. Hadde jeg bare forberedt meg bedre!",
+     "translation": "Es lief schlecht. Hätte ich mich nur besser vorbereitet!"
+    },
+    {
+     "speaker": "B",
+     "text": "Hva skjedde?",
+     "translation": "Was ist passiert?"
+    },
+    {
+     "speaker": "A",
+     "text": "De spurte om Excel. Hvis jeg hadde tatt det kurset i fjor, ville jeg hatt svar nå.",
+     "translation": "Sie fragten nach Excel. Hätte ich letztes Jahr den Kurs gemacht, hätte ich jetzt eine Antwort."
+    },
+    {
+     "speaker": "B",
+     "text": "Du skulle ha sagt at du lærer fort.",
+     "translation": "Du hättest sagen sollen, dass du schnell lernst."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg vet. Hvis jeg ikke var så nervøs av meg, ville jeg ha tenkt på det.",
+     "translation": "Ich weiß. Wäre ich nicht so ein nervöser Mensch, hätte ich daran gedacht."
+    },
+    {
+     "speaker": "B",
+     "text": "Neste gang går det bedre. Og det finnes andre sjanser.",
+     "translation": "Nächstes Mal läuft es besser. Und es gibt andere Chancen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B2-M04-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ spart, ville jeg vært rik nå.",
+   "sentenceTranslation": "Hätte ich gespart, wäre ich jetzt reich.",
+   "options": [
+    "hadde",
+    "har",
+    "skulle"
+   ],
+   "answer": "hadde",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E02",
+   "type": "choose_word",
+   "sentence": "Hvis han ikke ___ så sta, ville han ha bedt om hjelp.",
+   "sentenceTranslation": "Wäre er nicht so stur, hätte er um Hilfe gebeten.",
+   "options": [
+    "var",
+    "er",
+    "hadde vært i morgen"
+   ],
+   "answer": "var",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E03",
+   "type": "choose_word",
+   "sentence": "Du skulle ___ sagt fra!",
+   "sentenceTranslation": "Du hättest Bescheid sagen sollen!",
+   "options": [
+    "ha",
+    "har",
+    "hatt"
+   ],
+   "answer": "ha",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E04",
+   "type": "choose_word",
+   "sentence": "Hadde jeg ___ hørt på deg!",
+   "sentenceTranslation": "Hätte ich nur auf dich gehört!",
+   "options": [
+    "bare",
+    "heller",
+    "også"
+   ],
+   "answer": "bare",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E05",
+   "type": "choose_word",
+   "sentence": "Jeg gikk glipp ___ konserten.",
+   "sentenceTranslation": "Ich habe das Konzert verpasst.",
+   "options": [
+    "av",
+    "på",
+    "for"
+   ],
+   "answer": "av",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E06",
+   "type": "choose_word",
+   "sentence": "Hun ___ om unnskyldning.",
+   "sentenceTranslation": "Sie bat um Entschuldigung.",
+   "options": [
+    "ba",
+    "bedte",
+    "bad om"
+   ],
+   "answer": "ba",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E07",
+   "type": "make_question",
+   "prompt": "Irreal",
+   "question": "Jeg tok ikke utdanning. Nå har jeg ikke en god jobb.",
+   "questionNote": "Verbinde zu einem irrealen Bedingungssatz.",
+   "accepted": [
+    "Hvis jeg hadde tatt utdanning, ville jeg hatt en god jobb nå.",
+    "Hadde jeg tatt utdanning, ville jeg hatt en god jobb nå.",
+    "Hvis jeg hadde tatt utdanning, hadde jeg hatt en god jobb nå."
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E08",
+   "type": "make_question",
+   "prompt": "Irreal",
+   "question": "Jeg er redd for å fly. Derfor reiste jeg ikke til Australia.",
+   "questionNote": "Verbinde zu einem irrealen Bedingungssatz.",
+   "accepted": [
+    "Hvis jeg ikke var redd for å fly, ville jeg ha reist til Australia.",
+    "Var jeg ikke redd for å fly, ville jeg ha reist til Australia.",
+    "Hvis jeg ikke var redd for å fly, hadde jeg reist til Australia."
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E09",
+   "type": "fix_error",
+   "question": "Hvis jeg har visst det, ville jeg kommet.",
+   "accepted": [
+    "Hvis jeg hadde visst det, ville jeg kommet."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreal Vergangenheit: hadde visst.",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E10",
+   "type": "fix_error",
+   "question": "Du burde spurt meg i går.",
+   "accepted": [
+    "Du burde ha spurt meg i går."
+   ],
+   "errorKind": "missing",
+   "explanation": "Vergangenheit: burde ha + Partizip.",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E11",
+   "type": "fix_error",
+   "question": "Hvis jeg er rikere, ville jeg kjøpt huset.",
+   "accepted": [
+    "Hvis jeg var rikere, ville jeg kjøpt huset."
+   ],
+   "errorKind": "form",
+   "explanation": "Irreal Gegenwart: Präteritum.",
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E12",
+   "type": "translate_to_no",
+   "question": "Hätte ich nur auf dich gehört!",
+   "accepted": [
+    "Hadde jeg bare hørt på deg!",
+    "Om jeg bare hadde hørt på deg!"
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E13",
+   "type": "translate_to_no",
+   "question": "Wir hätten einen Tisch reservieren sollen.",
+   "accepted": [
+    "Vi burde ha bestilt bord.",
+    "Vi skulle ha bestilt bord."
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E14",
+   "type": "translate_to_no",
+   "question": "Wenn ich nur mehr Zeit hätte!",
+   "accepted": [
+    "Om jeg bare hadde mer tid!",
+    "Hvis jeg bare hadde mer tid!",
+    "Hadde jeg bare mer tid!"
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E15",
+   "type": "translate_to_de",
+   "question": "Hadde jeg lært norsk som barn, ville jeg snakket uten aksent nå.",
+   "accepted": [
+    "Hätte ich als Kind Norwegisch gelernt, würde ich jetzt ohne Akzent sprechen.",
+    "Hätte ich als Kind Norwegisch gelernt, spräche ich jetzt ohne Akzent."
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E16",
+   "type": "word_input",
+   "question": "stur",
+   "accepted": [
+    "sta"
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E17",
+   "type": "word_input",
+   "question": "verpassen",
+   "accepted": [
+    "gå glipp av",
+    "gå glipp"
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E18",
+   "type": "word_input",
+   "question": "Chance",
+   "accepted": [
+    "sjanse"
+   ],
+   "rule": "B2-blandet-irreal"
+  },
+  {
+   "id": "B2-M04-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Was bereut Mia?",
+   "audio": "Det gikk dårlig. Hadde jeg bare forberedt meg bedre!",
+   "options": [
+    "Dass sie sich nicht besser vorbereitet hat",
+    "Dass sie zu spät kam",
+    "Dass sie zu viel gesagt hat"
+   ],
+   "answer": "Dass sie sich nicht besser vorbereitet hat"
+  },
+  {
+   "id": "B2-M04-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wonach wurde gefragt?",
+   "audio": "De spurte om Excel.",
+   "options": [
+    "Nach Excel",
+    "Nach dem Gehalt",
+    "Nach ihrer Familie"
+   ],
+   "answer": "Nach Excel"
+  },
+  {
+   "id": "B2-M04-L03-E21",
+   "type": "dictation",
+   "audio": "Hadde jeg bare hørt på deg!",
+   "explanation": "Hätte ich nur auf dich gehört!"
+  },
+  {
+   "id": "B2-M04-L03-E22",
+   "type": "dictation",
+   "audio": "Du skulle ha sett ansiktet hans!",
+   "explanation": "Du hättest sein Gesicht sehen sollen!"
+  },
+  {
+   "id": "B2-M04-L03-E23",
+   "type": "write_essay",
+   "task": "Wenn du eine wichtige Entscheidung in deinem Leben anders getroffen hättest – wie sähe dein Leben heute aus? Schreibe 100–120 Wörter. Benutze mindestens drei irreale Bedingungen mit gemischten Zeitebenen und einen Ausdruck des Bedauerns (Hadde jeg bare …).",
+   "useWords": [
+    "hadde + Partizip",
+    "ville + Infinitiv … nå",
+    "Hadde jeg bare …",
+    "burde ha",
+    "for lenge siden"
+   ],
+   "sample": "For femten år siden fikk jeg tilbud om å studere i Bergen, men jeg ble hjemme i Tyskland. Hvis jeg hadde takket ja, ville jeg sannsynligvis bodd i Norge i dag. Da ville jeg snakket flytende norsk nå og kanskje jobbet som ingeniør i oljebransjen. Hvis jeg ikke var så glad i familien min, ville jeg nok ha reist uansett. Men da hadde jeg ikke møtt kona mi, og vi hadde ikke hatt de to fantastiske barna våre. Noen ganger tenker jeg: Hadde jeg bare vært litt modigere! Men egentlig angrer jeg ikke. Jeg lærer jo norsk nå – bedre sent enn aldri.",
+   "criteria": [
+    "Mindestens drei gemischte irreale Bedingungen.",
+    "Korrekte Formen.",
+    "Bedauern ausgedrückt."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B2-M04-L03-E24",
+   "type": "speak_record",
+   "text": "Hvis jeg hadde tatt det kurset, ville jeg hatt svar nå.",
+   "translation": "Hätte ich den Kurs gemacht, hätte ich jetzt eine Antwort."
+  }
+ ]
+}
