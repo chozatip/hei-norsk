@@ -1,0 +1,524 @@
+{
+ "id": "B1-M26-L01",
+ "level": "B1",
+ "module": 26,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Bokmål og nynorsk",
+ "objectives": [
+  "Die zwei Schriftsprachen Norwegens kennen",
+  "Die häufigsten Unterschiede zwischen Bokmål und Nynorsk erkennen",
+  "Einfache Nynorsk-Texte verstehen"
+ ],
+ "prerequisites": [
+  "B1-M25-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-nynorsk",
+   "title": "Bokmål und Nynorsk",
+   "explanation": [
+    "Norwegen hat zwei offizielle Schriftsprachen: Bokmål (ca. 87 %) und Nynorsk (ca. 13 %, vor allem in Westnorwegen). Gesprochen wird Dialekt – eine gesprochene «Standardsprache» gibt es nicht.",
+    "Pronomen: jeg → eg, vi → vi, hun → ho, de → dei, dem → dei, noe → noko, ingen → ingen.",
+    "Fragewörter: hva → kva, hvem → kven, hvor → kvar, hvordan → korleis, hvorfor → kvifor, når → når.",
+    "Negation: ikke → ikkje. Verben: er → er, var → var, kommer → kjem, går → går, gjør → gjer, vet → veit, sier → seier, heter → heiter.",
+    "Diphthonge: Nynorsk oft ei, au, øy wo Bokmål e, ø hat: stein, graut (grøt), heim (hjem), auge (øye).",
+    "Feminine Substantive im Plural auf -er/-ar und Infinitiv oft auf -e oder -a: å vere (å være), å kome (å komme)."
+   ],
+   "table": {
+    "head": [
+     "Bokmål",
+     "Nynorsk",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "jeg",
+      "eg",
+      "ich"
+     ],
+     [
+      "ikke",
+      "ikkje",
+      "nicht"
+     ],
+     [
+      "hva",
+      "kva",
+      "was"
+     ],
+     [
+      "hvordan",
+      "korleis",
+      "wie"
+     ],
+     [
+      "hjem",
+      "heim",
+      "nach Hause"
+     ],
+     [
+      "noe",
+      "noko",
+      "etwas"
+     ],
+     [
+      "hun",
+      "ho",
+      "sie"
+     ],
+     [
+      "kommer",
+      "kjem",
+      "kommt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Eg veit ikkje kvar ho bur.",
+     "de": "Ich weiß nicht, wo sie wohnt. (Bokmål: Jeg vet ikke hvor hun bor.)"
+    },
+    {
+     "no": "Korleis har du det?",
+     "de": "Wie geht es dir? (Bokmål: Hvordan har du det?)"
+    },
+    {
+     "no": "Dei kjem heim i kveld.",
+     "de": "Sie kommen heute Abend nach Hause. (Bokmål: De kommer hjem i kveld.)"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Nynorsk ist ein Dialekt.",
+     "right": "Nynorsk ist eine Schriftsprache.",
+     "why": "Dialekte werden gesprochen; Nynorsk ist eine Schriftnorm."
+    },
+    {
+     "wrong": "Eg er ikke … (gemischt)",
+     "right": "Eg er ikkje … / Jeg er ikke …",
+     "why": "Formen nicht mischen."
+    },
+    {
+     "wrong": "kvem",
+     "right": "kven",
+     "why": "Nynorsk: kven."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "eg",
+   "translation": "ich (Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Eg heiter Ola.",
+   "exampleTranslation": "Ich heiße Ola."
+  },
+  {
+   "word": "ikkje",
+   "translation": "nicht (Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Det veit eg ikkje.",
+   "exampleTranslation": "Das weiß ich nicht."
+  },
+  {
+   "word": "kva",
+   "translation": "was (Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Kva gjer du i kveld?",
+   "exampleTranslation": "Was machst du heute Abend?"
+  },
+  {
+   "word": "korleis",
+   "translation": "wie (Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Korleis går det?",
+   "exampleTranslation": "Wie geht es?"
+  },
+  {
+   "word": "kvar",
+   "translation": "wo (Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Kvar bur du?",
+   "exampleTranslation": "Wo wohnst du?"
+  },
+  {
+   "word": "ho",
+   "translation": "sie (Singular, Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Ho er lærar.",
+   "exampleTranslation": "Sie ist Lehrerin."
+  },
+  {
+   "word": "heim",
+   "translation": "nach Hause (Nynorsk)",
+   "partOfSpeech": "adv",
+   "example": "Eg går heim no.",
+   "exampleTranslation": "Ich gehe jetzt nach Hause."
+  },
+  {
+   "word": "noko",
+   "translation": "etwas (Nynorsk)",
+   "partOfSpeech": "pron",
+   "example": "Vil du ha noko å drikke?",
+   "exampleTranslation": "Willst du etwas trinken?"
+  },
+  {
+   "word": "bokmål",
+   "translation": "Bokmål (Schriftsprache)",
+   "partOfSpeech": "phrase",
+   "example": "Dei fleste skriv bokmål.",
+   "exampleTranslation": "Die meisten schreiben Bokmål."
+  },
+  {
+   "word": "nynorsk",
+   "translation": "Nynorsk (Schriftsprache)",
+   "partOfSpeech": "phrase",
+   "example": "Ivar Aasen laga grunnlaget for nynorsk.",
+   "exampleTranslation": "Ivar Aasen schuf die Grundlage für Nynorsk."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Kva heiter du, og kvar kjem du frå?",
+   "de": "Wie heißt du, und woher kommst du?"
+  },
+  {
+   "no": "Ho bur i Førde og jobbar på sjukehuset.",
+   "de": "Sie wohnt in Førde und arbeitet im Krankenhaus."
+  },
+  {
+   "no": "Eg har ikkje tid i dag.",
+   "de": "Ich habe heute keine Zeit."
+  },
+  {
+   "no": "Kvifor kjem du ikkje?",
+   "de": "Warum kommst du nicht?"
+  },
+  {
+   "no": "Alle elevar i Noreg lærer både bokmål og nynorsk.",
+   "de": "Alle Schüler in Norwegen lernen sowohl Bokmål als auch Nynorsk."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M26-L01-E01",
+   "type": "reading",
+   "title": "Språkstriden",
+   "text": [
+    {
+     "no": "På 1800-talet skreiv nordmenn dansk, fordi Noreg hadde vore under Danmark i fleire hundre år.",
+     "de": "Im 19. Jahrhundert schrieben die Norweger Dänisch, weil Norwegen mehrere hundert Jahre unter Dänemark gewesen war."
+    },
+    {
+     "no": "Språkforskaren Ivar Aasen reiste rundt i landet og samla ord frå dialektane.",
+     "de": "Der Sprachforscher Ivar Aasen reiste durchs Land und sammelte Wörter aus den Dialekten."
+    },
+    {
+     "no": "Ut frå dette laga han eit nytt skriftspråk, som i dag heiter nynorsk.",
+     "de": "Daraus schuf er eine neue Schriftsprache, die heute Nynorsk heißt."
+    },
+    {
+     "no": "Samtidig vart dansken gradvis meir norsk, og det vart til bokmål.",
+     "de": "Gleichzeitig wurde das Dänische allmählich norwegischer, und daraus wurde Bokmål."
+    },
+    {
+     "no": "I dag er begge språka offisielle, og alle elevar lærer begge i skulen.",
+     "de": "Heute sind beide Sprachen offiziell, und alle Schüler lernen beide in der Schule."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was schrieb man im 19. Jahrhundert?",
+     "options": [
+      "Dänisch",
+      "Schwedisch",
+      "Nynorsk"
+     ],
+     "answer": "Dänisch"
+    },
+    {
+     "q": "Was machte Ivar Aasen?",
+     "options": [
+      "Er sammelte Wörter aus den Dialekten.",
+      "Er schrieb Theaterstücke.",
+      "Er war König."
+     ],
+     "answer": "Er sammelte Wörter aus den Dialekten."
+    },
+    {
+     "q": "Woraus entstand Bokmål?",
+     "options": [
+      "Aus dem Dänischen",
+      "Aus dem Isländischen",
+      "Aus Dialekten"
+     ],
+     "answer": "Aus dem Dänischen"
+    }
+   ]
+  },
+  {
+   "id": "B1-M26-L01-E02",
+   "type": "choose_word",
+   "sentence": "Eg veit ___. (nicht)",
+   "sentenceTranslation": "Ich weiß nicht.",
+   "options": [
+    "ikkje",
+    "ikke",
+    "inkje"
+   ],
+   "answer": "ikkje",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ heiter du? (Nynorsk)",
+   "sentenceTranslation": "Wie heißt du?",
+   "options": [
+    "Kva",
+    "Hva",
+    "Kvem"
+   ],
+   "answer": "Kva",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ har du det? (Nynorsk)",
+   "sentenceTranslation": "Wie geht es dir?",
+   "options": [
+    "Korleis",
+    "Hvordan",
+    "Kvifor"
+   ],
+   "answer": "Korleis",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E05",
+   "type": "choose_word",
+   "sentence": "Eg går ___ no. (Nynorsk)",
+   "sentenceTranslation": "Ich gehe jetzt nach Hause.",
+   "options": [
+    "heim",
+    "hjem",
+    "heime"
+   ],
+   "answer": "heim",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ er lærar. (Nynorsk: sie)",
+   "sentenceTranslation": "Sie ist Lehrerin.",
+   "options": [
+    "Ho",
+    "Hun",
+    "Dei"
+   ],
+   "answer": "Ho",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E07",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Eg veit ikkje kvar ho bur.",
+   "questionNote": "Schreibe in Bokmål.",
+   "accepted": [
+    "Jeg vet ikke hvor hun bor."
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E08",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Kva gjer du i kveld?",
+   "questionNote": "Schreibe in Bokmål.",
+   "accepted": [
+    "Hva gjør du i kveld?"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E09",
+   "type": "make_question",
+   "prompt": "Bokmål",
+   "question": "Korleis kjem eg heim?",
+   "questionNote": "Schreibe in Bokmål.",
+   "accepted": [
+    "Hvordan kommer jeg hjem?"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E10",
+   "type": "make_question",
+   "prompt": "Nynorsk",
+   "question": "Jeg har ikke tid.",
+   "questionNote": "Schreibe in Nynorsk.",
+   "accepted": [
+    "Eg har ikkje tid."
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E11",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Welche Sprache schreiben die meisten Norweger?",
+   "questionLang": "de",
+   "options": [
+    "Bokmål",
+    "Nynorsk",
+    "Dänisch"
+   ],
+   "answer": "Bokmål",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E12",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Was ist Nynorsk?",
+   "questionLang": "de",
+   "options": [
+    "Eine offizielle Schriftsprache",
+    "Ein Dialekt aus Oslo",
+    "Eine Geheimsprache"
+   ],
+   "answer": "Eine offizielle Schriftsprache",
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E13",
+   "type": "word_input",
+   "question": "nicht (Nynorsk)",
+   "accepted": [
+    "ikkje"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E14",
+   "type": "word_input",
+   "question": "ich (Nynorsk)",
+   "accepted": [
+    "eg"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E15",
+   "type": "word_input",
+   "question": "wo (Nynorsk)",
+   "accepted": [
+    "kvar"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E16",
+   "type": "word_input",
+   "question": "etwas (Nynorsk)",
+   "accepted": [
+    "noko"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E17",
+   "type": "translate_to_de",
+   "question": "Eg har ikkje tid i dag.",
+   "accepted": [
+    "Ich habe heute keine Zeit."
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E18",
+   "type": "translate_to_de",
+   "question": "Kvifor kjem du ikkje?",
+   "accepted": [
+    "Warum kommst du nicht?"
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E19",
+   "type": "translate_to_de",
+   "question": "Ho bur i Førde og jobbar på sjukehuset.",
+   "accepted": [
+    "Sie wohnt in Førde und arbeitet im Krankenhaus."
+   ],
+   "rule": "B1-nynorsk"
+  },
+  {
+   "id": "B1-M26-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Person?",
+   "audio": "Eg veit ikkje kvar ho bur.",
+   "options": [
+    "Ich weiß nicht, wo sie wohnt.",
+    "Ich weiß, wo sie wohnt.",
+    "Sie weiß nicht, wo ich wohne."
+   ],
+   "answer": "Ich weiß nicht, wo sie wohnt."
+  },
+  {
+   "id": "B1-M26-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Wer sammelte Wörter aus den Dialekten?",
+   "audio": "Språkforskaren Ivar Aasen samla ord frå dialektane.",
+   "options": [
+    "Ivar Aasen",
+    "Henrik Ibsen",
+    "Edvard Grieg"
+   ],
+   "answer": "Ivar Aasen"
+  },
+  {
+   "id": "B1-M26-L01-E22",
+   "type": "dictation",
+   "audio": "Eg veit ikkje kvar ho bur.",
+   "explanation": "Ich weiß nicht, wo sie wohnt."
+  },
+  {
+   "id": "B1-M26-L01-E23",
+   "type": "dictation",
+   "audio": "Korleis har du det?",
+   "explanation": "Wie geht es dir?"
+  },
+  {
+   "id": "B1-M26-L01-E24",
+   "type": "open_question",
+   "task": "Übersetze diese kurze Nynorsk-Nachricht in Bokmål: «Hei! Eg kjem ikkje heim før klokka seks i dag. Kva skal vi ete til middag? Ho Kari spør om vi vil kome på besøk i helga. Korleis passar det for deg?»",
+   "useWords": [
+    "jeg",
+    "ikke",
+    "hjem",
+    "hva",
+    "hun",
+    "hvordan"
+   ],
+   "sample": "Hei! Jeg kommer ikke hjem før klokka seks i dag. Hva skal vi spise til middag? Kari spør om vi vil komme på besøk i helgen. Hvordan passer det for deg?",
+   "criteria": [
+    "Alle Nynorsk-Formen umgesetzt.",
+    "Inhalt korrekt."
+   ]
+  },
+  {
+   "id": "B1-M26-L01-E25",
+   "type": "speak_record",
+   "text": "Eg veit ikkje korleis eg kjem heim.",
+   "translation": "Ich weiß nicht, wie ich nach Hause komme."
+  }
+ ]
+}

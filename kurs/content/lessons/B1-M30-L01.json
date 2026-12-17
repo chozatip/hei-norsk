@@ -1,0 +1,284 @@
+{
+ "id": "B1-M30-L01",
+ "level": "B1",
+ "module": 30,
+ "lesson": 1,
+ "kind": "review",
+ "title": "Abschlussprüfung B1: Lesen og lytting",
+ "objectives": [
+  "Lese- und Hörverstehen auf B1-Niveau prüfen",
+  "Längere Sachtexte und Alltagsgespräche verstehen"
+ ],
+ "prerequisites": [
+  "B1-M29-L03"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "So funktioniert die Abschlussprüfung B1",
+   "text": [
+    "Dieses Modul ist wie eine Abschlussprüfung B1 aufgebaut – ähnlich wie «Norskprøven» auf B1-Niveau: Lesen, Hören, Schreiben und Sprechen.",
+    "Ziel: mindestens 80 % in der Lernkontrolle. Schreiben und Sprechen bewertest du selbst mit Musterantwort und Kriterien.",
+    "Nichts ist gesperrt – du kannst jeden Teil wiederholen. Danach findest du im Bereich «Kurs» die große Niveauprüfung B1.",
+    "Wichtig: Das ist eine Übung und kein offizielles GER-Zertifikat."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M30-L01-E01",
+   "type": "reading",
+   "title": "Lesen 1: Informasjon fra kommunen",
+   "text": [
+    {
+     "no": "Fra 1. januar innfører kommunen nye regler for avfallssortering.",
+     "de": "Ab 1. Januar führt die Gemeinde neue Regeln für die Mülltrennung ein."
+    },
+    {
+     "no": "Alle husstander får en egen brun dunk for matavfall, som tømmes hver uke.",
+     "de": "Alle Haushalte bekommen eine eigene braune Tonne für Bioabfall, die jede Woche geleert wird."
+    },
+    {
+     "no": "Plastemballasje skal skylles og legges i den grønne dunken, mens glass og metall leveres på returpunkter.",
+     "de": "Plastikverpackungen sollen ausgespült und in die grüne Tonne gelegt werden, während Glas und Metall an Sammelstellen abgegeben werden."
+    },
+    {
+     "no": "Husstander som ikke sorterer riktig, kan få et gebyr på 500 kroner.",
+     "de": "Haushalte, die nicht richtig trennen, können eine Gebühr von 500 Kronen bekommen."
+    },
+    {
+     "no": "Ifølge kommunen er målet å øke andelen materialgjenvinning fra 40 til 65 prosent innen 2030.",
+     "de": "Laut Gemeinde ist das Ziel, den Anteil des Recyclings bis 2030 von 40 auf 65 Prozent zu erhöhen."
+    },
+    {
+     "no": "Har du spørsmål, kan du ringe servicetorget eller lese mer på kommunens nettside.",
+     "de": "Bei Fragen kannst du das Bürgerbüro anrufen oder auf der Webseite der Gemeinde mehr lesen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie oft wird die braune Tonne geleert?",
+     "options": [
+      "Jede Woche",
+      "Alle zwei Wochen",
+      "Jeden Monat"
+     ],
+     "answer": "Jede Woche"
+    },
+    {
+     "q": "Wohin kommt Glas?",
+     "options": [
+      "Zu Sammelstellen",
+      "In die grüne Tonne",
+      "In die braune Tonne"
+     ],
+     "answer": "Zu Sammelstellen"
+    },
+    {
+     "q": "Was passiert bei falscher Trennung?",
+     "options": [
+      "Eine Gebühr von 500 Kronen ist möglich.",
+      "Die Tonne wird abgeholt.",
+      "Nichts."
+     ],
+     "answer": "Eine Gebühr von 500 Kronen ist möglich."
+    },
+    {
+     "q": "Was ist das Ziel für 2030?",
+     "options": [
+      "65 % Recycling",
+      "40 % Recycling",
+      "Kein Plastik mehr"
+     ],
+     "answer": "65 % Recycling"
+    }
+   ]
+  },
+  {
+   "id": "B1-M30-L01-E02",
+   "type": "reading",
+   "title": "Lesen 2: Leserinnlegg",
+   "text": [
+    {
+     "no": "Hvorfor må alt være digitalt?",
+     "de": "Warum muss alles digital sein?"
+    },
+    {
+     "no": "Jeg er 78 år og har bodd i denne byen hele livet.",
+     "de": "Ich bin 78 Jahre alt und habe mein ganzes Leben in dieser Stadt gewohnt."
+    },
+    {
+     "no": "De siste årene har banken stengt, posten har flyttet inn i en matbutikk, og nå skal jeg også betale parkering med en app.",
+     "de": "In den letzten Jahren hat die Bank geschlossen, die Post ist in einen Supermarkt gezogen, und jetzt soll ich auch das Parken mit einer App bezahlen."
+    },
+    {
+     "no": "Jeg forstår at digitale løsninger er praktiske for mange, men ikke alle har smarttelefon.",
+     "de": "Ich verstehe, dass digitale Lösungen für viele praktisch sind, aber nicht alle haben ein Smartphone."
+    },
+    {
+     "no": "Noen vil kanskje si at vi eldre bare må lære oss det. Det er lett å si når man er tretti.",
+     "de": "Manche werden vielleicht sagen, dass wir Älteren es eben lernen müssen. Das ist leicht gesagt, wenn man dreißig ist."
+    },
+    {
+     "no": "Derfor ber jeg kommunen om å beholde muligheten til å betale med kort eller kontanter. – Ingrid Moen",
+     "de": "Deshalb bitte ich die Gemeinde, die Möglichkeit beizubehalten, mit Karte oder bar zu bezahlen. – Ingrid Moen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Worüber beschwert sich Ingrid?",
+     "options": [
+      "Dass alles digital wird",
+      "Über hohe Steuern",
+      "Über den Verkehr"
+     ],
+     "answer": "Dass alles digital wird"
+    },
+    {
+     "q": "Wo ist die Post heute?",
+     "options": [
+      "In einem Supermarkt",
+      "In der Bank",
+      "Geschlossen"
+     ],
+     "answer": "In einem Supermarkt"
+    },
+    {
+     "q": "Welches Gegenargument nennt sie?",
+     "options": [
+      "Ältere müssen es eben lernen.",
+      "Apps sind zu teuer.",
+      "Bargeld ist unsicher."
+     ],
+     "answer": "Ältere müssen es eben lernen."
+    },
+    {
+     "q": "Was fordert sie?",
+     "options": [
+      "Weiter mit Karte oder bar bezahlen zu können",
+      "Kostenloses Parken",
+      "Eine neue Bank"
+     ],
+     "answer": "Weiter mit Karte oder bar bezahlen zu können"
+    }
+   ]
+  },
+  {
+   "id": "B1-M30-L01-E03",
+   "type": "listen_choice",
+   "prompt": "Hören 1: Warum ruft die Person an?",
+   "audio": "Hei, jeg ringer angående leiligheten i Storgata. Jeg så annonsen på finn.no og lurer på om den fortsatt er ledig.",
+   "options": [
+    "Sie fragt, ob die Wohnung noch frei ist.",
+    "Sie will die Wohnung verkaufen.",
+    "Sie beschwert sich über die Miete."
+   ],
+   "answer": "Sie fragt, ob die Wohnung noch frei ist."
+  },
+  {
+   "id": "B1-M30-L01-E04",
+   "type": "listen_choice",
+   "prompt": "Hören 2: Was sagt der Wetterbericht?",
+   "audio": "I morgen blir det kraftig vind og mye nedbør på Vestlandet. Folk bes om å unngå fjelloverganger.",
+   "options": [
+    "Starker Wind und viel Niederschlag",
+    "Sonne und Wärme",
+    "Leichter Schneefall"
+   ],
+   "answer": "Starker Wind und viel Niederschlag"
+  },
+  {
+   "id": "B1-M30-L01-E05",
+   "type": "listen_choice",
+   "prompt": "Hören 3: Was ist passiert?",
+   "audio": "Ifølge politiet skal en mann ha kjørt inn i et butikkvindu i natt. Ingen ble skadet.",
+   "options": [
+    "Ein Auto fuhr in ein Schaufenster.",
+    "Ein Einbruch in eine Bank.",
+    "Ein Brand in einem Geschäft."
+   ],
+   "answer": "Ein Auto fuhr in ein Schaufenster."
+  },
+  {
+   "id": "B1-M30-L01-E06",
+   "type": "listen_choice",
+   "prompt": "Hören 4: Was schlägt die Kollegin vor?",
+   "audio": "Jeg skjønner hva du mener, men hva med å møtes på halvveien? Vi kan jobbe hjemme to dager i uka.",
+   "options": [
+    "Zwei Tage Homeoffice pro Woche",
+    "Nur noch im Büro arbeiten",
+    "Die Stelle kündigen"
+   ],
+   "answer": "Zwei Tage Homeoffice pro Woche"
+  },
+  {
+   "id": "B1-M30-L01-E07",
+   "type": "listen_choice",
+   "prompt": "Hören 5: Was sagt der Arzt?",
+   "audio": "Hvis jeg var deg, ville jeg tatt det med ro i en uke og drukket mye vann.",
+   "options": [
+    "Eine Woche ruhig angehen lassen",
+    "Sofort ins Krankenhaus",
+    "Mehr Sport treiben"
+   ],
+   "answer": "Eine Woche ruhig angehen lassen"
+  },
+  {
+   "id": "B1-M30-L01-E08",
+   "type": "listen_choice",
+   "prompt": "Hören 6: Wie hat sich die Zahl entwickelt?",
+   "audio": "Antall turister økte med tjue prosent fra i fjor.",
+   "options": [
+    "Um 20 % gestiegen",
+    "Um 20 % gesunken",
+    "Gleich geblieben"
+   ],
+   "answer": "Um 20 % gestiegen"
+  },
+  {
+   "id": "B1-M30-L01-E09",
+   "type": "listen_input",
+   "prompt": "Hören 7: Schreibe die Uhrzeit des Termins (z. B. 14.30).",
+   "audio": "Timen din er flyttet til torsdag klokka kvart over ni.",
+   "accepted": [
+    "9.15",
+    "09.15",
+    "9:15",
+    "09:15",
+    "kvart over ni"
+   ]
+  },
+  {
+   "id": "B1-M30-L01-E10",
+   "type": "listen_input",
+   "prompt": "Hören 8: Wie viel kostet die Gebühr? (nur Zahl)",
+   "audio": "Husstander som ikke sorterer riktig, kan få et gebyr på fem hundre kroner.",
+   "accepted": [
+    "500",
+    "500 kr",
+    "500 kroner"
+   ]
+  },
+  {
+   "id": "B1-M30-L01-E11",
+   "type": "dictation",
+   "audio": "Ifølge kommunen er målet å øke andelen materialgjenvinning.",
+   "explanation": "Laut Gemeinde ist das Ziel, den Anteil des Recyclings zu erhöhen."
+  },
+  {
+   "id": "B1-M30-L01-E12",
+   "type": "dictation",
+   "audio": "Jeg forstår at digitale løsninger er praktiske for mange.",
+   "explanation": "Ich verstehe, dass digitale Lösungen für viele praktisch sind."
+  },
+  {
+   "id": "B1-M30-L01-E13",
+   "type": "speak_record",
+   "text": "Jeg har forstått at timen er flyttet til torsdag.",
+   "translation": "Ich habe verstanden, dass der Termin auf Donnerstag verlegt ist."
+  }
+ ]
+}

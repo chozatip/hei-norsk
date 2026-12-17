@@ -1,0 +1,514 @@
+{
+ "id": "B1-M30-L02",
+ "level": "B1",
+ "module": 30,
+ "lesson": 2,
+ "kind": "review",
+ "title": "Abschlussprüfung B1: Grammatikk og ordforråd",
+ "objectives": [
+  "Grammatik und Wortschatz auf B1-Niveau prüfen",
+  "Fehler in Texten finden und korrigieren"
+ ],
+ "prerequisites": [
+  "B1-M30-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Teil 2: Grammatik und Wortschatz",
+   "text": [
+    "Hier prüfst du die wichtigsten Strukturen aus B1: Zeiten, Passiv, Irrealis, Wortstellung, Konnektoren, indirekte Rede und Wortbildung.",
+    "Arbeite ohne Hilfsmittel und schau erst danach in die Regeln der Module."
+   ]
+  }
+ ],
+ "vocabulary": [],
+ "examples": [],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M30-L02-E01",
+   "type": "choose_word",
+   "sentence": "Da jeg kom til Norge, ___ jeg ikke et ord norsk.",
+   "sentenceTranslation": "Als ich nach Norwegen kam, konnte ich kein Wort Norwegisch.",
+   "options": [
+    "kunne",
+    "har kunnet",
+    "kan"
+   ],
+   "answer": "kunne",
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M30-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg ___ bodd her siden 2020.",
+   "sentenceTranslation": "Ich wohne seit 2020 hier.",
+   "options": [
+    "har",
+    "hadde",
+    "er"
+   ],
+   "answer": "har",
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M30-L02-E03",
+   "type": "choose_word",
+   "sentence": "Etter at vi ___ spist, gikk vi en tur.",
+   "sentenceTranslation": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "options": [
+    "hadde",
+    "har",
+    "ble"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-bruk"
+  },
+  {
+   "id": "B1-M30-L02-E04",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ hatt tid, ville jeg ha kommet.",
+   "sentenceTranslation": "Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
+   "options": [
+    "hadde",
+    "har",
+    "ville"
+   ],
+   "answer": "hadde",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M30-L02-E05",
+   "type": "choose_word",
+   "sentence": "Brua ___ åpnet i 2024.",
+   "sentenceTranslation": "Die Brücke wurde 2024 eröffnet.",
+   "options": [
+    "ble",
+    "var",
+    "har"
+   ],
+   "answer": "ble",
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M30-L02-E06",
+   "type": "choose_word",
+   "sentence": "Her ___ det ikke røykes.",
+   "sentenceTranslation": "Hier darf nicht geraucht werden.",
+   "options": [
+    "må",
+    "trenger",
+    "slipper"
+   ],
+   "answer": "må",
+   "rule": "B1-passiv-modal"
+  },
+  {
+   "id": "B1-M30-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hun spurte om jeg ___ kaffe.",
+   "sentenceTranslation": "Sie fragte, ob ich Kaffee wollte.",
+   "options": [
+    "ville ha",
+    "vil jeg ha",
+    "hadde villet"
+   ],
+   "answer": "ville ha",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M30-L02-E08",
+   "type": "choose_word",
+   "sentence": "Jeg vet ikke hvem ___ har gjort det.",
+   "sentenceTranslation": "Ich weiß nicht, wer es getan hat.",
+   "options": [
+    "som",
+    "at",
+    "der"
+   ],
+   "answer": "som",
+   "rule": "B1-det-som"
+  },
+  {
+   "id": "B1-M30-L02-E09",
+   "type": "choose_word",
+   "sentence": "Vi tok bussen, ___ bilen var på verksted.",
+   "sentenceTranslation": "Wir nahmen den Bus, denn das Auto war in der Werkstatt.",
+   "options": [
+    "for",
+    "fordi at",
+    "nemlig"
+   ],
+   "answer": "for",
+   "rule": "B1-for-nemlig"
+  },
+  {
+   "id": "B1-M30-L02-E10",
+   "type": "choose_word",
+   "sentence": "___ det var kaldt, badet vi.",
+   "sentenceTranslation": "Obwohl es kalt war, badeten wir.",
+   "options": [
+    "Selv om",
+    "Likevel",
+    "Fordi"
+   ],
+   "answer": "Selv om",
+   "rule": "B1-motsetning"
+  },
+  {
+   "id": "B1-M30-L02-E11",
+   "type": "choose_word",
+   "sentence": "Ta ___ jakka! Det er kaldt.",
+   "sentenceTranslation": "Zieh die Jacke an! Es ist kalt.",
+   "options": [
+    "på",
+    "av",
+    "ut"
+   ],
+   "answer": "på",
+   "rule": "B1-partikkelverb"
+  },
+  {
+   "id": "B1-M30-L02-E12",
+   "type": "choose_word",
+   "sentence": "Det er ___ for meg å bli hørt.",
+   "sentenceTranslation": "Es ist mir wichtig, gehört zu werden.",
+   "options": [
+    "viktig",
+    "viktige",
+    "viktighet"
+   ],
+   "answer": "viktig",
+   "rule": "B1-generell"
+  },
+  {
+   "id": "B1-M30-L02-E13",
+   "type": "choose_word",
+   "sentence": "Han virker ___.",
+   "sentenceTranslation": "Er wirkt müde.",
+   "options": [
+    "trøtt",
+    "trøtte",
+    "trøttet"
+   ],
+   "answer": "trøtt",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M30-L02-E14",
+   "type": "choose_word",
+   "sentence": "Du ser sliten ___.",
+   "sentenceTranslation": "Du siehst müde aus.",
+   "options": [
+    "ut",
+    "av",
+    "på"
+   ],
+   "answer": "ut",
+   "rule": "B1-sanseverb"
+  },
+  {
+   "id": "B1-M30-L02-E15",
+   "type": "choose_word",
+   "sentence": "Vi har bestemt ___ for å flytte.",
+   "sentenceTranslation": "Wir haben uns entschieden umzuziehen.",
+   "options": [
+    "oss",
+    "seg",
+    "dere"
+   ],
+   "answer": "oss",
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M30-L02-E16",
+   "type": "choose_word",
+   "sentence": "Jeg er vant ___ å jobbe skift.",
+   "sentenceTranslation": "Ich bin es gewohnt, Schicht zu arbeiten.",
+   "options": [
+    "til",
+    "med",
+    "for"
+   ],
+   "answer": "til",
+   "rule": "B1-soknad"
+  },
+  {
+   "id": "B1-M30-L02-E17",
+   "type": "choose_word",
+   "sentence": "Prisen økte ___ 15 prosent.",
+   "sentenceTranslation": "Der Preis stieg um 15 Prozent.",
+   "options": [
+    "med",
+    "på",
+    "til"
+   ],
+   "answer": "med",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M30-L02-E18",
+   "type": "choose_word",
+   "sentence": "Det er ___ biler i sentrum enn før.",
+   "sentenceTranslation": "Es sind weniger Autos im Zentrum als früher.",
+   "options": [
+    "færre",
+    "mindre",
+    "færrest"
+   ],
+   "answer": "færre",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M30-L02-E19",
+   "type": "choose_word",
+   "sentence": "På ___ går barna i tog.",
+   "sentenceTranslation": "Am 17. Mai gehen die Kinder im Umzug.",
+   "options": [
+    "17. mai",
+    "i 17. mai",
+    "om 17. mai"
+   ],
+   "answer": "17. mai",
+   "rule": "B1-tid-prep"
+  },
+  {
+   "id": "B1-M30-L02-E20",
+   "type": "choose_word",
+   "sentence": "Musikken ___ Grieg er kjent over hele verden.",
+   "sentenceTranslation": "Griegs Musik ist auf der ganzen Welt bekannt.",
+   "options": [
+    "til",
+    "av",
+    "fra"
+   ],
+   "answer": "til",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M30-L02-E21",
+   "type": "fix_error",
+   "question": "I går jeg møtte en gammel venn.",
+   "accepted": [
+    "I går møtte jeg en gammel venn."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M30-L02-E22",
+   "type": "fix_error",
+   "question": "Han sa at han kunne ikke komme.",
+   "accepted": [
+    "Han sa at han ikke kunne komme."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: ikke vor dem Verb.",
+   "rule": "B1-indirekte-utsagn"
+  },
+  {
+   "id": "B1-M30-L02-E23",
+   "type": "fix_error",
+   "question": "Hun spurte meg hvor bodde jeg.",
+   "accepted": [
+    "Hun spurte meg hvor jeg bodde."
+   ],
+   "errorKind": "order",
+   "explanation": "Indirekte Frage: keine Inversion.",
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M30-L02-E24",
+   "type": "fix_error",
+   "question": "Jeg er enig med forslaget.",
+   "accepted": [
+    "Jeg er enig i forslaget."
+   ],
+   "errorKind": "preposition",
+   "explanation": "enig i (Sache).",
+   "rule": "B1-enighet"
+  },
+  {
+   "id": "B1-M30-L02-E25",
+   "type": "fix_error",
+   "question": "Det var veldig ikke høflig av ham.",
+   "accepted": [
+    "Det var veldig uhøflig av ham."
+   ],
+   "errorKind": "word",
+   "explanation": "Gegenteil mit u-.",
+   "rule": "B1-prefiks"
+  },
+  {
+   "id": "B1-M30-L02-E26",
+   "type": "fix_error",
+   "question": "Jo mer man trener, jo man blir sterkere.",
+   "accepted": [
+    "Jo mer man trener, jo sterkere blir man."
+   ],
+   "errorKind": "order",
+   "explanation": "jo + Komparativ + Verb + Subjekt.",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M30-L02-E27",
+   "type": "fix_error",
+   "question": "Uansett hva skjer, ringer jeg.",
+   "accepted": [
+    "Uansett hva som skjer, ringer jeg."
+   ],
+   "errorKind": "missing",
+   "explanation": "hva som.",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M30-L02-E28",
+   "type": "fix_error",
+   "question": "Vi har et ny kjøleskap.",
+   "accepted": [
+    "Vi har et nytt kjøleskap."
+   ],
+   "errorKind": "form",
+   "explanation": "Neutrum: nytt.",
+   "rule": "B1-sammensetning"
+  },
+  {
+   "id": "B1-M30-L02-E29",
+   "type": "make_question",
+   "prompt": "Pressesprache",
+   "question": "Folk sier at statsministeren har visst om saken.",
+   "questionNote": "Formuliere mit «skal ha».",
+   "accepted": [
+    "Statsministeren skal ha visst om saken."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M30-L02-E30",
+   "type": "make_question",
+   "prompt": "Passiv",
+   "question": "Kommunen bygger en ny skole.",
+   "questionNote": "Formuliere im Passiv.",
+   "accepted": [
+    "En ny skole bygges av kommunen.",
+    "En ny skole blir bygget av kommunen.",
+    "En ny skole bygges.",
+    "En ny skole blir bygget.",
+    "En ny skole blir bygd."
+   ],
+   "rule": "B1-bli-passiv"
+  },
+  {
+   "id": "B1-M30-L02-E31",
+   "type": "make_question",
+   "prompt": "Indirekte Frage",
+   "question": "«Kan du hjelpe meg?» spurte han.",
+   "questionNote": "Indirekte Rede.",
+   "accepted": [
+    "Han spurte om jeg kunne hjelpe ham.",
+    "Han spurte om jeg kunne hjelpe han."
+   ],
+   "rule": "B1-indirekte-sporsmal"
+  },
+  {
+   "id": "B1-M30-L02-E32",
+   "type": "word_input",
+   "question": "Vorteil",
+   "accepted": [
+    "fordel"
+   ],
+   "rule": "B1-argumentasjon"
+  },
+  {
+   "id": "B1-M30-L02-E33",
+   "type": "word_input",
+   "question": "Bewerbung",
+   "accepted": [
+    "søknad"
+   ],
+   "rule": "B1-tidsrom"
+  },
+  {
+   "id": "B1-M30-L02-E34",
+   "type": "word_input",
+   "question": "Maßnahme",
+   "accepted": [
+    "tiltak"
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M30-L02-E35",
+   "type": "word_input",
+   "question": "Zeuge",
+   "accepted": [
+    "vitne"
+   ],
+   "rule": "B1-da-naar"
+  },
+  {
+   "id": "B1-M30-L02-E36",
+   "type": "word_input",
+   "question": "Entscheidung",
+   "accepted": [
+    "beslutning",
+    "valg"
+   ],
+   "rule": "B1-bestemme-seg"
+  },
+  {
+   "id": "B1-M30-L02-E37",
+   "type": "word_input",
+   "question": "Wohnungsgenossenschaft",
+   "accepted": [
+    "borettslag"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M30-L02-E38",
+   "type": "translate_to_no",
+   "question": "Wenn ich mehr Geld hätte, würde ich reisen.",
+   "accepted": [
+    "Hvis jeg hadde mer penger, ville jeg reist.",
+    "Hvis jeg hadde mer penger, ville jeg reise."
+   ],
+   "rule": "B1-irreal-naa"
+  },
+  {
+   "id": "B1-M30-L02-E39",
+   "type": "translate_to_no",
+   "question": "Er hat die Angewohnheit, zu spät zu kommen.",
+   "accepted": [
+    "Han har for vane å komme for sent."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M30-L02-E40",
+   "type": "translate_to_no",
+   "question": "Es lohnt sich nicht, das Auto zu reparieren.",
+   "accepted": [
+    "Det lønner seg ikke å reparere bilen."
+   ],
+   "rule": "B1-rad-anbefaling"
+  },
+  {
+   "id": "B1-M30-L02-E41",
+   "type": "translate_to_de",
+   "question": "Det er nok for sent å endre planen.",
+   "accepted": [
+    "Es ist wohl zu spät, den Plan zu ändern."
+   ],
+   "rule": "B1-meningsadverb"
+  },
+  {
+   "id": "B1-M30-L02-E42",
+   "type": "speak_record",
+   "text": "Selv om det var kaldt, badet vi, for vi hadde gledet oss lenge.",
+   "translation": "Obwohl es kalt war, badeten wir, denn wir hatten uns lange gefreut."
+  }
+ ]
+}

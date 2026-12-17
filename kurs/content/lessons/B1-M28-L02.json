@@ -1,0 +1,593 @@
+{
+ "id": "B1-M28-L02",
+ "level": "B1",
+ "module": 28,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Variert språk: lebendig erzählen",
+ "objectives": [
+  "Satzanfänge abwechslungsreich gestalten (Zeit, Ort, Nebensatz, Adverb)",
+  "Die Inversion nach jedem Satzanfang sicher anwenden",
+  "Kurze Sätze sinnvoll verbinden"
+ ],
+ "prerequisites": [
+  "B1-M28-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-variasjon",
+   "title": "Abwechslung im Satzbau",
+   "explanation": [
+    "Nicht jeden Satz mit «Jeg …» oder «Vi …» beginnen! Abwechslung durch: Zeit (Neste morgen …), Ort (Utenfor huset …), Adverb (Heldigvis …, Plutselig …), Nebensatz (Da vi kom fram, …), Objekt (Den dagen glemmer jeg aldri.).",
+    "Immer V2: Wenn etwas anderes als das Subjekt zuerst steht, kommt das Verb an zweite Stelle: Heldigvis HADDE vi regntøy. – Den dagen GLEMMER jeg aldri.",
+    "Kurze Sätze verbinden: Vi gikk ut. Det regnet. → Vi gikk ut selv om det regnet. / Da vi gikk ut, begynte det å regne.",
+    "Lebendige Verben statt «gå/være/ha»: gå → spasere, løpe, rusle (schlendern), skynde seg; si → rope, hviske, svare, spørre.",
+    "Adverbien für Gefühl und Spannung: heldigvis (zum Glück), dessverre, plutselig, endelig, til alt hell (glücklicherweise), til vår overraskelse."
+   ],
+   "table": {
+    "head": [
+     "Satzanfang",
+     "Beispiel (Verb an 2. Stelle)"
+    ],
+    "rows": [
+     [
+      "Zeit",
+      "Neste morgen våknet vi tidlig."
+     ],
+     [
+      "Ort",
+      "På toppen satt en gammel mann."
+     ],
+     [
+      "Adverb",
+      "Heldigvis hadde vi kart."
+     ],
+     [
+      "Nebensatz",
+      "Da vi kom hjem, var det mørkt."
+     ],
+     [
+      "Objekt",
+      "Den turen glemmer jeg aldri."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Plutselig hørte vi en lyd bak oss.",
+     "de": "Plötzlich hörten wir ein Geräusch hinter uns."
+    },
+    {
+     "no": "Til vår overraskelse var hytta allerede varm.",
+     "de": "Zu unserer Überraschung war die Hütte schon warm."
+    },
+    {
+     "no": "Den kvelden glemmer jeg aldri.",
+     "de": "Diesen Abend vergesse ich nie."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Heldigvis vi hadde kart.",
+     "right": "Heldigvis hadde vi kart.",
+     "why": "V2."
+    },
+    {
+     "wrong": "Den dagen jeg glemmer aldri.",
+     "right": "Den dagen glemmer jeg aldri.",
+     "why": "V2 nach Objekt."
+    },
+    {
+     "wrong": "Jeg gikk. Jeg så. Jeg kom.",
+     "right": "Jeg gikk ut, og da jeg så …",
+     "why": "Sätze verbinden."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "rusle",
+   "translation": "schlendern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rusler",
+    "preteritum": "ruslet",
+    "perfektum": "har ruslet"
+   },
+   "example": "Vi ruslet langs stranda.",
+   "exampleTranslation": "Wir schlenderten am Strand entlang."
+  },
+  {
+   "word": "skynde seg",
+   "translation": "sich beeilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skynder seg",
+    "preteritum": "skyndte seg",
+    "perfektum": "har skyndt seg"
+   },
+   "example": "Vi måtte skynde oss.",
+   "exampleTranslation": "Wir mussten uns beeilen."
+  },
+  {
+   "word": "hviske",
+   "translation": "flüstern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hvisker",
+    "preteritum": "hvisket",
+    "perfektum": "har hvisket"
+   },
+   "example": "Hun hvisket noe til meg.",
+   "exampleTranslation": "Sie flüsterte mir etwas zu."
+  },
+  {
+   "word": "rope",
+   "translation": "rufen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "roper",
+    "preteritum": "ropte",
+    "perfektum": "har ropt"
+   },
+   "example": "Han ropte på hjelp.",
+   "exampleTranslation": "Er rief um Hilfe."
+  },
+  {
+   "word": "våkne",
+   "translation": "aufwachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "våkner",
+    "preteritum": "våknet",
+    "perfektum": "har våknet"
+   },
+   "example": "Jeg våknet av lyden.",
+   "exampleTranslation": "Ich wachte von dem Geräusch auf."
+  },
+  {
+   "word": "heldigvis",
+   "translation": "zum Glück",
+   "partOfSpeech": "adv",
+   "example": "Heldigvis gikk alt bra.",
+   "exampleTranslation": "Zum Glück ging alles gut."
+  },
+  {
+   "word": "endelig",
+   "translation": "endlich",
+   "partOfSpeech": "adv",
+   "example": "Endelig kom vi fram.",
+   "exampleTranslation": "Endlich kamen wir an."
+  },
+  {
+   "word": "til vår overraskelse",
+   "translation": "zu unserer Überraschung",
+   "partOfSpeech": "phrase",
+   "example": "Til vår overraskelse var butikken åpen.",
+   "exampleTranslation": "Zu unserer Überraschung war der Laden offen."
+  },
+  {
+   "word": "til alt hell",
+   "translation": "glücklicherweise",
+   "partOfSpeech": "phrase",
+   "example": "Til alt hell hadde vi med lommelykt.",
+   "exampleTranslation": "Glücklicherweise hatten wir eine Taschenlampe dabei."
+  },
+  {
+   "word": "lyd",
+   "gender": "m",
+   "translation": "Geräusch, Laut",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lyden",
+    "indefPl": "lyder",
+    "defPl": "lydene"
+   },
+   "example": "Hva var den lyden?",
+   "exampleTranslation": "Was war das für ein Geräusch?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Neste morgen våknet vi av at det regnet på taket.",
+   "de": "Am nächsten Morgen wachten wir davon auf, dass es aufs Dach regnete."
+  },
+  {
+   "no": "Ute i skogen hørte vi en ugle.",
+   "de": "Draußen im Wald hörten wir eine Eule."
+  },
+  {
+   "no": "Endelig var vi på toppen.",
+   "de": "Endlich waren wir auf dem Gipfel."
+  },
+  {
+   "no": "Mens vi spiste, begynte det å snø.",
+   "de": "Während wir aßen, fing es an zu schneien."
+  },
+  {
+   "no": "Det synet glemmer jeg aldri.",
+   "de": "Diesen Anblick vergesse ich nie."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M28-L02-E01",
+   "type": "reading",
+   "title": "Natta på hytta",
+   "text": [
+    {
+     "no": "Det var vår første tur til hytta i Jotunheimen.",
+     "de": "Es war unser erster Ausflug zur Hütte in Jotunheimen."
+    },
+    {
+     "no": "Etter fem timers gåing kom vi endelig fram, slitne og våte.",
+     "de": "Nach fünf Stunden Gehen kamen wir endlich an, müde und nass."
+    },
+    {
+     "no": "Til vår overraskelse var det allerede fyr i peisen.",
+     "de": "Zu unserer Überraschung brannte schon ein Feuer im Kamin."
+    },
+    {
+     "no": "Midt på natta våknet jeg av en lyd utenfor.",
+     "de": "Mitten in der Nacht wachte ich von einem Geräusch draußen auf."
+    },
+    {
+     "no": "Forsiktig gikk jeg bort til vinduet og så ut.",
+     "de": "Vorsichtig ging ich zum Fenster und schaute hinaus."
+    },
+    {
+     "no": "Der, i månelyset, sto en stor reinsdyrflokk. Det synet glemmer jeg aldri.",
+     "de": "Dort, im Mondlicht, stand eine große Rentierherde. Diesen Anblick vergesse ich nie."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie lange gingen sie?",
+     "options": [
+      "Fünf Stunden",
+      "Zwei Stunden",
+      "Einen Tag"
+     ],
+     "answer": "Fünf Stunden"
+    },
+    {
+     "q": "Was überraschte sie?",
+     "options": [
+      "Es brannte schon ein Feuer.",
+      "Die Hütte war kaputt.",
+      "Es gab kein Wasser."
+     ],
+     "answer": "Es brannte schon ein Feuer."
+    },
+    {
+     "q": "Was sah die Person in der Nacht?",
+     "options": [
+      "Rentiere",
+      "Einen Bären",
+      "Andere Wanderer"
+     ],
+     "answer": "Rentiere"
+    }
+   ]
+  },
+  {
+   "id": "B1-M28-L02-E02",
+   "type": "choose_word",
+   "sentence": "Heldigvis ___ vi regntøy.",
+   "sentenceTranslation": "Zum Glück hatten wir Regenkleidung.",
+   "options": [
+    "hadde",
+    "vi hadde",
+    "har hatt vi"
+   ],
+   "answer": "hadde",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E03",
+   "type": "choose_word",
+   "sentence": "Den dagen ___ jeg aldri.",
+   "sentenceTranslation": "Diesen Tag vergesse ich nie.",
+   "options": [
+    "glemmer",
+    "jeg glemmer",
+    "glemte jeg"
+   ],
+   "answer": "glemmer",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E04",
+   "type": "choose_word",
+   "sentence": "Plutselig ___ vi en lyd.",
+   "sentenceTranslation": "Plötzlich hörten wir ein Geräusch.",
+   "options": [
+    "hørte",
+    "vi hørte",
+    "har hørt"
+   ],
+   "answer": "hørte",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E05",
+   "type": "choose_word",
+   "sentence": "Vi ___ langs stranda i solnedgangen.",
+   "sentenceTranslation": "Wir schlenderten im Sonnenuntergang am Strand entlang.",
+   "options": [
+    "ruslet",
+    "ropte",
+    "hvisket"
+   ],
+   "answer": "ruslet",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E06",
+   "type": "choose_word",
+   "sentence": "Hun ___ noe i øret mitt.",
+   "sentenceTranslation": "Sie flüsterte mir etwas ins Ohr.",
+   "options": [
+    "hvisket",
+    "ropte",
+    "ruslet"
+   ],
+   "answer": "hvisket",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E07",
+   "type": "choose_word",
+   "sentence": "Vi måtte ___ oss for å rekke toget.",
+   "sentenceTranslation": "Wir mussten uns beeilen, um den Zug zu erreichen.",
+   "options": [
+    "skynde",
+    "skynder",
+    "skyndte"
+   ],
+   "answer": "skynde",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E08",
+   "type": "build_sentence",
+   "question": "Am nächsten Morgen wachten wir früh auf.",
+   "tokens": [
+    "Neste",
+    "morgen",
+    "våknet",
+    "vi",
+    "tidlig",
+    "."
+   ],
+   "distractors": [
+    "vi våknet"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E09",
+   "type": "build_sentence",
+   "question": "Zum Glück hatten wir eine Karte.",
+   "tokens": [
+    "Heldigvis",
+    "hadde",
+    "vi",
+    "kart",
+    "."
+   ],
+   "distractors": [
+    "vi hadde"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E10",
+   "type": "build_sentence",
+   "question": "Als wir nach Hause kamen, war es dunkel.",
+   "tokens": [
+    "Da",
+    "vi",
+    "kom",
+    "hjem",
+    ",",
+    "var",
+    "det",
+    "mørkt",
+    "."
+   ],
+   "distractors": [
+    "det var"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E11",
+   "type": "fix_error",
+   "question": "Endelig vi kom fram.",
+   "accepted": [
+    "Endelig kom vi fram."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E12",
+   "type": "fix_error",
+   "question": "Midt på natta jeg våknet.",
+   "accepted": [
+    "Midt på natta våknet jeg."
+   ],
+   "errorKind": "order",
+   "explanation": "V2.",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E13",
+   "type": "fix_error",
+   "question": "Det synet jeg glemmer aldri.",
+   "accepted": [
+    "Det synet glemmer jeg aldri."
+   ],
+   "errorKind": "order",
+   "explanation": "V2 nach Objekt.",
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E14",
+   "type": "make_question",
+   "prompt": "Satzverbindung",
+   "question": "Vi gikk ut. Det regnet.",
+   "questionNote": "Verbinde die Sätze zu einem.",
+   "accepted": [
+    "Vi gikk ut selv om det regnet.",
+    "Da vi gikk ut, regnet det.",
+    "Vi gikk ut, og det regnet.",
+    "Vi gikk ut mens det regnet."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E15",
+   "type": "make_question",
+   "prompt": "Satzanfang",
+   "question": "Jeg hadde kart. Det var heldig.",
+   "questionNote": "Beginne mit «Heldigvis».",
+   "accepted": [
+    "Heldigvis hadde jeg kart."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E16",
+   "type": "translate_to_no",
+   "question": "Endlich waren wir auf dem Gipfel.",
+   "accepted": [
+    "Endelig var vi på toppen."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E17",
+   "type": "translate_to_no",
+   "question": "Zu unserer Überraschung war der Laden offen.",
+   "accepted": [
+    "Til vår overraskelse var butikken åpen."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E18",
+   "type": "translate_to_no",
+   "question": "Er rief um Hilfe.",
+   "accepted": [
+    "Han ropte på hjelp.",
+    "Han ropte om hjelp."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E19",
+   "type": "translate_to_de",
+   "question": "Mens vi spiste, begynte det å snø.",
+   "accepted": [
+    "Während wir aßen, fing es an zu schneien.",
+    "Während wir aßen, begann es zu schneien."
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E20",
+   "type": "word_input",
+   "question": "flüstern",
+   "accepted": [
+    "hviske"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E21",
+   "type": "word_input",
+   "question": "schlendern",
+   "accepted": [
+    "rusle"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E22",
+   "type": "word_input",
+   "question": "aufwachen",
+   "accepted": [
+    "våkne"
+   ],
+   "rule": "B1-variasjon"
+  },
+  {
+   "id": "B1-M28-L02-E23",
+   "type": "listen_choice",
+   "prompt": "Wie kamen sie an der Hütte an?",
+   "audio": "Vi kom endelig fram, slitne og våte.",
+   "options": [
+    "Müde und nass",
+    "Fröhlich und trocken",
+    "Hungrig und kalt"
+   ],
+   "answer": "Müde und nass"
+  },
+  {
+   "id": "B1-M28-L02-E24",
+   "type": "listen_choice",
+   "prompt": "Wann wachte die Person auf?",
+   "audio": "Midt på natta våknet jeg av en lyd utenfor.",
+   "options": [
+    "Mitten in der Nacht",
+    "Am frühen Morgen",
+    "Am Abend"
+   ],
+   "answer": "Mitten in der Nacht"
+  },
+  {
+   "id": "B1-M28-L02-E25",
+   "type": "dictation",
+   "audio": "Til vår overraskelse var hytta allerede varm.",
+   "explanation": "Zu unserer Überraschung war die Hütte schon warm."
+  },
+  {
+   "id": "B1-M28-L02-E26",
+   "type": "dictation",
+   "audio": "Den kvelden glemmer jeg aldri.",
+   "explanation": "Diesen Abend vergesse ich nie."
+  },
+  {
+   "id": "B1-M28-L02-E27",
+   "type": "write_essay",
+   "task": "Schreibe eine Erzählung (120–150 Wörter) über einen unvergesslichen Tag (Reise, Ausflug, Fest). Beginne höchstens zwei Sätze mit «Jeg» oder «Vi». Benutze mindestens fünf verschiedene Satzanfänge (Zeit, Ort, Adverb, Nebensatz, Objekt) und drei lebendige Verben.",
+   "useWords": [
+    "neste morgen",
+    "plutselig",
+    "heldigvis",
+    "da …",
+    "det … glemmer jeg aldri",
+    "rusle/rope/hviske"
+   ],
+   "sample": "Det var en kald lørdag i februar. Klokka seks om morgenen ringte vekkerklokka, og en time senere satt vi på toget til Geilo. Ute var alt hvitt. Da vi kom fram, skinte sola fra en knallblå himmel. Hele dagen gikk vi på ski i fjellet. Midt på dagen tok vi pause ved et vann og grillet pølser. Plutselig begynte det å blåse kraftig. Heldigvis var det bare en kilometer igjen til hytta. Der satt vi foran peisen og spilte kort til langt på natt. Neste morgen ruslet vi rundt i landsbyen før vi tok toget hjem. Den helgen glemmer jeg aldri.",
+   "criteria": [
+    "Variierte Satzanfänge.",
+    "V2 überall korrekt.",
+    "Lebendige Erzählung."
+   ],
+   "minWords": 120
+  },
+  {
+   "id": "B1-M28-L02-E28",
+   "type": "speak_record",
+   "text": "Plutselig hørte vi en lyd. Heldigvis var det bare en elg.",
+   "translation": "Plötzlich hörten wir ein Geräusch. Zum Glück war es nur ein Elch."
+  }
+ ]
+}

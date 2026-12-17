@@ -1,0 +1,594 @@
+{
+ "id": "B1-M28-L03",
+ "level": "B1",
+ "module": 28,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Tall og statistikk: en rapport",
+ "objectives": [
+  "Diagramme und Statistiken auf Norwegisch beschreiben",
+  "Veränderungen ausdrücken (øke, synke, flere, færre)",
+  "Einen kurzen sachlichen Bericht schreiben"
+ ],
+ "prerequisites": [
+  "B1-M28-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-statistikk",
+   "title": "Statistiken beschreiben",
+   "explanation": [
+    "Steigen: øke (økte), stige (steg), gå opp. Sinken: synke (sank), falle (falt), gå ned, minke. Gleich bleiben: holde seg stabil.",
+    "Um wie viel: med: Prisen økte MED 10 prosent. Auf welchen Wert: til: Prisen økte TIL 50 kroner.",
+    "flere/færre (zählbar) – mer/mindre (nicht zählbar): flere biler, færre elever; mer strøm, mindre vann.",
+    "Anteil: andelen (der Anteil), halvparten, to av tre, hver tredje (jeder Dritte), et flertall (eine Mehrheit), et mindretall.",
+    "Diagramm: Grafen viser … – Ifølge tabellen … – Fra 2010 til 2020 … – en kraftig/svak økning (starker/leichter Anstieg), en nedgang (Rückgang).",
+    "Sachlich: keine Ich-Meinung im Hauptteil; Passiv und man sind häufig."
+   ],
+   "table": {
+    "head": [
+     "Bewegung",
+     "Verb",
+     "Substantiv"
+    ],
+    "rows": [
+     [
+      "steigen",
+      "øke / stige",
+      "en økning"
+     ],
+     [
+      "sinken",
+      "synke / falle",
+      "en nedgang"
+     ],
+     [
+      "stabil",
+      "holde seg stabil",
+      "stabilitet"
+     ],
+     [
+      "Verdopplung",
+      "doble seg",
+      "en dobling"
+     ],
+     [
+      "Halbierung",
+      "halveres",
+      "en halvering"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Antall elbiler økte med 30 prosent fra 2022 til 2023.",
+     "de": "Die Zahl der E-Autos stieg von 2022 bis 2023 um 30 Prozent."
+    },
+    {
+     "no": "Hver tredje nordmann trener minst tre ganger i uka.",
+     "de": "Jeder dritte Norweger trainiert mindestens dreimal pro Woche."
+    },
+    {
+     "no": "Det er færre som røyker i dag enn før.",
+     "de": "Es rauchen heute weniger Menschen als früher."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Prisen økte på 10 prosent.",
+     "right": "Prisen økte med 10 prosent.",
+     "why": "Um wie viel: med."
+    },
+    {
+     "wrong": "mindre biler",
+     "right": "færre biler",
+     "why": "zählbar → færre."
+    },
+    {
+     "wrong": "flere vann",
+     "right": "mer vann",
+     "why": "nicht zählbar → mer."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "øke",
+   "translation": "steigen, erhöhen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "øker",
+    "preteritum": "økte",
+    "perfektum": "har økt"
+   },
+   "example": "Prisene har økt mye.",
+   "exampleTranslation": "Die Preise sind stark gestiegen."
+  },
+  {
+   "word": "synke",
+   "translation": "sinken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "synker",
+    "preteritum": "sank",
+    "perfektum": "har sunket"
+   },
+   "example": "Temperaturen sank til minus tjue.",
+   "exampleTranslation": "Die Temperatur sank auf minus zwanzig."
+  },
+  {
+   "word": "minke",
+   "translation": "abnehmen, weniger werden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "minker",
+    "preteritum": "minket",
+    "perfektum": "har minket"
+   },
+   "example": "Antall fugler minker.",
+   "exampleTranslation": "Die Zahl der Vögel nimmt ab."
+  },
+  {
+   "word": "økning",
+   "gender": "m",
+   "translation": "Anstieg, Zunahme",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "økningen",
+    "indefPl": "økninger",
+    "defPl": "økningene"
+   },
+   "example": "Det var en kraftig økning.",
+   "exampleTranslation": "Es gab einen starken Anstieg."
+  },
+  {
+   "word": "nedgang",
+   "gender": "m",
+   "translation": "Rückgang",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nedgangen",
+    "indefPl": "nedganger",
+    "defPl": "nedgangene"
+   },
+   "example": "Vi ser en nedgang i salget.",
+   "exampleTranslation": "Wir sehen einen Rückgang beim Verkauf."
+  },
+  {
+   "word": "andel",
+   "gender": "m",
+   "translation": "Anteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "andelen",
+    "indefPl": "andeler",
+    "defPl": "andelene"
+   },
+   "example": "Andelen kvinner i ledelsen er 40 prosent.",
+   "exampleTranslation": "Der Frauenanteil in der Führung beträgt 40 Prozent."
+  },
+  {
+   "word": "antall",
+   "gender": "n",
+   "translation": "Anzahl",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "antallet",
+    "indefPl": "antall",
+    "defPl": "antallene"
+   },
+   "example": "Antallet turister har doblet seg.",
+   "exampleTranslation": "Die Zahl der Touristen hat sich verdoppelt."
+  },
+  {
+   "word": "flertall",
+   "gender": "n",
+   "translation": "Mehrheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flertallet",
+    "indefPl": "flertall",
+    "defPl": "flertallene"
+   },
+   "example": "Et flertall stemte ja.",
+   "exampleTranslation": "Eine Mehrheit stimmte mit Ja."
+  },
+  {
+   "word": "graf",
+   "gender": "m",
+   "translation": "Graph, Diagramm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "grafen",
+    "indefPl": "grafer",
+    "defPl": "grafene"
+   },
+   "example": "Grafen viser utviklingen.",
+   "exampleTranslation": "Der Graph zeigt die Entwicklung."
+  },
+  {
+   "word": "færre",
+   "translation": "weniger (zählbar)",
+   "partOfSpeech": "adj",
+   "example": "Det er færre barn i klassen nå.",
+   "exampleTranslation": "Es sind jetzt weniger Kinder in der Klasse."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Grafen viser at antall turister har økt jevnt siden 2015.",
+   "de": "Der Graph zeigt, dass die Zahl der Touristen seit 2015 gleichmäßig gestiegen ist."
+  },
+  {
+   "no": "I 2020 var det en kraftig nedgang på grunn av pandemien.",
+   "de": "2020 gab es wegen der Pandemie einen starken Rückgang."
+  },
+  {
+   "no": "Andelen som sykler til jobben, har holdt seg stabil.",
+   "de": "Der Anteil derer, die mit dem Rad zur Arbeit fahren, ist stabil geblieben."
+  },
+  {
+   "no": "To av tre spurte er fornøyde med kollektivtrafikken.",
+   "de": "Zwei von drei Befragten sind mit dem öffentlichen Verkehr zufrieden."
+  },
+  {
+   "no": "Strømprisen sank til 80 øre per kilowattime.",
+   "de": "Der Strompreis sank auf 80 Øre pro Kilowattstunde."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M28-L03-E01",
+   "type": "reading",
+   "title": "Rapport: Fritidsvaner blant unge",
+   "text": [
+    {
+     "no": "Ungdata-undersøkelsen viser hvordan norske ungdommer bruker fritiden sin.",
+     "de": "Die Ungdata-Umfrage zeigt, wie norwegische Jugendliche ihre Freizeit verbringen."
+    },
+    {
+     "no": "Andelen som bruker mer enn tre timer på skjerm hver dag, har økt fra 40 til 60 prosent på ti år.",
+     "de": "Der Anteil derer, die täglich mehr als drei Stunden am Bildschirm verbringen, ist in zehn Jahren von 40 auf 60 Prozent gestiegen."
+    },
+    {
+     "no": "Samtidig er det færre som drikker alkohol. Her ser vi en nedgang på nesten 20 prosentpoeng.",
+     "de": "Gleichzeitig trinken weniger Alkohol. Hier sehen wir einen Rückgang um fast 20 Prozentpunkte."
+    },
+    {
+     "no": "Antall unge som driver med organisert idrett, har holdt seg stabilt.",
+     "de": "Die Zahl der Jugendlichen, die organisierten Sport treiben, ist stabil geblieben."
+    },
+    {
+     "no": "Et flertall, to av tre, sier at de er fornøyde med livet sitt.",
+     "de": "Eine Mehrheit, zwei von drei, sagt, dass sie mit ihrem Leben zufrieden ist."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie hat sich die Bildschirmzeit entwickelt?",
+     "options": [
+      "Von 40 auf 60 %",
+      "Von 60 auf 40 %",
+      "Unverändert"
+     ],
+     "answer": "Von 40 auf 60 %"
+    },
+    {
+     "q": "Was ist gesunken?",
+     "options": [
+      "Alkoholkonsum",
+      "Sport",
+      "Zufriedenheit"
+     ],
+     "answer": "Alkoholkonsum"
+    },
+    {
+     "q": "Wie viele sind zufrieden?",
+     "options": [
+      "Zwei von drei",
+      "Jeder Zehnte",
+      "Alle"
+     ],
+     "answer": "Zwei von drei"
+    }
+   ]
+  },
+  {
+   "id": "B1-M28-L03-E02",
+   "type": "choose_word",
+   "sentence": "Prisen økte ___ 10 prosent.",
+   "sentenceTranslation": "Der Preis stieg um 10 Prozent.",
+   "options": [
+    "med",
+    "på",
+    "til"
+   ],
+   "answer": "med",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E03",
+   "type": "choose_word",
+   "sentence": "Prisen økte ___ 50 kroner.",
+   "sentenceTranslation": "Der Preis stieg auf 50 Kronen.",
+   "options": [
+    "til",
+    "med",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ biler i sentrum nå.",
+   "sentenceTranslation": "Es sind jetzt weniger Autos im Zentrum.",
+   "options": [
+    "færre",
+    "mindre",
+    "flere mindre"
+   ],
+   "answer": "færre",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E05",
+   "type": "choose_word",
+   "sentence": "Vi bruker ___ strøm enn før.",
+   "sentenceTranslation": "Wir verbrauchen weniger Strom als früher.",
+   "options": [
+    "mindre",
+    "færre",
+    "mindst"
+   ],
+   "answer": "mindre",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E06",
+   "type": "choose_word",
+   "sentence": "Temperaturen ___ til minus tjue i natt.",
+   "sentenceTranslation": "Die Temperatur sank heute Nacht auf minus zwanzig.",
+   "options": [
+    "sank",
+    "synket",
+    "sunket"
+   ],
+   "answer": "sank",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E07",
+   "type": "choose_word",
+   "sentence": "Et ___ stemte ja.",
+   "sentenceTranslation": "Eine Mehrheit stimmte mit Ja.",
+   "options": [
+    "flertall",
+    "flere",
+    "andel"
+   ],
+   "answer": "flertall",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E08",
+   "type": "verb_conjugation",
+   "question": "synke – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "sank"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E09",
+   "type": "verb_conjugation",
+   "question": "synke – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har sunket"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E10",
+   "type": "verb_conjugation",
+   "question": "øke – Perfekt",
+   "questionLang": "de",
+   "questionNote": "regelmäßig",
+   "accepted": [
+    "har økt"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E11",
+   "type": "fix_error",
+   "question": "Antallet økte på 20 prosent.",
+   "accepted": [
+    "Antallet økte med 20 prosent."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Um wie viel: med.",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E12",
+   "type": "fix_error",
+   "question": "Det er mindre elever i år.",
+   "accepted": [
+    "Det er færre elever i år."
+   ],
+   "errorKind": "word",
+   "explanation": "Zählbar → færre.",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E13",
+   "type": "fix_error",
+   "question": "Vi trenger flere vann.",
+   "accepted": [
+    "Vi trenger mer vann."
+   ],
+   "errorKind": "word",
+   "explanation": "Nicht zählbar → mer.",
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E14",
+   "type": "make_question",
+   "prompt": "Wortschatz",
+   "question": "Prisene gikk opp.",
+   "questionNote": "Ersetze «gikk opp» durch ein Verb.",
+   "accepted": [
+    "Prisene økte.",
+    "Prisene steg."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E15",
+   "type": "make_question",
+   "prompt": "Wortschatz",
+   "question": "Salget gikk ned.",
+   "questionNote": "Ersetze «gikk ned» durch ein Verb.",
+   "accepted": [
+    "Salget sank.",
+    "Salget falt.",
+    "Salget minket."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E16",
+   "type": "translate_to_no",
+   "question": "Jeder dritte Norweger fährt Ski.",
+   "accepted": [
+    "Hver tredje nordmann går på ski.",
+    "Hver tredje nordmann står på ski."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E17",
+   "type": "translate_to_no",
+   "question": "Es gab einen starken Anstieg.",
+   "accepted": [
+    "Det var en kraftig økning."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E18",
+   "type": "translate_to_no",
+   "question": "Der Graph zeigt die Entwicklung.",
+   "accepted": [
+    "Grafen viser utviklingen."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E19",
+   "type": "translate_to_de",
+   "question": "Andelen som sykler til jobben, har holdt seg stabil.",
+   "accepted": [
+    "Der Anteil derer, die mit dem Rad zur Arbeit fahren, ist stabil geblieben."
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E20",
+   "type": "word_input",
+   "question": "Anteil",
+   "accepted": [
+    "andel"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E21",
+   "type": "word_input",
+   "question": "Rückgang",
+   "accepted": [
+    "nedgang"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E22",
+   "type": "word_input",
+   "question": "Anzahl",
+   "accepted": [
+    "antall"
+   ],
+   "rule": "B1-statistikk"
+  },
+  {
+   "id": "B1-M28-L03-E23",
+   "type": "listen_input",
+   "prompt": "Auf wie viel Prozent stieg der Anteil? (nur Zahl)",
+   "audio": "Andelen har økt fra 40 til 60 prosent.",
+   "accepted": [
+    "60",
+    "60 %",
+    "60 prosent"
+   ]
+  },
+  {
+   "id": "B1-M28-L03-E24",
+   "type": "listen_choice",
+   "prompt": "Was ist stabil geblieben?",
+   "audio": "Antall unge som driver med organisert idrett, har holdt seg stabilt.",
+   "options": [
+    "Organisierter Sport",
+    "Bildschirmzeit",
+    "Alkoholkonsum"
+   ],
+   "answer": "Organisierter Sport"
+  },
+  {
+   "id": "B1-M28-L03-E25",
+   "type": "dictation",
+   "audio": "Antall elbiler økte med tretti prosent.",
+   "explanation": "Die Zahl der E-Autos stieg um dreißig Prozent."
+  },
+  {
+   "id": "B1-M28-L03-E26",
+   "type": "dictation",
+   "audio": "Det er færre som røyker i dag enn før.",
+   "explanation": "Es rauchen heute weniger Menschen als früher."
+  },
+  {
+   "id": "B1-M28-L03-E27",
+   "type": "write_essay",
+   "task": "Beschreibe diese (erfundene) Statistik in einem sachlichen Bericht (100–120 Wörter): «Fahrradfahrer in Oslo pro Tag: 2015 – 8 000; 2018 – 12 000; 2020 – 9 000; 2023 – 18 000. Anteil Frauen: konstant ca. 40 %.» Beschreibe die Entwicklung und nenne mögliche Gründe.",
+   "useWords": [
+    "økte med",
+    "økte til",
+    "nedgang",
+    "holdt seg stabil",
+    "andelen",
+    "flere"
+   ],
+   "sample": "Tabellen viser hvor mange som syklet i Oslo per dag mellom 2015 og 2023. I 2015 var det omtrent 8 000 syklister daglig. Fram til 2018 økte antallet med 50 prosent til 12 000. I 2020 var det en nedgang til 9 000. Dette skyldes sannsynligvis pandemien, da mange jobbet hjemmefra. Etter 2020 ser vi en kraftig økning: I 2023 syklet hele 18 000 personer hver dag, altså dobbelt så mange som i 2020. Mulige årsaker er nye sykkelveier og flere elsykler. Andelen kvinner har holdt seg stabil på rundt 40 prosent. Alt i alt viser tallene at sykkelen er blitt et viktig transportmiddel i Oslo.",
+   "criteria": [
+    "Sachlicher Stil.",
+    "Präpositionen med/til korrekt.",
+    "Entwicklung vollständig beschrieben."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M28-L03-E28",
+   "type": "speak_record",
+   "text": "Antallet økte med femti prosent, men andelen kvinner holdt seg stabil.",
+   "translation": "Die Anzahl stieg um fünfzig Prozent, aber der Frauenanteil blieb stabil."
+  }
+ ]
+}

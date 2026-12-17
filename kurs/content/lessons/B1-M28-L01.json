@@ -1,0 +1,555 @@
+{
+ "id": "B1-M28-L01",
+ "level": "B1",
+ "module": 28,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Innledning, hoveddel, avslutning",
+ "objectives": [
+  "Einen Text sinnvoll in Absätze gliedern",
+  "Mit Verweiswörtern (dette, denne, slike) Wiederholungen vermeiden",
+  "Einleitung und Schluss formulieren"
+ ],
+ "prerequisites": [
+  "B1-M27-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-avsnitt",
+   "title": "Textaufbau und Verweise",
+   "explanation": [
+    "Aufbau: Innledning (Thema vorstellen, Frage stellen) – hoveddel (ein Gedanke pro Absatz, beginnt mit einem Themensatz) – avslutning (zusammenfassen, Meinung, Ausblick).",
+    "Verweis auf einen ganzen Gedanken: dette / det: Mange flytter fra bygdene. Dette er et stort problem.",
+    "denne/dette/disse + Substantiv (diese/r/s): Denne utviklingen … – Dette problemet … – Disse tallene …",
+    "slik/sånn + Substantiv (solche): Slike problemer finnes overalt.",
+    "Synonyme statt Wiederholung: bilen → kjøretøyet; Oslo → hovedstaden; Ibsen → forfatteren.",
+    "Einleitungsformeln: I dag er … et aktuelt tema. – Mange lurer på om … Schluss: Til slutt vil jeg si at … – Alt i alt … – Kort sagt …"
+   ],
+   "table": {
+    "head": [
+     "Funktion",
+     "Ausdruck"
+    ],
+    "rows": [
+     [
+      "Einleitung",
+      "I dag er … et aktuelt tema."
+     ],
+     [
+      "Verweis",
+      "Dette betyr at …"
+     ],
+     [
+      "Verweis + Nomen",
+      "Denne utviklingen …"
+     ],
+     [
+      "solche",
+      "Slike tiltak …"
+     ],
+     [
+      "Schluss",
+      "Kort sagt / Alt i alt …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Stadig flere jobber hjemmefra. Dette har både fordeler og ulemper.",
+     "de": "Immer mehr Menschen arbeiten von zu Hause. Das hat sowohl Vor- als auch Nachteile."
+    },
+    {
+     "no": "Denne utviklingen startet under pandemien.",
+     "de": "Diese Entwicklung begann während der Pandemie."
+    },
+    {
+     "no": "Kort sagt: Vi må finne en balanse.",
+     "de": "Kurz gesagt: Wir müssen ein Gleichgewicht finden."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Denne problemet …",
+     "right": "Dette problemet …",
+     "why": "Neutrum: dette."
+    },
+    {
+     "wrong": "Disse tall …",
+     "right": "Disse tallene …",
+     "why": "Nach denne/dette/disse: bestimmte Form."
+    },
+    {
+     "wrong": "Dette problem er stort.",
+     "right": "Dette problemet er stort.",
+     "why": "Bestimmte Form nach dette."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "innledning",
+   "gender": "m",
+   "translation": "Einleitung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innledningen",
+    "indefPl": "innledninger",
+    "defPl": "innledningene"
+   },
+   "example": "Innledningen skal vekke interesse.",
+   "exampleTranslation": "Die Einleitung soll Interesse wecken."
+  },
+  {
+   "word": "hoveddel",
+   "gender": "m",
+   "translation": "Hauptteil",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hoveddelen",
+    "indefPl": "hoveddeler",
+    "defPl": "hoveddelene"
+   },
+   "example": "Hoveddelen har tre avsnitt.",
+   "exampleTranslation": "Der Hauptteil hat drei Absätze."
+  },
+  {
+   "word": "avslutning",
+   "gender": "m",
+   "translation": "Schluss",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avslutningen",
+    "indefPl": "avslutninger",
+    "defPl": "avslutningene"
+   },
+   "example": "Avslutningen oppsummerer teksten.",
+   "exampleTranslation": "Der Schluss fasst den Text zusammen."
+  },
+  {
+   "word": "avsnitt",
+   "gender": "n",
+   "translation": "Absatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avsnittet",
+    "indefPl": "avsnitt",
+    "defPl": "avsnittene"
+   },
+   "example": "Skriv et nytt avsnitt for hver idé.",
+   "exampleTranslation": "Schreib für jede Idee einen neuen Absatz."
+  },
+  {
+   "word": "utvikling",
+   "gender": "m",
+   "translation": "Entwicklung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utviklingen",
+    "indefPl": "utviklinger",
+    "defPl": "utviklingene"
+   },
+   "example": "Denne utviklingen er bekymringsfull.",
+   "exampleTranslation": "Diese Entwicklung ist besorgniserregend."
+  },
+  {
+   "word": "tiltak",
+   "gender": "n",
+   "translation": "Maßnahme",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tiltaket",
+    "indefPl": "tiltak",
+    "defPl": "tiltakene"
+   },
+   "example": "Slike tiltak koster penger.",
+   "exampleTranslation": "Solche Maßnahmen kosten Geld."
+  },
+  {
+   "word": "aktuell",
+   "translation": "aktuell",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "aktuelt",
+    "plural": "aktuelle"
+   },
+   "example": "Det er et aktuelt tema.",
+   "exampleTranslation": "Das ist ein aktuelles Thema."
+  },
+  {
+   "word": "bekymringsfull",
+   "translation": "besorgniserregend",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bekymringsfullt",
+    "plural": "bekymringsfulle"
+   },
+   "example": "Situasjonen er bekymringsfull.",
+   "exampleTranslation": "Die Situation ist besorgniserregend."
+  },
+  {
+   "word": "kort sagt",
+   "translation": "kurz gesagt",
+   "partOfSpeech": "phrase",
+   "example": "Kort sagt: Det fungerer ikke.",
+   "exampleTranslation": "Kurz gesagt: Es funktioniert nicht."
+  },
+  {
+   "word": "til slutt vil jeg si",
+   "translation": "zum Schluss möchte ich sagen",
+   "partOfSpeech": "phrase",
+   "example": "Til slutt vil jeg si at jeg er optimistisk.",
+   "exampleTranslation": "Zum Schluss möchte ich sagen, dass ich optimistisch bin."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I dag er klimaendringer et svært aktuelt tema.",
+   "de": "Heute ist der Klimawandel ein sehr aktuelles Thema."
+  },
+  {
+   "no": "Mange unge flytter til byene. Dette fører til at bygdene blir tomme.",
+   "de": "Viele junge Menschen ziehen in die Städte. Das führt dazu, dass die Dörfer leer werden."
+  },
+  {
+   "no": "Disse tallene viser en klar tendens.",
+   "de": "Diese Zahlen zeigen eine klare Tendenz."
+  },
+  {
+   "no": "Slike problemer kan løses med bedre planlegging.",
+   "de": "Solche Probleme können mit besserer Planung gelöst werden."
+  },
+  {
+   "no": "Skriv et nytt avsnitt når du begynner på en ny idé.",
+   "de": "Beginne einen neuen Absatz, wenn du mit einer neuen Idee anfängst."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M28-L01-E01",
+   "type": "reading",
+   "title": "Fraflytting fra bygdene (elevtekst)",
+   "text": [
+    {
+     "no": "Mange norske bygder har færre innbyggere i dag enn for tretti år siden.",
+     "de": "Viele norwegische Dörfer haben heute weniger Einwohner als vor dreißig Jahren."
+    },
+    {
+     "no": "Denne utviklingen har flere årsaker. For det første finnes det få jobber for høyt utdannede på landet.",
+     "de": "Diese Entwicklung hat mehrere Ursachen. Erstens gibt es auf dem Land wenige Jobs für Hochqualifizierte."
+    },
+    {
+     "no": "For det andre ønsker mange unge å bo der det skjer noe. Dette gjelder særlig kultur og utdanning.",
+     "de": "Zweitens wollen viele junge Menschen dort wohnen, wo etwas los ist. Das gilt besonders für Kultur und Bildung."
+    },
+    {
+     "no": "Konsekvensene er tydelige: Skoler blir lagt ned, og butikker stenger.",
+     "de": "Die Folgen sind deutlich: Schulen werden geschlossen, und Geschäfte machen zu."
+    },
+    {
+     "no": "Noen kommuner prøver å snu trenden med billige tomter og gratis barnehage. Slike tiltak har hatt en viss effekt.",
+     "de": "Einige Gemeinden versuchen, den Trend mit billigen Grundstücken und kostenlosem Kindergarten umzukehren. Solche Maßnahmen hatten eine gewisse Wirkung."
+    },
+    {
+     "no": "Kort sagt er fraflytting et stort problem, men det finnes løsninger.",
+     "de": "Kurz gesagt ist Abwanderung ein großes Problem, aber es gibt Lösungen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist die erste Ursache?",
+     "options": [
+      "Wenige Jobs für Hochqualifizierte",
+      "Schlechtes Wetter",
+      "Hohe Mieten"
+     ],
+     "answer": "Wenige Jobs für Hochqualifizierte"
+    },
+    {
+     "q": "Welche Maßnahme wird genannt?",
+     "options": [
+      "Billige Grundstücke",
+      "Höhere Steuern",
+      "Neue Autobahnen"
+     ],
+     "answer": "Billige Grundstücke"
+    },
+    {
+     "q": "Wie ist der Schluss?",
+     "options": [
+      "Großes Problem, aber es gibt Lösungen",
+      "Es gibt keine Lösung",
+      "Kein Problem"
+     ],
+     "answer": "Großes Problem, aber es gibt Lösungen"
+    }
+   ]
+  },
+  {
+   "id": "B1-M28-L01-E02",
+   "type": "choose_word",
+   "sentence": "Mange jobber hjemme. ___ har fordeler og ulemper.",
+   "sentenceTranslation": "Viele arbeiten zu Hause. Das hat Vor- und Nachteile.",
+   "options": [
+    "Dette",
+    "Denne",
+    "Disse"
+   ],
+   "answer": "Dette",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E03",
+   "type": "choose_word",
+   "sentence": "___ utviklingen startet i 2020.",
+   "sentenceTranslation": "Diese Entwicklung begann 2020.",
+   "options": [
+    "Denne",
+    "Dette",
+    "Disse"
+   ],
+   "answer": "Denne",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E04",
+   "type": "choose_word",
+   "sentence": "___ tallene viser en klar tendens.",
+   "sentenceTranslation": "Diese Zahlen zeigen eine klare Tendenz.",
+   "options": [
+    "Disse",
+    "Denne",
+    "Dette"
+   ],
+   "answer": "Disse",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E05",
+   "type": "choose_word",
+   "sentence": "___ tiltak koster mye penger.",
+   "sentenceTranslation": "Solche Maßnahmen kosten viel Geld.",
+   "options": [
+    "Slike",
+    "Slik",
+    "Sånt"
+   ],
+   "answer": "Slike",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E06",
+   "type": "choose_word",
+   "sentence": "Dette ___ er vanskelig å løse.",
+   "sentenceTranslation": "Dieses Problem ist schwer zu lösen.",
+   "options": [
+    "problemet",
+    "problem",
+    "problemer"
+   ],
+   "answer": "problemet",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E07",
+   "type": "choose_word",
+   "sentence": "___ sagt: Vi trenger flere lærere.",
+   "sentenceTranslation": "Kurz gesagt: Wir brauchen mehr Lehrer.",
+   "options": [
+    "Kort",
+    "Kortere",
+    "Snart"
+   ],
+   "answer": "Kort",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E08",
+   "type": "choose_word",
+   "prompt": "Textaufbau",
+   "question": "Was gehört in die Einleitung?",
+   "questionLang": "de",
+   "options": [
+    "Das Thema vorstellen und Interesse wecken",
+    "Alle Details und Zahlen",
+    "Eine Zusammenfassung"
+   ],
+   "answer": "Das Thema vorstellen und Interesse wecken",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E09",
+   "type": "choose_word",
+   "prompt": "Textaufbau",
+   "question": "Wann beginnt man einen neuen Absatz?",
+   "questionLang": "de",
+   "options": [
+    "Bei einem neuen Gedanken",
+    "Nach jedem Satz",
+    "Nie"
+   ],
+   "answer": "Bei einem neuen Gedanken",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E10",
+   "type": "fix_error",
+   "question": "Denne problemet er stort.",
+   "accepted": [
+    "Dette problemet er stort."
+   ],
+   "errorKind": "gender",
+   "explanation": "Neutrum: dette.",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E11",
+   "type": "fix_error",
+   "question": "Disse tall er interessante.",
+   "accepted": [
+    "Disse tallene er interessante."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach disse: bestimmte Form.",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E12",
+   "type": "fix_error",
+   "question": "Dette utvikling er bra.",
+   "accepted": [
+    "Denne utviklingen er bra."
+   ],
+   "errorKind": "form",
+   "explanation": "Maskulin: denne + bestimmte Form.",
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E13",
+   "type": "translate_to_no",
+   "question": "Diese Entwicklung ist besorgniserregend.",
+   "accepted": [
+    "Denne utviklingen er bekymringsfull."
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E14",
+   "type": "translate_to_no",
+   "question": "Das ist ein aktuelles Thema.",
+   "accepted": [
+    "Det er et aktuelt tema.",
+    "Dette er et aktuelt tema."
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E15",
+   "type": "translate_to_no",
+   "question": "Schreib für jede Idee einen neuen Absatz.",
+   "accepted": [
+    "Skriv et nytt avsnitt for hver idé."
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E16",
+   "type": "translate_to_de",
+   "question": "Mange unge flytter til byene. Dette fører til at bygdene blir tomme.",
+   "accepted": [
+    "Viele junge Menschen ziehen in die Städte. Das führt dazu, dass die Dörfer leer werden."
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E17",
+   "type": "word_input",
+   "question": "Absatz",
+   "accepted": [
+    "avsnitt"
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E18",
+   "type": "word_input",
+   "question": "Maßnahme",
+   "accepted": [
+    "tiltak"
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E19",
+   "type": "word_input",
+   "question": "Einleitung",
+   "accepted": [
+    "innledning"
+   ],
+   "rule": "B1-avsnitt"
+  },
+  {
+   "id": "B1-M28-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Was versuchen einige Gemeinden?",
+   "audio": "Noen kommuner prøver å snu trenden med billige tomter og gratis barnehage.",
+   "options": [
+    "Den Trend umzukehren",
+    "Mehr Steuern einzunehmen",
+    "Schulen zu schließen"
+   ],
+   "answer": "Den Trend umzukehren"
+  },
+  {
+   "id": "B1-M28-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Was gilt besonders?",
+   "audio": "Dette gjelder særlig kultur og utdanning.",
+   "options": [
+    "Kultur und Bildung",
+    "Sport und Natur",
+    "Arbeit und Geld"
+   ],
+   "answer": "Kultur und Bildung"
+  },
+  {
+   "id": "B1-M28-L01-E22",
+   "type": "dictation",
+   "audio": "Denne utviklingen har flere årsaker.",
+   "explanation": "Diese Entwicklung hat mehrere Ursachen."
+  },
+  {
+   "id": "B1-M28-L01-E23",
+   "type": "dictation",
+   "audio": "Slike problemer kan løses med bedre planlegging.",
+   "explanation": "Solche Probleme können mit besserer Planung gelöst werden."
+  },
+  {
+   "id": "B1-M28-L01-E24",
+   "type": "write_essay",
+   "task": "Schreibe einen gegliederten Text (120–150 Wörter, drei Teile: Einleitung, Hauptteil mit zwei Absätzen, Schluss) zum Thema «Sollten Handys in der Schule verboten sein?». Benutze dette, denne/disse, slike und eine Einleitungs- und Schlussformel.",
+   "useWords": [
+    "i dag er … et aktuelt tema",
+    "dette",
+    "denne",
+    "slike",
+    "kort sagt"
+   ],
+   "sample": "I dag er mobilbruk i skolen et svært aktuelt tema. Mange skoler har allerede forbudt mobiler i timene. Er dette en god idé?\n\nPå den ene siden forstyrrer mobilen konsentrasjonen. Elevene sjekker meldinger og sosiale medier i stedet for å følge med. Denne distraksjonen kan gi dårligere resultater. Dessuten blir det mindre kontakt mellom elevene i friminuttene.\n\nPå den andre siden er mobilen et nyttig verktøy. Elevene kan søke informasjon, bruke ordbøker og lære å bruke teknologi på en fornuftig måte. Slike ferdigheter trenger de i arbeidslivet.\n\nKort sagt mener jeg at et totalforbud er for strengt. Skolen bør heller lage tydelige regler for når mobilen kan brukes.",
+   "criteria": [
+    "Klare Gliederung.",
+    "Verweiswörter korrekt.",
+    "Kohärenz."
+   ],
+   "minWords": 120
+  },
+  {
+   "id": "B1-M28-L01-E25",
+   "type": "speak_record",
+   "text": "Dette er et aktuelt tema. Denne utviklingen har flere årsaker.",
+   "translation": "Das ist ein aktuelles Thema. Diese Entwicklung hat mehrere Ursachen."
+  }
+ ]
+}

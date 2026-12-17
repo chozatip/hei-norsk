@@ -1345,31 +1345,102 @@
      "id": "B1-M26",
      "number": 26,
      "title": "Einführung in die norwegischen Dialekte",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M26-L01",
+       "title": "Bokmål og nynorsk"
+      },
+      {
+       "id": "B1-M26-L02",
+       "title": "Ka sa du? Dialekter i Norge"
+      },
+      {
+       "id": "B1-M26-L03",
+       "title": "Boka eller boken? Varianten im Bokmål"
+      }
+     ]
     },
     {
      "id": "B1-M27",
      "number": 27,
      "title": "Gespräche selbstständig führen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M27-L01",
+       "title": "Småprat: …, gjør du ikke?"
+      },
+      {
+       "id": "B1-M27-L02",
+       "title": "Så kjekt! Det mener du ikke!"
+      },
+      {
+       "id": "B1-M27-L03",
+       "title": "Apropos …: ein Gespräch lenken"
+      }
+     ]
     },
     {
      "id": "B1-M28",
      "number": 28,
      "title": "Zusammenhängende Texte schreiben",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M28-L01",
+       "title": "Innledning, hoveddel, avslutning"
+      },
+      {
+       "id": "B1-M28-L02",
+       "title": "Variert språk: lebendig erzählen"
+      },
+      {
+       "id": "B1-M28-L03",
+       "title": "Tall og statistikk: en rapport"
+      }
+     ]
     },
     {
      "id": "B1-M29",
      "number": 29,
      "title": "Umfassende Wiederholung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M29-L01",
+       "title": "Wiederholung: Zeiten, Konjunktiv, Passiv",
+       "kind": "review"
+      },
+      {
+       "id": "B1-M29-L02",
+       "title": "Wiederholung: Satzbau und Textbindung",
+       "kind": "review"
+      },
+      {
+       "id": "B1-M29-L03",
+       "title": "Wiederholung: Wortschatz und Kommunikation B1",
+       "kind": "review"
+      }
+     ]
     },
     {
      "id": "B1-M30",
      "number": 30,
      "title": "Abschlussprüfung B1",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M30-L01",
+       "title": "Abschlussprüfung B1: Lesen og lytting",
+       "kind": "review"
+      },
+      {
+       "id": "B1-M30-L02",
+       "title": "Abschlussprüfung B1: Grammatikk og ordforråd",
+       "kind": "review"
+      },
+      {
+       "id": "B1-M30-L03",
+       "title": "Abschlussprüfung B1: Skriving og muntlig",
+       "kind": "review"
+      }
+     ]
     }
    ]
   },
