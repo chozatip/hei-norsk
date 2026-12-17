@@ -1,0 +1,488 @@
+{
+ "id": "A2-M18-L01",
+ "level": "A2",
+ "module": 18,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "En tur til Nord-Norge: eine Reise planen",
+ "objectives": [
+  "Verkehrsmittel vergleichen und Fahrkarten kaufen",
+  "Reisezeiten und Verbindungen erfragen",
+  "Reisepläne beschreiben"
+ ],
+ "prerequisites": [
+  "A2-M17-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-reise",
+   "title": "Reisen: Wörter und Wendungen",
+   "explanation": [
+    "Mit Verkehrsmittel: ta toget / bussen / ferja / fly; reise med tog / med fly / med bil. Fliegen: fly til Tromsø.",
+    "Fahrkarte: en enkeltbillett (einfach), en tur-retur(-billett) (hin und zurück), en månedsbillett. Kaufen: kjøpe billett på nett / i appen.",
+    "Fragen: Når går neste tog til …? Hvor lang tid tar det? Må jeg bytte? (umsteigen) Fra hvilket spor / hvilken gate går det?",
+    "Hinkommen: komme fram (ankommen), være framme klokka … ; dra/reise fra … klokka …"
+   ],
+   "table": {
+    "head": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Hvor lang tid tar det?",
+      "Det tar sju timer."
+     ],
+     [
+      "Må jeg bytte?",
+      "Ja, du må bytte i Trondheim."
+     ],
+     [
+      "Når er toget framme?",
+      "Det er framme 16.40."
+     ],
+     [
+      "Hva koster en tur-retur?",
+      "Den koster 1 200 kroner."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi tar nattoget til Bodø.",
+     "de": "Wir nehmen den Nachtzug nach Bodø."
+    },
+    {
+     "no": "Hvor lang tid tar ferja?",
+     "de": "Wie lange dauert die Fähre?"
+    },
+    {
+     "no": "Jeg kjøpte billetten i appen.",
+     "de": "Ich habe die Fahrkarte in der App gekauft."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi kjører med fly.",
+     "right": "Vi flyr. / Vi reiser med fly.",
+     "why": "«kjøre» nur mit Auto/Bus als Fahrer."
+    },
+    {
+     "wrong": "Hvor lang tid trenger det?",
+     "right": "Hvor lang tid tar det?",
+     "why": "Dauer: ta tid."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "billett",
+   "gender": "m",
+   "translation": "Fahrkarte, Ticket",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "billetten",
+    "indefPl": "billetter",
+    "defPl": "billettene"
+   },
+   "example": "Har du kjøpt billett?",
+   "exampleTranslation": "Hast du ein Ticket gekauft?"
+  },
+  {
+   "word": "ferje",
+   "gender": "f",
+   "translation": "Fähre",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ferja",
+    "indefPl": "ferjer",
+    "defPl": "ferjene"
+   },
+   "example": "Ferja går hver time.",
+   "exampleTranslation": "Die Fähre fährt jede Stunde."
+  },
+  {
+   "word": "fly",
+   "gender": "n",
+   "translation": "Flugzeug",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flyet",
+    "indefPl": "fly",
+    "defPl": "flyene"
+   },
+   "example": "Flyet går klokka sju.",
+   "exampleTranslation": "Das Flugzeug geht um sieben."
+  },
+  {
+   "word": "spor",
+   "gender": "n",
+   "translation": "Gleis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sporet",
+    "indefPl": "spor",
+    "defPl": "sporene"
+   },
+   "example": "Toget går fra spor 3.",
+   "exampleTranslation": "Der Zug fährt von Gleis 3."
+  },
+  {
+   "word": "flyplass",
+   "gender": "m",
+   "translation": "Flughafen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "flyplassen",
+    "indefPl": "flyplasser",
+    "defPl": "flyplassene"
+   },
+   "example": "Vi tar flytoget til flyplassen.",
+   "exampleTranslation": "Wir nehmen den Flughafenzug zum Flughafen."
+  },
+  {
+   "word": "reise",
+   "gender": "f",
+   "translation": "Reise",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "reisa",
+    "indefPl": "reiser",
+    "defPl": "reisene",
+    "defSgAlt": "reisen"
+   },
+   "example": "God reise!",
+   "exampleTranslation": "Gute Reise!"
+  },
+  {
+   "word": "tur-retur",
+   "translation": "hin und zurück",
+   "partOfSpeech": "phrase",
+   "example": "En tur-retur til Bergen, takk.",
+   "exampleTranslation": "Einmal hin und zurück nach Bergen, bitte."
+  },
+  {
+   "word": "bytte",
+   "translation": "umsteigen; tauschen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bytter",
+    "preteritum": "byttet",
+    "perfektum": "har byttet"
+   },
+   "example": "Du må bytte i Trondheim.",
+   "exampleTranslation": "Du musst in Trondheim umsteigen."
+  },
+  {
+   "word": "fly",
+   "translation": "fliegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "flyr",
+    "preteritum": "fløy",
+    "perfektum": "har fløyet"
+   },
+   "example": "Vi flyr til Tromsø i morgen.",
+   "exampleTranslation": "Wir fliegen morgen nach Tromsø."
+  },
+  {
+   "word": "dra",
+   "translation": "fahren, aufbrechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "drar",
+    "preteritum": "dro",
+    "perfektum": "har dratt"
+   },
+   "example": "Vi drar klokka seks.",
+   "exampleTranslation": "Wir brechen um sechs auf."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor lang tid tar det med tog fra Oslo til Bergen?",
+   "de": "Wie lange dauert es mit dem Zug von Oslo nach Bergen?"
+  },
+  {
+   "no": "Det tar omtrent sju timer.",
+   "de": "Es dauert ungefähr sieben Stunden."
+  },
+  {
+   "no": "Vi flyr til Tromsø og tar Hurtigruten tilbake.",
+   "de": "Wir fliegen nach Tromsø und nehmen die Hurtigruten zurück."
+  },
+  {
+   "no": "Du må bytte buss i sentrum.",
+   "de": "Du musst im Zentrum den Bus wechseln."
+  },
+  {
+   "no": "Toget er framme klokka halv fem.",
+   "de": "Der Zug kommt um halb fünf an."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På Oslo S",
+   "situation": "Am Fahrkartenschalter.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Reisende",
+    "B": "Billettselger"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg skal til Trondheim i morgen. Når går togene?",
+     "translation": "Hallo, ich fahre morgen nach Trondheim. Wann fahren die Züge?"
+    },
+    {
+     "speaker": "B",
+     "text": "Det går et tog klokka 8.05 og et klokka 14.05.",
+     "translation": "Es fährt ein Zug um 8.05 und einer um 14.05."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvor lang tid tar det?",
+     "translation": "Wie lange dauert es?"
+    },
+    {
+     "speaker": "B",
+     "text": "Litt under sju timer. Du trenger ikke å bytte.",
+     "translation": "Knapp sieben Stunden. Du musst nicht umsteigen."
+    },
+    {
+     "speaker": "A",
+     "text": "Fint. Én tur-retur med det første toget, takk. Jeg kommer tilbake på søndag.",
+     "translation": "Gut. Einmal hin und zurück mit dem ersten Zug, bitte. Ich komme am Sonntag zurück."
+    },
+    {
+     "speaker": "B",
+     "text": "Det blir 1 400 kroner. Toget går fra spor 4.",
+     "translation": "Das macht 1 400 Kronen. Der Zug fährt von Gleis 4."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M18-L01-E01",
+   "type": "choose_word",
+   "sentence": "Hvor lang tid ___ det?",
+   "sentenceTranslation": "Wie lange dauert es?",
+   "options": [
+    "tar",
+    "trenger",
+    "varer seg"
+   ],
+   "answer": "tar",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E02",
+   "type": "choose_word",
+   "sentence": "Du må ___ i Trondheim.",
+   "sentenceTranslation": "Du musst in Trondheim umsteigen.",
+   "options": [
+    "bytte",
+    "stige",
+    "skifte om"
+   ],
+   "answer": "bytte",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E03",
+   "type": "choose_word",
+   "sentence": "Toget går fra ___ 4.",
+   "sentenceTranslation": "Der Zug fährt von Gleis 4.",
+   "options": [
+    "spor",
+    "gate",
+    "perrongen"
+   ],
+   "answer": "spor",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E04",
+   "type": "choose_word",
+   "sentence": "En ___ til Bergen, takk.",
+   "sentenceTranslation": "Einmal hin und zurück nach Bergen, bitte.",
+   "options": [
+    "tur-retur",
+    "enkel",
+    "retur-tur"
+   ],
+   "answer": "tur-retur",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi ___ til Tromsø i morgen.",
+   "sentenceTranslation": "Wir fliegen morgen nach Tromsø.",
+   "options": [
+    "flyr",
+    "kjører med fly",
+    "flyger"
+   ],
+   "answer": "flyr",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E06",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Det tar sju timer.",
+   "questionNote": "Frage nach der Dauer",
+   "accepted": [
+    "Hvor lang tid tar det?"
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E07",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Toget går klokka 8.05.",
+   "questionNote": "Frage nach der Zeit",
+   "accepted": [
+    "Når går toget?"
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E08",
+   "type": "fix_error",
+   "question": "Hvor lang tid trenger toget?",
+   "accepted": [
+    "Hvor lang tid tar toget?"
+   ],
+   "errorKind": "word",
+   "explanation": "Dauer: ta.",
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E09",
+   "type": "translate_to_no",
+   "question": "Wie lange dauert die Fähre?",
+   "accepted": [
+    "Hvor lang tid tar ferja?"
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E10",
+   "type": "translate_to_no",
+   "question": "Muss ich umsteigen?",
+   "accepted": [
+    "Må jeg bytte?"
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E11",
+   "type": "translate_to_no",
+   "question": "Wir nehmen den Nachtzug nach Bodø.",
+   "accepted": [
+    "Vi tar nattoget til Bodø."
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E12",
+   "type": "translate_to_no",
+   "question": "Der Zug kommt um halb fünf an.",
+   "accepted": [
+    "Toget er framme klokka halv fem.",
+    "Toget kommer fram klokka halv fem."
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E13",
+   "type": "translate_to_de",
+   "question": "Jeg kjøpte billetten i appen.",
+   "accepted": [
+    "Ich habe die Fahrkarte in der App gekauft."
+   ],
+   "rule": "A2-reise"
+  },
+  {
+   "id": "A2-M18-L01-E14",
+   "type": "listen_choice",
+   "prompt": "Wann fährt der erste Zug?",
+   "audio": "Det går et tog klokka 8.05 og et klokka 14.05.",
+   "options": [
+    "8.05",
+    "14.05",
+    "8.50"
+   ],
+   "answer": "8.05"
+  },
+  {
+   "id": "A2-M18-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Von welchem Gleis fährt der Zug?",
+   "audio": "Toget går fra spor 4.",
+   "options": [
+    "Gleis 4",
+    "Gleis 14",
+    "Gleis 5"
+   ],
+   "answer": "Gleis 4"
+  },
+  {
+   "id": "A2-M18-L01-E16",
+   "type": "listen_input",
+   "prompt": "Wie viel kostet die Fahrkarte? (Zahl)",
+   "audio": "Det blir 1 400 kroner.",
+   "accepted": [
+    "1400",
+    "1 400",
+    "tusen fire hundre"
+   ]
+  },
+  {
+   "id": "A2-M18-L01-E17",
+   "type": "dictation",
+   "audio": "Hvor lang tid tar det med tog fra Oslo til Bergen?",
+   "explanation": "Wie lange dauert es mit dem Zug von Oslo nach Bergen?"
+  },
+  {
+   "id": "A2-M18-L01-E18",
+   "type": "dictation",
+   "audio": "Du må bytte buss i sentrum.",
+   "explanation": "Du musst im Zentrum den Bus wechseln."
+  },
+  {
+   "id": "A2-M18-L01-E19",
+   "type": "open_question",
+   "task": "Plane eine Reise in Norwegen (5–6 Sätze): wohin, mit welchem Verkehrsmittel, wie lange es dauert, ob man umsteigen muss, was du dort machen willst.",
+   "useWords": [
+    "vi skal reise til",
+    "vi tar",
+    "det tar",
+    "vi må bytte",
+    "vi er framme",
+    "vi har tenkt å"
+   ],
+   "sample": "I påsken skal vi reise til Lofoten. Vi flyr fra Oslo til Bodø. Det tar halvannen time. I Bodø må vi bytte til ferja. Vi er framme i Moskenes om kvelden. Vi har tenkt å gå på tur og fiske.",
+   "criteria": [
+    "Verkehrsmittel richtig (ta, fly, reise med).",
+    "Zukunft mit skal / Präsens."
+   ]
+  },
+  {
+   "id": "A2-M18-L01-E20",
+   "type": "speak_record",
+   "text": "Hvor lang tid tar det, og må jeg bytte?",
+   "translation": "Wie lange dauert es, und muss ich umsteigen?"
+  }
+ ]
+}

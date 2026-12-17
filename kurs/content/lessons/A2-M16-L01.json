@@ -1,0 +1,612 @@
+{
+ "id": "A2-M16-L01",
+ "level": "A2",
+ "module": 16,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Jeg har vondt i hodet: Körper und Beschwerden",
+ "objectives": [
+  "Körperteile benennen",
+  "Schmerzen und Symptome beschreiben",
+  "Sagen, wie es einem geht"
+ ],
+ "prerequisites": [
+  "A2-M15-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-vondt",
+   "title": "Schmerzen und Symptome",
+   "explanation": [
+    "Schmerzen: ha vondt i + Körperteil (bestimmt): Jeg har vondt i hodet / i magen / i ryggen. Frage: Hvor har du vondt?",
+    "Symptome mit «ha»: ha feber, ha hoste (Husten), ha snue (Schnupfen), ha kvalme (Übelkeit).",
+    "Zustände mit «være»: være syk, være forkjølet (erkältet), være svimmel (schwindlig), være sliten.",
+    "Gefühl: Jeg føler meg dårlig / bedre. Hvordan føler du deg? – Det går bedre."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "Jeg har vondt i hodet.",
+      "Ich habe Kopfschmerzen."
+     ],
+     [
+      "Jeg har vondt i halsen.",
+      "Ich habe Halsschmerzen."
+     ],
+     [
+      "Jeg har feber.",
+      "Ich habe Fieber."
+     ],
+     [
+      "Jeg er forkjølet.",
+      "Ich bin erkältet."
+     ],
+     [
+      "Jeg er svimmel.",
+      "Mir ist schwindlig."
+     ],
+     [
+      "Jeg har kvalme.",
+      "Mir ist übel."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg har hatt vondt i ryggen i tre dager.",
+     "de": "Ich habe seit drei Tagen Rückenschmerzen."
+    },
+    {
+     "no": "Barnet har feber og hoste.",
+     "de": "Das Kind hat Fieber und Husten."
+    },
+    {
+     "no": "Hun er forkjølet og blir hjemme.",
+     "de": "Sie ist erkältet und bleibt zu Hause."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har hodepine i hodet.",
+     "right": "Jeg har vondt i hodet.",
+     "why": "vondt i + Körperteil (oder: Jeg har hodepine)."
+    },
+    {
+     "wrong": "Jeg er feber.",
+     "right": "Jeg har feber.",
+     "why": "feber mit «ha»."
+    },
+    {
+     "wrong": "Jeg har vondt i min rygg.",
+     "right": "Jeg har vondt i ryggen.",
+     "why": "Körperteile meist bestimmt, ohne Possessiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hode",
+   "gender": "n",
+   "translation": "Kopf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hodet",
+    "indefPl": "hoder",
+    "defPl": "hodene"
+   },
+   "example": "Jeg har vondt i hodet.",
+   "exampleTranslation": "Ich habe Kopfschmerzen."
+  },
+  {
+   "word": "hals",
+   "gender": "m",
+   "translation": "Hals",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "halsen",
+    "indefPl": "halser",
+    "defPl": "halsene"
+   },
+   "example": "Halsen er sår.",
+   "exampleTranslation": "Der Hals tut weh."
+  },
+  {
+   "word": "mage",
+   "gender": "m",
+   "translation": "Bauch, Magen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "magen",
+    "indefPl": "mager",
+    "defPl": "magene"
+   },
+   "example": "Jeg har vondt i magen.",
+   "exampleTranslation": "Ich habe Bauchschmerzen."
+  },
+  {
+   "word": "rygg",
+   "gender": "m",
+   "translation": "Rücken",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ryggen",
+    "indefPl": "rygger",
+    "defPl": "ryggene"
+   },
+   "example": "Ryggen min er stiv.",
+   "exampleTranslation": "Mein Rücken ist steif."
+  },
+  {
+   "word": "arm",
+   "gender": "m",
+   "translation": "Arm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "armen",
+    "indefPl": "armer",
+    "defPl": "armene"
+   },
+   "example": "Han brakk armen.",
+   "exampleTranslation": "Er hat sich den Arm gebrochen."
+  },
+  {
+   "word": "bein",
+   "gender": "n",
+   "translation": "Bein; Knochen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "beinet",
+    "indefPl": "bein",
+    "defPl": "beina"
+   },
+   "example": "Hun har vondt i beinet.",
+   "exampleTranslation": "Ihr tut das Bein weh."
+  },
+  {
+   "word": "fot",
+   "gender": "m",
+   "translation": "Fuß",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "foten",
+    "indefPl": "føtter",
+    "defPl": "føttene"
+   },
+   "example": "Jeg har vondt i foten.",
+   "exampleTranslation": "Mir tut der Fuß weh."
+  },
+  {
+   "word": "hånd",
+   "gender": "f",
+   "translation": "Hand",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "hånda",
+    "indefPl": "hender",
+    "defPl": "hendene"
+   },
+   "example": "Vask hendene!",
+   "exampleTranslation": "Wasch dir die Hände!"
+  },
+  {
+   "word": "øre",
+   "gender": "n",
+   "translation": "Ohr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "øret",
+    "indefPl": "ører",
+    "defPl": "ørene"
+   },
+   "example": "Barnet har vondt i øret.",
+   "exampleTranslation": "Das Kind hat Ohrenschmerzen."
+  },
+  {
+   "word": "tann",
+   "gender": "f",
+   "translation": "Zahn",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tanna",
+    "indefPl": "tenner",
+    "defPl": "tennene"
+   },
+   "example": "Jeg har vondt i en tann.",
+   "exampleTranslation": "Ich habe Zahnschmerzen."
+  },
+  {
+   "word": "feber",
+   "gender": "m",
+   "translation": "Fieber",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hun har høy feber.",
+   "exampleTranslation": "Sie hat hohes Fieber."
+  },
+  {
+   "word": "hoste",
+   "gender": "m",
+   "translation": "Husten",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg har hatt hoste i en uke.",
+   "exampleTranslation": "Ich habe seit einer Woche Husten."
+  },
+  {
+   "word": "kvalme",
+   "gender": "m",
+   "translation": "Übelkeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg har kvalme.",
+   "exampleTranslation": "Mir ist übel."
+  },
+  {
+   "word": "forkjølet",
+   "translation": "erkältet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forkjølet",
+    "plural": "forkjølete"
+   },
+   "example": "Jeg er forkjølet.",
+   "exampleTranslation": "Ich bin erkältet."
+  },
+  {
+   "word": "svimmel",
+   "translation": "schwindlig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "svimmelt",
+    "plural": "svimle"
+   },
+   "example": "Jeg er litt svimmel.",
+   "exampleTranslation": "Mir ist etwas schwindlig."
+  },
+  {
+   "word": "vond",
+   "translation": "schmerzhaft, schlimm",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "vondt",
+    "plural": "vonde"
+   },
+   "example": "Det gjør vondt!",
+   "exampleTranslation": "Das tut weh!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvor har du vondt? – Her, i magen.",
+   "de": "Wo tut es weh? – Hier, im Bauch."
+  },
+  {
+   "no": "Det gjør vondt når jeg svelger.",
+   "de": "Es tut weh, wenn ich schlucke."
+  },
+  {
+   "no": "Jeg har hatt hoste i over en uke.",
+   "de": "Ich habe seit über einer Woche Husten."
+  },
+  {
+   "no": "Han føler seg mye bedre i dag.",
+   "de": "Er fühlt sich heute viel besser."
+  },
+  {
+   "no": "Barna er forkjølet igjen.",
+   "de": "Die Kinder sind schon wieder erkältet."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Syk",
+   "situation": "Eine Frau ruft am Morgen ihre Kollegin an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mette",
+    "B": "Hanne"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei Hanne, det er Mette. Jeg kommer ikke på jobb i dag.",
+     "translation": "Hallo Hanne, hier ist Mette. Ich komme heute nicht zur Arbeit."
+    },
+    {
+     "speaker": "B",
+     "text": "Å nei, er du syk?",
+     "translation": "Oh nein, bist du krank?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, jeg har feber og vondt i halsen. Jeg er helt slapp.",
+     "translation": "Ja, ich habe Fieber und Halsschmerzen. Ich bin völlig schlapp."
+    },
+    {
+     "speaker": "B",
+     "text": "Stakkars deg. Har du hoste også?",
+     "translation": "Du Arme. Hast du auch Husten?"
+    },
+    {
+     "speaker": "A",
+     "text": "Litt. Jeg tror det er influensa.",
+     "translation": "Ein bisschen. Ich glaube, es ist Grippe."
+    },
+    {
+     "speaker": "B",
+     "text": "Bli i senga og drikk mye vann. God bedring!",
+     "translation": "Bleib im Bett und trink viel Wasser. Gute Besserung!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M16-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har vondt i ___.",
+   "sentenceTranslation": "Ich habe Kopfschmerzen.",
+   "options": [
+    "hodet",
+    "hode",
+    "mitt hode"
+   ],
+   "answer": "hodet",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E02",
+   "type": "choose_word",
+   "sentence": "Barnet ___ feber.",
+   "sentenceTranslation": "Das Kind hat Fieber.",
+   "options": [
+    "har",
+    "er",
+    "blir"
+   ],
+   "answer": "har",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E03",
+   "type": "choose_word",
+   "sentence": "Jeg ___ forkjølet.",
+   "sentenceTranslation": "Ich bin erkältet.",
+   "options": [
+    "er",
+    "har",
+    "føler"
+   ],
+   "answer": "er",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E04",
+   "type": "choose_word",
+   "sentence": "Det gjør ___ når jeg går.",
+   "sentenceTranslation": "Es tut weh, wenn ich gehe.",
+   "options": [
+    "vondt",
+    "vond",
+    "vonde"
+   ],
+   "answer": "vondt",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E05",
+   "type": "noun_form",
+   "question": "fot",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "føtter"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E06",
+   "type": "noun_form",
+   "question": "hånd",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "hender"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E07",
+   "type": "noun_form",
+   "question": "tann",
+   "questionNote": "unbestimmt Plural",
+   "accepted": [
+    "tenner"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E08",
+   "type": "word_input",
+   "question": "Kopf",
+   "accepted": [
+    "hode"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E09",
+   "type": "word_input",
+   "question": "Rücken",
+   "accepted": [
+    "rygg"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E10",
+   "type": "word_input",
+   "question": "Hals",
+   "accepted": [
+    "hals"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg er feber.",
+   "accepted": [
+    "Jeg har feber."
+   ],
+   "errorKind": "word",
+   "explanation": "Fieber mit «ha».",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E12",
+   "type": "fix_error",
+   "question": "Jeg har vondt i min mage.",
+   "accepted": [
+    "Jeg har vondt i magen."
+   ],
+   "errorKind": "form",
+   "explanation": "Körperteil bestimmt, ohne Possessiv.",
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe Halsschmerzen.",
+   "accepted": [
+    "Jeg har vondt i halsen."
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E14",
+   "type": "translate_to_no",
+   "question": "Mir ist schwindlig.",
+   "accepted": [
+    "Jeg er svimmel.",
+    "Jeg føler meg svimmel."
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E15",
+   "type": "translate_to_no",
+   "question": "Ich habe seit drei Tagen Rückenschmerzen.",
+   "accepted": [
+    "Jeg har hatt vondt i ryggen i tre dager."
+   ],
+   "rule": "A2-vondt",
+   "hints": [
+    {
+     "match": "har vondt i ryggen i tre",
+     "kind": "tense",
+     "explanation": "Dauer bis jetzt: Perfekt (har hatt)."
+    }
+   ]
+  },
+  {
+   "id": "A2-M16-L01-E16",
+   "type": "translate_to_no",
+   "question": "Gute Besserung!",
+   "accepted": [
+    "God bedring!"
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E17",
+   "type": "translate_to_de",
+   "question": "Det gjør vondt når jeg svelger.",
+   "accepted": [
+    "Es tut weh, wenn ich schlucke."
+   ],
+   "rule": "A2-vondt"
+  },
+  {
+   "id": "A2-M16-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Welche Beschwerden hat Mette?",
+   "audio": "Ja, jeg har feber og vondt i halsen.",
+   "options": [
+    "Fieber und Halsschmerzen",
+    "Bauchschmerzen",
+    "Rückenschmerzen"
+   ],
+   "answer": "Fieber und Halsschmerzen"
+  },
+  {
+   "id": "A2-M16-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was rät Hanne?",
+   "audio": "Bli i senga og drikk mye vann.",
+   "options": [
+    "Im Bett bleiben und viel trinken",
+    "Zum Arzt gehen",
+    "Tabletten nehmen"
+   ],
+   "answer": "Im Bett bleiben und viel trinken"
+  },
+  {
+   "id": "A2-M16-L01-E20",
+   "type": "listen_input",
+   "prompt": "Welcher Körperteil? Schreibe das Wort.",
+   "audio": "ryggen",
+   "accepted": [
+    "ryggen",
+    "rygg"
+   ]
+  },
+  {
+   "id": "A2-M16-L01-E21",
+   "type": "dictation",
+   "audio": "Hvor har du vondt? – Her, i magen.",
+   "explanation": "Wo tut es weh? – Hier, im Bauch."
+  },
+  {
+   "id": "A2-M16-L01-E22",
+   "type": "dictation",
+   "audio": "Barna er forkjølet igjen.",
+   "explanation": "Die Kinder sind schon wieder erkältet."
+  },
+  {
+   "id": "A2-M16-L01-E23",
+   "type": "write_message",
+   "task": "Du bist krank. Schreibe deiner Chefin eine kurze Nachricht: was dir fehlt, seit wann, und dass du heute nicht kommst.",
+   "useWords": [
+    "jeg er syk",
+    "jeg har feber",
+    "vondt i",
+    "i dag",
+    "i morgen"
+   ],
+   "sample": "Hei Kari! Jeg er dessverre syk i dag. Jeg har hatt feber siden i går kveld og har vondt i halsen. Jeg blir hjemme i dag og gir beskjed i morgen tidlig. Hilsen Jonas",
+   "criteria": [
+    "vondt i + bestimmter Körperteil.",
+    "ha feber, være syk.",
+    "Perfekt für «seit»."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M16-L01-E24",
+   "type": "speak_record",
+   "text": "Jeg har feber og vondt i halsen.",
+   "translation": "Ich habe Fieber und Halsschmerzen."
+  }
+ ]
+}

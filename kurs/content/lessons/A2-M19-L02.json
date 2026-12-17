@@ -1,0 +1,462 @@
+{
+ "id": "A2-M19-L02",
+ "level": "A2",
+ "module": 19,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Naboer og husordensregler",
+ "objectives": [
+  "Hausregeln und Mülltrennung verstehen",
+  "Höflich mit Nachbarn ein Problem ansprechen",
+  "Sich entschuldigen und einen Kompromiss finden"
+ ],
+ "prerequisites": [
+  "A2-M19-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-nabo",
+   "title": "Regeln und höfliche Beschwerden",
+   "explanation": [
+    "Regeln: Det er ikke lov å … (Es ist nicht erlaubt, …). Man må … / Man skal … Det skal være ro etter klokka 23 (Ruhe nach 23 Uhr).",
+    "man = man: Man sorterer søppel i Norge.",
+    "Höflich beschweren: Unnskyld at jeg forstyrrer, men … (Entschuldige die Störung, aber …). Kunne du være så snill å …? (Wärst du so nett, …?)",
+    "Entschuldigen: Beklager! Det var ikke meningen. (Das war nicht meine Absicht.) Det skal ikke skje igjen."
+   ],
+   "examples": [
+    {
+     "no": "Kunne du være så snill å skru ned musikken?",
+     "de": "Wärst du so nett, die Musik leiser zu machen?"
+    },
+    {
+     "no": "Det er ikke lov å sykle i gården.",
+     "de": "Im Hof ist Radfahren nicht erlaubt."
+    },
+    {
+     "no": "Beklager, det var ikke meningen.",
+     "de": "Entschuldigung, das war nicht meine Absicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kunne du være så snill og skru ned?",
+     "right": "Kunne du være så snill å skru ned?",
+     "why": "Schriftsprache: å + Infinitiv (og hört man auch)."
+    },
+    {
+     "wrong": "Det er ikke lov sykle.",
+     "right": "Det er ikke lov å sykle.",
+     "why": "lov å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "søppel",
+   "gender": "n",
+   "translation": "Müll",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Søppelet hentes på tirsdag.",
+   "exampleTranslation": "Der Müll wird am Dienstag abgeholt."
+  },
+  {
+   "word": "matavfall",
+   "gender": "n",
+   "translation": "Bioabfall",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Matavfall skal i grønn pose.",
+   "exampleTranslation": "Bioabfall kommt in die grüne Tüte."
+  },
+  {
+   "word": "pose",
+   "gender": "m",
+   "translation": "Tüte, Beutel",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "posen",
+    "indefPl": "poser",
+    "defPl": "posene"
+   },
+   "example": "Plast skal i egen pose.",
+   "exampleTranslation": "Plastik kommt in eine eigene Tüte."
+  },
+  {
+   "word": "dugnad",
+   "gender": "m",
+   "translation": "gemeinsame freiwillige Arbeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dugnaden",
+    "indefPl": "dugnader",
+    "defPl": "dugnadene"
+   },
+   "example": "På lørdag er det dugnad i borettslaget.",
+   "exampleTranslation": "Am Samstag ist Gemeinschaftsarbeit in der Wohnanlage."
+  },
+  {
+   "word": "borettslag",
+   "gender": "n",
+   "translation": "Wohnungsgenossenschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "borettslaget",
+    "indefPl": "borettslag",
+    "defPl": "borettslagene"
+   },
+   "example": "Vi bor i et borettslag.",
+   "exampleTranslation": "Wir wohnen in einer Wohnungsgenossenschaft."
+  },
+  {
+   "word": "gård",
+   "gender": "m",
+   "translation": "Hof; Bauernhof",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gården",
+    "indefPl": "gårder",
+    "defPl": "gårdene"
+   },
+   "example": "Barna leker i gården.",
+   "exampleTranslation": "Die Kinder spielen im Hof."
+  },
+  {
+   "word": "ro",
+   "gender": "m",
+   "translation": "Ruhe",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det skal være ro etter klokka elleve.",
+   "exampleTranslation": "Ab elf Uhr soll Ruhe sein."
+  },
+  {
+   "word": "sortere",
+   "translation": "sortieren, trennen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sorterer",
+    "preteritum": "sorterte",
+    "perfektum": "har sortert"
+   },
+   "example": "Vi sorterer plast og papir.",
+   "exampleTranslation": "Wir trennen Plastik und Papier."
+  },
+  {
+   "word": "forstyrre",
+   "translation": "stören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forstyrrer",
+    "preteritum": "forstyrret",
+    "perfektum": "har forstyrret"
+   },
+   "example": "Unnskyld at jeg forstyrrer.",
+   "exampleTranslation": "Entschuldige die Störung."
+  },
+  {
+   "word": "skru ned",
+   "translation": "leiser drehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skrur ned",
+    "preteritum": "skrudde ned",
+    "perfektum": "har skrudd ned"
+   },
+   "example": "Kan du skru ned musikken?",
+   "exampleTranslation": "Kannst du die Musik leiser machen?"
+  },
+  {
+   "word": "klage",
+   "translation": "sich beschweren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "klager",
+    "preteritum": "klaget",
+    "perfektum": "har klaget"
+   },
+   "example": "Naboen klaget på bråket.",
+   "exampleTranslation": "Der Nachbar hat sich über den Lärm beschwert."
+  }
+ ],
+ "examples": [
+  {
+   "no": "I Norge sorterer man søppel: matavfall, plast, papir og restavfall.",
+   "de": "In Norwegen trennt man den Müll: Bioabfall, Plastik, Papier und Restmüll."
+  },
+  {
+   "no": "Unnskyld at jeg forstyrrer, men hunden din bjeffer hele dagen.",
+   "de": "Entschuldige die Störung, aber dein Hund bellt den ganzen Tag."
+  },
+  {
+   "no": "Det er dugnad på lørdag – alle må hjelpe til.",
+   "de": "Am Samstag ist Gemeinschaftsarbeit – alle müssen mithelfen."
+  },
+  {
+   "no": "Det er ikke lov å grille på balkongen.",
+   "de": "Auf dem Balkon darf man nicht grillen."
+  },
+  {
+   "no": "Det skal ikke skje igjen.",
+   "de": "Das wird nicht wieder vorkommen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bråk om natta",
+   "situation": "Eine Nachbarin klingelt am Sonntagvormittag.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Nabo",
+    "B": "Student"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, unnskyld at jeg forstyrrer. Jeg bor i etasjen under.",
+     "translation": "Hallo, entschuldige die Störung. Ich wohne im Stockwerk darunter."
+    },
+    {
+     "speaker": "B",
+     "text": "Hei! Er det noe galt?",
+     "translation": "Hallo! Stimmt etwas nicht?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det var veldig mye bråk her i natt, til klokka tre. Jeg måtte opp klokka seks.",
+     "translation": "Es war heute Nacht sehr laut hier, bis drei Uhr. Ich musste um sechs aufstehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Å, beklager! Vi hadde fest. Det var ikke meningen å vekke deg.",
+     "translation": "Oh, Entschuldigung! Wir hatten eine Party. Es war nicht unsere Absicht, dich zu wecken."
+    },
+    {
+     "speaker": "A",
+     "text": "Det går fint én gang, men det skal være ro etter elleve.",
+     "translation": "Einmal ist das okay, aber nach elf soll Ruhe sein."
+    },
+    {
+     "speaker": "B",
+     "text": "Det skal ikke skje igjen. Neste gang sier vi fra på forhånd.",
+     "translation": "Das wird nicht wieder vorkommen. Nächstes Mal sagen wir vorher Bescheid."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M19-L02-E01",
+   "type": "choose_word",
+   "sentence": "Det er ikke lov ___ grille på balkongen.",
+   "sentenceTranslation": "Auf dem Balkon darf man nicht grillen.",
+   "options": [
+    "å",
+    "–",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E02",
+   "type": "choose_word",
+   "sentence": "Unnskyld at jeg ___.",
+   "sentenceTranslation": "Entschuldige die Störung.",
+   "options": [
+    "forstyrrer",
+    "forstyrre",
+    "stopper"
+   ],
+   "answer": "forstyrrer",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E03",
+   "type": "choose_word",
+   "sentence": "Kunne du være så snill å ___ ned musikken?",
+   "sentenceTranslation": "Wärst du so nett, die Musik leiser zu machen?",
+   "options": [
+    "skru",
+    "skrur",
+    "skrudd"
+   ],
+   "answer": "skru",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E04",
+   "type": "choose_word",
+   "sentence": "Matavfall skal i den grønne ___.",
+   "sentenceTranslation": "Bioabfall kommt in die grüne Tüte.",
+   "options": [
+    "posen",
+    "pose",
+    "poser"
+   ],
+   "answer": "posen",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E05",
+   "type": "choose_word",
+   "sentence": "I Norge sorterer ___ søppel.",
+   "sentenceTranslation": "In Norwegen trennt man den Müll.",
+   "options": [
+    "man",
+    "en man",
+    "de man"
+   ],
+   "answer": "man",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Det var mye bråk i natt.",
+     "translation": "Es war heute Nacht sehr laut."
+    }
+   ],
+   "options": [
+    "Beklager, det var ikke meningen.",
+    "Beklager, det var ikke min mening.",
+    "Takk, det var en fin fest."
+   ],
+   "answer": "Beklager, det var ikke meningen.",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E07",
+   "type": "fix_error",
+   "question": "Det er ikke lov sykle her.",
+   "accepted": [
+    "Det er ikke lov å sykle her."
+   ],
+   "errorKind": "missing",
+   "explanation": "lov å + Infinitiv.",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E08",
+   "type": "translate_to_no",
+   "question": "Entschuldige die Störung, aber die Musik ist sehr laut.",
+   "accepted": [
+    "Unnskyld at jeg forstyrrer, men musikken er veldig høy.",
+    "Unnskyld at jeg forstyrrer, men musikken er veldig høylytt."
+   ],
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E09",
+   "type": "translate_to_no",
+   "question": "Das wird nicht wieder vorkommen.",
+   "accepted": [
+    "Det skal ikke skje igjen."
+   ],
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E10",
+   "type": "translate_to_no",
+   "question": "Wir trennen Plastik und Papier.",
+   "accepted": [
+    "Vi sorterer plast og papir."
+   ],
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E11",
+   "type": "translate_to_de",
+   "question": "Det er dugnad på lørdag – alle må hjelpe til.",
+   "accepted": [
+    "Am Samstag ist Gemeinschaftsarbeit – alle müssen mithelfen.",
+    "Am Samstag ist Dugnad – alle müssen helfen."
+   ],
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E12",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Was ist ein «dugnad»?",
+   "questionLang": "de",
+   "options": [
+    "Gemeinsame freiwillige Arbeit, z. B. im Hof",
+    "Ein Fest der Nachbarn",
+    "Eine Hausversammlung mit Strafen"
+   ],
+   "answer": "Gemeinsame freiwillige Arbeit, z. B. im Hof",
+   "rule": "A2-nabo"
+  },
+  {
+   "id": "A2-M19-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Bis wann war es laut?",
+   "audio": "Det var veldig mye bråk her i natt, til klokka tre.",
+   "options": [
+    "Bis drei Uhr",
+    "Bis elf Uhr",
+    "Bis sechs Uhr"
+   ],
+   "answer": "Bis drei Uhr"
+  },
+  {
+   "id": "A2-M19-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Was versprechen die Studenten?",
+   "audio": "Neste gang sier vi fra på forhånd.",
+   "options": [
+    "Vorher Bescheid zu sagen",
+    "Keine Partys mehr",
+    "Leiser zu sein"
+   ],
+   "answer": "Vorher Bescheid zu sagen"
+  },
+  {
+   "id": "A2-M19-L02-E15",
+   "type": "dictation",
+   "audio": "Det er ikke lov å grille på balkongen.",
+   "explanation": "Auf dem Balkon darf man nicht grillen."
+  },
+  {
+   "id": "A2-M19-L02-E16",
+   "type": "dictation",
+   "audio": "Unnskyld at jeg forstyrrer, men hunden din bjeffer hele dagen.",
+   "explanation": "Entschuldige die Störung, aber dein Hund bellt den ganzen Tag."
+  },
+  {
+   "id": "A2-M19-L02-E17",
+   "type": "write_message",
+   "task": "Schreibe eine höfliche Nachricht an deinen Nachbarn: Sein Fahrrad steht immer vor deiner Tür. Bitte ihn freundlich, es woanders abzustellen.",
+   "useWords": [
+    "unnskyld at jeg",
+    "kunne du være så snill å",
+    "det er ikke lov å",
+    "takk på forhånd"
+   ],
+   "sample": "Hei! Unnskyld at jeg forstyrrer. Sykkelen din står ofte foran døra mi, og det er vanskelig å komme inn med barnevogna. Kunne du være så snill å sette den i sykkelboden? Det er egentlig ikke lov å ha sykler i gangen. Takk på forhånd! Hilsen Lina, 2. etasje",
+   "criteria": [
+    "Höflicher Ton.",
+    "å + Infinitiv nach «snill» und «lov»."
+   ],
+   "minWords": 35
+  },
+  {
+   "id": "A2-M19-L02-E18",
+   "type": "speak_record",
+   "text": "Unnskyld at jeg forstyrrer, men kunne du være så snill å skru ned musikken?",
+   "translation": "Entschuldige die Störung, aber wärst du so nett, die Musik leiser zu machen?"
+  }
+ ]
+}

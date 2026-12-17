@@ -1,0 +1,481 @@
+{
+ "id": "A2-M15-L02",
+ "level": "A2",
+ "module": 15,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Zeitpräpositionen: i, på, om, for … siden",
+ "objectives": [
+  "Zeitpräpositionen für Vergangenheit, Gegenwart und Zukunft richtig wählen",
+  "i, på, om, til, fra … til, i løpet av, innen benutzen",
+  "Typische Fehler mit «in» und «vor» vermeiden"
+ ],
+ "prerequisites": [
+  "A2-M15-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-tidsprep2",
+   "title": "Zeitangaben im Überblick",
+   "explanation": [
+    "Jahre, Monate, Jahreszeiten, Feste: i 2020, i mai, i sommer (dieser Sommer), om sommeren (immer im Sommer), i jula / i påsken.",
+    "Wochentage: på mandag (dieser Montag), på mandager / om mandagen (montags immer), i helga (am/dieses Wochenende).",
+    "Dauer: i to timer (zwei Stunden lang). Zukunft «in»: om to timer. Vergangenheit «vor»: for to timer siden.",
+    "i løpet av = im Laufe von, innerhalb: i løpet av dagen. innen = bis spätestens: innen fredag. fra … til = von … bis: fra ni til fire.",
+    "i går, i dag, i morgen, i kveld, i natt, i morges (heute früh, vergangen), i ettermiddag."
+   ],
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "in zwei Wochen",
+      "om to uker"
+     ],
+     [
+      "vor zwei Wochen",
+      "for to uker siden"
+     ],
+     [
+      "zwei Wochen lang",
+      "i to uker"
+     ],
+     [
+      "innerhalb einer Woche",
+      "i løpet av en uke"
+     ],
+     [
+      "bis spätestens Freitag",
+      "innen fredag"
+     ],
+     [
+      "montags",
+      "på mandager / om mandagen"
+     ],
+     [
+      "im Sommer (immer)",
+      "om sommeren"
+     ],
+     [
+      "im Mai",
+      "i mai"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi flyttet hit for tre år siden.",
+     "de": "Wir sind vor drei Jahren hierher gezogen."
+    },
+    {
+     "no": "Søknaden må sendes innen fredag.",
+     "de": "Die Bewerbung muss bis Freitag abgeschickt werden."
+    },
+    {
+     "no": "Jeg jobber fra ni til fire.",
+     "de": "Ich arbeite von neun bis vier."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "i to uker (= in zwei Wochen)",
+     "right": "om to uker",
+     "why": "Zukunft «in» = om."
+    },
+    {
+     "wrong": "før to år",
+     "right": "for to år siden",
+     "why": "«vor» (zeitlich) = for … siden."
+    },
+    {
+     "wrong": "på mai",
+     "right": "i mai",
+     "why": "Monate: i."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "i løpet av",
+   "translation": "im Laufe von, innerhalb",
+   "partOfSpeech": "preposition",
+   "example": "Jeg ringer i løpet av dagen.",
+   "exampleTranslation": "Ich rufe im Laufe des Tages an."
+  },
+  {
+   "word": "innen",
+   "translation": "bis (spätestens)",
+   "partOfSpeech": "preposition",
+   "example": "Svar innen mandag.",
+   "exampleTranslation": "Antworte bis Montag."
+  },
+  {
+   "word": "i morges",
+   "translation": "heute früh (vergangen)",
+   "partOfSpeech": "adverb",
+   "example": "I morges regnet det.",
+   "exampleTranslation": "Heute früh hat es geregnet."
+  },
+  {
+   "word": "i ettermiddag",
+   "translation": "heute Nachmittag",
+   "partOfSpeech": "adverb",
+   "example": "Jeg er ledig i ettermiddag.",
+   "exampleTranslation": "Ich habe heute Nachmittag frei."
+  },
+  {
+   "word": "om mandagen",
+   "translation": "montags",
+   "partOfSpeech": "adverb",
+   "example": "Om mandagen har jeg norskkurs.",
+   "exampleTranslation": "Montags habe ich Norwegischkurs."
+  },
+  {
+   "word": "fra … til",
+   "translation": "von … bis",
+   "partOfSpeech": "preposition",
+   "example": "Butikken er åpen fra ti til seks.",
+   "exampleTranslation": "Der Laden ist von zehn bis sechs geöffnet."
+  },
+  {
+   "word": "time",
+   "gender": "m",
+   "translation": "Stunde; Termin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "timen",
+    "indefPl": "timer",
+    "defPl": "timene"
+   },
+   "example": "Jeg har time hos legen.",
+   "exampleTranslation": "Ich habe einen Termin beim Arzt."
+  },
+  {
+   "word": "kvarter",
+   "gender": "n",
+   "translation": "Viertelstunde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kvarteret",
+    "indefPl": "kvarter",
+    "defPl": "kvarterene"
+   },
+   "example": "Vi ses om et kvarter.",
+   "exampleTranslation": "Wir sehen uns in einer Viertelstunde."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg kommer om et kvarter.",
+   "de": "Ich komme in einer Viertelstunde."
+  },
+  {
+   "no": "Hun ringte for en time siden.",
+   "de": "Sie hat vor einer Stunde angerufen."
+  },
+  {
+   "no": "Vi var i Spania i tre uker.",
+   "de": "Wir waren drei Wochen in Spanien."
+  },
+  {
+   "no": "Pakken kommer i løpet av uka.",
+   "de": "Das Paket kommt im Laufe der Woche."
+  },
+  {
+   "no": "Om vinteren er det mørkt om ettermiddagen.",
+   "de": "Im Winter ist es nachmittags dunkel."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Timebestilling",
+   "situation": "Ein Patient ruft beim Arzt an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pasient",
+    "B": "Sekretær"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg vil gjerne bestille time hos doktor Lie.",
+     "translation": "Hallo, ich möchte gern einen Termin bei Doktor Lie."
+    },
+    {
+     "speaker": "B",
+     "text": "Hun er dessverre borte i to uker. Kan du vente til etter ferien?",
+     "translation": "Sie ist leider zwei Wochen weg. Kannst du bis nach dem Urlaub warten?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, helst ikke. Jeg har hatt vondt i halsen i en uke.",
+     "translation": "Nein, lieber nicht. Ich habe seit einer Woche Halsschmerzen."
+    },
+    {
+     "speaker": "B",
+     "text": "Da kan du få time hos doktor Berg i morgen, fra halv ni til ni.",
+     "translation": "Dann kannst du morgen einen Termin bei Doktor Berg bekommen, von halb neun bis neun."
+    },
+    {
+     "speaker": "A",
+     "text": "Flott. Må jeg sende noe på forhånd?",
+     "translation": "Toll. Muss ich vorher etwas schicken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, fyll ut skjemaet på nett innen i kveld.",
+     "translation": "Ja, füll das Formular bis heute Abend online aus."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M15-L02-E01",
+   "type": "choose_preposition",
+   "sentence": "Jeg kommer ___ ti minutter.",
+   "sentenceTranslation": "Ich komme in zehn Minuten.",
+   "options": [
+    "om",
+    "i",
+    "for"
+   ],
+   "answer": "om",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Hun ringte ___ en time siden.",
+   "sentenceTranslation": "Sie hat vor einer Stunde angerufen.",
+   "options": [
+    "for",
+    "om",
+    "før"
+   ],
+   "answer": "for",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E03",
+   "type": "choose_preposition",
+   "sentence": "Vi var i Spania ___ tre uker.",
+   "sentenceTranslation": "Wir waren drei Wochen in Spanien.",
+   "options": [
+    "i",
+    "om",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E04",
+   "type": "choose_preposition",
+   "sentence": "Svar ___ fredag, er du snill.",
+   "sentenceTranslation": "Antworte bitte bis Freitag.",
+   "options": [
+    "innen",
+    "om",
+    "i"
+   ],
+   "answer": "innen",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E05",
+   "type": "choose_preposition",
+   "sentence": "Vi har norskkurs ___ tirsdager.",
+   "sentenceTranslation": "Wir haben dienstags Norwegischkurs.",
+   "options": [
+    "på",
+    "i",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E06",
+   "type": "choose_preposition",
+   "sentence": "Bursdagen min er ___ mai.",
+   "sentenceTranslation": "Mein Geburtstag ist im Mai.",
+   "options": [
+    "i",
+    "på",
+    "om"
+   ],
+   "answer": "i",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E07",
+   "type": "choose_preposition",
+   "sentence": "Pakken kommer i løpet ___ uka.",
+   "sentenceTranslation": "Das Paket kommt im Laufe der Woche.",
+   "options": [
+    "av",
+    "på",
+    "i"
+   ],
+   "answer": "av",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E08",
+   "type": "choose_preposition",
+   "sentence": "___ sommeren bader vi i sjøen.",
+   "sentenceTranslation": "Im Sommer (immer) baden wir im Meer.",
+   "options": [
+    "Om",
+    "I",
+    "På"
+   ],
+   "answer": "Om",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E09",
+   "type": "fix_error",
+   "question": "Vi flyttet hit før tre år.",
+   "accepted": [
+    "Vi flyttet hit for tre år siden."
+   ],
+   "errorKind": "preposition",
+   "explanation": "«vor drei Jahren» = for tre år siden.",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg er ferdig i en time (= in einer Stunde).",
+   "accepted": [
+    "Jeg er ferdig om en time."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Zukunft «in» = om.",
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich komme in einer Viertelstunde.",
+   "accepted": [
+    "Jeg kommer om et kvarter."
+   ],
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E12",
+   "type": "translate_to_no",
+   "question": "Wir sind vor drei Jahren hierher gezogen.",
+   "accepted": [
+    "Vi flyttet hit for tre år siden."
+   ],
+   "rule": "A2-tidsprep2",
+   "hints": [
+    {
+     "match": "før",
+     "kind": "preposition",
+     "explanation": "«vor … Jahren» = for … siden."
+    }
+   ]
+  },
+  {
+   "id": "A2-M15-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich arbeite von neun bis vier.",
+   "accepted": [
+    "Jeg jobber fra ni til fire.",
+    "Jeg arbeider fra ni til fire."
+   ],
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E14",
+   "type": "translate_to_no",
+   "question": "Die Bewerbung muss bis Freitag abgeschickt werden.",
+   "accepted": [
+    "Søknaden må sendes innen fredag.",
+    "Søknaden må sendes inn innen fredag."
+   ],
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E15",
+   "type": "translate_to_de",
+   "question": "Om vinteren er det mørkt om ettermiddagen.",
+   "accepted": [
+    "Im Winter ist es nachmittags dunkel."
+   ],
+   "rule": "A2-tidsprep2"
+  },
+  {
+   "id": "A2-M15-L02-E16",
+   "type": "listen_choice",
+   "prompt": "Wie lange ist Doktor Lie weg?",
+   "audio": "Hun er dessverre borte i to uker.",
+   "options": [
+    "Zwei Wochen",
+    "Eine Woche",
+    "Bis morgen"
+   ],
+   "answer": "Zwei Wochen"
+  },
+  {
+   "id": "A2-M15-L02-E17",
+   "type": "listen_choice",
+   "prompt": "Bis wann muss das Formular ausgefüllt sein?",
+   "audio": "Ja, fyll ut skjemaet på nett innen i kveld.",
+   "options": [
+    "Bis heute Abend",
+    "Bis morgen",
+    "In einer Woche"
+   ],
+   "answer": "Bis heute Abend"
+  },
+  {
+   "id": "A2-M15-L02-E18",
+   "type": "dictation",
+   "audio": "Hun ringte for en time siden.",
+   "explanation": "Sie hat vor einer Stunde angerufen."
+  },
+  {
+   "id": "A2-M15-L02-E19",
+   "type": "dictation",
+   "audio": "Pakken kommer i løpet av uka.",
+   "explanation": "Das Paket kommt im Laufe der Woche."
+  },
+  {
+   "id": "A2-M15-L02-E20",
+   "type": "open_question",
+   "task": "Beschreibe deine Woche: feste Termine (på mandager …), was du vor kurzem gemacht hast (for … siden) und was du bald machst (om …). 5 Sätze.",
+   "useWords": [
+    "på mandager",
+    "om morgenen",
+    "for … siden",
+    "om … dager",
+    "fra … til",
+    "innen"
+   ],
+   "sample": "På mandager og onsdager har jeg norskkurs fra fem til sju. Om morgenen trener jeg. For to dager siden var jeg hos tannlegen. Om tre dager reiser jeg til Bergen. Jeg må levere oppgaven innen fredag.",
+   "criteria": [
+    "om = in (Zukunft), for … siden = vor.",
+    "i/på/om richtig."
+   ]
+  },
+  {
+   "id": "A2-M15-L02-E21",
+   "type": "speak_record",
+   "text": "Jeg kommer om et kvarter, og jeg har vært her i to år.",
+   "translation": "Ich komme in einer Viertelstunde, und ich bin seit zwei Jahren hier."
+  }
+ ]
+}

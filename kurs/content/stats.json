@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-16T22:55:47.949Z",
- "lessons": 111,
- "uniqueWords": 913,
- "handExercises": 2061,
+ "generatedAt": "2026-12-17T01:14:49.564Z",
+ "lessons": 126,
+ "uniqueWords": 1065,
+ "handExercises": 2361,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 181,
-  "choose_word": 415,
-  "listen_input": 28,
-  "speak_record": 120,
-  "open_question": 49,
-  "word_input": 38,
-  "fix_error": 201,
+  "listen_choice": 211,
+  "choose_word": 479,
+  "listen_input": 30,
+  "speak_record": 135,
+  "open_question": 56,
+  "word_input": 50,
+  "fix_error": 224,
   "choose_translation": 8,
-  "dictation": 202,
-  "translate_to_de": 61,
-  "translate_to_no": 341,
+  "dictation": 232,
+  "translate_to_de": 76,
+  "translate_to_no": 394,
   "build_sentence": 57,
-  "dialogue_continue": 25,
-  "dialogue_build": 9,
-  "write_message": 17,
-  "describe_situation": 24,
-  "choose_preposition": 28,
+  "dialogue_continue": 33,
+  "dialogue_build": 10,
+  "write_message": 21,
+  "describe_situation": 25,
+  "choose_preposition": 48,
   "gap_fill": 19,
-  "reading": 16,
+  "reading": 19,
   "verb_conjugation": 80,
-  "noun_form": 31,
+  "noun_form": 34,
   "retell": 3,
-  "make_question": 30,
+  "make_question": 37,
   "make_negation": 9,
   "adjective_agreement": 44,
   "change_tense": 21,
   "write_essay": 3,
-  "write_letter": 1
+  "write_letter": 3
  },
  "byLevel": {
   "A1": {
@@ -58,7 +58,7 @@
    "exercises": 1167
   },
   "A2": {
-   "lessons": 42,
+   "lessons": 57,
    "modules": [
     1,
     2,
@@ -73,10 +73,15 @@
     11,
     12,
     13,
-    14
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
    ],
-   "words": 380,
-   "exercises": 894
+   "words": 542,
+   "exercises": 1194
   }
  },
  "lessonList": [
@@ -855,6 +860,111 @@
    "title": "Møtes, ses, trives: Verben auf -s",
    "words": 9,
    "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M15-L01",
+   "title": "Hjemme oder hjem? Ort und Richtung",
+   "words": 13,
+   "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M15-L02",
+   "title": "Zeitpräpositionen: i, på, om, for … siden",
+   "words": 8,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M15-L03",
+   "title": "Verben mit festen Präpositionen",
+   "words": 12,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M16-L01",
+   "title": "Jeg har vondt i hodet: Körper und Beschwerden",
+   "words": 16,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M16-L02",
+   "title": "Hos fastlegen: beim Hausarzt",
+   "words": 10,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M16-L03",
+   "title": "Du bør hvile: Ratschläge und gesundes Leben",
+   "words": 11,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M17-L01",
+   "title": "Hva jobber du som? Beruf und Arbeitsplatz",
+   "words": 14,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M17-L02",
+   "title": "Søke jobb: Stellenanzeige und Bewerbung",
+   "words": 11,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M17-L03",
+   "title": "Skole og utdanning: Ausbildung in Norwegen",
+   "words": 10,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M18-L01",
+   "title": "En tur til Nord-Norge: eine Reise planen",
+   "words": 10,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M18-L02",
+   "title": "På hotellet: einchecken, fragen, reklamieren",
+   "words": 11,
+   "exercises": 18,
+   "dialogues": 2
+  },
+  {
+   "id": "A2-M18-L03",
+   "title": "Forsinket og kansellert: Probleme unterwegs",
+   "words": 10,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M19-L01",
+   "title": "Leilighet til leie: Wohnungssuche",
+   "words": 10,
+   "exercises": 20,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M19-L02",
+   "title": "Naboer og husordensregler",
+   "words": 11,
+   "exercises": 18,
+   "dialogues": 1
+  },
+  {
+   "id": "A2-M19-L03",
+   "title": "Bank, post og offentlige kontorer",
+   "words": 10,
+   "exercises": 20,
    "dialogues": 1
   }
  ]

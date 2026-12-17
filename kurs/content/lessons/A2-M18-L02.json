@@ -1,0 +1,510 @@
+{
+ "id": "A2-M18-L02",
+ "level": "A2",
+ "module": 18,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "På hotellet: einchecken, fragen, reklamieren",
+ "objectives": [
+  "Ein Hotelzimmer reservieren",
+  "An der Rezeption einchecken und Fragen stellen",
+  "Höflich ein Problem melden"
+ ],
+ "prerequisites": [
+  "A2-M18-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-hotell",
+   "title": "Im Hotel",
+   "explanation": [
+    "Reservieren: Jeg vil gjerne bestille et dobbeltrom / enkeltrom fra … til … Er frokost inkludert?",
+    "Ankommen: Jeg har en reservasjon på navnet … Jeg vil sjekke inn. Når må jeg sjekke ut?",
+    "Höflich fragen: Kunne jeg få …? (Könnte ich … bekommen?) Er det mulig å …? (Ist es möglich, …?)",
+    "Problem: Dessverre fungerer ikke … (… funktioniert leider nicht). Det er for kaldt / bråkete på rommet. Kunne jeg få et annet rom?"
+   ],
+   "examples": [
+    {
+     "no": "Jeg har en reservasjon på navnet Weber.",
+     "de": "Ich habe eine Reservierung auf den Namen Weber."
+    },
+    {
+     "no": "Er frokost inkludert i prisen?",
+     "de": "Ist das Frühstück im Preis inbegriffen?"
+    },
+    {
+     "no": "Dusjen fungerer dessverre ikke.",
+     "de": "Die Dusche funktioniert leider nicht."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har en reservasjon for navnet …",
+     "right": "Jeg har en reservasjon på navnet …",
+     "why": "på navnet."
+    },
+    {
+     "wrong": "Kan jeg få et annet rom, takk?",
+     "right": "Kunne jeg få et annet rom?",
+     "why": "Höflicher: kunne."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "enkeltrom",
+   "gender": "n",
+   "translation": "Einzelzimmer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "enkeltrommet",
+    "indefPl": "enkeltrom",
+    "defPl": "enkeltrommene"
+   },
+   "example": "Et enkeltrom koster 900 kroner.",
+   "exampleTranslation": "Ein Einzelzimmer kostet 900 Kronen."
+  },
+  {
+   "word": "dobbeltrom",
+   "gender": "n",
+   "translation": "Doppelzimmer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dobbeltrommet",
+    "indefPl": "dobbeltrom",
+    "defPl": "dobbeltrommene"
+   },
+   "example": "Vi har bestilt et dobbeltrom.",
+   "exampleTranslation": "Wir haben ein Doppelzimmer gebucht."
+  },
+  {
+   "word": "reservasjon",
+   "gender": "m",
+   "translation": "Reservierung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "reservasjonen",
+    "indefPl": "reservasjoner",
+    "defPl": "reservasjonene"
+   },
+   "example": "Har du en reservasjon?",
+   "exampleTranslation": "Hast du eine Reservierung?"
+  },
+  {
+   "word": "resepsjon",
+   "gender": "m",
+   "translation": "Rezeption",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "resepsjonen",
+    "indefPl": "resepsjoner",
+    "defPl": "resepsjonene"
+   },
+   "example": "Spør i resepsjonen.",
+   "exampleTranslation": "Frag an der Rezeption."
+  },
+  {
+   "word": "nøkkelkort",
+   "gender": "n",
+   "translation": "Schlüsselkarte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nøkkelkortet",
+    "indefPl": "nøkkelkort",
+    "defPl": "nøkkelkortene"
+   },
+   "example": "Nøkkelkortet virker ikke.",
+   "exampleTranslation": "Die Schlüsselkarte funktioniert nicht."
+  },
+  {
+   "word": "utsikt",
+   "gender": "m",
+   "translation": "Aussicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utsikten",
+    "indefPl": "utsikter",
+    "defPl": "utsiktene"
+   },
+   "example": "Rom med utsikt over fjorden.",
+   "exampleTranslation": "Zimmer mit Blick auf den Fjord."
+  },
+  {
+   "word": "inkludert",
+   "translation": "inbegriffen",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "inkludert",
+    "plural": "inkluderte"
+   },
+   "example": "Frokost er inkludert.",
+   "exampleTranslation": "Frühstück ist inbegriffen."
+  },
+  {
+   "word": "bråkete",
+   "translation": "laut",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "bråkete",
+    "plural": "bråkete"
+   },
+   "example": "Rommet er bråkete.",
+   "exampleTranslation": "Das Zimmer ist laut."
+  },
+  {
+   "word": "sjekke inn",
+   "translation": "einchecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sjekker inn",
+    "preteritum": "sjekket inn",
+    "perfektum": "har sjekket inn"
+   },
+   "example": "Du kan sjekke inn fra klokka tre.",
+   "exampleTranslation": "Du kannst ab drei Uhr einchecken."
+  },
+  {
+   "word": "sjekke ut",
+   "translation": "auschecken",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sjekker ut",
+    "preteritum": "sjekket ut",
+    "perfektum": "har sjekket ut"
+   },
+   "example": "Vi må sjekke ut før tolv.",
+   "exampleTranslation": "Wir müssen vor zwölf auschecken."
+  },
+  {
+   "word": "fungere",
+   "translation": "funktionieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fungerer",
+    "preteritum": "fungerte",
+    "perfektum": "har fungert"
+   },
+   "example": "Wifi-en fungerer ikke.",
+   "exampleTranslation": "Das WLAN funktioniert nicht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vil gjerne bestille et dobbeltrom for to netter.",
+   "de": "Ich möchte gern ein Doppelzimmer für zwei Nächte buchen."
+  },
+  {
+   "no": "Når serveres frokosten?",
+   "de": "Wann wird das Frühstück serviert?"
+  },
+  {
+   "no": "Kunne jeg få et rom med utsikt over fjorden?",
+   "de": "Könnte ich ein Zimmer mit Blick auf den Fjord bekommen?"
+  },
+  {
+   "no": "Nøkkelkortet mitt virker ikke.",
+   "de": "Meine Schlüsselkarte funktioniert nicht."
+  },
+  {
+   "no": "Er det mulig å sjekke ut litt senere?",
+   "de": "Ist es möglich, etwas später auszuchecken?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I resepsjonen",
+   "situation": "Eine Reisende kommt im Hotel an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Gjest",
+    "B": "Resepsjonist"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "God kveld. Jeg har en reservasjon på navnet Fischer.",
+     "translation": "Guten Abend. Ich habe eine Reservierung auf den Namen Fischer."
+    },
+    {
+     "speaker": "B",
+     "text": "Velkommen! Et enkeltrom i tre netter. Her er nøkkelkortet ditt, rom 412.",
+     "translation": "Willkommen! Ein Einzelzimmer für drei Nächte. Hier ist deine Schlüsselkarte, Zimmer 412."
+    },
+    {
+     "speaker": "A",
+     "text": "Takk. Er frokost inkludert?",
+     "translation": "Danke. Ist das Frühstück inbegriffen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, den serveres fra sju til ti i første etasje.",
+     "translation": "Ja, es wird von sieben bis zehn im Erdgeschoss serviert."
+    },
+    {
+     "speaker": "A",
+     "text": "Og når må jeg sjekke ut?",
+     "translation": "Und wann muss ich auschecken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Før klokka tolv. Si fra hvis det er noe!",
+     "translation": "Vor zwölf Uhr. Sag Bescheid, wenn etwas ist!"
+    }
+   ]
+  },
+  {
+   "title": "Et problem",
+   "situation": "Später ruft die Gästin an der Rezeption an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Gjest",
+    "B": "Resepsjonist"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, det er rom 412. Dessverre fungerer ikke dusjen. Det kommer ikke varmt vann.",
+     "translation": "Hallo, hier ist Zimmer 412. Leider funktioniert die Dusche nicht. Es kommt kein warmes Wasser."
+    },
+    {
+     "speaker": "B",
+     "text": "Å, beklager! Jeg sender en tekniker med en gang.",
+     "translation": "Oh, Entschuldigung! Ich schicke sofort einen Techniker."
+    },
+    {
+     "speaker": "A",
+     "text": "Og rommet er ganske bråkete. Kunne jeg få et annet rom?",
+     "translation": "Und das Zimmer ist ziemlich laut. Könnte ich ein anderes Zimmer bekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Selvfølgelig. Jeg kan gi deg et rom mot fjorden i femte etasje.",
+     "translation": "Natürlich. Ich kann dir ein Zimmer zum Fjord im vierten Stock geben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M18-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har en reservasjon ___ navnet Weber.",
+   "sentenceTranslation": "Ich habe eine Reservierung auf den Namen Weber.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E02",
+   "type": "choose_word",
+   "sentence": "Er frokost ___?",
+   "sentenceTranslation": "Ist Frühstück inbegriffen?",
+   "options": [
+    "inkludert",
+    "inkluderer",
+    "med inn"
+   ],
+   "answer": "inkludert",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E03",
+   "type": "choose_word",
+   "sentence": "Dusjen ___ dessverre ikke.",
+   "sentenceTranslation": "Die Dusche funktioniert leider nicht.",
+   "options": [
+    "fungerer",
+    "går ikke på",
+    "arbeider"
+   ],
+   "answer": "fungerer",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E04",
+   "type": "choose_word",
+   "sentence": "___ jeg få et annet rom?",
+   "sentenceTranslation": "Könnte ich ein anderes Zimmer bekommen?",
+   "options": [
+    "Kunne",
+    "Kan ikke",
+    "Skulle"
+   ],
+   "answer": "Kunne",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E05",
+   "type": "choose_word",
+   "sentence": "Vi må sjekke ___ før tolv.",
+   "sentenceTranslation": "Wir müssen vor zwölf auschecken.",
+   "options": [
+    "ut",
+    "inn",
+    "av"
+   ],
+   "answer": "ut",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "God kveld, hva kan jeg hjelpe deg med?",
+     "translation": "Guten Abend, wie kann ich dir helfen?"
+    }
+   ],
+   "options": [
+    "Jeg har en reservasjon på navnet Berg.",
+    "Jeg er en reservasjon Berg.",
+    "Jeg vil reservere meg."
+   ],
+   "answer": "Jeg har en reservasjon på navnet Berg.",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvor lenge blir du?",
+     "translation": "Wie lange bleibst du?"
+    }
+   ],
+   "options": [
+    "I tre netter.",
+    "For tre netter siden.",
+    "Om tre netter."
+   ],
+   "answer": "I tre netter."
+  },
+  {
+   "id": "A2-M18-L02-E08",
+   "type": "fix_error",
+   "question": "Kan du gi meg et annet rom!",
+   "accepted": [
+    "Kunne jeg få et annet rom?"
+   ],
+   "errorKind": "style",
+   "explanation": "Höflicher: Kunne jeg få …?",
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E09",
+   "type": "translate_to_no",
+   "question": "Ich möchte ein Doppelzimmer für zwei Nächte buchen.",
+   "accepted": [
+    "Jeg vil gjerne bestille et dobbeltrom for to netter.",
+    "Jeg vil bestille et dobbeltrom i to netter.",
+    "Jeg vil gjerne bestille et dobbeltrom i to netter."
+   ],
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E10",
+   "type": "translate_to_no",
+   "question": "Ist es möglich, später auszuchecken?",
+   "accepted": [
+    "Er det mulig å sjekke ut senere?"
+   ],
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E11",
+   "type": "translate_to_no",
+   "question": "Das WLAN funktioniert nicht.",
+   "accepted": [
+    "Wifi-en fungerer ikke.",
+    "Det trådløse nettet fungerer ikke.",
+    "Nettet fungerer ikke."
+   ],
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E12",
+   "type": "translate_to_de",
+   "question": "Kunne jeg få et rom med utsikt over fjorden?",
+   "accepted": [
+    "Könnte ich ein Zimmer mit Blick auf den Fjord bekommen?",
+    "Könnte ich ein Zimmer mit Fjordblick bekommen?"
+   ],
+   "rule": "A2-hotell"
+  },
+  {
+   "id": "A2-M18-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Welche Zimmernummer hat die Gästin?",
+   "audio": "Her er nøkkelkortet ditt, rom 412.",
+   "options": [
+    "412",
+    "214",
+    "421"
+   ],
+   "answer": "412"
+  },
+  {
+   "id": "A2-M18-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Was funktioniert nicht?",
+   "audio": "Dessverre fungerer ikke dusjen. Det kommer ikke varmt vann.",
+   "options": [
+    "Die Dusche",
+    "Das WLAN",
+    "Die Schlüsselkarte"
+   ],
+   "answer": "Die Dusche"
+  },
+  {
+   "id": "A2-M18-L02-E15",
+   "type": "dictation",
+   "audio": "Er det mulig å sjekke ut litt senere?",
+   "explanation": "Ist es möglich, etwas später auszuchecken?"
+  },
+  {
+   "id": "A2-M18-L02-E16",
+   "type": "dictation",
+   "audio": "Nøkkelkortet mitt virker ikke.",
+   "explanation": "Meine Schlüsselkarte funktioniert nicht."
+  },
+  {
+   "id": "A2-M18-L02-E17",
+   "type": "write_letter",
+   "task": "Schreibe eine E-Mail an ein Hotel (50–70 Wörter): Du möchtest ein Zimmer buchen. Nenne Daten, Zimmerart, frage nach Frühstück und Parkplatz.",
+   "useWords": [
+    "Jeg vil gjerne bestille",
+    "fra … til",
+    "Er frokost inkludert?",
+    "Er det mulig å",
+    "Med vennlig hilsen"
+   ],
+   "sample": "Hei!\nJeg vil gjerne bestille et dobbeltrom fra 12. til 15. juli. Vi er to voksne. Er frokost inkludert i prisen? Er det mulig å parkere ved hotellet? Vi kommer med bil og er framme sent på kvelden, rundt klokka ti. Er det et problem?\nMed vennlig hilsen\nMarkus Weber",
+   "criteria": [
+    "Daten und Zimmerart.",
+    "Höfliche Fragen.",
+    "Anrede und Gruß."
+   ],
+   "minWords": 50
+  },
+  {
+   "id": "A2-M18-L02-E18",
+   "type": "speak_record",
+   "text": "Jeg har en reservasjon på navnet Fischer. Er frokost inkludert?",
+   "translation": "Ich habe eine Reservierung auf den Namen Fischer. Ist das Frühstück inbegriffen?"
+  }
+ ]
+}

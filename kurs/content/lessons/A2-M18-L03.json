@@ -1,0 +1,431 @@
+{
+ "id": "A2-M18-L03",
+ "level": "A2",
+ "module": 18,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Forsinket og kansellert: Probleme unterwegs",
+ "objectives": [
+  "Durchsagen und Meldungen über Verspätungen verstehen",
+  "Verlorenes Gepäck melden",
+  "Um Hilfe bitten und Alternativen erfragen"
+ ],
+ "prerequisites": [
+  "A2-M18-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-reiseproblem",
+   "title": "Wenn etwas schiefgeht",
+   "explanation": [
+    "Meldungen: Toget er forsinket med 20 minutter. Avgangen er innstilt / kansellert. Flyet er utsatt til 18.30. Sporendring: Toget går fra spor 2.",
+    "Gepäck: Bagasjen min har ikke kommet. Kofferten min er borte. Jeg vil melde fra om … (melden).",
+    "Hilfe: Kan du hjelpe meg? Hva skal jeg gjøre nå? Finnes det en annen forbindelse? Får jeg pengene tilbake?"
+   ],
+   "examples": [
+    {
+     "no": "Flyet til Bergen er kansellert på grunn av tåke.",
+     "de": "Der Flug nach Bergen ist wegen Nebel gestrichen."
+    },
+    {
+     "no": "Bagasjen min har ikke kommet.",
+     "de": "Mein Gepäck ist nicht angekommen."
+    },
+    {
+     "no": "Finnes det en annen buss?",
+     "de": "Gibt es einen anderen Bus?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Toget er forsinket på 20 minutter.",
+     "right": "Toget er forsinket med 20 minutter.",
+     "why": "forsinket MED."
+    },
+    {
+     "wrong": "på grunn av tåken",
+     "right": "på grunn av tåke",
+     "why": "Hier meist ohne Artikel."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "forsinket",
+   "translation": "verspätet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "forsinket",
+    "plural": "forsinkede"
+   },
+   "example": "Toget er forsinket.",
+   "exampleTranslation": "Der Zug hat Verspätung."
+  },
+  {
+   "word": "kansellert",
+   "translation": "gestrichen, abgesagt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "kansellert",
+    "plural": "kansellerte"
+   },
+   "example": "Flyet er kansellert.",
+   "exampleTranslation": "Der Flug ist gestrichen."
+  },
+  {
+   "word": "innstilt",
+   "translation": "ausgefallen (Verkehr)",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "innstilt",
+    "plural": "innstilte"
+   },
+   "example": "Avgangen er innstilt.",
+   "exampleTranslation": "Die Abfahrt fällt aus."
+  },
+  {
+   "word": "bagasje",
+   "gender": "m",
+   "translation": "Gepäck",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Bagasjen min er borte.",
+   "exampleTranslation": "Mein Gepäck ist weg."
+  },
+  {
+   "word": "koffert",
+   "gender": "m",
+   "translation": "Koffer",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kofferten",
+    "indefPl": "kofferter",
+    "defPl": "koffertene"
+   },
+   "example": "Kofferten er blå.",
+   "exampleTranslation": "Der Koffer ist blau."
+  },
+  {
+   "word": "forbindelse",
+   "gender": "m",
+   "translation": "Verbindung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forbindelsen",
+    "indefPl": "forbindelser",
+    "defPl": "forbindelsene"
+   },
+   "example": "Finnes det en annen forbindelse?",
+   "exampleTranslation": "Gibt es eine andere Verbindung?"
+  },
+  {
+   "word": "tåke",
+   "gender": "m",
+   "translation": "Nebel",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Det er tåke på flyplassen.",
+   "exampleTranslation": "Am Flughafen ist Nebel."
+  },
+  {
+   "word": "på grunn av",
+   "translation": "wegen",
+   "partOfSpeech": "preposition",
+   "example": "Bussen er sen på grunn av snø.",
+   "exampleTranslation": "Der Bus ist wegen Schnee spät."
+  },
+  {
+   "word": "melde fra",
+   "translation": "melden, Bescheid sagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "melder fra",
+    "preteritum": "meldte fra",
+    "perfektum": "har meldt fra"
+   },
+   "example": "Du må melde fra i skranken.",
+   "exampleTranslation": "Du musst es am Schalter melden."
+  },
+  {
+   "word": "utsette",
+   "translation": "verschieben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "utsetter",
+    "preteritum": "utsatte",
+    "perfektum": "har utsatt"
+   },
+   "example": "Avgangen er utsatt.",
+   "exampleTranslation": "Die Abfahrt ist verschoben."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Flyet er forsinket med to timer på grunn av snø.",
+   "de": "Der Flug hat wegen Schnee zwei Stunden Verspätung."
+  },
+  {
+   "no": "Vi beklager forsinkelsen.",
+   "de": "Wir entschuldigen uns für die Verspätung."
+  },
+  {
+   "no": "Kofferten min er svart med et rødt bånd.",
+   "de": "Mein Koffer ist schwarz mit einem roten Band."
+  },
+  {
+   "no": "Får jeg pengene tilbake?",
+   "de": "Bekomme ich das Geld zurück?"
+  },
+  {
+   "no": "Det går en buss for tog fra Drammen.",
+   "de": "Ab Drammen fährt ein Schienenersatzbus."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Bagasjen er borte",
+   "situation": "Am Gepäckschalter am Flughafen.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Reisende",
+    "B": "Ansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, kofferten min har ikke kommet. Jeg kom med flyet fra München.",
+     "translation": "Hallo, mein Koffer ist nicht angekommen. Ich bin mit dem Flug aus München gekommen."
+    },
+    {
+     "speaker": "B",
+     "text": "Beklager. Hvordan ser kofferten ut?",
+     "translation": "Das tut mir leid. Wie sieht der Koffer aus?"
+    },
+    {
+     "speaker": "A",
+     "text": "Den er stor og svart, med et rødt bånd på håndtaket.",
+     "translation": "Er ist groß und schwarz, mit einem roten Band am Griff."
+    },
+    {
+     "speaker": "B",
+     "text": "Den kom sannsynligvis ikke med i München. Den kommer med neste fly i kveld.",
+     "translation": "Er ist wahrscheinlich in München nicht mitgekommen. Er kommt heute Abend mit dem nächsten Flug."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan dere sende den til hotellet mitt?",
+     "translation": "Könnt ihr ihn zu meinem Hotel schicken?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, fyll ut dette skjemaet, så sender vi den i morgen tidlig.",
+     "translation": "Ja, füll dieses Formular aus, dann schicken wir ihn morgen früh."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M18-L03-E01",
+   "type": "choose_word",
+   "sentence": "Toget er forsinket ___ 20 minutter.",
+   "sentenceTranslation": "Der Zug hat 20 Minuten Verspätung.",
+   "options": [
+    "med",
+    "på",
+    "i"
+   ],
+   "answer": "med",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E02",
+   "type": "choose_word",
+   "sentence": "Flyet er kansellert ___ tåke.",
+   "sentenceTranslation": "Der Flug ist wegen Nebel gestrichen.",
+   "options": [
+    "på grunn av",
+    "fordi",
+    "for"
+   ],
+   "answer": "på grunn av",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E03",
+   "type": "choose_word",
+   "sentence": "___ det en annen forbindelse?",
+   "sentenceTranslation": "Gibt es eine andere Verbindung?",
+   "options": [
+    "Finnes",
+    "Er det",
+    "Gir"
+   ],
+   "answer": "Finnes",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E04",
+   "type": "choose_word",
+   "sentence": "Du må melde ___ i skranken.",
+   "sentenceTranslation": "Du musst es am Schalter melden.",
+   "options": [
+    "fra",
+    "til",
+    "om"
+   ],
+   "answer": "fra",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E05",
+   "type": "choose_word",
+   "prompt": "Wortschatz",
+   "question": "Was bedeutet «Avgangen er innstilt»?",
+   "questionLang": "de",
+   "options": [
+    "Die Abfahrt fällt aus.",
+    "Die Abfahrt ist pünktlich.",
+    "Die Abfahrt ist eingestellt auf später."
+   ],
+   "answer": "Die Abfahrt fällt aus.",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E06",
+   "type": "fix_error",
+   "question": "Toget er forsinket på en time.",
+   "accepted": [
+    "Toget er forsinket med en time."
+   ],
+   "errorKind": "preposition",
+   "explanation": "forsinket MED.",
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E07",
+   "type": "translate_to_no",
+   "question": "Mein Gepäck ist nicht angekommen.",
+   "accepted": [
+    "Bagasjen min har ikke kommet."
+   ],
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E08",
+   "type": "translate_to_no",
+   "question": "Der Flug hat wegen Schnee zwei Stunden Verspätung.",
+   "accepted": [
+    "Flyet er forsinket med to timer på grunn av snø."
+   ],
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E09",
+   "type": "translate_to_no",
+   "question": "Bekomme ich das Geld zurück?",
+   "accepted": [
+    "Får jeg pengene tilbake?"
+   ],
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E10",
+   "type": "translate_to_no",
+   "question": "Was soll ich jetzt tun?",
+   "accepted": [
+    "Hva skal jeg gjøre nå?"
+   ],
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E11",
+   "type": "translate_to_de",
+   "question": "Vi beklager forsinkelsen.",
+   "accepted": [
+    "Wir entschuldigen uns für die Verspätung.",
+    "Wir bedauern die Verspätung."
+   ],
+   "rule": "A2-reiseproblem"
+  },
+  {
+   "id": "A2-M18-L03-E12",
+   "type": "listen_choice",
+   "prompt": "Wie sieht der Koffer aus?",
+   "audio": "Den er stor og svart, med et rødt bånd på håndtaket.",
+   "options": [
+    "Groß und schwarz mit rotem Band",
+    "Klein und rot",
+    "Blau mit schwarzem Band"
+   ],
+   "answer": "Groß und schwarz mit rotem Band"
+  },
+  {
+   "id": "A2-M18-L03-E13",
+   "type": "listen_choice",
+   "prompt": "Wann kommt der Koffer?",
+   "audio": "Den kommer med neste fly i kveld.",
+   "options": [
+    "Heute Abend",
+    "Morgen Abend",
+    "Nächste Woche"
+   ],
+   "answer": "Heute Abend"
+  },
+  {
+   "id": "A2-M18-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Durchsage: Wie viel Verspätung hat der Zug?",
+   "audio": "Toget til Lillehammer er forsinket med femten minutter.",
+   "options": [
+    "15 Minuten",
+    "50 Minuten",
+    "5 Minuten"
+   ],
+   "answer": "15 Minuten"
+  },
+  {
+   "id": "A2-M18-L03-E15",
+   "type": "dictation",
+   "audio": "Flyet er forsinket med to timer på grunn av snø.",
+   "explanation": "Der Flug hat wegen Schnee zwei Stunden Verspätung."
+  },
+  {
+   "id": "A2-M18-L03-E16",
+   "type": "dictation",
+   "audio": "Får jeg pengene tilbake?",
+   "explanation": "Bekomme ich das Geld zurück?"
+  },
+  {
+   "id": "A2-M18-L03-E17",
+   "type": "write_message",
+   "task": "Dein Flug ist gestrichen. Schreibe deinem Gastgeber in Bergen eine Nachricht: was passiert ist, warum, wann du jetzt ankommst.",
+   "useWords": [
+    "flyet er kansellert",
+    "på grunn av",
+    "jeg tar",
+    "jeg er framme",
+    "beklager"
+   ],
+   "sample": "Hei Tor! Flyet mitt er dessverre kansellert på grunn av tåke i Oslo. Jeg har fått plass på et fly i morgen tidlig, så jeg er framme i Bergen klokka ti. Beklager! Vi ses i morgen. Hilsen Sabine",
+   "criteria": [
+    "på grunn av + Substantiv.",
+    "Zeiten richtig."
+   ],
+   "minWords": 30
+  },
+  {
+   "id": "A2-M18-L03-E18",
+   "type": "speak_record",
+   "text": "Kofferten min har ikke kommet. Hva skal jeg gjøre nå?",
+   "translation": "Mein Koffer ist nicht angekommen. Was soll ich jetzt tun?"
+  }
+ ]
+}
