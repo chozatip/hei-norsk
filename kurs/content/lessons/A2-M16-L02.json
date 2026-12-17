@@ -1,0 +1,470 @@
+{
+ "id": "A2-M16-L02",
+ "level": "A2",
+ "module": 16,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hos fastlegen: beim Hausarzt",
+ "objectives": [
+  "Einen Arzttermin vereinbaren",
+  "Beim Arzt Symptome genau beschreiben",
+  "Das norwegische Gesundheitssystem kennen (fastlege, legevakt, 113)"
+ ],
+ "prerequisites": [
+  "A2-M16-L01"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Helse i Norge",
+   "text": [
+    "In Norwegen hat jede Person einen festen Hausarzt, den «fastlege». Man bestellt einen Termin («time») per Telefon oder online über helsenorge.no.",
+    "Abends, nachts und am Wochenende hilft die «legevakt» (ärztlicher Notdienst, Telefon 116 117).",
+    "Bei Lebensgefahr ruft man 113 (Rettungsdienst). Medikamente bekommt man mit einem «resept» in der Apotheke.",
+    "Wer krank ist und nicht arbeiten kann, braucht ab dem vierten Tag meist eine «sykmelding» vom Arzt; die ersten Tage reicht oft eine «egenmelding»."
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-hos-legen",
+   "title": "Wichtige Sätze beim Arzt",
+   "explanation": [
+    "Termin: Jeg vil gjerne bestille time. Har du en ledig time i dag?",
+    "Beschwerden: Jeg har hatt vondt i … siden … / i … dager. Det begynte i går. Det gjør vondt når jeg …",
+    "Arzt fragt: Hva kan jeg hjelpe deg med? Hvor lenge har du hatt det sånn? Bruker du noen medisiner? Er du allergisk mot noe?",
+    "Ergebnis: Jeg skriver ut en resept. Du må ta to tabletter tre ganger om dagen. Du får sykmelding i en uke."
+   ],
+   "examples": [
+    {
+     "no": "Hvor lenge har du hatt feber? – Siden søndag.",
+     "de": "Wie lange hast du schon Fieber? – Seit Sonntag."
+    },
+    {
+     "no": "Jeg er allergisk mot penicillin.",
+     "de": "Ich bin allergisch gegen Penicillin."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg vil gjerne ha en termin.",
+     "right": "Jeg vil gjerne bestille time.",
+     "why": "Arzttermin = time."
+    },
+    {
+     "wrong": "Jeg er allergisk for nøtter.",
+     "right": "Jeg er allergisk mot nøtter.",
+     "why": "allergisk MOT."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "fastlege",
+   "gender": "m",
+   "translation": "Hausarzt, Hausärztin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fastlegen",
+    "indefPl": "fastleger",
+    "defPl": "fastlegene"
+   },
+   "example": "Jeg må ringe fastlegen min.",
+   "exampleTranslation": "Ich muss meinen Hausarzt anrufen."
+  },
+  {
+   "word": "legevakt",
+   "gender": "m",
+   "translation": "ärztlicher Notdienst",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Om natta må du ringe legevakten.",
+   "exampleTranslation": "Nachts musst du den Notdienst anrufen."
+  },
+  {
+   "word": "resept",
+   "gender": "m",
+   "translation": "Rezept (Medikament)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "resepten",
+    "indefPl": "resepter",
+    "defPl": "reseptene"
+   },
+   "example": "Legen skrev ut en resept.",
+   "exampleTranslation": "Die Ärztin hat ein Rezept ausgestellt."
+  },
+  {
+   "word": "medisin",
+   "gender": "m",
+   "translation": "Medikament",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "medisinen",
+    "indefPl": "medisiner",
+    "defPl": "medisinene"
+   },
+   "example": "Bruker du noen medisiner?",
+   "exampleTranslation": "Nimmst du Medikamente?"
+  },
+  {
+   "word": "tablett",
+   "gender": "m",
+   "translation": "Tablette",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tabletten",
+    "indefPl": "tabletter",
+    "defPl": "tablettene"
+   },
+   "example": "Ta to tabletter om dagen.",
+   "exampleTranslation": "Nimm zwei Tabletten am Tag."
+  },
+  {
+   "word": "sykmelding",
+   "gender": "m",
+   "translation": "Krankschreibung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykmeldingen",
+    "indefPl": "sykmeldinger",
+    "defPl": "sykmeldingene"
+   },
+   "example": "Du får sykmelding i en uke.",
+   "exampleTranslation": "Du wirst eine Woche krankgeschrieben."
+  },
+  {
+   "word": "undersøkelse",
+   "gender": "m",
+   "translation": "Untersuchung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "undersøkelsen",
+    "indefPl": "undersøkelser",
+    "defPl": "undersøkelsene"
+   },
+   "example": "Undersøkelsen tar ti minutter.",
+   "exampleTranslation": "Die Untersuchung dauert zehn Minuten."
+  },
+  {
+   "word": "allergisk",
+   "translation": "allergisch",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "allergisk",
+    "plural": "allergiske"
+   },
+   "example": "Jeg er allergisk mot katter.",
+   "exampleTranslation": "Ich bin allergisch gegen Katzen."
+  },
+  {
+   "word": "skrive ut",
+   "translation": "ausstellen, verschreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skriver ut",
+    "preteritum": "skrev ut",
+    "perfektum": "har skrevet ut"
+   },
+   "example": "Legen skriver ut en resept.",
+   "exampleTranslation": "Die Ärztin verschreibt ein Medikament."
+  },
+  {
+   "word": "undersøke",
+   "translation": "untersuchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "undersøker",
+    "preteritum": "undersøkte",
+    "perfektum": "har undersøkt"
+   },
+   "example": "Legen undersøkte halsen min.",
+   "exampleTranslation": "Der Arzt hat meinen Hals untersucht."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg vil gjerne bestille time hos fastlegen.",
+   "de": "Ich möchte gern einen Termin beim Hausarzt."
+  },
+  {
+   "no": "Hva kan jeg hjelpe deg med?",
+   "de": "Wie kann ich dir helfen?"
+  },
+  {
+   "no": "Jeg har hatt vondt i øret siden fredag.",
+   "de": "Ich habe seit Freitag Ohrenschmerzen."
+  },
+  {
+   "no": "Du må ta én tablett morgen og kveld.",
+   "de": "Du musst morgens und abends eine Tablette nehmen."
+  },
+  {
+   "no": "Ring 113 hvis det er akutt!",
+   "de": "Ruf 113 an, wenn es akut ist!"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På legekontoret",
+   "situation": "Im Sprechzimmer.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lege",
+    "B": "Pasient"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, sett deg. Hva kan jeg hjelpe deg med?",
+     "translation": "Hallo, setz dich. Wie kann ich dir helfen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har hatt vondt i øret i fire dager, og i natt fikk jeg feber.",
+     "translation": "Ich habe seit vier Tagen Ohrenschmerzen, und heute Nacht habe ich Fieber bekommen."
+    },
+    {
+     "speaker": "A",
+     "text": "La meg se. … Ja, du har en betennelse. Er du allergisk mot noe?",
+     "translation": "Lass mich sehen. … Ja, du hast eine Entzündung. Bist du gegen etwas allergisch?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, ikke som jeg vet.",
+     "translation": "Nein, nicht dass ich wüsste."
+    },
+    {
+     "speaker": "A",
+     "text": "Da skriver jeg ut antibiotika. Ta én tablett tre ganger om dagen i en uke.",
+     "translation": "Dann verschreibe ich ein Antibiotikum. Nimm eine Woche lang dreimal am Tag eine Tablette."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk. Trenger jeg sykmelding?",
+     "translation": "Danke. Brauche ich eine Krankschreibung?"
+    },
+    {
+     "speaker": "A",
+     "text": "Du får sykmelding ut uka.",
+     "translation": "Du bist bis Ende der Woche krankgeschrieben."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M16-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg vil gjerne bestille ___ hos legen.",
+   "sentenceTranslation": "Ich möchte gern einen Termin beim Arzt.",
+   "options": [
+    "time",
+    "termin",
+    "avtale"
+   ],
+   "answer": "time",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jeg er allergisk ___ nøtter.",
+   "sentenceTranslation": "Ich bin allergisch gegen Nüsse.",
+   "options": [
+    "mot",
+    "for",
+    "på"
+   ],
+   "answer": "mot",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E03",
+   "type": "choose_word",
+   "sentence": "Om natta kan du ringe ___.",
+   "sentenceTranslation": "Nachts kannst du den Notdienst anrufen.",
+   "options": [
+    "legevakten",
+    "fastlegen",
+    "apoteket"
+   ],
+   "answer": "legevakten",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E04",
+   "type": "choose_word",
+   "sentence": "Legen ___ en resept.",
+   "sentenceTranslation": "Die Ärztin stellt ein Rezept aus.",
+   "options": [
+    "skriver ut",
+    "skriver inn",
+    "skriver på"
+   ],
+   "answer": "skriver ut",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E05",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva kan jeg hjelpe deg med?",
+     "translation": "Wie kann ich dir helfen?"
+    }
+   ],
+   "options": [
+    "Jeg har hatt vondt i magen i to dager.",
+    "Jeg har vondt i to dager magen.",
+    "Jeg er vondt i magen."
+   ],
+   "answer": "Jeg har hatt vondt i magen i to dager.",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Bruker du noen medisiner?",
+     "translation": "Nimmst du Medikamente?"
+    }
+   ],
+   "options": [
+    "Nei, ingen.",
+    "Nei, jeg er ikke medisin.",
+    "Ja, jeg er allergisk."
+   ],
+   "answer": "Nei, ingen."
+  },
+  {
+   "id": "A2-M16-L02-E07",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Welche Nummer ruft man bei Lebensgefahr?",
+   "questionLang": "de",
+   "options": [
+    "113",
+    "116 117",
+    "112"
+   ],
+   "answer": "113",
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E08",
+   "type": "translate_to_no",
+   "question": "Ich möchte gern einen Termin beim Hausarzt.",
+   "accepted": [
+    "Jeg vil gjerne bestille time hos fastlegen.",
+    "Jeg vil gjerne ha time hos fastlegen."
+   ],
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe seit Freitag Ohrenschmerzen.",
+   "accepted": [
+    "Jeg har hatt vondt i øret siden fredag."
+   ],
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E10",
+   "type": "translate_to_no",
+   "question": "Nimm dreimal am Tag eine Tablette.",
+   "accepted": [
+    "Ta én tablett tre ganger om dagen.",
+    "Ta en tablett tre ganger om dagen.",
+    "Ta en tablett tre ganger daglig."
+   ],
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich bin allergisch gegen Katzen.",
+   "accepted": [
+    "Jeg er allergisk mot katter."
+   ],
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E12",
+   "type": "translate_to_de",
+   "question": "Du får sykmelding ut uka.",
+   "accepted": [
+    "Du bist bis Ende der Woche krankgeschrieben.",
+    "Du wirst bis Ende der Woche krankgeschrieben."
+   ],
+   "rule": "A2-hos-legen"
+  },
+  {
+   "id": "A2-M16-L02-E13",
+   "type": "listen_choice",
+   "prompt": "Wie lange hat der Patient schon Ohrenschmerzen?",
+   "audio": "Jeg har hatt vondt i øret i fire dager, og i natt fikk jeg feber.",
+   "options": [
+    "Vier Tage",
+    "Seit heute Nacht",
+    "Eine Woche"
+   ],
+   "answer": "Vier Tage"
+  },
+  {
+   "id": "A2-M16-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wie oft soll er die Tablette nehmen?",
+   "audio": "Ta én tablett tre ganger om dagen i en uke.",
+   "options": [
+    "Dreimal am Tag",
+    "Einmal am Tag",
+    "Zweimal am Tag"
+   ],
+   "answer": "Dreimal am Tag"
+  },
+  {
+   "id": "A2-M16-L02-E15",
+   "type": "dictation",
+   "audio": "Jeg vil gjerne bestille time hos fastlegen.",
+   "explanation": "Ich möchte gern einen Termin beim Hausarzt."
+  },
+  {
+   "id": "A2-M16-L02-E16",
+   "type": "dictation",
+   "audio": "Ring 113 hvis det er akutt!",
+   "explanation": "Ruf 113 an, wenn es akut ist!"
+  },
+  {
+   "id": "A2-M16-L02-E17",
+   "type": "dialogue_build",
+   "task": "Schreibe ein Telefongespräch (6 Zeilen): Du rufst beim Hausarzt an, beschreibst deine Beschwerden und bekommst einen Termin.",
+   "useWords": [
+    "bestille time",
+    "jeg har hatt … i …",
+    "har du en ledig time",
+    "klokka"
+   ],
+   "sample": "A: Legekontoret, dette er Anne.\nB: Hei, jeg vil gjerne bestille time. Jeg har hatt vondt i ryggen i en uke.\nA: Har du feber?\nB: Nei, men det gjør vondt når jeg sitter.\nA: Jeg har en ledig time i morgen klokka ti.\nB: Det passer fint. Takk!",
+   "criteria": [
+    "bestille time.",
+    "Perfekt für Dauer.",
+    "Höfliche Formulierungen."
+   ]
+  },
+  {
+   "id": "A2-M16-L02-E18",
+   "type": "speak_record",
+   "text": "Jeg har hatt vondt i øret i fire dager.",
+   "translation": "Ich habe seit vier Tagen Ohrenschmerzen."
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "id": "A2-M15-L03",
+ "level": "A2",
+ "module": 15,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Verben mit festen Präpositionen",
+ "objectives": [
+  "Häufige Verben mit fester Präposition lernen",
+  "Unterschiede zum Deutschen erkennen (vente på = warten auf)",
+  "Fragen mit Präposition am Ende bilden"
+ ],
+ "prerequisites": [
+  "A2-M15-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-verb-prep",
+   "title": "Verb + Präposition",
+   "explanation": [
+    "Viele Verben haben eine feste Präposition – oft eine andere als im Deutschen. Man lernt sie am besten zusammen.",
+    "tenke på (denken an), vente på (warten auf), høre på (zuhören), se på (anschauen), passe på (aufpassen auf), tro på (glauben an), lete etter (suchen), spørre om (fragen nach), snakke om (sprechen über), drømme om (träumen von), være glad i (gernhaben), være redd for (Angst haben vor), være interessert i (interessiert sein an), være fornøyd med (zufrieden sein mit).",
+    "In Fragen und Relativsätzen steht die Präposition am Ende: Hva tenker du på? (Woran denkst du?) Hvem venter du på? Det er filmen jeg snakket om."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "tenke på",
+      "denken an"
+     ],
+     [
+      "vente på",
+      "warten auf"
+     ],
+     [
+      "lete etter",
+      "suchen"
+     ],
+     [
+      "være glad i",
+      "gernhaben"
+     ],
+     [
+      "være redd for",
+      "Angst haben vor"
+     ],
+     [
+      "være fornøyd med",
+      "zufrieden sein mit"
+     ],
+     [
+      "drømme om",
+      "träumen von"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg venter på bussen.",
+     "de": "Ich warte auf den Bus."
+    },
+    {
+     "no": "Hva leter du etter?",
+     "de": "Was suchst du?"
+    },
+    {
+     "no": "Hun er glad i barna sine.",
+     "de": "Sie hat ihre Kinder gern."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg venter for bussen.",
+     "right": "Jeg venter på bussen.",
+     "why": "vente PÅ."
+    },
+    {
+     "wrong": "Jeg tenker om deg.",
+     "right": "Jeg tenker på deg.",
+     "why": "tenke PÅ."
+    },
+    {
+     "wrong": "På hva tenker du?",
+     "right": "Hva tenker du på?",
+     "why": "Präposition ans Ende."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tenke på",
+   "translation": "denken an",
+   "partOfSpeech": "phrase",
+   "example": "Jeg tenker ofte på deg.",
+   "exampleTranslation": "Ich denke oft an dich."
+  },
+  {
+   "word": "vente på",
+   "translation": "warten auf",
+   "partOfSpeech": "phrase",
+   "example": "Vi venter på toget.",
+   "exampleTranslation": "Wir warten auf den Zug."
+  },
+  {
+   "word": "lete etter",
+   "translation": "suchen",
+   "partOfSpeech": "phrase",
+   "example": "Jeg leter etter nøklene.",
+   "exampleTranslation": "Ich suche die Schlüssel."
+  },
+  {
+   "word": "tro på",
+   "translation": "glauben an",
+   "partOfSpeech": "phrase",
+   "example": "Tror du på spøkelser?",
+   "exampleTranslation": "Glaubst du an Gespenster?"
+  },
+  {
+   "word": "drømme om",
+   "translation": "träumen von",
+   "partOfSpeech": "phrase",
+   "example": "Jeg drømmer om et hus ved sjøen.",
+   "exampleTranslation": "Ich träume von einem Haus am Meer."
+  },
+  {
+   "word": "spørre om",
+   "translation": "fragen nach",
+   "partOfSpeech": "phrase",
+   "example": "Han spurte om veien.",
+   "exampleTranslation": "Er fragte nach dem Weg."
+  },
+  {
+   "word": "være glad i",
+   "translation": "gernhaben, lieben",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er glad i deg.",
+   "exampleTranslation": "Ich hab dich lieb."
+  },
+  {
+   "word": "være redd for",
+   "translation": "Angst haben vor",
+   "partOfSpeech": "phrase",
+   "example": "Hun er redd for hunder.",
+   "exampleTranslation": "Sie hat Angst vor Hunden."
+  },
+  {
+   "word": "være interessert i",
+   "translation": "interessiert sein an",
+   "partOfSpeech": "phrase",
+   "example": "Er du interessert i jobben?",
+   "exampleTranslation": "Bist du an der Stelle interessiert?"
+  },
+  {
+   "word": "være fornøyd med",
+   "translation": "zufrieden sein mit",
+   "partOfSpeech": "phrase",
+   "example": "Jeg er fornøyd med resultatet.",
+   "exampleTranslation": "Ich bin mit dem Ergebnis zufrieden."
+  },
+  {
+   "word": "spøkelse",
+   "gender": "n",
+   "translation": "Gespenst",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "spøkelset",
+    "indefPl": "spøkelser",
+    "defPl": "spøkelsene"
+   },
+   "example": "Det finnes ingen spøkelser.",
+   "exampleTranslation": "Es gibt keine Gespenster."
+  },
+  {
+   "word": "resultat",
+   "gender": "n",
+   "translation": "Ergebnis",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "resultatet",
+    "indefPl": "resultater",
+    "defPl": "resultatene"
+   },
+   "example": "Er du fornøyd med resultatet?",
+   "exampleTranslation": "Bist du mit dem Ergebnis zufrieden?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva tenker du på?",
+   "de": "Woran denkst du?"
+  },
+  {
+   "no": "Vi har ventet på deg i en halvtime!",
+   "de": "Wir warten seit einer halben Stunde auf dich!"
+  },
+  {
+   "no": "Hun er redd for å fly.",
+   "de": "Sie hat Flugangst."
+  },
+  {
+   "no": "Jeg er veldig fornøyd med den nye leiligheten.",
+   "de": "Ich bin sehr zufrieden mit der neuen Wohnung."
+  },
+  {
+   "no": "Hvem snakker dere om?",
+   "de": "Über wen redet ihr?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter jobbintervjuet",
+   "situation": "Eine Freundin fragt nach dem Vorstellungsgespräch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kari",
+    "B": "Lena"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvordan gikk intervjuet? Hva spurte de om?",
+     "translation": "Wie lief das Gespräch? Wonach haben sie gefragt?"
+    },
+    {
+     "speaker": "B",
+     "text": "De spurte om erfaringen min og hva jeg er interessert i.",
+     "translation": "Sie haben nach meiner Erfahrung gefragt und wofür ich mich interessiere."
+    },
+    {
+     "speaker": "A",
+     "text": "Er du fornøyd med svarene dine?",
+     "translation": "Bist du mit deinen Antworten zufrieden?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ganske. Men jeg var redd for norsktesten.",
+     "translation": "Ziemlich. Aber ich hatte Angst vor dem Norwegischtest."
+    },
+    {
+     "speaker": "A",
+     "text": "Når får du svar?",
+     "translation": "Wann bekommst du eine Antwort?"
+    },
+    {
+     "speaker": "B",
+     "text": "I løpet av uka. Nå venter jeg bare på telefonen.",
+     "translation": "Im Laufe der Woche. Jetzt warte ich nur auf den Anruf."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M15-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Jeg venter ___ bussen.",
+   "sentenceTranslation": "Ich warte auf den Bus.",
+   "options": [
+    "på",
+    "for",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg tenker ofte ___ deg.",
+   "sentenceTranslation": "Ich denke oft an dich.",
+   "options": [
+    "på",
+    "om",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E03",
+   "type": "choose_preposition",
+   "sentence": "Hun leter ___ brillene sine.",
+   "sentenceTranslation": "Sie sucht ihre Brille.",
+   "options": [
+    "etter",
+    "på",
+    "for"
+   ],
+   "answer": "etter",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E04",
+   "type": "choose_preposition",
+   "sentence": "Er du redd ___ edderkopper?",
+   "sentenceTranslation": "Hast du Angst vor Spinnen?",
+   "options": [
+    "for",
+    "av",
+    "på"
+   ],
+   "answer": "for",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E05",
+   "type": "choose_preposition",
+   "sentence": "Jeg er glad ___ deg.",
+   "sentenceTranslation": "Ich hab dich lieb.",
+   "options": [
+    "i",
+    "på",
+    "for"
+   ],
+   "answer": "i",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E06",
+   "type": "choose_preposition",
+   "sentence": "Vi er fornøyd ___ hotellet.",
+   "sentenceTranslation": "Wir sind mit dem Hotel zufrieden.",
+   "options": [
+    "med",
+    "over",
+    "av"
+   ],
+   "answer": "med",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E07",
+   "type": "choose_preposition",
+   "sentence": "Hun drømmer ___ å bli lege.",
+   "sentenceTranslation": "Sie träumt davon, Ärztin zu werden.",
+   "options": [
+    "om",
+    "på",
+    "av"
+   ],
+   "answer": "om",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E08",
+   "type": "choose_preposition",
+   "sentence": "Er du interessert ___ kunst?",
+   "sentenceTranslation": "Interessierst du dich für Kunst?",
+   "options": [
+    "i",
+    "for",
+    "på"
+   ],
+   "answer": "i",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E09",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg venter på Ola.",
+   "questionNote": "Frage nach der Person",
+   "accepted": [
+    "Hvem venter du på?"
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E10",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg tenker på ferien.",
+   "questionNote": "Frage nach der Sache",
+   "accepted": [
+    "Hva tenker du på?"
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E11",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Hun leter etter nøklene.",
+   "questionNote": "Frage nach der Sache",
+   "accepted": [
+    "Hva leter hun etter?"
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E12",
+   "type": "fix_error",
+   "question": "På hvem venter du?",
+   "accepted": [
+    "Hvem venter du på?"
+   ],
+   "errorKind": "order",
+   "explanation": "Präposition ans Ende.",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E13",
+   "type": "fix_error",
+   "question": "Jeg søker etter nøklene mine.",
+   "accepted": [
+    "Jeg leter etter nøklene mine."
+   ],
+   "errorKind": "word",
+   "explanation": "Etwas Verlorenes suchen = lete etter.",
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E14",
+   "type": "translate_to_no",
+   "question": "Woran denkst du?",
+   "accepted": [
+    "Hva tenker du på?"
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wir warten auf den Zug.",
+   "accepted": [
+    "Vi venter på toget."
+   ],
+   "rule": "A2-verb-prep",
+   "hints": [
+    {
+     "match": "for toget",
+     "kind": "preposition",
+     "explanation": "vente PÅ."
+    }
+   ]
+  },
+  {
+   "id": "A2-M15-L03-E16",
+   "type": "translate_to_no",
+   "question": "Sie hat Angst vor Hunden.",
+   "accepted": [
+    "Hun er redd for hunder."
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E17",
+   "type": "translate_to_no",
+   "question": "Ich bin mit dem Ergebnis zufrieden.",
+   "accepted": [
+    "Jeg er fornøyd med resultatet."
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E18",
+   "type": "translate_to_de",
+   "question": "Jeg drømmer om et hus ved sjøen.",
+   "accepted": [
+    "Ich träume von einem Haus am Meer."
+   ],
+   "rule": "A2-verb-prep"
+  },
+  {
+   "id": "A2-M15-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Wonach wurde Lena gefragt?",
+   "audio": "De spurte om erfaringen min og hva jeg er interessert i.",
+   "options": [
+    "Nach Erfahrung und Interessen",
+    "Nach dem Gehalt",
+    "Nach ihrer Familie"
+   ],
+   "answer": "Nach Erfahrung und Interessen"
+  },
+  {
+   "id": "A2-M15-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Wovor hatte Lena Angst?",
+   "audio": "Men jeg var redd for norsktesten.",
+   "options": [
+    "Vor dem Norwegischtest",
+    "Vor dem Chef",
+    "Vor dem Gespräch"
+   ],
+   "answer": "Vor dem Norwegischtest"
+  },
+  {
+   "id": "A2-M15-L03-E21",
+   "type": "dictation",
+   "audio": "Vi har ventet på deg i en halvtime!",
+   "explanation": "Wir warten seit einer halben Stunde auf dich!"
+  },
+  {
+   "id": "A2-M15-L03-E22",
+   "type": "dictation",
+   "audio": "Jeg er veldig fornøyd med den nye leiligheten.",
+   "explanation": "Ich bin sehr zufrieden mit der neuen Wohnung."
+  },
+  {
+   "id": "A2-M15-L03-E23",
+   "type": "open_question",
+   "task": "Schreibe 6 Sätze über dich mit: tenke på, drømme om, være redd for, være glad i, være interessert i, være fornøyd med.",
+   "useWords": [
+    "tenke på",
+    "drømme om",
+    "være redd for",
+    "være glad i",
+    "være interessert i",
+    "være fornøyd med"
+   ],
+   "sample": "Jeg tenker ofte på familien min i Polen. Jeg drømmer om å reise til Japan. Jeg er redd for høyder. Jeg er glad i katten min. Jeg er interessert i historie. Jeg er fornøyd med norskkurset.",
+   "criteria": [
+    "Richtige Präposition.",
+    "Fragen: Präposition am Ende."
+   ]
+  },
+  {
+   "id": "A2-M15-L03-E24",
+   "type": "speak_record",
+   "text": "Hva tenker du på? – Jeg venter bare på telefonen.",
+   "translation": "Woran denkst du? – Ich warte nur auf den Anruf."
+  }
+ ]
+}

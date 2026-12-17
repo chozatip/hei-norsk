@@ -671,31 +671,96 @@
      "id": "A2-M15",
      "number": 15,
      "title": "Präpositionen des Ortes, der Zeit und der Richtung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M15-L01",
+       "title": "Hjemme oder hjem? Ort und Richtung"
+      },
+      {
+       "id": "A2-M15-L02",
+       "title": "Zeitpräpositionen: i, på, om, for … siden"
+      },
+      {
+       "id": "A2-M15-L03",
+       "title": "Verben mit festen Präpositionen"
+      }
+     ]
     },
     {
      "id": "A2-M16",
      "number": 16,
      "title": "Gesundheit und Befinden",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M16-L01",
+       "title": "Jeg har vondt i hodet: Körper und Beschwerden"
+      },
+      {
+       "id": "A2-M16-L02",
+       "title": "Hos fastlegen: beim Hausarzt"
+      },
+      {
+       "id": "A2-M16-L03",
+       "title": "Du bør hvile: Ratschläge und gesundes Leben"
+      }
+     ]
     },
     {
      "id": "A2-M17",
      "number": 17,
      "title": "Arbeit und Ausbildung",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M17-L01",
+       "title": "Hva jobber du som? Beruf und Arbeitsplatz"
+      },
+      {
+       "id": "A2-M17-L02",
+       "title": "Søke jobb: Stellenanzeige und Bewerbung"
+      },
+      {
+       "id": "A2-M17-L03",
+       "title": "Skole og utdanning: Ausbildung in Norwegen"
+      }
+     ]
     },
     {
      "id": "A2-M18",
      "number": 18,
      "title": "Reisen und Hotels",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M18-L01",
+       "title": "En tur til Nord-Norge: eine Reise planen"
+      },
+      {
+       "id": "A2-M18-L02",
+       "title": "På hotellet: einchecken, fragen, reklamieren"
+      },
+      {
+       "id": "A2-M18-L03",
+       "title": "Forsinket og kansellert: Probleme unterwegs"
+      }
+     ]
     },
     {
      "id": "A2-M19",
      "number": 19,
      "title": "Wohnen und Alltagssituationen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "A2-M19-L01",
+       "title": "Leilighet til leie: Wohnungssuche"
+      },
+      {
+       "id": "A2-M19-L02",
+       "title": "Naboer og husordensregler"
+      },
+      {
+       "id": "A2-M19-L03",
+       "title": "Bank, post og offentlige kontorer"
+      }
+     ]
     },
     {
      "id": "A2-M20",

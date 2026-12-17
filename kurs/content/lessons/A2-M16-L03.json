@@ -1,0 +1,520 @@
+{
+ "id": "A2-M16-L03",
+ "level": "A2",
+ "module": 16,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Du bør hvile: Ratschläge und gesundes Leben",
+ "objectives": [
+  "Ratschläge mit bør, burde und imperativ geben",
+  "In der Apotheke einkaufen",
+  "Über gesunde Gewohnheiten sprechen"
+ ],
+ "prerequisites": [
+  "A2-M16-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-rad",
+   "title": "Ratschläge geben",
+   "explanation": [
+    "bør + Infinitiv (sollte): Du bør hvile. Du bør ikke røyke.",
+    "burde + Infinitiv (höflicher, auch Kritik an Vergangenem): Du burde gå til legen. Du burde ha ringt tidligere.",
+    "Imperativ (direkt): Hvil deg! Drikk mye vann! Ikke løft tunge ting!",
+    "Weich: Kanskje du skulle … / Hva med å …? (Wie wäre es, wenn …?) Det er lurt å … (Es ist klug, …)."
+   ],
+   "examples": [
+    {
+     "no": "Du bør ligge i senga i et par dager.",
+     "de": "Du solltest ein paar Tage im Bett bleiben."
+    },
+    {
+     "no": "Det er lurt å gå en tur hver dag.",
+     "de": "Es ist klug, jeden Tag spazieren zu gehen."
+    },
+    {
+     "no": "Hva med å spise mer grønnsaker?",
+     "de": "Wie wäre es, mehr Gemüse zu essen?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du bør å hvile.",
+     "right": "Du bør hvile.",
+     "why": "Nach bør kein «å»."
+    },
+    {
+     "wrong": "Hva med spise mer frukt?",
+     "right": "Hva med å spise mer frukt?",
+     "why": "«Hva med å» + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "apotek",
+   "gender": "n",
+   "translation": "Apotheke",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "apoteket",
+    "indefPl": "apotek",
+    "defPl": "apotekene"
+   },
+   "example": "Apoteket er åpent til ni.",
+   "exampleTranslation": "Die Apotheke hat bis neun geöffnet."
+  },
+  {
+   "word": "smertestillende",
+   "gender": "n",
+   "translation": "Schmerzmittel",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Har du noe smertestillende?",
+   "exampleTranslation": "Hast du ein Schmerzmittel?"
+  },
+  {
+   "word": "plaster",
+   "gender": "n",
+   "translation": "Pflaster",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "plasteret",
+    "indefPl": "plastre",
+    "defPl": "plastrene"
+   },
+   "example": "Jeg trenger et plaster.",
+   "exampleTranslation": "Ich brauche ein Pflaster."
+  },
+  {
+   "word": "halstablett",
+   "gender": "m",
+   "translation": "Halstablette",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "halstabletten",
+    "indefPl": "halstabletter",
+    "defPl": "halstablettene"
+   },
+   "example": "Halstabletter hjelper litt.",
+   "exampleTranslation": "Halstabletten helfen ein bisschen."
+  },
+  {
+   "word": "søvn",
+   "gender": "m",
+   "translation": "Schlaf",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Du trenger mer søvn.",
+   "exampleTranslation": "Du brauchst mehr Schlaf."
+  },
+  {
+   "word": "hvile",
+   "translation": "sich ausruhen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "hviler",
+    "preteritum": "hvilte",
+    "perfektum": "har hvilt"
+   },
+   "example": "Du bør hvile deg.",
+   "exampleTranslation": "Du solltest dich ausruhen."
+  },
+  {
+   "word": "løfte",
+   "translation": "heben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "løfter",
+    "preteritum": "løftet",
+    "perfektum": "har løftet"
+   },
+   "example": "Ikke løft tunge ting!",
+   "exampleTranslation": "Heb keine schweren Sachen!"
+  },
+  {
+   "word": "røyke",
+   "translation": "rauchen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "røyker",
+    "preteritum": "røykte",
+    "perfektum": "har røykt"
+   },
+   "example": "Han har sluttet å røyke.",
+   "exampleTranslation": "Er hat aufgehört zu rauchen."
+  },
+  {
+   "word": "mosjonere",
+   "translation": "sich bewegen, Sport treiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "mosjonerer",
+    "preteritum": "mosjonerte",
+    "perfektum": "har mosjonert"
+   },
+   "example": "Du bør mosjonere mer.",
+   "exampleTranslation": "Du solltest dich mehr bewegen."
+  },
+  {
+   "word": "sunn",
+   "translation": "gesund",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "sunt",
+    "plural": "sunne"
+   },
+   "example": "Fisk er sunt.",
+   "exampleTranslation": "Fisch ist gesund."
+  },
+  {
+   "word": "lur",
+   "translation": "klug, schlau",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "lurt",
+    "plural": "lure"
+   },
+   "example": "Det er lurt å sove nok.",
+   "exampleTranslation": "Es ist klug, genug zu schlafen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Du bør ikke jobbe når du har feber.",
+   "de": "Du solltest nicht arbeiten, wenn du Fieber hast."
+  },
+  {
+   "no": "Har dere noe mot hoste?",
+   "de": "Haben Sie etwas gegen Husten?"
+  },
+  {
+   "no": "Det er sunt å spise fisk to ganger i uka.",
+   "de": "Es ist gesund, zweimal pro Woche Fisch zu essen."
+  },
+  {
+   "no": "Du burde ha gått til legen tidligere.",
+   "de": "Du hättest früher zum Arzt gehen sollen."
+  },
+  {
+   "no": "Hva med å gå på ski i helga?",
+   "de": "Wie wäre es mit Skifahren am Wochenende?"
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På apoteket",
+   "situation": "Ein Kunde in der Apotheke.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Farmasøyt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, har dere noe mot hoste? Jeg har hostet i en uke.",
+     "translation": "Hallo, haben Sie etwas gegen Husten? Ich huste seit einer Woche."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, denne hostesaften er god. Har du feber også?",
+     "translation": "Ja, dieser Hustensaft ist gut. Hast du auch Fieber?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, men jeg sover dårlig.",
+     "translation": "Nein, aber ich schlafe schlecht."
+    },
+    {
+     "speaker": "B",
+     "text": "Da bør du ta saften før du legger deg. Og drikk mye te med honning.",
+     "translation": "Dann solltest du den Saft vor dem Schlafengehen nehmen. Und trink viel Tee mit Honig."
+    },
+    {
+     "speaker": "A",
+     "text": "Og hvis det ikke blir bedre?",
+     "translation": "Und wenn es nicht besser wird?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hvis du fortsatt hoster om en uke, bør du gå til fastlegen.",
+     "translation": "Wenn du in einer Woche immer noch hustest, solltest du zum Hausarzt gehen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M16-L03-E01",
+   "type": "choose_word",
+   "sentence": "Du ___ hvile i noen dager.",
+   "sentenceTranslation": "Du solltest dich ein paar Tage ausruhen.",
+   "options": [
+    "bør",
+    "bør å",
+    "må å"
+   ],
+   "answer": "bør",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E02",
+   "type": "choose_word",
+   "sentence": "Du ___ ha ringt meg!",
+   "sentenceTranslation": "Du hättest mich anrufen sollen!",
+   "options": [
+    "burde",
+    "bør",
+    "skal"
+   ],
+   "answer": "burde",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E03",
+   "type": "choose_word",
+   "sentence": "Hva med ___ gå en tur?",
+   "sentenceTranslation": "Wie wäre es mit einem Spaziergang?",
+   "options": [
+    "å",
+    "–",
+    "til"
+   ],
+   "answer": "å",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ å sove nok.",
+   "sentenceTranslation": "Es ist klug, genug zu schlafen.",
+   "options": [
+    "lurt",
+    "lur",
+    "lure"
+   ],
+   "answer": "lurt",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E05",
+   "type": "choose_word",
+   "sentence": "Fisk er ___.",
+   "sentenceTranslation": "Fisch ist gesund.",
+   "options": [
+    "sunt",
+    "sunn",
+    "sunne"
+   ],
+   "answer": "sunt",
+   "rule": "A2-rad",
+   "explanation": "Allgemeine Aussage («Fisch im Allgemeinen») → Neutrumform: Fisk er sunt."
+  },
+  {
+   "id": "A2-M16-L03-E06",
+   "type": "choose_word",
+   "prompt": "Welcher Satz ist richtig?",
+   "question": "Heb nichts Schweres!",
+   "questionLang": "de",
+   "options": [
+    "Ikke løft tunge ting!",
+    "Løft ikke tunge ting!",
+    "Du ikke løfter tunge ting!"
+   ],
+   "answer": "Ikke løft tunge ting!",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E07",
+   "type": "fix_error",
+   "question": "Du bør å drikke mer vann.",
+   "accepted": [
+    "Du bør drikke mer vann."
+   ],
+   "errorKind": "extra",
+   "explanation": "Nach bør kein «å».",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E08",
+   "type": "fix_error",
+   "question": "Hva med spise mer frukt?",
+   "accepted": [
+    "Hva med å spise mer frukt?"
+   ],
+   "errorKind": "missing",
+   "explanation": "«Hva med å» + Infinitiv.",
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E09",
+   "type": "translate_to_no",
+   "question": "Du solltest nicht arbeiten, wenn du Fieber hast.",
+   "accepted": [
+    "Du bør ikke jobbe når du har feber."
+   ],
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E10",
+   "type": "translate_to_no",
+   "question": "Haben Sie etwas gegen Kopfschmerzen?",
+   "accepted": [
+    "Har dere noe mot hodepine?",
+    "Har dere noe mot vondt i hodet?"
+   ],
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E11",
+   "type": "translate_to_no",
+   "question": "Du hättest früher zum Arzt gehen sollen.",
+   "accepted": [
+    "Du burde ha gått til legen tidligere."
+   ],
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E12",
+   "type": "translate_to_no",
+   "question": "Trink viel Wasser!",
+   "accepted": [
+    "Drikk mye vann!"
+   ],
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E13",
+   "type": "translate_to_de",
+   "question": "Det er sunt å spise fisk to ganger i uka.",
+   "accepted": [
+    "Es ist gesund, zweimal pro Woche Fisch zu essen.",
+    "Es ist gesund, zweimal in der Woche Fisch zu essen."
+   ],
+   "rule": "A2-rad"
+  },
+  {
+   "id": "A2-M16-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Wann soll der Kunde den Saft nehmen?",
+   "audio": "Da bør du ta saften før du legger deg.",
+   "options": [
+    "Vor dem Schlafengehen",
+    "Nach dem Essen",
+    "Morgens"
+   ],
+   "answer": "Vor dem Schlafengehen"
+  },
+  {
+   "id": "A2-M16-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Wann soll er zum Arzt?",
+   "audio": "Hvis du fortsatt hoster om en uke, bør du gå til fastlegen.",
+   "options": [
+    "Wenn er in einer Woche noch hustet",
+    "Sofort",
+    "Morgen"
+   ],
+   "answer": "Wenn er in einer Woche noch hustet"
+  },
+  {
+   "id": "A2-M16-L03-E16",
+   "type": "dictation",
+   "audio": "Du bør ikke jobbe når du har feber.",
+   "explanation": "Du solltest nicht arbeiten, wenn du Fieber hast."
+  },
+  {
+   "id": "A2-M16-L03-E17",
+   "type": "dictation",
+   "audio": "Har dere noe mot hoste?",
+   "explanation": "Haben Sie etwas gegen Husten?"
+  },
+  {
+   "id": "A2-M16-L03-E18",
+   "type": "reading",
+   "title": "Fem råd for en bedre vinter",
+   "text": [
+    {
+     "no": "Gå ut i dagslyset hver dag, også når det er kaldt.",
+     "de": "Geh jeden Tag ins Tageslicht, auch wenn es kalt ist."
+    },
+    {
+     "no": "Spis fet fisk, for den gir deg D-vitamin.",
+     "de": "Iss fetten Fisch, denn er gibt dir Vitamin D."
+    },
+    {
+     "no": "Du bør sove sju til ni timer hver natt.",
+     "de": "Du solltest jede Nacht sieben bis neun Stunden schlafen."
+    },
+    {
+     "no": "Det er lurt å mosjonere minst tre ganger i uka.",
+     "de": "Es ist klug, sich mindestens dreimal pro Woche zu bewegen."
+    },
+    {
+     "no": "Og husk: Møt venner, selv om det er mørkt og kaldt!",
+     "de": "Und denk dran: Triff Freunde, auch wenn es dunkel und kalt ist!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum soll man fetten Fisch essen?",
+     "options": [
+      "Wegen Vitamin D",
+      "Weil er billig ist",
+      "Wegen der Kälte"
+     ],
+     "answer": "Wegen Vitamin D"
+    },
+    {
+     "q": "Wie viele Stunden soll man schlafen?",
+     "options": [
+      "Sieben bis neun",
+      "Fünf bis sechs",
+      "Zehn"
+     ],
+     "answer": "Sieben bis neun"
+    },
+    {
+     "q": "Wie oft soll man sich bewegen?",
+     "options": [
+      "Mindestens dreimal pro Woche",
+      "Jeden Tag",
+      "Einmal pro Woche"
+     ],
+     "answer": "Mindestens dreimal pro Woche"
+    }
+   ]
+  },
+  {
+   "id": "A2-M16-L03-E19",
+   "type": "open_question",
+   "task": "Eine Freundin schläft schlecht und ist immer müde. Gib ihr 5 Ratschläge mit bør, imperativ, «Det er lurt å …» und «Hva med å …?».",
+   "useWords": [
+    "du bør",
+    "ikke …",
+    "det er lurt å",
+    "hva med å"
+   ],
+   "sample": "Du bør legge deg før klokka elleve. Ikke drikk kaffe etter klokka fire. Det er lurt å gå en tur om ettermiddagen. Hva med å lese en bok i stedet for å se på mobilen? Og du bør snakke med fastlegen hvis det ikke blir bedre.",
+   "criteria": [
+    "bør ohne å.",
+    "Imperativ = Infinitiv ohne -e (bei kurzen Verben).",
+    "Hva med å + Infinitiv."
+   ]
+  },
+  {
+   "id": "A2-M16-L03-E20",
+   "type": "speak_record",
+   "text": "Du bør hvile og drikke mye vann.",
+   "translation": "Du solltest dich ausruhen und viel Wasser trinken."
+  }
+ ]
+}

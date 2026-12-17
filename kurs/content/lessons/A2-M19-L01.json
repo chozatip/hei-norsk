@@ -1,0 +1,540 @@
+{
+ "id": "A2-M19-L01",
+ "level": "A2",
+ "module": 19,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Leilighet til leie: Wohnungssuche",
+ "objectives": [
+  "Eine Wohnungsanzeige verstehen",
+  "Bei einer Besichtigung Fragen stellen",
+  "Über Miete, Kaution und Nebenkosten sprechen"
+ ],
+ "prerequisites": [
+  "A2-M18-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-leie",
+   "title": "Wohnung mieten",
+   "explanation": [
+    "leie (mieten) – leie ut (vermieten). Utleier (Vermieter), leietaker (Mieter).",
+    "Kosten: husleie (Miete) per måned, depositum (Kaution, meist drei Monatsmieten), strøm (Strom) – inkludert oder i tillegg (zusätzlich).",
+    "Anzeige: 2-roms = Wohnzimmer + 1 Schlafzimmer. Møblert / umøblert, ledig fra 1. mars (frei ab), visning (Besichtigung) på søndag kl. 14.",
+    "Vertrag: en husleiekontrakt; oft für drei Jahre. Oppsigelsestid (Kündigungsfrist): meist tre Monate."
+   ],
+   "table": {
+    "head": [
+     "Wort",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "husleie",
+      "Miete"
+     ],
+     [
+      "depositum",
+      "Kaution"
+     ],
+     [
+      "visning",
+      "Besichtigung"
+     ],
+     [
+      "møblert",
+      "möbliert"
+     ],
+     [
+      "ledig fra",
+      "frei ab"
+     ],
+     [
+      "oppsigelsestid",
+      "Kündigungsfrist"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Husleia er 12 000 kroner i måneden.",
+     "de": "Die Miete beträgt 12 000 Kronen im Monat."
+    },
+    {
+     "no": "Er strøm inkludert i husleia?",
+     "de": "Ist der Strom in der Miete enthalten?"
+    },
+    {
+     "no": "Leiligheten er ledig fra 1. april.",
+     "de": "Die Wohnung ist ab 1. April frei."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg leier ut en leilighet (als Mieter).",
+     "right": "Jeg leier en leilighet.",
+     "why": "leie = mieten, leie ut = vermieten."
+    },
+    {
+     "wrong": "en 2-roms med to soverom",
+     "right": "en 3-roms med to soverom",
+     "why": "Zimmerzahl inklusive Wohnzimmer."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "husleie",
+   "gender": "m",
+   "translation": "Miete",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Husleia er høy i Oslo.",
+   "exampleTranslation": "Die Miete ist hoch in Oslo."
+  },
+  {
+   "word": "depositum",
+   "gender": "n",
+   "translation": "Kaution",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "depositumet",
+    "indefPl": "depositum",
+    "defPl": "depositumene"
+   },
+   "example": "Depositumet er tre måneders leie.",
+   "exampleTranslation": "Die Kaution beträgt drei Monatsmieten."
+  },
+  {
+   "word": "visning",
+   "gender": "m",
+   "translation": "Besichtigung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "visningen",
+    "indefPl": "visninger",
+    "defPl": "visningene"
+   },
+   "example": "Visningen er på søndag.",
+   "exampleTranslation": "Die Besichtigung ist am Sonntag."
+  },
+  {
+   "word": "utleier",
+   "gender": "m",
+   "translation": "Vermieter(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utleieren",
+    "indefPl": "utleiere",
+    "defPl": "utleierne"
+   },
+   "example": "Jeg må ringe utleieren.",
+   "exampleTranslation": "Ich muss den Vermieter anrufen."
+  },
+  {
+   "word": "kontrakt",
+   "gender": "m",
+   "translation": "Vertrag",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontrakten",
+    "indefPl": "kontrakter",
+    "defPl": "kontraktene"
+   },
+   "example": "Vi skrev under kontrakten.",
+   "exampleTranslation": "Wir haben den Vertrag unterschrieben."
+  },
+  {
+   "word": "strøm",
+   "gender": "m",
+   "translation": "Strom",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Strømmen er dyr om vinteren.",
+   "exampleTranslation": "Der Strom ist im Winter teuer."
+  },
+  {
+   "word": "møblert",
+   "translation": "möbliert",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "møblert",
+    "plural": "møblerte"
+   },
+   "example": "en møblert leilighet",
+   "exampleTranslation": "eine möblierte Wohnung"
+  },
+  {
+   "word": "ledig",
+   "translation": "frei, verfügbar",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "ledig",
+    "plural": "ledige"
+   },
+   "example": "Rommet er ledig fra mai.",
+   "exampleTranslation": "Das Zimmer ist ab Mai frei."
+  },
+  {
+   "word": "leie ut",
+   "translation": "vermieten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "leier ut",
+    "preteritum": "leide ut",
+    "perfektum": "har leid ut"
+   },
+   "example": "De leier ut kjelleren.",
+   "exampleTranslation": "Sie vermieten den Keller."
+  },
+  {
+   "word": "skrive under",
+   "translation": "unterschreiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "skriver under",
+    "preteritum": "skrev under",
+    "perfektum": "har skrevet under"
+   },
+   "example": "Skriv under her.",
+   "exampleTranslation": "Unterschreiben Sie hier."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi leter etter en 3-roms i nærheten av sentrum.",
+   "de": "Wir suchen eine Dreizimmerwohnung in der Nähe des Zentrums."
+  },
+  {
+   "no": "Er det lov å ha husdyr?",
+   "de": "Sind Haustiere erlaubt?"
+  },
+  {
+   "no": "Strøm kommer i tillegg.",
+   "de": "Strom kommt dazu."
+  },
+  {
+   "no": "Når kan vi flytte inn?",
+   "de": "Wann können wir einziehen?"
+  },
+  {
+   "no": "Depositumet settes inn på en egen konto.",
+   "de": "Die Kaution wird auf ein eigenes Konto eingezahlt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På visning",
+   "situation": "Bei einer Wohnungsbesichtigung.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Interessent",
+    "B": "Utleier"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei! Er strøm inkludert i husleia?",
+     "translation": "Hallo! Ist der Strom in der Miete enthalten?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, den kommer i tillegg. Vanligvis rundt 800 kroner i måneden.",
+     "translation": "Nein, er kommt dazu. Normalerweise etwa 800 Kronen im Monat."
+    },
+    {
+     "speaker": "A",
+     "text": "Og er det lov å ha katt?",
+     "translation": "Und darf man eine Katze haben?"
+    },
+    {
+     "speaker": "B",
+     "text": "Dessverre ikke. Naboen er allergisk.",
+     "translation": "Leider nicht. Der Nachbar ist allergisch."
+    },
+    {
+     "speaker": "A",
+     "text": "Ok. Hvor lang er oppsigelsestiden?",
+     "translation": "Okay. Wie lang ist die Kündigungsfrist?"
+    },
+    {
+     "speaker": "B",
+     "text": "Tre måneder. Hvis du er interessert, kan du sende meg en melding i kveld.",
+     "translation": "Drei Monate. Wenn du interessiert bist, kannst du mir heute Abend eine Nachricht schicken."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M19-L01-E01",
+   "type": "reading",
+   "title": "Annonse på Finn.no",
+   "text": [
+    {
+     "no": "Lys og fin 2-roms leilighet på Grünerløkka til leie.",
+     "de": "Helle, schöne Zweizimmerwohnung in Grünerløkka zu vermieten."
+    },
+    {
+     "no": "Leiligheten er 48 kvadratmeter og ligger i tredje etasje.",
+     "de": "Die Wohnung hat 48 Quadratmeter und liegt im dritten Stock."
+    },
+    {
+     "no": "Husleie: 14 500 kroner per måned. Strøm og internett kommer i tillegg.",
+     "de": "Miete: 14 500 Kronen pro Monat. Strom und Internet kommen dazu."
+    },
+    {
+     "no": "Depositum: tre måneders leie. Ledig fra 1. februar.",
+     "de": "Kaution: drei Monatsmieten. Frei ab 1. Februar."
+    },
+    {
+     "no": "Ikke husdyr, ikke røyking. Visning søndag klokka 13.",
+     "de": "Keine Haustiere, Nichtraucher. Besichtigung Sonntag um 13 Uhr."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie groß ist die Wohnung?",
+     "options": [
+      "48 m²",
+      "84 m²",
+      "2 m²"
+     ],
+     "answer": "48 m²"
+    },
+    {
+     "q": "Was ist nicht in der Miete enthalten?",
+     "options": [
+      "Strom und Internet",
+      "Wasser",
+      "Alles inklusive"
+     ],
+     "answer": "Strom und Internet"
+    },
+    {
+     "q": "Wie hoch ist die Kaution?",
+     "options": [
+      "Drei Monatsmieten",
+      "Eine Monatsmiete",
+      "14 500 Kronen"
+     ],
+     "answer": "Drei Monatsmieten"
+    }
+   ]
+  },
+  {
+   "id": "A2-M19-L01-E02",
+   "type": "choose_word",
+   "sentence": "Er strøm ___ i husleia?",
+   "sentenceTranslation": "Ist der Strom in der Miete enthalten?",
+   "options": [
+    "inkludert",
+    "i tillegg",
+    "ledig"
+   ],
+   "answer": "inkludert",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E03",
+   "type": "choose_word",
+   "sentence": "Leiligheten er ___ fra 1. mars.",
+   "sentenceTranslation": "Die Wohnung ist ab 1. März frei.",
+   "options": [
+    "ledig",
+    "møblert",
+    "leid"
+   ],
+   "answer": "ledig",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E04",
+   "type": "choose_word",
+   "sentence": "Vi ___ en leilighet i sentrum.",
+   "sentenceTranslation": "Wir mieten eine Wohnung im Zentrum.",
+   "options": [
+    "leier",
+    "leier ut",
+    "låner"
+   ],
+   "answer": "leier",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E05",
+   "type": "choose_word",
+   "sentence": "De ___ kjelleren til studenter.",
+   "sentenceTranslation": "Sie vermieten den Keller an Studenten.",
+   "options": [
+    "leier ut",
+    "leier",
+    "selger"
+   ],
+   "answer": "leier ut",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E06",
+   "type": "word_input",
+   "question": "Kaution",
+   "accepted": [
+    "depositum"
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E07",
+   "type": "word_input",
+   "question": "Besichtigung",
+   "accepted": [
+    "visning"
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E08",
+   "type": "word_input",
+   "question": "Miete",
+   "accepted": [
+    "husleie",
+    "leie"
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E09",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når kan vi flytte inn?",
+     "translation": "Wann können wir einziehen?"
+    }
+   ],
+   "options": [
+    "Leiligheten er ledig fra 1. mai.",
+    "Leiligheten er ledig om 1. mai.",
+    "Leiligheten leier ut i mai."
+   ],
+   "answer": "Leiligheten er ledig fra 1. mai."
+  },
+  {
+   "id": "A2-M19-L01-E10",
+   "type": "fix_error",
+   "question": "Jeg leier ut en leilighet hos en gammel dame (ich bin Mieter).",
+   "accepted": [
+    "Jeg leier en leilighet hos en gammel dame."
+   ],
+   "errorKind": "word",
+   "explanation": "Als Mieter: leie.",
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E11",
+   "type": "translate_to_no",
+   "question": "Die Miete beträgt 12 000 Kronen im Monat.",
+   "accepted": [
+    "Husleia er 12 000 kroner i måneden.",
+    "Husleien er 12 000 kroner i måneden.",
+    "Husleia er 12 000 kroner per måned."
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E12",
+   "type": "translate_to_no",
+   "question": "Sind Haustiere erlaubt?",
+   "accepted": [
+    "Er det lov å ha husdyr?"
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E13",
+   "type": "translate_to_no",
+   "question": "Wann können wir einziehen?",
+   "accepted": [
+    "Når kan vi flytte inn?"
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E14",
+   "type": "translate_to_de",
+   "question": "Strøm kommer i tillegg.",
+   "accepted": [
+    "Strom kommt dazu.",
+    "Strom kommt noch hinzu.",
+    "Strom wird extra berechnet."
+   ],
+   "rule": "A2-leie"
+  },
+  {
+   "id": "A2-M19-L01-E15",
+   "type": "listen_choice",
+   "prompt": "Wie viel kostet der Strom ungefähr?",
+   "audio": "Vanligvis rundt 800 kroner i måneden.",
+   "options": [
+    "800 Kronen",
+    "8 000 Kronen",
+    "80 Kronen"
+   ],
+   "answer": "800 Kronen"
+  },
+  {
+   "id": "A2-M19-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Warum ist keine Katze erlaubt?",
+   "audio": "Dessverre ikke. Naboen er allergisk.",
+   "options": [
+    "Der Nachbar ist allergisch.",
+    "Die Wohnung ist zu klein.",
+    "Der Vermieter mag keine Katzen."
+   ],
+   "answer": "Der Nachbar ist allergisch."
+  },
+  {
+   "id": "A2-M19-L01-E17",
+   "type": "dictation",
+   "audio": "Er det lov å ha husdyr?",
+   "explanation": "Sind Haustiere erlaubt?"
+  },
+  {
+   "id": "A2-M19-L01-E18",
+   "type": "dictation",
+   "audio": "Leiligheten er ledig fra 1. april.",
+   "explanation": "Die Wohnung ist ab 1. April frei."
+  },
+  {
+   "id": "A2-M19-L01-E19",
+   "type": "write_message",
+   "task": "Schreibe auf eine Wohnungsanzeige: Stelle dich kurz vor, sage, warum du dich interessierst, und stelle drei Fragen (Strom, Haustiere, Einzugstermin).",
+   "useWords": [
+    "jeg er interessert i",
+    "er strøm inkludert",
+    "er det lov å",
+    "når kan jeg flytte inn"
+   ],
+   "sample": "Hei! Jeg heter Paul og er 31 år. Jeg jobber som ingeniør og er interessert i leiligheten på Grünerløkka. Er strøm inkludert i husleia? Er det lov å ha en liten hund? Og når kan jeg flytte inn? Jeg kommer gjerne på visning på søndag. Hilsen Paul",
+   "criteria": [
+    "Höflich, klare Fragen.",
+    "Wortschatz der Lektion."
+   ],
+   "minWords": 40
+  },
+  {
+   "id": "A2-M19-L01-E20",
+   "type": "speak_record",
+   "text": "Er strøm inkludert i husleia, og når kan vi flytte inn?",
+   "translation": "Ist der Strom in der Miete enthalten, und wann können wir einziehen?"
+  }
+ ]
+}

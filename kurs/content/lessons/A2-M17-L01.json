@@ -1,0 +1,549 @@
+{
+ "id": "A2-M17-L01",
+ "level": "A2",
+ "module": 17,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hva jobber du som? Beruf und Arbeitsplatz",
+ "objectives": [
+  "Über Beruf, Arbeitszeit und Arbeitsplatz sprechen",
+  "jobbe som / være + Beruf ohne Artikel benutzen",
+  "Vor- und Nachteile einer Arbeit beschreiben"
+ ],
+ "prerequisites": [
+  "A2-M16-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-yrke",
+   "title": "Über den Beruf sprechen",
+   "explanation": [
+    "Beruf ohne Artikel (wie im Deutschen): Jeg er sykepleier. Hun jobber som lærer. Frage: Hva jobber du med? / Hva jobber du som? / Hva er yrket ditt?",
+    "Ort: jobbe på et sykehus / på et kontor / i en bank / i en butikk / hjemme.",
+    "Arbeitszeit: jobbe heltid (Vollzeit) / deltid (Teilzeit) / skift (Schicht) / natt. Jeg jobber 80 prosent.",
+    "Mit Adjektiv steht der Artikel: Han er en flink lærer."
+   ],
+   "table": {
+    "head": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Hva jobber du med?",
+      "Jeg jobber med IT."
+     ],
+     [
+      "Hva jobber du som?",
+      "Jeg jobber som elektriker."
+     ],
+     [
+      "Hvor jobber du?",
+      "Jeg jobber på et hotell."
+     ],
+     [
+      "Jobber du heltid?",
+      "Nei, jeg jobber deltid, 60 prosent."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg er kokk og jobber på en restaurant.",
+     "de": "Ich bin Koch und arbeite in einem Restaurant."
+    },
+    {
+     "no": "Hun jobber skift på sykehuset.",
+     "de": "Sie arbeitet Schicht im Krankenhaus."
+    },
+    {
+     "no": "Han er en dyktig snekker.",
+     "de": "Er ist ein tüchtiger Tischler."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er en lærer.",
+     "right": "Jeg er lærer.",
+     "why": "Beruf ohne Artikel."
+    },
+    {
+     "wrong": "Jeg jobber som en sykepleier.",
+     "right": "Jeg jobber som sykepleier.",
+     "why": "Ohne Artikel."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sykepleier",
+   "gender": "m",
+   "translation": "Krankenpfleger(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sykepleieren",
+    "indefPl": "sykepleiere",
+    "defPl": "sykepleierne"
+   },
+   "example": "Hun er sykepleier.",
+   "exampleTranslation": "Sie ist Krankenpflegerin."
+  },
+  {
+   "word": "lærer",
+   "gender": "m",
+   "translation": "Lehrer(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "læreren",
+    "indefPl": "lærere",
+    "defPl": "lærerne"
+   },
+   "example": "Han jobber som lærer.",
+   "exampleTranslation": "Er arbeitet als Lehrer."
+  },
+  {
+   "word": "kokk",
+   "gender": "m",
+   "translation": "Koch, Köchin",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kokken",
+    "indefPl": "kokker",
+    "defPl": "kokkene"
+   },
+   "example": "Kokken lager god mat.",
+   "exampleTranslation": "Der Koch macht gutes Essen."
+  },
+  {
+   "word": "snekker",
+   "gender": "m",
+   "translation": "Tischler(in), Zimmermann",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "snekkeren",
+    "indefPl": "snekkere",
+    "defPl": "snekkerne"
+   },
+   "example": "Snekkeren bygger en terrasse.",
+   "exampleTranslation": "Der Tischler baut eine Terrasse."
+  },
+  {
+   "word": "elektriker",
+   "gender": "m",
+   "translation": "Elektriker(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "elektrikeren",
+    "indefPl": "elektrikere",
+    "defPl": "elektrikerne"
+   },
+   "example": "Vi trenger en elektriker.",
+   "exampleTranslation": "Wir brauchen einen Elektriker."
+  },
+  {
+   "word": "ingeniør",
+   "gender": "m",
+   "translation": "Ingenieur(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ingeniøren",
+    "indefPl": "ingeniører",
+    "defPl": "ingeniørene"
+   },
+   "example": "Hun er ingeniør i et oljeselskap.",
+   "exampleTranslation": "Sie ist Ingenieurin in einer Ölfirma."
+  },
+  {
+   "word": "renholder",
+   "gender": "m",
+   "translation": "Reinigungskraft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "renholderen",
+    "indefPl": "renholdere",
+    "defPl": "renholderne"
+   },
+   "example": "Han jobber som renholder.",
+   "exampleTranslation": "Er arbeitet als Reinigungskraft."
+  },
+  {
+   "word": "yrke",
+   "gender": "n",
+   "translation": "Beruf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "yrket",
+    "indefPl": "yrker",
+    "defPl": "yrkene"
+   },
+   "example": "Hva er yrket ditt?",
+   "exampleTranslation": "Was ist dein Beruf?"
+  },
+  {
+   "word": "kontor",
+   "gender": "n",
+   "translation": "Büro",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontoret",
+    "indefPl": "kontorer",
+    "defPl": "kontorene"
+   },
+   "example": "Jeg jobber på et kontor.",
+   "exampleTranslation": "Ich arbeite in einem Büro."
+  },
+  {
+   "word": "heltid",
+   "gender": "m",
+   "translation": "Vollzeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Jeg jobber heltid.",
+   "exampleTranslation": "Ich arbeite Vollzeit."
+  },
+  {
+   "word": "deltid",
+   "gender": "m",
+   "translation": "Teilzeit",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Hun jobber deltid.",
+   "exampleTranslation": "Sie arbeitet Teilzeit."
+  },
+  {
+   "word": "skift",
+   "gender": "n",
+   "translation": "Schicht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skiftet",
+    "indefPl": "skift",
+    "defPl": "skiftene"
+   },
+   "example": "Han jobber skift.",
+   "exampleTranslation": "Er arbeitet Schicht."
+  },
+  {
+   "word": "dyktig",
+   "translation": "tüchtig, fähig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "dyktig",
+    "plural": "dyktige"
+   },
+   "example": "en dyktig snekker",
+   "exampleTranslation": "ein tüchtiger Tischler"
+  },
+  {
+   "word": "stressende",
+   "translation": "stressig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "stressende",
+    "plural": "stressende"
+   },
+   "example": "Jobben er stressende.",
+   "exampleTranslation": "Die Arbeit ist stressig."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva jobber du med? – Jeg jobber med regnskap.",
+   "de": "Was machst du beruflich? – Ich arbeite in der Buchhaltung."
+  },
+  {
+   "no": "Hun jobber som renholder på en skole.",
+   "de": "Sie arbeitet als Reinigungskraft an einer Schule."
+  },
+  {
+   "no": "Jeg jobber deltid, fire dager i uka.",
+   "de": "Ich arbeite Teilzeit, vier Tage pro Woche."
+  },
+  {
+   "no": "Det beste med jobben er kollegaene.",
+   "de": "Das Beste an der Arbeit sind die Kollegen."
+  },
+  {
+   "no": "Det verste er at jeg må jobbe natt.",
+   "de": "Das Schlimmste ist, dass ich nachts arbeiten muss."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hva jobber du med?",
+   "situation": "Zwei Nachbarn im Gespräch.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Geir",
+    "B": "Amina"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hva jobber du med, Amina?",
+     "translation": "Was machst du beruflich, Amina?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg er sykepleier. Jeg jobber på Haukeland sykehus.",
+     "translation": "Ich bin Krankenpflegerin. Ich arbeite im Haukeland-Krankenhaus."
+    },
+    {
+     "speaker": "A",
+     "text": "Jobber du skift?",
+     "translation": "Arbeitest du Schicht?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, dag, kveld og natt. Det er slitsomt, men jeg liker pasientene.",
+     "translation": "Ja, Tag, Abend und Nacht. Es ist anstrengend, aber ich mag die Patienten."
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg er snekker, så jeg begynner tidlig, men er ferdig klokka tre.",
+     "translation": "Ich bin Tischler, deshalb fange ich früh an, bin aber um drei fertig."
+    },
+    {
+     "speaker": "B",
+     "text": "Det høres deilig ut!",
+     "translation": "Das klingt herrlich!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M17-L01-E01",
+   "type": "choose_word",
+   "sentence": "Jeg er ___.",
+   "sentenceTranslation": "Ich bin Lehrerin.",
+   "options": [
+    "lærer",
+    "en lærer",
+    "læreren"
+   ],
+   "answer": "lærer",
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E02",
+   "type": "choose_word",
+   "sentence": "Han jobber ___ elektriker.",
+   "sentenceTranslation": "Er arbeitet als Elektriker.",
+   "options": [
+    "som",
+    "like",
+    "for"
+   ],
+   "answer": "som",
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun jobber ___ et sykehus.",
+   "sentenceTranslation": "Sie arbeitet in einem Krankenhaus.",
+   "options": [
+    "på",
+    "i",
+    "hos"
+   ],
+   "answer": "på",
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E04",
+   "type": "choose_word",
+   "sentence": "Han er ___ dyktig snekker.",
+   "sentenceTranslation": "Er ist ein tüchtiger Tischler.",
+   "options": [
+    "en",
+    "–",
+    "et"
+   ],
+   "answer": "en",
+   "rule": "A2-yrke",
+   "explanation": "Mit Adjektiv steht der Artikel."
+  },
+  {
+   "id": "A2-M17-L01-E05",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg jobber som kokk.",
+   "accepted": [
+    "Hva jobber du som?",
+    "Hva jobber du med?"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E06",
+   "type": "make_question",
+   "prompt": "Mach eine Frage daraus",
+   "question": "Jeg jobber på et hotell.",
+   "accepted": [
+    "Hvor jobber du?"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E07",
+   "type": "fix_error",
+   "question": "Jeg er en ingeniør.",
+   "accepted": [
+    "Jeg er ingeniør."
+   ],
+   "errorKind": "extra",
+   "explanation": "Beruf ohne Artikel.",
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E08",
+   "type": "fix_error",
+   "question": "Hun jobber som en renholder.",
+   "accepted": [
+    "Hun jobber som renholder."
+   ],
+   "errorKind": "extra",
+   "explanation": "Beruf ohne Artikel.",
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E09",
+   "type": "word_input",
+   "question": "Krankenpflegerin",
+   "questionNote": "Beruf",
+   "accepted": [
+    "sykepleier"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E10",
+   "type": "word_input",
+   "question": "Tischler",
+   "questionNote": "Beruf",
+   "accepted": [
+    "snekker"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E11",
+   "type": "word_input",
+   "question": "Teilzeit",
+   "accepted": [
+    "deltid"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich bin Koch und arbeite in einem Restaurant.",
+   "accepted": [
+    "Jeg er kokk og jobber på en restaurant.",
+    "Jeg er kokk og jobber i en restaurant."
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E13",
+   "type": "translate_to_no",
+   "question": "Was machst du beruflich?",
+   "accepted": [
+    "Hva jobber du med?",
+    "Hva jobber du som?"
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E14",
+   "type": "translate_to_no",
+   "question": "Sie arbeitet Teilzeit, vier Tage pro Woche.",
+   "accepted": [
+    "Hun jobber deltid, fire dager i uka.",
+    "Hun jobber deltid, fire dager i uken."
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E15",
+   "type": "translate_to_de",
+   "question": "Det verste er at jeg må jobbe natt.",
+   "accepted": [
+    "Das Schlimmste ist, dass ich nachts arbeiten muss.",
+    "Das Schlimmste ist, dass ich Nachtschicht arbeiten muss."
+   ],
+   "rule": "A2-yrke"
+  },
+  {
+   "id": "A2-M17-L01-E16",
+   "type": "listen_choice",
+   "prompt": "Wo arbeitet Amina?",
+   "audio": "Jeg er sykepleier. Jeg jobber på Haukeland sykehus.",
+   "options": [
+    "Im Krankenhaus",
+    "In einer Schule",
+    "In einem Büro"
+   ],
+   "answer": "Im Krankenhaus"
+  },
+  {
+   "id": "A2-M17-L01-E17",
+   "type": "listen_choice",
+   "prompt": "Wann ist Geir fertig?",
+   "audio": "Jeg er snekker, så jeg begynner tidlig, men er ferdig klokka tre.",
+   "options": [
+    "Um drei",
+    "Um fünf",
+    "Um eins"
+   ],
+   "answer": "Um drei"
+  },
+  {
+   "id": "A2-M17-L01-E18",
+   "type": "dictation",
+   "audio": "Jeg jobber deltid, fire dager i uka.",
+   "explanation": "Ich arbeite Teilzeit, vier Tage pro Woche."
+  },
+  {
+   "id": "A2-M17-L01-E19",
+   "type": "dictation",
+   "audio": "Det beste med jobben er kollegaene.",
+   "explanation": "Das Beste an der Arbeit sind die Kollegen."
+  },
+  {
+   "id": "A2-M17-L01-E20",
+   "type": "open_question",
+   "task": "Beschreibe deine Arbeit (oder deinen Traumjob) in 5–6 Sätzen: Beruf, Arbeitsort, Arbeitszeit, was gut und was schwierig ist.",
+   "useWords": [
+    "jeg er …",
+    "jeg jobber som",
+    "på et …",
+    "heltid/deltid",
+    "det beste er",
+    "det verste er"
+   ],
+   "sample": "Jeg er ingeniør og jobber på et kontor i Stavanger. Jeg jobber heltid, fra åtte til fire. Det beste med jobben er at oppgavene er spennende. Kollegaene mine er hyggelige. Det verste er at jeg sitter foran PC-en hele dagen.",
+   "criteria": [
+    "Beruf ohne Artikel.",
+    "Präposition beim Arbeitsort.",
+    "Nebensätze mit «at»."
+   ]
+  },
+  {
+   "id": "A2-M17-L01-E21",
+   "type": "speak_record",
+   "text": "Jeg er sykepleier og jobber skift på sykehuset.",
+   "translation": "Ich bin Krankenpflegerin und arbeite Schicht im Krankenhaus."
+  }
+ ]
+}

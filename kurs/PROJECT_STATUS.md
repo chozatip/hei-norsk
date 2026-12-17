@@ -1,6 +1,6 @@
 # PROJECT_STATUS – Norsk (Deutsch → Norwegisch Bokmål, A1–B2)
 
-Stand: 16.12.2026 · Version 1.0-a1 · Ordner `kurs/` (die alte App im Hauptordner ist unverändert)
+Stand: 17.12.2026 · Version 1.0-a1 · Ordner `kurs/` (die alte App im Hauptordner ist unverändert)
 
 Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache ist **Deutsch** statt Russisch.
 
@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 5929 Texte der 111 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 6851 Texte der 126 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -34,7 +34,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 | Niveau | Module gesamt | Module mit Lektionen | Lektionen |
 |---|---|---|---|
 | A1 | 15 | 15 | 69 |
-| A2 | 24 | 14 | 42 |
+| A2 | 24 | 19 | 57 |
 | B1 | 30 | 0 | 0 |
 | B2 | 34 | 0 | 0 |
 
@@ -67,7 +67,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - A2 M12 Doppelte Bestimmtheit: 3 (Doppelte Bestimmtheit: den store byen, Denne, dette, disse: dieser und jener, Ausnahmen: hele dagen, neste uke, samme sted)
 - A2 M13 Sin, sitt, sine und andere Possessivformen: 3 (Sin oder hans? Das reflexive Possessiv, Sin im Haupt- und Nebensatz, Hvem sin? Besitz erfragen und erklären)
 - A2 M14 Reflexive Konstruktionen: 3 (Reflexive Verben: glede seg, skynde seg, Seg selv und hverandre, Møtes, ses, trives: Verben auf -s)
-- Einzigartige Wörter: 913 · von Hand geschriebene Übungen: 2061 (28 Typen) · Audioaufnahmen: 5929
+- A2 M15 Präpositionen des Ortes, der Zeit und der Richtung: 3 (Hjemme oder hjem? Ort und Richtung, Zeitpräpositionen: i, på, om, for … siden, Verben mit festen Präpositionen)
+- A2 M16 Gesundheit und Befinden: 3 (Jeg har vondt i hodet: Körper und Beschwerden, Hos fastlegen: beim Hausarzt, Du bør hvile: Ratschläge und gesundes Leben)
+- A2 M17 Arbeit und Ausbildung: 3 (Hva jobber du som? Beruf und Arbeitsplatz, Søke jobb: Stellenanzeige und Bewerbung, Skole og utdanning: Ausbildung in Norwegen)
+- A2 M18 Reisen und Hotels: 3 (En tur til Nord-Norge: eine Reise planen, På hotellet: einchecken, fragen, reklamieren, Forsinket og kansellert: Probleme unterwegs)
+- A2 M19 Wohnen und Alltagssituationen: 3 (Leilighet til leie: Wohnungssuche, Naboer og husordensregler, Bank, post og offentlige kontorer)
+- Einzigartige Wörter: 1065 · von Hand geschriebene Übungen: 2361 (28 Typen) · Audioaufnahmen: 6851
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

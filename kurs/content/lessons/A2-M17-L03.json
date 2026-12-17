@@ -1,0 +1,455 @@
+{
+ "id": "A2-M17-L03",
+ "level": "A2",
+ "module": 17,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Skole og utdanning: Ausbildung in Norwegen",
+ "objectives": [
+  "Das norwegische Schul- und Ausbildungssystem in Grundzügen kennen",
+  "Über die eigene Schul- und Ausbildungszeit sprechen",
+  "Wörter rund um Studium und Kurse benutzen"
+ ],
+ "prerequisites": [
+  "A2-M17-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Utdanning i Norge",
+   "text": [
+    "Kinder gehen ab einem Jahr oft in den «barnehage». Mit sechs Jahren beginnt die «barneskole» (1.–7. Klasse), danach kommt die «ungdomsskole» (8.–10. Klasse).",
+    "Dann wählen die meisten die «videregående skole» (3 Jahre): entweder studieförberedende (zum Studium) oder yrkesfag (Berufsausbildung, meist mit «fagbrev»).",
+    "Danach kann man an einer «høyskole» oder einem «universitet» studieren: bachelor (3 Jahre), master (2 Jahre). Öffentliche Hochschulen kosten keine Studiengebühren.",
+    "Für Erwachsene gibt es Norwegischkurse und Weiterbildung; Hilfe bei Arbeit und Ausbildung bietet NAV."
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-utdanning",
+   "title": "Über Ausbildung sprechen",
+   "explanation": [
+    "gå på skolen / på universitetet (zur Schule / zur Uni gehen), studere ved / på (an), ta en utdanning (eine Ausbildung machen), ta fagbrev, bli ferdig med (fertig werden mit).",
+    "Ich habe … studiert: Jeg har studert økonomi ved universitetet i Wien. Jeg tok en bachelor i 2015.",
+    "Ich habe einen Abschluss: Jeg har en master i … / Jeg er utdannet lærer (ausgebildete Lehrerin)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg gikk på videregående i Graz.",
+     "de": "Ich war in Graz auf der weiterführenden Schule."
+    },
+    {
+     "no": "Hun studerer medisin ved Universitetet i Oslo.",
+     "de": "Sie studiert Medizin an der Universität Oslo."
+    },
+    {
+     "no": "Han er utdannet elektriker.",
+     "de": "Er ist ausgebildeter Elektriker."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har studert i økonomi.",
+     "right": "Jeg har studert økonomi.",
+     "why": "studere + Fach ohne Präposition."
+    },
+    {
+     "wrong": "Jeg går i universitetet.",
+     "right": "Jeg går på universitetet.",
+     "why": "gå PÅ skolen/universitetet."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "barneskole",
+   "gender": "m",
+   "translation": "Grundschule",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "barneskolen",
+    "indefPl": "barneskoler",
+    "defPl": "barneskolene"
+   },
+   "example": "Datteren min går på barneskolen.",
+   "exampleTranslation": "Meine Tochter geht in die Grundschule."
+  },
+  {
+   "word": "ungdomsskole",
+   "gender": "m",
+   "translation": "Mittelstufe (8.–10. Klasse)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "ungdomsskolen",
+    "indefPl": "ungdomsskoler",
+    "defPl": "ungdomsskolene"
+   },
+   "example": "Han begynner på ungdomsskolen i høst.",
+   "exampleTranslation": "Er kommt im Herbst in die Mittelstufe."
+  },
+  {
+   "word": "videregående",
+   "translation": "weiterführende Schule (Oberstufe)",
+   "partOfSpeech": "phrase",
+   "example": "Hun går på videregående.",
+   "exampleTranslation": "Sie geht auf die Oberstufe."
+  },
+  {
+   "word": "universitet",
+   "gender": "n",
+   "translation": "Universität",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "universitetet",
+    "indefPl": "universiteter",
+    "defPl": "universitetene"
+   },
+   "example": "Han studerer ved universitetet.",
+   "exampleTranslation": "Er studiert an der Universität."
+  },
+  {
+   "word": "fagbrev",
+   "gender": "n",
+   "translation": "Gesellenbrief",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fagbrevet",
+    "indefPl": "fagbrev",
+    "defPl": "fagbrevene"
+   },
+   "example": "Hun tok fagbrev som frisør.",
+   "exampleTranslation": "Sie hat den Gesellenbrief als Friseurin gemacht."
+  },
+  {
+   "word": "fag",
+   "gender": "n",
+   "translation": "Fach",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "faget",
+    "indefPl": "fag",
+    "defPl": "fagene"
+   },
+   "example": "Hvilket fag liker du best?",
+   "exampleTranslation": "Welches Fach magst du am liebsten?"
+  },
+  {
+   "word": "elev",
+   "gender": "m",
+   "translation": "Schüler(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "eleven",
+    "indefPl": "elever",
+    "defPl": "elevene"
+   },
+   "example": "Klassen har tjue elever.",
+   "exampleTranslation": "Die Klasse hat zwanzig Schüler."
+  },
+  {
+   "word": "student",
+   "gender": "m",
+   "translation": "Student(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "studenten",
+    "indefPl": "studenter",
+    "defPl": "studentene"
+   },
+   "example": "Hun er student i Bergen.",
+   "exampleTranslation": "Sie ist Studentin in Bergen."
+  },
+  {
+   "word": "utdannet",
+   "translation": "ausgebildet",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "utdannet",
+    "plural": "utdannede"
+   },
+   "example": "Han er utdannet lærer.",
+   "exampleTranslation": "Er ist ausgebildeter Lehrer."
+  },
+  {
+   "word": "bli ferdig med",
+   "translation": "fertig werden mit",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir ferdig med",
+    "preteritum": "ble ferdig med",
+    "perfektum": "har blitt ferdig med"
+   },
+   "example": "Jeg ble ferdig med studiet i 2018.",
+   "exampleTranslation": "Ich habe das Studium 2018 abgeschlossen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jeg gikk på skolen i tretten år.",
+   "de": "Ich bin dreizehn Jahre zur Schule gegangen."
+  },
+  {
+   "no": "Etter videregående studerte jeg kjemi.",
+   "de": "Nach der Oberstufe habe ich Chemie studiert."
+  },
+  {
+   "no": "Hun tok fagbrev som rørlegger.",
+   "de": "Sie hat den Gesellenbrief als Installateurin gemacht."
+  },
+  {
+   "no": "Det beste faget mitt var historie.",
+   "de": "Mein bestes Fach war Geschichte."
+  },
+  {
+   "no": "Jeg vil ta en master i Norge.",
+   "de": "Ich möchte in Norwegen einen Master machen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Utdanning",
+   "situation": "Beim Termin bei NAV.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Veileder",
+    "B": "Deltaker"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hvilken utdanning har du?",
+     "translation": "Welche Ausbildung hast du?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg har en bachelor i økonomi fra Polen.",
+     "translation": "Ich habe einen Bachelor in Wirtschaft aus Polen."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du fått utdanningen godkjent i Norge?",
+     "translation": "Hast du deine Ausbildung in Norwegen anerkennen lassen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, ikke ennå. Hvordan gjør jeg det?",
+     "translation": "Nein, noch nicht. Wie mache ich das?"
+    },
+    {
+     "speaker": "A",
+     "text": "Du søker hos HK-dir på nettet. Det tar noen måneder.",
+     "translation": "Du stellst online einen Antrag bei HK-dir. Das dauert ein paar Monate."
+    },
+    {
+     "speaker": "B",
+     "text": "Takk. Og i mellomtiden vil jeg forbedre norsken min.",
+     "translation": "Danke. Und in der Zwischenzeit möchte ich mein Norwegisch verbessern."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M17-L03-E01",
+   "type": "choose_preposition",
+   "sentence": "Hun studerer ___ Universitetet i Oslo.",
+   "sentenceTranslation": "Sie studiert an der Universität Oslo.",
+   "options": [
+    "ved",
+    "i",
+    "til"
+   ],
+   "answer": "ved",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E02",
+   "type": "choose_preposition",
+   "sentence": "Sønnen min går ___ barneskolen.",
+   "sentenceTranslation": "Mein Sohn geht in die Grundschule.",
+   "options": [
+    "på",
+    "i",
+    "til"
+   ],
+   "answer": "på",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E03",
+   "type": "choose_word",
+   "sentence": "Jeg har studert ___.",
+   "sentenceTranslation": "Ich habe Wirtschaft studiert.",
+   "options": [
+    "økonomi",
+    "i økonomi",
+    "på økonomi"
+   ],
+   "answer": "økonomi",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E04",
+   "type": "choose_word",
+   "sentence": "Han er ___ elektriker.",
+   "sentenceTranslation": "Er ist ausgebildeter Elektriker.",
+   "options": [
+    "utdannet",
+    "utdanning",
+    "utdannede"
+   ],
+   "answer": "utdannet",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E05",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Mit wie vielen Jahren kommen Kinder in Norwegen in die Schule?",
+   "questionLang": "de",
+   "options": [
+    "Mit sechs",
+    "Mit sieben",
+    "Mit fünf"
+   ],
+   "answer": "Mit sechs",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E06",
+   "type": "choose_word",
+   "prompt": "Wissen",
+   "question": "Wie heißt die Oberstufe (nach der 10. Klasse)?",
+   "questionLang": "de",
+   "options": [
+    "videregående skole",
+    "ungdomsskole",
+    "høyskole"
+   ],
+   "answer": "videregående skole",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E07",
+   "type": "fix_error",
+   "question": "Jeg går i universitetet.",
+   "accepted": [
+    "Jeg går på universitetet."
+   ],
+   "errorKind": "preposition",
+   "explanation": "gå PÅ universitetet.",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E08",
+   "type": "fix_error",
+   "question": "Jeg har studert i historie.",
+   "accepted": [
+    "Jeg har studert historie."
+   ],
+   "errorKind": "extra",
+   "explanation": "studere + Fach ohne Präposition.",
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E09",
+   "type": "translate_to_no",
+   "question": "Ich habe einen Bachelor in Wirtschaft.",
+   "accepted": [
+    "Jeg har en bachelor i økonomi."
+   ],
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E10",
+   "type": "translate_to_no",
+   "question": "Nach der Oberstufe habe ich Chemie studiert.",
+   "accepted": [
+    "Etter videregående studerte jeg kjemi."
+   ],
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E11",
+   "type": "translate_to_no",
+   "question": "Ich habe das Studium 2018 abgeschlossen.",
+   "accepted": [
+    "Jeg ble ferdig med studiet i 2018.",
+    "Jeg ble ferdig med studiene i 2018."
+   ],
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E12",
+   "type": "translate_to_de",
+   "question": "Hun tok fagbrev som frisør.",
+   "accepted": [
+    "Sie hat den Gesellenbrief als Friseurin gemacht."
+   ],
+   "rule": "A2-utdanning"
+  },
+  {
+   "id": "A2-M17-L03-E13",
+   "type": "listen_choice",
+   "prompt": "Welchen Abschluss hat die Person?",
+   "audio": "Jeg har en bachelor i økonomi fra Polen.",
+   "options": [
+    "Bachelor in Wirtschaft",
+    "Master in Wirtschaft",
+    "Gesellenbrief"
+   ],
+   "answer": "Bachelor in Wirtschaft"
+  },
+  {
+   "id": "A2-M17-L03-E14",
+   "type": "listen_choice",
+   "prompt": "Wie lange dauert die Anerkennung?",
+   "audio": "Du søker hos HK-dir på nettet. Det tar noen måneder.",
+   "options": [
+    "Ein paar Monate",
+    "Ein paar Tage",
+    "Ein Jahr"
+   ],
+   "answer": "Ein paar Monate"
+  },
+  {
+   "id": "A2-M17-L03-E15",
+   "type": "dictation",
+   "audio": "Etter videregående studerte jeg kjemi.",
+   "explanation": "Nach der Oberstufe habe ich Chemie studiert."
+  },
+  {
+   "id": "A2-M17-L03-E16",
+   "type": "dictation",
+   "audio": "Det beste faget mitt var historie.",
+   "explanation": "Mein bestes Fach war Geschichte."
+  },
+  {
+   "id": "A2-M17-L03-E17",
+   "type": "open_question",
+   "task": "Erzähle von deiner Schul- und Ausbildungszeit in 5–6 Sätzen: Schulen, Lieblingsfach, Ausbildung oder Studium, Pläne.",
+   "useWords": [
+    "jeg gikk på",
+    "det beste faget mitt",
+    "jeg studerte",
+    "jeg ble ferdig med",
+    "jeg vil"
+   ],
+   "sample": "Jeg gikk på skolen i München. Det beste faget mitt var biologi. Etter skolen tok jeg en utdanning som laborant. Jeg ble ferdig med utdanningen i 2016. Nå vil jeg få utdanningen godkjent i Norge.",
+   "criteria": [
+    "Präteritum für die Vergangenheit.",
+    "gå på, studere + Fach."
+   ]
+  },
+  {
+   "id": "A2-M17-L03-E18",
+   "type": "speak_record",
+   "text": "Jeg har en bachelor i økonomi, og jeg vil få den godkjent i Norge.",
+   "translation": "Ich habe einen Bachelor in Wirtschaft und möchte ihn in Norwegen anerkennen lassen."
+  }
+ ]
+}

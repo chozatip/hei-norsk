@@ -1,0 +1,511 @@
+{
+ "id": "A2-M17-L02",
+ "level": "A2",
+ "module": 17,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Søke jobb: Stellenanzeige und Bewerbung",
+ "objectives": [
+  "Eine einfache Stellenanzeige verstehen",
+  "Erfahrung und Ausbildung beschreiben",
+  "Auf typische Fragen im Vorstellungsgespräch antworten"
+ ],
+ "prerequisites": [
+  "A2-M17-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-soknad",
+   "title": "Bewerben auf Norwegisch",
+   "explanation": [
+    "søke på en stilling / en jobb (sich bewerben um): Jeg vil søke på stillingen som …",
+    "Erfahrung: Jeg har jobbet som … i … år. Jeg har erfaring med … (Erfahrung mit). Jeg har utdanning som … (Ausbildung als).",
+    "Stärken: Jeg er pålitelig (zuverlässig), fleksibel, flink til å samarbeide (gut im Team).",
+    "In der Anzeige: Vi søker … (Wir suchen …), Søknadsfrist (Bewerbungsfrist), Tiltredelse (Arbeitsbeginn), Krav (Anforderungen), Vi tilbyr (Wir bieten)."
+   ],
+   "examples": [
+    {
+     "no": "Jeg vil søke på stillingen som butikkmedarbeider.",
+     "de": "Ich möchte mich auf die Stelle als Verkäufer bewerben."
+    },
+    {
+     "no": "Jeg har tre års erfaring fra hotellbransjen.",
+     "de": "Ich habe drei Jahre Erfahrung in der Hotelbranche."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg søker for jobben.",
+     "right": "Jeg søker på jobben.",
+     "why": "søke PÅ."
+    },
+    {
+     "wrong": "Jeg har erfaring i salg.",
+     "right": "Jeg har erfaring med salg.",
+     "why": "erfaring MED."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "stilling",
+   "gender": "m",
+   "translation": "Stelle, Position",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "stillingen",
+    "indefPl": "stillinger",
+    "defPl": "stillingene"
+   },
+   "example": "Stillingen er ledig fra mars.",
+   "exampleTranslation": "Die Stelle ist ab März frei."
+  },
+  {
+   "word": "søknadsfrist",
+   "gender": "m",
+   "translation": "Bewerbungsfrist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "søknadsfristen",
+    "indefPl": "søknadsfrister",
+    "defPl": "søknadsfristene"
+   },
+   "example": "Søknadsfrist: 15. mai.",
+   "exampleTranslation": "Bewerbungsfrist: 15. Mai."
+  },
+  {
+   "word": "erfaring",
+   "gender": "m",
+   "translation": "Erfahrung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "erfaringen",
+    "indefPl": "erfaringer",
+    "defPl": "erfaringene"
+   },
+   "example": "Har du erfaring med barn?",
+   "exampleTranslation": "Hast du Erfahrung mit Kindern?"
+  },
+  {
+   "word": "utdanning",
+   "gender": "m",
+   "translation": "Ausbildung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utdanningen",
+    "indefPl": "utdanninger",
+    "defPl": "utdanningene"
+   },
+   "example": "Hvilken utdanning har du?",
+   "exampleTranslation": "Welche Ausbildung hast du?"
+  },
+  {
+   "word": "CV",
+   "gender": "m",
+   "translation": "Lebenslauf",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "CV-en",
+    "indefPl": "CV-er",
+    "defPl": "CV-ene"
+   },
+   "example": "Send CV og søknad.",
+   "exampleTranslation": "Schick Lebenslauf und Bewerbung."
+  },
+  {
+   "word": "jobbintervju",
+   "gender": "n",
+   "translation": "Vorstellungsgespräch",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "jobbintervjuet",
+    "indefPl": "jobbintervjuer",
+    "defPl": "jobbintervjuene"
+   },
+   "example": "Jeg har jobbintervju i morgen.",
+   "exampleTranslation": "Ich habe morgen ein Vorstellungsgespräch."
+  },
+  {
+   "word": "arbeidsgiver",
+   "gender": "m",
+   "translation": "Arbeitgeber",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "arbeidsgiveren",
+    "indefPl": "arbeidsgivere",
+    "defPl": "arbeidsgiverne"
+   },
+   "example": "Arbeidsgiveren ringte meg.",
+   "exampleTranslation": "Der Arbeitgeber hat mich angerufen."
+  },
+  {
+   "word": "pålitelig",
+   "translation": "zuverlässig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "pålitelig",
+    "plural": "pålitelige"
+   },
+   "example": "Jeg er pålitelig og punktlig.",
+   "exampleTranslation": "Ich bin zuverlässig und pünktlich."
+  },
+  {
+   "word": "fleksibel",
+   "translation": "flexibel",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "fleksibelt",
+    "plural": "fleksible"
+   },
+   "example": "Arbeidstiden er fleksibel.",
+   "exampleTranslation": "Die Arbeitszeit ist flexibel."
+  },
+  {
+   "word": "søke på",
+   "translation": "sich bewerben um",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "søker på",
+    "preteritum": "søkte på",
+    "perfektum": "har søkt på"
+   },
+   "example": "Jeg har søkt på ti jobber.",
+   "exampleTranslation": "Ich habe mich auf zehn Stellen beworben."
+  },
+  {
+   "word": "samarbeide",
+   "translation": "zusammenarbeiten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "samarbeider",
+    "preteritum": "samarbeidet",
+    "perfektum": "har samarbeidet"
+   },
+   "example": "Jeg er flink til å samarbeide.",
+   "exampleTranslation": "Ich kann gut im Team arbeiten."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Vi søker en blid og pålitelig medarbeider.",
+   "de": "Wir suchen einen freundlichen und zuverlässigen Mitarbeiter."
+  },
+  {
+   "no": "Jeg har utdanning som kokk fra Tyskland.",
+   "de": "Ich habe eine Ausbildung als Koch aus Deutschland."
+  },
+  {
+   "no": "Hvorfor søker du på denne stillingen?",
+   "de": "Warum bewirbst du dich auf diese Stelle?"
+  },
+  {
+   "no": "Jeg kan begynne med en gang.",
+   "de": "Ich kann sofort anfangen."
+  },
+  {
+   "no": "Vi tilbyr gode arbeidsvilkår og et hyggelig arbeidsmiljø.",
+   "de": "Wir bieten gute Arbeitsbedingungen und ein angenehmes Arbeitsumfeld."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Jobbintervju",
+   "situation": "Vorstellungsgespräch im Café.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Leder",
+    "B": "Søker"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Velkommen! Fortell litt om deg selv.",
+     "translation": "Willkommen! Erzähl ein bisschen von dir."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg heter Luca og kommer fra Italia. Jeg har jobbet som servitør i fem år.",
+     "translation": "Ich heiße Luca und komme aus Italien. Ich habe fünf Jahre als Kellner gearbeitet."
+    },
+    {
+     "speaker": "A",
+     "text": "Hvorfor søker du på denne stillingen?",
+     "translation": "Warum bewirbst du dich auf diese Stelle?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg liker å jobbe med mennesker, og jeg er flink til å samarbeide.",
+     "translation": "Ich arbeite gern mit Menschen, und ich bin gut im Team."
+    },
+    {
+     "speaker": "A",
+     "text": "Kan du jobbe i helgene?",
+     "translation": "Kannst du an den Wochenenden arbeiten?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, det passer fint. Jeg kan begynne med en gang.",
+     "translation": "Ja, das passt gut. Ich kann sofort anfangen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M17-L02-E01",
+   "type": "reading",
+   "title": "Stillingsannonse",
+   "text": [
+    {
+     "no": "Kafé Solsiden i Trondheim søker servitør, 80 prosent stilling.",
+     "de": "Café Solsiden in Trondheim sucht eine Servicekraft, 80-Prozent-Stelle."
+    },
+    {
+     "no": "Vi ønsker at du har erfaring fra servering og snakker godt norsk.",
+     "de": "Wir wünschen, dass du Erfahrung im Service hast und gut Norwegisch sprichst."
+    },
+    {
+     "no": "Du må kunne jobbe kveld og helg.",
+     "de": "Du musst abends und am Wochenende arbeiten können."
+    },
+    {
+     "no": "Vi tilbyr et hyggelig arbeidsmiljø og gode kolleger.",
+     "de": "Wir bieten ein angenehmes Arbeitsumfeld und gute Kollegen."
+    },
+    {
+     "no": "Søknadsfrist: 1. april. Send søknad og CV til jobb@solsiden.no.",
+     "de": "Bewerbungsfrist: 1. April. Schick Bewerbung und Lebenslauf an jobb@solsiden.no."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welche Stelle wird angeboten?",
+     "options": [
+      "Servicekraft",
+      "Koch",
+      "Reinigungskraft"
+     ],
+     "answer": "Servicekraft"
+    },
+    {
+     "q": "Wann muss man arbeiten können?",
+     "options": [
+      "Abends und am Wochenende",
+      "Nur vormittags",
+      "Nur nachts"
+     ],
+     "answer": "Abends und am Wochenende"
+    },
+    {
+     "q": "Bis wann muss man sich bewerben?",
+     "options": [
+      "Bis 1. April",
+      "Bis 1. Mai",
+      "Sofort"
+     ],
+     "answer": "Bis 1. April"
+    }
+   ]
+  },
+  {
+   "id": "A2-M17-L02-E02",
+   "type": "choose_preposition",
+   "sentence": "Jeg vil søke ___ stillingen som servitør.",
+   "sentenceTranslation": "Ich möchte mich auf die Stelle als Kellner bewerben.",
+   "options": [
+    "på",
+    "for",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E03",
+   "type": "choose_preposition",
+   "sentence": "Har du erfaring ___ barn?",
+   "sentenceTranslation": "Hast du Erfahrung mit Kindern?",
+   "options": [
+    "med",
+    "i",
+    "av"
+   ],
+   "answer": "med",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E04",
+   "type": "choose_word",
+   "sentence": "Jeg er flink til å ___.",
+   "sentenceTranslation": "Ich kann gut im Team arbeiten.",
+   "options": [
+    "samarbeide",
+    "samarbeider",
+    "samarbeidet"
+   ],
+   "answer": "samarbeide",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E05",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ som kokk.",
+   "sentenceTranslation": "Ich habe eine Ausbildung als Koch.",
+   "options": [
+    "utdanning",
+    "erfaring",
+    "stilling"
+   ],
+   "answer": "utdanning",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E06",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Fortell litt om deg selv.",
+     "translation": "Erzähl ein bisschen von dir."
+    }
+   ],
+   "options": [
+    "Jeg har jobbet som kokk i seks år.",
+    "Jeg er jobbet kokk seks år.",
+    "Jeg jobber som kokk siden seks år."
+   ],
+   "answer": "Jeg har jobbet som kokk i seks år.",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E07",
+   "type": "dialogue_continue",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Når kan du begynne?",
+     "translation": "Wann kannst du anfangen?"
+    }
+   ],
+   "options": [
+    "Jeg kan begynne med en gang.",
+    "Jeg begynner i en gang.",
+    "Jeg har begynt i går."
+   ],
+   "answer": "Jeg kan begynne med en gang."
+  },
+  {
+   "id": "A2-M17-L02-E08",
+   "type": "fix_error",
+   "question": "Jeg søker for jobben som lærer.",
+   "accepted": [
+    "Jeg søker på jobben som lærer."
+   ],
+   "errorKind": "preposition",
+   "explanation": "søke PÅ.",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg har erfaring i salg.",
+   "accepted": [
+    "Jeg har erfaring med salg."
+   ],
+   "errorKind": "preposition",
+   "explanation": "erfaring MED.",
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E10",
+   "type": "translate_to_no",
+   "question": "Ich habe drei Jahre als Kellner gearbeitet.",
+   "accepted": [
+    "Jeg har jobbet som servitør i tre år."
+   ],
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E11",
+   "type": "translate_to_no",
+   "question": "Warum bewirbst du dich auf diese Stelle?",
+   "accepted": [
+    "Hvorfor søker du på denne stillingen?"
+   ],
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E12",
+   "type": "translate_to_no",
+   "question": "Ich bin zuverlässig und flexibel.",
+   "accepted": [
+    "Jeg er pålitelig og fleksibel."
+   ],
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E13",
+   "type": "translate_to_de",
+   "question": "Vi tilbyr et hyggelig arbeidsmiljø.",
+   "accepted": [
+    "Wir bieten ein angenehmes Arbeitsumfeld.",
+    "Wir bieten ein nettes Arbeitsklima."
+   ],
+   "rule": "A2-soknad"
+  },
+  {
+   "id": "A2-M17-L02-E14",
+   "type": "listen_choice",
+   "prompt": "Wie lange hat Luca als Kellner gearbeitet?",
+   "audio": "Jeg har jobbet som servitør i fem år.",
+   "options": [
+    "Fünf Jahre",
+    "Drei Jahre",
+    "Ein Jahr"
+   ],
+   "answer": "Fünf Jahre"
+  },
+  {
+   "id": "A2-M17-L02-E15",
+   "type": "dictation",
+   "audio": "Jeg har utdanning som kokk fra Tyskland.",
+   "explanation": "Ich habe eine Ausbildung als Koch aus Deutschland."
+  },
+  {
+   "id": "A2-M17-L02-E16",
+   "type": "dictation",
+   "audio": "Jeg kan begynne med en gang.",
+   "explanation": "Ich kann sofort anfangen."
+  },
+  {
+   "id": "A2-M17-L02-E17",
+   "type": "write_letter",
+   "task": "Schreibe eine kurze Bewerbung (60–80 Wörter) auf die Stelle im Café Solsiden: wer du bist, deine Erfahrung, warum du passt, wann du anfangen kannst.",
+   "useWords": [
+    "Jeg vil søke på stillingen som",
+    "jeg har jobbet som",
+    "erfaring med",
+    "jeg er",
+    "jeg kan begynne"
+   ],
+   "sample": "Hei!\nJeg vil søke på stillingen som servitør hos Kafé Solsiden. Jeg heter Anna Weber og er 28 år. Jeg har jobbet som servitør i Berlin i fire år og har god erfaring med kunder. Jeg er blid, pålitelig og flink til å samarbeide. Jeg kan jobbe kveld og helg, og jeg kan begynne med en gang.\nMed vennlig hilsen\nAnna Weber",
+   "criteria": [
+    "Anrede und Gruß.",
+    "søke på, erfaring med.",
+    "Perfekt für Erfahrung."
+   ],
+   "minWords": 60
+  },
+  {
+   "id": "A2-M17-L02-E18",
+   "type": "speak_record",
+   "text": "Jeg vil søke på stillingen som servitør.",
+   "translation": "Ich möchte mich auf die Stelle als Kellner bewerben."
+  }
+ ]
+}

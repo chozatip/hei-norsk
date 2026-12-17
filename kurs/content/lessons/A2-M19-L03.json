@@ -1,0 +1,474 @@
+{
+ "id": "A2-M19-L03",
+ "level": "A2",
+ "module": 19,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Bank, post og offentlige kontorer",
+ "objectives": [
+  "Ein Konto eröffnen und Bankwörter benutzen",
+  "Wichtige Behörden kennen (Skatteetaten, NAV, kommunen)",
+  "Formulare verstehen und ausfüllen"
+ ],
+ "prerequisites": [
+  "A2-M19-L02"
+ ],
+ "theory": [
+  {
+   "type": "text",
+   "title": "Viktige kontorer",
+   "text": [
+    "Skatteetaten: hier meldet man sich beim Einwohnermeldeamt (folkeregisteret) an und bekommt eine Personennummer (fødselsnummer oder D-nummer). Hier gibt es auch die Steuerkarte (skattekort).",
+    "NAV: Arbeitsagentur und Sozialversicherung (Arbeitslosengeld, Kindergeld, Krankengeld).",
+    "Kommunen (Gemeinde): Kindergartenplatz, Schule, Müll, Bauanträge.",
+    "Bank: Für ein Konto braucht man meist eine Personennummer. Mit BankID loggt man sich bei fast allen Behörden online ein."
+   ]
+  },
+  {
+   "type": "rule",
+   "id": "A2-skjema",
+   "title": "Formulare und Ämter",
+   "explanation": [
+    "Formular: fylle ut et skjema (ausfüllen), skrive under (unterschreiben), legge ved (beilegen), sende inn (einreichen).",
+    "Felder: fornavn, etternavn, fødselsdato, fødselsnummer, adresse, postnummer, poststed, statsborgerskap, sivilstand (gift / ugift / samboer).",
+    "Bank: åpne en konto, kontonummer, overføre penger (überweisen), betale regninger, nettbank, BankID.",
+    "Anfragen: Jeg vil gjerne … Hva trenger jeg? Hvilke dokumenter må jeg ta med?"
+   ],
+   "examples": [
+    {
+     "no": "Jeg vil gjerne åpne en konto.",
+     "de": "Ich möchte gern ein Konto eröffnen."
+    },
+    {
+     "no": "Du må fylle ut skjemaet og legge ved en kopi av passet.",
+     "de": "Du musst das Formular ausfüllen und eine Kopie des Passes beilegen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg vil åpne et konto.",
+     "right": "Jeg vil åpne en konto.",
+     "why": "en konto."
+    },
+    {
+     "wrong": "fylle inn et skjema",
+     "right": "fylle ut et skjema",
+     "why": "ausfüllen = fylle ut."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "konto",
+   "gender": "m",
+   "translation": "Konto",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kontoen",
+    "indefPl": "kontoer",
+    "defPl": "kontoene"
+   },
+   "example": "Jeg vil åpne en konto.",
+   "exampleTranslation": "Ich möchte ein Konto eröffnen."
+  },
+  {
+   "word": "skjema",
+   "gender": "n",
+   "translation": "Formular",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skjemaet",
+    "indefPl": "skjemaer",
+    "defPl": "skjemaene"
+   },
+   "example": "Fyll ut skjemaet.",
+   "exampleTranslation": "Füll das Formular aus."
+  },
+  {
+   "word": "regning",
+   "gender": "m",
+   "translation": "Rechnung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "regningen",
+    "indefPl": "regninger",
+    "defPl": "regningene"
+   },
+   "example": "Jeg betaler regningene i nettbanken.",
+   "exampleTranslation": "Ich bezahle die Rechnungen im Onlinebanking."
+  },
+  {
+   "word": "fødselsnummer",
+   "gender": "n",
+   "translation": "Personennummer (11 Ziffern)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fødselsnummeret",
+    "indefPl": "fødselsnummer",
+    "defPl": "fødselsnumrene"
+   },
+   "example": "Hva er fødselsnummeret ditt?",
+   "exampleTranslation": "Wie ist deine Personennummer?"
+  },
+  {
+   "word": "skattekort",
+   "gender": "n",
+   "translation": "Steuerkarte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skattekortet",
+    "indefPl": "skattekort",
+    "defPl": "skattekortene"
+   },
+   "example": "Du må bestille skattekort.",
+   "exampleTranslation": "Du musst eine Steuerkarte bestellen."
+  },
+  {
+   "word": "kommune",
+   "gender": "m",
+   "translation": "Gemeinde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kommunen",
+    "indefPl": "kommuner",
+    "defPl": "kommunene"
+   },
+   "example": "Kommunen har ansvar for barnehagene.",
+   "exampleTranslation": "Die Gemeinde ist für die Kindergärten zuständig."
+  },
+  {
+   "word": "statsborgerskap",
+   "gender": "n",
+   "translation": "Staatsangehörigkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "statsborgerskapet",
+    "indefPl": "statsborgerskap",
+    "defPl": "statsborgerskapene"
+   },
+   "example": "Hvilket statsborgerskap har du?",
+   "exampleTranslation": "Welche Staatsangehörigkeit hast du?"
+  },
+  {
+   "word": "fylle ut",
+   "translation": "ausfüllen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fyller ut",
+    "preteritum": "fylte ut",
+    "perfektum": "har fylt ut"
+   },
+   "example": "Har du fylt ut skjemaet?",
+   "exampleTranslation": "Hast du das Formular ausgefüllt?"
+  },
+  {
+   "word": "overføre",
+   "translation": "überweisen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "overfører",
+    "preteritum": "overførte",
+    "perfektum": "har overført"
+   },
+   "example": "Jeg overførte pengene i går.",
+   "exampleTranslation": "Ich habe das Geld gestern überwiesen."
+  },
+  {
+   "word": "legge ved",
+   "translation": "beilegen, anhängen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger ved",
+    "preteritum": "la ved",
+    "perfektum": "har lagt ved"
+   },
+   "example": "Legg ved en kopi av passet.",
+   "exampleTranslation": "Leg eine Kopie des Passes bei."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvilke dokumenter må jeg ta med?",
+   "de": "Welche Dokumente muss ich mitbringen?"
+  },
+  {
+   "no": "Du kan logge inn med BankID.",
+   "de": "Du kannst dich mit BankID einloggen."
+  },
+  {
+   "no": "Har du fått fødselsnummer ennå?",
+   "de": "Hast du schon eine Personennummer bekommen?"
+  },
+  {
+   "no": "Regningen må betales innen den 20.",
+   "de": "Die Rechnung muss bis zum 20. bezahlt werden."
+  },
+  {
+   "no": "Jeg har overført husleia.",
+   "de": "Ich habe die Miete überwiesen."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "I banken",
+   "situation": "Ein neuer Kunde in der Bank.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Kunde",
+    "B": "Bankansatt"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, jeg vil gjerne åpne en konto.",
+     "translation": "Hallo, ich möchte gern ein Konto eröffnen."
+    },
+    {
+     "speaker": "B",
+     "text": "Gjerne. Har du norsk fødselsnummer eller D-nummer?",
+     "translation": "Gern. Hast du eine norwegische Personennummer oder D-Nummer?"
+    },
+    {
+     "speaker": "A",
+     "text": "Ja, jeg fikk fødselsnummer forrige uke.",
+     "translation": "Ja, ich habe letzte Woche eine Personennummer bekommen."
+    },
+    {
+     "speaker": "B",
+     "text": "Flott. Da trenger jeg passet ditt og arbeidskontrakten.",
+     "translation": "Toll. Dann brauche ich deinen Pass und den Arbeitsvertrag."
+    },
+    {
+     "speaker": "A",
+     "text": "Her er de. Får jeg BankID også?",
+     "translation": "Hier sind sie. Bekomme ich auch BankID?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, du får et brev med koder i posten om en uke.",
+     "translation": "Ja, du bekommst in einer Woche einen Brief mit Codes per Post."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M19-L03-E01",
+   "type": "choose_word",
+   "sentence": "Jeg vil gjerne åpne en ___.",
+   "sentenceTranslation": "Ich möchte gern ein Konto eröffnen.",
+   "options": [
+    "konto",
+    "kontor",
+    "kort"
+   ],
+   "answer": "konto",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E02",
+   "type": "choose_word",
+   "sentence": "Du må ___ ut skjemaet.",
+   "sentenceTranslation": "Du musst das Formular ausfüllen.",
+   "options": [
+    "fylle",
+    "skrive",
+    "legge"
+   ],
+   "answer": "fylle",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E03",
+   "type": "choose_word",
+   "sentence": "Legg ___ en kopi av passet.",
+   "sentenceTranslation": "Leg eine Kopie des Passes bei.",
+   "options": [
+    "ved",
+    "til",
+    "inn"
+   ],
+   "answer": "ved",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg ___ pengene i går.",
+   "sentenceTranslation": "Ich habe das Geld gestern überwiesen.",
+   "options": [
+    "overførte",
+    "overfører",
+    "overført"
+   ],
+   "answer": "overførte",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E05",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wo bekommt man in Norwegen eine Personennummer?",
+   "questionLang": "de",
+   "options": [
+    "Bei Skatteetaten",
+    "Bei NAV",
+    "Bei der Bank"
+   ],
+   "answer": "Bei Skatteetaten",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E06",
+   "type": "choose_word",
+   "prompt": "Landeskunde",
+   "question": "Wer ist für Kindergartenplätze zuständig?",
+   "questionLang": "de",
+   "options": [
+    "Die Gemeinde (kommunen)",
+    "NAV",
+    "Skatteetaten"
+   ],
+   "answer": "Die Gemeinde (kommunen)",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E07",
+   "type": "word_input",
+   "question": "Formular",
+   "accepted": [
+    "skjema"
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E08",
+   "type": "word_input",
+   "question": "Rechnung",
+   "accepted": [
+    "regning"
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E09",
+   "type": "word_input",
+   "question": "überweisen",
+   "accepted": [
+    "overføre"
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E10",
+   "type": "fix_error",
+   "question": "Jeg har fylt inn skjemaet.",
+   "accepted": [
+    "Jeg har fylt ut skjemaet."
+   ],
+   "errorKind": "word",
+   "explanation": "ausfüllen = fylle ut.",
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E11",
+   "type": "translate_to_no",
+   "question": "Welche Dokumente muss ich mitbringen?",
+   "accepted": [
+    "Hvilke dokumenter må jeg ta med?"
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E12",
+   "type": "translate_to_no",
+   "question": "Ich möchte gern ein Konto eröffnen.",
+   "accepted": [
+    "Jeg vil gjerne åpne en konto."
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E13",
+   "type": "translate_to_no",
+   "question": "Du kannst dich mit BankID einloggen.",
+   "accepted": [
+    "Du kan logge inn med BankID."
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E14",
+   "type": "translate_to_de",
+   "question": "Regningen må betales innen den 20.",
+   "accepted": [
+    "Die Rechnung muss bis zum 20. bezahlt werden.",
+    "Die Rechnung muss bis zum Zwanzigsten bezahlt werden."
+   ],
+   "rule": "A2-skjema"
+  },
+  {
+   "id": "A2-M19-L03-E15",
+   "type": "listen_choice",
+   "prompt": "Was braucht die Bank?",
+   "audio": "Da trenger jeg passet ditt og arbeidskontrakten.",
+   "options": [
+    "Pass und Arbeitsvertrag",
+    "Nur den Pass",
+    "Mietvertrag"
+   ],
+   "answer": "Pass und Arbeitsvertrag"
+  },
+  {
+   "id": "A2-M19-L03-E16",
+   "type": "listen_choice",
+   "prompt": "Wann kommt der Brief mit den Codes?",
+   "audio": "Ja, du får et brev med koder i posten om en uke.",
+   "options": [
+    "In einer Woche",
+    "Morgen",
+    "In einem Monat"
+   ],
+   "answer": "In einer Woche"
+  },
+  {
+   "id": "A2-M19-L03-E17",
+   "type": "dictation",
+   "audio": "Hvilke dokumenter må jeg ta med?",
+   "explanation": "Welche Dokumente muss ich mitbringen?"
+  },
+  {
+   "id": "A2-M19-L03-E18",
+   "type": "dictation",
+   "audio": "Jeg har overført husleia.",
+   "explanation": "Ich habe die Miete überwiesen."
+  },
+  {
+   "id": "A2-M19-L03-E19",
+   "type": "open_question",
+   "task": "Fülle ein Anmeldeformular für einen Norwegischkurs mit deinen (oder ausgedachten) Daten aus und schreibe einen Satz, warum du den Kurs machen willst. Schreibe in ganzen Sätzen.",
+   "useWords": [
+    "Fornavnet mitt er",
+    "Jeg er født",
+    "Adressen min er",
+    "Statsborgerskap",
+    "Jeg vil ta kurset fordi"
+   ],
+   "sample": "Fornavnet mitt er Julia, og etternavnet er Schmidt. Jeg er født 3. mai 1992. Adressen min er Storgata 12, 0184 Oslo. Jeg er tysk statsborger. Jeg er gift. Jeg vil ta kurset fordi jeg trenger norsk på jobben.",
+   "criteria": [
+    "Vollständige Angaben.",
+    "Datumsangaben richtig."
+   ]
+  },
+  {
+   "id": "A2-M19-L03-E20",
+   "type": "speak_record",
+   "text": "Hei, jeg vil gjerne åpne en konto. Hvilke dokumenter trenger du?",
+   "translation": "Hallo, ich möchte gern ein Konto eröffnen. Welche Dokumente brauchst du?"
+  }
+ ]
+}

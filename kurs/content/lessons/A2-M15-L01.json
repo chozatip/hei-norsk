@@ -1,0 +1,521 @@
+{
+ "id": "A2-M15-L01",
+ "level": "A2",
+ "module": 15,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hjemme oder hjem? Ort und Richtung",
+ "objectives": [
+  "Ortsadverbien (wo?) und Richtungsadverbien (wohin?) unterscheiden",
+  "Paare wie inne/inn, ute/ut, oppe/opp sicher benutzen",
+  "til und fra mit Orten kombinieren"
+ ],
+ "prerequisites": [
+  "A2-M14-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "A2-sted-retning",
+   "title": "Wo? – Wohin?",
+   "explanation": [
+    "Das Norwegische unterscheidet streng zwischen Ort (wo?) und Richtung (wohin?) – wie im Deutschen «drinnen/hinein», «zu Hause/nach Hause».",
+    "Ort (Ruhe, mit «være», «bo», «sitte» …): hjemme, inne, ute, oppe, nede, borte, her, der.",
+    "Richtung (Bewegung, mit «gå», «komme», «reise» …): hjem, inn, ut, opp, ned, bort, hit, dit.",
+    "Merkhilfe: Die Ortsform ist meist länger (-e am Ende): hjemme – hjem, inne – inn, ute – ut, oppe – opp, nede – ned, borte – bort.",
+    "Frage: Hvor er du? (wo) – Hvor skal du? / Hvor går du? (wohin). Hvor kommer du fra? (woher)."
+   ],
+   "table": {
+    "head": [
+     "Ort (wo?)",
+     "Richtung (wohin?)",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "hjemme",
+      "hjem",
+      "zu Hause / nach Hause"
+     ],
+     [
+      "inne",
+      "inn",
+      "drinnen / hinein"
+     ],
+     [
+      "ute",
+      "ut",
+      "draußen / hinaus"
+     ],
+     [
+      "oppe",
+      "opp",
+      "oben / hinauf"
+     ],
+     [
+      "nede",
+      "ned",
+      "unten / hinunter"
+     ],
+     [
+      "borte",
+      "bort",
+      "weg, drüben / weg, hinüber"
+     ],
+     [
+      "her / der",
+      "hit / dit",
+      "hier, dort / hierher, dorthin"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Barna er ute og leker.",
+     "de": "Die Kinder sind draußen und spielen."
+    },
+    {
+     "no": "Kom inn, det er kaldt!",
+     "de": "Komm herein, es ist kalt!"
+    },
+    {
+     "no": "Jeg går hjem nå. – Er du hjemme i kveld?",
+     "de": "Ich gehe jetzt nach Hause. – Bist du heute Abend zu Hause?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg er hjem.",
+     "right": "Jeg er hjemme.",
+     "why": "Ort → hjemme."
+    },
+    {
+     "wrong": "Vi går hjemme.",
+     "right": "Vi går hjem.",
+     "why": "Richtung → hjem."
+    },
+    {
+     "wrong": "Kom her!",
+     "right": "Kom hit!",
+     "why": "Richtung → hit."
+    },
+    {
+     "wrong": "Han er ut.",
+     "right": "Han er ute.",
+     "why": "Ort → ute."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hjemme",
+   "translation": "zu Hause",
+   "partOfSpeech": "adverb",
+   "example": "Er du hjemme?",
+   "exampleTranslation": "Bist du zu Hause?"
+  },
+  {
+   "word": "hjem",
+   "translation": "nach Hause",
+   "partOfSpeech": "adverb",
+   "example": "Når kommer du hjem?",
+   "exampleTranslation": "Wann kommst du nach Hause?"
+  },
+  {
+   "word": "inne",
+   "translation": "drinnen",
+   "partOfSpeech": "adverb",
+   "example": "Det er varmt inne.",
+   "exampleTranslation": "Drinnen ist es warm."
+  },
+  {
+   "word": "inn",
+   "translation": "hinein, herein",
+   "partOfSpeech": "adverb",
+   "example": "Kom inn!",
+   "exampleTranslation": "Komm herein!"
+  },
+  {
+   "word": "ute",
+   "translation": "draußen",
+   "partOfSpeech": "adverb",
+   "example": "Barna er ute.",
+   "exampleTranslation": "Die Kinder sind draußen."
+  },
+  {
+   "word": "ut",
+   "translation": "hinaus, heraus",
+   "partOfSpeech": "adverb",
+   "example": "Vi går ut i kveld.",
+   "exampleTranslation": "Wir gehen heute Abend aus."
+  },
+  {
+   "word": "oppe",
+   "translation": "oben",
+   "partOfSpeech": "adverb",
+   "example": "Soverommet er oppe.",
+   "exampleTranslation": "Das Schlafzimmer ist oben."
+  },
+  {
+   "word": "opp",
+   "translation": "hinauf",
+   "partOfSpeech": "adverb",
+   "example": "Hun gikk opp trappa.",
+   "exampleTranslation": "Sie ging die Treppe hinauf."
+  },
+  {
+   "word": "nede",
+   "translation": "unten",
+   "partOfSpeech": "adverb",
+   "example": "Vi venter nede.",
+   "exampleTranslation": "Wir warten unten."
+  },
+  {
+   "word": "ned",
+   "translation": "hinunter",
+   "partOfSpeech": "adverb",
+   "example": "Kom ned!",
+   "exampleTranslation": "Komm herunter!"
+  },
+  {
+   "word": "borte",
+   "translation": "weg; drüben",
+   "partOfSpeech": "adverb",
+   "example": "Nøklene er borte!",
+   "exampleTranslation": "Die Schlüssel sind weg!"
+  },
+  {
+   "word": "bort",
+   "translation": "weg (Richtung)",
+   "partOfSpeech": "adverb",
+   "example": "Gå bort!",
+   "exampleTranslation": "Geh weg!"
+  },
+  {
+   "word": "trapp",
+   "gender": "f",
+   "translation": "Treppe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "trappa",
+    "indefPl": "trapper",
+    "defPl": "trappene"
+   },
+   "example": "Han løp ned trappa.",
+   "exampleTranslation": "Er rannte die Treppe hinunter."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Er mamma hjemme? – Nei, hun er ute med hunden.",
+   "de": "Ist Mama zu Hause? – Nein, sie ist draußen mit dem Hund."
+  },
+  {
+   "no": "Kom inn og sett deg!",
+   "de": "Komm herein und setz dich!"
+  },
+  {
+   "no": "Vi bor oppe i fjerde etasje.",
+   "de": "Wir wohnen oben im vierten Stock."
+  },
+  {
+   "no": "Kan du komme hit et øyeblikk?",
+   "de": "Kannst du kurz herkommen?"
+  },
+  {
+   "no": "Jeg har vært borte i to uker.",
+   "de": "Ich war zwei Wochen weg."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Hvor er du?",
+   "situation": "Ein Vater ruft seine Tochter an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Pappa",
+    "B": "Ida"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, hvor er du? Er du hjemme?",
+     "translation": "Hallo, wo bist du? Bist du zu Hause?"
+    },
+    {
+     "speaker": "B",
+     "text": "Nei, jeg er ute med Sara. Vi er nede ved sjøen.",
+     "translation": "Nein, ich bin draußen mit Sara. Wir sind unten am Meer."
+    },
+    {
+     "speaker": "A",
+     "text": "Når kommer du hjem? Middagen er snart klar.",
+     "translation": "Wann kommst du nach Hause? Das Abendessen ist bald fertig."
+    },
+    {
+     "speaker": "B",
+     "text": "Om tjue minutter. Kan Sara bli med hit?",
+     "translation": "In zwanzig Minuten. Darf Sara mit herkommen?"
+    },
+    {
+     "speaker": "A",
+     "text": "Selvfølgelig. Når dere kommer inn, må dere ta av skoene.",
+     "translation": "Natürlich. Wenn ihr hereinkommt, müsst ihr die Schuhe ausziehen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja ja. Vi går opp nå.",
+     "translation": "Ja ja. Wir gehen jetzt hoch."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "A2-M15-L01-E01",
+   "type": "choose_word",
+   "sentence": "Er du ___ i kveld?",
+   "sentenceTranslation": "Bist du heute Abend zu Hause?",
+   "options": [
+    "hjemme",
+    "hjem"
+   ],
+   "answer": "hjemme",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E02",
+   "type": "choose_word",
+   "sentence": "Når kommer du ___?",
+   "sentenceTranslation": "Wann kommst du nach Hause?",
+   "options": [
+    "hjem",
+    "hjemme"
+   ],
+   "answer": "hjem",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E03",
+   "type": "choose_word",
+   "sentence": "Kom ___, det er kaldt!",
+   "sentenceTranslation": "Komm herein, es ist kalt!",
+   "options": [
+    "inn",
+    "inne"
+   ],
+   "answer": "inn",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E04",
+   "type": "choose_word",
+   "sentence": "Barna leker ___.",
+   "sentenceTranslation": "Die Kinder spielen draußen.",
+   "options": [
+    "ute",
+    "ut"
+   ],
+   "answer": "ute",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E05",
+   "type": "choose_word",
+   "sentence": "Kan du komme ___?",
+   "sentenceTranslation": "Kannst du herkommen?",
+   "options": [
+    "hit",
+    "her"
+   ],
+   "answer": "hit",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E06",
+   "type": "choose_word",
+   "sentence": "Soverommet er ___ i andre etasje.",
+   "sentenceTranslation": "Das Schlafzimmer ist oben im ersten Stock.",
+   "options": [
+    "oppe",
+    "opp"
+   ],
+   "answer": "oppe",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E07",
+   "type": "choose_word",
+   "sentence": "Vi går ___ til stranda.",
+   "sentenceTranslation": "Wir gehen hinunter zum Strand.",
+   "options": [
+    "ned",
+    "nede"
+   ],
+   "answer": "ned",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E08",
+   "type": "choose_word",
+   "sentence": "Nøklene mine er ___!",
+   "sentenceTranslation": "Meine Schlüssel sind weg!",
+   "options": [
+    "borte",
+    "bort"
+   ],
+   "answer": "borte",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E09",
+   "type": "fix_error",
+   "question": "Jeg er hjem nå.",
+   "accepted": [
+    "Jeg er hjemme nå."
+   ],
+   "errorKind": "word",
+   "explanation": "Ort → hjemme.",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E10",
+   "type": "fix_error",
+   "question": "Vi skal gå ute i kveld.",
+   "accepted": [
+    "Vi skal gå ut i kveld."
+   ],
+   "errorKind": "word",
+   "explanation": "Richtung → ut.",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E11",
+   "type": "fix_error",
+   "question": "Kom her!",
+   "accepted": [
+    "Kom hit!"
+   ],
+   "errorKind": "word",
+   "explanation": "Richtung → hit.",
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E12",
+   "type": "translate_to_no",
+   "question": "Die Kinder sind draußen.",
+   "accepted": [
+    "Barna er ute."
+   ],
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E13",
+   "type": "translate_to_no",
+   "question": "Ich gehe jetzt nach Hause.",
+   "accepted": [
+    "Jeg går hjem nå.",
+    "Nå går jeg hjem."
+   ],
+   "rule": "A2-sted-retning",
+   "hints": [
+    {
+     "match": "hjemme",
+     "kind": "word",
+     "explanation": "Richtung → hjem."
+    }
+   ]
+  },
+  {
+   "id": "A2-M15-L01-E14",
+   "type": "translate_to_no",
+   "question": "Komm herunter!",
+   "accepted": [
+    "Kom ned!"
+   ],
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E15",
+   "type": "translate_to_no",
+   "question": "Wir wohnen oben im vierten Stock.",
+   "accepted": [
+    "Vi bor oppe i fjerde etasje."
+   ],
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E16",
+   "type": "translate_to_de",
+   "question": "Jeg har vært borte i to uker.",
+   "accepted": [
+    "Ich war zwei Wochen weg."
+   ],
+   "rule": "A2-sted-retning"
+  },
+  {
+   "id": "A2-M15-L01-E17",
+   "type": "listen_choice",
+   "prompt": "Wo ist Ida?",
+   "audio": "Nei, jeg er ute med Sara. Vi er nede ved sjøen.",
+   "options": [
+    "Unten am Meer",
+    "Zu Hause",
+    "Oben bei Sara"
+   ],
+   "answer": "Unten am Meer"
+  },
+  {
+   "id": "A2-M15-L01-E18",
+   "type": "listen_choice",
+   "prompt": "Was müssen die Mädchen drinnen tun?",
+   "audio": "Når dere kommer inn, må dere ta av skoene.",
+   "options": [
+    "Die Schuhe ausziehen",
+    "Die Hände waschen",
+    "Leise sein"
+   ],
+   "answer": "Die Schuhe ausziehen"
+  },
+  {
+   "id": "A2-M15-L01-E19",
+   "type": "dictation",
+   "audio": "Er mamma hjemme? – Nei, hun er ute med hunden.",
+   "explanation": "Ist Mama zu Hause? – Nein, sie ist draußen mit dem Hund."
+  },
+  {
+   "id": "A2-M15-L01-E20",
+   "type": "dictation",
+   "audio": "Kan du komme hit et øyeblikk?",
+   "explanation": "Kannst du kurz herkommen?"
+  },
+  {
+   "id": "A2-M15-L01-E21",
+   "type": "describe_situation",
+   "task": "Beschreibe, was in deinem Haus oder deiner Straße gerade passiert: Wer ist wo, wer geht wohin? (5 Sätze, mindestens 3 Paare: hjemme/hjem, ute/ut, oppe/opp …)",
+   "useWords": [
+    "hjemme",
+    "hjem",
+    "ute",
+    "ut",
+    "oppe",
+    "ned",
+    "inn"
+   ],
+   "sample": "Mannen min er hjemme og lager mat. Barna er ute i hagen. Naboen går ut med hunden. Katten sitter oppe på taket. Snart kommer alle inn og spiser.",
+   "criteria": [
+    "Ort bei Ruhe, Richtung bei Bewegung."
+   ]
+  },
+  {
+   "id": "A2-M15-L01-E22",
+   "type": "speak_record",
+   "text": "Jeg er ute nå, men jeg kommer hjem om tjue minutter.",
+   "translation": "Ich bin gerade draußen, aber ich komme in zwanzig Minuten nach Hause."
+  }
+ ]
+}
