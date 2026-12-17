@@ -11,6 +11,7 @@ const DEFAULTS = {
   rules: {},        // ruleId -> { ok, bad }
   tests: {},        // testId -> [{ at, score, total, sections }]
   favorites: {},    // vocab key -> true
+  days: {},        // 'JJJJ-MM-TT' -> Anzahl beantworteter Übungen an diesem Tag (für die Wochenleiste)
   self: {}          // Selbsteinschätzung offener Aufgaben: `${lessonId}|${exId}` -> 'good'|'part'|'again'
 };
 
@@ -20,6 +21,8 @@ function merge(def, val) {
   for (const k of Object.keys(val)) out[k] = (def[k] && typeof def[k] === 'object' && !Array.isArray(def[k])) ? merge(def[k], val[k]) : val[k];
   return out;
 }
+
+export const dayKey = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
 
 let state;
 try { state = merge(DEFAULTS, JSON.parse(localStorage.getItem(KEY) || 'null')); }
@@ -49,6 +52,7 @@ export const store = {
   recordResult(lessonId, ex, ok, info = {}) {
     const L = this.lesson(lessonId);
     L.results[ex.id] = { ok, kind: info.kind || null };
+    const d = dayKey(); state.days[d] = (state.days[d] || 0) + 1;
     if (ex.rule) {
       const r = state.rules[ex.rule] || (state.rules[ex.rule] = { ok: 0, bad: 0 });
       ok ? r.ok++ : r.bad++;

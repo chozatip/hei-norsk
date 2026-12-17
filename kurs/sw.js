@@ -1,11 +1,11 @@
 // Offline-Cache für die neue Kursversion (Scope: /kurs/).
 // App-Dateien und Inhalte: "stale-while-revalidate" (sofort aus dem Cache, im Hintergrund aktualisieren).
 // Audio: "cache-first" – Aufnahmen ändern sich nicht, der Dateiname ist ein Hash des Textes.
-const VERSION = 'kurs-v3';
+const VERSION = 'kurs-v4';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/main.js', 'js/ui.js', 'js/store.js', 'js/srs.js', 'js/audio.js', 'js/check.js',
-  'js/content.js', 'js/texts.js', 'js/exercises.js', 'js/lesson.js',
+  'js/content.js', 'js/texts.js', 'js/exercises.js', 'js/lesson.js', 'js/art.js',
   'content/curriculum.json', 'content/stats.json', 'audio/index.json',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
 ];
