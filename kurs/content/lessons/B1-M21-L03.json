@@ -1,0 +1,598 @@
+{
+ "id": "B1-M21-L03",
+ "level": "B1",
+ "module": 21,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Boligmarkedet: uansett hva det koster",
+ "objectives": [
+  "Über Wohnungskauf und -miete sprechen",
+  "«uansett» + Fragewort (egal wie/was/wann) benutzen",
+  "Die Wörter depositum, egenkapital und budrunde verstehen"
+ ],
+ "prerequisites": [
+  "B1-M21-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-uansett",
+   "title": "uansett + Fragewort = egal …",
+   "explanation": [
+    "uansett hva = egal was: Uansett hva det koster, vil vi bo her.",
+    "uansett hvor (mye/lenge/stor) = egal wo / wie viel / wie lange: Uansett hvor mye jeg sparer, er det ikke nok.",
+    "uansett hvem / når / hvordan = egal wer / wann / wie.",
+    "Wortstellung: Der uansett-Teil ist ein Nebensatz (Subjekt vor Verb). Danach folgt der Hauptsatz – oft MIT Inversion, aber auch ohne ist möglich: Uansett hva du sier, gjør jeg det. / Uansett hva du sier, jeg gjør det. (Umgangssprache)",
+    "Allein: uansett = sowieso, auf jeden Fall: Jeg kommer uansett. (Ich komme auf jeden Fall.)",
+    "Ähnlich: hva som enn skjer (was auch immer passiert), hvor enn du er (wo immer du bist)."
+   ],
+   "table": {
+    "head": [
+     "Norwegisch",
+     "Deutsch"
+    ],
+    "rows": [
+     [
+      "uansett hva",
+      "egal was"
+     ],
+     [
+      "uansett hvor mye",
+      "egal wie viel"
+     ],
+     [
+      "uansett når",
+      "egal wann"
+     ],
+     [
+      "uansett hvem",
+      "egal wer"
+     ],
+     [
+      "uansett",
+      "sowieso, auf jeden Fall"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Uansett hvor mye vi byr, får vi ikke leiligheten.",
+     "de": "Egal wie viel wir bieten, wir bekommen die Wohnung nicht."
+    },
+    {
+     "no": "Uansett hva som skjer, ringer jeg deg.",
+     "de": "Egal was passiert, ich rufe dich an."
+    },
+    {
+     "no": "Det blir dyrt uansett.",
+     "de": "Es wird sowieso teuer."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Uansett hva koster det …",
+     "right": "Uansett hva det koster …",
+     "why": "Nebensatz: Subjekt vor Verb."
+    },
+    {
+     "wrong": "Uansett hva skjer …",
+     "right": "Uansett hva som skjer …",
+     "why": "hva als Subjekt braucht «som»."
+    },
+    {
+     "wrong": "Egal hva …",
+     "right": "Uansett hva …",
+     "why": "egal ist kein norwegisches Wort."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "uansett",
+   "translation": "egal; sowieso",
+   "partOfSpeech": "adv",
+   "example": "Jeg kommer uansett.",
+   "exampleTranslation": "Ich komme auf jeden Fall."
+  },
+  {
+   "word": "bolig",
+   "gender": "m",
+   "translation": "Wohnung, Wohnraum",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "boligen",
+    "indefPl": "boliger",
+    "defPl": "boligene"
+   },
+   "example": "Boligprisene stiger.",
+   "exampleTranslation": "Die Wohnungspreise steigen."
+  },
+  {
+   "word": "depositum",
+   "gender": "n",
+   "translation": "Kaution",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "depositumet",
+    "indefPl": "depositum",
+    "defPl": "depositumene"
+   },
+   "example": "Depositumet er tre måneders leie.",
+   "exampleTranslation": "Die Kaution beträgt drei Monatsmieten."
+  },
+  {
+   "word": "egenkapital",
+   "gender": "m",
+   "translation": "Eigenkapital",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Du trenger ti prosent egenkapital.",
+   "exampleTranslation": "Du brauchst zehn Prozent Eigenkapital."
+  },
+  {
+   "word": "visning",
+   "gender": "m",
+   "translation": "Besichtigung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "visningen",
+    "indefPl": "visninger",
+    "defPl": "visningene"
+   },
+   "example": "Det var femti personer på visningen.",
+   "exampleTranslation": "Bei der Besichtigung waren fünfzig Personen."
+  },
+  {
+   "word": "budrunde",
+   "gender": "m",
+   "translation": "Bieterrunde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "budrunden",
+    "indefPl": "budrunder",
+    "defPl": "budrundene"
+   },
+   "example": "Budrunden var veldig spennende.",
+   "exampleTranslation": "Die Bieterrunde war sehr spannend."
+  },
+  {
+   "word": "megler",
+   "gender": "m",
+   "translation": "Makler(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "megleren",
+    "indefPl": "meglere",
+    "defPl": "meglerne"
+   },
+   "example": "Megleren ringte meg i går.",
+   "exampleTranslation": "Der Makler hat mich gestern angerufen."
+  },
+  {
+   "word": "leie",
+   "gender": "m",
+   "translation": "Miete",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "leien",
+    "indefPl": "leier",
+    "defPl": "leiene",
+    "defSgAlt": "leia"
+   },
+   "example": "Leien er 14 000 kroner i måneden.",
+   "exampleTranslation": "Die Miete beträgt 14 000 Kronen im Monat."
+  },
+  {
+   "word": "by",
+   "translation": "bieten",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "byr",
+    "preteritum": "bød",
+    "perfektum": "har budt"
+   },
+   "example": "Vi bød 3,2 millioner.",
+   "exampleTranslation": "Wir boten 3,2 Millionen."
+  },
+  {
+   "word": "stige",
+   "translation": "steigen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stiger",
+    "preteritum": "steg",
+    "perfektum": "har steget"
+   },
+   "example": "Prisene har steget mye.",
+   "exampleTranslation": "Die Preise sind stark gestiegen."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Uansett hvor man bor i Oslo, er det dyrt.",
+   "de": "Egal wo man in Oslo wohnt, es ist teuer."
+  },
+  {
+   "no": "Vi var på fem visninger før vi fant leiligheten.",
+   "de": "Wir waren bei fünf Besichtigungen, bevor wir die Wohnung fanden."
+  },
+  {
+   "no": "Banken krever ti prosent egenkapital.",
+   "de": "Die Bank verlangt zehn Prozent Eigenkapital."
+  },
+  {
+   "no": "Megleren sa at budrunden starter i morgen klokka tolv.",
+   "de": "Der Makler sagte, dass die Bieterrunde morgen um zwölf beginnt."
+  },
+  {
+   "no": "Hun vil flytte uansett.",
+   "de": "Sie will sowieso umziehen."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M21-L03-E01",
+   "type": "reading",
+   "title": "Å kjøpe bolig i Norge",
+   "text": [
+    {
+     "no": "Rundt 80 prosent av nordmenn eier boligen de bor i.",
+     "de": "Rund 80 Prozent der Norweger besitzen die Wohnung, in der sie wohnen."
+    },
+    {
+     "no": "Mange mener at det lønner seg å kjøpe, uansett hvor høye rentene er.",
+     "de": "Viele meinen, dass es sich lohnt zu kaufen, egal wie hoch die Zinsen sind."
+    },
+    {
+     "no": "For å få lån må man ha minst ti prosent egenkapital.",
+     "de": "Um einen Kredit zu bekommen, muss man mindestens zehn Prozent Eigenkapital haben."
+    },
+    {
+     "no": "Når man har funnet en bolig, går man på visning og legger inn bud via megleren.",
+     "de": "Wenn man eine Wohnung gefunden hat, geht man zur Besichtigung und gibt über den Makler ein Gebot ab."
+    },
+    {
+     "no": "I populære områder kan budrunden bli svært stressende, og prisen ender ofte over prisantydningen.",
+     "de": "In beliebten Gegenden kann die Bieterrunde sehr stressig werden, und der Preis endet oft über dem Angebotspreis."
+    },
+    {
+     "no": "De som leier, må vanligvis betale et depositum på tre måneders leie.",
+     "de": "Wer mietet, muss normalerweise eine Kaution von drei Monatsmieten zahlen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Norweger besitzen ihre Wohnung?",
+     "options": [
+      "Rund 80 %",
+      "Rund 50 %",
+      "Rund 30 %"
+     ],
+     "answer": "Rund 80 %"
+    },
+    {
+     "q": "Wie viel Eigenkapital braucht man?",
+     "options": [
+      "Mindestens 10 %",
+      "Mindestens 50 %",
+      "Keins"
+     ],
+     "answer": "Mindestens 10 %"
+    },
+    {
+     "q": "Wie hoch ist die Kaution beim Mieten normalerweise?",
+     "options": [
+      "Drei Monatsmieten",
+      "Eine Monatsmiete",
+      "Zehn Prozent"
+     ],
+     "answer": "Drei Monatsmieten"
+    }
+   ]
+  },
+  {
+   "id": "B1-M21-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ hva det koster, vil vi bo her.",
+   "sentenceTranslation": "Egal was es kostet, wir wollen hier wohnen.",
+   "options": [
+    "Uansett",
+    "Egal",
+    "Selv om"
+   ],
+   "answer": "Uansett",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E03",
+   "type": "choose_word",
+   "sentence": "Uansett hva ___ skjer, ringer jeg deg.",
+   "sentenceTranslation": "Egal was passiert, ich rufe dich an.",
+   "options": [
+    "som",
+    "det",
+    "at"
+   ],
+   "answer": "som",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E04",
+   "type": "choose_word",
+   "sentence": "Jeg kommer ___.",
+   "sentenceTranslation": "Ich komme auf jeden Fall.",
+   "options": [
+    "uansett",
+    "likevel at",
+    "egal"
+   ],
+   "answer": "uansett",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E05",
+   "type": "choose_word",
+   "sentence": "Depositumet er tre måneders ___.",
+   "sentenceTranslation": "Die Kaution beträgt drei Monatsmieten.",
+   "options": [
+    "leie",
+    "lån",
+    "rente"
+   ],
+   "answer": "leie",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vi ___ 3,2 millioner for leiligheten.",
+   "sentenceTranslation": "Wir boten 3,2 Millionen für die Wohnung.",
+   "options": [
+    "bød",
+    "byd",
+    "budde"
+   ],
+   "answer": "bød",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E07",
+   "type": "choose_word",
+   "sentence": "Prisene har ___ mye.",
+   "sentenceTranslation": "Die Preise sind stark gestiegen.",
+   "options": [
+    "steget",
+    "steg",
+    "stiget"
+   ],
+   "answer": "steget",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E08",
+   "type": "build_sentence",
+   "question": "Egal wie viel ich spare, es reicht nicht.",
+   "tokens": [
+    "Uansett",
+    "hvor",
+    "mye",
+    "jeg",
+    "sparer",
+    ",",
+    "er",
+    "det",
+    "ikke",
+    "nok",
+    "."
+   ],
+   "distractors": [
+    "sparer jeg"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E09",
+   "type": "build_sentence",
+   "question": "Egal wer kommt, wir fangen um acht an.",
+   "tokens": [
+    "Uansett",
+    "hvem",
+    "som",
+    "kommer",
+    ",",
+    "begynner",
+    "vi",
+    "klokka",
+    "åtte",
+    "."
+   ],
+   "distractors": [
+    "hvem kommer"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E10",
+   "type": "fix_error",
+   "question": "Uansett hva koster det, kjøper vi det.",
+   "accepted": [
+    "Uansett hva det koster, kjøper vi det."
+   ],
+   "errorKind": "order",
+   "explanation": "Nebensatz: Subjekt vor Verb.",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E11",
+   "type": "fix_error",
+   "question": "Uansett hva skjer, er jeg her.",
+   "accepted": [
+    "Uansett hva som skjer, er jeg her."
+   ],
+   "errorKind": "missing",
+   "explanation": "hva als Subjekt: hva som.",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E12",
+   "type": "fix_error",
+   "question": "Egal hvor du bor, er det dyrt.",
+   "accepted": [
+    "Uansett hvor du bor, er det dyrt."
+   ],
+   "errorKind": "word",
+   "explanation": "uansett statt egal.",
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E13",
+   "type": "verb_conjugation",
+   "question": "by – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "bød"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E14",
+   "type": "verb_conjugation",
+   "question": "stige – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "steg"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E15",
+   "type": "translate_to_no",
+   "question": "Egal was passiert, ich rufe dich an.",
+   "accepted": [
+    "Uansett hva som skjer, ringer jeg deg."
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E16",
+   "type": "translate_to_no",
+   "question": "Es wird sowieso teuer.",
+   "accepted": [
+    "Det blir dyrt uansett.",
+    "Det blir uansett dyrt."
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E17",
+   "type": "translate_to_no",
+   "question": "Bei der Besichtigung waren viele Leute.",
+   "accepted": [
+    "Det var mange folk på visningen.",
+    "Det var mange på visningen."
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E18",
+   "type": "translate_to_de",
+   "question": "Banken krever ti prosent egenkapital.",
+   "accepted": [
+    "Die Bank verlangt zehn Prozent Eigenkapital."
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E19",
+   "type": "word_input",
+   "question": "Kaution",
+   "accepted": [
+    "depositum"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E20",
+   "type": "word_input",
+   "question": "Besichtigung",
+   "accepted": [
+    "visning"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E21",
+   "type": "word_input",
+   "question": "Makler",
+   "accepted": [
+    "megler"
+   ],
+   "rule": "B1-uansett"
+  },
+  {
+   "id": "B1-M21-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Was muss man für einen Kredit haben?",
+   "audio": "For å få lån må man ha minst ti prosent egenkapital.",
+   "options": [
+    "Zehn Prozent Eigenkapital",
+    "Einen festen Job",
+    "Ein Auto"
+   ],
+   "answer": "Zehn Prozent Eigenkapital"
+  },
+  {
+   "id": "B1-M21-L03-E23",
+   "type": "listen_choice",
+   "prompt": "Wo endet der Preis oft?",
+   "audio": "Prisen ender ofte over prisantydningen.",
+   "options": [
+    "Über dem Angebotspreis",
+    "Unter dem Angebotspreis",
+    "Genau beim Angebotspreis"
+   ],
+   "answer": "Über dem Angebotspreis"
+  },
+  {
+   "id": "B1-M21-L03-E24",
+   "type": "dictation",
+   "audio": "Uansett hvor mye vi byr, får vi ikke leiligheten.",
+   "explanation": "Egal wie viel wir bieten, wir bekommen die Wohnung nicht."
+  },
+  {
+   "id": "B1-M21-L03-E25",
+   "type": "dictation",
+   "audio": "Banken krever ti prosent egenkapital.",
+   "explanation": "Die Bank verlangt zehn Prozent Eigenkapital."
+  },
+  {
+   "id": "B1-M21-L03-E26",
+   "type": "write_essay",
+   "task": "Kaufen oder mieten? Schreibe deine Meinung (100–120 Wörter) über den Wohnungsmarkt. Benutze mindestens zweimal «uansett», Wörter der Lektion (egenkapital, depositum, rente, visning) und «jo … jo».",
+   "useWords": [
+    "uansett",
+    "egenkapital",
+    "depositum",
+    "rente",
+    "jo … jo"
+   ],
+   "sample": "I Norge er det nesten en tradisjon å eie sin egen bolig. Mange sier at man bør kjøpe uansett hva det koster, fordi leie bare er «å kaste bort penger». Jeg er ikke helt enig. For å kjøpe trenger man minst ti prosent egenkapital, og når rentene stiger, blir lånet fort dyrt. Jo høyere rentene er, jo mindre penger har man igjen til andre ting. Å leie er mer fleksibelt: Man betaler et depositum, og man kan flytte når man vil. Uansett hva man velger, er det viktig å lage et realistisk budsjett. For meg passer det best å leie noen år til før jeg bestemmer meg.",
+   "criteria": [
+    "uansett korrekt.",
+    "Argumente."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M21-L03-E27",
+   "type": "speak_record",
+   "text": "Uansett hvor mye vi sparer, er leilighetene i Oslo for dyre.",
+   "translation": "Egal wie viel wir sparen, die Wohnungen in Oslo sind zu teuer."
+  }
+ ]
+}

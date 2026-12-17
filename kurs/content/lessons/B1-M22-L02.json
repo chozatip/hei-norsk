@@ -1,0 +1,536 @@
+{
+ "id": "B1-M22-L02",
+ "level": "B1",
+ "module": 22,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Matpakke og dugnad: Bräuche",
+ "objectives": [
+  "Typisch norwegische Bräuche (dugnad, matpakke, søndagstur) erklären",
+  "Gewohnheiten mit bruke å, ha for vane å, det er vanlig å ausdrücken",
+  "Bräuche vergleichen"
+ ],
+ "prerequisites": [
+  "B1-M22-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-vane",
+   "title": "Gewohnheiten und Bräuche",
+   "explanation": [
+    "bruke å + Infinitiv = pflegen zu, normalerweise tun: Vi bruker å gå tur på søndager. Präteritum: Vi brukte å …",
+    "ha for vane å = die Gewohnheit haben: Han har for vane å komme for sent.",
+    "det er vanlig å = es ist üblich: Det er vanlig å ta av seg skoene inne.",
+    "det er tradisjon for å / det er skikk og bruk å = es ist Brauch: Det er tradisjon for å spise lutefisk før jul.",
+    "pleie å (schon bekannt) = bruke å; beide sind gleich häufig.",
+    "Verneint: Det er ikke vanlig å … / Vi bruker ikke å …"
+   ],
+   "table": {
+    "head": [
+     "Ausdruck",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "bruke å",
+      "Jeg bruker å sykle til jobben."
+     ],
+     [
+      "pleie å",
+      "Vi pleier å spise klokka fire."
+     ],
+     [
+      "ha for vane å",
+      "Hun har for vane å lese før hun sovner."
+     ],
+     [
+      "det er vanlig å",
+      "Det er vanlig å ta av seg skoene."
+     ],
+     [
+      "det er tradisjon for å",
+      "Det er tradisjon for å gå påsketur."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Vi bruker å gå på ski på søndager.",
+     "de": "Wir gehen sonntags normalerweise Ski fahren."
+    },
+    {
+     "no": "Det er vanlig å ta med matpakke på jobben.",
+     "de": "Es ist üblich, ein Lunchpaket zur Arbeit mitzunehmen."
+    },
+    {
+     "no": "Han har for vane å glemme nøklene.",
+     "de": "Er hat die Angewohnheit, die Schlüssel zu vergessen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Vi bruker gå tur.",
+     "right": "Vi bruker å gå tur.",
+     "why": "bruke å + Infinitiv."
+    },
+    {
+     "wrong": "Det er vanlig at ta av seg skoene.",
+     "right": "Det er vanlig å ta av seg skoene.",
+     "why": "å + Infinitiv."
+    },
+    {
+     "wrong": "Han har vane å …",
+     "right": "Han har for vane å …",
+     "why": "Feste Wendung: ha for vane å."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dugnad",
+   "gender": "m",
+   "translation": "gemeinschaftlicher Arbeitseinsatz",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "dugnaden",
+    "indefPl": "dugnader",
+    "defPl": "dugnadene"
+   },
+   "example": "På lørdag er det dugnad i borettslaget.",
+   "exampleTranslation": "Am Samstag ist Arbeitseinsatz in der Wohnanlage."
+  },
+  {
+   "word": "matpakke",
+   "gender": "m",
+   "translation": "Lunchpaket, Brotdose",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "matpakken",
+    "indefPl": "matpakker",
+    "defPl": "matpakkene",
+    "defSgAlt": "matpakka"
+   },
+   "example": "Har du smurt matpakke?",
+   "exampleTranslation": "Hast du Brote geschmiert?"
+  },
+  {
+   "word": "skikk",
+   "gender": "m",
+   "translation": "Brauch, Sitte",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skikken",
+    "indefPl": "skikker",
+    "defPl": "skikkene"
+   },
+   "example": "Det er en gammel skikk.",
+   "exampleTranslation": "Das ist ein alter Brauch."
+  },
+  {
+   "word": "vane",
+   "gender": "m",
+   "translation": "Gewohnheit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "vanen",
+    "indefPl": "vaner",
+    "defPl": "vanene"
+   },
+   "example": "Det er en dårlig vane.",
+   "exampleTranslation": "Das ist eine schlechte Gewohnheit."
+  },
+  {
+   "word": "tradisjon",
+   "gender": "m",
+   "translation": "Tradition",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tradisjonen",
+    "indefPl": "tradisjoner",
+    "defPl": "tradisjonene"
+   },
+   "example": "Det er en lang tradisjon.",
+   "exampleTranslation": "Das ist eine lange Tradition."
+  },
+  {
+   "word": "borettslag",
+   "gender": "n",
+   "translation": "Wohnungsgenossenschaft",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "borettslaget",
+    "indefPl": "borettslag",
+    "defPl": "borettslagene"
+   },
+   "example": "Vi bor i et borettslag.",
+   "exampleTranslation": "Wir wohnen in einer Wohnungsgenossenschaft."
+  },
+  {
+   "word": "kos",
+   "gender": "m",
+   "translation": "Gemütlichkeit",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kosen",
+    "indefPl": "koser",
+    "defPl": "kosene"
+   },
+   "example": "Fredagskos er hellig for mange familier.",
+   "exampleTranslation": "Der gemütliche Freitagabend ist vielen Familien heilig."
+  },
+  {
+   "word": "ha for vane å",
+   "translation": "die Angewohnheit haben zu",
+   "partOfSpeech": "phrase",
+   "example": "Hun har for vane å stå opp tidlig.",
+   "exampleTranslation": "Sie hat die Angewohnheit, früh aufzustehen."
+  },
+  {
+   "word": "skikk og bruk",
+   "translation": "Sitte und Brauch",
+   "partOfSpeech": "phrase",
+   "example": "Det er skikk og bruk å takke for maten.",
+   "exampleTranslation": "Es ist Sitte, sich für das Essen zu bedanken."
+  },
+  {
+   "word": "takk for maten",
+   "translation": "danke für das Essen",
+   "partOfSpeech": "phrase",
+   "example": "– Takk for maten! – Velbekomme!",
+   "exampleTranslation": "– Danke für das Essen! – Wohl bekomm’s!"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Det er vanlig å si «takk for maten» etter måltidet.",
+   "de": "Es ist üblich, nach dem Essen «danke für das Essen» zu sagen."
+  },
+  {
+   "no": "Om fredagen bruker mange familier å spise taco.",
+   "de": "Freitags essen viele Familien gewöhnlich Tacos."
+  },
+  {
+   "no": "Det er tradisjon for å gå søndagstur.",
+   "de": "Es ist Tradition, einen Sonntagsausflug zu machen."
+  },
+  {
+   "no": "Hvis du ikke kommer på dugnad, må du kanskje betale.",
+   "de": "Wenn du nicht zum Arbeitseinsatz kommst, musst du vielleicht bezahlen."
+  },
+  {
+   "no": "Han brukte å gå på kino hver fredag.",
+   "de": "Er ging früher jeden Freitag ins Kino."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Dugnad i borettslaget",
+   "situation": "Zwei Nachbarn sprechen über den Arbeitseinsatz.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Per",
+    "B": "Yuki"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Kommer du på dugnaden på lørdag?",
+     "translation": "Kommst du am Samstag zum Arbeitseinsatz?"
+    },
+    {
+     "speaker": "B",
+     "text": "Dugnad? Hva er det egentlig?",
+     "translation": "Arbeitseinsatz? Was ist das eigentlich?"
+    },
+    {
+     "speaker": "A",
+     "text": "Det er en gammel skikk. Alle i borettslaget jobber sammen: Vi raker løv, vasker trappene og maler gjerdet.",
+     "translation": "Das ist ein alter Brauch. Alle in der Genossenschaft arbeiten zusammen: Wir rechen Laub, putzen die Treppen und streichen den Zaun."
+    },
+    {
+     "speaker": "B",
+     "text": "Får man betalt?",
+     "translation": "Wird man bezahlt?"
+    },
+    {
+     "speaker": "A",
+     "text": "Nei, men det er vanlig å avslutte med pølser og kaffe. Det er hyggelig!",
+     "translation": "Nein, aber es ist üblich, mit Würstchen und Kaffee abzuschließen. Das ist gemütlich!"
+    },
+    {
+     "speaker": "B",
+     "text": "Da kommer jeg. I Japan bruker vi også å rydde sammen i nabolaget.",
+     "translation": "Dann komme ich. In Japan räumen wir auch gewöhnlich gemeinsam im Viertel auf."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M22-L02-E01",
+   "type": "choose_word",
+   "sentence": "Vi ___ å gå tur på søndager.",
+   "sentenceTranslation": "Wir machen sonntags gewöhnlich einen Spaziergang.",
+   "options": [
+    "bruker",
+    "har",
+    "er"
+   ],
+   "answer": "bruker",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E02",
+   "type": "choose_word",
+   "sentence": "Det er ___ å ta av seg skoene.",
+   "sentenceTranslation": "Es ist üblich, die Schuhe auszuziehen.",
+   "options": [
+    "vanlig",
+    "vane",
+    "vant"
+   ],
+   "answer": "vanlig",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E03",
+   "type": "choose_word",
+   "sentence": "Han har for ___ å komme for sent.",
+   "sentenceTranslation": "Er hat die Angewohnheit, zu spät zu kommen.",
+   "options": [
+    "vane",
+    "vanlig",
+    "skikk"
+   ],
+   "answer": "vane",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E04",
+   "type": "choose_word",
+   "sentence": "Det er ___ for å spise ribbe.",
+   "sentenceTranslation": "Es ist Tradition, Schweinerippe zu essen.",
+   "options": [
+    "tradisjon",
+    "vanlig",
+    "skikk og"
+   ],
+   "answer": "tradisjon",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E05",
+   "type": "choose_word",
+   "sentence": "På lørdag er det ___ i borettslaget.",
+   "sentenceTranslation": "Am Samstag ist Arbeitseinsatz in der Genossenschaft.",
+   "options": [
+    "dugnad",
+    "matpakke",
+    "kos"
+   ],
+   "answer": "dugnad",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E06",
+   "type": "choose_word",
+   "sentence": "– Takk for maten! – ___!",
+   "sentenceTranslation": "– Danke für das Essen! – Wohl bekomm’s!",
+   "options": [
+    "Velbekomme",
+    "Vær så god",
+    "Takk selv"
+   ],
+   "answer": "Velbekomme",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E07",
+   "type": "fix_error",
+   "question": "Vi bruker spise klokka fem.",
+   "accepted": [
+    "Vi bruker å spise klokka fem."
+   ],
+   "errorKind": "missing",
+   "explanation": "bruke å.",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E08",
+   "type": "fix_error",
+   "question": "Det er vanlig at si takk for maten.",
+   "accepted": [
+    "Det er vanlig å si takk for maten."
+   ],
+   "errorKind": "grammar",
+   "explanation": "å + Infinitiv.",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E09",
+   "type": "fix_error",
+   "question": "Hun har vane å lese om kvelden.",
+   "accepted": [
+    "Hun har for vane å lese om kvelden."
+   ],
+   "errorKind": "missing",
+   "explanation": "ha for vane å.",
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E10",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Vi spiser vanligvis taco på fredager.",
+   "questionNote": "Formuliere mit «bruke å» oder «pleie å».",
+   "accepted": [
+    "Vi bruker å spise taco på fredager.",
+    "Vi pleier å spise taco på fredager."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E11",
+   "type": "make_question",
+   "prompt": "Umformung",
+   "question": "Mange nordmenn tar med matpakke.",
+   "questionNote": "Formuliere mit «det er vanlig å».",
+   "accepted": [
+    "Det er vanlig å ta med matpakke."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E12",
+   "type": "translate_to_no",
+   "question": "Es ist üblich, die Schuhe auszuziehen.",
+   "accepted": [
+    "Det er vanlig å ta av seg skoene.",
+    "Det er vanlig å ta av skoene."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E13",
+   "type": "translate_to_no",
+   "question": "Das ist eine schlechte Gewohnheit.",
+   "accepted": [
+    "Det er en dårlig vane."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E14",
+   "type": "translate_to_no",
+   "question": "Hast du Brote geschmiert?",
+   "accepted": [
+    "Har du smurt matpakke?",
+    "Har du smurt matpakken?"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E15",
+   "type": "translate_to_de",
+   "question": "Han brukte å gå på kino hver fredag.",
+   "accepted": [
+    "Er ging früher jeden Freitag ins Kino.",
+    "Er ging gewöhnlich jeden Freitag ins Kino."
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E16",
+   "type": "word_input",
+   "question": "Brauch, Sitte",
+   "accepted": [
+    "skikk"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E17",
+   "type": "word_input",
+   "question": "Gewohnheit",
+   "accepted": [
+    "vane"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E18",
+   "type": "word_input",
+   "question": "Wohnungsgenossenschaft",
+   "accepted": [
+    "borettslag"
+   ],
+   "rule": "B1-vane"
+  },
+  {
+   "id": "B1-M22-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was macht man beim Arbeitseinsatz?",
+   "audio": "Vi raker løv, vasker trappene og maler gjerdet.",
+   "options": [
+    "Laub rechen, Treppen putzen, Zaun streichen",
+    "Kochen und essen",
+    "Bäume pflanzen"
+   ],
+   "answer": "Laub rechen, Treppen putzen, Zaun streichen"
+  },
+  {
+   "id": "B1-M22-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Wie endet der Arbeitseinsatz?",
+   "audio": "Det er vanlig å avslutte med pølser og kaffe.",
+   "options": [
+    "Mit Würstchen und Kaffee",
+    "Mit einem Konzert",
+    "Mit Bier"
+   ],
+   "answer": "Mit Würstchen und Kaffee"
+  },
+  {
+   "id": "B1-M22-L02-E21",
+   "type": "dictation",
+   "audio": "Det er vanlig å ta med matpakke på jobben.",
+   "explanation": "Es ist üblich, ein Lunchpaket zur Arbeit mitzunehmen."
+  },
+  {
+   "id": "B1-M22-L02-E22",
+   "type": "dictation",
+   "audio": "Vi bruker å gå på ski på søndager.",
+   "explanation": "Wir gehen sonntags gewöhnlich Ski fahren."
+  },
+  {
+   "id": "B1-M22-L02-E23",
+   "type": "write_essay",
+   "task": "Welche norwegischen Bräuche findest du gut, welche seltsam? Vergleiche mit deinem Land (100–120 Wörter). Benutze bruke å, det er vanlig å, ha for vane å, det er tradisjon for å.",
+   "useWords": [
+    "bruke å",
+    "det er vanlig å",
+    "ha for vane å",
+    "det er tradisjon for å",
+    "dugnad",
+    "matpakke"
+   ],
+   "sample": "Da jeg kom til Norge, var det mye som var nytt. Det er for eksempel vanlig å spise matpakke til lunsj, også på jobben. Hjemme i Italia bruker vi å spise varm mat midt på dagen, så det var rart i begynnelsen. Men nå liker jeg det – det er praktisk og billig. Jeg liker også dugnaden. Det er tradisjon for å jobbe sammen i nabolaget, og etterpå spiser alle sammen. Det synes jeg er fint. Det jeg synes er litt rart, er at mange har for vane å ikke hilse på naboene i trappa. I Italia er det vanlig å snakke med alle!",
+   "criteria": [
+    "Ausdrücke korrekt.",
+    "Vergleich."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M22-L02-E24",
+   "type": "speak_record",
+   "text": "Det er vanlig å ta med matpakke, og vi bruker å gå tur på søndager.",
+   "translation": "Es ist üblich, ein Lunchpaket mitzunehmen, und wir machen sonntags gewöhnlich einen Ausflug."
+  }
+ ]
+}

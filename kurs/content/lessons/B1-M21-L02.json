@@ -1,0 +1,587 @@
+{
+ "id": "B1-M21-L02",
+ "level": "B1",
+ "module": 21,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Jo mer man sparer …: Budget",
+ "objectives": [
+  "Ein Haushaltsbudget besprechen",
+  "Proportionale Vergleiche mit jo … desto/jo ausdrücken",
+  "dobbelt så, halvparten så, like … som benutzen"
+ ],
+ "prerequisites": [
+  "B1-M21-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-jo-desto",
+   "title": "jo … jo / jo … desto; dobbelt så",
+   "explanation": [
+    "jo + Komparativ …, jo/desto + Komparativ … = je …, desto …: Jo mer du sparer, jo mer får du. (Jo tidligere, desto bedre.)",
+    "Wortstellung: 1. Teil = Nebensatz (Subjekt – Verb), 2. Teil = Inversion (Verb – Subjekt): Jo eldre jeg blir, jo mer forstår jeg.",
+    "dobbelt så + Adjektiv + som = doppelt so … wie: Strømmen er dobbelt så dyr som i fjor.",
+    "halvparten så / tre ganger så: Leiligheten er tre ganger så stor.",
+    "like + Adjektiv + som = genauso … wie; ikke så … som = nicht so … wie."
+   ],
+   "table": {
+    "head": [
+     "Struktur",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "jo … jo",
+      "Jo mer man tjener, jo mer betaler man i skatt."
+     ],
+     [
+      "jo … desto",
+      "Jo før, desto bedre."
+     ],
+     [
+      "dobbelt så … som",
+      "Det er dobbelt så dyrt som i Tyskland."
+     ],
+     [
+      "like … som",
+      "Melk er like dyrt som juice."
+     ],
+     [
+      "ikke så … som",
+      "Bussen er ikke så rask som toget."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jo mer du sparer nå, jo bedre har du det senere.",
+     "de": "Je mehr du jetzt sparst, desto besser hast du es später."
+    },
+    {
+     "no": "Maten i Norge er nesten dobbelt så dyr som i Tyskland.",
+     "de": "Das Essen in Norwegen ist fast doppelt so teuer wie in Deutschland."
+    },
+    {
+     "no": "Jo før, desto bedre.",
+     "de": "Je früher, desto besser."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jo mer man tjener, jo man betaler mer.",
+     "right": "Jo mer man tjener, jo mer betaler man.",
+     "why": "Zweiter Teil: Komparativ + Verb + Subjekt."
+    },
+    {
+     "wrong": "dobbelt så dyr enn",
+     "right": "dobbelt så dyr som",
+     "why": "så … som."
+    },
+    {
+     "wrong": "Jo mer tjener man …",
+     "right": "Jo mer man tjener …",
+     "why": "Erster Teil: Subjekt vor Verb."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "budsjett",
+   "gender": "n",
+   "translation": "Budget, Haushalt",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "budsjettet",
+    "indefPl": "budsjetter",
+    "defPl": "budsjettene"
+   },
+   "example": "Vi har laget et budsjett for året.",
+   "exampleTranslation": "Wir haben ein Budget für das Jahr gemacht."
+  },
+  {
+   "word": "utgift",
+   "gender": "m",
+   "translation": "Ausgabe",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utgiften",
+    "indefPl": "utgifter",
+    "defPl": "utgiftene"
+   },
+   "example": "De faste utgiftene er høye.",
+   "exampleTranslation": "Die festen Ausgaben sind hoch."
+  },
+  {
+   "word": "inntekt",
+   "gender": "m",
+   "translation": "Einkommen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "inntekten",
+    "indefPl": "inntekter",
+    "defPl": "inntektene"
+   },
+   "example": "Inntekten vår har gått ned.",
+   "exampleTranslation": "Unser Einkommen ist gesunken."
+  },
+  {
+   "word": "sparekonto",
+   "gender": "m",
+   "translation": "Sparkonto",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "sparekontoen",
+    "indefPl": "sparekontoer",
+    "defPl": "sparekontoene"
+   },
+   "example": "Jeg har litt penger på sparekontoen.",
+   "exampleTranslation": "Ich habe etwas Geld auf dem Sparkonto."
+  },
+  {
+   "word": "strøm",
+   "gender": "m",
+   "translation": "Strom",
+   "partOfSpeech": "noun",
+   "noForms": true,
+   "drill": false,
+   "example": "Strømmen er dyr om vinteren.",
+   "exampleTranslation": "Der Strom ist im Winter teuer."
+  },
+  {
+   "word": "spare",
+   "translation": "sparen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sparer",
+    "preteritum": "sparte",
+    "perfektum": "har spart"
+   },
+   "example": "Vi sparer til en ny bil.",
+   "exampleTranslation": "Wir sparen auf ein neues Auto."
+  },
+  {
+   "word": "tjene",
+   "translation": "verdienen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "tjener",
+    "preteritum": "tjente",
+    "perfektum": "har tjent"
+   },
+   "example": "Hun tjener godt.",
+   "exampleTranslation": "Sie verdient gut."
+  },
+  {
+   "word": "kutte",
+   "translation": "kürzen, streichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kutter",
+    "preteritum": "kuttet",
+    "perfektum": "har kuttet"
+   },
+   "example": "Vi må kutte ned på utgiftene.",
+   "exampleTranslation": "Wir müssen die Ausgaben kürzen."
+  },
+  {
+   "word": "dobbelt så",
+   "translation": "doppelt so",
+   "partOfSpeech": "phrase",
+   "example": "Det er dobbelt så dyrt.",
+   "exampleTranslation": "Das ist doppelt so teuer."
+  },
+  {
+   "word": "jo før, desto bedre",
+   "translation": "je früher, desto besser",
+   "partOfSpeech": "phrase",
+   "example": "Send søknaden – jo før, desto bedre.",
+   "exampleTranslation": "Schick den Antrag – je früher, desto besser."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Jo mindre vi kjører bil, jo mer sparer vi.",
+   "de": "Je weniger wir Auto fahren, desto mehr sparen wir."
+  },
+  {
+   "no": "Strømmen var tre ganger så dyr i desember.",
+   "de": "Der Strom war im Dezember dreimal so teuer."
+  },
+  {
+   "no": "Vi må kutte ned på restaurantbesøk.",
+   "de": "Wir müssen bei Restaurantbesuchen sparen."
+  },
+  {
+   "no": "Utgiftene er større enn inntektene.",
+   "de": "Die Ausgaben sind größer als die Einnahmen."
+  },
+  {
+   "no": "Kaffe på kafé er ikke så billig som hjemme.",
+   "de": "Kaffee im Café ist nicht so billig wie zu Hause."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M21-L02-E01",
+   "type": "reading",
+   "title": "Familien Haugen lager budsjett",
+   "text": [
+    {
+     "no": "Familien Haugen har en samlet inntekt på 75 000 kroner i måneden etter skatt.",
+     "de": "Familie Haugen hat ein Gesamteinkommen von 75 000 Kronen pro Monat nach Steuern."
+    },
+    {
+     "no": "Lånet på huset er den største utgiften, og den er blitt nesten dobbelt så høy etter at rentene steg.",
+     "de": "Der Hauskredit ist die größte Ausgabe, und sie ist fast doppelt so hoch geworden, nachdem die Zinsen gestiegen sind."
+    },
+    {
+     "no": "Nå må de kutte ned på andre ting.",
+     "de": "Jetzt müssen sie bei anderen Dingen kürzen."
+    },
+    {
+     "no": "De handler mat for en uke om gangen og lager matpakke i stedet for å kjøpe lunsj.",
+     "de": "Sie kaufen Essen für eine Woche auf einmal und machen Brotdosen, statt Mittagessen zu kaufen."
+    },
+    {
+     "no": "«Jo bedre vi planlegger, jo mindre kaster vi», sier mora.",
+     "de": "«Je besser wir planen, desto weniger werfen wir weg», sagt die Mutter."
+    },
+    {
+     "no": "Målet er å spare 5 000 kroner i måneden til en ferie neste sommer.",
+     "de": "Das Ziel ist, 5 000 Kronen pro Monat für einen Urlaub nächsten Sommer zu sparen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was ist die größte Ausgabe?",
+     "options": [
+      "Der Hauskredit",
+      "Das Essen",
+      "Das Auto"
+     ],
+     "answer": "Der Hauskredit"
+    },
+    {
+     "q": "Was machen sie statt Mittagessen zu kaufen?",
+     "options": [
+      "Brotdosen",
+      "Sie essen nichts",
+      "Sie essen in der Kantine"
+     ],
+     "answer": "Brotdosen"
+    },
+    {
+     "q": "Wofür sparen sie?",
+     "options": [
+      "Für einen Urlaub",
+      "Für ein Auto",
+      "Für ein Haus"
+     ],
+     "answer": "Für einen Urlaub"
+    }
+   ]
+  },
+  {
+   "id": "B1-M21-L02-E02",
+   "type": "choose_word",
+   "sentence": "Jo mer du sparer, ___ mer får du.",
+   "sentenceTranslation": "Je mehr du sparst, desto mehr bekommst du.",
+   "options": [
+    "jo",
+    "så",
+    "enn"
+   ],
+   "answer": "jo",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jo før, ___ bedre.",
+   "sentenceTranslation": "Je früher, desto besser.",
+   "options": [
+    "desto",
+    "dess",
+    "deste"
+   ],
+   "answer": "desto",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E04",
+   "type": "choose_word",
+   "sentence": "Strømmen er dobbelt så dyr ___ i fjor.",
+   "sentenceTranslation": "Der Strom ist doppelt so teuer wie letztes Jahr.",
+   "options": [
+    "som",
+    "enn",
+    "like"
+   ],
+   "answer": "som",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E05",
+   "type": "choose_word",
+   "sentence": "Bussen er ikke så rask ___ toget.",
+   "sentenceTranslation": "Der Bus ist nicht so schnell wie der Zug.",
+   "options": [
+    "som",
+    "enn",
+    "så"
+   ],
+   "answer": "som",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vi må ___ ned på utgiftene.",
+   "sentenceTranslation": "Wir müssen die Ausgaben kürzen.",
+   "options": [
+    "kutte",
+    "spare",
+    "tjene"
+   ],
+   "answer": "kutte",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E07",
+   "type": "choose_word",
+   "sentence": "Hun ___ godt som lege.",
+   "sentenceTranslation": "Sie verdient gut als Ärztin.",
+   "options": [
+    "tjener",
+    "sparer",
+    "skylder"
+   ],
+   "answer": "tjener",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E08",
+   "type": "build_sentence",
+   "question": "Je älter ich werde, desto mehr verstehe ich.",
+   "tokens": [
+    "Jo",
+    "eldre",
+    "jeg",
+    "blir",
+    ",",
+    "jo",
+    "mer",
+    "forstår",
+    "jeg",
+    "."
+   ],
+   "distractors": [
+    "jo mer jeg forstår",
+    "blir jeg"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E09",
+   "type": "build_sentence",
+   "question": "Je weniger wir fahren, desto mehr sparen wir.",
+   "tokens": [
+    "Jo",
+    "mindre",
+    "vi",
+    "kjører",
+    ",",
+    "jo",
+    "mer",
+    "sparer",
+    "vi",
+    "."
+   ],
+   "distractors": [
+    "vi sparer",
+    "kjører vi"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E10",
+   "type": "build_sentence",
+   "question": "Das ist dreimal so teuer.",
+   "tokens": [
+    "Det",
+    "er",
+    "tre",
+    "ganger",
+    "så",
+    "dyrt",
+    "."
+   ],
+   "distractors": [
+    "enn"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E11",
+   "type": "fix_error",
+   "question": "Jo mer man jobber, jo man tjener mer.",
+   "accepted": [
+    "Jo mer man jobber, jo mer tjener man."
+   ],
+   "errorKind": "order",
+   "explanation": "jo + Komparativ + Verb + Subjekt.",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E12",
+   "type": "fix_error",
+   "question": "Det er dobbelt så dyrt enn hjemme.",
+   "accepted": [
+    "Det er dobbelt så dyrt som hjemme."
+   ],
+   "errorKind": "word",
+   "explanation": "så … som.",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E13",
+   "type": "fix_error",
+   "question": "Jo tidligere kommer du, jo bedre er det.",
+   "accepted": [
+    "Jo tidligere du kommer, jo bedre er det."
+   ],
+   "errorKind": "order",
+   "explanation": "Erster Teil: Subjekt vor Verb.",
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E14",
+   "type": "translate_to_no",
+   "question": "Je früher, desto besser.",
+   "accepted": [
+    "Jo før, desto bedre.",
+    "Jo før, jo bedre.",
+    "Jo tidligere, desto bedre.",
+    "Jo tidligere, jo bedre."
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E15",
+   "type": "translate_to_no",
+   "question": "Das Essen ist doppelt so teuer wie in Deutschland.",
+   "accepted": [
+    "Maten er dobbelt så dyr som i Tyskland."
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E16",
+   "type": "translate_to_no",
+   "question": "Wir sparen auf ein neues Auto.",
+   "accepted": [
+    "Vi sparer til en ny bil."
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E17",
+   "type": "translate_to_de",
+   "question": "Utgiftene er større enn inntektene.",
+   "accepted": [
+    "Die Ausgaben sind größer als die Einnahmen.",
+    "Die Ausgaben sind höher als das Einkommen."
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E18",
+   "type": "word_input",
+   "question": "Ausgabe",
+   "accepted": [
+    "utgift"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E19",
+   "type": "word_input",
+   "question": "Einkommen",
+   "accepted": [
+    "inntekt"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E20",
+   "type": "word_input",
+   "question": "verdienen",
+   "accepted": [
+    "tjene"
+   ],
+   "rule": "B1-jo-desto"
+  },
+  {
+   "id": "B1-M21-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Was sagt die Mutter?",
+   "audio": "Jo bedre vi planlegger, jo mindre kaster vi.",
+   "options": [
+    "Je besser wir planen, desto weniger werfen wir weg.",
+    "Wir müssen mehr kaufen.",
+    "Planen ist zu schwer."
+   ],
+   "answer": "Je besser wir planen, desto weniger werfen wir weg."
+  },
+  {
+   "id": "B1-M21-L02-E22",
+   "type": "listen_choice",
+   "prompt": "Wie viel wollen sie monatlich sparen?",
+   "audio": "Målet er å spare 5 000 kroner i måneden.",
+   "options": [
+    "5 000 Kronen",
+    "500 Kronen",
+    "50 000 Kronen"
+   ],
+   "answer": "5 000 Kronen"
+  },
+  {
+   "id": "B1-M21-L02-E23",
+   "type": "dictation",
+   "audio": "Jo mer du sparer nå, jo bedre har du det senere.",
+   "explanation": "Je mehr du jetzt sparst, desto besser hast du es später."
+  },
+  {
+   "id": "B1-M21-L02-E24",
+   "type": "dictation",
+   "audio": "Strømmen var tre ganger så dyr i desember.",
+   "explanation": "Der Strom war im Dezember dreimal so teuer."
+  },
+  {
+   "id": "B1-M21-L02-E25",
+   "type": "open_question",
+   "task": "Gib einem Freund fünf Spartipps für den Alltag in Norwegen. Benutze mindestens zweimal «jo … jo/desto» und einmal «dobbelt så» oder «ikke så … som».",
+   "useWords": [
+    "jo … jo",
+    "jo … desto",
+    "dobbelt så",
+    "ikke så … som",
+    "kutte ned på"
+   ],
+   "sample": "1. Lag matpakke: Lunsj på kafé er nesten dobbelt så dyrt som å ta med mat hjemmefra. 2. Jo mer du sykler, jo mindre bruker du på buss og bensin. 3. Kjøp klær på gjenbruk – det er ikke så dyrt som nytt. 4. Planlegg middagene for hele uka. Jo bedre du planlegger, desto mindre mat kaster du. 5. Kutt ned på strømmen: Senk temperaturen om natta.",
+   "criteria": [
+    "Strukturen korrekt.",
+    "Wortstellung im jo-Satz."
+   ]
+  },
+  {
+   "id": "B1-M21-L02-E26",
+   "type": "speak_record",
+   "text": "Jo mer vi sparer nå, jo bedre ferie får vi neste sommer.",
+   "translation": "Je mehr wir jetzt sparen, desto besseren Urlaub haben wir nächsten Sommer."
+  }
+ ]
+}

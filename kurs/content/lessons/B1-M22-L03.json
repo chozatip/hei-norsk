@@ -1,0 +1,573 @@
+{
+ "id": "B1-M22-L03",
+ "level": "B1",
+ "module": 22,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Ibsen, Munch og Grieg",
+ "objectives": [
+  "Berühmte norwegische Künstler und Werke kennenlernen",
+  "Besitz und Zugehörigkeit mit -s, til und på ausdrücken",
+  "Über Kunst und Kultur sprechen"
+ ],
+ "prerequisites": [
+  "B1-M22-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-genitiv",
+   "title": "Genitiv: -s, til, på",
+   "explanation": [
+    "s-Genitiv (vor allem bei Namen und Personen): Ibsens skuespill, Munchs malerier, Norges hovedstad. Danach ist das Substantiv UNBESTIMMT: Munchs bilde (nicht *Munchs bildet).",
+    "til + Person (gesprochen sehr häufig): skuespillene til Ibsen, bilen til Kari. Hier ist das Substantiv BESTIMMT.",
+    "på bei Teilen von Dingen: taket på huset, døra på bilen, prisen på billetten.",
+    "Andere Präpositionen: hovedstaden i Norge, sentrum av byen, lederen for gruppen.",
+    "Name auf -s: Mons' bil / bilen til Mons."
+   ],
+   "table": {
+    "head": [
+     "Struktur",
+     "Beispiel",
+     "Form"
+    ],
+    "rows": [
+     [
+      "Name + s",
+      "Ibsens skuespill",
+      "unbestimmt"
+     ],
+     [
+      "… til + Person",
+      "skuespillene til Ibsen",
+      "bestimmt"
+     ],
+     [
+      "… på + Ding",
+      "taket på museet",
+      "bestimmt"
+     ],
+     [
+      "… i + Ort",
+      "museene i Oslo",
+      "bestimmt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "«Skrik» er Munchs mest kjente bilde.",
+     "de": "«Der Schrei» ist Munchs bekanntestes Bild."
+    },
+    {
+     "no": "Musikken til Grieg spilles over hele verden.",
+     "de": "Griegs Musik wird auf der ganzen Welt gespielt."
+    },
+    {
+     "no": "Prisen på billetten er 200 kroner.",
+     "de": "Der Preis für die Karte beträgt 200 Kronen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ibsens skuespillene",
+     "right": "Ibsens skuespill",
+     "why": "Nach -s: unbestimmt."
+    },
+    {
+     "wrong": "bilen av Kari",
+     "right": "bilen til Kari / Karis bil",
+     "why": "Person → til."
+    },
+    {
+     "wrong": "taket til huset",
+     "right": "taket på huset",
+     "why": "Teil eines Dings → på."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "maleri",
+   "gender": "n",
+   "translation": "Gemälde",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "maleriet",
+    "indefPl": "malerier",
+    "defPl": "maleriene"
+   },
+   "example": "Maleriet henger i Nasjonalmuseet.",
+   "exampleTranslation": "Das Gemälde hängt im Nationalmuseum."
+  },
+  {
+   "word": "skuespill",
+   "gender": "n",
+   "translation": "Theaterstück",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skuespillet",
+    "indefPl": "skuespill",
+    "defPl": "skuespillene"
+   },
+   "example": "Ibsen skrev mange skuespill.",
+   "exampleTranslation": "Ibsen schrieb viele Theaterstücke."
+  },
+  {
+   "word": "kunstner",
+   "gender": "m",
+   "translation": "Künstler(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kunstneren",
+    "indefPl": "kunstnere",
+    "defPl": "kunstnerne"
+   },
+   "example": "Munch er en berømt kunstner.",
+   "exampleTranslation": "Munch ist ein berühmter Künstler."
+  },
+  {
+   "word": "forfatter",
+   "gender": "m",
+   "translation": "Schriftsteller(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "forfatteren",
+    "indefPl": "forfattere",
+    "defPl": "forfatterne"
+   },
+   "example": "Hvem er din favorittforfatter?",
+   "exampleTranslation": "Wer ist dein Lieblingsschriftsteller?"
+  },
+  {
+   "word": "komponist",
+   "gender": "m",
+   "translation": "Komponist(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "komponisten",
+    "indefPl": "komponister",
+    "defPl": "komponistene"
+   },
+   "example": "Grieg var komponist fra Bergen.",
+   "exampleTranslation": "Grieg war ein Komponist aus Bergen."
+  },
+  {
+   "word": "utstilling",
+   "gender": "m",
+   "translation": "Ausstellung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "utstillingen",
+    "indefPl": "utstillinger",
+    "defPl": "utstillingene"
+   },
+   "example": "Utstillingen åpner i juni.",
+   "exampleTranslation": "Die Ausstellung öffnet im Juni."
+  },
+  {
+   "word": "verk",
+   "gender": "n",
+   "translation": "Werk",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "verket",
+    "indefPl": "verk",
+    "defPl": "verkene"
+   },
+   "example": "Det er et av hans viktigste verk.",
+   "exampleTranslation": "Es ist eines seiner wichtigsten Werke."
+  },
+  {
+   "word": "berømt",
+   "translation": "berühmt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "berømt",
+    "plural": "berømte"
+   },
+   "example": "Hun ble berømt over natta.",
+   "exampleTranslation": "Sie wurde über Nacht berühmt."
+  },
+  {
+   "word": "male",
+   "translation": "malen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "maler",
+    "preteritum": "malte",
+    "perfektum": "har malt"
+   },
+   "example": "Munch malte «Skrik» i 1893.",
+   "exampleTranslation": "Munch malte den «Schrei» 1893."
+  },
+  {
+   "word": "komponere",
+   "translation": "komponieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "komponerer",
+    "preteritum": "komponerte",
+    "perfektum": "har komponert"
+   },
+   "example": "Grieg komponerte musikken til «Peer Gynt».",
+   "exampleTranslation": "Grieg komponierte die Musik zu «Peer Gynt»."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ibsens «Et dukkehjem» handler om kvinners frihet.",
+   "de": "Ibsens «Ein Puppenheim» handelt von der Freiheit der Frauen."
+  },
+  {
+   "no": "Maleriene til Munch er ofte mørke og triste.",
+   "de": "Munchs Gemälde sind oft dunkel und traurig."
+  },
+  {
+   "no": "Norges mest kjente komponist er Edvard Grieg.",
+   "de": "Norwegens bekanntester Komponist ist Edvard Grieg."
+  },
+  {
+   "no": "Taket på operaen i Oslo kan man gå på.",
+   "de": "Auf dem Dach der Oper in Oslo kann man laufen."
+  },
+  {
+   "no": "Utstillingen viser verk av unge samiske kunstnere.",
+   "de": "Die Ausstellung zeigt Werke junger samischer Künstler."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M22-L03-E01",
+   "type": "reading",
+   "title": "Tre store nordmenn",
+   "text": [
+    {
+     "no": "Henrik Ibsen (1828–1906) regnes som en av verdens viktigste dramatikere.",
+     "de": "Henrik Ibsen (1828–1906) gilt als einer der wichtigsten Dramatiker der Welt."
+    },
+    {
+     "no": "Ibsens skuespill, som «Et dukkehjem» og «Peer Gynt», spilles fortsatt på teatre over hele verden.",
+     "de": "Ibsens Stücke wie «Ein Puppenheim» und «Peer Gynt» werden immer noch in Theatern auf der ganzen Welt gespielt."
+    },
+    {
+     "no": "Musikken til «Peer Gynt» ble komponert av Edvard Grieg fra Bergen.",
+     "de": "Die Musik zu «Peer Gynt» wurde von Edvard Grieg aus Bergen komponiert."
+    },
+    {
+     "no": "Griegs hjem, Troldhaugen, er i dag et museum.",
+     "de": "Griegs Zuhause, Troldhaugen, ist heute ein Museum."
+    },
+    {
+     "no": "Edvard Munch malte «Skrik», et av de mest berømte maleriene i verden.",
+     "de": "Edvard Munch malte den «Schrei», eines der berühmtesten Gemälde der Welt."
+    },
+    {
+     "no": "Munchs verk kan man se på MUNCH-museet i Bjørvika i Oslo.",
+     "de": "Munchs Werke kann man im MUNCH-Museum in Bjørvika in Oslo sehen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wer komponierte die Musik zu «Peer Gynt»?",
+     "options": [
+      "Grieg",
+      "Ibsen",
+      "Munch"
+     ],
+     "answer": "Grieg"
+    },
+    {
+     "q": "Was ist Troldhaugen heute?",
+     "options": [
+      "Ein Museum",
+      "Ein Theater",
+      "Ein Hotel"
+     ],
+     "answer": "Ein Museum"
+    },
+    {
+     "q": "Wo kann man Munchs Werke sehen?",
+     "options": [
+      "Im MUNCH-Museum in Oslo",
+      "In Bergen",
+      "In Trondheim"
+     ],
+     "answer": "Im MUNCH-Museum in Oslo"
+    }
+   ]
+  },
+  {
+   "id": "B1-M22-L03-E02",
+   "type": "choose_word",
+   "sentence": "«Skrik» er Munchs mest kjente ___.",
+   "sentenceTranslation": "«Der Schrei» ist Munchs bekanntestes Bild.",
+   "options": [
+    "bilde",
+    "bildet",
+    "bilder"
+   ],
+   "answer": "bilde",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E03",
+   "type": "choose_word",
+   "sentence": "Musikken ___ Grieg er vakker.",
+   "sentenceTranslation": "Griegs Musik ist schön.",
+   "options": [
+    "til",
+    "av",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E04",
+   "type": "choose_word",
+   "sentence": "Prisen ___ billetten er 200 kroner.",
+   "sentenceTranslation": "Der Preis für die Karte beträgt 200 Kronen.",
+   "options": [
+    "på",
+    "til",
+    "av"
+   ],
+   "answer": "på",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E05",
+   "type": "choose_word",
+   "sentence": "___ hovedstad er Oslo.",
+   "sentenceTranslation": "Norwegens Hauptstadt ist Oslo.",
+   "options": [
+    "Norges",
+    "Norge",
+    "Norgets"
+   ],
+   "answer": "Norges",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E06",
+   "type": "choose_word",
+   "sentence": "Munch ___ «Skrik» i 1893.",
+   "sentenceTranslation": "Munch malte den «Schrei» 1893.",
+   "options": [
+    "malte",
+    "malet",
+    "maler"
+   ],
+   "answer": "malte",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E07",
+   "type": "choose_word",
+   "sentence": "Utstillingen viser ___ av unge kunstnere.",
+   "sentenceTranslation": "Die Ausstellung zeigt Werke junger Künstler.",
+   "options": [
+    "verk",
+    "verket",
+    "verker"
+   ],
+   "answer": "verk",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E08",
+   "type": "make_question",
+   "prompt": "Genitiv",
+   "question": "skuespillene til Ibsen",
+   "questionNote": "Formuliere mit -s-Genitiv.",
+   "accepted": [
+    "Ibsens skuespill"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E09",
+   "type": "make_question",
+   "prompt": "Genitiv",
+   "question": "Karis bil",
+   "questionNote": "Formuliere mit «til».",
+   "accepted": [
+    "bilen til Kari"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E10",
+   "type": "make_question",
+   "prompt": "Genitiv",
+   "question": "Munchs malerier",
+   "questionNote": "Formuliere mit «til».",
+   "accepted": [
+    "maleriene til Munch"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E11",
+   "type": "fix_error",
+   "question": "Ibsens skuespillet er lange.",
+   "accepted": [
+    "Ibsens skuespill er lange."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach -s-Genitiv: unbestimmt.",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E12",
+   "type": "fix_error",
+   "question": "Taket til huset er rødt.",
+   "accepted": [
+    "Taket på huset er rødt."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Teil eines Dings → på.",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E13",
+   "type": "fix_error",
+   "question": "Dette er bilen av Kari.",
+   "accepted": [
+    "Dette er bilen til Kari.",
+    "Dette er Karis bil."
+   ],
+   "errorKind": "preposition",
+   "explanation": "Person → til oder -s.",
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E14",
+   "type": "translate_to_no",
+   "question": "Griegs Musik ist weltberühmt.",
+   "accepted": [
+    "Musikken til Grieg er verdensberømt.",
+    "Griegs musikk er verdensberømt."
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E15",
+   "type": "translate_to_no",
+   "question": "Wer ist dein Lieblingsschriftsteller?",
+   "accepted": [
+    "Hvem er favorittforfatteren din?",
+    "Hvem er din favorittforfatter?"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E16",
+   "type": "translate_to_no",
+   "question": "Die Ausstellung öffnet im Juni.",
+   "accepted": [
+    "Utstillingen åpner i juni."
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E17",
+   "type": "translate_to_de",
+   "question": "Taket på operaen i Oslo kan man gå på.",
+   "accepted": [
+    "Auf dem Dach der Oper in Oslo kann man laufen.",
+    "Auf das Dach der Oper in Oslo kann man gehen."
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E18",
+   "type": "word_input",
+   "question": "Gemälde",
+   "accepted": [
+    "maleri"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E19",
+   "type": "word_input",
+   "question": "Theaterstück",
+   "accepted": [
+    "skuespill"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E20",
+   "type": "word_input",
+   "question": "berühmt",
+   "accepted": [
+    "berømt"
+   ],
+   "rule": "B1-genitiv"
+  },
+  {
+   "id": "B1-M22-L03-E21",
+   "type": "listen_choice",
+   "prompt": "Wie gilt Ibsen?",
+   "audio": "Henrik Ibsen regnes som en av verdens viktigste dramatikere.",
+   "options": [
+    "Als einer der wichtigsten Dramatiker",
+    "Als Maler",
+    "Als Komponist"
+   ],
+   "answer": "Als einer der wichtigsten Dramatiker"
+  },
+  {
+   "id": "B1-M22-L03-E22",
+   "type": "listen_choice",
+   "prompt": "Woher kam Grieg?",
+   "audio": "Musikken ble komponert av Edvard Grieg fra Bergen.",
+   "options": [
+    "Aus Bergen",
+    "Aus Oslo",
+    "Aus Trondheim"
+   ],
+   "answer": "Aus Bergen"
+  },
+  {
+   "id": "B1-M22-L03-E23",
+   "type": "dictation",
+   "audio": "Musikken til Grieg spilles over hele verden.",
+   "explanation": "Griegs Musik wird auf der ganzen Welt gespielt."
+  },
+  {
+   "id": "B1-M22-L03-E24",
+   "type": "dictation",
+   "audio": "«Skrik» er Munchs mest kjente bilde.",
+   "explanation": "«Der Schrei» ist Munchs bekanntestes Bild."
+  },
+  {
+   "id": "B1-M22-L03-E25",
+   "type": "describe_situation",
+   "task": "Stelle einen Künstler, eine Schriftstellerin oder einen Musiker aus deinem Land vor (6–8 Sätze): Leben, wichtige Werke, warum du sie/ihn magst. Benutze mindestens zweimal -s-Genitiv und zweimal «til».",
+   "useWords": [
+    "-s (Genitiv)",
+    "til",
+    "verk",
+    "berømt",
+    "kunstner/forfatter"
+   ],
+   "sample": "En av Tysklands mest berømte forfattere er Thomas Mann. Han ble født i Lübeck i 1875. Manns første roman, «Buddenbrooks», handler om en rik familie som mister alt. Romanene til Thomas Mann er lange, men veldig gode. Han fikk Nobelprisen i 1929. Under krigen bodde han i USA. Huset til familien Mann i Lübeck er i dag et museum. Jeg liker bøkene hans fordi de beskriver mennesker så presist.",
+   "criteria": [
+    "Genitivformen korrekt.",
+    "Informativ."
+   ]
+  },
+  {
+   "id": "B1-M22-L03-E26",
+   "type": "speak_record",
+   "text": "Ibsens skuespill og musikken til Grieg er kjent over hele verden.",
+   "translation": "Ibsens Stücke und Griegs Musik sind auf der ganzen Welt bekannt."
+  }
+ ]
+}

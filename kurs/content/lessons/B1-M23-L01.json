@@ -1,0 +1,564 @@
+{
+ "id": "B1-M23-L01",
+ "level": "B1",
+ "module": 23,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Nyhetene: ifølge politiet",
+ "objectives": [
+  "Kurze Nachrichtenmeldungen verstehen",
+  "Quellen angeben mit ifølge, etter det … kjenner til",
+  "Unbestätigte Informationen mit «skal ha» + Partizip wiedergeben"
+ ],
+ "prerequisites": [
+  "B1-M22-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-skal-ha",
+   "title": "ifølge und «skal ha» (angeblich)",
+   "explanation": [
+    "ifølge = laut, gemäß: Ifølge politiet kjørte bilen for fort. Ifølge NRK … – ifølge meg ist falsch; sag: etter min mening.",
+    "«skal» + Infinitiv Perfekt (ha + Partizip) = angeblich, soll … haben: Mannen skal ha stjålet en bil. (Der Mann soll ein Auto gestohlen haben.)",
+    "Präsens: Hun skal være syk. (Sie soll krank sein.) – Ähnlich: visstnok (angeblich), angivelig (angeblich, Pressesprache).",
+    "Weitere Quellenformeln: Det opplyser politiet. (Das teilt die Polizei mit.) – Det bekrefter … overfor NTB. – Etter det NRK kjenner til, …",
+    "Nachrichtentempus: Einleitung im Perfekt (En mann er arrestert …), Details im Präteritum (Ulykken skjedde klokka tre)."
+   ],
+   "table": {
+    "head": [
+     "Struktur",
+     "Beispiel",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "ifølge + Quelle",
+      "Ifølge politiet …",
+      "laut Polizei"
+     ],
+     [
+      "skal ha + Partizip",
+      "Han skal ha sett tyven.",
+      "Er soll den Dieb gesehen haben."
+     ],
+     [
+      "skal være",
+      "Restauranten skal være god.",
+      "Das Restaurant soll gut sein."
+     ],
+     [
+      "visstnok",
+      "Han er visstnok syk.",
+      "Er ist angeblich krank."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ifølge Meteorologisk institutt kommer det mye snø i natt.",
+     "de": "Laut dem Meteorologischen Institut kommt heute Nacht viel Schnee."
+    },
+    {
+     "no": "Tyven skal ha kommet inn gjennom et vindu.",
+     "de": "Der Dieb soll durch ein Fenster hereingekommen sein."
+    },
+    {
+     "no": "Ingen ble skadet, opplyser politiet.",
+     "de": "Niemand wurde verletzt, teilt die Polizei mit."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Tyven skal har stjålet …",
+     "right": "Tyven skal ha stjålet …",
+     "why": "Nach skal: Infinitiv ha."
+    },
+    {
+     "wrong": "Ifølge meg er det feil.",
+     "right": "Etter min mening er det feil.",
+     "why": "ifølge nur für Quellen."
+    },
+    {
+     "wrong": "Han skal stjålet en bil.",
+     "right": "Han skal ha stjålet en bil.",
+     "why": "ha nicht vergessen."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ifølge",
+   "translation": "laut, gemäß",
+   "partOfSpeech": "prep",
+   "example": "Ifølge avisa er det kø på E18.",
+   "exampleTranslation": "Laut Zeitung ist Stau auf der E18."
+  },
+  {
+   "word": "visstnok",
+   "translation": "angeblich",
+   "partOfSpeech": "adv",
+   "example": "Hun skal visstnok flytte.",
+   "exampleTranslation": "Sie zieht angeblich um."
+  },
+  {
+   "word": "angivelig",
+   "translation": "angeblich (Pressesprache)",
+   "partOfSpeech": "adv",
+   "example": "Mannen er angivelig fra Bergen.",
+   "exampleTranslation": "Der Mann ist angeblich aus Bergen."
+  },
+  {
+   "word": "opplyse",
+   "translation": "mitteilen, informieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "opplyser",
+    "preteritum": "opplyste",
+    "perfektum": "har opplyst"
+   },
+   "example": "Det opplyser politiet til NRK.",
+   "exampleTranslation": "Das teilt die Polizei NRK mit."
+  },
+  {
+   "word": "arrestere",
+   "translation": "festnehmen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "arresterer",
+    "preteritum": "arresterte",
+    "perfektum": "har arrestert"
+   },
+   "example": "To personer er arrestert.",
+   "exampleTranslation": "Zwei Personen sind festgenommen worden."
+  },
+  {
+   "word": "stjele",
+   "translation": "stehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stjeler",
+    "preteritum": "stjal",
+    "perfektum": "har stjålet"
+   },
+   "example": "Noen har stjålet sykkelen min.",
+   "exampleTranslation": "Jemand hat mein Fahrrad gestohlen."
+  },
+  {
+   "word": "skadet",
+   "translation": "verletzt",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "skadet",
+    "plural": "skadede"
+   },
+   "example": "To personer ble lettere skadet.",
+   "exampleTranslation": "Zwei Personen wurden leicht verletzt."
+  },
+  {
+   "word": "nyhet",
+   "gender": "m",
+   "translation": "Nachricht",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "nyheten",
+    "indefPl": "nyheter",
+    "defPl": "nyhetene"
+   },
+   "example": "Jeg ser på nyhetene hver kveld.",
+   "exampleTranslation": "Ich sehe jeden Abend die Nachrichten."
+  },
+  {
+   "word": "tyv",
+   "gender": "m",
+   "translation": "Dieb(in)",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tyven",
+    "indefPl": "tyver",
+    "defPl": "tyvene"
+   },
+   "example": "Tyven ble tatt etter en time.",
+   "exampleTranslation": "Der Dieb wurde nach einer Stunde gefasst."
+  },
+  {
+   "word": "kilde",
+   "gender": "m",
+   "translation": "Quelle",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "kilden",
+    "indefPl": "kilder",
+    "defPl": "kildene"
+   },
+   "example": "Hvem er kilden til saken?",
+   "exampleTranslation": "Wer ist die Quelle der Geschichte?"
+  }
+ ],
+ "examples": [
+  {
+   "no": "Ifølge NRK er veien stengt på grunn av ras.",
+   "de": "Laut NRK ist die Straße wegen eines Erdrutschs gesperrt."
+  },
+  {
+   "no": "Statsministeren skal ha visst om saken i flere uker.",
+   "de": "Der Ministerpräsident soll seit mehreren Wochen von der Sache gewusst haben."
+  },
+  {
+   "no": "En mann i 40-årene er arrestert etter ranet.",
+   "de": "Ein Mann in den Vierzigern ist nach dem Raub festgenommen worden."
+  },
+  {
+   "no": "Det nye kjøpesenteret skal være det største i Norden.",
+   "de": "Das neue Einkaufszentrum soll das größte im Norden sein."
+  },
+  {
+   "no": "Sjekk alltid kildene før du deler en nyhet.",
+   "de": "Prüfe immer die Quellen, bevor du eine Nachricht teilst."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M23-L01-E01",
+   "type": "reading",
+   "title": "Kortnytt",
+   "text": [
+    {
+     "no": "Innbrudd i Bergen sentrum: En butikk i Bergen ble utsatt for innbrudd i natt.",
+     "de": "Einbruch im Zentrum von Bergen: In ein Geschäft in Bergen wurde heute Nacht eingebrochen."
+    },
+    {
+     "no": "Ifølge politiet skal tyvene ha tatt med seg mobiltelefoner for over 100 000 kroner.",
+     "de": "Laut Polizei sollen die Diebe Handys im Wert von über 100 000 Kronen mitgenommen haben."
+    },
+    {
+     "no": "Et vitne skal ha sett to personer løpe fra stedet rundt klokka tre.",
+     "de": "Ein Zeuge soll gegen drei Uhr zwei Personen vom Tatort weglaufen gesehen haben."
+    },
+    {
+     "no": "Ingen er foreløpig arrestert, opplyser politiet.",
+     "de": "Bisher ist niemand festgenommen worden, teilt die Polizei mit."
+    },
+    {
+     "no": "Stengt vei: E16 over Filefjell er stengt på grunn av uvær.",
+     "de": "Gesperrte Straße: Die E16 über das Filefjell ist wegen Unwetter gesperrt."
+    },
+    {
+     "no": "Ifølge Statens vegvesen åpner veien tidligst i morgen ettermiddag.",
+     "de": "Laut Straßenbehörde öffnet die Straße frühestens morgen Nachmittag."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was wurde gestohlen?",
+     "options": [
+      "Handys",
+      "Geld",
+      "Schmuck"
+     ],
+     "answer": "Handys"
+    },
+    {
+     "q": "Was soll der Zeuge gesehen haben?",
+     "options": [
+      "Zwei weglaufende Personen",
+      "Ein Auto",
+      "Nichts"
+     ],
+     "answer": "Zwei weglaufende Personen"
+    },
+    {
+     "q": "Warum ist die E16 gesperrt?",
+     "options": [
+      "Wegen Unwetter",
+      "Wegen eines Unfalls",
+      "Wegen Bauarbeiten"
+     ],
+     "answer": "Wegen Unwetter"
+    }
+   ]
+  },
+  {
+   "id": "B1-M23-L01-E02",
+   "type": "choose_word",
+   "sentence": "___ politiet kjørte bilen for fort.",
+   "sentenceTranslation": "Laut Polizei fuhr das Auto zu schnell.",
+   "options": [
+    "Ifølge",
+    "Etter",
+    "Fra"
+   ],
+   "answer": "Ifølge",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E03",
+   "type": "choose_word",
+   "sentence": "Tyven skal ___ kommet inn gjennom vinduet.",
+   "sentenceTranslation": "Der Dieb soll durchs Fenster hereingekommen sein.",
+   "options": [
+    "ha",
+    "har",
+    "hadde"
+   ],
+   "answer": "ha",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E04",
+   "type": "choose_word",
+   "sentence": "Restauranten skal ___ veldig god.",
+   "sentenceTranslation": "Das Restaurant soll sehr gut sein.",
+   "options": [
+    "være",
+    "er",
+    "ha vært"
+   ],
+   "answer": "være",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E05",
+   "type": "choose_word",
+   "sentence": "Ingen ble skadet, ___ politiet.",
+   "sentenceTranslation": "Niemand wurde verletzt, teilt die Polizei mit.",
+   "options": [
+    "opplyser",
+    "forteller seg",
+    "mener"
+   ],
+   "answer": "opplyser",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E06",
+   "type": "choose_word",
+   "sentence": "Noen har ___ sykkelen min.",
+   "sentenceTranslation": "Jemand hat mein Fahrrad gestohlen.",
+   "options": [
+    "stjålet",
+    "stjal",
+    "stjelet"
+   ],
+   "answer": "stjålet",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E07",
+   "type": "choose_word",
+   "sentence": "Sjekk alltid ___ før du deler.",
+   "sentenceTranslation": "Prüfe immer die Quellen, bevor du teilst.",
+   "options": [
+    "kildene",
+    "nyhetene",
+    "tyvene"
+   ],
+   "answer": "kildene",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E08",
+   "type": "make_question",
+   "prompt": "Pressesprache",
+   "question": "Politiet sier at mannen stjal en bil.",
+   "questionNote": "Formuliere als unbestätigte Information mit «skal ha».",
+   "accepted": [
+    "Mannen skal ha stjålet en bil.",
+    "Ifølge politiet skal mannen ha stjålet en bil."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E09",
+   "type": "make_question",
+   "prompt": "Pressesprache",
+   "question": "Folk sier at hotellet er dyrt.",
+   "questionNote": "Formuliere mit «skal være».",
+   "accepted": [
+    "Hotellet skal være dyrt."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E10",
+   "type": "fix_error",
+   "question": "Han skal har sett ulykken.",
+   "accepted": [
+    "Han skal ha sett ulykken."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach skal: ha.",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E11",
+   "type": "fix_error",
+   "question": "Ifølge meg er filmen kjedelig.",
+   "accepted": [
+    "Etter min mening er filmen kjedelig.",
+    "Jeg synes filmen er kjedelig."
+   ],
+   "errorKind": "word",
+   "explanation": "ifølge nur für Quellen.",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E12",
+   "type": "fix_error",
+   "question": "Hun skal flyttet til Tromsø.",
+   "accepted": [
+    "Hun skal ha flyttet til Tromsø."
+   ],
+   "errorKind": "missing",
+   "explanation": "skal ha + Partizip.",
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E13",
+   "type": "verb_conjugation",
+   "question": "stjele – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "stjal"
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E14",
+   "type": "verb_conjugation",
+   "question": "stjele – Perfekt",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "har stjålet"
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E15",
+   "type": "translate_to_no",
+   "question": "Laut Zeitung ist Stau.",
+   "accepted": [
+    "Ifølge avisa er det kø.",
+    "Ifølge avisen er det kø."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E16",
+   "type": "translate_to_no",
+   "question": "Er soll den Dieb gesehen haben.",
+   "accepted": [
+    "Han skal ha sett tyven."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E17",
+   "type": "translate_to_no",
+   "question": "Zwei Personen wurden leicht verletzt.",
+   "accepted": [
+    "To personer ble lettere skadet."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E18",
+   "type": "translate_to_de",
+   "question": "Statsministeren skal ha visst om saken i flere uker.",
+   "accepted": [
+    "Der Ministerpräsident soll seit mehreren Wochen von der Sache gewusst haben."
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E19",
+   "type": "word_input",
+   "question": "Quelle",
+   "accepted": [
+    "kilde"
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E20",
+   "type": "word_input",
+   "question": "festnehmen",
+   "accepted": [
+    "arrestere"
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E21",
+   "type": "word_input",
+   "question": "angeblich",
+   "accepted": [
+    "visstnok",
+    "angivelig"
+   ],
+   "rule": "B1-skal-ha"
+  },
+  {
+   "id": "B1-M23-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Wann soll der Zeuge die Personen gesehen haben?",
+   "audio": "Et vitne skal ha sett to personer løpe fra stedet rundt klokka tre.",
+   "options": [
+    "Gegen drei Uhr",
+    "Um Mitternacht",
+    "Am Morgen"
+   ],
+   "answer": "Gegen drei Uhr"
+  },
+  {
+   "id": "B1-M23-L01-E23",
+   "type": "listen_choice",
+   "prompt": "Wann öffnet die Straße frühestens?",
+   "audio": "Veien åpner tidligst i morgen ettermiddag.",
+   "options": [
+    "Morgen Nachmittag",
+    "Heute Abend",
+    "Nächste Woche"
+   ],
+   "answer": "Morgen Nachmittag"
+  },
+  {
+   "id": "B1-M23-L01-E24",
+   "type": "dictation",
+   "audio": "Ifølge politiet kjørte bilen for fort.",
+   "explanation": "Laut Polizei fuhr das Auto zu schnell."
+  },
+  {
+   "id": "B1-M23-L01-E25",
+   "type": "dictation",
+   "audio": "Tyven skal ha kommet inn gjennom et vindu.",
+   "explanation": "Der Dieb soll durch ein Fenster hereingekommen sein."
+  },
+  {
+   "id": "B1-M23-L01-E26",
+   "type": "open_question",
+   "task": "Schreibe eine kurze Nachrichtenmeldung (5–7 Sätze) über ein erfundenes Ereignis in deiner Stadt (Brand, Unfall, Diebstahl …). Benutze ifølge, skal ha + Partizip, opplyser und das Perfekt in der Einleitung.",
+   "useWords": [
+    "ifølge",
+    "skal ha",
+    "opplyser",
+    "er arrestert / har skjedd"
+   ],
+   "sample": "Brann i leilighet på Grünerløkka. En leilighet i tredje etasje har brent i natt. Ifølge brannvesenet startet brannen på kjøkkenet rundt klokka to. En nabo skal ha hørt røykvarsleren og ringt 110. Alle beboerne kom seg ut, og ingen ble skadet, opplyser politiet. Leiligheten er totalskadet. Årsaken er foreløpig ukjent.",
+   "criteria": [
+    "Pressesprache.",
+    "skal ha korrekt."
+   ]
+  },
+  {
+   "id": "B1-M23-L01-E27",
+   "type": "speak_record",
+   "text": "Ifølge politiet skal tyven ha kommet inn gjennom et vindu.",
+   "translation": "Laut Polizei soll der Dieb durch ein Fenster hereingekommen sein."
+  }
+ ]
+}

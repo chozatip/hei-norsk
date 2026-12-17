@@ -1,0 +1,568 @@
+{
+ "id": "B1-M23-L02",
+ "level": "B1",
+ "module": 23,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Å google, å dele, å laste ned",
+ "objectives": [
+  "Über Internet und soziale Medien sprechen",
+  "Lehnwörter aus dem Englischen norwegisch beugen",
+  "Vor- und Nachteile sozialer Medien diskutieren"
+ ],
+ "prerequisites": [
+  "B1-M23-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-laanord",
+   "title": "Lehnwörter und Internetverben",
+   "explanation": [
+    "Englische Verben bekommen norwegische Endungen (meist -et/-a): google – googler – googlet – har googlet; chatte – chatter – chattet; streame – streamet.",
+    "Norwegische Wörter werden oft bevorzugt: laste ned (herunterladen), laste opp (hochladen), dele (teilen), lagre (speichern), logge inn/ut, abonnere på.",
+    "Substantive bekommen Genus: en app – appen – apper; en e-post; en lenke (Link); et passord; en nettside; et innlegg (Post).",
+    "Schreibung angepasst: mobil, sjekke (check), streame/strømme, mail = e-post, epost.",
+    "Wichtige Präpositionen: på nett, på Instagram, på skjermen, i appen, legge ut på (posten auf)."
+   ],
+   "table": {
+    "head": [
+     "Englisch",
+     "Norwegisch",
+     "Formen"
+    ],
+    "rows": [
+     [
+      "google",
+      "google",
+      "googler – googlet – har googlet"
+     ],
+     [
+      "download",
+      "laste ned",
+      "laster ned – lastet ned"
+     ],
+     [
+      "share",
+      "dele",
+      "deler – delte – har delt"
+     ],
+     [
+      "save",
+      "lagre",
+      "lagrer – lagret – har lagret"
+     ],
+     [
+      "post",
+      "legge ut",
+      "legger ut – la ut – har lagt ut"
+     ],
+     [
+      "subscribe",
+      "abonnere på",
+      "abonnerer – abonnerte"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Jeg googlet adressen før jeg dro.",
+     "de": "Ich habe die Adresse gegoogelt, bevor ich losgefahren bin."
+    },
+    {
+     "no": "Hun la ut et bilde på Instagram.",
+     "de": "Sie hat ein Bild auf Instagram gepostet."
+    },
+    {
+     "no": "Husk å lagre dokumentet!",
+     "de": "Denk daran, das Dokument zu speichern!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg har googled det.",
+     "right": "Jeg har googlet det.",
+     "why": "Norwegische Endung -et."
+    },
+    {
+     "wrong": "Jeg downloadet appen.",
+     "right": "Jeg lastet ned appen.",
+     "why": "Besser norwegisch: laste ned."
+    },
+    {
+     "wrong": "på internettet",
+     "right": "på nett / på Internett",
+     "why": "Feste Wendung: på nett."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "google",
+   "translation": "googeln",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "googler",
+    "preteritum": "googlet",
+    "perfektum": "har googlet"
+   },
+   "example": "Jeg googler alt.",
+   "exampleTranslation": "Ich google alles."
+  },
+  {
+   "word": "laste ned",
+   "translation": "herunterladen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "laster ned",
+    "preteritum": "lastet ned",
+    "perfektum": "har lastet ned"
+   },
+   "example": "Last ned appen gratis.",
+   "exampleTranslation": "Lade die App kostenlos herunter."
+  },
+  {
+   "word": "dele",
+   "translation": "teilen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "deler",
+    "preteritum": "delte",
+    "perfektum": "har delt"
+   },
+   "example": "Hun delte lenken med meg.",
+   "exampleTranslation": "Sie hat den Link mit mir geteilt."
+  },
+  {
+   "word": "lagre",
+   "translation": "speichern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "lagrer",
+    "preteritum": "lagret",
+    "perfektum": "har lagret"
+   },
+   "example": "Har du lagret filen?",
+   "exampleTranslation": "Hast du die Datei gespeichert?"
+  },
+  {
+   "word": "legge ut",
+   "translation": "posten, veröffentlichen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "legger ut",
+    "preteritum": "la ut",
+    "perfektum": "har lagt ut"
+   },
+   "example": "Ikke legg ut bilder av barna!",
+   "exampleTranslation": "Poste keine Bilder von den Kindern!"
+  },
+  {
+   "word": "app",
+   "gender": "m",
+   "translation": "App",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "appen",
+    "indefPl": "apper",
+    "defPl": "appene"
+   },
+   "example": "Jeg betaler med appen.",
+   "exampleTranslation": "Ich bezahle mit der App."
+  },
+  {
+   "word": "lenke",
+   "gender": "m",
+   "translation": "Link",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lenken",
+    "indefPl": "lenker",
+    "defPl": "lenkene"
+   },
+   "example": "Trykk på lenken.",
+   "exampleTranslation": "Klick auf den Link."
+  },
+  {
+   "word": "passord",
+   "gender": "n",
+   "translation": "Passwort",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "passordet",
+    "indefPl": "passord",
+    "defPl": "passordene"
+   },
+   "example": "Jeg har glemt passordet.",
+   "exampleTranslation": "Ich habe das Passwort vergessen."
+  },
+  {
+   "word": "innlegg",
+   "gender": "n",
+   "translation": "Beitrag, Post",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "innlegget",
+    "indefPl": "innlegg",
+    "defPl": "innleggene"
+   },
+   "example": "Innlegget fikk tusen likerklikk.",
+   "exampleTranslation": "Der Beitrag bekam tausend Likes."
+  },
+  {
+   "word": "skjerm",
+   "gender": "m",
+   "translation": "Bildschirm",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skjermen",
+    "indefPl": "skjermer",
+    "defPl": "skjermene"
+   },
+   "example": "Barna sitter for mye foran skjermen.",
+   "exampleTranslation": "Die Kinder sitzen zu viel vor dem Bildschirm."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Har du lastet ned den nye versjonen?",
+   "de": "Hast du die neue Version heruntergeladen?"
+  },
+  {
+   "no": "Jeg abonnerer på en podkast om historie.",
+   "de": "Ich habe einen Podcast über Geschichte abonniert."
+  },
+  {
+   "no": "Mange unge bruker over fire timer på skjermen hver dag.",
+   "de": "Viele junge Menschen verbringen täglich über vier Stunden vor dem Bildschirm."
+  },
+  {
+   "no": "Velg et sterkt passord.",
+   "de": "Wähle ein starkes Passwort."
+  },
+  {
+   "no": "Han streamet kampen på mobilen.",
+   "de": "Er hat das Spiel auf dem Handy gestreamt."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Glemt passord",
+   "situation": "Eine Frau hilft ihrem Vater am Telefon.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Datter",
+    "B": "Far"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei pappa, hva er problemet?",
+     "translation": "Hallo Papa, was ist das Problem?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg får ikke logget inn i nettbanken. Jeg har glemt passordet.",
+     "translation": "Ich kann mich nicht ins Online-Banking einloggen. Ich habe das Passwort vergessen."
+    },
+    {
+     "speaker": "A",
+     "text": "Har du lastet ned BankID-appen?",
+     "translation": "Hast du die BankID-App heruntergeladen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, i går. Men nå står det «feil kode» på skjermen.",
+     "translation": "Ja, gestern. Aber jetzt steht «falscher Code» auf dem Bildschirm."
+    },
+    {
+     "speaker": "A",
+     "text": "Trykk på «Glemt passord», så får du en lenke på SMS.",
+     "translation": "Drück auf «Passwort vergessen», dann bekommst du einen Link per SMS."
+    },
+    {
+     "speaker": "B",
+     "text": "Ah, nå fungerte det! Men husk at jeg googlet alt først, ikke sant?",
+     "translation": "Ah, jetzt hat es funktioniert! Aber denk dran, dass ich zuerst alles gegoogelt habe, nicht wahr?"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M23-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg har ___ adressen.",
+   "sentenceTranslation": "Ich habe die Adresse gegoogelt.",
+   "options": [
+    "googlet",
+    "googled",
+    "googla seg"
+   ],
+   "answer": "googlet",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hun ___ et bilde på Instagram i går.",
+   "sentenceTranslation": "Sie hat gestern ein Bild auf Instagram gepostet.",
+   "options": [
+    "la ut",
+    "legget ut",
+    "la opp"
+   ],
+   "answer": "la ut",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E03",
+   "type": "choose_word",
+   "sentence": "Husk å ___ dokumentet.",
+   "sentenceTranslation": "Denk daran, das Dokument zu speichern.",
+   "options": [
+    "lagre",
+    "lage",
+    "legge"
+   ],
+   "answer": "lagre",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E04",
+   "type": "choose_word",
+   "sentence": "Last ___ appen gratis!",
+   "sentenceTranslation": "Lade die App kostenlos herunter!",
+   "options": [
+    "ned",
+    "opp",
+    "ut"
+   ],
+   "answer": "ned",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E05",
+   "type": "choose_word",
+   "sentence": "Trykk på ___.",
+   "sentenceTranslation": "Klick auf den Link.",
+   "options": [
+    "lenken",
+    "linken",
+    "lenka"
+   ],
+   "answer": "lenken",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E06",
+   "type": "choose_word",
+   "sentence": "Jeg abonnerer ___ en podkast.",
+   "sentenceTranslation": "Ich habe einen Podcast abonniert.",
+   "options": [
+    "på",
+    "til",
+    "om"
+   ],
+   "answer": "på",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E07",
+   "type": "verb_conjugation",
+   "question": "dele – Präteritum",
+   "questionLang": "de",
+   "questionNote": "regelmäßig",
+   "accepted": [
+    "delte"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E08",
+   "type": "verb_conjugation",
+   "question": "legge ut – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "la ut"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E09",
+   "type": "verb_conjugation",
+   "question": "chatte – Perfekt",
+   "questionLang": "de",
+   "questionNote": "Lehnwort",
+   "accepted": [
+    "har chattet"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E10",
+   "type": "fix_error",
+   "question": "Jeg har downloadet filen.",
+   "accepted": [
+    "Jeg har lastet ned filen."
+   ],
+   "errorKind": "word",
+   "explanation": "Norwegisch: laste ned.",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E11",
+   "type": "fix_error",
+   "question": "Han har shared lenken.",
+   "accepted": [
+    "Han har delt lenken."
+   ],
+   "errorKind": "word",
+   "explanation": "dele – delte – delt.",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E12",
+   "type": "fix_error",
+   "question": "Jeg fant det på internettet.",
+   "accepted": [
+    "Jeg fant det på nett.",
+    "Jeg fant det på nettet.",
+    "Jeg fant det på Internett."
+   ],
+   "errorKind": "word",
+   "explanation": "på nett.",
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E13",
+   "type": "translate_to_no",
+   "question": "Ich habe das Passwort vergessen.",
+   "accepted": [
+    "Jeg har glemt passordet."
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E14",
+   "type": "translate_to_no",
+   "question": "Hast du die Datei gespeichert?",
+   "accepted": [
+    "Har du lagret filen?",
+    "Har du lagret fila?"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E15",
+   "type": "translate_to_no",
+   "question": "Poste keine Bilder von den Kindern!",
+   "accepted": [
+    "Ikke legg ut bilder av barna!"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E16",
+   "type": "translate_to_de",
+   "question": "Mange unge bruker over fire timer på skjermen hver dag.",
+   "accepted": [
+    "Viele junge Menschen verbringen täglich über vier Stunden vor dem Bildschirm."
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E17",
+   "type": "word_input",
+   "question": "Bildschirm",
+   "accepted": [
+    "skjerm"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E18",
+   "type": "word_input",
+   "question": "Beitrag, Post",
+   "accepted": [
+    "innlegg"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E19",
+   "type": "word_input",
+   "question": "Passwort",
+   "accepted": [
+    "passord"
+   ],
+   "rule": "B1-laanord"
+  },
+  {
+   "id": "B1-M23-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was hat der Vater vergessen?",
+   "audio": "Jeg har glemt passordet.",
+   "options": [
+    "Das Passwort",
+    "Das Handy",
+    "Die Bankkarte"
+   ],
+   "answer": "Das Passwort"
+  },
+  {
+   "id": "B1-M23-L02-E21",
+   "type": "listen_choice",
+   "prompt": "Wie bekommt er den Link?",
+   "audio": "Så får du en lenke på SMS.",
+   "options": [
+    "Per SMS",
+    "Per E-Mail",
+    "Per Post"
+   ],
+   "answer": "Per SMS"
+  },
+  {
+   "id": "B1-M23-L02-E22",
+   "type": "dictation",
+   "audio": "Hun la ut et bilde på Instagram.",
+   "explanation": "Sie hat ein Bild auf Instagram gepostet."
+  },
+  {
+   "id": "B1-M23-L02-E23",
+   "type": "dictation",
+   "audio": "Har du lastet ned den nye versjonen?",
+   "explanation": "Hast du die neue Version heruntergeladen?"
+  },
+  {
+   "id": "B1-M23-L02-E24",
+   "type": "write_essay",
+   "task": "Soziale Medien: Fluch oder Segen? Schreibe 100–120 Wörter mit Vor- und Nachteilen und deiner Meinung. Benutze mindestens fünf Internetverben (google, dele, legge ut, laste ned, lagre …).",
+   "useWords": [
+    "dele",
+    "legge ut",
+    "laste ned",
+    "skjerm",
+    "på den ene siden",
+    "alt i alt"
+   ],
+   "sample": "I dag bruker nesten alle sosiale medier hver dag. På den ene siden er det praktisk. Man kan dele bilder med familien, holde kontakten med venner i andre land og finne informasjon raskt. Jeg har for eksempel lastet ned en app der jeg lærer norsk. På den andre siden bruker mange altfor mye tid foran skjermen. Noen legger ut alt fra livet sitt, og det kan gi stress og dårlig selvtillit, særlig hos unge. Dessuten deler folk ofte falske nyheter uten å sjekke kildene. Alt i alt mener jeg at sosiale medier er nyttige, men at man må bruke dem med omtanke.",
+   "criteria": [
+    "Verben korrekt gebeugt.",
+    "Argumentation."
+   ],
+   "minWords": 100
+  },
+  {
+   "id": "B1-M23-L02-E25",
+   "type": "speak_record",
+   "text": "Jeg har lastet ned appen og delt lenken med deg.",
+   "translation": "Ich habe die App heruntergeladen und den Link mit dir geteilt."
+  }
+ ]
+}
