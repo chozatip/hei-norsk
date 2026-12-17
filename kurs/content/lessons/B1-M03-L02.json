@@ -1,0 +1,500 @@
+{
+ "id": "B1-M03-L02",
+ "level": "B1",
+ "module": 3,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Hun kom til å angre: kom til å, skulle til å",
+ "objectives": [
+  "Aus der Vergangenheit in die Zukunft blicken: «kom til å»",
+  "«skulle til å» (im Begriff sein) verwenden",
+  "Schicksal und Folgen erzählen"
+ ],
+ "prerequisites": [
+  "B1-M03-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-kom-til-aa",
+   "title": "kom til å / skulle til å",
+   "explanation": [
+    "kommer til å (wird – Vorhersage) → kom til å (würde später …): Hun visste ikke at hun kom til å bli boende i Norge i tjue år.",
+    "In Erzählungen = was später passierte: Det var første gang jeg møtte Ola. Han kom til å bli min beste venn.",
+    "skal til å → skulle til å = im Begriff sein: Jeg skulle akkurat til å gå da du ringte. (Ich wollte gerade gehen, als du anriefst.)",
+    "Unterschied: skulle (Plan) – kom til å (tatsächliche spätere Entwicklung, nicht geplant)."
+   ],
+   "table": {
+    "head": [
+     "Gegenwart",
+     "Vergangenheit",
+     "Bedeutung"
+    ],
+    "rows": [
+     [
+      "skal",
+      "skulle",
+      "Plan"
+     ],
+     [
+      "kommer til å",
+      "kom til å",
+      "Vorhersage / spätere Entwicklung"
+     ],
+     [
+      "skal til å",
+      "skulle til å",
+      "gerade im Begriff"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Den dagen visste jeg ikke at jeg kom til å bo her resten av livet.",
+     "de": "An dem Tag wusste ich nicht, dass ich den Rest meines Lebens hier wohnen würde."
+    },
+    {
+     "no": "Jeg skulle akkurat til å legge meg da det ringte på.",
+     "de": "Ich wollte gerade ins Bett gehen, als es klingelte."
+    },
+    {
+     "no": "Den avgjørelsen kom til å endre alt.",
+     "de": "Diese Entscheidung sollte alles verändern."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg visste ikke at jeg skal bli her.",
+     "right": "Jeg visste ikke at jeg kom til å bli her.",
+     "why": "Aus Sicht der Vergangenheit: kom til å."
+    },
+    {
+     "wrong": "Jeg skulle til gå.",
+     "right": "Jeg skulle til å gå.",
+     "why": "skulle til å + Infinitiv."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "angre",
+   "translation": "bereuen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "angrer",
+    "preteritum": "angret",
+    "perfektum": "har angret"
+   },
+   "example": "Hun kom til å angre på det.",
+   "exampleTranslation": "Sie sollte es bereuen."
+  },
+  {
+   "word": "endre",
+   "translation": "verändern",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "endrer",
+    "preteritum": "endret",
+    "perfektum": "har endret"
+   },
+   "example": "Reisen endret livet hans.",
+   "exampleTranslation": "Die Reise veränderte sein Leben."
+  },
+  {
+   "word": "bli boende",
+   "translation": "wohnen bleiben",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "blir boende",
+    "preteritum": "ble boende",
+    "perfektum": "har blitt boende"
+   },
+   "example": "De ble boende i Tromsø.",
+   "exampleTranslation": "Sie blieben in Tromsø wohnen."
+  },
+  {
+   "word": "avgjørelse",
+   "gender": "m",
+   "translation": "Entscheidung",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "avgjørelsen",
+    "indefPl": "avgjørelser",
+    "defPl": "avgjørelsene"
+   },
+   "example": "Det var en vanskelig avgjørelse.",
+   "exampleTranslation": "Es war eine schwierige Entscheidung."
+  },
+  {
+   "word": "skjebne",
+   "gender": "m",
+   "translation": "Schicksal",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "skjebnen",
+    "indefPl": "skjebner",
+    "defPl": "skjebnene"
+   },
+   "example": "Var det skjebnen?",
+   "exampleTranslation": "War es Schicksal?"
+  },
+  {
+   "word": "tilfeldighet",
+   "gender": "m",
+   "translation": "Zufall",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "tilfeldigheten",
+    "indefPl": "tilfeldigheter",
+    "defPl": "tilfeldighetene"
+   },
+   "example": "Det var en ren tilfeldighet.",
+   "exampleTranslation": "Es war reiner Zufall."
+  },
+  {
+   "word": "tilfeldig",
+   "translation": "zufällig",
+   "partOfSpeech": "adjective",
+   "forms": {
+    "neuter": "tilfeldig",
+    "plural": "tilfeldige"
+   },
+   "example": "Vi møttes helt tilfeldig.",
+   "exampleTranslation": "Wir haben uns ganz zufällig getroffen."
+  },
+  {
+   "word": "skulle til å",
+   "translation": "gerade im Begriff sein",
+   "partOfSpeech": "phrase",
+   "example": "Vi skulle til å spise.",
+   "exampleTranslation": "Wir wollten gerade essen."
+  },
+  {
+   "word": "resten av livet",
+   "translation": "den Rest des Lebens",
+   "partOfSpeech": "phrase",
+   "example": "Det husker jeg resten av livet.",
+   "exampleTranslation": "Daran erinnere ich mich mein Leben lang."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Da hun tok jobben i Oslo, ante hun ikke at hun kom til å bli sjef.",
+   "de": "Als sie den Job in Oslo annahm, ahnte sie nicht, dass sie Chefin werden würde."
+  },
+  {
+   "no": "Vi møttes helt tilfeldig på et tog.",
+   "de": "Wir trafen uns ganz zufällig in einem Zug."
+  },
+  {
+   "no": "Jeg skulle akkurat til å si det samme!",
+   "de": "Genau das wollte ich auch gerade sagen!"
+  },
+  {
+   "no": "Den sommeren kom til å bli den beste i livet mitt.",
+   "de": "Dieser Sommer sollte der beste meines Lebens werden."
+  },
+  {
+   "no": "Han trodde ikke at han kom til å savne snøen.",
+   "de": "Er glaubte nicht, dass er den Schnee vermissen würde."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M03-L02-E01",
+   "type": "reading",
+   "title": "Et tilfeldig møte",
+   "text": [
+    {
+     "no": "I 1995 satt Ingrid på et tog fra Oslo til Trondheim. Hun skulle besøke søsteren sin.",
+     "de": "1995 saß Ingrid in einem Zug von Oslo nach Trondheim. Sie wollte ihre Schwester besuchen."
+    },
+    {
+     "no": "Ved siden av henne satt en tysk student som skulle gå på ski i Oppdal.",
+     "de": "Neben ihr saß ein deutscher Student, der in Oppdal Ski fahren wollte."
+    },
+    {
+     "no": "Hun skulle akkurat til å sovne da han spurte om veien. De begynte å snakke, og de snakket i fem timer.",
+     "de": "Sie wollte gerade einschlafen, als er nach dem Weg fragte. Sie begannen zu reden und redeten fünf Stunden."
+    },
+    {
+     "no": "Ingen av dem visste da at de kom til å gifte seg to år senere.",
+     "de": "Keiner von beiden wusste damals, dass sie zwei Jahre später heiraten würden."
+    },
+    {
+     "no": "Og studenten, Markus, kom til å bli boende i Norge resten av livet.",
+     "de": "Und der Student, Markus, sollte für den Rest seines Lebens in Norwegen bleiben."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Warum fuhr Ingrid nach Trondheim?",
+     "options": [
+      "Sie wollte ihre Schwester besuchen.",
+      "Sie wollte Ski fahren.",
+      "Sie hatte dort eine Arbeit."
+     ],
+     "answer": "Sie wollte ihre Schwester besuchen."
+    },
+    {
+     "q": "Was wollte Ingrid gerade tun, als Markus fragte?",
+     "options": [
+      "Einschlafen",
+      "Aussteigen",
+      "Lesen"
+     ],
+     "answer": "Einschlafen"
+    },
+    {
+     "q": "Was passierte zwei Jahre später?",
+     "options": [
+      "Sie heirateten.",
+      "Markus zog zurück nach Deutschland.",
+      "Sie trafen sich wieder im Zug."
+     ],
+     "answer": "Sie heirateten."
+    }
+   ]
+  },
+  {
+   "id": "B1-M03-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hun visste ikke at hun ___ til å bli her i tjue år.",
+   "sentenceTranslation": "Sie wusste nicht, dass sie zwanzig Jahre hier bleiben würde.",
+   "options": [
+    "kom",
+    "kommer",
+    "skulle"
+   ],
+   "answer": "kom",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E03",
+   "type": "choose_word",
+   "sentence": "Jeg skulle akkurat ___ å gå da du ringte.",
+   "sentenceTranslation": "Ich wollte gerade gehen, als du anriefst.",
+   "options": [
+    "til",
+    "for",
+    "på"
+   ],
+   "answer": "til",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E04",
+   "type": "choose_word",
+   "sentence": "Den avgjørelsen kom til å ___ alt.",
+   "sentenceTranslation": "Diese Entscheidung sollte alles verändern.",
+   "options": [
+    "endre",
+    "endret",
+    "endrer"
+   ],
+   "answer": "endre",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E05",
+   "type": "choose_word",
+   "sentence": "Hun kom til å angre ___ det.",
+   "sentenceTranslation": "Sie sollte es bereuen.",
+   "options": [
+    "på",
+    "av",
+    "for"
+   ],
+   "answer": "på",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E06",
+   "type": "choose_word",
+   "sentence": "Vi møttes helt ___.",
+   "sentenceTranslation": "Wir trafen uns ganz zufällig.",
+   "options": [
+    "tilfeldig",
+    "tilfeldighet",
+    "skjebne"
+   ],
+   "answer": "tilfeldig",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E07",
+   "type": "fix_error",
+   "question": "Han trodde ikke at han kommer til å savne snøen.",
+   "accepted": [
+    "Han trodde ikke at han kom til å savne snøen."
+   ],
+   "errorKind": "form",
+   "explanation": "Nach «trodde» Rückverschiebung: kom til å.",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E08",
+   "type": "fix_error",
+   "question": "Jeg skulle til legge meg.",
+   "accepted": [
+    "Jeg skulle til å legge meg."
+   ],
+   "errorKind": "missing",
+   "explanation": "skulle til å + Infinitiv.",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E09",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Welcher Satz beschreibt eine spätere, ungeplante Entwicklung?",
+   "questionLang": "de",
+   "options": [
+    "Han kom til å bli min beste venn.",
+    "Han skulle bli min beste venn.",
+    "Han skulle til å bli min beste venn."
+   ],
+   "answer": "Han kom til å bli min beste venn.",
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E10",
+   "type": "make_question",
+   "prompt": "Indirekte Rede",
+   "question": "Hun sa: «Jeg kommer til å savne dere.»",
+   "questionNote": "Gib es indirekt wieder (aus unserer Sicht).",
+   "accepted": [
+    "Hun sa at hun kom til å savne oss."
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E11",
+   "type": "translate_to_no",
+   "question": "Ich wollte dich gerade anrufen!",
+   "accepted": [
+    "Jeg skulle akkurat til å ringe deg!",
+    "Jeg skulle akkurat ringe deg!"
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E12",
+   "type": "translate_to_no",
+   "question": "Es war reiner Zufall.",
+   "accepted": [
+    "Det var en ren tilfeldighet.",
+    "Det var ren tilfeldighet."
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E13",
+   "type": "translate_to_no",
+   "question": "Niemand wusste, dass sie heiraten würden.",
+   "accepted": [
+    "Ingen visste at de kom til å gifte seg."
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E14",
+   "type": "translate_to_de",
+   "question": "Den sommeren kom til å bli den beste i livet mitt.",
+   "accepted": [
+    "Dieser Sommer sollte der beste meines Lebens werden.",
+    "Dieser Sommer wurde der beste meines Lebens."
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E15",
+   "type": "word_input",
+   "question": "Entscheidung",
+   "accepted": [
+    "avgjørelse"
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E16",
+   "type": "word_input",
+   "question": "bereuen",
+   "accepted": [
+    "angre"
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E17",
+   "type": "word_input",
+   "question": "Schicksal",
+   "accepted": [
+    "skjebne"
+   ],
+   "rule": "B1-kom-til-aa"
+  },
+  {
+   "id": "B1-M03-L02-E18",
+   "type": "listen_choice",
+   "prompt": "Was wollte der Student in Oppdal machen?",
+   "audio": "Ved siden av henne satt en tysk student som skulle gå på ski i Oppdal.",
+   "options": [
+    "Ski fahren",
+    "Studieren",
+    "Seine Familie besuchen"
+   ],
+   "answer": "Ski fahren"
+  },
+  {
+   "id": "B1-M03-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Wie lange redeten sie?",
+   "audio": "De begynte å snakke, og de snakket i fem timer.",
+   "options": [
+    "Fünf Stunden",
+    "Fünfzehn Minuten",
+    "Zwei Stunden"
+   ],
+   "answer": "Fünf Stunden"
+  },
+  {
+   "id": "B1-M03-L02-E20",
+   "type": "dictation",
+   "audio": "Jeg skulle akkurat til å legge meg da det ringte på.",
+   "explanation": "Ich wollte gerade ins Bett gehen, als es klingelte."
+  },
+  {
+   "id": "B1-M03-L02-E21",
+   "type": "dictation",
+   "audio": "Den avgjørelsen kom til å endre alt.",
+   "explanation": "Diese Entscheidung sollte alles verändern."
+  },
+  {
+   "id": "B1-M03-L02-E22",
+   "type": "write_essay",
+   "task": "Schreibe über einen Wendepunkt in deinem Leben (eine Begegnung, ein Umzug, eine Entscheidung). Was war damals geplant, und was ist daraus geworden? Benutze «skulle», «kom til å» und «visste ikke at».",
+   "useWords": [
+    "jeg skulle",
+    "jeg visste ikke at",
+    "kom til å",
+    "skulle akkurat til å",
+    "tilfeldig"
+   ],
+   "sample": "For seks år siden skulle jeg bare være i Norge i tre måneder som utvekslingsstudent. Jeg visste ikke at den reisen kom til å endre hele livet mitt. Den andre uka møtte jeg Silje helt tilfeldig i en bokhandel. Jeg skulle akkurat til å betale da hun spurte om jeg likte boka. Vi gikk på kafé, og hun kom til å bli kona mi. I dag har vi to barn og bor i Ålesund. Jeg har aldri angret.",
+   "criteria": [
+    "skulle / kom til å korrekt unterschieden.",
+    "Erzählzeit Präteritum."
+   ],
+   "minWords": 70
+  },
+  {
+   "id": "B1-M03-L02-E23",
+   "type": "speak_record",
+   "text": "Jeg visste ikke da at jeg kom til å bli boende i Norge.",
+   "translation": "Ich wusste damals nicht, dass ich in Norwegen bleiben würde."
+  }
+ ]
+}

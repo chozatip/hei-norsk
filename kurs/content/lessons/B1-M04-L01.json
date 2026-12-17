@@ -1,0 +1,534 @@
+{
+ "id": "B1-M04-L01",
+ "level": "B1",
+ "module": 4,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Hvis, dersom, med mindre",
+ "objectives": [
+  "Reale Bedingungen mit verschiedenen Konjunktionen ausdrücken",
+  "«med mindre», «i tilfelle», «forutsatt at» verwenden",
+  "Wortstellung in Bedingungssätzen sicher anwenden"
+ ],
+ "prerequisites": [
+  "B1-M03-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-betingelse",
+   "title": "Reale Bedingungen",
+   "explanation": [
+    "hvis / om (wenn, falls): Hvis det regner, tar vi bussen. «om» ist hier synonym, etwas schriftsprachlicher.",
+    "dersom (falls) – formell: Dersom du ikke betaler innen fristen, kommer det et gebyr.",
+    "med mindre (es sei denn, außer wenn): Vi går på tur, med mindre det regner.",
+    "i tilfelle (für den Fall, dass): Ta med paraply i tilfelle det regner.",
+    "forutsatt at (vorausgesetzt, dass): Du får jobben, forutsatt at du består prøven.",
+    "Nebensatz vorn → Hauptsatz beginnt mit dem Verb: Hvis du vil, kan vi gå. Oft mit «så»: Hvis du vil, så kan vi gå.",
+    "«ikke» im Nebensatz vor dem Verb: Hvis du ikke kommer, …"
+   ],
+   "table": {
+    "head": [
+     "Konjunktion",
+     "Deutsch",
+     "Register"
+    ],
+    "rows": [
+     [
+      "hvis / om",
+      "wenn, falls",
+      "neutral"
+     ],
+     [
+      "dersom",
+      "falls",
+      "formell"
+     ],
+     [
+      "med mindre",
+      "es sei denn",
+      "neutral"
+     ],
+     [
+      "i tilfelle",
+      "für den Fall, dass",
+      "neutral"
+     ],
+     [
+      "forutsatt at",
+      "vorausgesetzt, dass",
+      "formell"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Dersom du har spørsmål, kan du kontakte oss.",
+     "de": "Falls du Fragen hast, kannst du uns kontaktieren."
+    },
+    {
+     "no": "Jeg kommer, med mindre jeg må jobbe.",
+     "de": "Ich komme, es sei denn, ich muss arbeiten."
+    },
+    {
+     "no": "Skriv ned nummeret i tilfelle telefonen går tom for strøm.",
+     "de": "Schreib die Nummer auf, falls das Handy leer wird."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis det regner, vi tar bussen.",
+     "right": "Hvis det regner, tar vi bussen.",
+     "why": "Nach dem Nebensatz: Verb zuerst."
+    },
+    {
+     "wrong": "Med mindre det ikke regner, går vi.",
+     "right": "Med mindre det regner, går vi.",
+     "why": "«med mindre» enthält schon die Verneinung."
+    },
+    {
+     "wrong": "Hvis du kommer ikke, …",
+     "right": "Hvis du ikke kommer, …",
+     "why": "«ikke» vor dem Verb im Nebensatz."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dersom",
+   "translation": "falls",
+   "partOfSpeech": "conjunction",
+   "example": "Dersom det blir storm, avlyses turen.",
+   "exampleTranslation": "Falls es Sturm gibt, wird die Tour abgesagt."
+  },
+  {
+   "word": "med mindre",
+   "translation": "es sei denn",
+   "partOfSpeech": "phrase",
+   "example": "Vi spiser ute, med mindre du vil lage mat.",
+   "exampleTranslation": "Wir essen auswärts, es sei denn, du willst kochen."
+  },
+  {
+   "word": "i tilfelle",
+   "translation": "für den Fall, dass",
+   "partOfSpeech": "phrase",
+   "example": "Ta med ekstra klær i tilfelle det blir kaldt.",
+   "exampleTranslation": "Nimm extra Kleidung mit, falls es kalt wird."
+  },
+  {
+   "word": "forutsatt at",
+   "translation": "vorausgesetzt, dass",
+   "partOfSpeech": "phrase",
+   "example": "Vi flytter, forutsatt at vi får lån.",
+   "exampleTranslation": "Wir ziehen um, vorausgesetzt, wir bekommen einen Kredit."
+  },
+  {
+   "word": "frist",
+   "gender": "m",
+   "translation": "Frist",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "fristen",
+    "indefPl": "frister",
+    "defPl": "fristene"
+   },
+   "example": "Fristen er 1. mai.",
+   "exampleTranslation": "Die Frist ist der 1. Mai."
+  },
+  {
+   "word": "gebyr",
+   "gender": "n",
+   "translation": "Gebühr",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "gebyret",
+    "indefPl": "gebyrer",
+    "defPl": "gebyrene"
+   },
+   "example": "Du må betale et gebyr.",
+   "exampleTranslation": "Du musst eine Gebühr bezahlen."
+  },
+  {
+   "word": "lån",
+   "gender": "n",
+   "translation": "Kredit, Darlehen",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "lånet",
+    "indefPl": "lån",
+    "defPl": "lånene"
+   },
+   "example": "Vi har tatt opp lån i banken.",
+   "exampleTranslation": "Wir haben bei der Bank einen Kredit aufgenommen."
+  },
+  {
+   "word": "bestå",
+   "translation": "bestehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "består",
+    "preteritum": "besto",
+    "perfektum": "har bestått"
+   },
+   "example": "Hun besto eksamen.",
+   "exampleTranslation": "Sie hat die Prüfung bestanden."
+  },
+  {
+   "word": "kontakte",
+   "translation": "kontaktieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "kontakter",
+    "preteritum": "kontaktet",
+    "perfektum": "har kontaktet"
+   },
+   "example": "Kontakt oss dersom noe er uklart.",
+   "exampleTranslation": "Kontaktieren Sie uns, falls etwas unklar ist."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis toget er i rute, er vi framme klokka fem.",
+   "de": "Wenn der Zug pünktlich ist, sind wir um fünf da."
+  },
+  {
+   "no": "Dersom varen er skadet, kan du returnere den.",
+   "de": "Falls die Ware beschädigt ist, kannst du sie zurückschicken."
+  },
+  {
+   "no": "Vi går på tur i morgen, med mindre det blir storm.",
+   "de": "Wir wandern morgen, es sei denn, es gibt Sturm."
+  },
+  {
+   "no": "Jeg tar med matpakke i tilfelle kantina er stengt.",
+   "de": "Ich nehme ein Pausenbrot mit, falls die Kantine geschlossen ist."
+  },
+  {
+   "no": "Om du vil, kan jeg kjøre deg hjem.",
+   "de": "Wenn du willst, kann ich dich nach Hause fahren."
+  }
+ ],
+ "dialogues": [],
+ "exercises": [
+  {
+   "id": "B1-M04-L01-E01",
+   "type": "reading",
+   "title": "Vilkår for leie av hytte",
+   "text": [
+    {
+     "no": "Hytta kan leies fra fredag klokka 15 til søndag klokka 12.",
+     "de": "Die Hütte kann von Freitag 15 Uhr bis Sonntag 12 Uhr gemietet werden."
+    },
+    {
+     "no": "Dersom dere avbestiller senere enn 14 dager før ankomst, refunderes ikke leien.",
+     "de": "Falls ihr später als 14 Tage vor Ankunft storniert, wird die Miete nicht erstattet."
+    },
+    {
+     "no": "Husdyr er ikke tillatt, med mindre annet er avtalt med utleier.",
+     "de": "Haustiere sind nicht erlaubt, es sei denn, etwas anderes ist mit dem Vermieter vereinbart."
+    },
+    {
+     "no": "Ta med sengetøy og håndklær, eller lei det for 150 kroner per person.",
+     "de": "Bringt Bettwäsche und Handtücher mit oder mietet sie für 150 Kronen pro Person."
+    },
+    {
+     "no": "Depositumet blir betalt tilbake, forutsatt at hytta er rengjort ved avreise.",
+     "de": "Die Kaution wird zurückgezahlt, vorausgesetzt, die Hütte ist bei der Abreise gereinigt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wann bekommt man bei Stornierung kein Geld zurück?",
+     "options": [
+      "Weniger als 14 Tage vor Ankunft",
+      "Mehr als 14 Tage vor Ankunft",
+      "Nie"
+     ],
+     "answer": "Weniger als 14 Tage vor Ankunft"
+    },
+    {
+     "q": "Darf man einen Hund mitbringen?",
+     "options": [
+      "Nur nach Absprache mit dem Vermieter",
+      "Ja, immer",
+      "Nein, nie"
+     ],
+     "answer": "Nur nach Absprache mit dem Vermieter"
+    },
+    {
+     "q": "Unter welcher Bedingung bekommt man die Kaution zurück?",
+     "options": [
+      "Wenn die Hütte sauber ist",
+      "Wenn man vor 12 Uhr abreist",
+      "Wenn man Bettwäsche mitbringt"
+     ],
+     "answer": "Wenn die Hütte sauber ist"
+    }
+   ]
+  },
+  {
+   "id": "B1-M04-L01-E02",
+   "type": "choose_word",
+   "sentence": "Hvis det regner, ___ vi bussen.",
+   "sentenceTranslation": "Wenn es regnet, nehmen wir den Bus.",
+   "options": [
+    "tar",
+    "vi tar",
+    "ta"
+   ],
+   "answer": "tar",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E03",
+   "type": "choose_word",
+   "sentence": "Vi går på tur, ___ mindre det regner.",
+   "sentenceTranslation": "Wir wandern, es sei denn, es regnet.",
+   "options": [
+    "med",
+    "om",
+    "i"
+   ],
+   "answer": "med",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E04",
+   "type": "choose_word",
+   "sentence": "Ta med jakke i ___ det blir kaldt.",
+   "sentenceTranslation": "Nimm eine Jacke mit, falls es kalt wird.",
+   "options": [
+    "tilfelle",
+    "fall",
+    "tilfellet"
+   ],
+   "answer": "tilfelle",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E05",
+   "type": "choose_word",
+   "sentence": "Du får jobben, forutsatt ___ du snakker norsk.",
+   "sentenceTranslation": "Du bekommst den Job, vorausgesetzt, du sprichst Norwegisch.",
+   "options": [
+    "at",
+    "om",
+    "hvis"
+   ],
+   "answer": "at",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E06",
+   "type": "choose_word",
+   "sentence": "___ du har spørsmål, kan du kontakte oss.",
+   "sentenceTranslation": "Falls du Fragen hast, kannst du uns kontaktieren.",
+   "options": [
+    "Dersom",
+    "Med mindre",
+    "Selv om"
+   ],
+   "answer": "Dersom",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E07",
+   "type": "choose_word",
+   "sentence": "Hvis du ___ kommer, ringer jeg deg.",
+   "sentenceTranslation": "Wenn du nicht kommst, rufe ich dich an.",
+   "options": [
+    "ikke",
+    "ikke ikke",
+    "ingen"
+   ],
+   "answer": "ikke",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E08",
+   "type": "fix_error",
+   "question": "Dersom du vil, vi kan møtes i morgen.",
+   "accepted": [
+    "Dersom du vil, kan vi møtes i morgen."
+   ],
+   "errorKind": "order",
+   "explanation": "Nach dem Nebensatz kommt das Verb.",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E09",
+   "type": "fix_error",
+   "question": "Vi kommer, med mindre det ikke snør.",
+   "accepted": [
+    "Vi kommer, med mindre det snør."
+   ],
+   "errorKind": "extra",
+   "explanation": "«med mindre» ist schon verneinend.",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E10",
+   "type": "build_sentence",
+   "question": "Falls die Ware beschädigt ist, kannst du sie zurückschicken.",
+   "tokens": [
+    "Dersom",
+    "varen",
+    "er",
+    "skadet",
+    ",",
+    "kan",
+    "du",
+    "returnere",
+    "den",
+    "."
+   ],
+   "distractors": [
+    "du kan"
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E11",
+   "type": "choose_word",
+   "prompt": "Register",
+   "question": "Welcher Satz passt am besten in einen offiziellen Brief?",
+   "questionLang": "de",
+   "options": [
+    "Dersom du ikke betaler innen fristen, påløper det gebyr.",
+    "Hvis du ikke betaler, blir det dyrt, altså.",
+    "Om du ikke betaler, så er det dumt."
+   ],
+   "answer": "Dersom du ikke betaler innen fristen, påløper det gebyr.",
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E12",
+   "type": "translate_to_no",
+   "question": "Ich komme, es sei denn, ich muss arbeiten.",
+   "accepted": [
+    "Jeg kommer, med mindre jeg må jobbe.",
+    "Jeg kommer, med mindre jeg må arbeide."
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E13",
+   "type": "translate_to_no",
+   "question": "Nimm einen Regenschirm mit, falls es regnet.",
+   "accepted": [
+    "Ta med paraply i tilfelle det regner.",
+    "Ta med en paraply i tilfelle det regner.",
+    "Ta med deg paraply i tilfelle det regner."
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E14",
+   "type": "translate_to_no",
+   "question": "Wenn du willst, kann ich dich fahren.",
+   "accepted": [
+    "Hvis du vil, kan jeg kjøre deg.",
+    "Om du vil, kan jeg kjøre deg.",
+    "Hvis du vil, så kan jeg kjøre deg."
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E15",
+   "type": "translate_to_de",
+   "question": "Depositumet blir betalt tilbake, forutsatt at hytta er rengjort.",
+   "accepted": [
+    "Die Kaution wird zurückgezahlt, vorausgesetzt, die Hütte ist gereinigt.",
+    "Die Kaution wird zurückgezahlt, vorausgesetzt, dass die Hütte sauber ist."
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E16",
+   "type": "word_input",
+   "question": "Frist",
+   "accepted": [
+    "frist"
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E17",
+   "type": "word_input",
+   "question": "Gebühr",
+   "accepted": [
+    "gebyr"
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E18",
+   "type": "word_input",
+   "question": "bestehen (Prüfung)",
+   "accepted": [
+    "bestå"
+   ],
+   "rule": "B1-betingelse"
+  },
+  {
+   "id": "B1-M04-L01-E19",
+   "type": "listen_choice",
+   "prompt": "Was passiert bei Sturm?",
+   "audio": "Dersom det blir storm, avlyses turen.",
+   "options": [
+    "Die Tour wird abgesagt.",
+    "Die Tour wird verschoben.",
+    "Man fährt mit dem Bus."
+   ],
+   "answer": "Die Tour wird abgesagt."
+  },
+  {
+   "id": "B1-M04-L01-E20",
+   "type": "listen_choice",
+   "prompt": "Wann sind sie da?",
+   "audio": "Hvis toget er i rute, er vi framme klokka fem.",
+   "options": [
+    "Um fünf, wenn der Zug pünktlich ist",
+    "Um fünf, egal was passiert",
+    "Um sieben"
+   ],
+   "answer": "Um fünf, wenn der Zug pünktlich ist"
+  },
+  {
+   "id": "B1-M04-L01-E21",
+   "type": "dictation",
+   "audio": "Vi går på tur i morgen, med mindre det blir storm.",
+   "explanation": "Wir wandern morgen, es sei denn, es gibt Sturm."
+  },
+  {
+   "id": "B1-M04-L01-E22",
+   "type": "dictation",
+   "audio": "Dersom du har spørsmål, kan du kontakte oss.",
+   "explanation": "Falls du Fragen hast, kannst du uns kontaktieren."
+  },
+  {
+   "id": "B1-M04-L01-E23",
+   "type": "open_question",
+   "task": "Schreibe Hausregeln für Gäste in deiner Wohnung oder Hütte (5–6 Regeln) mit «hvis», «dersom», «med mindre», «i tilfelle» und «forutsatt at».",
+   "useWords": [
+    "hvis",
+    "dersom",
+    "med mindre",
+    "i tilfelle",
+    "forutsatt at"
+   ],
+   "sample": "Velkommen til hytta! Hvis dere fyrer i peisen, må dere lukke spjeldet etterpå. Dersom noe blir ødelagt, gi beskjed til oss. Det er ikke lov å røyke inne, med mindre det er storm ute. Det ligger en førstehjelpsskrin i gangen i tilfelle noen skader seg. Dere kan bruke båten, forutsatt at alle har redningsvest.",
+   "criteria": [
+    "Verschiedene Konjunktionen.",
+    "Wortstellung korrekt."
+   ]
+  },
+  {
+   "id": "B1-M04-L01-E24",
+   "type": "speak_record",
+   "text": "Vi går på tur i morgen, med mindre det regner.",
+   "translation": "Wir wandern morgen, es sei denn, es regnet."
+  }
+ ]
+}

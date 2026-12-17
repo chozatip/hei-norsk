@@ -1,0 +1,571 @@
+{
+ "id": "B1-M02-L01",
+ "level": "B1",
+ "module": 2,
+ "lesson": 1,
+ "kind": "regular",
+ "title": "Pluskvamperfektum: hadde gjort",
+ "objectives": [
+  "Das Plusquamperfekt sicher bilden, auch bei unregelmäßigen Verben",
+  "Die Vorvergangenheit klar von der Vergangenheit abgrenzen"
+ ],
+ "prerequisites": [
+  "B1-M01-L03"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-pluskv-form",
+   "title": "Bildung: hadde + Perfektpartizip",
+   "explanation": [
+    "Form: hadde + Perfektpartizip – für alle Personen gleich: jeg/du/hun/vi/de hadde spist.",
+    "Regelmäßige Partizipien: -et (snakket), -t (kjøpt), -d (prøvd), -dd (bodd).",
+    "Wichtige unregelmäßige: vært, hatt, gått, kommet, sett, gjort, sagt, gitt, tatt, skrevet, funnet, drukket, sovet, sittet, ligget, stått, truffet, forstått, glemt, visst.",
+    "Bewegung und Veränderung: Neben «hadde» ist «var» möglich: Han var reist / hadde reist. Bei B1 genügt «hadde».",
+    "Verneinung: hadde ikke + Partizip: Jeg hadde ikke sett ham før."
+   ],
+   "formula": "hadde (ikke) + Perfektpartizip",
+   "table": {
+    "head": [
+     "Infinitiv",
+     "Präteritum",
+     "Plusquamperfekt"
+    ],
+    "rows": [
+     [
+      "være",
+      "var",
+      "hadde vært"
+     ],
+     [
+      "gå",
+      "gikk",
+      "hadde gått"
+     ],
+     [
+      "se",
+      "så",
+      "hadde sett"
+     ],
+     [
+      "gjøre",
+      "gjorde",
+      "hadde gjort"
+     ],
+     [
+      "ta",
+      "tok",
+      "hadde tatt"
+     ],
+     [
+      "finne",
+      "fant",
+      "hadde funnet"
+     ],
+     [
+      "vite",
+      "visste",
+      "hadde visst"
+     ],
+     [
+      "treffe",
+      "traff",
+      "hadde truffet"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Da vi kom, hadde filmen allerede begynt.",
+     "de": "Als wir kamen, hatte der Film schon begonnen."
+    },
+    {
+     "no": "Jeg hadde aldri sett snø før jeg flyttet hit.",
+     "de": "Ich hatte nie Schnee gesehen, bevor ich hierher zog."
+    },
+    {
+     "no": "Hun hadde glemt nøklene på jobben.",
+     "de": "Sie hatte die Schlüssel bei der Arbeit vergessen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Jeg hadde gikk.",
+     "right": "Jeg hadde gått.",
+     "why": "Nach «hadde» kommt das Partizip, nicht das Präteritum."
+    },
+    {
+     "wrong": "Hun hadde skrevd et brev.",
+     "right": "Hun hadde skrevet et brev.",
+     "why": "skrive – skrevet (unregelmäßig)."
+    },
+    {
+     "wrong": "Vi hadde ikke vist det.",
+     "right": "Vi hadde ikke visst det.",
+     "why": "vite – visst (mit zwei s)."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "begynne",
+   "translation": "beginnen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "begynner",
+    "preteritum": "begynte",
+    "perfektum": "har begynt"
+   },
+   "example": "Kurset hadde allerede begynt.",
+   "exampleTranslation": "Der Kurs hatte schon begonnen."
+  },
+  {
+   "word": "vite",
+   "translation": "wissen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "vet",
+    "preteritum": "visste",
+    "perfektum": "har visst"
+   },
+   "example": "Jeg hadde ikke visst det.",
+   "exampleTranslation": "Ich hatte es nicht gewusst."
+  },
+  {
+   "word": "treffe",
+   "translation": "treffen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "treffer",
+    "preteritum": "traff",
+    "perfektum": "har truffet"
+   },
+   "example": "Vi hadde truffet hverandre før.",
+   "exampleTranslation": "Wir hatten uns schon vorher getroffen."
+  },
+  {
+   "word": "forsvinne",
+   "translation": "verschwinden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "forsvinner",
+    "preteritum": "forsvant",
+    "perfektum": "har forsvunnet"
+   },
+   "example": "Sykkelen hadde forsvunnet.",
+   "exampleTranslation": "Das Fahrrad war verschwunden."
+  },
+  {
+   "word": "stjele",
+   "translation": "stehlen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "stjeler",
+    "preteritum": "stjal",
+    "perfektum": "har stjålet"
+   },
+   "example": "Noen hadde stjålet lommeboka mi.",
+   "exampleTranslation": "Jemand hatte mein Portemonnaie gestohlen."
+  },
+  {
+   "word": "bryte",
+   "translation": "brechen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "bryter",
+    "preteritum": "brøt",
+    "perfektum": "har brutt"
+   },
+   "example": "Han hadde brutt beinet.",
+   "exampleTranslation": "Er hatte sich das Bein gebrochen."
+  },
+  {
+   "word": "velge",
+   "translation": "wählen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "velger",
+    "preteritum": "valgte",
+    "perfektum": "har valgt"
+   },
+   "example": "Hun hadde valgt feil.",
+   "exampleTranslation": "Sie hatte falsch gewählt."
+  },
+  {
+   "word": "fryse",
+   "translation": "frieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fryser",
+    "preteritum": "frøs",
+    "perfektum": "har frosset"
+   },
+   "example": "Vannet hadde frosset til is.",
+   "exampleTranslation": "Das Wasser war zu Eis gefroren."
+  },
+  {
+   "word": "på forhånd",
+   "translation": "im Voraus, vorher",
+   "partOfSpeech": "phrase",
+   "example": "Vi hadde bestilt bord på forhånd.",
+   "exampleTranslation": "Wir hatten vorher einen Tisch reserviert."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Da politiet kom, hadde tyven allerede forsvunnet.",
+   "de": "Als die Polizei kam, war der Dieb schon verschwunden."
+  },
+  {
+   "no": "Jeg skjønte at jeg hadde tatt feil buss.",
+   "de": "Ich merkte, dass ich den falschen Bus genommen hatte."
+  },
+  {
+   "no": "Vi hadde ikke spist på hele dagen.",
+   "de": "Wir hatten den ganzen Tag nichts gegessen."
+  },
+  {
+   "no": "Hadde du vært i Norge før du flyttet hit?",
+   "de": "Warst du schon in Norwegen gewesen, bevor du hierher gezogen bist?"
+  },
+  {
+   "no": "Hun var trøtt fordi hun hadde sovet dårlig.",
+   "de": "Sie war müde, weil sie schlecht geschlafen hatte."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Etter ferien",
+   "situation": "Zwei Kolleginnen am ersten Arbeitstag nach dem Urlaub.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Hege",
+    "B": "Sanna"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Velkommen tilbake! Hvordan var turen?",
+     "translation": "Willkommen zurück! Wie war die Reise?"
+    },
+    {
+     "speaker": "B",
+     "text": "Litt kaotisk. Da vi kom til flyplassen, hadde flyet allerede gått.",
+     "translation": "Etwas chaotisch. Als wir am Flughafen ankamen, war das Flugzeug schon weg."
+    },
+    {
+     "speaker": "A",
+     "text": "Nei! Hva hadde skjedd?",
+     "translation": "Nein! Was war passiert?"
+    },
+    {
+     "speaker": "B",
+     "text": "Vi hadde sett feil på billetten. Avgangen var klokka seks, ikke klokka ni.",
+     "translation": "Wir hatten uns auf dem Ticket verlesen. Abflug war um sechs, nicht um neun."
+    },
+    {
+     "speaker": "A",
+     "text": "Så dumt. Fikk dere nye billetter?",
+     "translation": "Wie dumm. Habt ihr neue Tickets bekommen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, men de var dyre. Heldigvis hadde vi tegnet reiseforsikring.",
+     "translation": "Ja, aber die waren teuer. Zum Glück hatten wir eine Reiseversicherung abgeschlossen."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M02-L01-E01",
+   "type": "choose_word",
+   "sentence": "Da vi kom, ___ filmen begynt.",
+   "sentenceTranslation": "Als wir kamen, hatte der Film begonnen.",
+   "options": [
+    "hadde",
+    "har",
+    "var"
+   ],
+   "answer": "hadde",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E02",
+   "type": "choose_word",
+   "sentence": "Jeg hadde aldri ___ snø før.",
+   "sentenceTranslation": "Ich hatte noch nie Schnee gesehen.",
+   "options": [
+    "sett",
+    "så",
+    "se"
+   ],
+   "answer": "sett",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E03",
+   "type": "choose_word",
+   "sentence": "Hun hadde ___ et langt brev.",
+   "sentenceTranslation": "Sie hatte einen langen Brief geschrieben.",
+   "options": [
+    "skrevet",
+    "skrev",
+    "skrevd"
+   ],
+   "answer": "skrevet",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E04",
+   "type": "choose_word",
+   "sentence": "Noen hadde ___ sykkelen min.",
+   "sentenceTranslation": "Jemand hatte mein Fahrrad gestohlen.",
+   "options": [
+    "stjålet",
+    "stjal",
+    "stjelt"
+   ],
+   "answer": "stjålet",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E05",
+   "type": "choose_word",
+   "sentence": "Vi hadde ikke ___ det.",
+   "sentenceTranslation": "Wir hatten es nicht gewusst.",
+   "options": [
+    "visst",
+    "vist",
+    "visste"
+   ],
+   "answer": "visst",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E06",
+   "type": "choose_word",
+   "sentence": "Vannet hadde ___ til is.",
+   "sentenceTranslation": "Das Wasser war zu Eis gefroren.",
+   "options": [
+    "frosset",
+    "frøs",
+    "fryst"
+   ],
+   "answer": "frosset",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E07",
+   "type": "verb_conjugation",
+   "question": "gå – Plusquamperfekt (jeg)",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "jeg hadde gått",
+    "hadde gått"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E08",
+   "type": "verb_conjugation",
+   "question": "treffe – Plusquamperfekt (vi)",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "vi hadde truffet",
+    "hadde truffet"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E09",
+   "type": "verb_conjugation",
+   "question": "bryte – Plusquamperfekt (han)",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "han hadde brutt",
+    "hadde brutt"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E10",
+   "type": "verb_conjugation",
+   "question": "forsvinne – Plusquamperfekt (den)",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "den hadde forsvunnet",
+    "hadde forsvunnet",
+    "den var forsvunnet"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E11",
+   "type": "fix_error",
+   "question": "Jeg hadde gikk hjem.",
+   "accepted": [
+    "Jeg hadde gått hjem."
+   ],
+   "errorKind": "form",
+   "explanation": "hadde + Partizip.",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E12",
+   "type": "fix_error",
+   "question": "Hun hadde tok bussen.",
+   "accepted": [
+    "Hun hadde tatt bussen."
+   ],
+   "errorKind": "form",
+   "explanation": "ta – tatt.",
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E13",
+   "type": "change_tense",
+   "question": "Vi spiser.",
+   "questionNote": "Plusquamperfekt",
+   "accepted": [
+    "Vi hadde spist."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E14",
+   "type": "change_tense",
+   "question": "Han gjør leksene.",
+   "questionNote": "Plusquamperfekt",
+   "accepted": [
+    "Han hadde gjort leksene."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E15",
+   "type": "translate_to_no",
+   "question": "Als die Polizei kam, war der Dieb schon verschwunden.",
+   "accepted": [
+    "Da politiet kom, hadde tyven allerede forsvunnet.",
+    "Da politiet kom, var tyven allerede forsvunnet."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E16",
+   "type": "translate_to_no",
+   "question": "Sie war müde, weil sie schlecht geschlafen hatte.",
+   "accepted": [
+    "Hun var trøtt fordi hun hadde sovet dårlig.",
+    "Hun var sliten fordi hun hadde sovet dårlig."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E17",
+   "type": "translate_to_no",
+   "question": "Wir hatten den ganzen Tag nichts gegessen.",
+   "accepted": [
+    "Vi hadde ikke spist på hele dagen.",
+    "Vi hadde ikke spist noe på hele dagen."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E18",
+   "type": "translate_to_de",
+   "question": "Jeg skjønte at jeg hadde tatt feil buss.",
+   "accepted": [
+    "Ich merkte, dass ich den falschen Bus genommen hatte.",
+    "Ich verstand, dass ich den falschen Bus genommen hatte."
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E19",
+   "type": "word_input",
+   "question": "verschwinden",
+   "accepted": [
+    "forsvinne"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E20",
+   "type": "word_input",
+   "question": "stehlen",
+   "accepted": [
+    "stjele"
+   ],
+   "rule": "B1-pluskv-form"
+  },
+  {
+   "id": "B1-M02-L01-E21",
+   "type": "listen_choice",
+   "prompt": "Warum haben sie den Flug verpasst?",
+   "audio": "Vi hadde sett feil på billetten. Avgangen var klokka seks, ikke klokka ni.",
+   "options": [
+    "Sie hatten sich bei der Uhrzeit verlesen.",
+    "Der Flug war gestrichen.",
+    "Sie hatten verschlafen."
+   ],
+   "answer": "Sie hatten sich bei der Uhrzeit verlesen."
+  },
+  {
+   "id": "B1-M02-L01-E22",
+   "type": "listen_choice",
+   "prompt": "Was war zum Glück?",
+   "audio": "Heldigvis hadde vi tegnet reiseforsikring.",
+   "options": [
+    "Sie hatten eine Reiseversicherung.",
+    "Die Tickets waren billig.",
+    "Ein Freund half ihnen."
+   ],
+   "answer": "Sie hatten eine Reiseversicherung."
+  },
+  {
+   "id": "B1-M02-L01-E23",
+   "type": "dictation",
+   "audio": "Da vi kom, hadde filmen allerede begynt.",
+   "explanation": "Als wir kamen, hatte der Film schon begonnen."
+  },
+  {
+   "id": "B1-M02-L01-E24",
+   "type": "dictation",
+   "audio": "Hun hadde glemt nøklene på jobben.",
+   "explanation": "Sie hatte die Schlüssel bei der Arbeit vergessen."
+  },
+  {
+   "id": "B1-M02-L01-E25",
+   "type": "open_question",
+   "task": "Erzähle von einem Moment, in dem etwas schiefging, weil vorher etwas passiert war (z. B. vergessen, verloren, verschlafen). 5–7 Sätze mit mindestens vier Plusquamperfekt-Formen.",
+   "useWords": [
+    "da jeg kom",
+    "hadde allerede",
+    "jeg hadde glemt",
+    "fordi jeg hadde",
+    "jeg skjønte at"
+   ],
+   "sample": "I fjor vinter skulle jeg på et viktig møte. Da jeg kom til bussholdeplassen, hadde bussen allerede gått. Jeg hadde stilt klokka feil kvelden før. Jeg tok en taxi, men jeg skjønte snart at jeg hadde glemt lommeboka hjemme. Heldigvis hadde sjåføren Vipps. Da jeg endelig kom fram, hadde møtet begynt for ti minutter siden.",
+   "criteria": [
+    "Plusquamperfekt richtig gebildet.",
+    "Zeitenfolge logisch."
+   ]
+  },
+  {
+   "id": "B1-M02-L01-E26",
+   "type": "speak_record",
+   "text": "Da vi kom til flyplassen, hadde flyet allerede gått.",
+   "translation": "Als wir am Flughafen ankamen, war das Flugzeug schon weg."
+  }
+ ]
+}

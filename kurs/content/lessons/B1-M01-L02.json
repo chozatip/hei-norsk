@@ -1,0 +1,527 @@
+{
+ "id": "B1-M01-L02",
+ "level": "B1",
+ "module": 1,
+ "lesson": 2,
+ "kind": "regular",
+ "title": "Holder på å … – gerade dabei sein",
+ "objectives": [
+  "Laufende Handlungen ausdrücken (holde på å, sitte/stå/ligge og …)",
+  "Beginn und Ende einer Handlung beschreiben",
+  "Die Konstruktion in allen Zeitformen benutzen"
+ ],
+ "prerequisites": [
+  "B1-M01-L01"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-progressiv",
+   "title": "Verlaufsform: holder på å, sitter og …",
+   "explanation": [
+    "Norwegisch hat keine eigene Verlaufsform wie Englisch (-ing). Man benutzt Umschreibungen.",
+    "holde på å + Infinitiv / holde på med + Substantiv: Jeg holder på å lage mat. Hun holder på med en rapport.",
+    "Körperhaltung + og + gleiche Zeitform: Han sitter og leser. Vi sto og ventet. Hun ligger og sover. Auch: gå og + Verb (über längere Zeit): Jeg går og tenker på det.",
+    "være i ferd med å (im Begriff sein): Toget er i ferd med å gå. – drive og + Verb (umgangssprachlich): Vi driver og pusser opp.",
+    "Achtung: Bei «sitte og» etc. stehen BEIDE Verben in derselben Zeitform: Han satt og leste (nicht: satt og lese)."
+   ],
+   "formula": "holde på å + Inf.  |  sitte/stå/ligge/gå + og + Verb (gleiche Zeit)",
+   "table": {
+    "head": [
+     "Präsens",
+     "Präteritum"
+    ],
+    "rows": [
+     [
+      "Jeg holder på å skrive.",
+      "Jeg holdt på å skrive."
+     ],
+     [
+      "Hun sitter og leser.",
+      "Hun satt og leste."
+     ],
+     [
+      "De står og venter.",
+      "De sto og ventet."
+     ],
+     [
+      "Han ligger og sover.",
+      "Han lå og sov."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Ikke forstyrr meg, jeg holder på å jobbe.",
+     "de": "Stör mich nicht, ich arbeite gerade."
+    },
+    {
+     "no": "Da telefonen ringte, satt vi og spiste.",
+     "de": "Als das Telefon klingelte, saßen wir beim Essen."
+    },
+    {
+     "no": "Hun holdt på å falle.",
+     "de": "Sie wäre fast gefallen."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Han satt og lese.",
+     "right": "Han satt og leste.",
+     "why": "Beide Verben in derselben Zeitform."
+    },
+    {
+     "wrong": "Jeg holder på lage mat.",
+     "right": "Jeg holder på å lage mat.",
+     "why": "holde på å + Infinitiv."
+    },
+    {
+     "wrong": "Jeg er lesende.",
+     "right": "Jeg sitter og leser. / Jeg holder på å lese.",
+     "why": "Keine Partizip-Verlaufsform."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "holde på",
+   "translation": "gerade dabei sein; beinahe",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "holder på",
+    "preteritum": "holdt på",
+    "perfektum": "har holdt på"
+   },
+   "example": "Hva holder du på med?",
+   "exampleTranslation": "Was machst du gerade?"
+  },
+  {
+   "word": "sitte",
+   "translation": "sitzen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sitter",
+    "preteritum": "satt",
+    "perfektum": "har sittet"
+   },
+   "example": "Vi satt og pratet hele kvelden.",
+   "exampleTranslation": "Wir saßen den ganzen Abend und plauderten."
+  },
+  {
+   "word": "stå",
+   "translation": "stehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "står",
+    "preteritum": "sto",
+    "perfektum": "har stått"
+   },
+   "example": "Hun sto og ventet på bussen.",
+   "exampleTranslation": "Sie stand da und wartete auf den Bus."
+  },
+  {
+   "word": "ligge",
+   "translation": "liegen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "ligger",
+    "preteritum": "lå",
+    "perfektum": "har ligget"
+   },
+   "example": "Han lå og så på TV.",
+   "exampleTranslation": "Er lag da und sah fern."
+  },
+  {
+   "word": "pusse opp",
+   "translation": "renovieren",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "pusser opp",
+    "preteritum": "pusset opp",
+    "perfektum": "har pusset opp"
+   },
+   "example": "Vi driver og pusser opp badet.",
+   "exampleTranslation": "Wir renovieren gerade das Bad."
+  },
+  {
+   "word": "være i ferd med å",
+   "translation": "im Begriff sein zu",
+   "partOfSpeech": "phrase",
+   "example": "Butikken er i ferd med å stenge.",
+   "exampleTranslation": "Das Geschäft schließt gleich."
+  },
+  {
+   "word": "slutte",
+   "translation": "aufhören",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "slutter",
+    "preteritum": "sluttet",
+    "perfektum": "har sluttet"
+   },
+   "example": "Han har sluttet å røyke.",
+   "exampleTranslation": "Er hat aufgehört zu rauchen."
+  },
+  {
+   "word": "fortsette",
+   "translation": "fortsetzen, weitermachen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "fortsetter",
+    "preteritum": "fortsatte",
+    "perfektum": "har fortsatt"
+   },
+   "example": "Vi fortsetter i morgen.",
+   "exampleTranslation": "Wir machen morgen weiter."
+  },
+  {
+   "word": "fremdeles",
+   "translation": "immer noch",
+   "partOfSpeech": "adverb",
+   "example": "Hun sover fremdeles.",
+   "exampleTranslation": "Sie schläft immer noch."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hva holder du på med? – Jeg holder på å skrive en søknad.",
+   "de": "Was machst du gerade? – Ich schreibe gerade eine Bewerbung."
+  },
+  {
+   "no": "Barna lå og leste da vi kom hjem.",
+   "de": "Die Kinder lagen und lasen, als wir nach Hause kamen."
+  },
+  {
+   "no": "Jeg har gått og tenkt på det du sa.",
+   "de": "Ich habe die ganze Zeit über das nachgedacht, was du gesagt hast."
+  },
+  {
+   "no": "Isen er i ferd med å smelte.",
+   "de": "Das Eis ist dabei zu schmelzen."
+  },
+  {
+   "no": "Han holdt på å miste toget.",
+   "de": "Er hätte beinahe den Zug verpasst."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "På telefonen",
+   "situation": "Mari ruft ihren Mitbewohner an.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Mari",
+    "B": "Even"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hei, hva holder du på med?",
+     "translation": "Hallo, was machst du gerade?"
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg sitter og ser på fotball. Hvorfor det?",
+     "translation": "Ich sitze hier und schaue Fußball. Warum?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jeg står og venter på bussen, og den er i ferd med å bli forsinket. Kan du ta ut kyllingen av fryseren?",
+     "translation": "Ich stehe hier und warte auf den Bus, und der wird sich gleich verspäten. Kannst du das Hähnchen aus dem Gefrierschrank nehmen?"
+    },
+    {
+     "speaker": "B",
+     "text": "Klart. Forresten, jeg holdt på å glemme: Moren din ringte.",
+     "translation": "Klar. Übrigens, fast hätte ich es vergessen: Deine Mutter hat angerufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Hva ville hun?",
+     "translation": "Was wollte sie?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hun holder på å planlegge bursdagen til faren din.",
+     "translation": "Sie plant gerade den Geburtstag deines Vaters."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M01-L02-E01",
+   "type": "choose_word",
+   "sentence": "Jeg holder på ___ skrive en rapport.",
+   "sentenceTranslation": "Ich schreibe gerade an einem Bericht.",
+   "options": [
+    "å",
+    "og",
+    "med"
+   ],
+   "answer": "å",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E02",
+   "type": "choose_word",
+   "sentence": "Hun holder på ___ oppgaven.",
+   "sentenceTranslation": "Sie arbeitet gerade an der Aufgabe.",
+   "options": [
+    "med",
+    "å",
+    "og"
+   ],
+   "answer": "med",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E03",
+   "type": "choose_word",
+   "sentence": "Han satt og ___ avisen.",
+   "sentenceTranslation": "Er saß da und las die Zeitung.",
+   "options": [
+    "leste",
+    "leser",
+    "lese"
+   ],
+   "answer": "leste",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E04",
+   "type": "choose_word",
+   "sentence": "Vi ___ og ventet i en time.",
+   "sentenceTranslation": "Wir standen eine Stunde da und warteten.",
+   "options": [
+    "sto",
+    "står",
+    "stod og"
+   ],
+   "answer": "sto",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E05",
+   "type": "choose_word",
+   "sentence": "Butikken er i ferd ___ å stenge.",
+   "sentenceTranslation": "Das Geschäft schließt gleich.",
+   "options": [
+    "med",
+    "på",
+    "til"
+   ],
+   "answer": "med",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E06",
+   "type": "choose_word",
+   "sentence": "Han har sluttet ___ røyke.",
+   "sentenceTranslation": "Er hat aufgehört zu rauchen.",
+   "options": [
+    "å",
+    "og",
+    "med"
+   ],
+   "answer": "å",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E07",
+   "type": "choose_word",
+   "sentence": "Barna ___ og sov da vi kom.",
+   "sentenceTranslation": "Die Kinder lagen und schliefen, als wir kamen.",
+   "options": [
+    "lå",
+    "ligger",
+    "la"
+   ],
+   "answer": "lå",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E08",
+   "type": "fix_error",
+   "question": "Hun satt og skrive en e-post.",
+   "accepted": [
+    "Hun satt og skrev en e-post."
+   ],
+   "errorKind": "form",
+   "explanation": "Gleiche Zeitform: satt og skrev.",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E09",
+   "type": "fix_error",
+   "question": "Jeg holder på lese en bok.",
+   "accepted": [
+    "Jeg holder på å lese en bok."
+   ],
+   "errorKind": "missing",
+   "explanation": "holde på + å + Infinitiv.",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E10",
+   "type": "make_question",
+   "prompt": "Verlaufsform",
+   "question": "Jeg leser nå. (sitte)",
+   "questionNote": "Benutze «sitte og».",
+   "accepted": [
+    "Jeg sitter og leser."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E11",
+   "type": "make_question",
+   "prompt": "Verlaufsform",
+   "question": "Hun skrev en rapport (gerade, in dem Moment).",
+   "questionNote": "Benutze «holde på».",
+   "accepted": [
+    "Hun holdt på å skrive en rapport.",
+    "Hun holdt på med en rapport."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E12",
+   "type": "choose_word",
+   "prompt": "Bedeutung",
+   "question": "Was bedeutet «Han holdt på å falle»?",
+   "questionLang": "de",
+   "options": [
+    "Er wäre fast gefallen.",
+    "Er fiel immer wieder.",
+    "Er hörte auf zu fallen."
+   ],
+   "answer": "Er wäre fast gefallen.",
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E13",
+   "type": "translate_to_no",
+   "question": "Wir renovieren gerade die Küche.",
+   "accepted": [
+    "Vi holder på å pusse opp kjøkkenet.",
+    "Vi driver og pusser opp kjøkkenet.",
+    "Vi pusser opp kjøkkenet."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E14",
+   "type": "translate_to_no",
+   "question": "Sie stand da und wartete auf den Bus.",
+   "accepted": [
+    "Hun sto og ventet på bussen.",
+    "Hun stod og ventet på bussen."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E15",
+   "type": "translate_to_no",
+   "question": "Fast hätte ich es vergessen.",
+   "accepted": [
+    "Jeg holdt på å glemme det."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E16",
+   "type": "translate_to_de",
+   "question": "Jeg har gått og tenkt på det du sa.",
+   "accepted": [
+    "Ich habe die ganze Zeit über das nachgedacht, was du gesagt hast.",
+    "Ich habe die ganze Zeit darüber nachgedacht, was du gesagt hast."
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E17",
+   "type": "verb_conjugation",
+   "question": "ligge – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "lå"
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E18",
+   "type": "verb_conjugation",
+   "question": "sitte – Präteritum",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "satt"
+   ],
+   "rule": "B1-progressiv"
+  },
+  {
+   "id": "B1-M01-L02-E19",
+   "type": "listen_choice",
+   "prompt": "Was macht Even gerade?",
+   "audio": "Jeg sitter og ser på fotball.",
+   "options": [
+    "Er schaut Fußball.",
+    "Er kocht.",
+    "Er wartet auf den Bus."
+   ],
+   "answer": "Er schaut Fußball."
+  },
+  {
+   "id": "B1-M01-L02-E20",
+   "type": "listen_choice",
+   "prompt": "Was hätte Even fast vergessen?",
+   "audio": "Forresten, jeg holdt på å glemme: Moren din ringte.",
+   "options": [
+    "Dass Maris Mutter angerufen hat",
+    "Das Hähnchen",
+    "Den Geburtstag"
+   ],
+   "answer": "Dass Maris Mutter angerufen hat"
+  },
+  {
+   "id": "B1-M01-L02-E21",
+   "type": "dictation",
+   "audio": "Da telefonen ringte, satt vi og spiste.",
+   "explanation": "Als das Telefon klingelte, saßen wir beim Essen."
+  },
+  {
+   "id": "B1-M01-L02-E22",
+   "type": "dictation",
+   "audio": "Isen er i ferd med å smelte.",
+   "explanation": "Das Eis ist dabei zu schmelzen."
+  },
+  {
+   "id": "B1-M01-L02-E23",
+   "type": "describe_situation",
+   "task": "Stell dir vor, du schaust abends aus dem Fenster auf einen Platz. Beschreibe, was die Leute gerade tun (mindestens sechs Sätze mit Verlaufsformen).",
+   "useWords": [
+    "sitter og",
+    "står og",
+    "holder på å",
+    "går og",
+    "er i ferd med å"
+   ],
+   "sample": "På benken sitter en gammel mann og mater duene. To jenter står og prater ved fontenen. En mor holder på å trøste et barn som gråter. En syklist er i ferd med å låse sykkelen sin. Ved kafeen sitter et par og drikker vin. En hundeeier går og leter etter hunden sin.",
+   "criteria": [
+    "Verlaufsformen korrekt.",
+    "Gleiche Zeitform bei «og»-Verben."
+   ]
+  },
+  {
+   "id": "B1-M01-L02-E24",
+   "type": "speak_record",
+   "text": "Jeg kan ikke snakke nå, jeg holder på å lage middag.",
+   "translation": "Ich kann jetzt nicht sprechen, ich koche gerade Abendessen."
+  }
+ ]
+}

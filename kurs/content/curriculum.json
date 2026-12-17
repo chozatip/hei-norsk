@@ -870,31 +870,96 @@
      "id": "B1-M01",
      "number": 1,
      "title": "Vertiefte Wiederholung der Zeiten",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M01-L01",
+       "title": "Preteritum eller perfektum?"
+      },
+      {
+       "id": "B1-M01-L02",
+       "title": "Holder på å … – gerade dabei sein"
+      },
+      {
+       "id": "B1-M01-L03",
+       "title": "Å fortelle en historie"
+      }
+     ]
     },
     {
      "id": "B1-M02",
      "number": 2,
      "title": "Pluskvamperfektum",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M02-L01",
+       "title": "Pluskvamperfektum: hadde gjort"
+      },
+      {
+       "id": "B1-M02-L02",
+       "title": "Etter at han hadde …: Zeitenfolge"
+      },
+      {
+       "id": "B1-M02-L03",
+       "title": "Hva hadde skjedd? Rapporter og nyheter"
+      }
+     ]
     },
     {
      "id": "B1-M03",
      "number": 3,
      "title": "Zukunft in der Vergangenheit",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M03-L01",
+       "title": "Vi skulle reise …: Pläne in der Vergangenheit"
+      },
+      {
+       "id": "B1-M03-L02",
+       "title": "Hun kom til å angre: kom til å, skulle til å"
+      },
+      {
+       "id": "B1-M03-L03",
+       "title": "Han lovet at han skulle komme"
+      }
+     ]
     },
     {
      "id": "B1-M04",
      "number": 4,
      "title": "Bedingungssätze",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M04-L01",
+       "title": "Hvis, dersom, med mindre"
+      },
+      {
+       "id": "B1-M04-L02",
+       "title": "Hvis jeg var deg …"
+      },
+      {
+       "id": "B1-M04-L03",
+       "title": "Hvis jeg hadde visst det …"
+      }
+     ]
     },
     {
      "id": "B1-M05",
      "number": 5,
      "title": "Reale und hypothetische Situationen",
-     "lessons": []
+     "lessons": [
+      {
+       "id": "B1-M05-L01",
+       "title": "Han må ha glemt det: Vermutungen"
+      },
+      {
+       "id": "B1-M05-L02",
+       "title": "Som om, tenk om, hva om"
+      },
+      {
+       "id": "B1-M05-L03",
+       "title": "Ville det vært mulig …? Höfliche Anfragen"
+      }
+     ]
     },
     {
      "id": "B1-M06",

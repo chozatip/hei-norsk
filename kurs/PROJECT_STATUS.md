@@ -13,7 +13,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - Antwortprüfung: eigene Antwort, richtige Antwort, markierter Fehler, Fehlerart (Rechtschreibung, Grammatik, Wortstellung, Wortwahl, Form, Bedeutung, æ/ø/å), Regel mit Link, Zusatzbeispiel. Mehrere richtige Varianten; Großschreibung am Anfang und Schlusspunkt egal; æ ø å ≠ a o. Bildschirmtasten Æ Ø Å.
 - Offene Aufgaben ohne KI: Musterantwort, Kriterien zum Abhaken, Selbsteinschätzung.
 - Audio: nb-NO, Männerstimme als fertige Aufnahmen (Piper TTS, Stimme „talesyntese“), Frauenstimme = Systemstimme des Geräts (z. B. „Nora“ auf dem iPhone); Tempo 1 / 0,75 / 0,5; Wiederholen; Transkript und Übersetzung ein/aus; eigene Aufnahme und Vergleich mit dem Original. **Keine** automatische Aussprachebewertung (bewusst – keine echte Prüfung möglich).
-  Alle 7610 Texte der 141 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
+  Alle 8451 Texte der 156 Lektionen sind vertont; jede Aufnahme wurde auf vollständige Länge geprüft (0 auffällig kurz).
 - Wiederholung mit SM-2 (Wörter: neu → gelernt → gefestigt), schwierige Wörter, Fehlerbereich (Fehler verschwinden nach richtiger Wiederholung).
 - Tests: Lernkontrolle nach jeder Lektion, Modultest, Niveautest (Lesen, Hören, Schreiben, Sprechen, Grammatik, Wortschatz), Schwelle 80 %, nichts wird gesperrt. Hinweis: kein offizielles GER/CEFR-Zertifikat.
 - Bereiche: Start, Kurs, Wörterbuch (Suche, Formen), Grammatik (alle Regeln), Hören (Wörter, Sätze, Dialoge, Texte, Diktat), Sprechen, Wiederholung, Statistik, Einstellungen (Design, Textgröße, Stimme, Tempo, Autoplay, Übersetzung, Export/Import, Zurücksetzen).
@@ -35,7 +35,7 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 |---|---|---|---|
 | A1 | 15 | 15 | 69 |
 | A2 | 24 | 24 | 72 |
-| B1 | 30 | 0 | 0 |
+| B1 | 30 | 5 | 15 |
 | B2 | 34 | 0 | 0 |
 
 - A1 M01 Alphabet und Aussprache: 7 (Das norwegische Alphabet, Die Buchstaben Æ, Ø und Å, Vokale: lang und kurz, Diphthonge: ei, øy, au, kj, skj, sj, ng und andere Verbindungen, Stumme Buchstaben, Betonung und Sprachmelodie)
@@ -77,7 +77,12 @@ Abweichung von der Spezifikation (gewollt): Oberflächen- und Erklärungssprache
 - A2 M22 Gefühle, Wünsche und Vorlieben: 3 (Hvordan har du det? Følelser, Ønsker og drømmer, Hva foretrekker du?)
 - A2 M23 Über Vergangenes erzählen und Zukunft planen: 3 (Livet mitt så langt, Da jeg var liten, Planer for framtida)
 - A2 M24 Wiederholung und Prüfung A2: 3 (Wiederholung: Grammatik A2, Wiederholung: Alltag und Kommunikation A2, Probeprüfung A2)
-- Einzigartige Wörter: 1141 · von Hand geschriebene Übungen: 2690 (28 Typen) · Audioaufnahmen: 7610
+- B1 M01 Vertiefte Wiederholung der Zeiten: 3 (Preteritum eller perfektum?, Holder på å … – gerade dabei sein, Å fortelle en historie)
+- B1 M02 Pluskvamperfektum: 3 (Pluskvamperfektum: hadde gjort, Etter at han hadde …: Zeitenfolge, Hva hadde skjedd? Rapporter og nyheter)
+- B1 M03 Zukunft in der Vergangenheit: 3 (Vi skulle reise …: Pläne in der Vergangenheit, Hun kom til å angre: kom til å, skulle til å, Han lovet at han skulle komme)
+- B1 M04 Bedingungssätze: 3 (Hvis, dersom, med mindre, Hvis jeg var deg …, Hvis jeg hadde visst det …)
+- B1 M05 Reale und hypothetische Situationen: 3 (Han må ha glemt det: Vermutungen, Som om, tenk om, hva om, Ville det vært mulig …? Höfliche Anfragen)
+- Einzigartige Wörter: 1240 · von Hand geschriebene Übungen: 3043 (28 Typen) · Audioaufnahmen: 8451
 - Module ohne Lektionen erscheinen als „In Vorbereitung“ – es gibt keine Platzhalter-Inhalte.
 
 ## Nächste Etappe

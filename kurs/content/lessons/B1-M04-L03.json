@@ -1,0 +1,516 @@
+{
+ "id": "B1-M04-L03",
+ "level": "B1",
+ "module": 4,
+ "lesson": 3,
+ "kind": "regular",
+ "title": "Hvis jeg hadde visst det …",
+ "objectives": [
+  "Irreale Bedingungen in der Vergangenheit bilden",
+  "Bedauern und Kritik ausdrücken",
+  "Die Inversion «Hadde jeg visst …» verstehen"
+ ],
+ "prerequisites": [
+  "B1-M04-L02"
+ ],
+ "theory": [
+  {
+   "type": "rule",
+   "id": "B1-irreal-fortid",
+   "title": "Irreale Bedingung (Vergangenheit)",
+   "explanation": [
+    "Bedingung, die in der Vergangenheit nicht erfüllt war: Hvis + Plusquamperfekt …, ville + ha + Partizip.",
+    "Hvis jeg hadde visst det, ville jeg ha kommet. (Wenn ich das gewusst hätte, wäre ich gekommen.) Gesprochen oft ohne «ha»: ville jeg kommet.",
+    "Ohne «hvis» mit Inversion: Hadde jeg visst det, ville jeg kommet. (Hätte ich das gewusst, …)",
+    "Kritik / Bedauern: Du skulle ha sagt fra! (Du hättest Bescheid sagen sollen!) Jeg burde ha … (Ich hätte … sollen.)",
+    "kunne ha = hätte können: Det kunne ha gått galt. (Das hätte schiefgehen können.)"
+   ],
+   "formula": "Hvis + hadde + Partizip, ville (ha) + Partizip",
+   "table": {
+    "head": [
+     "Deutsch",
+     "Norwegisch"
+    ],
+    "rows": [
+     [
+      "Wenn ich es gewusst hätte, …",
+      "Hvis jeg hadde visst det, …"
+     ],
+     [
+      "… wäre ich gekommen.",
+      "… ville jeg (ha) kommet."
+     ],
+     [
+      "Du hättest anrufen sollen.",
+      "Du skulle (ha) ringt."
+     ],
+     [
+      "Ich hätte früher gehen sollen.",
+      "Jeg burde ha gått tidligere."
+     ],
+     [
+      "Das hätte schiefgehen können.",
+      "Det kunne ha gått galt."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "no": "Hvis vi hadde dratt tidligere, ville vi rukket toget.",
+     "de": "Wenn wir früher losgefahren wären, hätten wir den Zug erreicht."
+    },
+    {
+     "no": "Hadde jeg visst at du var syk, ville jeg kommet på besøk.",
+     "de": "Hätte ich gewusst, dass du krank warst, wäre ich zu Besuch gekommen."
+    },
+    {
+     "no": "Du skulle ha sagt fra!",
+     "de": "Du hättest Bescheid sagen sollen!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hvis jeg visste det, ville jeg kommet. (gestern)",
+     "right": "Hvis jeg hadde visst det, ville jeg kommet.",
+     "why": "Vergangenheit: hadde + Partizip."
+    },
+    {
+     "wrong": "Hvis jeg hadde visst, jeg ville kommet.",
+     "right": "Hvis jeg hadde visst det, ville jeg kommet.",
+     "why": "Verb zuerst im Hauptsatz; «det» als Objekt."
+    },
+    {
+     "wrong": "Jeg burde ha gikk.",
+     "right": "Jeg burde ha gått.",
+     "why": "ha + Partizip."
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "rekke",
+   "translation": "erreichen, schaffen (zeitlich)",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "rekker",
+    "preteritum": "rakk",
+    "perfektum": "har rukket"
+   },
+   "example": "Vi rakk ikke toget.",
+   "exampleTranslation": "Wir haben den Zug nicht erreicht."
+  },
+  {
+   "word": "si fra",
+   "translation": "Bescheid sagen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "sier fra",
+    "preteritum": "sa fra",
+    "perfektum": "har sagt fra"
+   },
+   "example": "Si fra hvis du trenger hjelp.",
+   "exampleTranslation": "Sag Bescheid, wenn du Hilfe brauchst."
+  },
+  {
+   "word": "unngå",
+   "translation": "vermeiden",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "unngår",
+    "preteritum": "unngikk",
+    "perfektum": "har unngått"
+   },
+   "example": "Ulykken kunne ha vært unngått.",
+   "exampleTranslation": "Der Unfall hätte vermieden werden können."
+  },
+  {
+   "word": "gå galt",
+   "translation": "schiefgehen",
+   "partOfSpeech": "verb",
+   "forms": {
+    "presens": "går galt",
+    "preteritum": "gikk galt",
+    "perfektum": "har gått galt"
+   },
+   "example": "Alt gikk galt.",
+   "exampleTranslation": "Alles ging schief."
+  },
+  {
+   "word": "feil",
+   "gender": "m",
+   "translation": "Fehler",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "feilen",
+    "indefPl": "feil",
+    "defPl": "feilene"
+   },
+   "example": "Det var min feil.",
+   "exampleTranslation": "Es war mein Fehler."
+  },
+  {
+   "word": "uhell",
+   "gender": "n",
+   "translation": "Missgeschick",
+   "partOfSpeech": "noun",
+   "forms": {
+    "defSg": "uhellet",
+    "indefPl": "uhell",
+    "defPl": "uhellene"
+   },
+   "example": "Det var bare et uhell.",
+   "exampleTranslation": "Es war nur ein Missgeschick."
+  },
+  {
+   "word": "burde",
+   "translation": "sollte (Präteritum von bør)",
+   "partOfSpeech": "phrase",
+   "example": "Du burde ha ringt.",
+   "exampleTranslation": "Du hättest anrufen sollen."
+  },
+  {
+   "word": "i etterkant",
+   "translation": "im Nachhinein",
+   "partOfSpeech": "phrase",
+   "example": "I etterkant ser jeg at det var dumt.",
+   "exampleTranslation": "Im Nachhinein sehe ich, dass es dumm war."
+  }
+ ],
+ "examples": [
+  {
+   "no": "Hvis jeg hadde lest e-posten, ville jeg ikke gått på feil møte.",
+   "de": "Wenn ich die E-Mail gelesen hätte, wäre ich nicht zur falschen Besprechung gegangen."
+  },
+  {
+   "no": "Hadde det ikke vært for deg, ville jeg aldri klart det.",
+   "de": "Wenn du nicht gewesen wärst, hätte ich es nie geschafft."
+  },
+  {
+   "no": "Vi burde ha bestilt bord.",
+   "de": "Wir hätten einen Tisch reservieren sollen."
+  },
+  {
+   "no": "I etterkant skulle jeg ønske at jeg hadde sagt nei.",
+   "de": "Im Nachhinein wünschte ich, ich hätte Nein gesagt."
+  },
+  {
+   "no": "Ulykken kunne ha vært unngått.",
+   "de": "Der Unfall hätte vermieden werden können."
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "Det burde vi ha tenkt på",
+   "situation": "Ein Paar steht vor einem ausgebuchten Restaurant.",
+   "speakers": [
+    "A",
+    "B"
+   ],
+   "names": {
+    "A": "Lene",
+    "B": "Tom"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Fullt? Seriøst? Vi skulle ha bestilt bord.",
+     "translation": "Ausgebucht? Echt jetzt? Wir hätten einen Tisch reservieren sollen."
+    },
+    {
+     "speaker": "B",
+     "text": "Jeg vet. Hvis jeg hadde husket at det er fredag, ville jeg ringt i går.",
+     "translation": "Ich weiß. Wenn ich daran gedacht hätte, dass Freitag ist, hätte ich gestern angerufen."
+    },
+    {
+     "speaker": "A",
+     "text": "Hadde vi kommet en time tidligere, kunne vi kanskje fått et bord i baren.",
+     "translation": "Wären wir eine Stunde früher gekommen, hätten wir vielleicht einen Platz an der Bar bekommen."
+    },
+    {
+     "speaker": "B",
+     "text": "Ja, ja. Det er ikke verdens undergang. Pizza hjemme?",
+     "translation": "Na ja. Das ist nicht der Weltuntergang. Pizza zu Hause?"
+    },
+    {
+     "speaker": "A",
+     "text": "Greit. Men neste gang bestiller jeg!",
+     "translation": "Okay. Aber nächstes Mal reserviere ich!"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "B1-M04-L03-E01",
+   "type": "choose_word",
+   "sentence": "Hvis jeg ___ visst det, ville jeg kommet.",
+   "sentenceTranslation": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+   "options": [
+    "hadde",
+    "har",
+    "ville"
+   ],
+   "answer": "hadde",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E02",
+   "type": "choose_word",
+   "sentence": "___ vi dratt tidligere, ville vi rukket toget.",
+   "sentenceTranslation": "Wären wir früher losgefahren, hätten wir den Zug erreicht.",
+   "options": [
+    "Hadde",
+    "Hvis",
+    "Har"
+   ],
+   "answer": "Hadde",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E03",
+   "type": "choose_word",
+   "sentence": "Du skulle ha ___ fra!",
+   "sentenceTranslation": "Du hättest Bescheid sagen sollen!",
+   "options": [
+    "sagt",
+    "sa",
+    "si"
+   ],
+   "answer": "sagt",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E04",
+   "type": "choose_word",
+   "sentence": "Vi burde ___ bestilt bord.",
+   "sentenceTranslation": "Wir hätten einen Tisch reservieren sollen.",
+   "options": [
+    "ha",
+    "har",
+    "hatt"
+   ],
+   "answer": "ha",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E05",
+   "type": "choose_word",
+   "sentence": "Det kunne ha gått ___.",
+   "sentenceTranslation": "Das hätte schiefgehen können.",
+   "options": [
+    "galt",
+    "gal",
+    "feil"
+   ],
+   "answer": "galt",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E06",
+   "type": "choose_word",
+   "sentence": "Vi ___ ikke toget.",
+   "sentenceTranslation": "Wir haben den Zug nicht erreicht.",
+   "options": [
+    "rakk",
+    "rekker",
+    "rukket"
+   ],
+   "answer": "rakk",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E07",
+   "type": "fix_error",
+   "question": "Hvis jeg visste det i går, ville jeg hjulpet deg.",
+   "accepted": [
+    "Hvis jeg hadde visst det i går, ville jeg hjulpet deg."
+   ],
+   "errorKind": "form",
+   "explanation": "Vergangenheit: hadde + Partizip.",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E08",
+   "type": "fix_error",
+   "question": "Du burde ha ringte.",
+   "accepted": [
+    "Du burde ha ringt."
+   ],
+   "errorKind": "form",
+   "explanation": "ha + Partizip.",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E09",
+   "type": "fix_error",
+   "question": "Hadde jeg visst det, jeg ville kommet.",
+   "accepted": [
+    "Hadde jeg visst det, ville jeg kommet."
+   ],
+   "errorKind": "order",
+   "explanation": "Hauptsatz: Verb vor Subjekt.",
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E10",
+   "type": "make_question",
+   "prompt": "Hvis … hadde …",
+   "question": "Jeg leste ikke oppskriften, så kaken mislyktes.",
+   "questionNote": "Mache eine irreale Bedingung in der Vergangenheit.",
+   "accepted": [
+    "Hvis jeg hadde lest oppskriften, ville ikke kaken mislyktes.",
+    "Hvis jeg hadde lest oppskriften, ville kaken ikke mislyktes.",
+    "Hvis jeg hadde lest oppskriften, ville ikke kaken ha mislyktes.",
+    "Hadde jeg lest oppskriften, ville ikke kaken mislyktes."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E11",
+   "type": "make_question",
+   "prompt": "Kritik",
+   "question": "Du ringte ikke. (Kritik)",
+   "questionNote": "Kritisiere mit «skulle ha» oder «burde ha».",
+   "accepted": [
+    "Du skulle ha ringt.",
+    "Du burde ha ringt.",
+    "Du skulle ringt."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E12",
+   "type": "translate_to_no",
+   "question": "Wenn ich die E-Mail gelesen hätte, hätte ich es gewusst.",
+   "accepted": [
+    "Hvis jeg hadde lest e-posten, ville jeg visst det.",
+    "Hvis jeg hadde lest e-posten, ville jeg ha visst det.",
+    "Hadde jeg lest e-posten, ville jeg visst det."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E13",
+   "type": "translate_to_no",
+   "question": "Im Nachhinein war es ein Fehler.",
+   "accepted": [
+    "I etterkant var det en feil.",
+    "I etterkant var det feil."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E14",
+   "type": "translate_to_no",
+   "question": "Der Unfall hätte vermieden werden können.",
+   "accepted": [
+    "Ulykken kunne ha vært unngått.",
+    "Ulykken kunne vært unngått.",
+    "Ulykken kunne ha blitt unngått."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E15",
+   "type": "translate_to_de",
+   "question": "Hadde det ikke vært for deg, ville jeg aldri klart det.",
+   "accepted": [
+    "Wenn du nicht gewesen wärst, hätte ich es nie geschafft.",
+    "Ohne dich hätte ich es nie geschafft."
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E16",
+   "type": "verb_conjugation",
+   "question": "rekke – Perfektpartizip",
+   "questionLang": "de",
+   "questionNote": "unregelmäßig",
+   "accepted": [
+    "rukket",
+    "har rukket"
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E17",
+   "type": "word_input",
+   "question": "vermeiden",
+   "accepted": [
+    "unngå"
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E18",
+   "type": "word_input",
+   "question": "im Nachhinein",
+   "accepted": [
+    "i etterkant"
+   ],
+   "rule": "B1-irreal-fortid"
+  },
+  {
+   "id": "B1-M04-L03-E19",
+   "type": "listen_choice",
+   "prompt": "Woran hätte Tom denken sollen?",
+   "audio": "Hvis jeg hadde husket at det er fredag, ville jeg ringt i går.",
+   "options": [
+    "Dass Freitag ist",
+    "An den Geburtstag",
+    "An das Geld"
+   ],
+   "answer": "Dass Freitag ist"
+  },
+  {
+   "id": "B1-M04-L03-E20",
+   "type": "listen_choice",
+   "prompt": "Was machen sie am Ende?",
+   "audio": "Det er ikke verdens undergang. Pizza hjemme?",
+   "options": [
+    "Pizza zu Hause essen",
+    "Ein anderes Restaurant suchen",
+    "An der Bar warten"
+   ],
+   "answer": "Pizza zu Hause essen"
+  },
+  {
+   "id": "B1-M04-L03-E21",
+   "type": "dictation",
+   "audio": "Hvis vi hadde dratt tidligere, ville vi rukket toget.",
+   "explanation": "Wenn wir früher losgefahren wären, hätten wir den Zug erreicht."
+  },
+  {
+   "id": "B1-M04-L03-E22",
+   "type": "dictation",
+   "audio": "Du skulle ha sagt fra!",
+   "explanation": "Du hättest Bescheid sagen sollen!"
+  },
+  {
+   "id": "B1-M04-L03-E23",
+   "type": "write_essay",
+   "task": "Denke an eine Entscheidung oder einen Fehler in deiner Vergangenheit. Was wäre passiert, wenn du dich anders entschieden hättest? (80–100 Wörter, mindestens vier irreale Sätze in der Vergangenheit)",
+   "useWords": [
+    "hvis jeg hadde",
+    "ville jeg (ha)",
+    "hadde jeg",
+    "jeg burde ha",
+    "i etterkant"
+   ],
+   "sample": "Da jeg var nitten, fikk jeg tilbud om å studere i Kanada, men jeg sa nei fordi jeg ikke ville forlate kjæresten min. Hvis jeg hadde reist, ville jeg sikkert lært flytende engelsk. Kanskje ville jeg aldri kommet til Norge. Hadde jeg blitt i Kanada, ville jeg heller ikke møtt mannen min. I etterkant tenker jeg at jeg burde ha reist, men jeg angrer ikke. Livet mitt ble bra likevel.",
+   "criteria": [
+    "hadde + Partizip im hvis-Satz.",
+    "ville (ha) + Partizip im Hauptsatz.",
+    "Inversion mindestens einmal."
+   ],
+   "minWords": 80
+  },
+  {
+   "id": "B1-M04-L03-E24",
+   "type": "speak_record",
+   "text": "Hadde jeg visst det, ville jeg kommet tidligere.",
+   "translation": "Hätte ich das gewusst, wäre ich früher gekommen."
+  }
+ ]
+}

@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-17T01:32:47.973Z",
- "lessons": 141,
- "uniqueWords": 1141,
- "handExercises": 2690,
+ "generatedAt": "2026-12-17T02:00:59.726Z",
+ "lessons": 156,
+ "uniqueWords": 1240,
+ "handExercises": 3043,
  "exerciseTypesUsed": 28,
  "byType": {
-  "listen_choice": 239,
-  "choose_word": 576,
+  "listen_choice": 269,
+  "choose_word": 674,
   "listen_input": 32,
-  "speak_record": 150,
-  "open_question": 59,
-  "word_input": 76,
-  "fix_error": 254,
+  "speak_record": 165,
+  "open_question": 64,
+  "word_input": 111,
+  "fix_error": 284,
   "choose_translation": 8,
-  "dictation": 259,
-  "translate_to_de": 88,
-  "translate_to_no": 440,
-  "build_sentence": 61,
-  "dialogue_continue": 41,
+  "dictation": 289,
+  "translate_to_de": 103,
+  "translate_to_no": 484,
+  "build_sentence": 64,
+  "dialogue_continue": 42,
   "dialogue_build": 12,
-  "write_message": 23,
-  "describe_situation": 27,
+  "write_message": 24,
+  "describe_situation": 29,
   "choose_preposition": 48,
   "gap_fill": 19,
-  "reading": 25,
-  "verb_conjugation": 83,
+  "reading": 32,
+  "verb_conjugation": 90,
   "noun_form": 35,
-  "retell": 4,
-  "make_question": 41,
+  "retell": 6,
+  "make_question": 60,
   "make_negation": 9,
   "adjective_agreement": 46,
-  "change_tense": 24,
-  "write_essay": 6,
-  "write_letter": 5
+  "change_tense": 28,
+  "write_essay": 9,
+  "write_letter": 7
  },
  "byLevel": {
   "A1": {
@@ -87,6 +87,18 @@
    ],
    "words": 628,
    "exercises": 1523
+  },
+  "B1": {
+   "lessons": 15,
+   "modules": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "words": 132,
+   "exercises": 353
   }
  },
  "lessonList": [
@@ -1076,6 +1088,111 @@
    "words": 0,
    "exercises": 22,
    "dialogues": 0
+  },
+  {
+   "id": "B1-M01-L01",
+   "title": "Preteritum eller perfektum?",
+   "words": 9,
+   "exercises": 26,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M01-L02",
+   "title": "Holder på å … – gerade dabei sein",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M01-L03",
+   "title": "Å fortelle en historie",
+   "words": 11,
+   "exercises": 23,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M02-L01",
+   "title": "Pluskvamperfektum: hadde gjort",
+   "words": 9,
+   "exercises": 26,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M02-L02",
+   "title": "Etter at han hadde …: Zeitenfolge",
+   "words": 8,
+   "exercises": 25,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M02-L03",
+   "title": "Hva hadde skjedd? Rapporter og nyheter",
+   "words": 11,
+   "exercises": 22,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M03-L01",
+   "title": "Vi skulle reise …: Pläne in der Vergangenheit",
+   "words": 8,
+   "exercises": 21,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M03-L02",
+   "title": "Hun kom til å angre: kom til å, skulle til å",
+   "words": 9,
+   "exercises": 23,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M03-L03",
+   "title": "Han lovet at han skulle komme",
+   "words": 9,
+   "exercises": 22,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M04-L01",
+   "title": "Hvis, dersom, med mindre",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M04-L02",
+   "title": "Hvis jeg var deg …",
+   "words": 8,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M04-L03",
+   "title": "Hvis jeg hadde visst det …",
+   "words": 8,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M05-L01",
+   "title": "Han må ha glemt det: Vermutungen",
+   "words": 9,
+   "exercises": 24,
+   "dialogues": 1
+  },
+  {
+   "id": "B1-M05-L02",
+   "title": "Som om, tenk om, hva om",
+   "words": 9,
+   "exercises": 23,
+   "dialogues": 0
+  },
+  {
+   "id": "B1-M05-L03",
+   "title": "Ville det vært mulig …? Höfliche Anfragen",
+   "words": 8,
+   "exercises": 22,
+   "dialogues": 1
   }
  ]
 }
